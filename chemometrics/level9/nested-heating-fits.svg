@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 554" data-teaching-stage-count="2" data-teaching-stage-mode="cumulative">
+    <text x="75" y="43" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="750" text-anchor="start">Reduced model · linear time trend</text>
+    <text x="75" y="77" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="start">Temperature (°C)</text>
+    <path d="M 75 92 V 325 H 465" fill="none" stroke="#718b99" stroke-width="2"/>
+    <path d="M 75 312.1 H 465" fill="none" stroke="#718b99" stroke-width="1"/>
+    <text x="63" y="318.1111111111111" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="end">20</text>
+    <path d="M 75 247.7 H 465" fill="none" stroke="#718b99" stroke-width="1"/>
+    <text x="63" y="253.66666666666669" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="end">25</text>
+    <path d="M 75 183.2 H 465" fill="none" stroke="#718b99" stroke-width="1"/>
+    <text x="63" y="189.2222222222222" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="end">30</text>
+    <path d="M 75 118.8 H 465" fill="none" stroke="#718b99" stroke-width="1"/>
+    <text x="63" y="124.7777777777778" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="end">35</text>
+    <text x="75.0" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">0</text>
+    <text x="172.5" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">1</text>
+    <text x="270.0" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">2</text>
+    <text x="367.5" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">3</text>
+    <text x="465.0" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">4</text>
+    <text x="270.0" y="381" font-family="system-ui,sans-serif" font-size="20" fill="#163349" font-weight="500" text-anchor="middle">Time (min)</text>
+    <path d="M 75.0 299.5 V 319.8" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 172.5 282.0 V 272.2" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 270.0 245.1 V 224.5" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 367.5 187.6 V 176.8" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 465.0 108.2 V 129.1" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 75.0,319.8 83.1,315.9 91.2,311.9 99.4,307.9 107.5,303.9 115.6,300.0 123.8,296.0 131.9,292.0 140.0,288.1 148.1,284.1 156.2,280.1 164.4,276.1 172.5,272.2 180.6,268.2 188.8,264.2 196.9,260.2 205.0,256.3 213.1,252.3 221.2,248.3 229.4,244.3 237.5,240.4 245.6,236.4 253.8,232.4 261.9,228.4 270.0,224.5 278.1,220.5 286.2,216.5 294.4,212.5 302.5,208.6 310.6,204.6 318.8,200.6 326.9,196.6 335.0,192.7 343.1,188.7 351.2,184.7 359.4,180.8 367.5,176.8 375.6,172.8 383.8,168.8 391.9,164.9 400.0,160.9 408.1,156.9 416.2,152.9 424.4,149.0 432.5,145.0 440.6,141.0 448.8,137.0 456.9,133.1 465.0,129.1" fill="none" stroke="#604493" stroke-width="4"/>
+    <circle cx="75.0" cy="299.5" r="7" fill="#163349"/>
+    <circle cx="172.5" cy="282.0" r="7" fill="#163349"/>
+    <circle cx="270.0" cy="245.1" r="7" fill="#163349"/>
+    <circle cx="367.5" cy="187.6" r="7" fill="#163349"/>
+    <circle cx="465.0" cy="108.2" r="7" fill="#163349"/>
+    <text x="625" y="43" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="750" text-anchor="start">Full model · adds squared time</text>
+    <text x="625" y="77" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="start">Temperature (°C)</text>
+    <path d="M 625 92 V 325 H 1015" fill="none" stroke="#718b99" stroke-width="2"/>
+    <path d="M 625 312.1 H 1015" fill="none" stroke="#718b99" stroke-width="1"/>
+    <text x="613" y="318.1111111111111" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="end">20</text>
+    <path d="M 625 247.7 H 1015" fill="none" stroke="#718b99" stroke-width="1"/>
+    <text x="613" y="253.66666666666669" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="end">25</text>
+    <path d="M 625 183.2 H 1015" fill="none" stroke="#718b99" stroke-width="1"/>
+    <text x="613" y="189.2222222222222" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="end">30</text>
+    <path d="M 625 118.8 H 1015" fill="none" stroke="#718b99" stroke-width="1"/>
+    <text x="613" y="124.7777777777778" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="end">35</text>
+    <text x="625.0" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">0</text>
+    <text x="722.5" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">1</text>
+    <text x="820.0" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">2</text>
+    <text x="917.5" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">3</text>
+    <text x="1015.0" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">4</text>
+    <text x="820.0" y="381" font-family="system-ui,sans-serif" font-size="20" fill="#163349" font-weight="500" text-anchor="middle">Time (min)</text>
+    <path d="M 625.0 299.5 V 299.2" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 722.5 282.0 V 282.5" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 820.0 245.1 V 245.1" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 917.5 187.6 V 187.1" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 1015.0 108.2 V 108.5" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 625.0,299.2 633.1,298.6 641.2,297.9 649.4,297.0 657.5,295.9 665.6,294.7 673.8,293.4 681.9,292.0 690.0,290.3 698.1,288.6 706.2,286.7 714.4,284.7 722.5,282.5 730.6,280.1 738.8,277.7 746.9,275.1 755.0,272.3 763.1,269.4 771.2,266.4 779.4,263.2 787.5,259.8 795.6,256.4 803.8,252.8 811.9,249.0 820.0,245.1 828.1,241.0 836.2,236.9 844.4,232.5 852.5,228.0 860.6,223.4 868.8,218.7 876.9,213.8 885.0,208.7 893.1,203.5 901.2,198.2 909.4,192.7 917.5,187.1 925.6,181.3 933.8,175.4 941.9,169.4 950.0,163.2 958.1,156.8 966.2,150.4 974.4,143.7 982.5,137.0 990.6,130.1 998.8,123.0 1006.9,115.8 1015.0,108.5" fill="none" stroke="#13677e" stroke-width="4"/>
+    <circle cx="625.0" cy="299.5" r="7" fill="#163349"/>
+    <circle cx="722.5" cy="282.0" r="7" fill="#163349"/>
+    <circle cx="820.0" cy="245.1" r="7" fill="#163349"/>
+    <circle cx="917.5" cy="187.6" r="7" fill="#163349"/>
+    <circle cx="1015.0" cy="108.2" r="7" fill="#163349"/>
+    <g data-svg-stage="0" display="none">
+      <text x="75" y="423" font-family="system-ui,sans-serif" font-size="23" fill="#163349" font-weight="700">The quadratic fit looks closer. Is this gain large enough?</text>
+    </g>
+    <g data-svg-stage="1">
+    <text x="75" y="423" font-family="system-ui,sans-serif" font-size="23" fill="#604493" font-weight="700" text-anchor="start">SSE 8.964 °C² · 3 residual df</text>
+    <text x="625" y="423" font-family="system-ui,sans-serif" font-size="23" fill="#13677e" font-weight="700" text-anchor="start">SSE 0.004 °C² · 2 residual df</text>
+    </g>
+    <g data-svg-stage="2">
+    <text x="75" y="475" font-family="system-ui,sans-serif" font-size="22" fill="#604493" font-weight="650">Extra mean square 8.960 ÷ 1 = 8.960 °C²</text>
+    <text x="625" y="475" font-family="system-ui,sans-serif" font-size="22" fill="#13677e" font-weight="650">Residual mean square 0.004 ÷ 2 = 0.002 °C²</text>
+<text x="75" y="520" font-family="system-ui,sans-serif" font-size="24" fill="#a14518" font-weight="750">Partial F(1, 2) = 4480 · p ≈ 0.000223 · the quadratic term improves the fit.</text>
+    </g>
+</svg>

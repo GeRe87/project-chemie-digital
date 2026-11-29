@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" data-teaching-stage-count="2" data-teaching-stage-mode="cumulative">
+  <title>From Level 8 regression predictions to the global ANOVA F test</title>
+  <desc>The first observation from each SPE method illustrates the dummy variables, fitted recoveries and residuals. The full model gives SSE 30 across all 18 observations. The intercept-only model gives SSE 114. The global F statistic is 21.</desc>
+  <g font-family="system-ui,sans-serif" fill="#163349" font-size="21">
+    <text x="40" y="34" font-size="24" font-weight="750">Level 8 coefficients: 94 (intercept), +4 (method B), −1 (method C)</text>
+    <text x="40" y="69">First observation from each method · six preparations per method</text>
+    <rect x="40" y="87" width="1020" height="41" rx="5" fill="#dceef5"/>
+    <path d="M40 175H1060 M40 215H1060 M40 255H1060" fill="none" stroke="#718b99" opacity=".5"/>
+    <path d="M845 20V76H1056" fill="none" stroke="#718b99" stroke-width="1"/>
+<circle cx="871.0" cy="58.6" r="4" fill="#13677e"/>
+<circle cx="860.0" cy="49.0" r="4" fill="#13677e"/>
+<circle cx="880.0" cy="53.8" r="4" fill="#13677e"/>
+<circle cx="874.0" cy="53.8" r="4" fill="#13677e"/>
+<text x="871" y="86" fill="#163349" font-size="14" font-weight="700" text-anchor="middle">A</text>
+<circle cx="947.0" cy="44.2" r="4" fill="#604493"/>
+<circle cx="936.0" cy="25.0" r="4" fill="#604493"/>
+<circle cx="956.0" cy="34.6" r="4" fill="#604493"/>
+<circle cx="950.0" cy="34.6" r="4" fill="#604493"/>
+<text x="947" y="86" fill="#163349" font-size="14" font-weight="700" text-anchor="middle">B</text>
+<circle cx="1023.0" cy="68.2" r="4" fill="#a14518"/>
+<circle cx="1012.0" cy="58.6" r="4" fill="#a14518"/>
+<circle cx="1032.0" cy="53.8" r="4" fill="#a14518"/>
+<circle cx="1026.0" cy="63.4" r="4" fill="#a14518"/>
+<text x="1023" y="86" fill="#163349" font-size="14" font-weight="700" text-anchor="middle">C</text>
+<g text-anchor="middle">
+      <g font-weight="700" font-size="20" fill="#13677e">
+        <text x="83" y="114">Method</text><text x="175" y="114">Intercept</text><text x="270" y="114">Dummy B</text><text x="368" y="114">Dummy C</text>
+      </g>
+      <text x="83" y="160">A</text><text x="175" y="160">1</text><text x="270" y="160">0</text><text x="368" y="160">0</text>
+      <text x="83" y="200">B</text><text x="175" y="200">1</text><text x="270" y="200">1</text><text x="368" y="200">0</text>
+      <text x="83" y="240">C</text><text x="175" y="240">1</text><text x="270" y="240">0</text><text x="368" y="240">1</text>
+      <g data-svg-stage="1" fill="#13677e">
+        <text x="525" y="114" font-weight="700" font-size="20">Full fit (%)</text>
+        <text x="525" y="160">94 × 1 + 4 × 0 − 1 × 0 = 94</text>
+        <text x="525" y="200">94 × 1 + 4 × 1 − 1 × 0 = 98</text>
+        <text x="525" y="240">94 × 1 + 4 × 0 − 1 × 1 = 93</text>
+      </g>
+      <g data-svg-stage="2">
+        <g font-weight="700" font-size="20" fill="#13677e">
+          <text x="704" y="114">Observed (%)</text><text x="843" y="114">Residual (pp)</text><text x="993" y="114">Squared (pp²)</text>
+        </g>
+        <text x="704" y="160">92.90</text><text x="843" y="160" fill="#a14518">−1.10</text><text x="993" y="160">1.2100</text>
+        <text x="704" y="200">96.79</text><text x="843" y="200" fill="#a14518">−1.21</text><text x="993" y="200">1.4641</text>
+        <text x="704" y="240">94.14</text><text x="843" y="240" fill="#a14518">+1.14</text><text x="993" y="240">1.2996</text>
+      </g>
+    </g>
+    <g data-svg-stage="2">
+      <text x="40" y="280" fill="#a14518">Residual = observed − fitted. For the first A observation: 92.90 − 94.00 = −1.10 pp.</text>
+    </g>
+  </g>
+</svg>

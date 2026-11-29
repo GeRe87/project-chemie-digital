@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" data-teaching-stage-mode="exclusive" data-teaching-stage-count="2">
+<title>Prediction uncertainty for one held-out sample</title>
+<g font-family="system-ui,sans-serif">
+<g data-svg-stage="0" display="none">
+<text x="575" y="71" fill="#163349" font-size="18" font-weight="500" text-anchor="start">Signal (mV)</text>
+<path d="M575 84V355H1043" fill="none" stroke="#718b99" stroke-width="2"/>
+<path d="M575 355.0H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="361.0" fill="#163349" font-size="16" font-weight="500" text-anchor="end">0</text>
+<path d="M575 300.8H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="306.8" fill="#163349" font-size="16" font-weight="500" text-anchor="end">2</text>
+<path d="M575 246.6H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="252.6" fill="#163349" font-size="16" font-weight="500" text-anchor="end">4</text>
+<path d="M575 192.4H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="198.4" fill="#163349" font-size="16" font-weight="500" text-anchor="end">6</text>
+<path d="M575 138.2H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="144.2" fill="#163349" font-size="16" font-weight="500" text-anchor="end">8</text>
+<path d="M575 84.0H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="90.0" fill="#163349" font-size="16" font-weight="500" text-anchor="end">10</text>
+<text x="575.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">0</text>
+<text x="692.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">1</text>
+<text x="809.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">2</text>
+<text x="926.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">3</text>
+<text x="1043.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">4</text>
+<text x="809.0" y="403" fill="#163349" font-size="19" font-weight="500" text-anchor="middle">Time (min)</text>
+<polygon points="575.00,315.22 589.62,308.98 604.25,302.73 618.88,296.46 633.50,290.18 648.12,283.88 662.75,277.56 677.38,271.22 692.00,264.85 706.62,258.45 721.25,252.02 735.88,245.55 750.50,239.03 765.12,232.47 779.75,225.87 794.38,219.21 809.00,212.49 823.62,205.73 838.25,198.90 852.88,192.03 867.50,185.10 882.12,178.13 896.75,171.12 911.38,164.07 926.00,156.99 940.62,149.88 955.25,142.74 969.88,135.58 984.50,128.39 999.12,121.19 1013.75,113.98 1028.38,106.75 1043.00,99.51 1043.00,123.78 1028.38,130.02 1013.75,136.27 999.12,142.54 984.50,148.82 969.88,155.12 955.25,161.44 940.62,167.78 926.00,174.15 911.38,180.55 896.75,186.98 882.12,193.45 867.50,199.97 852.88,206.53 838.25,213.13 823.62,219.79 809.00,226.51 794.38,233.27 779.75,240.10 765.12,246.97 750.50,253.90 735.88,260.87 721.25,267.88 706.62,274.93 692.00,282.01 677.38,289.12 662.75,296.26 648.12,303.42 633.50,310.61 618.88,317.81 604.25,325.02 589.62,332.25 575.00,339.49" fill="#dceef5" opacity=".85"/>
+<path d="M575.00 327.36L1043.00 111.64" fill="none" stroke="#13677e" stroke-width="3"/>
+<circle cx="575.0" cy="325.2" r="6" fill="#163349"/>
+<circle cx="692.0" cy="279.1" r="6" fill="#163349"/>
+<circle cx="809.0" cy="214.1" r="6" fill="#163349"/>
+<circle cx="926.0" cy="168.0" r="6" fill="#163349"/>
+<circle cx="1043.0" cy="111.1" r="6" fill="#163349"/>
+<path d="M867.50 185.10V199.97 M862.50 185.10h10 M862.50 199.97h10" fill="none" stroke="#13677e" stroke-width="3.5"/>
+<circle cx="867.5" cy="180.5" r="7" fill="#a14518"/>
+<text x="45" y="67" fill="#163349" font-size="24" font-weight="750" text-anchor="start">Predict the response of a new sample.</text>
+<rect x="45" y="113" width="484" height="131" rx="7" fill="#e9def2"/>
+<text x="65" y="147" fill="#604493" font-size="24" font-weight="750" text-anchor="start">This sample was held out</text>
+<text x="65" y="178" fill="#604493" font-size="20" font-weight="500" text-anchor="start">We predict ŷ = 5.995 mV at 2.5 min.</text>
+<text x="65" y="206" fill="#604493" font-size="20" font-weight="500" text-anchor="start">Orange: its illustrative response.</text>
+<text x="45" y="302" fill="#163349" font-size="22" font-weight="750" text-anchor="start">Why might it differ from ŷ?</text>
+</g>
+<g data-svg-stage="1" display="none">
+<text x="575" y="71" fill="#163349" font-size="18" font-weight="500" text-anchor="start">Signal (mV)</text>
+<path d="M575 84V355H1043" fill="none" stroke="#718b99" stroke-width="2"/>
+<path d="M575 355.0H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="361.0" fill="#163349" font-size="16" font-weight="500" text-anchor="end">0</text>
+<path d="M575 300.8H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="306.8" fill="#163349" font-size="16" font-weight="500" text-anchor="end">2</text>
+<path d="M575 246.6H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="252.6" fill="#163349" font-size="16" font-weight="500" text-anchor="end">4</text>
+<path d="M575 192.4H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="198.4" fill="#163349" font-size="16" font-weight="500" text-anchor="end">6</text>
+<path d="M575 138.2H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="144.2" fill="#163349" font-size="16" font-weight="500" text-anchor="end">8</text>
+<path d="M575 84.0H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="90.0" fill="#163349" font-size="16" font-weight="500" text-anchor="end">10</text>
+<text x="575.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">0</text>
+<text x="692.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">1</text>
+<text x="809.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">2</text>
+<text x="926.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">3</text>
+<text x="1043.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">4</text>
+<text x="809.0" y="403" fill="#163349" font-size="19" font-weight="500" text-anchor="middle">Time (min)</text>
+<polygon points="575.00,307.54 589.62,301.10 604.25,294.65 618.88,288.18 633.50,281.69 648.12,275.19 662.75,268.67 677.38,262.13 692.00,255.57 706.62,248.99 721.25,242.39 735.88,235.77 750.50,229.12 765.12,222.46 779.75,215.78 794.38,209.07 809.00,202.34 823.62,195.59 838.25,188.81 852.88,182.01 867.50,175.20 882.12,168.35 896.75,161.49 911.38,154.61 926.00,147.71 940.62,140.79 955.25,133.84 969.88,126.88 984.50,119.90 999.12,112.91 1013.75,105.90 1028.38,98.87 1043.00,91.82 1043.00,131.46 1028.38,137.90 1013.75,144.35 999.12,150.82 984.50,157.31 969.88,163.81 955.25,170.33 940.62,176.87 926.00,183.43 911.38,190.01 896.75,196.61 882.12,203.23 867.50,209.88 852.88,216.54 838.25,223.22 823.62,229.93 809.00,236.66 794.38,243.41 779.75,250.19 765.12,256.99 750.50,263.80 735.88,270.65 721.25,277.51 706.62,284.39 692.00,291.29 677.38,298.21 662.75,305.16 648.12,312.12 633.50,319.10 618.88,326.09 604.25,333.10 589.62,340.13 575.00,347.18" fill="#e9def2" opacity=".85"/>
+<polygon points="575.00,315.22 589.62,308.98 604.25,302.73 618.88,296.46 633.50,290.18 648.12,283.88 662.75,277.56 677.38,271.22 692.00,264.85 706.62,258.45 721.25,252.02 735.88,245.55 750.50,239.03 765.12,232.47 779.75,225.87 794.38,219.21 809.00,212.49 823.62,205.73 838.25,198.90 852.88,192.03 867.50,185.10 882.12,178.13 896.75,171.12 911.38,164.07 926.00,156.99 940.62,149.88 955.25,142.74 969.88,135.58 984.50,128.39 999.12,121.19 1013.75,113.98 1028.38,106.75 1043.00,99.51 1043.00,123.78 1028.38,130.02 1013.75,136.27 999.12,142.54 984.50,148.82 969.88,155.12 955.25,161.44 940.62,167.78 926.00,174.15 911.38,180.55 896.75,186.98 882.12,193.45 867.50,199.97 852.88,206.53 838.25,213.13 823.62,219.79 809.00,226.51 794.38,233.27 779.75,240.10 765.12,246.97 750.50,253.90 735.88,260.87 721.25,267.88 706.62,274.93 692.00,282.01 677.38,289.12 662.75,296.26 648.12,303.42 633.50,310.61 618.88,317.81 604.25,325.02 589.62,332.25 575.00,339.49" fill="#dceef5" opacity=".85"/>
+<path d="M575.00 327.36L1043.00 111.64" fill="none" stroke="#13677e" stroke-width="3"/>
+<circle cx="575.0" cy="325.2" r="6" fill="#163349"/>
+<circle cx="692.0" cy="279.1" r="6" fill="#163349"/>
+<circle cx="809.0" cy="214.1" r="6" fill="#163349"/>
+<circle cx="926.0" cy="168.0" r="6" fill="#163349"/>
+<circle cx="1043.0" cy="111.1" r="6" fill="#163349"/>
+<path d="M867.50 175.20V209.88 M862.50 175.20h10 M862.50 209.88h10" fill="none" stroke="#604493" stroke-width="3.5"/>
+<path d="M867.50 185.10V199.97 M862.50 185.10h10 M862.50 199.97h10" fill="none" stroke="#13677e" stroke-width="3.5"/>
+<circle cx="867.5" cy="180.5" r="7" fill="#a14518"/>
+<text x="45" y="64" fill="#163349" font-size="23" font-weight="750" text-anchor="start">Two contributions to prediction error</text>
+<rect x="45" y="105" width="484" height="108" rx="7" fill="#dceef5"/>
+<text x="65" y="139" fill="#13677e" font-size="24" font-weight="750" text-anchor="start">Fit uncertainty</text>
+<text x="65" y="170" fill="#13677e" font-size="20" font-weight="500" text-anchor="start">The CI already accounts for variation in ŷ.</text>
+<rect x="45" y="235" width="484" height="108" rx="7" fill="#e9def2"/>
+<text x="65" y="269" fill="#604493" font-size="24" font-weight="750" text-anchor="start">New sample uncertainty</text>
+<text x="65" y="300" fill="#604493" font-size="20" font-weight="500" text-anchor="start">Assume the same error variance as in the fit.</text>
+<text x="45" y="395" fill="#163349" font-size="21" font-weight="750" text-anchor="start">Independent errors → add the variances.</text>
+</g>
+<g data-svg-stage="2">
+<text x="575" y="71" fill="#163349" font-size="18" font-weight="500" text-anchor="start">Signal (mV)</text>
+<path d="M575 84V355H1043" fill="none" stroke="#718b99" stroke-width="2"/>
+<path d="M575 355.0H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="361.0" fill="#163349" font-size="16" font-weight="500" text-anchor="end">0</text>
+<path d="M575 300.8H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="306.8" fill="#163349" font-size="16" font-weight="500" text-anchor="end">2</text>
+<path d="M575 246.6H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="252.6" fill="#163349" font-size="16" font-weight="500" text-anchor="end">4</text>
+<path d="M575 192.4H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="198.4" fill="#163349" font-size="16" font-weight="500" text-anchor="end">6</text>
+<path d="M575 138.2H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="144.2" fill="#163349" font-size="16" font-weight="500" text-anchor="end">8</text>
+<path d="M575 84.0H1043" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="566" y="90.0" fill="#163349" font-size="16" font-weight="500" text-anchor="end">10</text>
+<text x="575.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">0</text>
+<text x="692.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">1</text>
+<text x="809.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">2</text>
+<text x="926.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">3</text>
+<text x="1043.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">4</text>
+<text x="809.0" y="403" fill="#163349" font-size="19" font-weight="500" text-anchor="middle">Time (min)</text>
+<polygon points="575.00,307.54 589.62,301.10 604.25,294.65 618.88,288.18 633.50,281.69 648.12,275.19 662.75,268.67 677.38,262.13 692.00,255.57 706.62,248.99 721.25,242.39 735.88,235.77 750.50,229.12 765.12,222.46 779.75,215.78 794.38,209.07 809.00,202.34 823.62,195.59 838.25,188.81 852.88,182.01 867.50,175.20 882.12,168.35 896.75,161.49 911.38,154.61 926.00,147.71 940.62,140.79 955.25,133.84 969.88,126.88 984.50,119.90 999.12,112.91 1013.75,105.90 1028.38,98.87 1043.00,91.82 1043.00,131.46 1028.38,137.90 1013.75,144.35 999.12,150.82 984.50,157.31 969.88,163.81 955.25,170.33 940.62,176.87 926.00,183.43 911.38,190.01 896.75,196.61 882.12,203.23 867.50,209.88 852.88,216.54 838.25,223.22 823.62,229.93 809.00,236.66 794.38,243.41 779.75,250.19 765.12,256.99 750.50,263.80 735.88,270.65 721.25,277.51 706.62,284.39 692.00,291.29 677.38,298.21 662.75,305.16 648.12,312.12 633.50,319.10 618.88,326.09 604.25,333.10 589.62,340.13 575.00,347.18" fill="#e9def2" opacity=".85"/>
+<polygon points="575.00,315.22 589.62,308.98 604.25,302.73 618.88,296.46 633.50,290.18 648.12,283.88 662.75,277.56 677.38,271.22 692.00,264.85 706.62,258.45 721.25,252.02 735.88,245.55 750.50,239.03 765.12,232.47 779.75,225.87 794.38,219.21 809.00,212.49 823.62,205.73 838.25,198.90 852.88,192.03 867.50,185.10 882.12,178.13 896.75,171.12 911.38,164.07 926.00,156.99 940.62,149.88 955.25,142.74 969.88,135.58 984.50,128.39 999.12,121.19 1013.75,113.98 1028.38,106.75 1043.00,99.51 1043.00,123.78 1028.38,130.02 1013.75,136.27 999.12,142.54 984.50,148.82 969.88,155.12 955.25,161.44 940.62,167.78 926.00,174.15 911.38,180.55 896.75,186.98 882.12,193.45 867.50,199.97 852.88,206.53 838.25,213.13 823.62,219.79 809.00,226.51 794.38,233.27 779.75,240.10 765.12,246.97 750.50,253.90 735.88,260.87 721.25,267.88 706.62,274.93 692.00,282.01 677.38,289.12 662.75,296.26 648.12,303.42 633.50,310.61 618.88,317.81 604.25,325.02 589.62,332.25 575.00,339.49" fill="#dceef5" opacity=".85"/>
+<path d="M575.00 327.36L1043.00 111.64" fill="none" stroke="#13677e" stroke-width="3"/>
+<circle cx="575.0" cy="325.2" r="6" fill="#163349"/>
+<circle cx="692.0" cy="279.1" r="6" fill="#163349"/>
+<circle cx="809.0" cy="214.1" r="6" fill="#163349"/>
+<circle cx="926.0" cy="168.0" r="6" fill="#163349"/>
+<circle cx="1043.0" cy="111.1" r="6" fill="#163349"/>
+<path d="M867.50 175.20V209.88 M862.50 175.20h10 M862.50 209.88h10" fill="none" stroke="#604493" stroke-width="3.5"/>
+<path d="M867.50 185.10V199.97 M862.50 185.10h10 M862.50 199.97h10" fill="none" stroke="#13677e" stroke-width="3.5"/>
+<circle cx="867.5" cy="180.5" r="7" fill="#a14518"/>
+<text x="45" y="67" fill="#163349" font-size="25" font-weight="750" text-anchor="start">Add MSE to the diagonal.</text>
+<rect x="45" y="106" width="484" height="139" rx="7" fill="#e9def2"/>
+<text x="65" y="140" fill="#604493" font-size="24" font-weight="750" text-anchor="start">Prediction-error covariance</text>
+<text x="65" y="171" fill="#604493" font-size="20" font-weight="500" text-anchor="start">X∗ Ĉ X∗ᵀ + MSE × I</text>
+<text x="65" y="199" fill="#604493" font-size="20" font-weight="500" text-anchor="start">X∗ contains the target design rows.</text>
+<text x="45" y="296" fill="#163349" font-size="21" font-weight="500" text-anchor="start">At 2.5 min: 0.007425 + 0.033 mV²</text>
+<text x="45" y="335" fill="#604493" font-size="21" font-weight="750" text-anchor="start">95% PI = ŷ ± 3.182 × √0.040425 mV</text>
+</g>
+</g>
+</svg>

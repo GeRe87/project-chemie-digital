@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Regression uncertainty research island</title>
+  <desc id="desc">A floating laboratory island with fitted measurements, a narrow confidence band and a wider prediction band on the monitor.</desc>
+  <path d="M89 337 221 451 480 514 716 451 875 337 484 409Z" fill="#4e456c"/>
+  <path d="M221 451 354 403 480 514 596 404 716 451 480 514Z" fill="#706191"/>
+  <ellipse cx="482" cy="325" rx="390" ry="107" fill="#a494d0"/>
+  <path d="M108 347Q482 483 854 347" fill="none" stroke="#67548b" stroke-width="12"/>
+  <ellipse cx="605" cy="350" rx="219" ry="26" fill="#6b548d" opacity=".48"/>
+  <path d="M562 303h120l22 46H541Z" fill="#334067"/>
+  <rect x="370" y="69" width="473" height="246" rx="24" fill="#eef5f8" stroke="#384972" stroke-width="8"/>
+  <path d="M412 110v162h385M412 162h385m-385 55h385" fill="none" stroke="#abc0ce" stroke-width="4"/>
+  <path d="M429 183Q605 156 769 79L791 170Q609 218 438 273Z" fill="#b9a5e4"/>
+  <path d="M433 215Q608 181 777 110L783 141Q611 199 435 242Z" fill="#6ecfc4"/>
+  <path d="M435 228Q609 188 780 126" fill="none" stroke="#245271" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#87541b" stroke="#fff9f1" stroke-width="3">
+    <circle cx="457" cy="223" r="10"/><circle cx="510" cy="215" r="10"/>
+    <circle cx="570" cy="184" r="10"/><circle cx="642" cy="176" r="10"/>
+    <circle cx="708" cy="154" r="10"/><circle cx="755" cy="133" r="10"/>
+  </g>
+  <path d="M319 292c48 0 29 44 88 44h124" fill="none" stroke="#384972" stroke-width="8" stroke-linecap="round"/>
+  <rect x="135" y="223" width="193" height="113" rx="19" fill="#e9e4f7" stroke="#384972" stroke-width="8"/>
+  <rect x="157" y="242" width="148" height="57" rx="10" fill="#242f53"/>
+  <path d="M174 281v-12m17 12v-22m17 22v-31m17 31v-26m17 26v-17m17 17v-10m17 10v-6" stroke="#acdbd2" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="164" cy="315" r="6" fill="#66548b"/>
+  <path d="M713 389h58m-46 15h21m-543-35h46" stroke="#e0d6fa" stroke-width="6" stroke-linecap="round"/>
+</svg>

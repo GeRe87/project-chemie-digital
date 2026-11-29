@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" data-teaching-stage-mode="exclusive" data-teaching-stage-count="1">
+<title>Generalising the confidence interval for y hat</title>
+<g font-family="system-ui,sans-serif">
+<g data-svg-stage="0" display="none">
+<text x="570" y="71" fill="#163349" font-size="18" font-weight="500" text-anchor="start">Signal (mV)</text>
+<path d="M570 84V355H1045" fill="none" stroke="#718b99" stroke-width="2"/>
+<path d="M570 355.0H1045" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="561" y="361.0" fill="#163349" font-size="16" font-weight="500" text-anchor="end">0</text>
+<path d="M570 300.8H1045" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="561" y="306.8" fill="#163349" font-size="16" font-weight="500" text-anchor="end">2</text>
+<path d="M570 246.6H1045" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="561" y="252.6" fill="#163349" font-size="16" font-weight="500" text-anchor="end">4</text>
+<path d="M570 192.4H1045" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="561" y="198.4" fill="#163349" font-size="16" font-weight="500" text-anchor="end">6</text>
+<path d="M570 138.2H1045" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="561" y="144.2" fill="#163349" font-size="16" font-weight="500" text-anchor="end">8</text>
+<path d="M570 84.0H1045" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="561" y="90.0" fill="#163349" font-size="16" font-weight="500" text-anchor="end">10</text>
+<text x="570.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">0</text>
+<text x="688.75" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">1</text>
+<text x="807.5" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">2</text>
+<text x="926.25" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">3</text>
+<text x="1045.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">4</text>
+<text x="807.5" y="403" fill="#163349" font-size="19" font-weight="500" text-anchor="middle">Time (min)</text>
+<polygon points="570.00,315.22 584.84,308.98 599.69,302.73 614.53,296.46 629.38,290.18 644.22,283.88 659.06,277.56 673.91,271.22 688.75,264.85 703.59,258.45 718.44,252.02 733.28,245.55 748.12,239.03 762.97,232.47 777.81,225.87 792.66,219.21 807.50,212.49 822.34,205.73 837.19,198.90 852.03,192.03 866.88,185.10 881.72,178.13 896.56,171.12 911.41,164.07 926.25,156.99 941.09,149.88 955.94,142.74 970.78,135.58 985.62,128.39 1000.47,121.19 1015.31,113.98 1030.16,106.75 1045.00,99.51 1045.00,123.78 1030.16,130.02 1015.31,136.27 1000.47,142.54 985.62,148.82 970.78,155.12 955.94,161.44 941.09,167.78 926.25,174.15 911.41,180.55 896.56,186.98 881.72,193.45 866.88,199.97 852.03,206.53 837.19,213.13 822.34,219.79 807.50,226.51 792.66,233.27 777.81,240.10 762.97,246.97 748.12,253.90 733.28,260.87 718.44,267.88 703.59,274.93 688.75,282.01 673.91,289.12 659.06,296.26 644.22,303.42 629.38,310.61 614.53,317.81 599.69,325.02 584.84,332.25 570.00,339.49" fill="#dceef5" opacity=".85"/>
+<path d="M570.00 327.36L1045.00 111.64" fill="none" stroke="#13677e" stroke-width="3"/>
+<circle cx="570.0" cy="325.2" r="6" fill="#163349"/>
+<circle cx="688.8" cy="279.1" r="6" fill="#163349"/>
+<circle cx="807.5" cy="214.1" r="6" fill="#163349"/>
+<circle cx="926.2" cy="168.0" r="6" fill="#163349"/>
+<circle cx="1045.0" cy="111.1" r="6" fill="#163349"/>
+<path d="M866.88 185.10V199.97 M861.88 185.10h10 M861.88 199.97h10" fill="none" stroke="#13677e" stroke-width="3.5"/>
+<text x="45" y="66" fill="#163349" font-size="25" font-weight="750" text-anchor="start">Choose any time in the design.</text>
+<rect x="45" y="113" width="485" height="111" rx="7" fill="#dceef5"/>
+<text x="65" y="147" fill="#13677e" font-size="24" font-weight="750" text-anchor="start">At 2.5 min: one row [1, 2.5]</text>
+<text x="65" y="178" fill="#13677e" font-size="20" font-weight="500" text-anchor="start">That row gives ŷ = 5.995 mV.</text>
+<text x="45" y="282" fill="#163349" font-size="22" font-weight="750" text-anchor="start">Take the same covariance product.</text>
+</g>
+<g data-svg-stage="1">
+<text x="570" y="71" fill="#163349" font-size="18" font-weight="500" text-anchor="start">Signal (mV)</text>
+<path d="M570 84V355H1045" fill="none" stroke="#718b99" stroke-width="2"/>
+<path d="M570 355.0H1045" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="561" y="361.0" fill="#163349" font-size="16" font-weight="500" text-anchor="end">0</text>
+<path d="M570 300.8H1045" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="561" y="306.8" fill="#163349" font-size="16" font-weight="500" text-anchor="end">2</text>
+<path d="M570 246.6H1045" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="561" y="252.6" fill="#163349" font-size="16" font-weight="500" text-anchor="end">4</text>
+<path d="M570 192.4H1045" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="561" y="198.4" fill="#163349" font-size="16" font-weight="500" text-anchor="end">6</text>
+<path d="M570 138.2H1045" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="561" y="144.2" fill="#163349" font-size="16" font-weight="500" text-anchor="end">8</text>
+<path d="M570 84.0H1045" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="561" y="90.0" fill="#163349" font-size="16" font-weight="500" text-anchor="end">10</text>
+<text x="570.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">0</text>
+<text x="688.75" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">1</text>
+<text x="807.5" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">2</text>
+<text x="926.25" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">3</text>
+<text x="1045.0" y="378" fill="#163349" font-size="16" font-weight="500" text-anchor="middle">4</text>
+<text x="807.5" y="403" fill="#163349" font-size="19" font-weight="500" text-anchor="middle">Time (min)</text>
+<polygon points="570.00,315.22 584.84,308.98 599.69,302.73 614.53,296.46 629.38,290.18 644.22,283.88 659.06,277.56 673.91,271.22 688.75,264.85 703.59,258.45 718.44,252.02 733.28,245.55 748.12,239.03 762.97,232.47 777.81,225.87 792.66,219.21 807.50,212.49 822.34,205.73 837.19,198.90 852.03,192.03 866.88,185.10 881.72,178.13 896.56,171.12 911.41,164.07 926.25,156.99 941.09,149.88 955.94,142.74 970.78,135.58 985.62,128.39 1000.47,121.19 1015.31,113.98 1030.16,106.75 1045.00,99.51 1045.00,123.78 1030.16,130.02 1015.31,136.27 1000.47,142.54 985.62,148.82 970.78,155.12 955.94,161.44 941.09,167.78 926.25,174.15 911.41,180.55 896.56,186.98 881.72,193.45 866.88,199.97 852.03,206.53 837.19,213.13 822.34,219.79 807.50,226.51 792.66,233.27 777.81,240.10 762.97,246.97 748.12,253.90 733.28,260.87 718.44,267.88 703.59,274.93 688.75,282.01 673.91,289.12 659.06,296.26 644.22,303.42 629.38,310.61 614.53,317.81 599.69,325.02 584.84,332.25 570.00,339.49" fill="#dceef5" opacity=".85"/>
+<path d="M570.00 327.36L1045.00 111.64" fill="none" stroke="#13677e" stroke-width="3"/>
+<circle cx="570.0" cy="325.2" r="6" fill="#163349"/>
+<circle cx="688.8" cy="279.1" r="6" fill="#163349"/>
+<circle cx="807.5" cy="214.1" r="6" fill="#163349"/>
+<circle cx="926.2" cy="168.0" r="6" fill="#163349"/>
+<circle cx="1045.0" cy="111.1" r="6" fill="#163349"/>
+<path d="M866.88 185.10V199.97 M861.88 185.10h10 M861.88 199.97h10" fill="none" stroke="#13677e" stroke-width="3.5"/>
+<text x="45" y="66" fill="#163349" font-size="25" font-weight="750" text-anchor="start">One row gives one variance.</text>
+<rect x="45" y="112" width="485" height="143" rx="7" fill="#dceef5"/>
+<text x="65" y="146" fill="#13677e" font-size="24" font-weight="750" text-anchor="start">[1, 2.5] × Ĉ × [1, 2.5]ᵀ</text>
+<text x="65" y="177" fill="#13677e" font-size="20" font-weight="500" text-anchor="start">Variance: 0.007425 mV²</text>
+<text x="65" y="205" fill="#13677e" font-size="20" font-weight="500" text-anchor="start">SE(ŷ): √0.007425 ≈ 0.0862 mV</text>
+<text x="45" y="309" fill="#163349" font-size="21" font-weight="750" text-anchor="start">95% CI = 5.995 ± 3.182 × 0.0862</text>
+<text x="45" y="353" fill="#13677e" font-size="24" font-weight="750" text-anchor="start">[5.721, 6.269] mV</text>
+</g>
+</g>
+</svg>

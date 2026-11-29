@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 375" data-teaching-stage-count="4" data-teaching-stage-mode="exclusive">
+  <g data-svg-stage="0" display="none">
+    <text x="50" y="67" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="760" text-anchor="start">Take the covariance across repeated fits</text>
+    <text x="336.98" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="end"><tspan fill="#163349">Cov(</tspan></text>
+    <text x="347.88" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="middle"><tspan fill="#163349">β</tspan></text>
+    <path fill="#163349" d="M 340.70 176.60 L 347.88 172.05 L 355.05 176.60 H 352.43 L 347.88 174.67 L 343.33 176.60 Z"/>
+    <text x="368.93" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="start"><tspan fill="#163349">∣ X) = Cov(β + </tspan><tspan fill="#a14518">(XᵀX)⁻¹Xᵀε</tspan><tspan fill="#163349"> ∣ X)</tspan></text>
+    <text x="50" y="289" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">The true coefficient column β stays fixed across the repeats.</text>
+  </g>
+  <g data-svg-stage="1" display="none">
+    <text x="50" y="67" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="760" text-anchor="start">The fixed term drops out</text>
+    <text x="369.89" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="end"><tspan fill="#163349">Cov(</tspan></text>
+    <text x="380.79" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="middle"><tspan fill="#163349">β</tspan></text>
+    <path fill="#163349" d="M 373.62 176.60 L 380.79 172.05 L 387.97 176.60 H 385.34 L 380.79 174.67 L 376.24 176.60 Z"/>
+    <text x="401.84" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="start"><tspan fill="#163349">∣ X) = Cov(</tspan><tspan fill="#a14518">(XᵀX)⁻¹Xᵀε</tspan><tspan fill="#163349"> ∣ X)</tspan></text>
+    <text x="50" y="289" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">Adding the same fixed column to every fit leaves their covariance unchanged.</text>
+  </g>
+  <g data-svg-stage="2" display="none">
+    <text x="50" y="67" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="760">From a scalar square to a vector outer product</text>
+    <text x="550" y="145" font-family="system-ui,sans-serif" font-size="34" fill="#163349" font-weight="650" text-anchor="middle">Var(aZ) = <tspan fill="#604493">a</tspan> Var(Z) <tspan fill="#604493">a</tspan> = a² Var(Z)</text>
+    <text x="550" y="220" font-family="system-ui,sans-serif" font-size="34" fill="#163349" font-weight="650" text-anchor="middle">[(XᵀX)⁻¹Xᵀz] [(XᵀX)⁻¹Xᵀz]ᵀ</text>
+    <text x="50" y="282" font-family="system-ui,sans-serif" font-size="24" fill="#163349">For centered error z, form the vector’s outer product with its transpose.</text>
+    <text x="50" y="323" font-family="system-ui,sans-serif" font-size="24" fill="#163349">On the next step the fixed design factors move outside the average.</text>
+  </g>
+  <g data-svg-stage="3" display="none">
+    <text x="50" y="67" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="760" text-anchor="start">The design acts on both sides</text>
+    <text x="300.65" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="31" fill="#163349" font-weight="650" text-anchor="end"><tspan fill="#163349">Cov(</tspan></text>
+    <text x="310.30" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="31" fill="#163349" font-weight="650" text-anchor="middle"><tspan fill="#163349">β</tspan></text>
+    <path fill="#163349" d="M 303.95 179.96 L 310.30 175.93 L 316.66 179.96 H 314.33 L 310.30 178.25 L 306.27 179.96 Z"/>
+    <text x="328.94" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="31" fill="#163349" font-weight="650" text-anchor="start"><tspan fill="#163349">∣ X) = </tspan><tspan fill="#604493">(XᵀX)⁻¹Xᵀ</tspan><tspan fill="#a14518"> Cov(ε ∣ X) </tspan><tspan fill="#604493">[(XᵀX)⁻¹Xᵀ]ᵀ</tspan></text>
+    <text x="50" y="289" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">The design X is fixed across repeats. The factors keep their order.</text>
+  </g>
+  <g data-svg-stage="4">
+    <text x="50" y="67" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="760" text-anchor="start">Apply the transpose rule</text>
+    <text x="300.43" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="34" fill="#163349" font-weight="650" text-anchor="end"><tspan fill="#163349">Cov(</tspan></text>
+    <text x="311.01" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="34" fill="#163349" font-weight="650" text-anchor="middle"><tspan fill="#163349">β</tspan></text>
+    <path fill="#163349" d="M 304.04 177.44 L 311.01 173.02 L 317.98 177.44 H 315.43 L 311.01 175.57 L 306.59 177.44 Z"/>
+    <text x="331.45" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="34" fill="#163349" font-weight="650" text-anchor="start"><tspan fill="#163349">∣ X) = </tspan><tspan fill="#604493">(XᵀX)⁻¹Xᵀ</tspan><tspan fill="#a14518"> Cov(ε ∣ X) </tspan><tspan fill="#604493">X(XᵀX)⁻¹</tspan></text>
+    <text x="50" y="289" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">Transposing reverses the order. The inverse of XᵀX is symmetric.</text>
+    <text x="50" y="325" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">The middle error covariance is still unknown. These factors cannot yet be cancelled.</text>
+  </g>
+</svg>
