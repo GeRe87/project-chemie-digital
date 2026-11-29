@@ -19,12 +19,12 @@
 
     ex:l10-heading-title a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "From recovery measurements to a planned experiment"@en ;
-        cd:body "From recovery measurements to a planned experiment"@en .
+        skos:prefLabel "Design of Experiments I — Full factorial designs"@en ;
+        cd:body "Design of Experiments I — Full factorial designs"@en .
 
     ex:l10-media-title a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Two controllable factors form a factorial grid. This lesson moves from planning experiments to estimating effects and designing for curvature."@en ;
+        cd:alternativeText "A recovery question motivates a full factorial experiment."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/title.svg"^^xsd:anyURI .
@@ -32,7 +32,7 @@
     ex:l10-cue-title a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Takeaway"@en ;
-        cd:body "Choose the measurements that can answer the question."@en .
+        cd:body "How can we plan recovery measurements that separate the effects of mixing time and solvent?"@en .
 
     ex:l10-heading-lab a cd:Interpretation ;
         cd:authoredResource true ;
@@ -41,7 +41,7 @@
 
     ex:l10-media-lab a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Separately prepared spiked aliquots are extracted at a planned mixing time and solvent fraction. The measured response is percentage recovery."@en ;
+        cd:alternativeText "Design of experiments plans conditions, combinations, repeats and order around an answerable question. This example measures recovery from independent extractions."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/lab.svg"^^xsd:anyURI .
@@ -54,7 +54,7 @@
     ex:l10-cue-lab a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Takeaway"@en ;
-        cd:body "Plan an extraction that tests whether mixing time and solvent composition change recovery."@en .
+        cd:body "Choose settings, combinations, independent repeats and execution order before measuring. Estimate effects, quantify uncertainty and decide what to try next."@en .
 
     ex:l10-heading-unit a cd:Interpretation ;
         cd:authoredResource true ;
@@ -109,12 +109,12 @@
 
     ex:l10-heading-ofat a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "Which corner does OFAT leave out?"@en ;
-        cd:body "Which corner does OFAT leave out?"@en .
+        skos:prefLabel "Which corner does one factor at a time (OFAT) miss?"@en ;
+        cd:body "Which corner does one factor at a time (OFAT) miss?"@en .
 
     ex:l10-media-ofat a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "From the low-low baseline OFAT measures three corners. Its additive estimate is 54% at the missing corner. The factorial mean is 74%."@en ;
+        cd:alternativeText "A baseline and two single-factor changes imply 54% if additive. The absent high-high combination has constructed mean 74%."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/ofat.svg"^^xsd:anyURI .
@@ -136,7 +136,7 @@
 
     ex:l10-media-cross a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Two mixing times crossed with two methanol fractions define four conditions and their standard order."@en ;
+        cd:alternativeText "Two times crossed with two methanol levels define all four combinations."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/cross.svg"^^xsd:anyURI .
@@ -149,7 +149,7 @@
     ex:l10-cue-cross a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Takeaway"@en ;
-        cd:body "A complete cross contains every combination of the selected levels."@en .
+        cd:body "Full factorial: every combination of the selected factor levels."@en .
 
     ex:l10-heading-cube a cd:Interpretation ;
         cd:authoredResource true ;
@@ -202,6 +202,18 @@
         skos:prefLabel "Takeaway"@en ;
         cd:body "Randomization changes the order of execution while retaining the same conditions and units."@en .
 
+    ex:l10-heading-chapter-model a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "From conditions to the model"@en ;
+        cd:body "From conditions to the model"@en .
+
+    ex:l10-media-chapter-model a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "How do twelve recovery values determine four coefficients?"@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/chapter-model.svg"^^xsd:anyURI .
+
     ex:l10-heading-coding a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Keep both real and coded settings"@en ;
@@ -226,7 +238,7 @@
 
     ex:l10-media-matrix a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Add the intercept, the two factor codes and their row-wise products to build the four model columns."@en ;
+        cd:alternativeText "The position of C3 and all five columns stays fixed as B and AB are revealed."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/matrix.svg"^^xsd:anyURI .
@@ -240,13 +252,6 @@
         cd:authoredResource true ;
         skos:prefLabel "Keep the individual responses next to X"@en ;
         cd:body "Keep the individual responses next to X"@en .
-
-    ex:l10-media-observations a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "All twelve individual recoveries appear alongside their model codes. Every row also has intercept one."@en ;
-        cd:hasSource ex:l10-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level10/observations.svg"^^xsd:anyURI .
 
     ex:l10-cue-observations a cd:Interpretation ;
         cd:authoredResource true ;
@@ -294,7 +299,7 @@
 
     ex:l10-media-fit a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Cross-products with the twelve observations give 720, 96, 12 and 60. Divide each by 12 to get the four estimates."@en ;
+        cd:alternativeText "Six positive and six negative products give 408 minus 312 equals 96. Divide by twelve to obtain the A coefficient 8 pp."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/fit.svg"^^xsd:anyURI .
@@ -311,7 +316,7 @@
 
     ex:l10-media-residuals a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Each fitted value is the cell mean. Each cell has residuals minus three, zero and plus three; the residual sum of squares is 72."@en ;
+        cd:alternativeText "C2 has codes plus one, minus one and product minus one. Predict 62 percent, then subtract it from 59 percent to get minus three points."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/residuals.svg"^^xsd:anyURI .
@@ -328,7 +333,7 @@
 
     ex:l10-media-effect a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "The grand mean is 60. Balanced high-minus-low contrasts are 16 for A, 2 for B and 10 for the product."@en ;
+        cd:alternativeText "The A coefficient of eight corresponds to a two-step high-minus-low change of sixteen points."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/effect.svg"^^xsd:anyURI .
@@ -382,13 +387,6 @@
         skos:prefLabel "When can an average hide the result?"@en ;
         cd:body "When can an average hide the result?"@en .
 
-    ex:l10-media-simple a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "Mixing for longer adds six points in the low-methanol condition and twenty-six in the high condition. The two simple methanol effects are minus eight and plus twelve."@en ;
-        cd:hasSource ex:l10-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level10/simple.svg"^^xsd:anyURI .
-
     ex:l10-cue-simple a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Takeaway"@en ;
@@ -427,6 +425,18 @@
         cd:authoredResource true ;
         skos:prefLabel "Takeaway"@en ;
         cd:body "Keep A and B when retaining AB. Keep A when retaining A²."@en .
+
+    ex:l10-heading-chapter-tests a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "From effects to uncertainty"@en ;
+        cd:body "From effects to uncertainty"@en .
+
+    ex:l10-media-chapter-tests a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Which changes are distinguishable from experimental error?"@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/chapter-tests.svg"^^xsd:anyURI .
 
     ex:l10-heading-saturated a cd:Interpretation ;
         cd:authoredResource true ;
@@ -586,6 +596,18 @@
         skos:prefLabel "Takeaway"@en ;
         cd:body "Recovery change in percentage points and fraction of variation answer different questions."@en .
 
+    ex:l10-heading-chapter-curvature a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Design for curvature"@en ;
+        cd:body "Design for curvature"@en .
+
+    ex:l10-media-chapter-curvature a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Which extra measurements separate the two quadratic terms?"@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/chapter-curvature.svg"^^xsd:anyURI .
+
     ex:l10-heading-squares a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "What do the square columns look like at two levels?"@en ;
@@ -593,7 +615,7 @@
 
     ex:l10-media-squares a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "At minus and plus one, both squared factor columns equal the intercept column. Four distinct settings estimate at most four independent columns."@en ;
+        cd:alternativeText "The complete four-row matrix includes AB. Its intercept, A squared and B squared columns are identical, so rank is 4 of 6."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/squares.svg"^^xsd:anyURI .
@@ -610,7 +632,7 @@
 
     ex:l10-media-center a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "At the shared centre both squared columns fall to zero. The centre distinguishes a combined quadratic contrast but cannot separate the two quadratic coefficients."@en ;
+        cd:alternativeText "The complete five-row matrix includes an all-zero centre row after its intercept. Rank is 5 of 6 because the square columns still agree."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/center.svg"^^xsd:anyURI .
@@ -632,7 +654,7 @@
 
     ex:l10-media-three a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "The nine combinations of three levels for each factor make the full six-column second-order model estimable."@en ;
+        cd:alternativeText "Two edge midpoints separate the squared factor columns. The complete nine-row matrix has rank 6 of 6."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/three.svg"^^xsd:anyURI .
@@ -640,7 +662,7 @@
     ex:l10-cue-three a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Takeaway"@en ;
-        cd:body "The full 3² plan gives nine distinct conditions and rank six for this model."@en .
+        cd:body "The complete 3² plan has two distinct square columns. The full second-order matrix has rank 6 of 6."@en .
 
     ex:l10-heading-shape a cd:Interpretation ;
         cd:authoredResource true ;
@@ -666,7 +688,7 @@
 
     ex:l10-media-exit a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Plan the conditions, fit and interpret the model, and add centre or three-level runs if curvature matters."@en ;
+        cd:alternativeText "Choose the combinations and independent replicates for an interaction test, and a design that can separate the two pure quadratic terms."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/exit.svg"^^xsd:anyURI .
@@ -674,7 +696,7 @@
     ex:l10-cue-exit a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Takeaway"@en ;
-        cd:body "Count settings for estimability and independent runs for precision."@en .
+        cd:body "To test AB, cross both levels and independently replicate the conditions. To separate the two pure quadratic terms, use the complete three-level grid here."@en .
 
     ex:l10-reference-1 a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -921,5 +943,5 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l10-synthetic-extraction-v1" ;
         dct:title "Original synthetic extraction case"@en ;
-        cd:supportsResource ex:l10-recovery, ex:l10-media-title, ex:l10-media-lab, ex:l10-media-unit, ex:l10-media-types, ex:l10-media-recall, ex:l10-media-ofat, ex:l10-media-cross, ex:l10-media-cube, ex:l10-media-count, ex:l10-media-order, ex:l10-media-coding, ex:l10-media-matrix, ex:l10-media-observations, ex:l10-media-model, ex:l10-media-gram, ex:l10-media-fit, ex:l10-media-residuals, ex:l10-media-effect, ex:l10-media-interaction, ex:l10-media-interaction-comparison, ex:l10-media-simple, ex:l10-media-difference, ex:l10-media-hierarchy, ex:l10-media-saturated, ex:l10-media-repeat, ex:l10-media-se, ex:l10-media-t, ex:l10-media-nested, ex:l10-media-global, ex:l10-media-intervals, ex:l10-media-conditional, ex:l10-media-eta, ex:l10-media-squares, ex:l10-media-center, ex:l10-media-three, ex:l10-media-shape, ex:l10-media-exit, ex:l10-scene-title, ex:l10-scene-lab, ex:l10-scene-unit, ex:l10-scene-types, ex:l10-scene-recall, ex:l10-scene-ofat, ex:l10-scene-cross, ex:l10-scene-cube, ex:l10-scene-count, ex:l10-scene-order, ex:l10-scene-coding, ex:l10-scene-matrix, ex:l10-scene-observations, ex:l10-scene-model, ex:l10-scene-gram, ex:l10-scene-fit, ex:l10-scene-residuals, ex:l10-scene-effect, ex:l10-scene-interaction, ex:l10-scene-interaction-comparison, ex:l10-scene-simple, ex:l10-scene-difference, ex:l10-scene-hierarchy, ex:l10-scene-saturated, ex:l10-scene-repeat, ex:l10-scene-se, ex:l10-scene-t, ex:l10-scene-nested, ex:l10-scene-global, ex:l10-scene-intervals, ex:l10-scene-conditional, ex:l10-scene-eta, ex:l10-scene-squares, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-shape, ex:l10-scene-exit .
+        cd:supportsResource ex:l10-recovery, ex:l10-media-title, ex:l10-media-lab, ex:l10-media-unit, ex:l10-media-types, ex:l10-media-recall, ex:l10-media-ofat, ex:l10-media-cross, ex:l10-media-cube, ex:l10-media-count, ex:l10-media-order, ex:l10-media-chapter-model, ex:l10-media-coding, ex:l10-media-matrix, ex:l10-media-model, ex:l10-media-gram, ex:l10-media-fit, ex:l10-media-residuals, ex:l10-media-effect, ex:l10-media-interaction, ex:l10-media-interaction-comparison, ex:l10-media-difference, ex:l10-media-hierarchy, ex:l10-media-chapter-tests, ex:l10-media-saturated, ex:l10-media-repeat, ex:l10-media-se, ex:l10-media-t, ex:l10-media-nested, ex:l10-media-global, ex:l10-media-intervals, ex:l10-media-conditional, ex:l10-media-eta, ex:l10-media-chapter-curvature, ex:l10-media-squares, ex:l10-media-center, ex:l10-media-three, ex:l10-media-shape, ex:l10-media-exit, ex:l10-table-observations, ex:l10-table-simple, ex:l10-scene-title, ex:l10-scene-lab, ex:l10-scene-unit, ex:l10-scene-types, ex:l10-scene-recall, ex:l10-scene-ofat, ex:l10-scene-cross, ex:l10-scene-cube, ex:l10-scene-count, ex:l10-scene-order, ex:l10-scene-chapter-model, ex:l10-scene-coding, ex:l10-scene-matrix, ex:l10-scene-observations, ex:l10-scene-model, ex:l10-scene-gram, ex:l10-scene-fit, ex:l10-scene-residuals, ex:l10-scene-effect, ex:l10-scene-interaction, ex:l10-scene-interaction-comparison, ex:l10-scene-simple, ex:l10-scene-difference, ex:l10-scene-hierarchy, ex:l10-scene-chapter-tests, ex:l10-scene-saturated, ex:l10-scene-repeat, ex:l10-scene-se, ex:l10-scene-t, ex:l10-scene-nested, ex:l10-scene-global, ex:l10-scene-intervals, ex:l10-scene-conditional, ex:l10-scene-eta, ex:l10-scene-chapter-curvature, ex:l10-scene-squares, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-shape, ex:l10-scene-exit .
 }

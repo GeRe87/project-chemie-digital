@@ -1,51 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="residuals" data-teaching-stage-mode="exclusive">
-<title>Each fitted value is the cell mean. Each cell has residuals minus three, zero and plus three; the residual sum of squares is 72.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-group="residuals" data-teaching-stage-mode="exclusive">
+<title>C2 has codes plus one, minus one and product minus one. Predict 62 percent, then subtract it from 59 percent to get minus three points.</title>
 <g data-svg-stage="0" display="none">
-<text x="196.66666666666666" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Cell</text>
-<text x="500.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Observed (%)</text>
-<text x="803.3333333333334" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Predicted (%)</text>
-<line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
-<text x="196.66666666666666" y="134" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
-<text x="500.0" y="134" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">53, 56, 59</text>
-<text x="803.3333333333334" y="134" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">56</text>
-<line x1="45" y1="146" x2="955" y2="146" stroke="#697883" stroke-width="1" />
-<text x="196.66666666666666" y="200" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
-<text x="500.0" y="200" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">59, 62, 65</text>
-<text x="803.3333333333334" y="200" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">62</text>
-<line x1="45" y1="212" x2="955" y2="212" stroke="#697883" stroke-width="1" />
-<text x="196.66666666666666" y="266" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
-<text x="500.0" y="266" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">45, 48, 51</text>
-<text x="803.3333333333334" y="266" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">48</text>
-<line x1="45" y1="278" x2="955" y2="278" stroke="#697883" stroke-width="1" />
-<text x="196.66666666666666" y="332" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
-<text x="500.0" y="332" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">71, 74, 77</text>
-<text x="803.3333333333334" y="332" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">74</text>
+<text x="500" y="90" font-size="32" text-anchor="middle" fill="#13677e" font-weight="700">ŷ = 60 + 8xA + xB + 5xAxB</text>
+<text x="500" y="161" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="700">C2 · 15 min · 30 vol %     →     A = +1, B = −1, AB = −1</text>
 </g>
-<g data-svg-stage="1">
-<text x="158.75" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Cell</text>
-<text x="386.25" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Observed (%)</text>
-<text x="613.75" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Predicted (%)</text>
-<text x="841.25" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Residuals (pp)</text>
-<line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
-<text x="158.75" y="134" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
-<text x="386.25" y="134" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">53, 56, 59</text>
-<text x="613.75" y="134" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">56</text>
-<text x="841.25" y="134" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">−3, 0, +3</text>
-<line x1="45" y1="146" x2="955" y2="146" stroke="#697883" stroke-width="1" />
-<text x="158.75" y="200" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
-<text x="386.25" y="200" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">59, 62, 65</text>
-<text x="613.75" y="200" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">62</text>
-<text x="841.25" y="200" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">−3, 0, +3</text>
-<line x1="45" y1="212" x2="955" y2="212" stroke="#697883" stroke-width="1" />
-<text x="158.75" y="266" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
-<text x="386.25" y="266" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">45, 48, 51</text>
-<text x="613.75" y="266" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">48</text>
-<text x="841.25" y="266" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">−3, 0, +3</text>
-<line x1="45" y1="278" x2="955" y2="278" stroke="#697883" stroke-width="1" />
-<text x="158.75" y="332" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
-<text x="386.25" y="332" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">71, 74, 77</text>
-<text x="613.75" y="332" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">74</text>
-<text x="841.25" y="332" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">−3, 0, +3</text>
-<text x="500" y="422" font-size="29" text-anchor="middle" fill="#13677e" font-weight="700">SSE = 4 × (9 + 0 + 9) = 72 pp²</text>
+<g data-svg-stage="1" display="none">
+<text x="500" y="90" font-size="32" text-anchor="middle" fill="#13677e" font-weight="700">ŷ = 60 + 8xA + xB + 5xAxB</text>
+<text x="500" y="161" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="700">C2 · 15 min · 30 vol %     →     A = +1, B = −1, AB = −1</text>
+<text x="500" y="232" font-size="32" text-anchor="middle" fill="#13677e" font-weight="700">ŷ(C2) = 60 + 8 − 1 − 5 = 62%</text>
+</g>
+<g data-svg-stage="2">
+<text x="500" y="90" font-size="32" text-anchor="middle" fill="#13677e" font-weight="700">ŷ = 60 + 8xA + xB + 5xAxB</text>
+<text x="500" y="161" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="700">C2 · 15 min · 30 vol %     →     A = +1, B = −1, AB = −1</text>
+<text x="500" y="232" font-size="32" text-anchor="middle" fill="#13677e" font-weight="700">ŷ(C2) = 60 + 8 − 1 − 5 = 62%</text>
+<text x="500" y="310" font-size="29" text-anchor="middle" fill="#a14518" font-weight="700">C2-R1 measured 59%     →     e = 59 − 62 = −3 pp</text>
+<text x="500" y="405" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">Four cells with residuals (−3, 0, +3) pp give SSE = 72 pp².</text>
 </g>
 </svg>

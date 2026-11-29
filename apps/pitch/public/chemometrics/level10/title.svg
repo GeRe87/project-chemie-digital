@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif">
-<title>Two controllable factors form a factorial grid. This lesson moves from planning experiments to estimating effects and designing for curvature.</title>
-<text x="50" y="44" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">Chemometrics · Level 10</text>
+<title>A recovery question motivates a full factorial experiment.</title>
+<text x="500" y="45" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">CHEMOMETRICS · LEVEL 10</text>
 <text x="57" y="110" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B high</text>
 <text x="57" y="290" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B low</text>
 <text x="345" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A low</text>

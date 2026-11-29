@@ -22,15 +22,15 @@
 <circle cx="110.0" cy="331.1111111111111" r="9" fill="#5c3a98" data-parameter-binding="cy:300.5556:6.1111"/>
 <circle cx="655.0" cy="172.22222222222223" r="9" fill="#5c3a98" data-parameter-binding="cy:202.7778:-6.1111"/>
 <text x="697" y="146" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">B low · 30%</text>
-<text data-parameter-binding="text:51:1" x="697" y="188" font-size="26" text-anchor="start" fill="#13677e" font-weight="400">56</text>
-<text data-parameter-binding="text:67:-1" x="809" y="188" font-size="26" text-anchor="start" fill="#13677e" font-weight="400">62</text>
+<text data-parameter-result="At 30 vol % methanol, 5 min prediction in percent:" data-parameter-binding="text:51:1" x="697" y="188" font-size="26" text-anchor="start" fill="#13677e" font-weight="400">56</text>
+<text data-parameter-result="At 30 vol % methanol, 15 min prediction in percent:" data-parameter-binding="text:67:-1" x="809" y="188" font-size="26" text-anchor="start" fill="#13677e" font-weight="400">62</text>
 <text x="758" y="188" font-size="24" text-anchor="start" fill="#13677e" font-weight="400">→</text>
 <text x="697" y="230" font-size="23" text-anchor="start" fill="currentColor" font-weight="400">A effect (pp)</text>
-<text data-parameter-binding="text:16:-2" x="875" y="230" font-size="26" text-anchor="start" fill="#13677e" font-weight="400">6</text>
+<text data-parameter-result="At 30 vol % methanol, mixing-time effect in percentage points:" data-parameter-binding="text:16:-2" x="875" y="230" font-size="26" text-anchor="start" fill="#13677e" font-weight="400">6</text>
 <text x="697" y="277" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="700">B high · 60%</text>
-<text data-parameter-binding="text:53:-1" x="697" y="319" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">48</text>
-<text data-parameter-binding="text:69:1" x="809" y="319" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">74</text>
+<text data-parameter-result="At 60 vol % methanol, 5 min prediction in percent:" data-parameter-binding="text:53:-1" x="697" y="319" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">48</text>
+<text data-parameter-result="At 60 vol % methanol, 15 min prediction in percent:" data-parameter-binding="text:69:1" x="809" y="319" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">74</text>
 <text x="758" y="319" font-size="24" text-anchor="start" fill="#5c3a98" font-weight="400">→</text>
 <text x="697" y="361" font-size="23" text-anchor="start" fill="currentColor" font-weight="400">A effect (pp)</text>
-<text data-parameter-binding="text:16:2" x="875" y="361" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">26</text>
+<text data-parameter-result="At 60 vol % methanol, mixing-time effect in percentage points:" data-parameter-binding="text:16:2" x="875" y="361" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">26</text>
 </svg>

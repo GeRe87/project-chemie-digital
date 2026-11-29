@@ -9,7 +9,7 @@
         cd:authoredResource true ;
         cd:body "Count settings first, then multiply by the number of independent replicates per setting."@en ;
         dct:hasPart ex:l10-legend-count ;
-        cd:formulaLabel "Count conditions and independent runs"@en ;
+        cd:formulaLabel "Number of conditions and independent runs"@en ;
         cd:hasSymbol ex:l10-symbol-count-1, ex:l10-symbol-count-2 ;
         cd:latex "N_\\mathrm{cells}=2^k,\\qquad n=r\\,2^k" .
 
@@ -47,13 +47,13 @@
         cd:authoredResource true ;
         cd:body "Subtract the midpoint and divide by the half-span."@en ;
         dct:hasPart ex:l10-legend-coding ;
-        cd:formulaLabel "Keep both real and coded settings"@en ;
-        cd:hasSymbol ex:l10-symbol-coding-1, ex:l10-symbol-coding-2 ;
+        cd:formulaLabel "Coding by midpoint and half-range"@en ;
+        cd:hasSymbol ex:l10-symbol-coding-1, ex:l10-symbol-coding-2, ex:l10-symbol-coding-3 ;
         cd:latex "x_j=\\frac{z_j-(z_{j,+}+z_{j,-})/2}{(z_{j,+}-z_{j,-})/2}" .
 
     ex:l10-legend-coding a cd:DefinitionList ;
         cd:authoredResource true ;
-        cd:hasDefinitionListEntry ex:l10-entry-coding-1, ex:l10-entry-coding-2 .
+        cd:hasDefinitionListEntry ex:l10-entry-coding-1, ex:l10-entry-coding-2, ex:l10-entry-coding-3 .
 
     ex:l10-symbol-coding-1 a cd:MathSymbol ;
         cd:authoredResource true ;
@@ -81,11 +81,24 @@
         cd:body "Actual low and high settings."@en ;
         cd:position 2 .
 
+    ex:l10-symbol-coding-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Factor A or B. z uses minutes for mixing time or vol % for methanol fraction. The coded level x is dimensionless."@en ;
+        cd:mathNotation "j" ;
+        cd:symbol "j" .
+
+    ex:l10-entry-coding-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-coding-3 ;
+        skos:prefLabel "j"@en ;
+        cd:body "Factor A or B. z uses minutes for mixing time or vol % for methanol fraction. The coded level x is dimensionless."@en ;
+        cd:position 3 .
+
     ex:l10-formula-matrix a cd:MathExpression ;
         cd:authoredResource true ;
         cd:body "The product of the two codes in one row fills that row’s interaction entry."@en ;
         dct:hasPart ex:l10-legend-matrix ;
-        cd:formulaLabel "Where does each column of X come from?"@en ;
+        cd:formulaLabel "Model columns for the full two-factor interaction"@en ;
         cd:hasSymbol ex:l10-symbol-matrix-1, ex:l10-symbol-matrix-2, ex:l10-symbol-matrix-3 ;
         cd:latex "X=[\\mathbf 1,\\ x_A,\\ x_B,\\ x_Ax_B]" .
 
@@ -136,7 +149,7 @@
         cd:authoredResource true ;
         cd:body "Each observation adds an error to the model mean."@en ;
         dct:hasPart ex:l10-legend-model ;
-        cd:formulaLabel "What do the four coefficients describe?"@en ;
+        cd:formulaLabel "Mean and error model for recovery"@en ;
         cd:hasSymbol ex:l10-symbol-model-1, ex:l10-symbol-model-2, ex:l10-symbol-model-3, ex:l10-symbol-model-4 ;
         cd:latex "y_i=\\beta_0+\\beta_Ax_{Ai}+\\beta_Bx_{Bi}+\\beta_{AB}x_{Ai}x_{Bi}+\\varepsilon_i" .
 
@@ -200,7 +213,7 @@
         cd:authoredResource true ;
         cd:body "At this balanced two-level design every different pair of columns has zero dot product."@en ;
         dct:hasPart ex:l10-legend-gram ;
-        cd:formulaLabel "Why do the columns separate?"@en ;
+        cd:formulaLabel "Cross-products of the balanced two-level columns"@en ;
         cd:hasSymbol ex:l10-symbol-gram-1, ex:l10-symbol-gram-2 ;
         cd:latex "X^{\\mathsf T}X=nI_4" .
 
@@ -238,13 +251,13 @@
         cd:authoredResource true ;
         cd:body "The balanced cross-product matrix turns four simultaneous equations into four separate divisions."@en ;
         dct:hasPart ex:l10-legend-fit ;
-        cd:formulaLabel "From Xᵀy to the fitted coefficients"@en ;
-        cd:hasSymbol ex:l10-symbol-fit-1, ex:l10-symbol-fit-2, ex:l10-symbol-fit-3 ;
+        cd:formulaLabel "Coefficient estimates from the diagonal normal equations"@en ;
+        cd:hasSymbol ex:l10-symbol-fit-1, ex:l10-symbol-fit-2, ex:l10-symbol-fit-3, ex:l10-symbol-fit-4 ;
         cd:latex "\\widehat\\beta=(X^{\\mathsf T}X)^{-1}X^{\\mathsf T}y=\\frac{X^{\\mathsf T}y}{12}" .
 
     ex:l10-legend-fit a cd:DefinitionList ;
         cd:authoredResource true ;
-        cd:hasDefinitionListEntry ex:l10-entry-fit-1, ex:l10-entry-fit-2, ex:l10-entry-fit-3 .
+        cd:hasDefinitionListEntry ex:l10-entry-fit-1, ex:l10-entry-fit-2, ex:l10-entry-fit-3, ex:l10-entry-fit-4 .
 
     ex:l10-symbol-fit-1 a cd:MathSymbol ;
         cd:authoredResource true ;
@@ -285,17 +298,30 @@
         cd:body "Column of twelve observed recoveries."@en ;
         cd:position 3 .
 
+    ex:l10-symbol-fit-4 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Cross-product matrix and its inverse. Transposition turns response-weighting columns into rows. Here the inverse scales each signed sum by 1/12, with twelve observations. The intercept is in percent and the remaining coefficients are in pp."@en ;
+        cd:mathNotation "X^{\\mathsf T}X,(X^{\\mathsf T}X)^{-1}" ;
+        cd:symbol "X^{\\mathsf T}X,(X^{\\mathsf T}X)^{-1}" .
+
+    ex:l10-entry-fit-4 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-fit-4 ;
+        skos:prefLabel "X^{\\mathsf T}X,(X^{\\mathsf T}X)^{-1}"@en ;
+        cd:body "Cross-product matrix and its inverse. Transposition turns response-weighting columns into rows. Here the inverse scales each signed sum by 1/12, with twelve observations. The intercept is in percent and the remaining coefficients are in pp."@en ;
+        cd:position 4 .
+
     ex:l10-formula-residuals a cd:MathExpression ;
         cd:authoredResource true ;
         cd:body "Compare each observed recovery with the fitted mean at its condition and square the differences."@en ;
         dct:hasPart ex:l10-legend-residuals ;
-        cd:formulaLabel "Connect each observation to its fit"@en ;
-        cd:hasSymbol ex:l10-symbol-residuals-1, ex:l10-symbol-residuals-2, ex:l10-symbol-residuals-3 ;
+        cd:formulaLabel "Fitted responses, residuals and their sum of squares"@en ;
+        cd:hasSymbol ex:l10-symbol-residuals-1, ex:l10-symbol-residuals-2, ex:l10-symbol-residuals-3, ex:l10-symbol-residuals-4 ;
         cd:latex "e=y-\\widehat y,\\qquad \\widehat y=X\\widehat\\beta,\\qquad \\mathrm{SSE}=e^{\\mathsf T}e" .
 
     ex:l10-legend-residuals a cd:DefinitionList ;
         cd:authoredResource true ;
-        cd:hasDefinitionListEntry ex:l10-entry-residuals-1, ex:l10-entry-residuals-2, ex:l10-entry-residuals-3 .
+        cd:hasDefinitionListEntry ex:l10-entry-residuals-1, ex:l10-entry-residuals-2, ex:l10-entry-residuals-3, ex:l10-entry-residuals-4 .
 
     ex:l10-symbol-residuals-1 a cd:MathSymbol ;
         cd:authoredResource true ;
@@ -336,17 +362,30 @@
         cd:body "Residual column in pp and residual sum of squares in pp²."@en ;
         cd:position 3 .
 
+    ex:l10-symbol-residuals-4 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Dot product of the residual vector with itself, i.e. the sum of the twelve squared residuals (pp²)."@en ;
+        cd:mathNotation "e^{\\mathsf T}e" ;
+        cd:symbol "e^{\\mathsf T}e" .
+
+    ex:l10-entry-residuals-4 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-residuals-4 ;
+        skos:prefLabel "e^{\\mathsf T}e"@en ;
+        cd:body "Dot product of the residual vector with itself, i.e. the sum of the twelve squared residuals (pp²)."@en ;
+        cd:position 4 .
+
     ex:l10-formula-effect a cd:MathExpression ;
         cd:authoredResource true ;
         cd:body "Subtract the mean of rows with negative code from the mean of rows with positive code."@en ;
         dct:hasPart ex:l10-legend-effect ;
-        cd:formulaLabel "Why is the A effect twice its coefficient?"@en ;
-        cd:hasSymbol ex:l10-symbol-effect-1, ex:l10-symbol-effect-2 ;
+        cd:formulaLabel "High-minus-low contrast in a balanced two-level column"@en ;
+        cd:hasSymbol ex:l10-symbol-effect-1, ex:l10-symbol-effect-2, ex:l10-symbol-effect-3 ;
         cd:latex "\\widehat E_j=\\bar y_{j,+}-\\bar y_{j,-}=2\\widehat\\beta_j,\\qquad j\\in\\{A,B,AB\\}" .
 
     ex:l10-legend-effect a cd:DefinitionList ;
         cd:authoredResource true ;
-        cd:hasDefinitionListEntry ex:l10-entry-effect-1, ex:l10-entry-effect-2 .
+        cd:hasDefinitionListEntry ex:l10-entry-effect-1, ex:l10-entry-effect-2, ex:l10-entry-effect-3 .
 
     ex:l10-symbol-effect-1 a cd:MathSymbol ;
         cd:authoredResource true ;
@@ -374,11 +413,24 @@
         cd:body "Mean recoveries in rows with positive and negative code for column j."@en ;
         cd:position 2 .
 
+    ex:l10-symbol-effect-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Select the A, B or AB column. For that column, group runs by their positive or negative code, then average their recoveries within each group."@en ;
+        cd:mathNotation "j,+,-" ;
+        cd:symbol "j,+,-" .
+
+    ex:l10-entry-effect-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-effect-3 ;
+        skos:prefLabel "j,+,-"@en ;
+        cd:body "Select the A, B or AB column. For that column, group runs by their positive or negative code, then average their recoveries within each group."@en ;
+        cd:position 3 .
+
     ex:l10-formula-simple a cd:MathExpression ;
         cd:authoredResource true ;
         cd:body "Hold the other factor fixed while taking the high-minus-low difference."@en ;
         dct:hasPart ex:l10-legend-simple ;
-        cd:formulaLabel "When can an average hide the result?"@en ;
+        cd:formulaLabel "Simple changes at fixed levels of the other factor"@en ;
         cd:hasSymbol ex:l10-symbol-simple-1, ex:l10-symbol-simple-2, ex:l10-symbol-simple-3 ;
         cd:latex "\\widehat\\Delta_A(b)=2(\\widehat\\beta_A+b\\widehat\\beta_{AB}),\\qquad \\widehat\\Delta_B(a)=2(\\widehat\\beta_B+a\\widehat\\beta_{AB})" .
 
@@ -429,7 +481,7 @@
         cd:authoredResource true ;
         cd:body "The difference of the two simple effects is twenty percentage points."@en ;
         dct:hasPart ex:l10-legend-difference ;
-        cd:formulaLabel "What exactly is the AB effect?"@en ;
+        cd:formulaLabel "Interaction coefficient, factorial effect and difference of simple effects"@en ;
         cd:hasSymbol ex:l10-symbol-difference-1, ex:l10-symbol-difference-2 ;
         cd:latex "\\widehat\\Delta_A(+1)-\\widehat\\Delta_A(-1)=4\\widehat\\beta_{AB}=2\\widehat E_{AB}" .
 
@@ -467,7 +519,7 @@
         cd:authoredResource true ;
         cd:body "Divide residual sum of squares by the residual degrees of freedom."@en ;
         dct:hasPart ex:l10-legend-repeat ;
-        cd:formulaLabel "What do independent repeats add?"@en ;
+        cd:formulaLabel "Residual degrees of freedom and residual mean square"@en ;
         cd:hasSymbol ex:l10-symbol-repeat-1, ex:l10-symbol-repeat-2 ;
         cd:latex "\\nu=n-p,\\qquad \\mathrm{MSE}=\\frac{\\mathrm{SSE}}{\\nu}" .
 
@@ -505,7 +557,7 @@
         cd:authoredResource true ;
         cd:body "Read the coefficient variance from the diagonal and take its square root."@en ;
         dct:hasPart ex:l10-legend-se ;
-        cd:formulaLabel "How does response noise reach an effect?"@en ;
+        cd:formulaLabel "Covariance and standard errors of coefficient and effect estimates"@en ;
         cd:hasSymbol ex:l10-symbol-se-1, ex:l10-symbol-se-2, ex:l10-symbol-se-3, ex:l10-symbol-se-4 ;
         cd:latex "\\widehat C=\\mathrm{MSE}(X^{\\mathsf T}X)^{-1},\\quad \\mathrm{SE}(\\widehat\\beta_j)=\\sqrt{\\widehat C_{jj}},\\quad \\mathrm{SE}(\\widehat E_j)=2\\,\\mathrm{SE}(\\widehat\\beta_j)" .
 
@@ -569,7 +621,7 @@
         cd:authoredResource true ;
         cd:body "Divide the departure from the null coefficient by its standard error."@en ;
         dct:hasPart ex:l10-legend-t ;
-        cd:formulaLabel "What does a single planned t-test ask?"@en ;
+        cd:formulaLabel "Student t statistic for a planned coefficient test"@en ;
         cd:hasSymbol ex:l10-symbol-t-1, ex:l10-symbol-t-2 ;
         cd:latex "t_j=\\frac{\\widehat\\beta_j-\\beta_{j,0}}{\\mathrm{SE}(\\widehat\\beta_j)}" .
 
@@ -607,7 +659,7 @@
         cd:authoredResource true ;
         cd:body "Divide the improvement per restriction by the full-model residual mean square."@en ;
         dct:hasPart ex:l10-legend-nested ;
-        cd:formulaLabel "One restriction or several together?"@en ;
+        cd:formulaLabel "Extra mean square versus full-model residual mean square"@en ;
         cd:hasSymbol ex:l10-symbol-nested-1, ex:l10-symbol-nested-2, ex:l10-symbol-nested-3 ;
         cd:latex "F=\\frac{(\\mathrm{SSE}_R-\\mathrm{SSE}_F)/q}{\\mathrm{SSE}_F/\\nu_F},\\qquad q=\\nu_R-\\nu_F" .
 
@@ -658,13 +710,13 @@
         cd:authoredResource true ;
         cd:body "The common-mean model is the reduced model of the global F test."@en ;
         dct:hasPart ex:l10-legend-global ;
-        cd:formulaLabel "What does the global F test compare?"@en ;
-        cd:hasSymbol ex:l10-symbol-global-1 ;
+        cd:formulaLabel "Global factorial test against a common mean"@en ;
+        cd:hasSymbol ex:l10-symbol-global-1, ex:l10-symbol-global-2, ex:l10-symbol-global-3 ;
         cd:latex "F=\\frac{(1152-72)/3}{72/8}=40" .
 
     ex:l10-legend-global a cd:DefinitionList ;
         cd:authoredResource true ;
-        cd:hasDefinitionListEntry ex:l10-entry-global-1 .
+        cd:hasDefinitionListEntry ex:l10-entry-global-1, ex:l10-entry-global-2, ex:l10-entry-global-3 .
 
     ex:l10-symbol-global-1 a cd:MathSymbol ;
         cd:authoredResource true ;
@@ -679,11 +731,37 @@
         cd:body "Global F statistic with three numerator and eight denominator degrees of freedom."@en ;
         cd:position 1 .
 
+    ex:l10-symbol-global-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Residual sums of squares (pp²) for the common-mean and full factorial fits on the same twelve responses."@en ;
+        cd:mathNotation "1152,72" ;
+        cd:symbol "1152,72" .
+
+    ex:l10-entry-global-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-global-2 ;
+        skos:prefLabel "1152,72"@en ;
+        cd:body "Residual sums of squares (pp²) for the common-mean and full factorial fits on the same twelve responses."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-global-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "The reduced fit has three fewer fitted coefficients. The full fit has eight residual degrees of freedom."@en ;
+        cd:mathNotation "3,8" ;
+        cd:symbol "3,8" .
+
+    ex:l10-entry-global-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-global-3 ;
+        skos:prefLabel "3,8"@en ;
+        cd:body "The reduced fit has three fewer fitted coefficients. The full fit has eight residual degrees of freedom."@en ;
+        cd:position 3 .
+
     ex:l10-formula-intervals a cd:MathExpression ;
         cd:authoredResource true ;
         cd:body "Multiply the contrast’s standard error by the critical t value for a two-sided interval."@en ;
         dct:hasPart ex:l10-legend-intervals ;
-        cd:formulaLabel "Which changes matter to the lab?"@en ;
+        cd:formulaLabel "Student t interval for a planned factorial contrast"@en ;
         cd:hasSymbol ex:l10-symbol-intervals-1, ex:l10-symbol-intervals-2 ;
         cd:latex "\\widehat E_j\\ \\pm\\ t_{1-\\alpha/2,\\nu}\\,\\mathrm{SE}(\\widehat E_j)" .
 
@@ -721,7 +799,7 @@
         cd:authoredResource true ;
         cd:body "The simple effect combines two coefficients. Their covariance is zero in this balanced design."@en ;
         dct:hasPart ex:l10-legend-conditional ;
-        cd:formulaLabel "Report changes where they apply"@en ;
+        cd:formulaLabel "Standard error of the methanol contrast at fixed mixing time"@en ;
         cd:hasSymbol ex:l10-symbol-conditional-1, ex:l10-symbol-conditional-2 ;
         cd:latex "\\mathrm{SE}(\\widehat\\Delta_B(a))=\\sqrt{4(0.75)+4a^2(0.75)}=\\sqrt{6}\\quad(a=\\pm1)" .
 
@@ -759,7 +837,7 @@
         cd:authoredResource true ;
         cd:body "The two effect size indices use different denominators."@en ;
         dct:hasPart ex:l10-legend-eta ;
-        cd:formulaLabel "How does this connect to η²?"@en ;
+        cd:formulaLabel "Total and partial eta squared"@en ;
         cd:hasSymbol ex:l10-symbol-eta-1, ex:l10-symbol-eta-2 ;
         cd:latex "\\eta_A^2=\\frac{\\mathrm{SS}_A}{\\mathrm{SST}},\\qquad \\eta_{A,\\mathrm{partial}}^2=\\frac{\\mathrm{SS}_A}{\\mathrm{SS}_A+\\mathrm{SSE}}" .
 
@@ -793,11 +871,75 @@
         cd:body "Term sum of squares, corrected total sum of squares and full-model residual sum of squares."@en ;
         cd:position 2 .
 
+    ex:l10-formula-squares a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Each response combines an intercept, two main effects, a product term, two pure quadratic terms and a measurement error."@en ;
+        dct:hasPart ex:l10-legend-squares ;
+        cd:formulaLabel "Six-term second-order recovery model"@en ;
+        cd:hasSymbol ex:l10-symbol-squares-1, ex:l10-symbol-squares-2, ex:l10-symbol-squares-3, ex:l10-symbol-squares-4 ;
+        cd:latex "\\begin{aligned}y_i={}&\\beta_0+\\beta_Ax_{Ai}+\\beta_Bx_{Bi}+\\beta_{AB}x_{Ai}x_{Bi}\\\\&+\\beta_{AA}x_{Ai}^2+\\beta_{BB}x_{Bi}^2+\\varepsilon_i\\end{aligned}" .
+
+    ex:l10-legend-squares a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-squares-1, ex:l10-entry-squares-2, ex:l10-entry-squares-3, ex:l10-entry-squares-4 .
+
+    ex:l10-symbol-squares-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Recovery (%) for independent extraction i and its error in percentage points."@en ;
+        cd:mathNotation "y_i,\\varepsilon_i" ;
+        cd:symbol "y_i,\\varepsilon_i" .
+
+    ex:l10-entry-squares-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-squares-1 ;
+        skos:prefLabel "y_i,\\varepsilon_i"@en ;
+        cd:body "Recovery (%) for independent extraction i and its error in percentage points."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-squares-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Dimensionless codes for mixing time and methanol fraction. A and B label the two factors."@en ;
+        cd:mathNotation "x_{Ai},x_{Bi}" ;
+        cd:symbol "x_{Ai},x_{Bi}" .
+
+    ex:l10-entry-squares-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-squares-2 ;
+        skos:prefLabel "x_{Ai},x_{Bi}"@en ;
+        cd:body "Dimensionless codes for mixing time and methanol fraction. A and B label the two factors."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-squares-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Intercept in percent and coefficients in percentage points for the intercept, main columns and product column respectively."@en ;
+        cd:mathNotation "\\beta_0,\\beta_A,\\beta_B,\\beta_{AB}" ;
+        cd:symbol "\\beta_0,\\beta_A,\\beta_B,\\beta_{AB}" .
+
+    ex:l10-entry-squares-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-squares-3 ;
+        skos:prefLabel "\\beta_0,\\beta_A,\\beta_B,\\beta_{AB}"@en ;
+        cd:body "Intercept in percent and coefficients in percentage points for the intercept, main columns and product column respectively."@en ;
+        cd:position 3 .
+
+    ex:l10-symbol-squares-4 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Coefficients in pp for the two squared code columns. The model is linear in all six coefficients."@en ;
+        cd:mathNotation "\\beta_{AA},\\beta_{BB}" ;
+        cd:symbol "\\beta_{AA},\\beta_{BB}" .
+
+    ex:l10-entry-squares-4 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-squares-4 ;
+        skos:prefLabel "\\beta_{AA},\\beta_{BB}"@en ;
+        cd:body "Coefficients in pp for the two squared code columns. The model is linear in all six coefficients."@en ;
+        cd:position 4 .
+
     ex:l10-formula-center a cd:MathExpression ;
         cd:authoredResource true ;
         cd:body "A common centre estimates a combined curvature contrast."@en ;
         dct:hasPart ex:l10-legend-center ;
-        cd:formulaLabel "What does a shared centre point tell us?"@en ;
+        cd:formulaLabel "Combined curvature contrast at the common centre"@en ;
         cd:hasSymbol ex:l10-symbol-center-1, ex:l10-symbol-center-2 ;
         cd:latex "\\bar y_{\\mathrm{corner}}-\\bar y_{\\mathrm{centre}}=\\beta_{AA}+\\beta_{BB}\\quad\\text{in expectation}" .
 
@@ -835,7 +977,7 @@
         cd:authoredResource true ;
         cd:body "The three-level grid gives these six columns distinct, linearly independent patterns."@en ;
         dct:hasPart ex:l10-legend-three ;
-        cd:formulaLabel "Which settings separate the two squares?"@en ;
+        cd:formulaLabel "Six columns of the second-order design matrix"@en ;
         cd:hasSymbol ex:l10-symbol-three-1, ex:l10-symbol-three-2 ;
         cd:latex "X=[\\mathbf1,\\ x_A,\\ x_B,\\ x_Ax_B,\\ x_A^2,\\ x_B^2]" .
 

@@ -1,55 +1,85 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-group="matrix" data-teaching-stage-mode="exclusive">
-<title>Add the intercept, the two factor codes and their row-wise products to build the four model columns.</title>
+<title>The position of C3 and all five columns stays fixed as B and AB are revealed.</title>
 <g data-svg-stage="0" display="none">
 <rect x="45" y="243" width="910" height="53" rx="15" fill="#a14518" fill-opacity=".10" stroke="#a14518" stroke-opacity=".55" stroke-width="2"/>
-<text x="196.66666666666666" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Condition</text>
-<text x="500.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Intercept</text>
-<text x="803.3333333333334" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">xA</text>
+<text x="136.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Condition</text>
+<text x="318.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Intercept</text>
+<text x="500.0" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">xA</text>
+<text x="682.0" y="68" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="700">
+</text>
+<text x="864.0" y="68" font-size="26" text-anchor="middle" fill="#a14518" font-weight="700">
+</text>
 <line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
-<text x="196.66666666666666" y="136" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
-<text x="500.0" y="136" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="803.3333333333334" y="136" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
+<text x="136.0" y="136" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
+<text x="318.0" y="136" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="500.0" y="136" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
+<text x="682.0" y="136" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">
+</text>
+<text x="864.0" y="136" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">
+</text>
 <line x1="45" y1="148" x2="955" y2="148" stroke="#697883" stroke-width="1" />
-<text x="196.66666666666666" y="204" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
-<text x="500.0" y="204" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="803.3333333333334" y="204" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
+<text x="136.0" y="204" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
+<text x="318.0" y="204" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="500.0" y="204" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
+<text x="682.0" y="204" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">
+</text>
+<text x="864.0" y="204" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">
+</text>
 <line x1="45" y1="216" x2="955" y2="216" stroke="#697883" stroke-width="1" />
-<text x="196.66666666666666" y="272" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
-<text x="500.0" y="272" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="803.3333333333334" y="272" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
+<text x="136.0" y="272" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
+<text x="318.0" y="272" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="500.0" y="272" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
+<text x="682.0" y="272" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">
+</text>
+<text x="864.0" y="272" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">
+</text>
 <line x1="45" y1="284" x2="955" y2="284" stroke="#697883" stroke-width="1" />
-<text x="196.66666666666666" y="340" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
-<text x="500.0" y="340" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="803.3333333333334" y="340" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
-<text x="500" y="420" font-size="26" text-anchor="middle" fill="#a14518" font-weight="700">C3 receives an intercept and its time code.</text>
+<text x="136.0" y="340" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
+<text x="318.0" y="340" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="500.0" y="340" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
+<text x="682.0" y="340" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">
+</text>
+<text x="864.0" y="340" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">
+</text>
+<text x="500" y="405" font-size="28" text-anchor="middle" fill="#13677e" font-weight="700">C3 · 5 min · 60 vol %</text>
 </g>
 <g data-svg-stage="1" display="none">
 <rect x="45" y="243" width="910" height="53" rx="15" fill="#a14518" fill-opacity=".10" stroke="#a14518" stroke-opacity=".55" stroke-width="2"/>
-<text x="158.75" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Condition</text>
-<text x="386.25" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Intercept</text>
-<text x="613.75" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">xA</text>
-<text x="841.25" y="68" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="700">xB</text>
+<text x="136.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Condition</text>
+<text x="318.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Intercept</text>
+<text x="500.0" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">xA</text>
+<text x="682.0" y="68" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="700">xB</text>
+<text x="864.0" y="68" font-size="26" text-anchor="middle" fill="#a14518" font-weight="700">
+</text>
 <line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
-<text x="158.75" y="136" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
-<text x="386.25" y="136" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="613.75" y="136" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
-<text x="841.25" y="136" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">−1</text>
+<text x="136.0" y="136" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
+<text x="318.0" y="136" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="500.0" y="136" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
+<text x="682.0" y="136" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">−1</text>
+<text x="864.0" y="136" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">
+</text>
 <line x1="45" y1="148" x2="955" y2="148" stroke="#697883" stroke-width="1" />
-<text x="158.75" y="204" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
-<text x="386.25" y="204" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="613.75" y="204" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
-<text x="841.25" y="204" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">−1</text>
+<text x="136.0" y="204" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
+<text x="318.0" y="204" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="500.0" y="204" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
+<text x="682.0" y="204" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">−1</text>
+<text x="864.0" y="204" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">
+</text>
 <line x1="45" y1="216" x2="955" y2="216" stroke="#697883" stroke-width="1" />
-<text x="158.75" y="272" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
-<text x="386.25" y="272" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="613.75" y="272" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
-<text x="841.25" y="272" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">+1</text>
+<text x="136.0" y="272" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
+<text x="318.0" y="272" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="500.0" y="272" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
+<text x="682.0" y="272" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">+1</text>
+<text x="864.0" y="272" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">
+</text>
 <line x1="45" y1="284" x2="955" y2="284" stroke="#697883" stroke-width="1" />
-<text x="158.75" y="340" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
-<text x="386.25" y="340" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="613.75" y="340" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
-<text x="841.25" y="340" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">+1</text>
-<text x="500" y="420" font-size="26" text-anchor="middle" fill="#a14518" font-weight="700">C3: A is low (−1), B is high (+1).</text>
+<text x="136.0" y="340" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
+<text x="318.0" y="340" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="500.0" y="340" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
+<text x="682.0" y="340" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">+1</text>
+<text x="864.0" y="340" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">
+</text>
+<text x="500" y="405" font-size="28" text-anchor="middle" fill="#13677e" font-weight="700">C3 · 5 min · 60 vol %</text>
 </g>
 <g data-svg-stage="2">
 <rect x="45" y="243" width="910" height="53" rx="15" fill="#a14518" fill-opacity=".10" stroke="#a14518" stroke-opacity=".55" stroke-width="2"/>
@@ -82,6 +112,7 @@
 <text x="500.0" y="340" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
 <text x="682.0" y="340" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">+1</text>
 <text x="864.0" y="340" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">+1</text>
-<text x="500" y="420" font-size="26" text-anchor="middle" fill="#a14518" font-weight="700">C3: (−1) × (+1) = −1 in the product column.</text>
+<text x="500" y="405" font-size="28" text-anchor="middle" fill="#13677e" font-weight="700">C3 · 5 min · 60 vol %</text>
+<text x="500" y="446" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">(−1) × (+1) = −1 in the product column</text>
 </g>
 </svg>

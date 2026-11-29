@@ -107,14 +107,16 @@ export function resolveScriptSectionFlow(section:ThematicScript['sections'][numb
 /** Disposable publication numbering follows the shared resolved reading flow. */
 export function resolveScriptMaterialNumbers(script:ThematicScript):readonly {
   readonly material:ThematicScript['sections'][number]['materials'][number];
-  readonly category:'figure'|'equation'|'table'|'listing';
+  readonly category:'figure'|'equation'|'table'|'listing'|'source';
   readonly number:number;
 }[]{
   validateThematicScript(script);
-  const counters={figure:0,equation:0,table:0,listing:0};
+  const counters={figure:0,equation:0,table:0,listing:0,source:0};
   return script.sections.flatMap(section=>resolveScriptSectionFlow(section).filter(item=>item.kind==='material').map(({material})=>{
-    const kind=material.blocks[0]!.kind;
-    const category=kind==='math'?'equation':kind==='table'?'table':kind==='code'?'listing':'figure';
+    const block=material.blocks[0]!;
+    const kind=block.kind;
+    const category=kind==='media-reference'&&block.mediaType==='text/html'?'source'
+      :kind==='math'?'equation':kind==='table'?'table':kind==='code'?'listing':'figure';
     return {material,category,number:++counters[category]};
   }));
 }

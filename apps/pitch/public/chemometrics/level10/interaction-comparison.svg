@@ -44,8 +44,8 @@
 <line x1="580" y1="336.44444444444446" x2="930" y2="194.88888888888889" stroke="#5c3a98" stroke-width="5" />
 <circle cx="580.0" cy="336.44444444444446" r="9" fill="#5c3a98" />
 <circle cx="930.0" cy="194.88888888888889" r="9" fill="#5c3a98" />
-<line x1="234" y1="451" x2="278" y2="451" stroke="#13677e" stroke-width="5"/>
-<text x="289" y="459" font-size="23" fill="currentColor">30 vol % methanol</text>
-<line x1="574" y1="451" x2="618" y2="451" stroke="#5c3a98" stroke-width="5"/>
-<text x="629" y="459" font-size="23" fill="currentColor">60 vol % methanol</text>
+<line x1="234" y1="451" x2="278" y2="451" stroke="#13677e" stroke-width="5" />
+<text x="289" y="459" font-size="23" text-anchor="start" fill="currentColor" font-weight="400">30 vol % methanol</text>
+<line x1="574" y1="451" x2="618" y2="451" stroke="#5c3a98" stroke-width="5" />
+<text x="629" y="459" font-size="23" text-anchor="start" fill="currentColor" font-weight="400">60 vol % methanol</text>
 </svg>

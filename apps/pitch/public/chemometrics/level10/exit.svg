@@ -1,17 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif">
-<title>Plan the conditions, fit and interpret the model, and add centre or three-level runs if curvature matters.</title>
-<rect x="58.0" y="95" width="284.0" height="255" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="78.0" y="147" font-size="27" text-anchor="start" fill="#13677e" font-weight="700">Plan</text>
-<text x="78.0" y="207" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">Define the unit</text>
-<text x="78.0" y="251" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">Cross feasible levels</text>
-<text x="78.0" y="295" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">Randomize execution</text>
-<rect x="358.0" y="95" width="284.0" height="255" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
-<text x="378.0" y="147" font-size="27" text-anchor="start" fill="#5c3a98" font-weight="700">Fit and check</text>
-<text x="378.0" y="207" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">Build X from the plan</text>
-<text x="378.0" y="251" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">Estimate the effects</text>
-<text x="378.0" y="295" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">Check uncertainty</text>
-<rect x="658.0" y="95" width="284.0" height="255" rx="15" fill="#a14518" fill-opacity=".10" stroke="#a14518" stroke-opacity=".55" stroke-width="2"/>
-<text x="678.0" y="147" font-size="27" text-anchor="start" fill="#a14518" font-weight="700">Extend</text>
-<text x="678.0" y="207" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">Look for curvature</text>
-<text x="678.0" y="251" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">Add informative levels</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="exit" data-teaching-stage-mode="exclusive">
+<title>Choose the combinations and independent replicates for an interaction test, and a design that can separate the two pure quadratic terms.</title>
+<g data-svg-stage="0" display="none">
+<rect x="58.0" y="95" width="434.0" height="255" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="78.0" y="147" font-size="27" text-anchor="start" fill="#13677e" font-weight="700">Decision 1</text>
+<text x="78.0" y="207" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">How would you estimate</text>
+<text x="78.0" y="251" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">and test A×B?</text>
+<rect x="508.0" y="95" width="434.0" height="255" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="528.0" y="147" font-size="27" text-anchor="start" fill="#5c3a98" font-weight="700">Decision 2</text>
+<text x="528.0" y="207" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">Which runs let you</text>
+<text x="528.0" y="251" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">separate both squares?</text>
+</g>
+<g data-svg-stage="1">
+<rect x="58.0" y="95" width="434.0" height="255" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="78.0" y="147" font-size="27" text-anchor="start" fill="#13677e" font-weight="700">Test the interaction</text>
+<text x="78.0" y="207" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">Cross both levels</text>
+<text x="78.0" y="251" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">Replicate each condition</text>
+<rect x="508.0" y="95" width="434.0" height="255" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="528.0" y="147" font-size="27" text-anchor="start" fill="#5c3a98" font-weight="700">Separate curvature</text>
+<text x="528.0" y="207" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">Cross three levels</text>
+<text x="528.0" y="251" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">Compare the square columns</text>
+<text x="500" y="420" font-size="24" text-anchor="middle" fill="#a14518" font-weight="700">At 15 min: +12 pp for higher methanol; 95% CI [6.35, 17.65] pp.</text>
+</g>
 </svg>

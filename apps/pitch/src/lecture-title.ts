@@ -41,6 +41,10 @@ export function hasAuthoredTitleSlide(document: SceneDocument): boolean {
 
 export function prependLectureTitle(root: HTMLElement, document: SceneDocument, title: LectureTitle): () => void {
   if (hasAuthoredTitleSlide(document)) return () => undefined;
+  const first = [...root.children].find(element => (element as HTMLElement).dataset.sceneDocumentId === document.id);
+  if (!first) throw new Error(`No slides for lecture title ${document.id}`);
+  if (first.querySelector(':scope > [data-teaching-category="cd:TitleSlide"]')
+    && first.querySelector('[data-composition-region="heading"]')?.textContent?.trim() === title.title) return () => undefined;
   const slide = root.ownerDocument.createElement("section");
   slide.className = "pcd-lecture-title";
   slide.dataset.composition = "stack";
@@ -55,8 +59,6 @@ export function prependLectureTitle(root: HTMLElement, document: SceneDocument, 
   heading.dataset.compositionRegion = "heading";
   heading.id = `${slide.id}-heading`;heading.textContent = title.title;
   slide.append(heading);
-  const first = [...root.children].find(element => (element as HTMLElement).dataset.sceneDocumentId === document.id);
-  if (!first) throw new Error(`No slides for lecture title ${document.id}`);
   first.before(slide);
   return () => slide.remove();
 }

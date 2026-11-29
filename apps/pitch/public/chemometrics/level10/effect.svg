@@ -1,22 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif">
-<title>The grand mean is 60. Balanced high-minus-low contrasts are 16 for A, 2 for B and 10 for the product.</title>
+<title>The A coefficient of eight corresponds to a two-step high-minus-low change of sixteen points.</title>
 <text x="158.75" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Contrast</text>
 <text x="386.25" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">High-code mean</text>
 <text x="613.75" y="68" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="700">Low-code mean</text>
 <text x="841.25" y="68" font-size="26" text-anchor="middle" fill="#a14518" font-weight="700">Effect (pp)</text>
 <line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
-<text x="158.75" y="154" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">A</text>
-<text x="386.25" y="154" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">68</text>
-<text x="613.75" y="154" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">52</text>
-<text x="841.25" y="154" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">+16</text>
-<line x1="45" y1="166" x2="955" y2="166" stroke="#697883" stroke-width="1" />
-<text x="158.75" y="240" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">B</text>
-<text x="386.25" y="240" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">61</text>
-<text x="613.75" y="240" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">59</text>
-<text x="841.25" y="240" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">+2</text>
-<line x1="45" y1="252" x2="955" y2="252" stroke="#697883" stroke-width="1" />
-<text x="158.75" y="326" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">AB</text>
-<text x="386.25" y="326" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">65</text>
-<text x="613.75" y="326" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">55</text>
-<text x="841.25" y="326" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">+10</text>
+<text x="158.75" y="150" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">A</text>
+<text x="386.25" y="150" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">68</text>
+<text x="613.75" y="150" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">52</text>
+<text x="841.25" y="150" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">+16</text>
+<line x1="45" y1="162" x2="955" y2="162" stroke="#697883" stroke-width="1" />
+<text x="158.75" y="232" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">B</text>
+<text x="386.25" y="232" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">61</text>
+<text x="613.75" y="232" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">59</text>
+<text x="841.25" y="232" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">+2</text>
+<line x1="45" y1="244" x2="955" y2="244" stroke="#697883" stroke-width="1" />
+<text x="158.75" y="314" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">AB</text>
+<text x="386.25" y="314" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">65</text>
+<text x="613.75" y="314" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">55</text>
+<text x="841.25" y="314" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">+10</text>
+<text x="500" y="411" font-size="29" text-anchor="middle" fill="#13677e" font-weight="700">A: from code −1 to +1   →   2 × 8 = 16 pp</text>
 </svg>

@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+from xml.etree import ElementTree
 
 import numpy as np
 from numpy.testing import assert_allclose, assert_array_equal
@@ -87,6 +88,24 @@ def main():
         for settings in [corners, corners + [(0, 0)], all_levels]
     ]
     assert design_ranks == [4, 5, 6]
+    for name, settings, expected_rank in [
+        ("squares", corners, 4), ("center", corners + [(0, 0)], 5), ("three", all_levels, 6),
+    ]:
+        asset = Path("apps/pitch/public/chemometrics/level10") / f"{name}.svg"
+        root = ElementTree.parse(asset).getroot()
+        final = root.find(f"./{{*}}g[@data-svg-stage='{root.attrib['data-teaching-stage-count']}']")
+        assert final is not None
+        left = 266 if name == "three" else 45
+        width = 711 if name == "three" else 910
+        header_y, spacing = (52, 37) if name == "three" else (68, 62 if name == "squares" else 57)
+        expected_x = [left + (column + .5) * width / 7 for column in range(1, 7)]
+        labels = {(round(float(node.attrib["x"]), 4), int(node.attrib["y"])): node.text
+                  for node in final.findall("./{*}text")}
+        assert [labels[round(x, 4), header_y] for x in expected_x] == ["1", "xA", "xB", "xA xB", "xA²", "xB²"]
+        visible = [[int(labels[round(x, 4), header_y + (row + 1) * spacing].replace("−", "-"))
+                    for x in expected_x] for row in range(len(settings))]
+        assert_array_equal(visible, second_order(settings))
+        assert np.linalg.matrix_rank(visible) == expected_rank
     print(json.dumps({
         "beta": beta.round(8).tolist(), "effects_and_simple_effects": effects.round(8).tolist(),
         "effect_intervals": limits.round(5).tolist(), "SSE": sse, "MSE": mse,

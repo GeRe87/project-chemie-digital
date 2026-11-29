@@ -34,7 +34,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-title-heading, ex:l10-item-title-media, ex:l10-item-title-takeaway ;
         cd:hasSource ex:l10-source-teaching ;
-        cd:narration "Choose the measurements that can answer the question."@en ;
+        cd:narration "How can we plan recovery measurements that separate the effects of mixing time and solvent?"@en ;
         cd:teachingSceneType cd:TitleSlide .
 
     ex:l10-item-lab-heading a cd:SceneItem ;
@@ -246,7 +246,7 @@
         cd:position 5 ;
         cd:selectionPath "cd:body" ;
         cd:selectsResource ex:l10-cue-ofat ;
-        cd:revealAtStage 1 ;
+        cd:revealAtStage 2 ;
         cd:revealOn ex:l10-media-ofat .
 
     ex:l10-scene-ofat a cd:SceneDefinition ;
@@ -439,6 +439,30 @@
         cd:narration "Standard order makes a design auditable. Before execution, label the twelve independently prepared aliquots as C1-R1 through C4-R3, assign settings and generate an order with a random-number generator. The displayed sequence is a seeded illustration, not a report of a real run. Randomization helps prevent time trends from consistently tracking factor levels. It does not fix infeasible combinations or remove the need to account for known batches."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
+    ex:l10-item-chapter-model-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-chapter-model .
+
+    ex:l10-item-chapter-model-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-chapter-model .
+
+    ex:l10-scene-chapter-model a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-chapter-model-heading, ex:l10-item-chapter-model-media ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:narration "How do twelve recovery values determine four coefficients?"@en ;
+        cd:teachingSceneType cd:ChapterSlide .
+
     ex:l10-item-coding-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
@@ -461,7 +485,9 @@
         cd:language "en" ;
         cd:position 3 ;
         cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-coding .
+        cd:selectsResource ex:l10-formula-coding ;
+        cd:revealAtStage 1 ;
+        cd:revealOn ex:l10-media-coding .
 
     ex:l10-item-coding-reference-13 a cd:SceneItem ;
         cd:authoredResource true ;
@@ -511,7 +537,9 @@
         cd:language "en" ;
         cd:position 3 ;
         cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-matrix .
+        cd:selectsResource ex:l10-formula-matrix ;
+        cd:revealAtStage 2 ;
+        cd:revealOn ex:l10-media-matrix .
 
     ex:l10-item-matrix-reference-3 a cd:SceneItem ;
         cd:authoredResource true ;
@@ -547,13 +575,13 @@
         cd:selectionPath "skos:prefLabel@en" ;
         cd:selectsResource ex:l10-heading-observations .
 
-    ex:l10-item-observations-media a cd:SceneItem ;
+    ex:l10-item-observations-table a cd:SceneItem ;
         cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
+        cd:communicativeRole cd:TableRole ;
         cd:language "en" ;
         cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-observations .
+        cd:selectionPath "cd:hasTableRow" ;
+        cd:selectsResource ex:l10-table-observations .
 
     ex:l10-item-observations-reference-4 a cd:SceneItem ;
         cd:authoredResource true ;
@@ -574,7 +602,7 @@
     ex:l10-scene-observations a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-observations-heading, ex:l10-item-observations-media, ex:l10-item-observations-reference-4, ex:l10-item-observations-takeaway ;
+        cd:hasSceneItem ex:l10-item-observations-heading, ex:l10-item-observations-table, ex:l10-item-observations-reference-4, ex:l10-item-observations-takeaway ;
         cd:hasSource ex:l10-source-4, ex:l10-source-teaching ;
         cd:narration "Show one row per independent aliquot. The response values are constructed for teaching, with three observations per condition. The four cell means explain the fitted response but they are not the twelve observations needed for the error calculation. A compressed mean analysis must preserve weights and within-cell scatter."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
@@ -649,7 +677,9 @@
         cd:language "en" ;
         cd:position 3 ;
         cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-gram .
+        cd:selectsResource ex:l10-formula-gram ;
+        cd:revealAtStage 1 ;
+        cd:revealOn ex:l10-media-gram .
 
     ex:l10-item-gram-reference-3 a cd:SceneItem ;
         cd:authoredResource true ;
@@ -674,7 +704,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-gram-heading, ex:l10-item-gram-media, ex:l10-item-gram-formula, ex:l10-item-gram-reference-3, ex:l10-item-gram-takeaway ;
         cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
-        cd:narration "The inner product of x_A and x_B is three times the sum of +1, −1, −1 and +1. It is zero. Each column has a squared length of twelve. The same calculation for all column pairs gives a diagonal matrix. This shortcut requires balance and the specified ±1 columns without centre rows."@en ;
+        cd:narration "Multiply the intercept column by the A column row by row. For one observation per corner, the products are −1, +1, −1, +1. Three aliquots per corner repeat this pattern, so their sum is still zero. Every column has a squared length of twelve. The other cross-products vanish by the same balance."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-fit-heading a cd:SceneItem ;
@@ -699,7 +729,9 @@
         cd:language "en" ;
         cd:position 3 ;
         cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-fit .
+        cd:selectsResource ex:l10-formula-fit ;
+        cd:revealAtStage 3 ;
+        cd:revealOn ex:l10-media-fit .
 
     ex:l10-item-fit-reference-3 a cd:SceneItem ;
         cd:authoredResource true ;
@@ -716,7 +748,7 @@
         cd:position 5 ;
         cd:selectionPath "cd:body" ;
         cd:selectsResource ex:l10-cue-fit ;
-        cd:revealAtStage 1 ;
+        cd:revealAtStage 3 ;
         cd:revealOn ex:l10-media-fit .
 
     ex:l10-scene-fit a cd:SceneDefinition ;
@@ -724,7 +756,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-fit-heading, ex:l10-item-fit-media, ex:l10-item-fit-formula, ex:l10-item-fit-reference-3, ex:l10-item-fit-takeaway ;
         cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
-        cd:narration "Using the established least-squares solution, the diagonal matrix makes each coefficient the corresponding signed sum divided by n. The A sums are 408 at high and 312 at low, so the coefficient is 96 divided by 12, or 8. The four signed sums are 720, 96, 12 and 60. A stable implementation can solve the least-squares problem by QR or SVD instead of explicitly inverting a matrix."@en ;
+        cd:narration "Track the six positive and six negative contributions from the A column. Their subtotals are 408 and 312; the dot product is 96. Balance makes each squared column length twelve, so the A coefficient is 8 pp. Read the other coefficients from the final table."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-residuals-heading a cd:SceneItem ;
@@ -749,7 +781,9 @@
         cd:language "en" ;
         cd:position 3 ;
         cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-residuals .
+        cd:selectsResource ex:l10-formula-residuals ;
+        cd:revealAtStage 2 ;
+        cd:revealOn ex:l10-media-residuals .
 
     ex:l10-item-residuals-reference-14 a cd:SceneItem ;
         cd:authoredResource true ;
@@ -774,7 +808,7 @@
         cd:position 6 ;
         cd:selectionPath "cd:body" ;
         cd:selectsResource ex:l10-cue-residuals ;
-        cd:revealAtStage 1 ;
+        cd:revealAtStage 2 ;
         cd:revealOn ex:l10-media-residuals .
 
     ex:l10-scene-residuals a cd:SceneDefinition ;
@@ -782,7 +816,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-residuals-heading, ex:l10-item-residuals-media, ex:l10-item-residuals-formula, ex:l10-item-residuals-reference-14, ex:l10-item-residuals-reference-16, ex:l10-item-residuals-takeaway ;
         cd:hasSource ex:l10-source-14, ex:l10-source-16, ex:l10-source-teaching ;
-        cd:narration "At C2 the prediction is 60 + 8 − 1 − 5, or 62%. The first observed recovery at that condition is 59%, so the residual is −3 percentage points. Every cell has residuals −3, 0 and +3 in this construction. The individual squared residuals total 72 squared percentage points."@en ;
+        cd:narration "The fitted model predicts 60 + 8x_A + x_B + 5x_Ax_B. C2 has A high and B low, giving codes +1, −1 and product −1. Its fitted recovery is 62%. The first independent C2 recovery was 59%, so the residual is −3 pp. The complete residual pattern produces SSE = 72 pp²."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-effect-heading a cd:SceneItem ;
@@ -929,13 +963,13 @@
         cd:selectionPath "skos:prefLabel@en" ;
         cd:selectsResource ex:l10-heading-simple .
 
-    ex:l10-item-simple-media a cd:SceneItem ;
+    ex:l10-item-simple-table a cd:SceneItem ;
         cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
+        cd:communicativeRole cd:TableRole ;
         cd:language "en" ;
         cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-simple .
+        cd:selectionPath "cd:hasTableRow" ;
+        cd:selectsResource ex:l10-table-simple .
 
     ex:l10-item-simple-formula a cd:SceneItem ;
         cd:authoredResource true ;
@@ -964,7 +998,7 @@
     ex:l10-scene-simple a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-simple-heading, ex:l10-item-simple-media, ex:l10-item-simple-formula, ex:l10-item-simple-reference-14, ex:l10-item-simple-takeaway ;
+        cd:hasSceneItem ex:l10-item-simple-heading, ex:l10-item-simple-table, ex:l10-item-simple-formula, ex:l10-item-simple-reference-14, ex:l10-item-simple-takeaway ;
         cd:hasSource ex:l10-source-14, ex:l10-source-teaching ;
         cd:narration "Ask whether the average B effect of +2 percentage points means B has little effect at either A setting. At A low, increasing B changes the mean from 56% to 48%. At A high it changes 62% to 74%. The opposite directions explain the small average. Nonparallel lines can indicate interaction without crossing. Geometry describes the estimated pattern rather than supplying a significance test."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
@@ -991,7 +1025,9 @@
         cd:language "en" ;
         cd:position 3 ;
         cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-difference .
+        cd:selectsResource ex:l10-formula-difference ;
+        cd:revealAtStage 1 ;
+        cd:revealOn ex:l10-media-difference .
 
     ex:l10-item-difference-reference-5 a cd:SceneItem ;
         cd:authoredResource true ;
@@ -1067,6 +1103,30 @@
         cd:narration "The conditional A slope is the A coefficient plus the AB coefficient times the B code. The average B test addresses the B coefficient at the coded reference, and its small average can coexist with an interaction. Hierarchy retains dependent lower-order terms for interpretation and protects predictions from artificial constraints caused by a change of origin."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
+    ex:l10-item-chapter-tests-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-chapter-tests .
+
+    ex:l10-item-chapter-tests-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-chapter-tests .
+
+    ex:l10-scene-chapter-tests a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-chapter-tests-heading, ex:l10-item-chapter-tests-media ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:narration "Which changes are distinguishable from experimental error?"@en ;
+        cd:teachingSceneType cd:ChapterSlide .
+
     ex:l10-item-saturated-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
@@ -1129,7 +1189,9 @@
         cd:language "en" ;
         cd:position 3 ;
         cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-repeat .
+        cd:selectsResource ex:l10-formula-repeat ;
+        cd:revealAtStage 1 ;
+        cd:revealOn ex:l10-media-repeat .
 
     ex:l10-item-repeat-reference-6 a cd:SceneItem ;
         cd:authoredResource true ;
@@ -1283,7 +1345,9 @@
         cd:language "en" ;
         cd:position 3 ;
         cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-nested .
+        cd:selectsResource ex:l10-formula-nested ;
+        cd:revealAtStage 1 ;
+        cd:revealOn ex:l10-media-nested .
 
     ex:l10-item-nested-reference-15 a cd:SceneItem ;
         cd:authoredResource true ;
@@ -1333,7 +1397,9 @@
         cd:language "en" ;
         cd:position 3 ;
         cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-global .
+        cd:selectsResource ex:l10-formula-global ;
+        cd:revealAtStage 1 ;
+        cd:revealOn ex:l10-media-global .
 
     ex:l10-item-global-reference-15 a cd:SceneItem ;
         cd:authoredResource true ;
@@ -1521,6 +1587,30 @@
         cd:narration "In this orthogonal model, the A sum of squares is twelve times the square of eight, or 768. Divide by the centred total of 1152 for η² = 0.667. For partial η² use the term sum plus the residual sum in the denominator, giving 768/840 = 0.914. The intercept is excluded from the decomposition. Neither these ratios nor overall R² replace the effect and its original units."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
+    ex:l10-item-chapter-curvature-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-chapter-curvature .
+
+    ex:l10-item-chapter-curvature-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-chapter-curvature .
+
+    ex:l10-scene-chapter-curvature a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-chapter-curvature-heading, ex:l10-item-chapter-curvature-media ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:narration "Which extra measurements separate the two quadratic terms?"@en ;
+        cd:teachingSceneType cd:ChapterSlide .
+
     ex:l10-item-squares-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
@@ -1537,11 +1627,19 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-media-squares .
 
+    ex:l10-item-squares-formula a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:FormulaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:latex" ;
+        cd:selectsResource ex:l10-formula-squares .
+
     ex:l10-item-squares-reference-9 a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
-        cd:position 3 ;
+        cd:position 4 ;
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-9 .
 
@@ -1549,17 +1647,19 @@
         cd:authoredResource true ;
         cd:communicativeRole cd:StatementRole ;
         cd:language "en" ;
-        cd:position 4 ;
+        cd:position 5 ;
         cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-squares .
+        cd:selectsResource ex:l10-cue-squares ;
+        cd:revealAtStage 2 ;
+        cd:revealOn ex:l10-media-squares .
 
     ex:l10-scene-squares a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-squares-heading, ex:l10-item-squares-media, ex:l10-item-squares-reference-9, ex:l10-item-squares-takeaway ;
+        cd:hasSceneItem ex:l10-item-squares-heading, ex:l10-item-squares-media, ex:l10-item-squares-formula, ex:l10-item-squares-reference-9, ex:l10-item-squares-takeaway ;
         cd:hasSource ex:l10-source-9, ex:l10-source-teaching ;
         cd:narration "Propose adding pure quadratics. At the corners, every code is −1 or +1, so both squared columns are one. Ask which columns are identical before revealing the answer. Repeated rows cannot resolve the resulting rank four of the proposed six-column matrix."@en ;
-        cd:teachingSceneType cd:InterpretationSlide .
+        cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-center-heading a cd:SceneItem ;
         cd:authoredResource true ;
@@ -1583,7 +1683,9 @@
         cd:language "en" ;
         cd:position 3 ;
         cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-center .
+        cd:selectsResource ex:l10-formula-center ;
+        cd:revealAtStage 2 ;
+        cd:revealOn ex:l10-media-center .
 
     ex:l10-item-center-reference-12 a cd:SceneItem ;
         cd:authoredResource true ;
@@ -1593,18 +1695,28 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-12 .
 
-    ex:l10-item-center-takeaway a cd:SceneItem ;
+    ex:l10-item-center-question a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:StatementRole ;
         cd:language "en" ;
         cd:position 5 ;
         cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-center .
+        cd:selectsResource ex:l10-question-center .
+
+    ex:l10-item-center-takeaway a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 6 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l10-cue-center ;
+        cd:revealAtStage 2 ;
+        cd:revealOn ex:l10-media-center .
 
     ex:l10-scene-center a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-center-heading, ex:l10-item-center-media, ex:l10-item-center-formula, ex:l10-item-center-reference-12, ex:l10-item-center-takeaway ;
+        cd:hasSceneItem ex:l10-item-center-heading, ex:l10-item-center-media, ex:l10-item-center-formula, ex:l10-item-center-reference-12, ex:l10-item-center-question, ex:l10-item-center-takeaway ;
         cd:hasSource ex:l10-source-12, ex:l10-source-teaching ;
         cd:narration "At the centre both square columns become zero while the intercept stays one. This raises the rank to five. The expected corner average minus the expected centre equals the sum of the two pure-quadratic coefficients. Opposite curvature contributions may cancel. For a single factor the two ends and the centre suffice for one quadratic. In practice choose centre runs and their placement for the scientific purpose, rather than copying a universal number of replicates."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
@@ -1631,7 +1743,9 @@
         cd:language "en" ;
         cd:position 3 ;
         cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-three .
+        cd:selectsResource ex:l10-formula-three ;
+        cd:revealAtStage 2 ;
+        cd:revealOn ex:l10-media-three .
 
     ex:l10-item-three-reference-10 a cd:SceneItem ;
         cd:authoredResource true ;
@@ -1648,7 +1762,7 @@
         cd:position 5 ;
         cd:selectionPath "cd:body" ;
         cd:selectsResource ex:l10-cue-three ;
-        cd:revealAtStage 1 ;
+        cd:revealAtStage 2 ;
         cd:revealOn ex:l10-media-three .
 
     ex:l10-scene-three a cd:SceneDefinition ;
@@ -1753,7 +1867,9 @@
         cd:language "en" ;
         cd:position 6 ;
         cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-exit .
+        cd:selectsResource ex:l10-cue-exit ;
+        cd:revealAtStage 1 ;
+        cd:revealOn ex:l10-media-exit .
 
     ex:l10-scene-exit a cd:SceneDefinition ;
         cd:authoredResource true ;

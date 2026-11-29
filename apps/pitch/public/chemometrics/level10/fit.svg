@@ -1,41 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="fit" data-teaching-stage-mode="exclusive">
-<title>Cross-products with the twelve observations give 720, 96, 12 and 60. Divide each by 12 to get the four estimates.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="3" data-teaching-stage-group="fit" data-teaching-stage-mode="exclusive">
+<title>Six positive and six negative products give 408 minus 312 equals 96. Divide by twelve to obtain the A coefficient 8 pp.</title>
 <g data-svg-stage="0" display="none">
-<text x="272.5" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Term</text>
-<text x="727.5" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Xᵀy</text>
+<text x="196.66666666666666" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Condition</text>
+<text x="500.0" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">Sign of xA</text>
+<text x="803.3333333333334" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Three recoveries (%)</text>
 <line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
-<text x="272.5" y="137" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">Intercept</text>
-<text x="727.5" y="137" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">720</text>
-<line x1="45" y1="149" x2="955" y2="149" stroke="#697883" stroke-width="1" />
-<text x="272.5" y="206" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">A</text>
-<text x="727.5" y="206" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">96</text>
-<line x1="45" y1="218" x2="955" y2="218" stroke="#697883" stroke-width="1" />
-<text x="272.5" y="275" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">B</text>
-<text x="727.5" y="275" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">12</text>
-<line x1="45" y1="287" x2="955" y2="287" stroke="#697883" stroke-width="1" />
-<text x="272.5" y="344" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">AB</text>
-<text x="727.5" y="344" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">60</text>
+<text x="196.66666666666666" y="123" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
+<text x="500.0" y="123" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
+<text x="803.3333333333334" y="123" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">53 + 56 + 59</text>
+<line x1="45" y1="135" x2="955" y2="135" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="178" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
+<text x="500.0" y="178" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
+<text x="803.3333333333334" y="178" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">59 + 62 + 65</text>
+<line x1="45" y1="190" x2="955" y2="190" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="233" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
+<text x="500.0" y="233" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
+<text x="803.3333333333334" y="233" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">45 + 48 + 51</text>
+<line x1="45" y1="245" x2="955" y2="245" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="288" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
+<text x="500.0" y="288" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
+<text x="803.3333333333334" y="288" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">71 + 74 + 77</text>
 </g>
-<g data-svg-stage="1">
+<g data-svg-stage="1" display="none">
+<text x="196.66666666666666" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Condition</text>
+<text x="500.0" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">Sign of xA</text>
+<text x="803.3333333333334" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Three recoveries (%)</text>
+<line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
+<text x="196.66666666666666" y="123" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
+<text x="500.0" y="123" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
+<text x="803.3333333333334" y="123" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">53 + 56 + 59</text>
+<line x1="45" y1="135" x2="955" y2="135" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="178" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
+<text x="500.0" y="178" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
+<text x="803.3333333333334" y="178" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">59 + 62 + 65</text>
+<line x1="45" y1="190" x2="955" y2="190" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="233" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
+<text x="500.0" y="233" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
+<text x="803.3333333333334" y="233" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">45 + 48 + 51</text>
+<line x1="45" y1="245" x2="955" y2="245" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="288" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
+<text x="500.0" y="288" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
+<text x="803.3333333333334" y="288" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">71 + 74 + 77</text>
+<text x="500" y="350" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">+  (59 + 62 + 65) + (71 + 74 + 77) = 408</text>
+<text x="500" y="387" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">−  (53 + 56 + 59) + (45 + 48 + 51) = 312</text>
+</g>
+<g data-svg-stage="2" display="none">
+<text x="196.66666666666666" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Condition</text>
+<text x="500.0" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">Sign of xA</text>
+<text x="803.3333333333334" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Three recoveries (%)</text>
+<line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
+<text x="196.66666666666666" y="123" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
+<text x="500.0" y="123" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
+<text x="803.3333333333334" y="123" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">53 + 56 + 59</text>
+<line x1="45" y1="135" x2="955" y2="135" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="178" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
+<text x="500.0" y="178" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
+<text x="803.3333333333334" y="178" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">59 + 62 + 65</text>
+<line x1="45" y1="190" x2="955" y2="190" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="233" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
+<text x="500.0" y="233" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
+<text x="803.3333333333334" y="233" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">45 + 48 + 51</text>
+<line x1="45" y1="245" x2="955" y2="245" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="288" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
+<text x="500.0" y="288" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
+<text x="803.3333333333334" y="288" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">71 + 74 + 77</text>
+<text x="500" y="350" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">+  (59 + 62 + 65) + (71 + 74 + 77) = 408</text>
+<text x="500" y="387" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">−  (53 + 56 + 59) + (45 + 48 + 51) = 312</text>
+<text x="500" y="437" font-size="30" text-anchor="middle" fill="#a14518" font-weight="700">xAᵀy = 408 − 312 = 96</text>
+</g>
+<g data-svg-stage="3">
 <text x="196.66666666666666" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Term</text>
 <text x="500.0" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">Xᵀy</text>
 <text x="803.3333333333334" y="68" font-size="26" text-anchor="middle" fill="#a14518" font-weight="700">Coefficient</text>
 <line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
-<text x="196.66666666666666" y="137" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">Intercept</text>
-<text x="500.0" y="137" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">720</text>
-<text x="803.3333333333334" y="137" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">60</text>
-<line x1="45" y1="149" x2="955" y2="149" stroke="#697883" stroke-width="1" />
-<text x="196.66666666666666" y="206" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">A</text>
-<text x="500.0" y="206" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">96</text>
-<text x="803.3333333333334" y="206" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">8</text>
-<line x1="45" y1="218" x2="955" y2="218" stroke="#697883" stroke-width="1" />
-<text x="196.66666666666666" y="275" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">B</text>
-<text x="500.0" y="275" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">12</text>
-<text x="803.3333333333334" y="275" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="45" y1="287" x2="955" y2="287" stroke="#697883" stroke-width="1" />
-<text x="196.66666666666666" y="344" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">AB</text>
-<text x="500.0" y="344" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">60</text>
-<text x="803.3333333333334" y="344" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">5</text>
-<text x="500" y="422" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">AB: (168 − 186 − 144 + 222) / 12 = 5 pp</text>
+<text x="196.66666666666666" y="132" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">Intercept</text>
+<text x="500.0" y="132" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">720</text>
+<text x="803.3333333333334" y="132" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">60</text>
+<line x1="45" y1="144" x2="955" y2="144" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="196" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">A</text>
+<text x="500.0" y="196" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">96</text>
+<text x="803.3333333333334" y="196" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">8</text>
+<line x1="45" y1="208" x2="955" y2="208" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="260" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">B</text>
+<text x="500.0" y="260" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">12</text>
+<text x="803.3333333333334" y="260" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<line x1="45" y1="272" x2="955" y2="272" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="324" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">AB</text>
+<text x="500.0" y="324" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">60</text>
+<text x="803.3333333333334" y="324" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">5</text>
+<text x="500" y="389" font-size="26" text-anchor="middle" fill="#a14518" font-weight="700">A:  (408 − 312) / 12 = 96 / 12 = 8 pp</text>
+<text x="500" y="438" font-size="31" text-anchor="middle" fill="currentColor" font-weight="700">ŷ = 60 + 8xA + xB + 5xAxB</text>
 </g>
 </svg>

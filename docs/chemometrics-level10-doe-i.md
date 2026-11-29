@@ -12,7 +12,7 @@ Run `npm ci` on a new checkout, then generate the local preview in PowerShell.
 
 ~~~powershell
 $pcd = 'https://w3id.org/project-chemie-digital'
-python apps/pitch/scripts/generate-authoring-preview.py --offering-id "$pcd/resource/l10-offering-local" --placement-id "$pcd/resource/l10-placement-local" --unit-id "$pcd/resource/l10-unit" --path-id "$pcd/resource/l10-path" --path-graph-id "$pcd/graph/paths/level10-doe-i" --output-stem authoring-level10-doe-i
+python apps/pitch/scripts/generate-authoring-preview.py --offering-id "$pcd/resource/l10-offering-local" --placement-id "$pcd/resource/l10-placement-local" --unit-id "$pcd/resource/l10-unit" --path-id "$pcd/resource/l10-path" --path-graph-id "$pcd/graph/paths/level10-doe-i" --output-stem authoring-level10-doe-i --styled-static
 npm --workspace @project-chemie-digital/pitch exec -- vite --host 127.0.0.1 --port 5310 --strictPort
 ~~~
 
@@ -29,7 +29,7 @@ Build the script PDF from the same generated selection with LuaLaTeX installed.
 npm run script:pdf -- --runtime apps/pitch/public/authoring-level10-doe-i-runtime.json --out-dir .local/level10-pdf
 ~~~
 
-The output manifest identifies the PDF and LaTeX bundle. The 37 authored scenes
+The output manifest identifies the PDF and LaTeX bundle. The 40 authored scenes
 and seven script sections come from the six Level 10 TriG files. All original
 diagrams are in `apps/pitch/public/chemometrics/level10/`. Equations, legends,
 provenance and references are bound through the semantic graph.
@@ -40,11 +40,11 @@ provenance and references are bound through the semantic graph.
 | --- | --- | --- |
 | 0–12 min | 1–6 | Define the independently extracted aliquot and the two controls. Recover the missing high–high corner from the factorial plan and compare it with the additive extrapolation. |
 | 12–25 min | 7–10 | Cross both levels, add a third factor and use the same labels in standard and seeded execution order. |
-| 25–45 min | 11–17 | Build the coding, product column and orthogonal cross-products before fitting and checking residuals on the original 12 observations. |
-| 45–60 min | 18–23 | Compare an average effect with changes at fixed settings. Vary the interaction in the diagram and interpret the two simple slopes. |
-| 60–76 min | 24–29 | Contrast a saturated fit and independent replication. Reuse standard errors and t and F tests. |
-| 76–82 min | 30–32 | Read individual effect intervals against an illustrative ±5 pp margin. |
-| 82–90 min | 33–37 | Compare the rank of the corner, centre and three-level plans. Distinguish interaction from curvature. |
+| 25–45 min | 11–18 | Build the coding, product column and orthogonal cross-products before fitting and checking residuals on the original 12 observations. |
+| 45–60 min | 19–24 | Compare an average effect with changes at fixed settings. Vary the interaction in the diagram and interpret the two simple slopes. |
+| 60–76 min | 25–31 | Contrast a saturated fit and independent replication. Reuse standard errors and t and F tests. |
+| 76–82 min | 32–34 | Read individual effect intervals against an illustrative ±5 pp margin. |
+| 82–90 min | 35–40 | Compare the rank of the corner, centre and three-level plans. Distinguish interaction from curvature. |
 
 For a shorter class, the detailed comparison of the one- and two-term
 restrictions and the comparison of η² denominators can be continued in the

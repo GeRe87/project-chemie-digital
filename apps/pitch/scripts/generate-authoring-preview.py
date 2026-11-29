@@ -4,6 +4,7 @@ Does not regenerate index.html or the ordinary course/runtime transports.
 """
 import argparse
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -18,6 +19,7 @@ def main():
         parser.add_argument("--" + name, required=True)
     parser.add_argument("--scene-limit", type=int)
     parser.add_argument("--output-stem", default="authoring")
+    parser.add_argument("--styled-static", action="store_true", help="Render a printable standalone HTML view with native MathML")
     args = parser.parse_args()
     if not re.fullmatch(r"authoring(?:-[a-z0-9]+)*", args.output_stem):
         parser.error("output-stem must be an authoring preview name")
@@ -30,10 +32,16 @@ def main():
         artifact["sceneDocuments"] = [{**d, "scenes": d["scenes"][:args.scene_limit]} for d in artifact["sceneDocuments"]]
     public = ROOT / "apps/pitch/public"
     public.mkdir(parents=True, exist_ok=True)
-    (public / f"{args.output_stem}-runtime.json").write_text(runtime.canonical_json(artifact), encoding="utf-8")
-    (public / f"{args.output_stem}-static.html").write_text(
-        '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Static lecture preview</title><main>'
-        + runtime.static_fallback(artifact) + '</main></html>', encoding="utf-8")
+    transport = public / f"{args.output_stem}-runtime.json"
+    static = public / f"{args.output_stem}-static.html"
+    transport.write_text(runtime.canonical_json(artifact), encoding="utf-8")
+    if args.styled_static:
+        subprocess.run(["node", "--experimental-strip-types", str(Path(__file__).with_name("render-static-authoring.mts")),
+                        str(transport), str(static)], cwd=ROOT, check=True)
+    else:
+        static.write_text(
+            '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Static lecture preview</title><main>'
+            + runtime.static_fallback(artifact) + '</main></html>', encoding="utf-8")
     print(f"Generated {sum(len(d['scenes']) for d in artifact['sceneDocuments'])} scenes in apps/pitch/public/{args.output_stem}-runtime.json")
 
 

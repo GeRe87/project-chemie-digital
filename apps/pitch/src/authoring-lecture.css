@@ -211,3 +211,13 @@ body[data-presentation-theme="dark"] .katex [style*="color:#92470f"] { color: #f
 .reveal .pcd-svg-parameter button {
   font: inherit;
 }
+
+.pcd-parameter-summary {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

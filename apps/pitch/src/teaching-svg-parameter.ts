@@ -6,7 +6,7 @@ const bindingPattern = new RegExp("^" + binding + "(?:," + binding + ")?$", "u")
 export function validTeachingParameterAttribute(name: string, value: string): boolean {
   if (name === "data-teaching-parameter") return rangePattern.test(value);
   if (name === "data-parameter-binding") return bindingPattern.test(value);
-  return name === "data-parameter-label" && value.trim().length > 0 && value.length <= 80;
+  return (name === "data-parameter-label" || name === "data-parameter-result") && value.trim().length > 0 && value.length <= 80;
 }
 
 /** A single bounded slider updates numeric attributes on authored SVG marks. */
@@ -39,6 +39,9 @@ export function mountTeachingSvgParameter(svg: SVGSVGElement): () => void {
   const caption = document.createElement("label");
   const input = document.createElement("input");
   const output = document.createElement("output");
+  const summary = document.createElement("span");
+  summary.className = "pcd-parameter-summary";
+  summary.setAttribute("role", "status");
   const reset = document.createElement("button");
   input.type = "range";
   input.min = String(min);
@@ -49,18 +52,24 @@ export function mountTeachingSvgParameter(svg: SVGSVGElement): () => void {
   reset.type = "button";
   reset.textContent = "Reset";
   output.setAttribute("aria-live", "off");
-  controls.append(caption, output, reset);
+  controls.append(caption, output, reset, summary);
   parent.append(controls);
 
   const update = () => {
     const parameter = input.valueAsNumber;
     output.value = String(parameter);
     input.setAttribute("aria-valuetext", String(parameter));
+    const results: string[] = [];
     for (const { element, attribute, offset, slope } of marks) {
       const value = String(Number((offset + slope * parameter).toFixed(4)));
-      if (attribute === "text") element.textContent = value;
+      if (attribute === "text") {
+        element.textContent = value;
+        const result = element.getAttribute("data-parameter-result");
+        if (result) results.push(`${result} ${value}`);
+      }
       else element.setAttribute(attribute, value);
     }
+    if (results.length) summary.textContent = results.join(". ") + ".";
   };
   const resetValue = () => {
     input.value = String(initial);
