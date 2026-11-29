@@ -41,8 +41,8 @@
 <text x="196.66666666666666" y="288" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
 <text x="500.0" y="288" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
 <text x="803.3333333333334" y="288" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">71 + 74 + 77</text>
-<text x="500" y="350" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">+  (59 + 62 + 65) + (71 + 74 + 77) = 408</text>
-<text x="500" y="387" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">−  (53 + 56 + 59) + (45 + 48 + 51) = 312</text>
+<text x="500" y="350" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">xA = +1: (59 + 62 + 65) + (71 + 74 + 77) = 408</text>
+<text x="500" y="387" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">xA = −1: (53 + 56 + 59) + (45 + 48 + 51) = 312</text>
 </g>
 <g data-svg-stage="2" display="none">
 <text x="196.66666666666666" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Condition</text>
@@ -64,8 +64,8 @@
 <text x="196.66666666666666" y="288" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
 <text x="500.0" y="288" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
 <text x="803.3333333333334" y="288" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">71 + 74 + 77</text>
-<text x="500" y="350" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">+  (59 + 62 + 65) + (71 + 74 + 77) = 408</text>
-<text x="500" y="387" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">−  (53 + 56 + 59) + (45 + 48 + 51) = 312</text>
+<text x="500" y="350" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">xA = +1: (59 + 62 + 65) + (71 + 74 + 77) = 408</text>
+<text x="500" y="387" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">xA = −1: (53 + 56 + 59) + (45 + 48 + 51) = 312</text>
 <text x="500" y="437" font-size="30" text-anchor="middle" fill="#a14518" font-weight="700">xAᵀy = 408 − 312 = 96</text>
 </g>
 <g data-svg-stage="3">
