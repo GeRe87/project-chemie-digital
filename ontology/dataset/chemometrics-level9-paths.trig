@@ -1,0 +1,396 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/paths/level9-linear-regression-uncertainty> {
+    ex:l9-path a cd:LearningPath ;
+        dct:language "en" ;
+        skos:prefLabel "Linear Regression II"@en ;
+        cd:authoredResource true ;
+        cd:forLearningUnit ex:l9-unit ;
+        cd:forTopic ex:l9-topic ;
+        cd:hasStep ex:l9-step-f-recap,
+            ex:l9-step-orientation,
+            ex:l9-step-ci-matrix,
+            ex:l9-step-prediction-chapter,
+            ex:l9-step-model-scenario,
+            ex:l9-step-partial-context,
+            ex:l9-step-coeff-context,
+            ex:l9-step-test-heating,
+            ex:l9-step-build-strategy,
+            ex:l9-step-anova,
+            ex:l9-step-anova-table,
+            ex:l9-step-bands,
+            ex:l9-step-choose,
+            ex:l9-step-holdout,
+            ex:l9-step-coeff-chapter,
+            ex:l9-step-collapse,
+            ex:l9-step-compare-chapter,
+            ex:l9-step-cov-entries,
+            ex:l9-step-error-into-fit,
+            ex:l9-step-fit-same-run,
+            ex:l9-step-error-covariance-repeats,
+            ex:l9-step-gauss-markov,
+            ex:l9-step-global,
+            ex:l9-step-heating,
+            ex:l9-step-heating-borderline,
+            ex:l9-step-interval-chapter,
+            ex:l9-step-intervals,
+            ex:l9-step-measure-at-fixed-time,
+            ex:l9-step-nested,
+            ex:l9-step-propagate,
+            ex:l9-step-question,
+            ex:l9-step-test-one,
+            ex:l9-step-title,
+            ex:l9-step-unknown-covariance,
+            ex:l9-step-vectorize .
+
+    ex:l9-step-anova a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 7 ;
+        cd:usesResource ex:l9-heading-anova,
+            ex:l9-media-nested-recovery-means,
+            ex:l9-ref-nist-anova ;
+        cd:usesScene ex:l9-scene-anova .
+
+    ex:l9-step-bands a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 31 ;
+        cd:usesResource ex:l9-cue-bands,
+            ex:l9-heading-bands,
+            ex:l9-media-drift-intervals,
+            ex:l9-ref-nist-mean ;
+        cd:usesScene ex:l9-scene-bands .
+
+
+
+
+    ex:l9-step-choose a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 26 ;
+        cd:usesResource ex:l9-cue-choose,
+            ex:l9-formula-equivalence,
+            ex:l9-heading-choose,
+            ex:l9-media-choose-regression-tests,
+            ex:l9-ref-nist-refine ;
+        cd:usesScene ex:l9-scene-choose .
+
+    ex:l9-step-holdout a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 35 ;
+        cd:usesResource ex:l9-cue-holdout,
+            ex:l9-heading-holdout,
+            ex:l9-media-holdout,
+            ex:l9-ref-nist-holdout ;
+        cd:usesScene ex:l9-scene-holdout .
+
+    ex:l9-step-coeff-chapter a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 13 ;
+        cd:usesResource ex:l9-heading-coeff-chapter ;
+        cd:usesScene ex:l9-scene-coeff-chapter .
+
+    ex:l9-step-collapse a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 22 ;
+        cd:usesResource ex:l9-cue-collapse,
+            ex:l9-formula-covariance,
+            ex:l9-heading-collapse,
+            ex:l9-media-covariance-collapse ;
+        cd:usesScene ex:l9-scene-collapse .
+
+    ex:l9-step-compare-chapter a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 3 ;
+        cd:usesResource ex:l9-heading-compare-chapter ;
+        cd:usesScene ex:l9-scene-compare-chapter .
+
+    ex:l9-step-cov-entries a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 23 ;
+        cd:usesResource ex:l9-cue-cov-entries,
+            ex:l9-formula-matrix-drift,
+            ex:l9-heading-cov-entries ;
+        cd:usesScene ex:l9-scene-cov-entries .
+
+    ex:l9-step-error-into-fit a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 18 ;
+        cd:usesResource ex:l9-cue-error-into-fit,
+            ex:l9-formula-error-enters-fit,
+            ex:l9-heading-error-into-fit,
+            ex:l9-media-error-into-estimate ;
+        cd:usesScene ex:l9-scene-error-into-fit .
+
+    ex:l9-step-fit-same-run a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 17 ;
+        cd:usesResource ex:l9-cue-fit-same-run,
+            ex:l9-heading-fit-same-run,
+            ex:l9-media-repeat-coefficient-histograms,
+            ex:l9-media-repeat-fit-lines ;
+        cd:usesScene ex:l9-scene-fit-same-run .
+
+    ex:l9-step-error-covariance-repeats a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 20 ;
+        cd:usesResource ex:l9-heading-error-covariance-repeats,
+            ex:l9-media-error-covariance-repeats ;
+        cd:usesScene ex:l9-scene-error-covariance-repeats .
+
+    ex:l9-step-gauss-markov a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 21 ;
+        cd:usesResource ex:l9-cue-gauss-markov,
+            ex:l9-formula-gm,
+            ex:l9-heading-gauss-markov,
+            ex:l9-media-error-covariance ;
+        cd:usesScene ex:l9-scene-gauss-markov .
+
+    ex:l9-step-global a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 6 ;
+        cd:usesResource ex:l9-cue-global,
+            ex:l9-heading-global,
+            ex:l9-media-nested-drift-f-test,
+            ex:l9-ref-nist-f-table ;
+        cd:usesScene ex:l9-scene-global .
+
+    ex:l9-step-heating a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 10 ;
+        cd:usesResource ex:l9-cue-heating,
+            ex:l9-formula-heating,
+            ex:l9-heading-heating,
+            ex:l9-media-nested-heating-fits,
+            ex:l9-ref-nist-f-table ;
+        cd:usesScene ex:l9-scene-heating .
+
+    ex:l9-step-interval-chapter a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 28 ;
+        cd:usesResource ex:l9-heading-interval-chapter ;
+        cd:usesScene ex:l9-scene-interval-chapter .
+
+    ex:l9-step-intervals a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 34 ;
+        cd:usesResource ex:l9-cue-intervals,
+            ex:l9-formula-intervals,
+            ex:l9-heading-intervals,
+            ex:l9-media-interval-worked,
+            ex:l9-ref-nist-mean,
+            ex:l9-ref-nist-prediction ;
+        cd:usesScene ex:l9-scene-intervals .
+
+
+    ex:l9-step-measure-at-fixed-time a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 16 ;
+        cd:usesResource ex:l9-cue-measure-at-fixed-time,
+            ex:l9-formula-measured-response,
+            ex:l9-heading-measure-at-fixed-time ;
+        cd:usesScene ex:l9-scene-measure-at-fixed-time .
+
+    ex:l9-step-nested a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 5 ;
+        cd:usesResource ex:l9-cue-nested,
+            ex:l9-heading-nested,
+            ex:l9-media-nested-drift-models,
+            ex:l9-ref-nist-f-table ;
+        cd:usesScene ex:l9-scene-nested .
+
+    ex:l9-step-propagate a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 30 ;
+        cd:usesResource ex:l9-cue-propagate,
+            ex:l9-formula-target-variance,
+            ex:l9-heading-propagate,
+            ex:l9-media-interval-targets,
+            ex:l9-ref-nist-mean ;
+        cd:usesScene ex:l9-scene-propagate .
+
+    ex:l9-step-question a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 15 ;
+        cd:usesResource ex:l9-cue-question,
+            ex:l9-heading-question,
+            ex:l9-media-drift-repeated-runs ;
+        cd:usesScene ex:l9-scene-question .
+
+    ex:l9-step-test-one a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 24 ;
+        cd:usesResource ex:l9-cue-test-one,
+            ex:l9-formula-t-stat-detector,
+            ex:l9-heading-test-one,
+            ex:l9-ref-nist-t-table ;
+        cd:usesScene ex:l9-scene-test-one .
+
+    ex:l9-step-title a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 1 ;
+        cd:usesResource ex:l9-heading-title ;
+        cd:usesScene ex:l9-scene-title .
+
+    ex:l9-step-unknown-covariance a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 19 ;
+        cd:usesResource ex:l9-cue-unknown-covariance,
+            ex:l9-formula-propagation,
+            ex:l9-heading-unknown-covariance,
+            ex:l9-media-propagate-error-covariance ;
+        cd:usesScene ex:l9-scene-unknown-covariance .
+
+    ex:l9-step-vectorize a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 33 ;
+        cd:usesResource ex:l9-cue-vectorize,
+            ex:l9-formula-pi-covariance,
+            ex:l9-heading-vectorize,
+            ex:l9-media-interval-grid,
+            ex:l9-ref-nist-prediction ;
+        cd:usesScene ex:l9-scene-vectorize .
+
+    ex:l9-step-heating-borderline a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 11 ;
+        cd:usesResource ex:l9-cue-heating-borderline,
+            ex:l9-formula-heating-borderline,
+            ex:l9-heading-heating-borderline,
+            ex:l9-media-nested-heating-borderline,
+            ex:l9-ref-nist-f-table ;
+        cd:usesScene ex:l9-scene-heating-borderline .
+
+
+    ex:l9-step-model-scenario a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 4 ;
+        cd:usesResource ex:l9-heading-model-scenario,
+            ex:l9-media-model-test-scenario,
+            ex:l9-formula-nested-f,
+            ex:l9-cue-model-scenario ;
+        cd:usesScene ex:l9-scene-model-scenario .
+
+    ex:l9-step-partial-context a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 9 ;
+        cd:usesResource ex:l9-heading-partial-context,
+            ex:l9-media-partial-model-scenario,
+            ex:l9-cue-partial-context ;
+        cd:usesScene ex:l9-scene-partial-context .
+
+    ex:l9-step-coeff-context a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 14 ;
+        cd:usesResource ex:l9-heading-coeff-context,
+            ex:l9-media-coefficient-test-scenario,
+            ex:l9-formula-t-stat,
+            ex:l9-cue-coeff-context ;
+        cd:usesScene ex:l9-scene-coeff-context .
+
+    ex:l9-step-test-heating a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 25 ;
+        cd:usesResource ex:l9-heading-test-heating,
+            ex:l9-media-coefficient-tests-heating,
+            ex:l9-formula-t-stat,
+            ex:l9-cue-test-heating,
+            ex:l9-ref-nist-t-table ;
+        cd:usesScene ex:l9-scene-test-heating .
+
+
+    ex:l9-step-build-strategy a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 27 ;
+        cd:usesResource ex:l9-heading-build-strategy,
+            ex:l9-media-model-building-strategy,
+            ex:l9-cue-build-strategy,
+            ex:l9-ref-nist-model-validation,
+            ex:l9-ref-nist-holdout ;
+        cd:usesScene ex:l9-scene-build-strategy .
+
+
+    ex:l9-step-anova-table a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 8 ;
+        cd:usesResource ex:l9-cue-anova,
+            ex:l9-formula-anova,
+            ex:l9-heading-anova-table,
+            ex:l9-media-anova-recovery-all-samples,
+            ex:l9-ref-nist-anova-calculation ;
+        cd:usesScene ex:l9-scene-anova-table .
+
+
+
+
+
+    ex:l9-step-prediction-chapter a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 32 ;
+        cd:usesResource ex:l9-heading-prediction-chapter ;
+        cd:usesScene ex:l9-scene-prediction-chapter .
+
+
+    ex:l9-step-ci-matrix a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 29 ;
+        cd:usesResource ex:l9-cue-ci-matrix,
+            ex:l9-formula-ci-design-covariance,
+            ex:l9-heading-ci-matrix,
+            ex:l9-media-interval-full-matrix,
+            ex:l9-ref-nist-mean ;
+        cd:usesScene ex:l9-scene-ci-matrix .
+
+
+    ex:l9-step-orientation a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 2 ;
+        cd:usesResource ex:l9-heading-orientation, ex:l9-media-regression-ii-intro ;
+        cd:usesScene ex:l9-scene-orientation .
+
+
+    ex:l9-step-f-recap a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 12 ;
+        cd:usesResource ex:l9-heading-f-recap, ex:l9-media-f-test-recap ;
+        cd:usesScene ex:l9-scene-f-recap .
+}
+
+<https://w3id.org/project-chemie-digital/graph/specifications/course-scale> {
+    ex:teaching-offering-chemometrics-applied-statistics
+        cd:hasUnitPlacement ex:unit-placement-chemometrics-regression-uncertainty .
+    ex:offering-section-chemometrics-data-modeling
+        cd:groupsUnitPlacement ex:unit-placement-chemometrics-regression-uncertainty .
+    ex:unit-placement-chemometrics-regression-uncertainty a cd:UnitPlacement ;
+        cd:position 100 ;
+        cd:placesLearningUnit ex:l9-unit .
+
+    ex:l9-offering-local a cd:TeachingOffering ;
+        skos:prefLabel "Level 9 · local authoring only"@en ;
+        cd:authoredResource true ;
+        cd:hasUnitPlacement ex:l9-placement-local .
+
+    ex:l9-placement-local a cd:UnitPlacement ;
+        cd:authoredResource true ;
+        cd:placesLearningUnit ex:l9-unit ;
+        cd:position 1 .
+
+    ex:l9-unit a cd:LearningUnit ;
+        skos:prefLabel "Linear Regression II"@en ;
+        cd:authoredResource true ;
+        cd:hasFocusConcept ex:l9-topic .
+
+}
+
+<https://w3id.org/project-chemie-digital/graph/specifications/course-world-artwork> {
+    ex:l9-unit cd:hasThumbnail ex:world-regression-uncertainty-art .
+    ex:world-regression-uncertainty-art a cd:MediaAsset ;
+        cd:uri "/course-world/regression-uncertainty.svg"^^xsd:anyURI ;
+        cd:mediaType "image/svg+xml" ;
+        cd:alternativeText "A floating laboratory island with fitted measurements, a narrow confidence band and a wider prediction band on the monitor."@en ;
+        cd:authoredResource true .
+}

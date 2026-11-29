@@ -411,8 +411,10 @@ test("generated Chemometrics runtime exposes section-aware 1.1 regions with exac
   );
   assert.equal(new Set(grouped).size, grouped.length);
   const modeling = documentValue.sections.find((section) => section.id.endsWith("/offering-section-chemometrics-data-modeling"))!;
-  assert.equal(modeling.placementIds.length, 1);
-  assert.match(modeling.placementIds[0]!, /\/unit-placement-chemometrics-linear-regression$/u);
+  assert.deepEqual(
+    modeling.placementIds.map((id) => id.split("/").at(-1)),
+    ["unit-placement-chemometrics-linear-regression", "unit-placement-chemometrics-regression-uncertainty"],
+  );
   assert.equal(documentValue.sections.filter((section) => section.placementIds.length === 0).length, 3);
 });
 

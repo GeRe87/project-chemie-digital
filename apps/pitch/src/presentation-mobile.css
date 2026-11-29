@@ -15,6 +15,22 @@
 }
 
 .pcd-rule-dialog.pcd-symbol-dialog { width: min(75rem, 94vw); }
+.reveal .pcd-stage-symbols {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.25rem;
+  padding: .25rem .65rem;
+  vertical-align: middle;
+  border: 1px solid var(--pcd-border);
+  border-radius: .35rem;
+  color: var(--pcd-foreground);
+  background: var(--pcd-panel-background);
+  font: 600 1rem/1.2 system-ui, sans-serif;
+  cursor: pointer;
+}
+.reveal .pcd-stage-symbols:focus-visible { outline: 3px solid var(--pcd-accent); }
+.pcd-symbol-dialog-content:not(:has(.pcd-symbol-equation)) { grid-template-columns: minmax(0, 1fr); }
+@media print { .pcd-stage-symbols { display: none !important; } }
 .pcd-symbol-dialog-content {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
@@ -114,8 +130,22 @@
     margin: .3rem 0;
   }
   body.pcd-regression-lecture.pcd-native-mobile .reveal .slides section[data-composition] .media-reference[data-dense-svg="true"]:not(:has([data-teaching-orbit])) > .teaching-svg {
-    min-width: 60rem;
+    min-width: max(60rem, var(--pcd-portrait-svg-width, 0px));
     max-width: none !important;
+  }
+  body.pcd-regression-uncertainty.pcd-native-mobile #pitch-slides > section[data-stage-lock="true"] {
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    overscroll-behavior: contain;
+  }
+  body.pcd-regression-uncertainty.pcd-native-mobile .reveal .slides section[data-composition] > :is(h1, h2) {
+    padding-inline-end: 2.4rem;
+  }
+  html:not(.print-pdf) body.pcd-regression-uncertainty.pcd-native-mobile .reveal .slides section[data-composition]
+    > :is(.scene-references, .pcd-slide-footer) {
+    position: static !important;
+    width: auto !important;
+    margin-block: .75rem 0;
   }
 }
 

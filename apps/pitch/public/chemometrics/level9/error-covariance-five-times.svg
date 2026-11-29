@@ -1,0 +1,349 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 432" data-teaching-stage-count="4" data-teaching-stage-mode="exclusive">
+  <g data-svg-stage="0" display="none">
+    <text x="95" y="53" font-family="system-ui,sans-serif" font-size="23" fill="#163349" font-weight="650" text-anchor="start">Time of measurement (min)</text>
+    <text x="476" y="112" font-family="system-ui,sans-serif" font-size="28" fill="#163349" font-weight="750" text-anchor="start">Can we work with one run?</text>
+    <text x="476" y="163" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">Five times give five variances and</text>
+    <text x="476" y="198" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">ten distinct pairwise covariances.</text>
+    <text x="119" y="99" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">0</text>
+    <text x="55" y="157" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">0</text>
+    <rect x="91" y="123" width="56" height="48" rx="8" fill="#e9def2"/>
+    <text x="119" y="156" font-family="system-ui,sans-serif" font-size="26" fill="#604493" font-weight="740" text-anchor="middle">?</text>
+    <rect x="156" y="123" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="184" y="156" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <rect x="221" y="123" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="249" y="156" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <rect x="286" y="123" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="314" y="156" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <rect x="351" y="123" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="379" y="156" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <text x="184" y="99" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">1</text>
+    <text x="55" y="218" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">1</text>
+    <rect x="91" y="184" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="119" y="217" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <rect x="156" y="184" width="56" height="48" rx="8" fill="#e9def2"/>
+    <text x="184" y="217" font-family="system-ui,sans-serif" font-size="26" fill="#604493" font-weight="740" text-anchor="middle">?</text>
+    <rect x="221" y="184" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="249" y="217" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <rect x="286" y="184" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="314" y="217" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <rect x="351" y="184" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="379" y="217" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <text x="249" y="99" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">2</text>
+    <text x="55" y="279" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">2</text>
+    <rect x="91" y="245" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="119" y="278" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <rect x="156" y="245" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="184" y="278" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <rect x="221" y="245" width="56" height="48" rx="8" fill="#e9def2"/>
+    <text x="249" y="278" font-family="system-ui,sans-serif" font-size="26" fill="#604493" font-weight="740" text-anchor="middle">?</text>
+    <rect x="286" y="245" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="314" y="278" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <rect x="351" y="245" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="379" y="278" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <text x="314" y="99" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">3</text>
+    <text x="55" y="340" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">3</text>
+    <rect x="91" y="306" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="119" y="339" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <rect x="156" y="306" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="184" y="339" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <rect x="221" y="306" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="249" y="339" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <rect x="286" y="306" width="56" height="48" rx="8" fill="#e9def2"/>
+    <text x="314" y="339" font-family="system-ui,sans-serif" font-size="26" fill="#604493" font-weight="740" text-anchor="middle">?</text>
+    <rect x="351" y="306" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="379" y="339" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <text x="379" y="99" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">4</text>
+    <text x="55" y="401" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">4</text>
+    <rect x="91" y="367" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="119" y="400" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <rect x="156" y="367" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="184" y="400" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <rect x="221" y="367" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="249" y="400" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <rect x="286" y="367" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="314" y="400" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">?</text>
+    <rect x="351" y="367" width="56" height="48" rx="8" fill="#e9def2"/>
+    <text x="379" y="400" font-family="system-ui,sans-serif" font-size="26" fill="#604493" font-weight="740" text-anchor="middle">?</text>
+    <rect x="476" y="238" width="21" height="21" rx="8" fill="#b8a6d4"/>
+    <text x="511" y="256" font-family="system-ui,sans-serif" font-size="24" fill="#604493" font-weight="660" text-anchor="start">Diagonal → variance at one time</text>
+    <rect x="476" y="296" width="21" height="21" rx="8" fill="#9cced2"/>
+    <text x="511" y="314" font-family="system-ui,sans-serif" font-size="24" fill="#13677e" font-weight="660" text-anchor="start">Off-diagonal → covariance of a pair</text>
+    <text x="476" y="386" font-family="system-ui,sans-serif" font-size="23" fill="#a14518" font-weight="650">We need assumptions to reduce these unknowns.</text>
+  </g>
+  <g data-svg-stage="1" display="none">
+    <text x="95" y="53" font-family="system-ui,sans-serif" font-size="23" fill="#163349" font-weight="650" text-anchor="start">Time of measurement (min)</text>
+    <text x="476" y="112" font-family="system-ui,sans-serif" font-size="28" fill="#163349" font-weight="750" text-anchor="start">1. Zero covariance between times</text>
+    <text x="476" y="163" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">Set the off-diagonal entries to zero.</text>
+    <text x="476" y="198" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">The five variances can still differ.</text>
+    <text x="119" y="99" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">0</text>
+    <text x="55" y="157" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">0</text>
+    <rect x="91" y="123" width="56" height="48" rx="8" fill="#e9def2"/>
+    <text x="119" y="156" font-family="system-ui,sans-serif" font-size="26" fill="#604493" font-weight="740" text-anchor="middle">?</text>
+    <rect x="156" y="123" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="184" y="156" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="221" y="123" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="249" y="156" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="286" y="123" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="314" y="156" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="351" y="123" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="379" y="156" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <text x="184" y="99" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">1</text>
+    <text x="55" y="218" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">1</text>
+    <rect x="91" y="184" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="119" y="217" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="156" y="184" width="56" height="48" rx="8" fill="#e9def2"/>
+    <text x="184" y="217" font-family="system-ui,sans-serif" font-size="26" fill="#604493" font-weight="740" text-anchor="middle">?</text>
+    <rect x="221" y="184" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="249" y="217" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="286" y="184" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="314" y="217" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="351" y="184" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="379" y="217" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <text x="249" y="99" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">2</text>
+    <text x="55" y="279" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">2</text>
+    <rect x="91" y="245" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="119" y="278" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="156" y="245" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="184" y="278" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="221" y="245" width="56" height="48" rx="8" fill="#e9def2"/>
+    <text x="249" y="278" font-family="system-ui,sans-serif" font-size="26" fill="#604493" font-weight="740" text-anchor="middle">?</text>
+    <rect x="286" y="245" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="314" y="278" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="351" y="245" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="379" y="278" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <text x="314" y="99" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">3</text>
+    <text x="55" y="340" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">3</text>
+    <rect x="91" y="306" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="119" y="339" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="156" y="306" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="184" y="339" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="221" y="306" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="249" y="339" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="286" y="306" width="56" height="48" rx="8" fill="#e9def2"/>
+    <text x="314" y="339" font-family="system-ui,sans-serif" font-size="26" fill="#604493" font-weight="740" text-anchor="middle">?</text>
+    <rect x="351" y="306" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="379" y="339" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <text x="379" y="99" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">4</text>
+    <text x="55" y="401" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">4</text>
+    <rect x="91" y="367" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="119" y="400" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="156" y="367" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="184" y="400" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="221" y="367" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="249" y="400" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="286" y="367" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="314" y="400" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="351" y="367" width="56" height="48" rx="8" fill="#e9def2"/>
+    <text x="379" y="400" font-family="system-ui,sans-serif" font-size="26" fill="#604493" font-weight="740" text-anchor="middle">?</text>
+    <rect x="476" y="238" width="21" height="21" rx="8" fill="#b8a6d4"/>
+    <text x="511" y="256" font-family="system-ui,sans-serif" font-size="24" fill="#604493" font-weight="660" text-anchor="start">Variances still unknown</text>
+    <rect x="476" y="296" width="21" height="21" rx="8" fill="#9cced2"/>
+    <text x="511" y="314" font-family="system-ui,sans-serif" font-size="24" fill="#13677e" font-weight="660" text-anchor="start">Zeros off the diagonal</text>
+  </g>
+  <g data-svg-stage="2" display="none">
+    <text x="95" y="53" font-family="system-ui,sans-serif" font-size="23" fill="#163349" font-weight="650" text-anchor="start">Time of measurement (min)</text>
+    <text x="476" y="112" font-family="system-ui,sans-serif" font-size="28" fill="#163349" font-weight="750" text-anchor="start">2. Same variance at every time</text>
+    <text x="476" y="163" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">This assumption is called homoscedasticity.</text>
+    <text x="476" y="198" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">One σ² fills the entire diagonal.</text>
+    <text x="119" y="99" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">0</text>
+    <text x="55" y="157" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">0</text>
+    <rect x="91" y="123" width="56" height="48" rx="8" fill="#e9def2"/>
+    <text x="119" y="156" font-family="system-ui,sans-serif" font-size="26" fill="#604493" font-weight="740" text-anchor="middle">σ²</text>
+    <rect x="156" y="123" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="184" y="156" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="221" y="123" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="249" y="156" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="286" y="123" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="314" y="156" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="351" y="123" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="379" y="156" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <text x="184" y="99" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">1</text>
+    <text x="55" y="218" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">1</text>
+    <rect x="91" y="184" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="119" y="217" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="156" y="184" width="56" height="48" rx="8" fill="#e9def2"/>
+    <text x="184" y="217" font-family="system-ui,sans-serif" font-size="26" fill="#604493" font-weight="740" text-anchor="middle">σ²</text>
+    <rect x="221" y="184" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="249" y="217" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="286" y="184" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="314" y="217" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="351" y="184" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="379" y="217" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <text x="249" y="99" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">2</text>
+    <text x="55" y="279" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">2</text>
+    <rect x="91" y="245" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="119" y="278" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="156" y="245" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="184" y="278" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="221" y="245" width="56" height="48" rx="8" fill="#e9def2"/>
+    <text x="249" y="278" font-family="system-ui,sans-serif" font-size="26" fill="#604493" font-weight="740" text-anchor="middle">σ²</text>
+    <rect x="286" y="245" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="314" y="278" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="351" y="245" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="379" y="278" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <text x="314" y="99" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">3</text>
+    <text x="55" y="340" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">3</text>
+    <rect x="91" y="306" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="119" y="339" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="156" y="306" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="184" y="339" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="221" y="306" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="249" y="339" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="286" y="306" width="56" height="48" rx="8" fill="#e9def2"/>
+    <text x="314" y="339" font-family="system-ui,sans-serif" font-size="26" fill="#604493" font-weight="740" text-anchor="middle">σ²</text>
+    <rect x="351" y="306" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="379" y="339" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <text x="379" y="99" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">4</text>
+    <text x="55" y="401" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="middle">4</text>
+    <rect x="91" y="367" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="119" y="400" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="156" y="367" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="184" y="400" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="221" y="367" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="249" y="400" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="286" y="367" width="56" height="48" rx="8" fill="#dceef5"/>
+    <text x="314" y="400" font-family="system-ui,sans-serif" font-size="26" fill="#13677e" font-weight="740" text-anchor="middle">0</text>
+    <rect x="351" y="367" width="56" height="48" rx="8" fill="#e9def2"/>
+    <text x="379" y="400" font-family="system-ui,sans-serif" font-size="26" fill="#604493" font-weight="740" text-anchor="middle">σ²</text>
+    <rect x="476" y="238" width="21" height="21" rx="8" fill="#b8a6d4"/>
+    <text x="511" y="256" font-family="system-ui,sans-serif" font-size="24" fill="#604493" font-weight="660" text-anchor="start">Same variance on the diagonal</text>
+    <rect x="476" y="296" width="21" height="21" rx="8" fill="#9cced2"/>
+    <text x="511" y="314" font-family="system-ui,sans-serif" font-size="24" fill="#13677e" font-weight="660" text-anchor="start">Zeros off the diagonal</text>
+  </g>
+  <g data-svg-stage="3" display="none">
+    <text x="52" y="77" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="760">Estimate the common variance from one run</text>
+    <text x="52" y="159" font-family="system-ui,sans-serif" font-size="39" fill="#604493" font-weight="750">Cov(ε ∣ X) = σ² Iₙ</text>
+    <text x="52" y="236" font-family="system-ui,sans-serif" font-size="35" fill="#13677e" font-weight="740">Estimated error covariance = MSE × Iₙ</text>
+    <text x="52" y="306" font-family="system-ui,sans-serif" font-size="26" fill="#163349" font-weight="500">MSE = eᵀe ÷ (n − p) = 0.033 mV² for the detector run.</text>
+    <text x="52" y="368" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500">Iₙ has one row per observation. e is the fitted residual column.</text>
+    <text x="52" y="404" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500">Here n = 5 observations and p = 2 fitted coefficients.</text>
+  </g>
+  <g data-svg-stage="4">
+    <text x="52" y="43" font-family="system-ui,sans-serif" font-size="30" fill="#163349" font-weight="750" text-anchor="start">The estimated and simulated error covariances</text>
+    <text x="52" y="75" font-family="system-ui,sans-serif" font-size="21" fill="#163349" font-weight="500" text-anchor="start">Rows and columns are measurement times in minutes. Entries are in mV².</text>
+    <text x="52" y="112" font-family="system-ui,sans-serif" font-size="22" fill="#163349" font-weight="730" text-anchor="start">One detector run · MSE × Iₙ</text>
+    <text x="111" y="144" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="middle">0</text>
+    <text x="52" y="177" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="start">0</text>
+    <rect x="72" y="151" width="78" height="34" rx="5" fill="#e9def2"/>
+    <text x="111" y="175" font-family="system-ui,sans-serif" font-size="19" fill="#604493" font-weight="700" text-anchor="middle">0.0330</text>
+    <rect x="158" y="151" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="197" y="175" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <rect x="244" y="151" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="283" y="175" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <rect x="330" y="151" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="369" y="175" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <rect x="416" y="151" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="455" y="175" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <text x="197" y="144" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="middle">1</text>
+    <text x="52" y="216" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="start">1</text>
+    <rect x="72" y="190" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="111" y="214" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <rect x="158" y="190" width="78" height="34" rx="5" fill="#e9def2"/>
+    <text x="197" y="214" font-family="system-ui,sans-serif" font-size="19" fill="#604493" font-weight="700" text-anchor="middle">0.0330</text>
+    <rect x="244" y="190" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="283" y="214" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <rect x="330" y="190" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="369" y="214" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <rect x="416" y="190" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="455" y="214" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <text x="283" y="144" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="middle">2</text>
+    <text x="52" y="255" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="start">2</text>
+    <rect x="72" y="229" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="111" y="253" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <rect x="158" y="229" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="197" y="253" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <rect x="244" y="229" width="78" height="34" rx="5" fill="#e9def2"/>
+    <text x="283" y="253" font-family="system-ui,sans-serif" font-size="19" fill="#604493" font-weight="700" text-anchor="middle">0.0330</text>
+    <rect x="330" y="229" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="369" y="253" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <rect x="416" y="229" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="455" y="253" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <text x="369" y="144" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="middle">3</text>
+    <text x="52" y="294" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="start">3</text>
+    <rect x="72" y="268" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="111" y="292" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <rect x="158" y="268" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="197" y="292" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <rect x="244" y="268" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="283" y="292" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <rect x="330" y="268" width="78" height="34" rx="5" fill="#e9def2"/>
+    <text x="369" y="292" font-family="system-ui,sans-serif" font-size="19" fill="#604493" font-weight="700" text-anchor="middle">0.0330</text>
+    <rect x="416" y="268" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="455" y="292" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <text x="455" y="144" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="middle">4</text>
+    <text x="52" y="333" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="start">4</text>
+    <rect x="72" y="307" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="111" y="331" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <rect x="158" y="307" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="197" y="331" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <rect x="244" y="307" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="283" y="331" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <rect x="330" y="307" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="369" y="331" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <rect x="416" y="307" width="78" height="34" rx="5" fill="#e9def2"/>
+    <text x="455" y="331" font-family="system-ui,sans-serif" font-size="19" fill="#604493" font-weight="700" text-anchor="middle">0.0330</text>
+    <text x="577" y="112" font-family="system-ui,sans-serif" font-size="22" fill="#163349" font-weight="730" text-anchor="start">1,000 simulated runs · sample covariance</text>
+    <text x="636" y="144" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="middle">0</text>
+    <text x="577" y="177" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="start">0</text>
+    <rect x="597" y="151" width="78" height="34" rx="5" fill="#e9def2"/>
+    <text x="636" y="175" font-family="system-ui,sans-serif" font-size="19" fill="#604493" font-weight="700" text-anchor="middle">0.0342</text>
+    <rect x="683" y="151" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="722" y="175" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">−0.0011</text>
+    <rect x="769" y="151" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="808" y="175" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">−0.0011</text>
+    <rect x="855" y="151" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="894" y="175" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0007</text>
+    <rect x="941" y="151" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="980" y="175" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">−0.0010</text>
+    <text x="722" y="144" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="middle">1</text>
+    <text x="577" y="216" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="start">1</text>
+    <rect x="597" y="190" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="636" y="214" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">−0.0011</text>
+    <rect x="683" y="190" width="78" height="34" rx="5" fill="#e9def2"/>
+    <text x="722" y="214" font-family="system-ui,sans-serif" font-size="19" fill="#604493" font-weight="700" text-anchor="middle">0.0353</text>
+    <rect x="769" y="190" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="808" y="214" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">−0.0005</text>
+    <rect x="855" y="190" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="894" y="214" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0013</text>
+    <rect x="941" y="190" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="980" y="214" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">−0.0013</text>
+    <text x="808" y="144" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="middle">2</text>
+    <text x="577" y="255" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="start">2</text>
+    <rect x="597" y="229" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="636" y="253" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">−0.0011</text>
+    <rect x="683" y="229" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="722" y="253" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">−0.0005</text>
+    <rect x="769" y="229" width="78" height="34" rx="5" fill="#e9def2"/>
+    <text x="808" y="253" font-family="system-ui,sans-serif" font-size="19" fill="#604493" font-weight="700" text-anchor="middle">0.0325</text>
+    <rect x="855" y="229" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="894" y="253" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">−0.0005</text>
+    <rect x="941" y="229" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="980" y="253" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0012</text>
+    <text x="894" y="144" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="middle">3</text>
+    <text x="577" y="294" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="start">3</text>
+    <rect x="597" y="268" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="636" y="292" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0007</text>
+    <rect x="683" y="268" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="722" y="292" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0013</text>
+    <rect x="769" y="268" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="808" y="292" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">−0.0005</text>
+    <rect x="855" y="268" width="78" height="34" rx="5" fill="#e9def2"/>
+    <text x="894" y="292" font-family="system-ui,sans-serif" font-size="19" fill="#604493" font-weight="700" text-anchor="middle">0.0302</text>
+    <rect x="941" y="268" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="980" y="292" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <text x="980" y="144" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="middle">4</text>
+    <text x="577" y="333" font-family="system-ui,sans-serif" font-size="19" fill="#163349" font-weight="600" text-anchor="start">4</text>
+    <rect x="597" y="307" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="636" y="331" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">−0.0010</text>
+    <rect x="683" y="307" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="722" y="331" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">−0.0013</text>
+    <rect x="769" y="307" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="808" y="331" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0012</text>
+    <rect x="855" y="307" width="78" height="34" rx="5" fill="#dceef5"/>
+    <text x="894" y="331" font-family="system-ui,sans-serif" font-size="19" fill="#13677e" font-weight="700" text-anchor="middle">0.0000</text>
+    <rect x="941" y="307" width="78" height="34" rx="5" fill="#e9def2"/>
+    <text x="980" y="331" font-family="system-ui,sans-serif" font-size="19" fill="#604493" font-weight="700" text-anchor="middle">0.0341</text>
+    <text x="52" y="376" font-family="system-ui,sans-serif" font-size="21" fill="#163349" font-weight="500" text-anchor="start">Simulated variances range from 0.0302 to 0.0353. Off-diagonal estimates are close to zero.</text>
+    <text x="52" y="408" font-family="system-ui,sans-serif" font-size="20" fill="#163349" font-weight="630" text-anchor="start">The simulation assumes independent errors with the same variance at every time.</text>
+  </g>
+</svg>

@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" data-teaching-stage-mode="exclusive" data-teaching-stage-count="2">
+<title>Estimating out-of-sample prediction error with a holdout set</title>
+<g font-family="system-ui,sans-serif">
+<g data-svg-stage="0" display="none">
+<text x="70" y="38" fill="#163349" font-size="19" font-weight="500" text-anchor="start">Temperature (°C)</text>
+<path d="M71 49V357H527" fill="none" stroke="#718b99" stroke-width="2"/>
+<path d="M71 338H527" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="61" y="344" fill="#163349" font-size="17" font-weight="500" text-anchor="end">20</text>
+<path d="M71 262H527" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="61" y="268" fill="#163349" font-size="17" font-weight="500" text-anchor="end">24</text>
+<path d="M71 186H527" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="61" y="192" fill="#163349" font-size="17" font-weight="500" text-anchor="end">28</text>
+<path d="M71 110H527" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="61" y="116" fill="#163349" font-size="17" font-weight="500" text-anchor="end">32</text>
+<text x="71" y="383" fill="#163349" font-size="17" font-weight="500" text-anchor="middle">0</text>
+<text x="185" y="383" fill="#163349" font-size="17" font-weight="500" text-anchor="middle">2</text>
+<text x="299" y="383" fill="#163349" font-size="17" font-weight="500" text-anchor="middle">4</text>
+<text x="413" y="383" fill="#163349" font-size="17" font-weight="500" text-anchor="middle">6</text>
+<text x="527" y="383" fill="#163349" font-size="17" font-weight="500" text-anchor="middle">8</text>
+<text x="299" y="413" fill="#163349" font-size="20" font-weight="500" text-anchor="middle">Heating time (min)</text>
+<circle cx="84.0" cy="441.0" r="6" fill="#13677e"/>
+<text x="99" y="448" fill="#13677e" font-size="18" font-weight="650" text-anchor="start">Fit measurements</text>
+<rect x="293" y="435" width="12" height="12" rx="7" fill="#a14518"/>
+<text x="319" y="448" fill="#a14518" font-size="18" font-weight="650" text-anchor="start">Test measurements</text>
+<circle cx="71.0" cy="333.2" r="6" fill="#13677e"/>
+<circle cx="128.0" cy="332.3" r="6" fill="#13677e"/>
+<circle cx="185.0" cy="305.7" r="6" fill="#13677e"/>
+<circle cx="242.0" cy="278.5" r="6" fill="#13677e"/>
+<circle cx="299.0" cy="258.2" r="6" fill="#13677e"/>
+<circle cx="356.0" cy="217.9" r="6" fill="#13677e"/>
+<circle cx="413.0" cy="166.0" r="6" fill="#13677e"/>
+<circle cx="470.0" cy="121.2" r="6" fill="#13677e"/>
+<circle cx="527.0" cy="60.2" r="6" fill="#13677e"/>
+<rect x="94.5" y="324.07000000000005" width="10" height="10" rx="7" fill="#a14518"/>
+<rect x="151.5" y="320.27" width="10" height="10" rx="7" fill="#a14518"/>
+<rect x="208.5" y="283.21999999999997" width="10" height="10" rx="7" fill="#a14518"/>
+<rect x="322.5" y="237.24" width="10" height="10" rx="7" fill="#a14518"/>
+<rect x="436.5" y="131.03000000000003" width="10" height="10" rx="7" fill="#a14518"/>
+<rect x="493.5" y="90.17999999999995" width="10" height="10" rx="7" fill="#a14518"/>
+<text x="579" y="64" fill="#163349" font-size="26" font-weight="750" text-anchor="start">1  Split before choosing a model</text>
+<rect x="579" y="94" width="478" height="103" rx="7" fill="#dceef5"/>
+<text x="599" y="128" fill="#13677e" font-size="24" font-weight="750" text-anchor="start">Training set   9 of 15  (60%)</text>
+<text x="599" y="159" fill="#13677e" font-size="20" font-weight="500" text-anchor="start">Use these runs to choose and fit the model.</text>
+<rect x="579" y="214" width="478" height="103" rx="7" fill="#fae8dd"/>
+<text x="599" y="248" fill="#a14518" font-size="24" font-weight="750" text-anchor="start">Test set   6 of 15  (40%)</text>
+<text x="599" y="279" fill="#a14518" font-size="20" font-weight="500" text-anchor="start">Reserve these runs for the final check.</text>
+</g>
+<g data-svg-stage="1" display="none">
+<text x="70" y="38" fill="#163349" font-size="19" font-weight="500" text-anchor="start">Temperature (°C)</text>
+<path d="M71 49V357H527" fill="none" stroke="#718b99" stroke-width="2"/>
+<path d="M71 338H527" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="61" y="344" fill="#163349" font-size="17" font-weight="500" text-anchor="end">20</text>
+<path d="M71 262H527" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="61" y="268" fill="#163349" font-size="17" font-weight="500" text-anchor="end">24</text>
+<path d="M71 186H527" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="61" y="192" fill="#163349" font-size="17" font-weight="500" text-anchor="end">28</text>
+<path d="M71 110H527" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="61" y="116" fill="#163349" font-size="17" font-weight="500" text-anchor="end">32</text>
+<text x="71" y="383" fill="#163349" font-size="17" font-weight="500" text-anchor="middle">0</text>
+<text x="185" y="383" fill="#163349" font-size="17" font-weight="500" text-anchor="middle">2</text>
+<text x="299" y="383" fill="#163349" font-size="17" font-weight="500" text-anchor="middle">4</text>
+<text x="413" y="383" fill="#163349" font-size="17" font-weight="500" text-anchor="middle">6</text>
+<text x="527" y="383" fill="#163349" font-size="17" font-weight="500" text-anchor="middle">8</text>
+<text x="299" y="413" fill="#163349" font-size="20" font-weight="500" text-anchor="middle">Heating time (min)</text>
+<circle cx="84.0" cy="441.0" r="6" fill="#13677e"/>
+<text x="99" y="448" fill="#13677e" font-size="18" font-weight="650" text-anchor="start">Fit measurements</text>
+<rect x="293" y="435" width="12" height="12" rx="7" fill="#a14518"/>
+<text x="319" y="448" fill="#a14518" font-size="18" font-weight="650" text-anchor="start">Test measurements</text>
+<path d="M71.0,335.9 L76.7,335.2 L82.4,334.4 L88.1,333.5 L93.8,332.6 L99.5,331.6 L105.2,330.5 L110.9,329.4 L116.6,328.2 L122.3,326.9 L128.0,325.6 L133.7,324.2 L139.4,322.7 L145.1,321.2 L150.8,319.6 L156.5,317.9 L162.2,316.1 L167.9,314.3 L173.6,312.4 L179.3,310.4 L185.0,308.4 L190.7,306.3 L196.4,304.1 L202.1,301.9 L207.8,299.6 L213.5,297.2 L219.2,294.8 L224.9,292.3 L230.6,289.7 L236.3,287.1 L242.0,284.3 L247.7,281.5 L253.4,278.7 L259.1,275.8 L264.8,272.8 L270.5,269.7 L276.2,266.6 L281.9,263.4 L287.6,260.1 L293.3,256.8 L299.0,253.4 L304.7,249.9 L310.4,246.3 L316.1,242.7 L321.8,239.0 L327.5,235.3 L333.2,231.5 L338.9,227.6 L344.6,223.6 L350.3,219.6 L356.0,215.5 L361.7,211.3 L367.4,207.1 L373.1,202.8 L378.8,198.4 L384.5,194.0 L390.2,189.5 L395.9,184.9 L401.6,180.2 L407.3,175.5 L413.0,170.7 L418.7,165.9 L424.4,160.9 L430.1,156.0 L435.8,150.9 L441.5,145.8 L447.2,140.6 L452.9,135.3 L458.6,129.9 L464.3,124.5 L470.0,119.1 L475.7,113.5 L481.4,107.9 L487.1,102.2 L492.8,96.5 L498.5,90.6 L504.2,84.8 L509.9,78.8 L515.6,72.8 L521.3,66.7 L527.0,60.5" fill="none" stroke="#604493" stroke-width="3"/>
+<circle cx="71.0" cy="333.2" r="6" fill="#13677e"/>
+<circle cx="128.0" cy="332.3" r="6" fill="#13677e"/>
+<circle cx="185.0" cy="305.7" r="6" fill="#13677e"/>
+<circle cx="242.0" cy="278.5" r="6" fill="#13677e"/>
+<circle cx="299.0" cy="258.2" r="6" fill="#13677e"/>
+<circle cx="356.0" cy="217.9" r="6" fill="#13677e"/>
+<circle cx="413.0" cy="166.0" r="6" fill="#13677e"/>
+<circle cx="470.0" cy="121.2" r="6" fill="#13677e"/>
+<circle cx="527.0" cy="60.2" r="6" fill="#13677e"/>
+<path d="M99.5,329.07000000000005V331.60024891774924" fill="none" stroke="#a14518" stroke-width="3"/>
+<path d="M156.5,325.27V317.86637445887476" fill="none" stroke="#a14518" stroke-width="3"/>
+<path d="M213.5,288.21999999999997V297.2365692640695" fill="none" stroke="#a14518" stroke-width="3"/>
+<path d="M327.5,242.24V235.28916666666692" fill="none" stroke="#a14518" stroke-width="3"/>
+<path d="M441.5,136.03000000000003V145.7580411255416" fill="none" stroke="#a14518" stroke-width="3"/>
+<path d="M498.5,95.17999999999995V90.64858225108298" fill="none" stroke="#a14518" stroke-width="3"/>
+<path d="M93.5,331.60024891774924h12" fill="none" stroke="#604493" stroke-width="2.5"/>
+<path d="M150.5,317.86637445887476h12" fill="none" stroke="#604493" stroke-width="2.5"/>
+<path d="M207.5,297.2365692640695h12" fill="none" stroke="#604493" stroke-width="2.5"/>
+<path d="M321.5,235.28916666666692h12" fill="none" stroke="#604493" stroke-width="2.5"/>
+<path d="M435.5,145.7580411255416h12" fill="none" stroke="#604493" stroke-width="2.5"/>
+<path d="M492.5,90.64858225108298h12" fill="none" stroke="#604493" stroke-width="2.5"/>
+<rect x="94.5" y="324.07000000000005" width="10" height="10" rx="7" fill="#a14518"/>
+<rect x="151.5" y="320.27" width="10" height="10" rx="7" fill="#a14518"/>
+<rect x="208.5" y="283.21999999999997" width="10" height="10" rx="7" fill="#a14518"/>
+<rect x="322.5" y="237.24" width="10" height="10" rx="7" fill="#a14518"/>
+<rect x="436.5" y="131.03000000000003" width="10" height="10" rx="7" fill="#a14518"/>
+<rect x="493.5" y="90.17999999999995" width="10" height="10" rx="7" fill="#a14518"/>
+<text x="579" y="64" fill="#163349" font-size="24" font-weight="750" text-anchor="start">2  Fit on nine runs, then freeze the curve</text>
+<rect x="579" y="94" width="478" height="112" rx="7" fill="#e9def2"/>
+<text x="599" y="128" fill="#604493" font-size="24" font-weight="750" text-anchor="start">Quadratic fit</text>
+<text x="599" y="159" fill="#604493" font-size="20" font-weight="500" text-anchor="start">Predict at each of the six held-out times.</text>
+<rect x="579" y="224" width="478" height="134" rx="7" fill="#fae8dd"/>
+<text x="599" y="258" fill="#a14518" font-size="24" font-weight="750" text-anchor="start">Example at 2.5 min</text>
+<text x="599" y="289" fill="#a14518" font-size="20" font-weight="500" text-anchor="start">Measured 22.62 °C − predicted 22.145 °C</text>
+<text x="599" y="317" fill="#a14518" font-size="20" font-weight="500" text-anchor="start">Prediction error ≈ +0.475 °C</text>
+</g>
+<g data-svg-stage="2">
+<text x="70" y="38" fill="#163349" font-size="19" font-weight="500" text-anchor="start">Temperature (°C)</text>
+<path d="M71 49V357H527" fill="none" stroke="#718b99" stroke-width="2"/>
+<path d="M71 338H527" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="61" y="344" fill="#163349" font-size="17" font-weight="500" text-anchor="end">20</text>
+<path d="M71 262H527" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="61" y="268" fill="#163349" font-size="17" font-weight="500" text-anchor="end">24</text>
+<path d="M71 186H527" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="61" y="192" fill="#163349" font-size="17" font-weight="500" text-anchor="end">28</text>
+<path d="M71 110H527" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="61" y="116" fill="#163349" font-size="17" font-weight="500" text-anchor="end">32</text>
+<text x="71" y="383" fill="#163349" font-size="17" font-weight="500" text-anchor="middle">0</text>
+<text x="185" y="383" fill="#163349" font-size="17" font-weight="500" text-anchor="middle">2</text>
+<text x="299" y="383" fill="#163349" font-size="17" font-weight="500" text-anchor="middle">4</text>
+<text x="413" y="383" fill="#163349" font-size="17" font-weight="500" text-anchor="middle">6</text>
+<text x="527" y="383" fill="#163349" font-size="17" font-weight="500" text-anchor="middle">8</text>
+<text x="299" y="413" fill="#163349" font-size="20" font-weight="500" text-anchor="middle">Heating time (min)</text>
+<circle cx="84.0" cy="441.0" r="6" fill="#13677e"/>
+<text x="99" y="448" fill="#13677e" font-size="18" font-weight="650" text-anchor="start">Fit measurements</text>
+<rect x="293" y="435" width="12" height="12" rx="7" fill="#a14518"/>
+<text x="319" y="448" fill="#a14518" font-size="18" font-weight="650" text-anchor="start">Test measurements</text>
+<path d="M71.0,335.9 L76.7,335.2 L82.4,334.4 L88.1,333.5 L93.8,332.6 L99.5,331.6 L105.2,330.5 L110.9,329.4 L116.6,328.2 L122.3,326.9 L128.0,325.6 L133.7,324.2 L139.4,322.7 L145.1,321.2 L150.8,319.6 L156.5,317.9 L162.2,316.1 L167.9,314.3 L173.6,312.4 L179.3,310.4 L185.0,308.4 L190.7,306.3 L196.4,304.1 L202.1,301.9 L207.8,299.6 L213.5,297.2 L219.2,294.8 L224.9,292.3 L230.6,289.7 L236.3,287.1 L242.0,284.3 L247.7,281.5 L253.4,278.7 L259.1,275.8 L264.8,272.8 L270.5,269.7 L276.2,266.6 L281.9,263.4 L287.6,260.1 L293.3,256.8 L299.0,253.4 L304.7,249.9 L310.4,246.3 L316.1,242.7 L321.8,239.0 L327.5,235.3 L333.2,231.5 L338.9,227.6 L344.6,223.6 L350.3,219.6 L356.0,215.5 L361.7,211.3 L367.4,207.1 L373.1,202.8 L378.8,198.4 L384.5,194.0 L390.2,189.5 L395.9,184.9 L401.6,180.2 L407.3,175.5 L413.0,170.7 L418.7,165.9 L424.4,160.9 L430.1,156.0 L435.8,150.9 L441.5,145.8 L447.2,140.6 L452.9,135.3 L458.6,129.9 L464.3,124.5 L470.0,119.1 L475.7,113.5 L481.4,107.9 L487.1,102.2 L492.8,96.5 L498.5,90.6 L504.2,84.8 L509.9,78.8 L515.6,72.8 L521.3,66.7 L527.0,60.5" fill="none" stroke="#604493" stroke-width="3"/>
+<circle cx="71.0" cy="333.2" r="6" fill="#13677e"/>
+<circle cx="128.0" cy="332.3" r="6" fill="#13677e"/>
+<circle cx="185.0" cy="305.7" r="6" fill="#13677e"/>
+<circle cx="242.0" cy="278.5" r="6" fill="#13677e"/>
+<circle cx="299.0" cy="258.2" r="6" fill="#13677e"/>
+<circle cx="356.0" cy="217.9" r="6" fill="#13677e"/>
+<circle cx="413.0" cy="166.0" r="6" fill="#13677e"/>
+<circle cx="470.0" cy="121.2" r="6" fill="#13677e"/>
+<circle cx="527.0" cy="60.2" r="6" fill="#13677e"/>
+<path d="M99.5,329.07000000000005V331.60024891774924" fill="none" stroke="#a14518" stroke-width="3"/>
+<path d="M156.5,325.27V317.86637445887476" fill="none" stroke="#a14518" stroke-width="3"/>
+<path d="M213.5,288.21999999999997V297.2365692640695" fill="none" stroke="#a14518" stroke-width="3"/>
+<path d="M327.5,242.24V235.28916666666692" fill="none" stroke="#a14518" stroke-width="3"/>
+<path d="M441.5,136.03000000000003V145.7580411255416" fill="none" stroke="#a14518" stroke-width="3"/>
+<path d="M498.5,95.17999999999995V90.64858225108298" fill="none" stroke="#a14518" stroke-width="3"/>
+<path d="M93.5,331.60024891774924h12" fill="none" stroke="#604493" stroke-width="2.5"/>
+<path d="M150.5,317.86637445887476h12" fill="none" stroke="#604493" stroke-width="2.5"/>
+<path d="M207.5,297.2365692640695h12" fill="none" stroke="#604493" stroke-width="2.5"/>
+<path d="M321.5,235.28916666666692h12" fill="none" stroke="#604493" stroke-width="2.5"/>
+<path d="M435.5,145.7580411255416h12" fill="none" stroke="#604493" stroke-width="2.5"/>
+<path d="M492.5,90.64858225108298h12" fill="none" stroke="#604493" stroke-width="2.5"/>
+<rect x="94.5" y="324.07000000000005" width="10" height="10" rx="7" fill="#a14518"/>
+<rect x="151.5" y="320.27" width="10" height="10" rx="7" fill="#a14518"/>
+<rect x="208.5" y="283.21999999999997" width="10" height="10" rx="7" fill="#a14518"/>
+<rect x="322.5" y="237.24" width="10" height="10" rx="7" fill="#a14518"/>
+<rect x="436.5" y="131.03000000000003" width="10" height="10" rx="7" fill="#a14518"/>
+<rect x="493.5" y="90.17999999999995" width="10" height="10" rx="7" fill="#a14518"/>
+<text x="579" y="48" fill="#163349" font-size="24" font-weight="750" text-anchor="start">3  Score the six unseen measurements</text>
+<text x="593" y="90" fill="#163349" font-size="18" font-weight="750" text-anchor="start">min</text>
+<text x="741" y="90" fill="#163349" font-size="18" font-weight="750" text-anchor="end">Measured</text>
+<text x="905" y="90" fill="#163349" font-size="18" font-weight="750" text-anchor="end">Predicted</text>
+<text x="1041" y="90" fill="#163349" font-size="18" font-weight="750" text-anchor="end">Error</text>
+<text x="1041" y="114" fill="#163349" font-size="16" font-weight="500" text-anchor="end">Temperatures and errors in °C</text>
+<path d="M579 126H1057" fill="none" stroke="#718b99" stroke-width="1"/>
+<text x="593" y="152" fill="#163349" font-size="19" font-weight="500" text-anchor="start">0.5</text>
+<text x="741" y="152" fill="#163349" font-size="19" font-weight="500" text-anchor="end">20.47</text>
+<text x="905" y="152" fill="#163349" font-size="19" font-weight="500" text-anchor="end">20.337</text>
+<text x="1041" y="152" fill="#a14518" font-size="19" font-weight="500" text-anchor="end">+0.133</text>
+<text x="593" y="179" fill="#163349" font-size="19" font-weight="500" text-anchor="start">1.5</text>
+<text x="741" y="179" fill="#163349" font-size="19" font-weight="500" text-anchor="end">20.67</text>
+<text x="905" y="179" fill="#163349" font-size="19" font-weight="500" text-anchor="end">21.060</text>
+<text x="1041" y="179" fill="#a14518" font-size="19" font-weight="500" text-anchor="end">−0.390</text>
+<rect x="579" y="186" width="478" height="26" rx="7" fill="#fae8dd"/>
+<text x="593" y="206" fill="#163349" font-size="19" font-weight="700" text-anchor="start">2.5</text>
+<text x="741" y="206" fill="#163349" font-size="19" font-weight="700" text-anchor="end">22.62</text>
+<text x="905" y="206" fill="#163349" font-size="19" font-weight="700" text-anchor="end">22.145</text>
+<text x="1041" y="206" fill="#a14518" font-size="19" font-weight="700" text-anchor="end">+0.475</text>
+<text x="593" y="233" fill="#163349" font-size="19" font-weight="500" text-anchor="start">4.5</text>
+<text x="741" y="233" fill="#163349" font-size="19" font-weight="500" text-anchor="end">25.04</text>
+<text x="905" y="233" fill="#163349" font-size="19" font-weight="500" text-anchor="end">25.406</text>
+<text x="1041" y="233" fill="#a14518" font-size="19" font-weight="500" text-anchor="end">−0.366</text>
+<text x="593" y="260" fill="#163349" font-size="19" font-weight="500" text-anchor="start">6.5</text>
+<text x="741" y="260" fill="#163349" font-size="19" font-weight="500" text-anchor="end">30.63</text>
+<text x="905" y="260" fill="#163349" font-size="19" font-weight="500" text-anchor="end">30.118</text>
+<text x="1041" y="260" fill="#a14518" font-size="19" font-weight="500" text-anchor="end">+0.512</text>
+<text x="593" y="287" fill="#163349" font-size="19" font-weight="500" text-anchor="start">7.5</text>
+<text x="741" y="287" fill="#163349" font-size="19" font-weight="500" text-anchor="end">32.78</text>
+<text x="905" y="287" fill="#163349" font-size="19" font-weight="500" text-anchor="end">33.018</text>
+<text x="1041" y="287" fill="#a14518" font-size="19" font-weight="500" text-anchor="end">−0.238</text>
+<rect x="579" y="307" width="478" height="115" rx="7" fill="#fae8dd"/>
+<text x="599" y="341" fill="#a14518" font-size="24" font-weight="750" text-anchor="start">Test RMSE   0.376 °C</text>
+<text x="599" y="372" fill="#a14518" font-size="20" font-weight="500" text-anchor="start">Square errors and add them   0.8476 °C²</text>
+<text x="599" y="400" fill="#a14518" font-size="20" font-weight="500" text-anchor="start">Divide by 6, then take the square root.</text>
+</g>
+</g>
+</svg>

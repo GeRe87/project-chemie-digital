@@ -120,7 +120,7 @@ html:not(.print-pdf) .reveal .slides section[data-scene-view-tabs="true"] > [dat
 
 /* A single image in the active visual tab fills the available stage. */
 @media screen {
-  html:not(.print-pdf) .reveal .slides section[data-composition-profile="visual-formula"]
+  html:not(.print-pdf) .reveal .slides section:is([data-composition-profile="visual-formula"],[data-composition-profile="visual-comparison"])
     > [data-scene-view-active="true"] > figure.media-reference[data-media-type^="image/"]:only-child {
     display: flex;
     flex-direction: column;
@@ -130,7 +130,7 @@ html:not(.print-pdf) .reveal .slides section[data-scene-view-tabs="true"] > [dat
     max-width: none;
     margin: 0;
   }
-  html:not(.print-pdf) .reveal .slides section[data-composition-profile="visual-formula"]
+  html:not(.print-pdf) .reveal .slides section:is([data-composition-profile="visual-formula"],[data-composition-profile="visual-comparison"])
     > [data-scene-view-active="true"] > figure.media-reference[data-media-type^="image/"]:only-child > :is(svg.teaching-svg, img) {
     flex: 1 1 0;
     width: 100%;
@@ -150,4 +150,29 @@ html:not(.print-pdf) .reveal .slides section[data-scene-view-tabs="true"]:has(> 
 html:not(.print-pdf) .reveal .slides section[data-scene-view-tabs="true"] > [data-scene-view-active] {
   grid-column: 1 !important;
   grid-row: 3 !important;
+}
+
+/* Narrow scroll slides need an intrinsic image height before the tab grid is sized. */
+@media screen and (max-width: 700px) {
+  html:not(.print-pdf) .reveal .slides section:is([data-composition-profile="visual-formula"],[data-composition-profile="visual-comparison"])
+    > [data-scene-view-active="true"] > figure.media-reference[data-media-type^="image/"]:only-child {
+    height: auto;
+  }
+  html:not(.print-pdf) .reveal .slides section:is([data-composition-profile="visual-formula"],[data-composition-profile="visual-comparison"])
+    > [data-scene-view-active="true"] > figure.media-reference[data-media-type^="image/"]:only-child > :is(svg.teaching-svg, img) {
+    flex: none;
+    height: auto;
+    max-height: 48dvh;
+  }
+}
+
+html:not(.print-pdf) .reveal .slides section[data-composition-profile="visual-comparison"][data-scene-view-tabs="true"] .media-caption {
+  display: none;
+}
+
+@media screen and (min-width: 701px) {
+  html:not(.print-pdf) .reveal .slides section[data-composition-profile="visual-comparison"]
+    > [data-scene-view-active="true"] > figure.media-reference[data-media-type^="image/"]:only-child > :is(svg.teaching-svg, img) {
+    max-height: 67dvh;
+  }
 }

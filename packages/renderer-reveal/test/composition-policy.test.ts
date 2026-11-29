@@ -102,7 +102,7 @@ function barChart(id: string): SceneBlock {
   };
 }
 
-function mediaReference(id: string): SceneBlock {
+function mediaReference(id: string): Extract<SceneBlock, {kind: "media-reference"}> {
   return {
     id,
     kind: "media-reference",
@@ -1283,6 +1283,19 @@ test("a media illustration shares the existing visual-formula surfaces with its 
     ["heading", "heading"], ["illustration", "primary"], ["formula", "secondary"], ["symbols", "secondary"],
   ]);
   assert.deepEqual(inferRevealCompositionPlan({ ...scene, id: "unrelated" }), plan);
+});
+
+test("two distinctly captioned SVGs form adjacent comparison views with one takeaway", () => {
+  const blocks: SceneBlock[] = [prose("heading", "introduce"),
+    { ...mediaReference("fits"), caption: "Fitted lines" },
+    { ...mediaReference("histograms"), caption: "Coefficient histograms" },
+    prose("question", "emphasize")];
+  const scene: Scene = { id: "opaque:comparison", source: [], blocks, readingOrder: blocks.map(block => block.id) };
+  const plan = inferRevealCompositionPlan(scene);
+  assert.equal(plan.profile, "visual-comparison");
+  assert.deepEqual(plan.placements.map(item => [item.blockId, item.region]), [
+    ["heading", "heading"], ["fits", "primary"], ["histograms", "secondary"], ["question", "footer"],
+  ]);
 });
 
 test("formula-first setup keeps its authored legend in the formula column and guide below", () => {

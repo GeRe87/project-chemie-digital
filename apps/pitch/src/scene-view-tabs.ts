@@ -21,7 +21,14 @@ export function mountSceneViewTabs(root: HTMLElement, layout: () => void = () =>
         ? '[data-chart-block-id],[data-diagram-type="flow"],.media-reference,.data-table'
         : '[data-chart-block-id],[data-diagram-type="flow"],.media-reference[data-media-type^="image/"]')
       && secondary?.querySelector('.formula-with-legend');
-    if (!hasFormula && !compatibleTables) continue;
+    const [firstFigure, secondFigure] = [primary, secondary].map(panel =>
+      panel?.querySelector<HTMLElement>(':scope > figure.media-reference'));
+    const sharedStage = firstFigure?.dataset.presentationStepGroup;
+    const visualLabels = [firstFigure, secondFigure].map(figure =>
+      figure?.querySelector(':scope > figcaption')?.textContent?.trim());
+    const visualComparison = profile === 'visual-comparison' && !!sharedStage
+      && sharedStage === secondFigure?.dataset.presentationStepGroup && visualLabels.every(Boolean);
+    if (!hasFormula && !compatibleTables && !visualComparison) continue;
     // Keep each native table's semantics inside the accessible tab panel.
     const panels: HTMLElement[] = compatibleTables ? tables.map(table => {
       const panel = document.createElement('div');
@@ -31,6 +38,7 @@ export function mountSceneViewTabs(root: HTMLElement, layout: () => void = () =>
       return panel;
     }) : [primary!, secondary!];
     const labels = compatibleTables ? captions.map(caption => caption.split(' · ')[0]!)
+      : visualComparison ? visualLabels.map(label => label!)
       : [primary!.querySelector('.data-table') ? 'Table' : 'Diagram', 'Formula & symbols'];
     const attributes = ['id', 'role', 'aria-labelledby', 'tabindex', 'data-scene-view-active'];
     const originalAttributes = panels.map(panel => attributes.map(name => panel.getAttribute(name)));
@@ -97,7 +105,7 @@ export function mountSceneViewTabs(root: HTMLElement, layout: () => void = () =>
     slide.dataset.sceneViewTabs = 'true';
     slide.insertBefore(ribbon, panels[0]!);
     select(0, false, false);
-    const formulaAvailability = !compatibleTables && secondary?.querySelector('[data-presentation-disclosure-mode="progressive"]')
+    const formulaAvailability = hasFormula && !compatibleTables && secondary?.querySelector('[data-presentation-disclosure-mode="progressive"]')
       ? new MutationObserver(updateFormulaAvailability)
       : undefined;
     function updateFormulaAvailability() {

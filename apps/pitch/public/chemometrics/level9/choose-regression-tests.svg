@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" data-teaching-stage-count="1" data-teaching-stage-mode="cumulative">
+<title>Which test answers the modelling question?</title>
+<g font-family="system-ui,sans-serif">
+<rect x="45" y="38" width="485" height="111" rx="7" fill="#dceef5"/>
+<text x="65" y="72" fill="#13677e" font-size="24" font-weight="750" text-anchor="start">t-test · one coefficient</text>
+<text x="65" y="103" fill="#13677e" font-size="20" font-weight="500" text-anchor="start">Test it within the current model.</text>
+<rect x="45" y="164" width="485" height="111" rx="7" fill="#e9def2"/>
+<text x="65" y="198" fill="#604493" font-size="24" font-weight="750" text-anchor="start">Partial F-test · a nested comparison</text>
+<text x="65" y="229" fill="#604493" font-size="20" font-weight="500" text-anchor="start">For one restriction, F = t² for the two-sided test.</text>
+<text x="65" y="257" fill="#604493" font-size="20" font-weight="500" text-anchor="start">Use F for several restrictions at once.</text>
+<text x="576" y="37" fill="#163349" font-size="24" font-weight="750" text-anchor="start">Top-down · backward elimination</text>
+<rect x="585" y="61" width="470" height="63" rx="7" fill="#dceef5"/>
+<text x="605" y="95" fill="#13677e" font-size="24" font-weight="750" text-anchor="start">Fit the full candidate model</text>
+<path d="M820 124V146 m-7 -8 l7 8 7 -8" fill="none" stroke="#718b99" stroke-width="2.5"/>
+<rect x="585" y="147" width="470" height="89" rx="7" fill="#e9def2"/>
+<text x="605" y="181" fill="#604493" font-size="24" font-weight="750" text-anchor="start">Any eligible term with p ≥ α?</text>
+<text x="605" y="212" fill="#604493" font-size="20" font-weight="500" text-anchor="start">Keep required terms and model hierarchy.</text>
+<text x="585" y="285" fill="#13677e" font-size="21" font-weight="750" text-anchor="start">No → stop and check the model</text>
+<g data-svg-stage="1">
+<text x="585" y="324" fill="#604493" font-size="21" font-weight="750" text-anchor="start">Yes → remove the term with the largest p.</text>
+<text x="585" y="363" fill="#604493" font-size="21" font-weight="750" text-anchor="start">Refit → return to the t-tests.</text>
+<path d="M1035 368H1067V104H1055 m7 -5 l-7 5 7 5" fill="none" stroke="#604493" stroke-width="2"/>
+<text x="45" y="334" fill="#163349" font-size="20" font-weight="500" text-anchor="start">After selection, treat the reported</text>
+<text x="45" y="364" fill="#163349" font-size="20" font-weight="500" text-anchor="start">p-values as exploratory.</text>
+</g>
+</g>
+</svg>

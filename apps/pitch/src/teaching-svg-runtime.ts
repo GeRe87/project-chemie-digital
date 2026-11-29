@@ -18,6 +18,7 @@ export function safeSvgAttribute(name: string, value: string): boolean {
   if (name === "data-fluid-y") return /^\d{1,4} \d{1,4}$/u.test(value);
   if (name === "data-fluid-row") return /^\d{1,4}$/u.test(value);
   if (name === "data-teaching-stage-count") return /^[1-4]$/u.test(value);
+  if (name === "data-teaching-stage-group") return /^[a-z][a-z\d-]{0,47}$/u.test(value);
   if (name === "data-teaching-stage-mode") return value === "exclusive" || value === "cumulative";
   if (name === "data-svg-stage") return /^[0-4]$/u.test(value);
   if (name === "data-pair-reveal") return value === "true";

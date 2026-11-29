@@ -1,0 +1,731 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/knowledge/level9-linear-regression-uncertainty> {
+    ex:l9-media-nested-drift-models a cd:MediaAsset ;
+        cd:alternativeText "Use all five detector measurements to compute fitted values and residuals under both models, then square and sum them separately."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/nested-drift-models.svg"^^xsd:anyURI .
+
+    ex:l9-media-nested-drift-f-test a cd:MediaAsset ;
+        cd:alternativeText "The improvement in squared error is 39.601. Compare it with 0.033 squared millivolts per remaining degree of freedom to obtain the global F statistic."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/nested-drift-f-test.svg"^^xsd:anyURI .
+
+    ex:l9-media-nested-heating-fits a cd:MediaAsset ;
+        cd:alternativeText "The same heating observations are shown with a straight-line fit and a quadratic fit. Adding squared time reduces the residual sum of squares from 8.964 to 0.004."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/nested-heating-fits.svg"^^xsd:anyURI .
+
+    ex:l9-media-nested-recovery-means a cd:MediaAsset ;
+        cd:alternativeText "Use the Level 8 dummy variables and coefficients to predict each recovery. Compare fitted and observed recovery for one preparation per method."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/nested-recovery-means.svg"^^xsd:anyURI .
+
+    ex:l9-cue-anova a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "The global F test compares the method-specific fit with one common mean."@en .
+
+    ex:l9-cue-bands a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "Extrapolation assumes the fitted relationship still holds beyond the measured range."@en .
+
+    ex:l9-cue-cal-interval a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "Invert the bounds in the concentration direction using the sampling plan of the unknown."@en .
+
+    ex:l9-cue-calibrate a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "A signal of 4.40 mV corresponds to 2.00 mg/L in this calibration."@en .
+
+    ex:l9-cue-choose a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "Refit after dropping an eligible term. Check the resulting model on independent data."@en .
+
+    ex:l9-cue-holdout a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "Test RMSE summarizes the observed prediction errors. A prediction interval gives a range for one new measurement."@en .
+
+    ex:l9-cue-collapse a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "Noise sets the scale. The design sets how the uncertainty is distributed across coefficients."@en .
+
+    ex:l9-cue-cov-entries a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "Negative covariance means that higher intercept estimates tend to go with lower slope estimates across repeated fits."@en .
+
+    ex:l9-cue-error-into-fit a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "The true coefficients are fixed. The measurement errors cause the estimates to vary."@en .
+
+    ex:l9-cue-fit-same-run a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "How can we estimate the variance of the fitted coefficients from just one run?"@en .
+
+    ex:l9-cue-gauss-markov a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "Equal error variances and zero covariance turn the middle matrix into one scalar times the identity."@en .
+
+    ex:l9-cue-global a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "The global F test favours the model with a time slope over the common-mean model."@en .
+
+    ex:l9-cue-heating a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "A strong global F test alone would not answer whether the curvature term is needed."@en .
+
+    ex:l9-cue-intervals a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "Report ŷ and the prediction interval for one new sample response."@en .
+
+    ex:l9-cue-low-range a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "Illustrative estimates: LOD 0.165 mg/L and LOQ 0.50 mg/L. Validate near both limits."@en .
+
+    ex:l9-cue-measure-at-fixed-time a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "What do the hats tell us about where the values came from?"@en .
+
+    ex:l9-cue-nested a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "The full fit leaves 0.099 mV² in residuals. The common-mean fit leaves 39.700 mV²."@en .
+
+    ex:l9-cue-propagate a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "At a specified time, the interval estimates E[y] and is centred at ŷ."@en .
+
+    ex:l9-cue-question a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "The time is fixed at 2.5 min. The fitted prediction changes from run to run."@en .
+
+    ex:l9-cue-test-one a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "Two-sided p ≈ 0.000053 (3 residual df). At 5%, reject a zero slope. The data support an increasing detector signal."@en .
+
+    ex:l9-cue-unknown-covariance a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "The unknown error covariance sits between the design factors."@en .
+
+    ex:l9-cue-vectorize a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "For one new measurement, add the residual MSE to the estimated sampling variance of ŷ before taking the square root."@en .
+
+    ex:l9-heading-anova a cd:Interpretation ;
+        skos:prefLabel "The ANOVA F test in regression notation"@en ;
+        cd:authoredResource true ;
+        cd:body "The ANOVA F test in regression notation"@en .
+
+    ex:l9-heading-bands a cd:Interpretation ;
+        skos:prefLabel "What happens when we extend the interval beyond the data?"@en ;
+        cd:authoredResource true ;
+        cd:body "What happens when we extend the interval beyond the data?"@en .
+
+    ex:l9-heading-cal-interval a cd:Interpretation ;
+        skos:prefLabel "Which concentrations could have produced this signal?"@en ;
+        cd:authoredResource true ;
+        cd:body "Which concentrations could have produced this signal?"@en .
+
+    ex:l9-heading-calibrate a cd:Interpretation ;
+        skos:prefLabel "How do we turn a signal into concentration?"@en ;
+        cd:authoredResource true ;
+        cd:body "How do we turn a signal into concentration?"@en .
+
+    ex:l9-heading-calibration-chapter a cd:Interpretation ;
+        skos:prefLabel "Calibration and lower range limits"@en ;
+        cd:authoredResource true ;
+        cd:body "Calibration and lower range limits"@en .
+
+    ex:l9-heading-choose a cd:Interpretation ;
+        skos:prefLabel "Top-down: which term could we remove?"@en ;
+        cd:authoredResource true ;
+        cd:body "Top-down: which term could we remove?"@en .
+
+    ex:l9-heading-holdout a cd:Interpretation ;
+        skos:prefLabel "How large is the error on held-out data?"@en ;
+        cd:authoredResource true ;
+        cd:body "How large is the error on held-out data?"@en .
+
+    ex:l9-heading-coeff-chapter a cd:Interpretation ;
+        skos:prefLabel "Uncertainty of individual coefficients"@en ;
+        cd:authoredResource true ;
+        cd:body "Uncertainty of individual coefficients"@en .
+
+    ex:l9-heading-collapse a cd:Interpretation ;
+        skos:prefLabel "From three matrices to one inverse"@en ;
+        cd:authoredResource true ;
+        cd:body "From three matrices to one inverse"@en .
+
+    ex:l9-heading-compare-chapter a cd:Interpretation ;
+        skos:prefLabel "Comparing whole models with F tests"@en ;
+        cd:authoredResource true ;
+        cd:body "Comparing whole models with F tests"@en .
+
+    ex:l9-heading-cov-entries a cd:Interpretation ;
+        skos:prefLabel "How do we read the covariance matrix?"@en ;
+        cd:authoredResource true ;
+        cd:body "How do we read the covariance matrix?"@en .
+
+    ex:l9-heading-error-into-fit a cd:Interpretation ;
+        skos:prefLabel "Where does the coefficient uncertainty come from?"@en ;
+        cd:authoredResource true ;
+        cd:body "Where does the coefficient uncertainty come from?"@en .
+
+    ex:l9-heading-fit-same-run a cd:Interpretation ;
+        skos:prefLabel "How much do the coefficients vary across runs?"@en ;
+        cd:authoredResource true ;
+        cd:body "How much do the coefficients vary across runs?"@en .
+
+    ex:l9-heading-gauss-markov a cd:Interpretation ;
+        skos:prefLabel "When can we simplify the error covariance?"@en ;
+        cd:authoredResource true ;
+        cd:body "When can we simplify the error covariance?"@en .
+
+    ex:l9-heading-global a cd:Interpretation ;
+        skos:prefLabel "Does time explain any detector drift?"@en ;
+        cd:authoredResource true ;
+        cd:body "Does time explain any detector drift?"@en .
+
+    ex:l9-heading-heating a cd:Interpretation ;
+        skos:prefLabel "Does the heating curve need a quadratic term?"@en ;
+        cd:authoredResource true ;
+        cd:body "Does the heating curve need a quadratic term?"@en .
+
+    ex:l9-heading-interval-chapter a cd:Interpretation ;
+        skos:prefLabel "Confidence intervals"@en ;
+        cd:authoredResource true ;
+        cd:body "Confidence intervals"@en .
+
+    ex:l9-heading-intervals a cd:Interpretation ;
+        skos:prefLabel "How do we report a prediction for a new sample?"@en ;
+        cd:authoredResource true ;
+        cd:body "How do we report a prediction for a new sample?"@en .
+
+    ex:l9-heading-low-range a cd:Interpretation ;
+        skos:prefLabel "Detection and quantitation answer different questions"@en ;
+        cd:authoredResource true ;
+        cd:body "Detection and quantitation answer different questions"@en .
+
+    ex:l9-heading-measure-at-fixed-time a cd:Interpretation ;
+        skos:prefLabel "What makes up a measurement?"@en ;
+        cd:authoredResource true ;
+        cd:body "What makes up a measurement?"@en .
+
+    ex:l9-heading-nested a cd:Interpretation ;
+        skos:prefLabel "How do we get the two error sums?"@en ;
+        cd:authoredResource true ;
+        cd:body "How do we get the two error sums?"@en .
+
+    ex:l9-heading-propagate a cd:Interpretation ;
+        skos:prefLabel "A confidence interval for E[y] at any time"@en ;
+        cd:authoredResource true ;
+        cd:body "A confidence interval for E[y] at any time"@en .
+
+    ex:l9-heading-question a cd:Interpretation ;
+        skos:prefLabel "What changes when we repeat the measurements?"@en ;
+        cd:authoredResource true ;
+        cd:body "What changes when we repeat the measurements?"@en .
+
+    ex:l9-heading-test-one a cd:Interpretation ;
+        skos:prefLabel "Is a particular coefficient distinguishable from zero?"@en ;
+        cd:authoredResource true ;
+        cd:body "Is a particular coefficient distinguishable from zero?"@en .
+
+    ex:l9-heading-title a cd:Interpretation ;
+        skos:prefLabel "Linear Regression II"@en ;
+        cd:authoredResource true ;
+        cd:body "Linear Regression II"@en .
+
+    ex:l9-heading-unknown-covariance a cd:Interpretation ;
+        skos:prefLabel "What blocks the simplification?"@en ;
+        cd:authoredResource true ;
+        cd:body "What blocks the simplification?"@en .
+
+    ex:l9-heading-vectorize a cd:Interpretation ;
+        skos:prefLabel "Where does prediction uncertainty come from?"@en ;
+        cd:authoredResource true ;
+        cd:body "Where does prediction uncertainty come from?"@en .
+
+    ex:l9-heading-error-covariance-repeats a cd:Interpretation ;
+        skos:prefLabel "What does the error covariance matrix describe?"@en ;
+        cd:authoredResource true ;
+        cd:body "What does the error covariance matrix describe?"@en .
+
+    ex:l9-media-error-covariance-repeats a cd:MediaAsset ;
+        cd:alternativeText "Three runs at the same detector times. A column of errors across runs gives a diagonal variance. Pairs of errors at two times from the same run give an off-diagonal covariance across runs."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/error-covariance-from-repeats.svg"^^xsd:anyURI .
+
+    ex:l9-media-error-covariance a cd:MediaAsset ;
+        cd:alternativeText "Uncorrelated errors give zero off-diagonal entries. Equal error variances give a common diagonal value. Estimate that value using the residual mean square from one fitted run."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/error-covariance-five-times.svg"^^xsd:anyURI .
+
+    ex:l9-media-error-into-estimate a cd:MediaAsset ;
+        cd:alternativeText "Substitute the measurement model into the least-squares estimator and expand it. The term with true coefficients stays fixed, while the error term changes between runs."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/error-into-estimate.svg"^^xsd:anyURI .
+
+    ex:l9-media-propagate-error-covariance a cd:MediaAsset ;
+        cd:alternativeText "The fixed coefficients drop out of the covariance. The full design factor acts on the error covariance on the left and its transpose on the right."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/propagate-error-covariance.svg"^^xsd:anyURI .
+
+    ex:l9-media-covariance-collapse a cd:MediaAsset ;
+        cd:alternativeText "The full product has an unknown error covariance in the middle. The classical assumptions turn it into a scalar times identity. The scalar moves outside and adjacent design factors cancel. The last stage uses MSE to estimate the common variance."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/covariance-collapse.svg"^^xsd:anyURI .
+
+    ex:l9-media-drift-intervals a cd:MediaAsset ;
+        cd:alternativeText "Pointwise confidence band for the detector mean, with a marked interpolation at 2.5 min and extrapolation at 5.5 min."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/drift-intervals.svg"^^xsd:anyURI .
+
+    ex:l9-media-drift-repeated-runs a cd:MediaAsset ;
+        cd:alternativeText "At the same five times, the Level 8 detector measurements and two illustrative repeats yield three fitted lines. At 2.5 minutes their predictions differ."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/drift-repeated-runs.svg"^^xsd:anyURI .
+
+    ex:l9-media-repeat-coefficient-histograms a cd:MediaAsset ;
+        dct:description "Coefficient histograms"@en ;
+        cd:alternativeText "Histograms of the estimated intercept and slope for the same simulated experiments. Each orange bar spans one sample standard deviation on either side of its mean."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/repeat-coefficient-histograms.svg"^^xsd:anyURI .
+
+    ex:l9-media-repeat-fit-lines a cd:MediaAsset ;
+        dct:description "Fitted lines"@en ;
+        cd:alternativeText "The fitted lines from 10, 100, 1000, or 10000 simulated detector experiments. Every experiment measures at the same five times."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/repeat-fit-lines.svg"^^xsd:anyURI .
+
+    ex:l9-source-ich-q2 a cd:Source ;
+        dct:creator "ICH" ;
+        dct:identifier "l9-ich-q2" ;
+        dct:source <https://database.ich.org/sites/default/files/ICH_Q2%28R2%29_Guideline_2023_1130_ErrorCorrection_2025.pdf> ;
+        dct:title "ICH Q2(R2), validation of analytical procedures"@en ;
+        cd:authoredResource true ;
+        cd:supportsResource ex:l9-scene-low-range .
+
+    ex:l9-source-nist-inverse a cd:Source ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l9-nist-inverse" ;
+        dct:source <https://itl.nist.gov/div898/handbook/pmd/section5/pmd521.htm> ;
+        dct:title "Single-use calibration intervals"@en ;
+        cd:authoredResource true ;
+        cd:supportsResource ex:l9-scene-cal-interval,
+            ex:l9-scene-calibrate .
+
+    ex:l9-source-psu-f a cd:Source ;
+        dct:creator "Penn State STAT 462" ;
+        dct:identifier "l9-psu-f" ;
+        dct:source <https://online.stat.psu.edu/stat462/node/135/> ;
+        dct:title "General Linear F-Test"@en ;
+        cd:authoredResource true ;
+        cd:supportsResource ex:l9-scene-anova,
+            ex:l9-scene-anova-table,
+            ex:l9-scene-build-strategy,
+            ex:l9-scene-choose,
+            ex:l9-scene-coeff-context,
+            ex:l9-scene-global,
+            ex:l9-scene-heating,
+            ex:l9-scene-heating-borderline,
+            ex:l9-scene-model-scenario,
+            ex:l9-scene-nested,
+            ex:l9-scene-partial-context,
+            ex:l9-scene-test-heating .
+
+    ex:l9-topic a cd:Concept ;
+        skos:prefLabel "Uncertainty in linear regression"@en ;
+        cd:authoredResource true ;
+        cd:body "Quantify what least squares can say about parameters, values of ŷ and future measurements."@en ;
+        cd:hasDefinition ex:l9-definition .
+
+    ex:l9-source-nist-mean a cd:Source ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l9-nist-mean" ;
+        dct:source <https://itl.nist.gov/div898/handbook/pmd/section5/pmd511.htm> ;
+        dct:title "Estimating the average response"@en ;
+        cd:authoredResource true ;
+        cd:supportsResource ex:l9-definition .
+
+    ex:l9-definition a cd:Definition ;
+        skos:prefLabel "Model uncertainty"@en ;
+        cd:authoredResource true ;
+        cd:body "Variation in fitted coefficients and predictions across repeated data collected under the same model."@en ;
+        cd:hasSource ex:l9-source-nist-mean .
+
+    ex:l9-media-nested-heating-borderline a cd:MediaAsset ;
+        cd:alternativeText "Two fits to a second synthetic heating run. The SSE drops from 3.276 to 0.441 squared degrees Celsius, but p is 0.070."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/nested-heating-borderline.svg"^^xsd:anyURI .
+
+    ex:l9-cue-heating-borderline a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "The smaller SSE shows a better fit to these data. At the 5% level, the F test gives insufficient evidence for adding curvature."@en .
+
+    ex:l9-heading-heating-borderline a cd:Interpretation ;
+        skos:prefLabel "Does this second heating run need curvature?"@en ;
+        cd:authoredResource true ;
+        cd:body "Does this second heating run need curvature?"@en .
+
+
+    ex:l9-heading-model-scenario a cd:Interpretation ;
+        skos:prefLabel "Do the predictors improve on a common mean?"@en ;
+        cd:authoredResource true ;
+        cd:body "Do the predictors improve on a common mean?"@en .
+
+    ex:l9-cue-model-scenario a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "The global F test compares the full fit with an intercept-only fit."@en .
+
+    ex:l9-media-model-test-scenario a cd:MediaAsset ;
+        cd:alternativeText "Do the predictors improve on a common mean? The global F test compares the full fit with an intercept-only fit."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/model-test-scenario.svg"^^xsd:anyURI .
+
+    ex:l9-heading-partial-context a cd:Interpretation ;
+        skos:prefLabel "What does curvature add beyond a line?"@en ;
+        cd:authoredResource true ;
+        cd:body "What does curvature add beyond a line?"@en .
+
+    ex:l9-cue-partial-context a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "A partial F test asks about the added term, given the terms already in the model."@en .
+
+    ex:l9-media-partial-model-scenario a cd:MediaAsset ;
+        cd:alternativeText "What does curvature add beyond a line? A partial F test asks about the added term, given the terms already in the model."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/partial-model-scenario.svg"^^xsd:anyURI .
+
+    ex:l9-heading-coeff-context a cd:Interpretation ;
+        skos:prefLabel "How do we test one fitted coefficient?"@en ;
+        cd:authoredResource true ;
+        cd:body "How do we test one fitted coefficient?"@en .
+
+    ex:l9-cue-coeff-context a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "To test a fitted coefficient, first estimate its standard error."@en .
+
+    ex:l9-media-coefficient-test-scenario a cd:MediaAsset ;
+        cd:alternativeText "How do we test one fitted coefficient? To test a fitted coefficient, first estimate its standard error."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/coefficient-test-scenario.svg"^^xsd:anyURI .
+
+    ex:l9-heading-test-heating a cd:Interpretation ;
+        skos:prefLabel "Is the coefficient of squared time different from zero?"@en ;
+        cd:authoredResource true ;
+        cd:body "Is the coefficient of squared time different from zero?"@en .
+
+    ex:l9-cue-test-heating a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "The test isolates the coefficient of squared time. The intercept and the linear term stay in the model."@en .
+
+    ex:l9-media-coefficient-tests-heating a cd:MediaAsset ;
+        cd:alternativeText "The two heating examples each show the measurements, straight-line fit and quadratic fit. The next view highlights the coefficient of squared time."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/coefficient-tests-heating.svg"^^xsd:anyURI .
+
+    ex:l9-media-choose-regression-tests a cd:MediaAsset ;
+        cd:alternativeText "Choose the global F, partial F or coefficient t test based on the question, and compare the two equivalent tests for the quadratic coefficient."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/choose-regression-tests.svg"^^xsd:anyURI .
+
+
+    ex:l9-heading-build-strategy a cd:Interpretation ;
+        skos:prefLabel "Bottom-up: how do we build and check a model?"@en ;
+        cd:authoredResource true ;
+        cd:body "Bottom-up: how do we build and check a model?"@en .
+
+    ex:l9-cue-build-strategy a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "Keep the quadratic for interpolation in this example. The held-out runs meet the stated accuracy criterion."@en .
+
+    ex:l9-media-model-building-strategy a cd:MediaAsset ;
+        cd:alternativeText "Simulated heating data with a common mean, straight line and quadratic fit. Residual plots show why the line falls short. Six held-out runs check the final predictions."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/model-building-strategy.svg"^^xsd:anyURI .
+
+
+    ex:l9-heading-anova-table a cd:Interpretation ;
+        skos:prefLabel "How do all 18 samples add up to the two SSEs?"@en ;
+        cd:authoredResource true ;
+        cd:body "How do all 18 samples add up to the two SSEs?"@en .
+
+    ex:l9-media-anova-recovery-all-samples a cd:MediaAsset ;
+        cd:alternativeText "All 18 observations with fitted values, residuals and squared residuals under both models. The reduced sum is 114 and the full sum is 30 squared percentage points."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/anova-recovery-all-samples.svg"^^xsd:anyURI .
+
+    ex:l9-source-nist-anova a cd:Source ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l9-nist-anova" ;
+        dct:source <https://itl.nist.gov/div898/handbook/ppc/section2/ppc231.htm> ;
+        dct:title "NIST. One-way ANOVA"@en ;
+        cd:authoredResource true ;
+        cd:supportsResource ex:l9-ref-nist-anova,
+            ex:l9-scene-anova .
+
+    ex:l9-source-nist-anova-calculation a cd:Source ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l9-nist-anova-calculation" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/prc/section4/prc434.htm> ;
+        dct:title "NIST. One-way ANOVA calculations"@en ;
+        cd:authoredResource true ;
+        cd:supportsResource ex:l9-ref-nist-anova-calculation,
+            ex:l9-scene-anova-table .
+
+    ex:l9-source-nist-f-table a cd:Source ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l9-nist-f-table" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/eda/section3/eda3673.htm> ;
+        dct:title "NIST. Upper critical values of the F distribution"@en ;
+        cd:authoredResource true ;
+        cd:supportsResource ex:l9-ref-nist-f-table,
+            ex:l9-scene-global,
+            ex:l9-scene-heating,
+            ex:l9-scene-heating-borderline,
+            ex:l9-scene-nested .
+
+    ex:l9-source-nist-t-table a cd:Source ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l9-nist-t-table" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/eda/section3/eda3672.htm> ;
+        dct:title "NIST. Critical values of Student’s t distribution"@en ;
+        cd:authoredResource true ;
+        cd:supportsResource ex:l9-ref-nist-t-table,
+            ex:l9-scene-test-heating,
+            ex:l9-scene-test-one .
+
+    ex:l9-source-nist-refine a cd:Source ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l9-nist-refine" ;
+        dct:source <https://itl.nist.gov/div898/handbook/pmd/section4/pmd45.htm> ;
+        dct:title "NIST. Improving a process model"@en ;
+        cd:authoredResource true ;
+        cd:supportsResource ex:l9-ref-nist-refine,
+            ex:l9-scene-choose .
+
+    ex:l9-source-nist-holdout a cd:Source ;
+        dct:creator "NIST" ;
+        dct:identifier "l9-nist-holdout" ;
+        dct:source <https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1973.pdf> ;
+        dct:title "NIST TN 1973 §3.2. Testing on held-out data"@en ;
+        cd:authoredResource true ;
+        cd:supportsResource ex:l9-ref-nist-holdout,
+            ex:l9-scene-build-strategy,
+            ex:l9-scene-holdout .
+
+    ex:l9-source-nist-prediction a cd:Source ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l9-nist-prediction" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pmd/section5/pmd512.htm> ;
+        dct:title "NIST. Predicting a single response"@en ;
+        cd:authoredResource true ;
+        cd:supportsResource ex:l9-ref-nist-prediction,
+            ex:l9-scene-intervals,
+            ex:l9-scene-vectorize .
+
+    ex:l9-media-holdout a cd:MediaAsset ;
+        cd:alternativeText "Three steps in a heating experiment: reserve 6 of 15 measurements, fit a quadratic on the other 9, then compare predictions with the 6 reserved values. The root mean squared test error is 0.376 degrees Celsius."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/holdout-prediction-error.svg"^^xsd:anyURI .
+
+    ex:l9-source-nist-model-validation a cd:Source ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l9-nist-model-validation" ;
+        dct:source <https://itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm> ;
+        dct:title "How can I tell if a model fits my data?"@en ;
+        cd:authoredResource true ;
+        cd:supportsResource ex:l9-ref-nist-model-validation,
+            ex:l9-scene-build-strategy .
+
+
+    ex:l9-media-interval-targets a cd:MediaAsset ;
+        cd:alternativeText "Detector fit and a 95% confidence interval for the mean signal at 2.5 min."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/interval-targets.svg"^^xsd:anyURI .
+
+    ex:l9-media-interval-worked a cd:MediaAsset ;
+        cd:alternativeText "Detector fit with a confidence ribbon and a wider prediction ribbon at each measured time."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/interval-worked.svg"^^xsd:anyURI .
+
+    ex:l9-media-interval-grid a cd:MediaAsset ;
+        cd:alternativeText "Derivation of prediction error from fit uncertainty and independent new measurement error."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/interval-grid.svg"^^xsd:anyURI .
+
+
+
+
+
+
+
+
+
+
+
+    ex:l9-heading-prediction-chapter a cd:Interpretation ;
+        skos:prefLabel "Prediction intervals"@en ;
+        cd:authoredResource true ;
+        cd:body "Prediction intervals"@en .
+
+
+    ex:l9-heading-ci-matrix a cd:Interpretation ;
+        skos:prefLabel "How do fitted values inherit uncertainty?"@en ;
+        cd:authoredResource true ;
+        cd:body "How do fitted values inherit uncertainty?"@en .
+
+    ex:l9-cue-ci-matrix a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "The diagonal of the fitted-mean covariance gives the variances. Take their square roots for the standard errors."@en .
+
+    ex:l9-media-interval-full-matrix a cd:MediaAsset ;
+        cd:alternativeText "Stepwise transfer of coefficient covariance to the fitted values, followed by their pointwise intervals."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/interval-full-matrix.svg"^^xsd:anyURI .
+
+
+    ex:l9-heading-orientation a cd:Interpretation ;
+        skos:prefLabel "From estimating a model to checking it"@en ;
+        cd:authoredResource true ;
+        cd:body "From estimating a model to checking it"@en .
+
+    ex:l9-media-regression-ii-intro a cd:MediaAsset ;
+        cd:alternativeText "Linear Regression I gave us the design matrix and the coefficient estimates. Today we ask three questions. Does adding predictors improve the fit? How precisely were the individual coefficients estimated? How uncertain is the estimated response or a prediction for one new sample?"@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/regression-ii-intro.svg"^^xsd:anyURI .
+
+
+    ex:l9-heading-f-recap a cd:Interpretation ;
+        skos:prefLabel "What can an F-test tell us?"@en ;
+        cd:authoredResource true ;
+        cd:body "What can an F-test tell us?"@en .
+
+    ex:l9-media-f-test-recap a cd:MediaAsset ;
+        cd:alternativeText "An F-test compares two nested models fitted to the same observations. Use both residual sums of squares, both coefficient counts including the intercept, and the sample size. Divide the SSE reduction per added parameter by the full model’s residual mean square. If p is below the chosen alpha, there is evidence that at least one added term contributes. Otherwise the test gives insufficient evidence for the added terms. This does not establish model adequacy."@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l8-source-author ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level9/f-test-recap.svg"^^xsd:anyURI .
+
+    ex:l9-ref-nist-holdout a cd:MediaAsset ;
+        cd:alternativeText "NIST: Holdout prediction error"@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l9-source-nist-holdout ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1973.pdf"^^xsd:anyURI .
+
+    ex:l9-ref-nist-mean a cd:MediaAsset ;
+        cd:alternativeText "NIST: Average response"@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l9-source-nist-mean ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://itl.nist.gov/div898/handbook/pmd/section5/pmd511.htm"^^xsd:anyURI .
+
+    ex:l9-ref-nist-prediction a cd:MediaAsset ;
+        cd:alternativeText "NIST: Single response"@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l9-source-nist-prediction ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pmd/section5/pmd512.htm"^^xsd:anyURI .
+
+    ex:l9-ref-nist-anova a cd:MediaAsset ;
+        cd:alternativeText "NIST: One-way ANOVA"@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l9-source-nist-anova ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://itl.nist.gov/div898/handbook/ppc/section2/ppc231.htm"^^xsd:anyURI .
+
+    ex:l9-ref-nist-anova-calculation a cd:MediaAsset ;
+        cd:alternativeText "NIST: ANOVA calculations"@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l9-source-nist-anova-calculation ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/prc/section4/prc434.htm"^^xsd:anyURI .
+
+    ex:l9-ref-nist-f-table a cd:MediaAsset ;
+        cd:alternativeText "NIST: F critical values"@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l9-source-nist-f-table ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3673.htm"^^xsd:anyURI .
+
+    ex:l9-ref-nist-t-table a cd:MediaAsset ;
+        cd:alternativeText "NIST: Student’s t critical values"@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l9-source-nist-t-table ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3672.htm"^^xsd:anyURI .
+
+    ex:l9-ref-nist-refine a cd:MediaAsset ;
+        cd:alternativeText "NIST: Model refinement"@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l9-source-nist-refine ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://itl.nist.gov/div898/handbook/pmd/section4/pmd45.htm"^^xsd:anyURI .
+
+    ex:l9-ref-nist-model-validation a cd:MediaAsset ;
+        cd:alternativeText "NIST: Residual diagnostics"@en ;
+        cd:authoredResource true ;
+        cd:hasSource ex:l9-source-nist-model-validation ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm"^^xsd:anyURI .
+
+}

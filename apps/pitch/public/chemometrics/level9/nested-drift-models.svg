@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" data-teaching-stage-count="3" data-teaching-stage-mode="cumulative">
+<title>How do we get the two error sums?</title>
+<desc>The five original detector measurements are paired with fitted values and residuals for the mean and the straight line. Squaring and summing gives 39.700 and 0.099 squared millivolts.</desc>
+<g font-family="system-ui,sans-serif">
+<text x="45" y="42" fill="#163349" font-size="28" font-weight="750" text-anchor="start">Compute a residual for each measurement in both models</text>
+<text x="45" y="78" fill="#163349" font-size="22" font-weight="500" text-anchor="start">Observed − fitted. Square each residual before adding it to the SSE.</text>
+<text x="95" y="130" fill="#163349" font-size="20" font-weight="700" text-anchor="middle">Time (min)</text>
+<text x="227" y="130" fill="#163349" font-size="20" font-weight="700" text-anchor="middle">Observed (mV)</text>
+<path d="M45 180H1010" stroke="#718b99" opacity=".40"/>
+<text x="95" y="168" fill="#163349" font-size="22" font-weight="500" text-anchor="middle">0</text>
+<text x="227" y="168" fill="#163349" font-size="22" font-weight="500" text-anchor="middle">1.10</text>
+<path d="M45 214H1010" stroke="#718b99" opacity=".40"/>
+<text x="95" y="202" fill="#163349" font-size="22" font-weight="500" text-anchor="middle">1</text>
+<text x="227" y="202" fill="#163349" font-size="22" font-weight="500" text-anchor="middle">2.80</text>
+<path d="M45 248H1010" stroke="#718b99" opacity=".40"/>
+<text x="95" y="236" fill="#163349" font-size="22" font-weight="500" text-anchor="middle">2</text>
+<text x="227" y="236" fill="#163349" font-size="22" font-weight="500" text-anchor="middle">5.20</text>
+<path d="M45 282H1010" stroke="#718b99" opacity=".40"/>
+<text x="95" y="270" fill="#163349" font-size="22" font-weight="500" text-anchor="middle">3</text>
+<text x="227" y="270" fill="#163349" font-size="22" font-weight="500" text-anchor="middle">6.90</text>
+<path d="M45 316H1010" stroke="#718b99" opacity=".40"/>
+<text x="95" y="304" fill="#163349" font-size="22" font-weight="500" text-anchor="middle">4</text>
+<text x="227" y="304" fill="#163349" font-size="22" font-weight="500" text-anchor="middle">9.00</text>
+<g data-svg-stage="1">
+<text x="407" y="130" fill="#604493" font-size="20" font-weight="750" text-anchor="middle">Mean fit</text>
+<text x="542" y="130" fill="#604493" font-size="20" font-weight="750" text-anchor="middle">Residual</text>
+<text x="407" y="168" fill="#604493" font-size="22" font-weight="550" text-anchor="middle">5.00</text>
+<text x="542" y="168" fill="#604493" font-size="22" font-weight="550" text-anchor="middle">−3.90</text>
+<text x="407" y="202" fill="#604493" font-size="22" font-weight="550" text-anchor="middle">5.00</text>
+<text x="542" y="202" fill="#604493" font-size="22" font-weight="550" text-anchor="middle">−2.20</text>
+<text x="407" y="236" fill="#604493" font-size="22" font-weight="550" text-anchor="middle">5.00</text>
+<text x="542" y="236" fill="#604493" font-size="22" font-weight="550" text-anchor="middle">+0.20</text>
+<text x="407" y="270" fill="#604493" font-size="22" font-weight="550" text-anchor="middle">5.00</text>
+<text x="542" y="270" fill="#604493" font-size="22" font-weight="550" text-anchor="middle">+1.90</text>
+<text x="407" y="304" fill="#604493" font-size="22" font-weight="550" text-anchor="middle">5.00</text>
+<text x="542" y="304" fill="#604493" font-size="22" font-weight="550" text-anchor="middle">+4.00</text>
+<text x="45" y="354" fill="#604493" font-size="22" font-weight="700" text-anchor="start">Reduced SSE = (−3.90)² + (−2.20)² + 0.20² + 1.90² + 4.00² = 39.700 mV²</text>
+</g>
+<g data-svg-stage="2">
+<text x="734" y="130" fill="#13677e" font-size="20" font-weight="750" text-anchor="middle">Line fit</text>
+<text x="862" y="130" fill="#13677e" font-size="20" font-weight="750" text-anchor="middle">Residual</text>
+<text x="734" y="168" fill="#13677e" font-size="22" font-weight="550" text-anchor="middle">1.02</text>
+<text x="862" y="168" fill="#13677e" font-size="22" font-weight="550" text-anchor="middle">+0.08</text>
+<text x="734" y="202" fill="#13677e" font-size="22" font-weight="550" text-anchor="middle">3.01</text>
+<text x="862" y="202" fill="#13677e" font-size="22" font-weight="550" text-anchor="middle">−0.21</text>
+<text x="734" y="236" fill="#13677e" font-size="22" font-weight="550" text-anchor="middle">5.00</text>
+<text x="862" y="236" fill="#13677e" font-size="22" font-weight="550" text-anchor="middle">+0.20</text>
+<text x="734" y="270" fill="#13677e" font-size="22" font-weight="550" text-anchor="middle">6.99</text>
+<text x="862" y="270" fill="#13677e" font-size="22" font-weight="550" text-anchor="middle">−0.09</text>
+<text x="734" y="304" fill="#13677e" font-size="22" font-weight="550" text-anchor="middle">8.98</text>
+<text x="862" y="304" fill="#13677e" font-size="22" font-weight="550" text-anchor="middle">+0.02</text>
+<text x="45" y="391" fill="#13677e" font-size="22" font-weight="700" text-anchor="start">Full SSE = 0.08² + (−0.21)² + 0.20² + (−0.09)² + 0.02² = 0.099 mV²</text>
+</g>
+<g data-svg-stage="3">
+<text x="45" y="434" fill="#163349" font-size="22" font-weight="700" text-anchor="start">The added slope explains 39.601 mV² of the reduced model’s residual sum of squares.</text>
+</g>
+</g>
+</svg>
