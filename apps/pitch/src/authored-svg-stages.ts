@@ -11,6 +11,8 @@ export function mountAuthoredSvgStages(root: ParentNode, print: boolean): void {
     const contract = svgStageContract(svg.getAttribute('data-teaching-stage-count'), svg.getAttribute('data-teaching-stage-mode'));
     if (!contract) continue;
     figure.dataset.presentationStepCount = String(contract.count);
+    const group = svg.getAttribute('data-teaching-stage-group');
+    if (group) figure.dataset.presentationStepGroup = `authored-svg-${group}-${contract.count}`;
     figure.dataset.svgStageMode = contract.mode;
     const update = (step: number) => {
       figure.dataset.svgStageActive = String(Math.max(0, Math.min(contract.count, step)));

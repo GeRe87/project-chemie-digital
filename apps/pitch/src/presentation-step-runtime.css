@@ -83,8 +83,8 @@ body.pcd-stage-lock-active .reveal {
   scrollbar-gutter: stable;
 }
 
-body.pcd-stage-lock-active .reveal-viewport,
-body.pcd-stage-lock-active .reveal {
+body.pcd-stage-lock-active:not(.pcd-regression-uncertainty.pcd-native-mobile) .reveal-viewport,
+body.pcd-stage-lock-active:not(.pcd-regression-uncertainty.pcd-native-mobile) .reveal {
   touch-action: pinch-zoom;
 }
 

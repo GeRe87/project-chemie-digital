@@ -9,5 +9,9 @@ test('authored stages accept only a bounded inert drawing contract',()=>{
  assert.equal(safeSvgAttribute('data-teaching-stage-count','4'),true);
  assert.equal(safeSvgAttribute('data-teaching-stage-count','40'),false);
  assert.equal(safeSvgAttribute('data-teaching-stage-mode','cumulative'),true);
+ assert.equal(safeSvgAttribute('data-teaching-stage-group','regression-repeats'),true);
+ for(const value of ['','two groups','url(https://example.invalid)']) {
+  assert.equal(safeSvgAttribute('data-teaching-stage-group',value),false);
+ }
  assert.equal(safeSvgAttribute('onclick','doSomething()'),false);
 });

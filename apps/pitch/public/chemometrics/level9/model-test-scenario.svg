@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" data-teaching-stage-count="1" data-teaching-stage-mode="cumulative">
+  <title>Same observations, two fitted models</title>
+  <desc>Two schematic plots show identical observations. The reduced fit is horizontal at the sample mean. The full fit includes a predictor and slopes upward.</desc>
+  <g font-family="system-ui,sans-serif">
+    <rect x="45" y="18" width="485" height="252" rx="10" fill="#e9def2"/>
+<text x="66" y="52" fill="#604493" font-size="24" font-weight="750">Reduced fit · common mean</text>
+<path d="M107 83V231H505" fill="none" stroke="#718b99" stroke-width="2"/>
+<text x="115" y="89" fill="#163349" font-size="18">Response</text>
+<text x="303" y="254" fill="#163349" font-size="18" text-anchor="middle">Predictor</text>
+<path d="M134 139.6L489 139.6" fill="none" stroke="#604493" stroke-width="4"/>
+<circle cx="134" cy="189.0" r="6" fill="#163349"/>
+<circle cx="205" cy="155.4" r="6" fill="#163349"/>
+<circle cx="276" cy="163.8" r="6" fill="#163349"/>
+<circle cx="347" cy="117.6" r="6" fill="#163349"/>
+<circle cx="418" cy="126.0" r="6" fill="#163349"/>
+<circle cx="489" cy="86.1" r="6" fill="#163349"/>
+    <rect x="570" y="18" width="485" height="252" rx="10" fill="#dceef5"/>
+<text x="591" y="52" fill="#13677e" font-size="24" font-weight="750">Full fit · uses the predictor</text>
+<path d="M632 83V231H1030" fill="none" stroke="#718b99" stroke-width="2"/>
+<text x="640" y="89" fill="#163349" font-size="18">Response</text>
+<text x="828" y="254" fill="#163349" font-size="18" text-anchor="middle">Predictor</text>
+<path d="M659 186.0L1014 93.3" fill="none" stroke="#13677e" stroke-width="4"/>
+<circle cx="659" cy="189.0" r="6" fill="#163349"/>
+<circle cx="730" cy="155.4" r="6" fill="#163349"/>
+<circle cx="801" cy="163.8" r="6" fill="#163349"/>
+<circle cx="872" cy="117.6" r="6" fill="#163349"/>
+<circle cx="943" cy="126.0" r="6" fill="#163349"/>
+<circle cx="1014" cy="86.1" r="6" fill="#163349"/>
+    <g data-svg-stage="1">
+      <text x="45" y="310" fill="#163349" font-size="24" font-weight="700">Compare the improvement with the remaining scatter.</text>
+      <text x="45" y="351" fill="#604493" font-size="23" font-weight="750">Improvement</text>
+      <text x="45" y="383" fill="#604493" font-size="22">SSE reduction per added degree of freedom</text>
+      <text x="570" y="351" fill="#13677e" font-size="23" font-weight="750">Remaining scatter</text>
+      <text x="570" y="383" fill="#13677e" font-size="22">Full-model SSE per residual df</text>
+      <text x="45" y="419" fill="#163349" font-size="20">Exact F reference: independent normal errors with equal variance in the full model.</text>
+      <text x="45" y="446" fill="#163349" font-size="20">Check model adequacy with residuals and predictive validation.</text>
+    </g>
+  </g>
+</svg>

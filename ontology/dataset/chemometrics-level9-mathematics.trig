@@ -1,0 +1,1678 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/mathematics/level9-linear-regression-uncertainty> {
+    ex:l9-formula-anova a cd:MathExpression ;
+        cd:body "Use the difference of the common-mean and method-specific residual sums of squares, divide by two, then divide by the method model’s mean squared residual. F is 21."@en ;
+        dct:hasPart ex:l9-formula-anova-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "Global F test of the two method coefficients"@en ;
+        cd:hasSymbol ex:l9-symbol-26,
+            ex:l9-symbol-31,
+            ex:l9-symbol-32,
+            ex:l9-symbol-6 ;
+        cd:latex "F=\\frac{\\overbrace{(114-30)/(17-15)}^{\\text{Extra mean square}}}{\\underbrace{30/15}_{\\text{Residual mean square}}}=21\\qquad (2,15)\\text{ degrees of freedom}" .
+
+    ex:l9-formula-calibration a cd:MathExpression ;
+        cd:body "Evaluate the calibration line for a known concentration. To estimate concentration from a signal, subtract the intercept and divide by the slope."@en ;
+        dct:hasPart ex:l9-formula-calibration-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "Forward model and inverse point estimate"@en ;
+        cd:hasSymbol ex:l9-symbol-44,
+            ex:l9-symbol-45,
+            ex:l9-symbol-46,
+            ex:l9-symbol-6 ;
+        cd:latex "\\widehat y(c)=\\widehat a+\\widehat b c,\\qquad \\widehat c=\\frac{y_{\\mathrm{new}}-\\widehat a}{\\widehat b}" .
+
+    ex:l9-formula-covariance a cd:MathExpression ;
+        cd:body "Under the classical error conditions, coefficient covariance is the common error variance times the inverse design cross-product. Estimate the error variance by the residual mean square."@en ;
+        dct:hasPart ex:l9-formula-covariance-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "From error variance to estimated coefficient covariance"@en ;
+        cd:hasSymbol ex:l9-symbol-10,
+            ex:l9-symbol-11,
+            ex:l9-symbol-16,
+            ex:l9-symbol-2,
+            ex:l9-symbol-22,
+            ex:l9-symbol-24,
+            ex:l9-symbol-25,
+            ex:l9-symbol-6,
+            ex:l9-symbol-17 ;
+        cd:latex "\\begin{gathered}\\operatorname{Cov}(\\widehat\\beta\\mid X)=\\sigma^2(X^{\\mathsf T}X)^{-1}\\\\[4pt]\\widehat C=\\mathrm{MSE}\\,(X^{\\mathsf T}X)^{-1}\\end{gathered}" .
+
+    ex:l9-formula-equivalence a cd:MathExpression ;
+        cd:body "For a single restriction in the same ordinary least-squares model, the F statistic equals the square of the corresponding t statistic."@en ;
+        dct:hasPart ex:l9-formula-equivalence-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "A one-restriction F test and its two-sided t test"@en ;
+        cd:hasSymbol ex:l9-symbol-26,
+            ex:l9-symbol-35,
+            ex:l9-symbol-37,
+            ex:l9-symbol-6 ;
+        cd:latex "q=1\\quad\\Longrightarrow\\quad F=t_j^2" .
+
+    ex:l9-formula-error-enters-fit a cd:MathExpression ;
+        cd:body "Substitute the measurement model into the estimator and distribute the design product. The fixed part reduces to beta. Measurement error determines the remaining term."@en ;
+        dct:hasPart ex:l9-formula-error-enters-fit-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "Substitute the measurement model into the Level 8 solution"@en ;
+        cd:hasSymbol ex:l9-symbol-10,
+            ex:l9-symbol-11,
+            ex:l9-symbol-12,
+            ex:l9-symbol-2,
+            ex:l9-symbol-6,
+            ex:l9-symbol-20 ;
+        cd:latex "\\begin{aligned}\\widehat\\beta&=(X^{\\mathsf T}X)^{-1}X^{\\mathsf T}y\\\\&=(X^{\\mathsf T}X)^{-1}X^{\\mathsf T}(X\\beta+\\varepsilon)\\\\&=(X^{\\mathsf T}X)^{-1}(X^{\\mathsf T}X)\\beta+(X^{\\mathsf T}X)^{-1}X^{\\mathsf T}\\varepsilon\\\\&=\\beta+(X^{\\mathsf T}X)^{-1}X^{\\mathsf T}\\varepsilon\\end{aligned}" .
+
+    ex:l9-formula-global-drift a cd:MathExpression ;
+        cd:body "Compare the constant mean with the line. Divide their difference in residual sums of squares by one, then divide by the line’s residual mean square."@en ;
+        dct:hasPart ex:l9-formula-global-drift-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "Detector drift versus a constant mean"@en ;
+        cd:hasSymbol ex:l9-symbol-26,
+            ex:l9-symbol-28,
+            ex:l9-symbol-29,
+            ex:l9-symbol-6 ;
+        cd:latex "F=\\frac{\\overbrace{(39.700-0.099)/1}^{\\text{Extra mean square}}}{\\underbrace{0.099/3}_{\\text{Residual mean square}}}=1200.03\\qquad (1,3)\\text{ degrees of freedom}" .
+
+    ex:l9-formula-gm a cd:MathExpression ;
+        cd:body "The conditional mean error is zero. Equal error variances and zero covariances give the common variance times the identity matrix."@en ;
+        dct:hasPart ex:l9-formula-gm-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "Classical error conditions"@en ;
+        cd:hasSymbol ex:l9-symbol-16,
+            ex:l9-symbol-17,
+            ex:l9-symbol-18,
+            ex:l9-symbol-19,
+            ex:l9-symbol-2,
+            ex:l9-symbol-6,
+            ex:l9-symbol-22,
+            ex:l9-symbol-21,
+            ex:l9-symbol-11 ;
+        cd:latex "\\operatorname{E}(\\varepsilon\\mid X)=0,\\qquad \\operatorname{Cov}(\\varepsilon\\mid X)=\\sigma^2 I_n" .
+
+
+    ex:l9-formula-heating a cd:MathExpression ;
+        cd:body "Compare the line and the quadratic using one added degree of freedom and two residual degrees of freedom for the quadratic. The observed F statistic is 4480."@en ;
+        dct:hasPart ex:l9-formula-heating-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "Line versus quadratic on the same five temperatures"@en ;
+        cd:hasSymbol ex:l9-symbol-26,
+            ex:l9-symbol-30,
+            ex:l9-symbol-31,
+            ex:l9-symbol-6 ;
+        cd:latex "F=\\frac{\\overbrace{(8.964-0.004)/1}^{\\text{Extra mean square}}}{\\underbrace{0.004/2}_{\\text{Residual mean square}}}=4480\\qquad (1,2)\\text{ degrees of freedom}" .
+
+    ex:l9-formula-intervals a cd:MathExpression ;
+        cd:body "Centre both intervals at the predicted signal. The prediction interval additionally includes the noise variance of one independent new measurement."@en ;
+        dct:hasPart ex:l9-formula-intervals-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "Pointwise confidence and prediction intervals"@en ;
+        cd:hasSymbol ex:l9-symbol-35,
+            ex:l9-symbol-38,
+            ex:l9-symbol-39,
+            ex:l9-symbol-42,
+            ex:l9-symbol-43,
+            ex:l9-symbol-6 ;
+        cd:latex "\\begin{gathered}\\text{mean response: }\\widehat y_*\\pm t_*s_{\\mathrm{mean}}\\\\ \\text{one new response: }\\widehat y_*\\pm t_*s_{\\mathrm{new}},\\qquad t_*=t_{1-\\alpha/2,\\nu}\\end{gathered}" .
+
+    ex:l9-formula-inverse-set a cd:MathExpression ;
+        cd:body "Keep candidate concentrations whose predicted responses are close enough to the new signal under the prediction interval."@en ;
+        dct:hasPart ex:l9-formula-inverse-set-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "Invert the prediction interval for one measurement"@en ;
+        cd:hasSymbol ex:l9-symbol-35,
+            ex:l9-symbol-39,
+            ex:l9-symbol-47,
+            ex:l9-symbol-48,
+            ex:l9-symbol-49,
+            ex:l9-symbol-6 ;
+        cd:latex "\\mathcal C=\\{c:\\ |y_{\\mathrm{new}}-\\widehat y(c)|\\le t_*s_{\\mathrm{new}}(c)\\}" .
+
+    ex:l9-formula-limits-low a cd:MathExpression ;
+        cd:body "Multiply the low-range response standard deviation by 3.3 or 10 and divide by the slope magnitude to estimate detection and quantitation limits."@en ;
+        dct:hasPart ex:l9-formula-limits-low-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "ICH slope and response-variation estimates"@en ;
+        cd:hasSymbol ex:l9-symbol-50,
+            ex:l9-symbol-51,
+            ex:l9-symbol-52,
+            ex:l9-symbol-6 ;
+        cd:latex "\\mathrm{LOD}=\\frac{3.3\\,\\widehat\\sigma_y}{|\\widehat b|},\\qquad \\mathrm{LOQ}=\\frac{10\\,\\widehat\\sigma_y}{|\\widehat b|}" .
+
+    ex:l9-formula-matrix-drift a cd:MathExpression ;
+        cd:body "The detector coefficient covariance matrix gives intercept and slope variances on the diagonal and their negative covariance off the diagonal. Take square roots of the diagonal for standard errors."@en ;
+        dct:hasPart ex:l9-formula-matrix-drift-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "Detector drift coefficient covariance"@en ;
+        cd:hasSymbol ex:l9-symbol-2,
+            ex:l9-symbol-11,
+            ex:l9-symbol-24,
+            ex:l9-symbol-33,
+            ex:l9-symbol-34,
+            ex:l9-symbol-6,
+            ex:l9-symbol-drift-standard-errors ;
+        cd:latex "\\begin{gathered}X^{\\mathsf T}X=\\begin{bmatrix}5&10\\\\10&30\\end{bmatrix}\\\\[8pt]\\widehat C=\\underbrace{0.033}_{\\text{MSE}}\\underbrace{\\begin{bmatrix}0.6&-0.2\\\\-0.2&0.1\\end{bmatrix}}_{(X^{\\mathsf T}X)^{-1}}=\\begin{bmatrix}0.0198&-0.0066\\\\-0.0066&0.0033\\end{bmatrix}\\\\[10pt]\\widehat\\sigma_{\\widehat\\beta_0}=\\sqrt{0.0198\\,\\mathrm{mV}^2}\\approx0.141\\,\\mathrm{mV}\\\\[5pt]\\widehat\\sigma_{\\widehat\\beta_1}=\\sqrt{0.0033\\,(\\mathrm{mV}/\\mathrm{min})^2}\\approx0.05745\\,\\mathrm{mV}/\\mathrm{min}\\end{gathered}" .
+
+    ex:l9-formula-measured-response a cd:MathExpression ;
+        cd:body "The general model writes measurements as the model mean plus errors. After a run, multiply the design by the estimated coefficients to get the fitted response."@en ;
+        dct:hasPart ex:l9-formula-measured-response-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "Compare the two equations"@en ;
+        cd:hasSymbol ex:l9-symbol-1,
+            ex:l9-symbol-2,
+            ex:l9-symbol-3,
+            ex:l9-symbol-4,
+            ex:l9-symbol-5,
+            ex:l9-symbol-6 ;
+        cd:latex "\\begin{gathered}\\text{General model before measuring}\\\\[6pt]\\textcolor{teal}{\\underbrace{y}_{\\text{Response}}}=\\textcolor{purple}{\\underbrace{X\\beta}_{\\text{Model mean}}}+\\textcolor{brown}{\\underbrace{\\varepsilon}_{\\text{Deviation}}}\\\\[18pt]\\text{Model fitted to one measured run}\\\\[6pt]\\textcolor{teal}{\\underbrace{\\widehat y}_{\\text{Fitted response}}}=\\textcolor{purple}{\\underbrace{X\\widehat\\beta}_{\\text{Estimated model}}}\\end{gathered}" .
+
+    ex:l9-formula-nested-f a cd:MathExpression ;
+        cd:body "Divide the reduction in residual sum of squares by the number of added degrees of freedom. Compare this extra mean square with the full model residual mean square."@en ;
+        dct:hasPart ex:l9-formula-nested-f-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "Extra sum of squares per added coefficient"@en ;
+        cd:hasSymbol ex:l9-symbol-21,
+            ex:l9-symbol-22,
+            ex:l9-symbol-26,
+            ex:l9-symbol-27,
+            ex:l9-symbol-6 ;
+        cd:latex "F=\\frac{\\overbrace{(\\mathrm{SSE}_R-\\mathrm{SSE}_F)/q}^{\\text{Extra mean square}}}{\\underbrace{\\mathrm{SSE}_F/\\nu_F}_{\\text{Residual mean square}}},\\qquad q=\\nu_R-\\nu_F>0" .
+
+    ex:l9-formula-propagation a cd:MathExpression ;
+        cd:body "Drop the fixed coefficients inside the covariance. Pull the full fitting matrix and its transpose outside the error covariance, then expand the transpose on the right."@en ;
+        dct:hasPart ex:l9-formula-propagation-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "The full expression for the coefficient covariance"@en ;
+        cd:hasSymbol ex:l9-symbol-10,
+            ex:l9-symbol-11,
+            ex:l9-symbol-13,
+            ex:l9-symbol-14,
+            ex:l9-symbol-15,
+            ex:l9-symbol-2,
+            ex:l9-symbol-6,
+            ex:l9-symbol-fixed-transform,
+            ex:l9-symbol-variance-operator ;
+        cd:latex "\\begin{aligned}\\operatorname{Cov}(\\widehat\\beta\\mid X)&=\\operatorname{Cov}\\!\\bigl(\\beta+(X^{\\mathsf T}X)^{-1}X^{\\mathsf T}\\varepsilon\\mid X\\bigr)\\\\&=\\operatorname{Cov}\\!\\bigl((X^{\\mathsf T}X)^{-1}X^{\\mathsf T}\\varepsilon\\mid X\\bigr)\\\\&=(X^{\\mathsf T}X)^{-1}X^{\\mathsf T}\\operatorname{Cov}(\\varepsilon\\mid X)\\\\[-2pt]&\\quad{}\\cdot\\bigl[(X^{\\mathsf T}X)^{-1}X^{\\mathsf T}\\bigr]^{\\mathsf T}\\\\&=(X^{\\mathsf T}X)^{-1}X^{\\mathsf T}\\operatorname{Cov}(\\varepsilon\\mid X)\\\\[-2pt]&\\quad{}\\cdot X(X^{\\mathsf T}X)^{-1}\\end{aligned}" .
+
+    ex:l9-formula-t-stat a cd:MathExpression ;
+        cd:body "Subtract the null value from the coefficient estimate and divide by its standard error to get the coefficient t statistic."@en ;
+        dct:hasPart ex:l9-formula-t-stat-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "Standard error and a test of one coefficient"@en ;
+        cd:hasSymbol ex:l9-symbol-10,
+            ex:l9-symbol-21,
+            ex:l9-symbol-24,
+            ex:l9-symbol-35,
+            ex:l9-symbol-36,
+            ex:l9-symbol-6 ;
+        cd:latex "\\operatorname{SE}(\\widehat\\beta_j)=\\sqrt{\\widehat C_{jj}},\\qquad t_j=\\frac{\\widehat\\beta_j-\\beta_{j,0}}{\\operatorname{SE}(\\widehat\\beta_j)}" .
+
+    ex:l9-formula-target-variance a cd:MathExpression ;
+        cd:body "For one chosen time multiply its design row by the estimated coefficient covariance and then by the transposed row. Take the square root for the standard error."@en ;
+        dct:hasPart ex:l9-formula-target-variance-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "From coefficient covariance to the standard error of the value of ŷ"@en ;
+        cd:hasSymbol ex:l9-symbol-10,
+            ex:l9-symbol-11,
+            ex:l9-symbol-24,
+            ex:l9-symbol-38,
+            ex:l9-symbol-39,
+            ex:l9-symbol-6 ;
+        cd:latex "\\begin{aligned}\\widehat y_*&=x_*^{\\mathsf T}\\widehat\\beta, & s_{\\mathrm{mean}}^2&=x_*^{\\mathsf T}\\widehat Cx_*\\\\ s_{\\mathrm{mean}}&=\\sqrt{x_*^{\\mathsf T}\\widehat Cx_*} &&\\end{aligned}" .
+
+    ex:l9-formula-anova-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-26 ;
+        skos:prefLabel "F,\\,q,\\,R,\\,F"@en ;
+        cd:authoredResource true ;
+        cd:body "F statistic, number of restrictions and labels for the reduced and full model; F in a subscript labels the full model."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-anova-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-32 ;
+        skos:prefLabel "\\mathrm{SSE}_R,\\,\\mathrm{SSE}_F,\\,\\nu_R,\\,\\nu_F"@en ;
+        cd:authoredResource true ;
+        cd:body "Reduced and full residual sums of squares in squared percentage points, and their residual degrees of freedom."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-anova-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-31 ;
+        skos:prefLabel "/"@en ;
+        cd:authoredResource true ;
+        cd:body "Division."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-anova-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,]"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-anova-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-anova-entry-1,
+            ex:l9-formula-anova-entry-2,
+            ex:l9-formula-anova-entry-3,
+            ex:l9-formula-anova-entry-4 .
+
+    ex:l9-formula-calibration-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-44 ;
+        skos:prefLabel "c,\\,\\widehat c"@en ;
+        cd:authoredResource true ;
+        cd:body "Standard concentration and estimated unknown concentration, both in mg/L."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-calibration-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-45 ;
+        skos:prefLabel "\\widehat y(c),\\,y_{\\mathrm{new}}"@en ;
+        cd:authoredResource true ;
+        cd:body "ŷ signal at concentration c and the observed unknown-sample signal, in mV."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-calibration-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-46 ;
+        skos:prefLabel "\\widehat a,\\,\\widehat b"@en ;
+        cd:authoredResource true ;
+        cd:body "Estimated blank intercept in mV and nonzero slope in mV per mg/L."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-calibration-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,]"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-calibration-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-calibration-entry-1,
+            ex:l9-formula-calibration-entry-2,
+            ex:l9-formula-calibration-entry-3,
+            ex:l9-formula-calibration-entry-4 .
+
+    ex:l9-formula-covariance-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-24 ;
+        skos:prefLabel "\\widehat C"@en ;
+        cd:authoredResource true ;
+        cd:body "Estimated covariance matrix of the fitted coefficients. Entry j,k has the product of the units of coefficients j and k."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-covariance-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-22 ;
+        skos:prefLabel "e,\\,\\mathrm{SSE},\\,\\mathrm{MSE}"@en ;
+        cd:authoredResource true ;
+        cd:body "Residual column, residual sum of squares, and residual mean square. SSE and MSE have squared response units."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-covariance-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-2 ;
+        skos:prefLabel "X"@en ;
+        cd:authoredResource true ;
+        cd:body "Fixed full-column-rank design. Rows are observations and columns are model terms."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-covariance-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-11 ;
+        skos:prefLabel "{}^{\\mathsf T},\\,{}^{-1}"@en ;
+        cd:authoredResource true ;
+        cd:body "Matrix transpose and inverse. Superscript 2 denotes a square unless used in a unit."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-covariance-entry-5 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-10 ;
+        skos:prefLabel "\\beta,\\,\\widehat\\beta"@en ;
+        cd:authoredResource true ;
+        cd:body "True and estimated coefficient columns. A hat denotes an estimate."@en ;
+        cd:position 5 .
+
+    ex:l9-formula-covariance-entry-6 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-16 ;
+        skos:prefLabel "\\varepsilon,\\,\\sigma^2"@en ;
+        cd:authoredResource true ;
+        cd:body "Error column and the common error variance when assumed. The error variance is in squared response units."@en ;
+        cd:position 6 .
+
+    ex:l9-formula-covariance-entry-7 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-25 ;
+        skos:prefLabel "\\operatorname{Cov},\\,\\mid X"@en ;
+        cd:authoredResource true ;
+        cd:body "Covariance across repeated runs conditional on the design."@en ;
+        cd:position 7 .
+
+    ex:l9-formula-covariance-entry-8 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,]"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 8 .
+
+    ex:l9-formula-covariance-entry-identity a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-17 ;
+        skos:prefLabel "I_n,\\,I_p"@en ;
+        cd:authoredResource true ;
+        cd:body "Identity matrices of sizes n and p, the numbers of observations and fitted coefficients. The scalar variance multiplies the n-by-n identity before cancellation."@en ;
+        cd:position 9 .
+
+    ex:l9-formula-covariance-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-covariance-entry-1,
+            ex:l9-formula-covariance-entry-2,
+            ex:l9-formula-covariance-entry-3,
+            ex:l9-formula-covariance-entry-4,
+            ex:l9-formula-covariance-entry-5,
+            ex:l9-formula-covariance-entry-6,
+            ex:l9-formula-covariance-entry-7,
+            ex:l9-formula-covariance-entry-8,
+            ex:l9-formula-covariance-entry-identity .
+
+    ex:l9-formula-equivalence-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-26 ;
+        skos:prefLabel "F,\\,q,\\,R,\\,F"@en ;
+        cd:authoredResource true ;
+        cd:body "F statistic, number of restrictions and labels for the reduced and full model; F in a subscript labels the full model."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-equivalence-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-35 ;
+        skos:prefLabel "t_j,\\,t_*,\\,j"@en ;
+        cd:authoredResource true ;
+        cd:body "Student t statistic for coefficient j, positive critical t quantile and coefficient index."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-equivalence-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-37 ;
+        skos:prefLabel "\\Longrightarrow,\\,{}^2"@en ;
+        cd:authoredResource true ;
+        cd:body "Implies and square. Equalities assume the same full classical model and corresponding restriction."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-equivalence-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,]"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-equivalence-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-equivalence-entry-1,
+            ex:l9-formula-equivalence-entry-2,
+            ex:l9-formula-equivalence-entry-3,
+            ex:l9-formula-equivalence-entry-4 .
+
+    ex:l9-formula-error-enters-fit-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-2 ;
+        skos:prefLabel "X"@en ;
+        cd:authoredResource true ;
+        cd:body "Fixed full-column-rank design. Rows are observations and columns are model terms."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-error-enters-fit-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-10 ;
+        skos:prefLabel "\\beta,\\,\\widehat\\beta"@en ;
+        cd:authoredResource true ;
+        cd:body "True and estimated coefficient columns. A hat denotes an estimate."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-error-enters-fit-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-11 ;
+        skos:prefLabel "{}^{\\mathsf T},\\,{}^{-1}"@en ;
+        cd:authoredResource true ;
+        cd:body "Matrix transpose and inverse. Superscript 2 denotes a square unless used in a unit."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-error-enters-fit-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-12 ;
+        skos:prefLabel "\\varepsilon"@en ;
+        cd:authoredResource true ;
+        cd:body "Column of measurement errors in mV, one error for each of the five observations."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-error-enters-fit-entry-5 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,]"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 5 .
+
+    ex:l9-formula-error-enters-fit-entry-response a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-20 ;
+        skos:prefLabel "y"@en ;
+        cd:authoredResource true ;
+        cd:body "Column of measured detector responses in mV."@en ;
+        cd:position 6 .
+
+    ex:l9-formula-error-enters-fit-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-error-enters-fit-entry-1,
+            ex:l9-formula-error-enters-fit-entry-2,
+            ex:l9-formula-error-enters-fit-entry-3,
+            ex:l9-formula-error-enters-fit-entry-4,
+            ex:l9-formula-error-enters-fit-entry-5,
+            ex:l9-formula-error-enters-fit-entry-response .
+
+    ex:l9-formula-global-drift-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-26 ;
+        skos:prefLabel "F,\\,q,\\,R,\\,F"@en ;
+        cd:authoredResource true ;
+        cd:body "F statistic, number of restrictions and labels for the reduced and full model; F in a subscript labels the full model."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-global-drift-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-28 ;
+        skos:prefLabel "39.700,\\,0.099,\\,1,\\,3"@en ;
+        cd:authoredResource true ;
+        cd:body "Reduced and full residual sums of squares in squared mV, one added coefficient and three full-model residual degrees of freedom."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-global-drift-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-29 ;
+        skos:prefLabel "/"@en ;
+        cd:authoredResource true ;
+        cd:body "Division of the improvements and error scales."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-global-drift-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,]"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-global-drift-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-global-drift-entry-1,
+            ex:l9-formula-global-drift-entry-2,
+            ex:l9-formula-global-drift-entry-3,
+            ex:l9-formula-global-drift-entry-4 .
+
+    ex:l9-formula-gm-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-2 ;
+        skos:prefLabel "X"@en ;
+        cd:authoredResource true ;
+        cd:body "Fixed full-column-rank design. Rows are observations and columns are model terms."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-gm-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-16 ;
+        skos:prefLabel "\\varepsilon,\\,\\sigma^2"@en ;
+        cd:authoredResource true ;
+        cd:body "Error column and the common error variance when assumed. The error variance is in squared response units."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-gm-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-17 ;
+        skos:prefLabel "I_n,\\,I_p"@en ;
+        cd:authoredResource true ;
+        cd:body "Identity matrices of sizes n and p, the numbers of observations and fitted coefficients."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-gm-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-18 ;
+        skos:prefLabel "\\operatorname{Cov}"@en ;
+        cd:authoredResource true ;
+        cd:body "Conditional covariance matrix of the measurement errors."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-gm-entry-5 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-19 ;
+        skos:prefLabel "\\operatorname{E},\\,\\mid,\\,0"@en ;
+        cd:authoredResource true ;
+        cd:body "Expectation, conditioning on the design, and the zero vector."@en ;
+        cd:position 5 .
+
+    ex:l9-formula-gm-entry-6 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,]"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 6 .
+
+    ex:l9-formula-gm-entry-residual a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-22 ;
+        skos:prefLabel "e,\\,\\mathrm{SSE},\\,\\mathrm{MSE}"@en ;
+        cd:authoredResource true ;
+        cd:body "Fitted residual column, its sum of squares and its mean square. Both SSE and MSE have squared response units."@en ;
+        cd:position 7 .
+
+    ex:l9-formula-gm-entry-df a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-21 ;
+        skos:prefLabel "n,\\,p,\\,\\nu"@en ;
+        cd:authoredResource true ;
+        cd:body "Number of observations, number of fitted coefficients including the intercept, and residual degrees of freedom n minus p."@en ;
+        cd:position 8 .
+
+    ex:l9-formula-gm-entry-transpose a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-11 ;
+        skos:prefLabel "{}^{\\mathsf T}"@en ;
+        cd:authoredResource true ;
+        cd:body "Matrix transpose. Juxtaposition denotes multiplication, and division by n minus p gives the residual mean square from the residual sum of squares."@en ;
+        cd:position 9 .
+
+    ex:l9-formula-gm-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-gm-entry-1,
+            ex:l9-formula-gm-entry-2,
+            ex:l9-formula-gm-entry-3,
+            ex:l9-formula-gm-entry-4,
+            ex:l9-formula-gm-entry-5,
+            ex:l9-formula-gm-entry-6,
+            ex:l9-formula-gm-entry-residual,
+            ex:l9-formula-gm-entry-df,
+            ex:l9-formula-gm-entry-transpose .
+
+
+
+
+
+
+
+
+    ex:l9-formula-heating-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-26 ;
+        skos:prefLabel "F,\\,q,\\,R,\\,F"@en ;
+        cd:authoredResource true ;
+        cd:body "F statistic, number of restrictions and labels for the reduced and full model; F in a subscript labels the full model."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-heating-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-30 ;
+        skos:prefLabel "\\mathrm{SSE}_R,\\,\\mathrm{SSE}_F,\\,q,\\,\\nu_F"@en ;
+        cd:authoredResource true ;
+        cd:body "Residual sums of squares of the straight and quadratic heating models in squared degrees Celsius, number of added coefficients and residual degrees of freedom of the full model."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-heating-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-31 ;
+        skos:prefLabel "/"@en ;
+        cd:authoredResource true ;
+        cd:body "Division."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-heating-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,]"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-heating-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-heating-entry-1,
+            ex:l9-formula-heating-entry-2,
+            ex:l9-formula-heating-entry-3,
+            ex:l9-formula-heating-entry-4 .
+
+    ex:l9-formula-intervals-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-38 ;
+        skos:prefLabel "x_*,\\,\\widehat y_*"@en ;
+        cd:authoredResource true ;
+        cd:body "Column of model terms at the target predictor setting and the fitted response there; star labels the target."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-intervals-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-35 ;
+        skos:prefLabel "t_j,\\,t_*,\\,j"@en ;
+        cd:authoredResource true ;
+        cd:body "Student t statistic for coefficient j, positive critical t quantile and coefficient index."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-intervals-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-39 ;
+        skos:prefLabel "s_{\\mathrm{mean}},\\,s_{\\mathrm{new}}"@en ;
+        cd:authoredResource true ;
+        cd:body "Estimated standard error of the value of ŷ and estimated prediction-error standard deviation for one independent new response."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-intervals-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-42 ;
+        skos:prefLabel "\\alpha,\\,\\nu,\\,\\pm"@en ;
+        cd:authoredResource true ;
+        cd:body "Error probability, residual degrees of freedom and the two endpoints around the estimate."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-intervals-entry-5 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-43 ;
+        skos:prefLabel "t_{1-\\alpha/2,\\nu}"@en ;
+        cd:authoredResource true ;
+        cd:body "Student t quantile at probability one minus alpha divided by two, with ν residual degrees of freedom."@en ;
+        cd:position 5 .
+
+    ex:l9-formula-intervals-entry-6 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,]"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 6 .
+
+    ex:l9-formula-intervals-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-intervals-entry-1,
+            ex:l9-formula-intervals-entry-2,
+            ex:l9-formula-intervals-entry-3,
+            ex:l9-formula-intervals-entry-4,
+            ex:l9-formula-intervals-entry-5,
+            ex:l9-formula-intervals-entry-6 .
+
+    ex:l9-formula-inverse-set-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-35 ;
+        skos:prefLabel "t_j,\\,t_*,\\,j"@en ;
+        cd:authoredResource true ;
+        cd:body "Student t statistic for coefficient j, positive critical t quantile and coefficient index."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-inverse-set-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-39 ;
+        skos:prefLabel "s_{\\mathrm{mean}},\\,s_{\\mathrm{new}}"@en ;
+        cd:authoredResource true ;
+        cd:body "Estimated standard error of the value of ŷ and estimated prediction-error standard deviation for one independent new response."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-inverse-set-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-47 ;
+        skos:prefLabel "\\mathcal C,\\,c"@en ;
+        cd:authoredResource true ;
+        cd:body "Set of candidate concentrations and a candidate concentration, in mg/L."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-inverse-set-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-48 ;
+        skos:prefLabel "y_{\\mathrm{new}},\\,\\widehat y(c)"@en ;
+        cd:authoredResource true ;
+        cd:body "New measured signal and fitted signal in mV."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-inverse-set-entry-5 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-49 ;
+        skos:prefLabel "|\\cdot|,\\,\\le,\\,\\{\\;:\\;\\}"@en ;
+        cd:authoredResource true ;
+        cd:body "Absolute value, less than or equal, and the set of concentrations satisfying the condition."@en ;
+        cd:position 5 .
+
+    ex:l9-formula-inverse-set-entry-6 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,]"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 6 .
+
+    ex:l9-formula-inverse-set-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-inverse-set-entry-1,
+            ex:l9-formula-inverse-set-entry-2,
+            ex:l9-formula-inverse-set-entry-3,
+            ex:l9-formula-inverse-set-entry-4,
+            ex:l9-formula-inverse-set-entry-5,
+            ex:l9-formula-inverse-set-entry-6 .
+
+    ex:l9-formula-limits-low-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-50 ;
+        skos:prefLabel "\\mathrm{LOD},\\,\\mathrm{LOQ}"@en ;
+        cd:authoredResource true ;
+        cd:body "Estimated detection and quantitation limits, in mg/L."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-limits-low-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-51 ;
+        skos:prefLabel "\\widehat\\sigma_y"@en ;
+        cd:authoredResource true ;
+        cd:body "Response standard deviation appropriate to the lower range, in mV."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-limits-low-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-52 ;
+        skos:prefLabel "|\\widehat b|,\\,3.3,\\,10"@en ;
+        cd:authoredResource true ;
+        cd:body "Magnitude of calibration slope in mV per mg/L and the dimensionless multipliers in this ICH approach."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-limits-low-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,]"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-limits-low-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-limits-low-entry-1,
+            ex:l9-formula-limits-low-entry-2,
+            ex:l9-formula-limits-low-entry-3,
+            ex:l9-formula-limits-low-entry-4 .
+
+    ex:l9-formula-matrix-drift-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-24 ;
+        skos:prefLabel "\\widehat C"@en ;
+        cd:authoredResource true ;
+        cd:body "Estimated covariance matrix of the fitted coefficients. Entry j,k has the product of the units of coefficients j and k."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-matrix-drift-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-33 ;
+        skos:prefLabel "\\mathrm{MSE}=0.033"@en ;
+        cd:authoredResource true ;
+        cd:body "Residual mean square in squared mV."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-matrix-drift-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-34 ;
+        skos:prefLabel "0.6,\\,-0.2,\\,0.1"@en ;
+        cd:authoredResource true ;
+        cd:body "Intercept/intercept, mixed and slope/slope entries of the inverse design cross-product. The mixed entry is per min and the slope entry is per min squared."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-matrix-drift-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,]"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-matrix-drift-entry-design a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-2 ;
+        skos:prefLabel "X,\\,X^{\\mathsf T}X"@en ;
+        cd:authoredResource true ;
+        cd:body "The design uses a column of ones and a column of time in minutes. Its cross-product contains the observation count, the sum of times and the sum of squared times."@en ;
+        cd:position 5 .
+
+    ex:l9-formula-matrix-drift-entry-transpose a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-11 ;
+        skos:prefLabel "{}^{\\mathsf T},\\,{}^{-1}"@en ;
+        cd:authoredResource true ;
+        cd:body "Transpose and matrix inverse."@en ;
+        cd:position 6 .
+
+    ex:l9-symbol-drift-standard-errors a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Estimated standard deviations of the intercept and slope estimates, also called their standard errors. The square root takes each variance back to the units of its coefficient."@en ;
+        cd:mathNotation "\\widehat\\sigma_{\\widehat\\beta_0},\\,\\widehat\\sigma_{\\widehat\\beta_1},\\,\\sqrt{\\cdot}" ;
+        cd:symbol "\\widehat\\sigma_{\\widehat\\beta_0},\\,\\widehat\\sigma_{\\widehat\\beta_1},\\,\\sqrt{\\cdot}" .
+
+    ex:l9-formula-matrix-drift-entry-standard-errors a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-drift-standard-errors ;
+        skos:prefLabel "\\widehat\\sigma_{\\widehat\\beta_0},\\,\\widehat\\sigma_{\\widehat\\beta_1},\\,\\sqrt{\\cdot}"@en ;
+        cd:authoredResource true ;
+        cd:body "Hats indicate estimates. The index 0 refers to the intercept in mV and 1 to the slope in mV/min. Take the nonnegative square root of each diagonal variance to get its standard error. The symbol ≈ indicates rounding."@en ;
+        cd:position 7 .
+
+    ex:l9-formula-matrix-drift-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-matrix-drift-entry-1,
+            ex:l9-formula-matrix-drift-entry-2,
+            ex:l9-formula-matrix-drift-entry-3,
+            ex:l9-formula-matrix-drift-entry-4,
+            ex:l9-formula-matrix-drift-entry-design,
+            ex:l9-formula-matrix-drift-entry-transpose,
+            ex:l9-formula-matrix-drift-entry-standard-errors .
+
+    ex:l9-formula-measured-response-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-1 ;
+        skos:prefLabel "y"@en ;
+        cd:authoredResource true ;
+        cd:body "Response column in the statistical model, in mV. Recording a run gives observed values for this column."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-measured-response-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-2 ;
+        skos:prefLabel "X"@en ;
+        cd:authoredResource true ;
+        cd:body "Fixed full-column-rank design. Rows are observations and columns are model terms."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-measured-response-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-3 ;
+        skos:prefLabel "\\beta"@en ;
+        cd:authoredResource true ;
+        cd:body "Fixed and unknown coefficients of the mean model. The intercept is in mV and the slope in mV/min."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-measured-response-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-4 ;
+        skos:prefLabel "\\varepsilon"@en ;
+        cd:authoredResource true ;
+        cd:body "Column of errors relative to the model mean, in mV."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-measured-response-entry-5 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-5 ;
+        skos:prefLabel "\\widehat y,\\,\\widehat\\beta"@en ;
+        cd:authoredResource true ;
+        cd:body "Fitted response column in mV and the coefficient estimates obtained from the measurements of one run."@en ;
+        cd:position 5 .
+
+    ex:l9-formula-measured-response-entry-6 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,]"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 6 .
+
+    ex:l9-formula-measured-response-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-measured-response-entry-1,
+            ex:l9-formula-measured-response-entry-2,
+            ex:l9-formula-measured-response-entry-3,
+            ex:l9-formula-measured-response-entry-4,
+            ex:l9-formula-measured-response-entry-5,
+            ex:l9-formula-measured-response-entry-6 .
+
+    ex:l9-formula-nested-f-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-22 ;
+        skos:prefLabel "e,\\,\\mathrm{SSE},\\,\\mathrm{MSE}"@en ;
+        cd:authoredResource true ;
+        cd:body "Residual column, residual sum of squares, and residual mean square. SSE and MSE have squared response units."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-nested-f-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-21 ;
+        skos:prefLabel "n,\\,p,\\,\\nu"@en ;
+        cd:authoredResource true ;
+        cd:body "Number of observations, number of fitted coefficients including the intercept, and residual degrees of freedom."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-nested-f-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-26 ;
+        skos:prefLabel "F,\\,q,\\,R,\\,F"@en ;
+        cd:authoredResource true ;
+        cd:body "F statistic, number of restrictions and labels for the reduced and full model; F in a subscript labels the full model."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-nested-f-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-27 ;
+        skos:prefLabel "/,\\,>,\\,0"@en ;
+        cd:authoredResource true ;
+        cd:body "Division, strict inequality and zero. q must be a positive integer."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-nested-f-entry-5 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,]"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 5 .
+
+    ex:l9-formula-nested-f-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-nested-f-entry-1,
+            ex:l9-formula-nested-f-entry-2,
+            ex:l9-formula-nested-f-entry-3,
+            ex:l9-formula-nested-f-entry-4,
+            ex:l9-formula-nested-f-entry-5 .
+
+    ex:l9-formula-propagation-entry-fixed-transform a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-fixed-transform ;
+        skos:prefLabel "a,\\,Z,\\,z"@en ;
+        cd:authoredResource true ;
+        cd:body "Fixed scalar a, random scalar Z in the scaling example, and the error column z after subtracting its conditional mean. The vector beside its transpose forms an outer product."@en ;
+        cd:position 8 .
+
+    ex:l9-symbol-fixed-transform a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Fixed scalar a, random scalar Z and centered error column z."@en ;
+        cd:mathNotation "a,\\,Z,\\,z" ;
+        cd:symbol "a,\\,Z,\\,z" .
+
+    ex:l9-formula-propagation-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-2 ;
+        skos:prefLabel "X"@en ;
+        cd:authoredResource true ;
+        cd:body "Fixed full-column-rank design. Rows are observations and columns are model terms."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-propagation-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-10 ;
+        skos:prefLabel "\\beta,\\,\\widehat\\beta"@en ;
+        cd:authoredResource true ;
+        cd:body "True and estimated coefficient columns. A hat denotes an estimate."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-propagation-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-13 ;
+        skos:prefLabel "\\varepsilon"@en ;
+        cd:authoredResource true ;
+        cd:body "Column of measurement errors, in mV for detector drift."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-propagation-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-14 ;
+        skos:prefLabel "\\operatorname{Cov}"@en ;
+        cd:authoredResource true ;
+        cd:body "Covariance matrix. The coefficient variances are its diagonal entries. Error covariances have squared measurement units."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-propagation-entry-5 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-11 ;
+        skos:prefLabel "{}^{\\mathsf T},\\,{}^{-1}"@en ;
+        cd:authoredResource true ;
+        cd:body "Matrix transpose and inverse. Superscript 2 denotes a square unless used in a unit."@en ;
+        cd:position 5 .
+
+    ex:l9-formula-propagation-entry-6 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-15 ;
+        skos:prefLabel "\\mid X"@en ;
+        cd:authoredResource true ;
+        cd:body "Conditional on the same fixed design in each repeat."@en ;
+        cd:position 6 .
+
+    ex:l9-formula-propagation-entry-7 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,]"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 7 .
+
+    ex:l9-formula-propagation-entry-scalar a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-variance-operator ;
+        skos:prefLabel "\\operatorname{Var}"@en ;
+        cd:authoredResource true ;
+        cd:body "Variance of a scalar. The square of the constant scale factor multiplies the original variance."@en ;
+        cd:position 9 .
+
+    ex:l9-formula-propagation-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-propagation-entry-1,
+            ex:l9-formula-propagation-entry-2,
+            ex:l9-formula-propagation-entry-3,
+            ex:l9-formula-propagation-entry-4,
+            ex:l9-formula-propagation-entry-5,
+            ex:l9-formula-propagation-entry-6,
+            ex:l9-formula-propagation-entry-7,
+            ex:l9-formula-propagation-entry-fixed-transform,
+            ex:l9-formula-propagation-entry-scalar .
+
+    ex:l9-formula-t-stat-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-24 ;
+        skos:prefLabel "\\widehat C"@en ;
+        cd:authoredResource true ;
+        cd:body "Estimated covariance matrix of the fitted coefficients. Entry j,k has the product of the units of coefficients j and k."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-t-stat-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-10 ;
+        skos:prefLabel "\\beta,\\,\\widehat\\beta"@en ;
+        cd:authoredResource true ;
+        cd:body "True and estimated coefficient columns. A hat denotes an estimate."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-t-stat-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-35 ;
+        skos:prefLabel "t_j,\\,t_*,\\,j"@en ;
+        cd:authoredResource true ;
+        cd:body "Student t statistic for coefficient j, positive critical t quantile and coefficient index."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-t-stat-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-21 ;
+        skos:prefLabel "n,\\,p,\\,\\nu"@en ;
+        cd:authoredResource true ;
+        cd:body "Number of observations, number of fitted coefficients including the intercept, and residual degrees of freedom."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-t-stat-entry-5 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-36 ;
+        skos:prefLabel "\\beta_{j,0},\\,\\sqrt{\\cdot},\\,\\operatorname{SE}"@en ;
+        cd:authoredResource true ;
+        cd:body "Value specified by the null hypothesis, nonnegative square root, and standard error in the units of the coefficient."@en ;
+        cd:position 5 .
+
+    ex:l9-formula-t-stat-entry-6 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,]"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 6 .
+
+    ex:l9-formula-t-stat-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-t-stat-entry-1,
+            ex:l9-formula-t-stat-entry-2,
+            ex:l9-formula-t-stat-entry-3,
+            ex:l9-formula-t-stat-entry-4,
+            ex:l9-formula-t-stat-entry-5,
+            ex:l9-formula-t-stat-entry-6 .
+
+    ex:l9-formula-target-variance-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-38 ;
+        skos:prefLabel "x_*,\\,\\widehat y_*"@en ;
+        cd:authoredResource true ;
+        cd:body "Column of model terms at the target predictor setting and the fitted response there; star labels the target."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-target-variance-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-24 ;
+        skos:prefLabel "\\widehat C"@en ;
+        cd:authoredResource true ;
+        cd:body "Estimated covariance matrix of the fitted coefficients. Entry j,k has the product of the units of coefficients j and k."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-target-variance-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-10 ;
+        skos:prefLabel "\\beta,\\,\\widehat\\beta"@en ;
+        cd:authoredResource true ;
+        cd:body "True and estimated coefficient columns. A hat denotes an estimate."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-target-variance-entry-5 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-39 ;
+        skos:prefLabel "s_{\\mathrm{mean}},\\,\\sqrt{\\cdot}"@en ;
+        cd:authoredResource true ;
+        cd:body "Estimated standard error of the value of ŷ. Take the positive square root of its estimated variance."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-target-variance-entry-6 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-11 ;
+        skos:prefLabel "{}^{\\mathsf T},\\,{}^{-1}"@en ;
+        cd:authoredResource true ;
+        cd:body "Matrix transpose and inverse. Superscript 2 denotes a square unless used in a unit."@en ;
+        cd:position 5 .
+
+    ex:l9-formula-target-variance-entry-7 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,]"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 6 .
+
+    ex:l9-formula-target-variance-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-target-variance-entry-1,
+            ex:l9-formula-target-variance-entry-2,
+            ex:l9-formula-target-variance-entry-3,
+            ex:l9-formula-target-variance-entry-5,
+            ex:l9-formula-target-variance-entry-6,
+            ex:l9-formula-target-variance-entry-7 .
+
+    ex:l9-symbol-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Response column in the statistical model, in mV. Recording a run gives observed values for this column."@en ;
+        cd:mathNotation "y" ;
+        cd:symbol "y" .
+
+    ex:l9-symbol-12 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Column of measurement errors in mV, one error for each of the five observations."@en ;
+        cd:mathNotation "\\varepsilon" ;
+        cd:symbol "\\varepsilon" .
+
+    ex:l9-symbol-13 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Column of measurement errors, in mV for detector drift."@en ;
+        cd:mathNotation "\\varepsilon" ;
+        cd:symbol "\\varepsilon" .
+
+    ex:l9-symbol-14 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Covariance matrix. The coefficient variances are its diagonal entries. Error covariances have squared measurement units."@en ;
+        cd:mathNotation "\\operatorname{Cov}" ;
+        cd:symbol "\\operatorname{Cov}" .
+
+    ex:l9-symbol-15 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Conditional on the same fixed design in each repeat."@en ;
+        cd:mathNotation "\\mid X" ;
+        cd:symbol "\\mid X" .
+
+    ex:l9-symbol-17 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Identity matrices of sizes n and p, the numbers of observations and fitted coefficients."@en ;
+        cd:mathNotation "I_n,\\,I_p" ;
+        cd:symbol "I_n,\\,I_p" .
+
+    ex:l9-symbol-18 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Conditional covariance matrix of the measurement errors."@en ;
+        cd:mathNotation "\\operatorname{Cov}" ;
+        cd:symbol "\\operatorname{Cov}" .
+
+    ex:l9-symbol-19 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Expectation, conditioning on the design, and the zero vector."@en ;
+        cd:mathNotation "\\operatorname{E},\\,\\mid,\\,0" ;
+        cd:symbol "\\operatorname{E},\\,\\mid,\\,0" .
+
+    ex:l9-symbol-20 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Observed and fitted response. Responses are in mV for detector drift."@en ;
+        cd:mathNotation "y,\\,\\widehat y" ;
+        cd:symbol "y,\\,\\widehat y" .
+
+    ex:l9-symbol-23 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Division and squared millivolts."@en ;
+        cd:mathNotation "/,\\,\\mathrm{mV}^2" ;
+        cd:symbol "/,\\,\\mathrm{mV}^2" .
+
+    ex:l9-symbol-25 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Covariance across repeated runs conditional on the design."@en ;
+        cd:mathNotation "\\operatorname{Cov},\\,\\mid X" ;
+        cd:symbol "\\operatorname{Cov},\\,\\mid X" .
+
+    ex:l9-symbol-27 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Division, strict inequality and zero. q must be a positive integer."@en ;
+        cd:mathNotation "/,\\,>,\\,0" ;
+        cd:symbol "/,\\,>,\\,0" .
+
+    ex:l9-symbol-28 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Reduced and full residual sums of squares in squared mV, one added coefficient and three full-model residual degrees of freedom."@en ;
+        cd:mathNotation "39.700,\\,0.099,\\,1,\\,3" ;
+        cd:symbol "39.700,\\,0.099,\\,1,\\,3" .
+
+    ex:l9-symbol-29 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Division of the improvements and error scales."@en ;
+        cd:mathNotation "/" ;
+        cd:symbol "/" .
+
+    ex:l9-symbol-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Fixed and unknown coefficients of the mean model. The intercept is in mV and the slope in mV/min."@en ;
+        cd:mathNotation "\\beta" ;
+        cd:symbol "\\beta" .
+
+    ex:l9-symbol-30 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Residual sums of squares of the straight and quadratic heating models in squared degrees Celsius, number of added coefficients and residual degrees of freedom of the full model."@en ;
+        cd:mathNotation "\\mathrm{SSE}_R,\\,\\mathrm{SSE}_F,\\,q,\\,\\nu_F" ;
+        cd:symbol "\\mathrm{SSE}_R,\\,\\mathrm{SSE}_F,\\,q,\\,\\nu_F" .
+
+    ex:l9-symbol-32 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Reduced and full residual sums of squares in squared percentage points, and their residual degrees of freedom."@en ;
+        cd:mathNotation "\\mathrm{SSE}_R,\\,\\mathrm{SSE}_F,\\,\\nu_R,\\,\\nu_F" ;
+        cd:symbol "\\mathrm{SSE}_R,\\,\\mathrm{SSE}_F,\\,\\nu_R,\\,\\nu_F" .
+
+    ex:l9-symbol-33 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Residual mean square in squared mV."@en ;
+        cd:mathNotation "0.033" ;
+        cd:symbol "0.033" .
+
+    ex:l9-symbol-34 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Intercept/intercept, mixed and slope/slope entries of the inverse design cross-product. The mixed entry is per min and the slope entry is per min squared."@en ;
+        cd:mathNotation "0.6,\\,-0.2,\\,0.1" ;
+        cd:symbol "0.6,\\,-0.2,\\,0.1" .
+
+    ex:l9-symbol-36 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Value specified by the null hypothesis, nonnegative square root, and standard error in the units of the coefficient."@en ;
+        cd:mathNotation "\\beta_{j,0},\\,\\sqrt{\\cdot},\\,\\operatorname{SE}" ;
+        cd:symbol "\\beta_{j,0},\\,\\sqrt{\\cdot},\\,\\operatorname{SE}" .
+
+    ex:l9-symbol-37 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Implies and square. Equalities assume the same full classical model and corresponding restriction."@en ;
+        cd:mathNotation "\\Longrightarrow,\\,{}^2" ;
+        cd:symbol "\\Longrightarrow,\\,{}^2" .
+
+    ex:l9-symbol-4 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Column of errors relative to the model mean, in mV."@en ;
+        cd:mathNotation "\\varepsilon" ;
+        cd:symbol "\\varepsilon" .
+
+    ex:l9-symbol-40 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Target design with one row per prediction, matrix of rowwise product contributions, elementwise Hadamard multiplication and p-entry column of ones."@en ;
+        cd:mathNotation "X_*,\\,Q,\\,\\odot,\\,\\mathbf 1_p" ;
+        cd:symbol "X_*,\\,Q,\\,\\odot,\\,\\mathbf 1_p" .
+
+    ex:l9-symbol-41 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Vectors of rowwise mean and new-response variances, number of target settings and a column of m ones."@en ;
+        cd:mathNotation "s_{\\mathrm{mean}}^2,\\,s_{\\mathrm{new}}^2,\\,m,\\,\\mathbf 1_m" ;
+        cd:symbol "s_{\\mathrm{mean}}^2,\\,s_{\\mathrm{new}}^2,\\,m,\\,\\mathbf 1_m" .
+
+    ex:l9-symbol-42 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Error probability, residual degrees of freedom and the two endpoints around the estimate."@en ;
+        cd:mathNotation "\\alpha,\\,\\nu,\\,\\pm" ;
+        cd:symbol "\\alpha,\\,\\nu,\\,\\pm" .
+
+    ex:l9-symbol-43 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Student t quantile at probability one minus alpha divided by two, with ν residual degrees of freedom."@en ;
+        cd:mathNotation "t_{1-\\alpha/2,\\nu}" ;
+        cd:symbol "t_{1-\\alpha/2,\\nu}" .
+
+    ex:l9-symbol-44 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Standard concentration and estimated unknown concentration, both in mg/L."@en ;
+        cd:mathNotation "c,\\,\\widehat c" ;
+        cd:symbol "c,\\,\\widehat c" .
+
+    ex:l9-symbol-45 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "ŷ signal at concentration c and the observed unknown-sample signal, in mV."@en ;
+        cd:mathNotation "\\widehat y(c),\\,y_{\\mathrm{new}}" ;
+        cd:symbol "\\widehat y(c),\\,y_{\\mathrm{new}}" .
+
+    ex:l9-symbol-46 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Estimated blank intercept in mV and nonzero slope in mV per mg/L."@en ;
+        cd:mathNotation "\\widehat a,\\,\\widehat b" ;
+        cd:symbol "\\widehat a,\\,\\widehat b" .
+
+    ex:l9-symbol-47 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Set of candidate concentrations and a candidate concentration, in mg/L."@en ;
+        cd:mathNotation "\\mathcal C,\\,c" ;
+        cd:symbol "\\mathcal C,\\,c" .
+
+    ex:l9-symbol-48 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "New measured signal and fitted signal in mV."@en ;
+        cd:mathNotation "y_{\\mathrm{new}},\\,\\widehat y(c)" ;
+        cd:symbol "y_{\\mathrm{new}},\\,\\widehat y(c)" .
+
+    ex:l9-symbol-49 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Absolute value, less than or equal, and the set of concentrations satisfying the condition."@en ;
+        cd:mathNotation "|\\cdot|,\\,\\le,\\,\\{\\;:\\;\\}" ;
+        cd:symbol "|\\cdot|,\\,\\le,\\,\\{\\;:\\;\\}" .
+
+    ex:l9-symbol-5 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Fitted response column in mV and the coefficient estimates obtained from the measurements of one run."@en ;
+        cd:mathNotation "\\widehat y,\\,\\widehat\\beta" ;
+        cd:symbol "\\widehat y,\\,\\widehat\\beta" .
+
+    ex:l9-symbol-50 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Estimated detection and quantitation limits, in mg/L."@en ;
+        cd:mathNotation "\\mathrm{LOD},\\,\\mathrm{LOQ}" ;
+        cd:symbol "\\mathrm{LOD},\\,\\mathrm{LOQ}" .
+
+    ex:l9-symbol-51 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Response standard deviation appropriate to the lower range, in mV."@en ;
+        cd:mathNotation "\\widehat\\sigma_y" ;
+        cd:symbol "\\widehat\\sigma_y" .
+
+    ex:l9-symbol-52 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Magnitude of calibration slope in mV per mg/L and the dimensionless multipliers in this ICH approach."@en ;
+        cd:mathNotation "|\\widehat b|,\\,3.3,\\,10" ;
+        cd:symbol "|\\widehat b|,\\,3.3,\\,10" .
+
+    ex:l9-symbol-7 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Variation of a coefficient estimate over repeated runs, in the squared units of that coefficient."@en ;
+        cd:mathNotation "\\operatorname{Var}" ;
+        cd:symbol "\\operatorname{Var}" .
+
+    ex:l9-symbol-8 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Estimated intercept or slope and its coefficient index."@en ;
+        cd:mathNotation "\\widehat\\beta_j,\\,j" ;
+        cd:symbol "\\widehat\\beta_j,\\,j" .
+
+    ex:l9-symbol-9 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Compare repeated runs at the same design."@en ;
+        cd:mathNotation "\\mid X" ;
+        cd:symbol "\\mid X" .
+
+    ex:l9-symbol-16 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Error column and the common error variance when assumed. The error variance is in squared response units."@en ;
+        cd:mathNotation "\\varepsilon,\\,\\sigma^2" ;
+        cd:symbol "\\varepsilon,\\,\\sigma^2" .
+
+    ex:l9-symbol-31 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Division."@en ;
+        cd:mathNotation "/" ;
+        cd:symbol "/" .
+
+    ex:l9-symbol-38 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Column of model terms at the target predictor setting and the fitted response there; star labels the target."@en ;
+        cd:mathNotation "x_*,\\,\\widehat y_*" ;
+        cd:symbol "x_*,\\,\\widehat y_*" .
+
+    ex:l9-symbol-21 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Number of observations, number of fitted coefficients including the intercept, and residual degrees of freedom."@en ;
+        cd:mathNotation "n,\\,p,\\,\\nu" ;
+        cd:symbol "n,\\,p,\\,\\nu" .
+
+    ex:l9-symbol-35 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Student t statistic for coefficient j, positive critical t quantile and coefficient index."@en ;
+        cd:mathNotation "t_j,\\,t_*,\\,j" ;
+        cd:symbol "t_j,\\,t_*,\\,j" .
+
+    ex:l9-symbol-39 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Estimated standard error of the value of ŷ and estimated prediction-error standard deviation for one independent new response."@en ;
+        cd:mathNotation "s_{\\mathrm{mean}},\\,s_{\\mathrm{new}}" ;
+        cd:symbol "s_{\\mathrm{mean}},\\,s_{\\mathrm{new}}" .
+
+    ex:l9-symbol-11 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Matrix transpose and inverse. Superscript 2 denotes a square unless used in a unit."@en ;
+        cd:mathNotation "{}^{\\mathsf T},\\,{}^{-1}" ;
+        cd:symbol "{}^{\\mathsf T},\\,{}^{-1}" .
+
+    ex:l9-symbol-22 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Residual column, residual sum of squares, and residual mean square. SSE and MSE have squared response units."@en ;
+        cd:mathNotation "e,\\,\\mathrm{SSE},\\,\\mathrm{MSE}" ;
+        cd:symbol "e,\\,\\mathrm{SSE},\\,\\mathrm{MSE}" .
+
+    ex:l9-symbol-24 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Estimated covariance matrix of the fitted coefficients. Entry j,k has the product of the units of coefficients j and k."@en ;
+        cd:mathNotation "\\widehat C" ;
+        cd:symbol "\\widehat C" .
+
+    ex:l9-symbol-26 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "F statistic, number of restrictions and labels for the reduced and full model; F in a subscript labels the full model."@en ;
+        cd:mathNotation "F,\\,q,\\,R,\\,F" ;
+        cd:symbol "F,\\,q,\\,R,\\,F" .
+
+    ex:l9-symbol-10 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "True and estimated coefficient columns. A hat denotes an estimate."@en ;
+        cd:mathNotation "\\beta,\\,\\widehat\\beta" ;
+        cd:symbol "\\beta,\\,\\widehat\\beta" .
+
+    ex:l9-symbol-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Fixed full-column-rank design. Rows are observations and columns are model terms."@en ;
+        cd:mathNotation "X" ;
+        cd:symbol "X" .
+
+    ex:l9-symbol-6 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:mathNotation "+,\\,-,\\,=,\\,(\\,),\\,[\\,]" ;
+        cd:symbol "+,\\,-,\\,=,\\,(\\,),\\,[\\,]" .
+
+    ex:l9-formula-heating-borderline a cd:MathExpression ;
+        cd:body "The quadratic reduces the residual sum of squares from about 3.276 to 0.441. The resulting F statistic is about 12.86 with one and two degrees of freedom."@en ;
+        dct:hasPart ex:l9-formula-heating-borderline-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "Nested F test for the second heating run"@en ;
+        cd:hasSymbol ex:l9-symbol-26,
+            ex:l9-symbol-heating-borderline,
+            ex:l9-symbol-31,
+            ex:l9-symbol-6 ;
+        cd:latex "F=\\frac{\\overbrace{(3.276-0.441)/1}^{\\text{Extra mean square}}}{\\underbrace{0.441/2}_{\\text{Residual mean square}}}\\approx 12.86\\qquad (1,2)\\text{ degrees of freedom}" .
+
+    ex:l9-formula-heating-borderline-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-26 ;
+        skos:prefLabel "F,\\,q,\\,R,\\,F"@en ;
+        cd:authoredResource true ;
+        cd:body "F statistic, number of restrictions and labels for the reduced and full model; F in a subscript labels the full model."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-heating-borderline-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-heating-borderline ;
+        skos:prefLabel "\\mathrm{SSE}_R,\\,\\mathrm{SSE}_F,\\,q,\\,\\nu_F"@en ;
+        cd:authoredResource true ;
+        cd:body "Residual sums of squares of the straight and quadratic heating models in squared degrees Celsius, number of added coefficients and residual degrees of freedom of the full model."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-heating-borderline-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-31 ;
+        skos:prefLabel "/"@en ;
+        cd:authoredResource true ;
+        cd:body "Division."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-heating-borderline-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "+,\\,-,\\,=,\\,(\\,),\\,[\\,],\\,\\approx"@en ;
+        cd:authoredResource true ;
+        cd:body "Addition, subtraction and equality have their usual meanings. The approximation sign indicates rounding. Parentheses group terms, brackets show vector or matrix entries and juxtaposition denotes multiplication unless stated otherwise."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-heating-borderline-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-heating-borderline-entry-1,
+            ex:l9-formula-heating-borderline-entry-2,
+            ex:l9-formula-heating-borderline-entry-3,
+            ex:l9-formula-heating-borderline-entry-4 .
+
+    ex:l9-symbol-heating-borderline a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Residual sums of squares of the straight and quadratic heating models in squared degrees Celsius, number of added coefficients and residual degrees of freedom of the full model."@en ;
+        cd:mathNotation "\\mathrm{SSE}_R,\\,\\mathrm{SSE}_F,\\,q,\\,\\nu_F" ;
+        cd:symbol "\\mathrm{SSE}_R,\\,\\mathrm{SSE}_F,\\,q,\\,\\nu_F" .
+
+
+    ex:l9-formula-t-stat-detector a cd:MathExpression ;
+        cd:body "Divide the estimated slope minus its null value of zero by the slope standard error. Use three residual degrees of freedom for the detector slope t test."@en ;
+        dct:hasPart ex:l9-formula-t-stat-detector-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "Two-sided t test for the detector slope"@en ;
+        cd:hasSymbol ex:l9-symbol-10,
+            ex:l9-symbol-21,
+            ex:l9-symbol-24,
+            ex:l9-symbol-35,
+            ex:l9-symbol-36,
+            ex:l9-symbol-6,
+            ex:l9-symbol-drift-standard-errors ;
+        cd:latex "\\begin{aligned}\\operatorname{SE}(\\widehat\\beta_j)&=\\sqrt{\\widehat C_{jj}}, &t_j&=\\frac{\\widehat\\beta_j-\\beta_{j,0}}{\\operatorname{SE}(\\widehat\\beta_j)}\\\\[8pt]\\operatorname{SE}(\\widehat\\beta_1)&=\\sqrt{0.0033}\\approx0.05745, &t_1&=\\frac{1.99-\\overbrace{0}^{\\beta_{1,0}}}{0.05745}\\approx34.64\\end{aligned}" .
+
+    ex:l9-formula-t-stat-detector-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-formula-t-stat-detector-entry-1,
+            ex:l9-formula-t-stat-detector-entry-2,
+            ex:l9-formula-t-stat-detector-entry-3,
+            ex:l9-formula-t-stat-detector-entry-4,
+            ex:l9-formula-t-stat-detector-entry-5,
+            ex:l9-formula-t-stat-detector-entry-6,
+            ex:l9-formula-t-stat-detector-entry-7 .
+
+    ex:l9-formula-t-stat-detector-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-24 ;
+        skos:prefLabel "\\widehat C"@en ;
+        cd:authoredResource true ;
+        cd:body "Estimated covariance matrix of the fitted coefficients. Entry j,k has the product of the units of coefficients j and k."@en ;
+        cd:position 1 .
+
+    ex:l9-formula-t-stat-detector-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-10 ;
+        skos:prefLabel "\\beta,\\,\\widehat\\beta"@en ;
+        cd:authoredResource true ;
+        cd:body "True and estimated coefficient columns. A hat denotes an estimate."@en ;
+        cd:position 2 .
+
+    ex:l9-formula-t-stat-detector-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-35 ;
+        skos:prefLabel "t_j,\\,j"@en ;
+        cd:authoredResource true ;
+        cd:body "Student t statistic and coefficient index. Index 1 denotes the time slope in this example."@en ;
+        cd:position 3 .
+
+    ex:l9-formula-t-stat-detector-entry-4 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-21 ;
+        skos:prefLabel "n,\\,p,\\,\\nu"@en ;
+        cd:authoredResource true ;
+        cd:body "Number of observations, number of fitted coefficients including the intercept, and residual degrees of freedom."@en ;
+        cd:position 4 .
+
+    ex:l9-formula-t-stat-detector-entry-5 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-36 ;
+        skos:prefLabel "\\beta_{j,0},\\,\\sqrt{\\cdot},\\,\\operatorname{SE}"@en ;
+        cd:authoredResource true ;
+        cd:body "Value specified by the null hypothesis, nonnegative square root, and standard error in the units of the coefficient."@en ;
+        cd:position 5 .
+
+    ex:l9-formula-t-stat-detector-entry-6 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-6 ;
+        skos:prefLabel "-,\\,=,\\,\\approx"@en ;
+        cd:authoredResource true ;
+        cd:body "Subtraction, equality, division and approximate equality. The overbrace labels the value from the null hypothesis."@en ;
+        cd:position 6 .
+
+    ex:l9-formula-t-stat-detector-entry-7 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-drift-standard-errors ;
+        skos:prefLabel "0.0033,\\,0.05745,\\,1.99,\\,34.64"@en ;
+        cd:authoredResource true ;
+        cd:body "Variance in (mV/min)², standard error and estimated slope in mV/min, and unitless observed t statistic. The calculation uses the unrounded standard error."@en ;
+        cd:position 7 .
+
+
+
+
+
+
+
+
+
+
+
+
+
+    ex:l9-formula-ci-design-covariance a cd:MathExpression ;
+        cd:body "Propagate covariance to the complete fitted-value vector by multiplying the coefficient covariance by the design and its transpose. The square roots of the diagonal give standard errors."@en ;
+        dct:hasPart ex:l9-fit-cov-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "Propagate coefficient covariance with the complete design matrix"@en ;
+        cd:hasSymbol ex:l9-symbol-fit-cov-1, ex:l9-symbol-fit-cov-2, ex:l9-symbol-fit-cov-3,
+            ex:l9-symbol-ci-critical,
+            ex:l9-symbol-fit-target ;
+        cd:latex "\\begin{aligned}\\widehat{\\mathbf y}&=X\\widehat{\\beta}, & \\widehat{\\operatorname{Cov}}(\\widehat{\\mathbf y}\\mid X)&=X\\widehat C X^{\\mathsf T},\\\\ \\operatorname{SE}(\\widehat{\\mathbf y})&=\\sqrt{\\operatorname{diag}(X\\widehat C X^{\\mathsf T})}&&\\end{aligned}" .
+
+    ex:l9-fit-cov-entry-critical a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-ci-critical ;
+        skos:prefLabel "t_{\\mathrm{crit}},\\,\\nu"@en ;
+        cd:authoredResource true ;
+        cd:body "Here tcrit denotes the positive critical Student t value. The residual degrees of freedom are three, and 95% is the pointwise confidence level."@en ;
+        cd:position 4 .
+
+    ex:l9-fit-cov-entry-target a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-fit-target ;
+        skos:prefLabel "\\mathrm{CI},\\,\\operatorname E[y],\\,\\pm"@en ;
+        cd:authoredResource true ;
+        cd:body "Confidence interval for the expected response. Add and subtract the critical value times the standard error from the estimated signal."@en ;
+        cd:position 5 .
+
+    ex:l9-fit-cov-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-fit-cov-entry-1, ex:l9-fit-cov-entry-2, ex:l9-fit-cov-entry-3,
+            ex:l9-fit-cov-entry-critical,
+            ex:l9-fit-cov-entry-target .
+
+    ex:l9-symbol-fit-cov-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:mathNotation "X,\\,X^{\\mathsf T}" ;
+        cd:symbol "X,\\,X^{\\mathsf T}" ;
+        cd:body "Fixed design matrix and its transpose. Each row of X contains an intercept one and a measurement time."@en .
+
+    ex:l9-fit-cov-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-fit-cov-1 ;
+        skos:prefLabel "X,\\,X^{\\mathsf T}"@en ;
+        cd:authoredResource true ;
+        cd:body "Fixed design matrix and its transpose. Each row of X contains an intercept one and a measurement time."@en ;
+        cd:position 1 .
+
+    ex:l9-symbol-fit-cov-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:mathNotation "\\widehat{\\mathbf y},\\,\\widehat{\\beta},\\,\\widehat C" ;
+        cd:symbol "\\widehat{\\mathbf y},\\,\\widehat{\\beta},\\,\\widehat C" ;
+        cd:body "ŷ responses, estimated regression coefficients, and their estimated covariance matrix."@en .
+
+    ex:l9-fit-cov-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-fit-cov-2 ;
+        skos:prefLabel "\\widehat{\\mathbf y},\\,\\widehat{\\beta},\\,\\widehat C"@en ;
+        cd:authoredResource true ;
+        cd:body "ŷ responses, estimated regression coefficients, and their estimated covariance matrix."@en ;
+        cd:position 2 .
+
+    ex:l9-symbol-fit-cov-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:mathNotation "\\operatorname{Cov},\\,\\operatorname{diag},\\,\\operatorname{SE},\\,\\sqrt{\\cdot}" ;
+        cd:symbol "\\operatorname{Cov},\\,\\operatorname{diag},\\,\\operatorname{SE},\\,\\sqrt{\\cdot}" ;
+        cd:body "Covariance over repetitions, extraction of the diagonal, standard error, and elementwise positive square root. The hat on covariance denotes an estimate. Juxtaposition denotes matrix multiplication."@en .
+
+    ex:l9-fit-cov-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-fit-cov-3 ;
+        skos:prefLabel "\\operatorname{Cov},\\,\\operatorname{diag},\\,\\operatorname{SE},\\,\\sqrt{\\cdot}"@en ;
+        cd:authoredResource true ;
+        cd:body "Covariance over repetitions, extraction of the diagonal, standard error, and elementwise positive square root. The hat on covariance denotes an estimate. Juxtaposition denotes matrix multiplication."@en ;
+        cd:position 3 .
+
+
+    ex:l9-formula-pi-covariance a cd:MathExpression ;
+        cd:body "Add the independent new-error variance to the estimated mean-response variance. For several new targets add the residual mean square times the identity matrix to the fitted-value covariance."@en ;
+        dct:hasPart ex:l9-pi-cov-legend ;
+        cd:authoredResource true ;
+        cd:formulaLabel "Covariance of the prediction error"@en ;
+        cd:hasSymbol ex:l9-symbol-pi-cov-1, ex:l9-symbol-pi-cov-2, ex:l9-symbol-pi-cov-3 ;
+        cd:latex "\\begin{aligned}e_*&=y_{\\mathrm{new},*}-\\widehat y_*=(\\mu_*-\\widehat y_*)+(y_{\\mathrm{new},*}-\\mu_*),\\\\ \\widehat{\\operatorname{Cov}}(\\mathbf e_*\\mid X,X_*)&=X_*\\widehat C X_*^{\\mathsf T}+\\mathrm{MSE}\\,I_m.\\end{aligned}" .
+
+    ex:l9-pi-cov-legend a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l9-pi-cov-entry-1, ex:l9-pi-cov-entry-2, ex:l9-pi-cov-entry-3 .
+
+    ex:l9-symbol-pi-cov-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:mathNotation "e_*,\\,\\mathbf e_*,\\,y_{\\mathrm{new},*},\\,\\widehat y_*,\\,\\mu_*" ;
+        cd:symbol "e_*,\\,\\mathbf e_*,\\,y_{\\mathrm{new},*},\\,\\widehat y_*,\\,\\mu_*" ;
+        cd:body "Prediction error at one target and its vector for all targets, new measurement, value of ŷ and E[y] at the target."@en .
+
+    ex:l9-pi-cov-entry-1 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-pi-cov-1 ;
+        skos:prefLabel "e_*,\\,\\mathbf e_*,\\,y_{\\mathrm{new},*},\\,\\widehat y_*,\\,\\mu_*"@en ;
+        cd:authoredResource true ;
+        cd:body "Prediction error at one target and its vector for all targets, new measurement, value of ŷ and E[y] at the target."@en ;
+        cd:position 1 .
+
+    ex:l9-symbol-pi-cov-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:mathNotation "X,\\,X_*,\\,X_*^{\\mathsf T},\\,\\widehat C" ;
+        cd:symbol "X,\\,X_*,\\,X_*^{\\mathsf T},\\,\\widehat C" ;
+        cd:body "Training design, target design with one row per target, its transpose and estimated coefficient covariance. The designs are fixed."@en .
+
+    ex:l9-pi-cov-entry-2 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-pi-cov-2 ;
+        skos:prefLabel "X,\\,X_*,\\,X_*^{\\mathsf T},\\,\\widehat C"@en ;
+        cd:authoredResource true ;
+        cd:body "Training design, target design with one row per target, its transpose and estimated coefficient covariance. The designs are fixed."@en ;
+        cd:position 2 .
+
+    ex:l9-symbol-pi-cov-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:mathNotation "\\operatorname{Cov},\\,\\mathrm{MSE},\\,I_m,\\,m" ;
+        cd:symbol "\\operatorname{Cov},\\,\\mathrm{MSE},\\,I_m,\\,m" ;
+        cd:body "Covariance, residual mean square estimating the common measurement-error variance, identity matrix of size m, and number of independent new targets. A hat denotes an estimate. The prediction errors and their covariance have response units and squared response units, respectively."@en .
+
+    ex:l9-pi-cov-entry-3 a cd:DefinitionListEntry ;
+        dct:references ex:l9-symbol-pi-cov-3 ;
+        skos:prefLabel "\\operatorname{Cov},\\,\\mathrm{MSE},\\,I_m,\\,m"@en ;
+        cd:authoredResource true ;
+        cd:body "Covariance, residual mean square estimating the common measurement-error variance, identity matrix of size m, and number of independent new targets. A hat denotes an estimate. The prediction errors and their covariance have response units and squared response units, respectively."@en ;
+        cd:position 3 .
+
+    ex:l9-symbol-fit-target a cd:MathSymbol ;
+        cd:mathNotation "\\mathrm{CI},\\,\\operatorname E[y],\\,\\pm" ;
+        cd:symbol "\\mathrm{CI},\\,\\operatorname E[y],\\,\\pm" ;
+        cd:body "Confidence interval for the expected response and the plus-or-minus operation."@en ;
+        cd:authoredResource true .
+
+    ex:l9-symbol-variance-operator a cd:MathSymbol ;
+        cd:mathNotation "\\operatorname{Var}" ;
+        cd:symbol "\\operatorname{Var}" ;
+        cd:body "Variance of a random scalar. It equals the expected squared deviation from the scalar’s mean."@en ;
+        cd:authoredResource true .
+
+    ex:l9-symbol-ci-critical a cd:MathSymbol ;
+        cd:mathNotation "t_{\\mathrm{crit}},\\,\\nu" ;
+        cd:symbol "t_{\\mathrm{crit}},\\,\\nu" ;
+        cd:body "Positive critical Student t value and residual degrees of freedom."@en ;
+        cd:authoredResource true .
+
+}

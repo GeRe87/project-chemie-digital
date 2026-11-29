@@ -173,5 +173,12 @@ body[data-presentation-theme="dark"]:is([data-authoring-frame="lecture"], :has(.
 body[data-presentation-theme="dark"]:is([data-authoring-frame="lecture"], :has(.pcd-teaching-category)) .teaching-svg [fill="#17313f"] { fill:#ebf4ff; }
 body[data-presentation-theme="dark"]:is([data-authoring-frame="lecture"], :has(.pcd-teaching-category)) .teaching-svg [fill="#006582"] { fill:#64cce8; }
 body[data-presentation-theme="dark"]:is([data-authoring-frame="lecture"], :has(.pcd-teaching-category)) .teaching-svg [fill="#604493"] { fill:#c8a6ff; }
+body.pcd-regression-uncertainty[data-presentation-theme="dark"] .teaching-svg [stroke="#604493"] { stroke:#c8a6ff; }
+body.pcd-regression-uncertainty[data-presentation-theme="dark"] .teaching-svg [stroke="#163349"] { stroke:#adbecd; }
 body[data-presentation-theme="dark"]:is([data-authoring-frame="lecture"], :has(.pcd-teaching-category)) .teaching-svg [fill="#a94311"] { fill:#ffb385; }
 body[data-presentation-theme="dark"]:is([data-authoring-frame="lecture"], :has(.pcd-teaching-category)) .teaching-svg [stroke="#718b99"] { stroke:#9ebacd; }
+
+/* Keep authored equation annotations legible in both presentation themes. */
+body[data-presentation-theme="dark"] .katex [style*="color:#176b91"] { color: #66c5ec !important; }
+body[data-presentation-theme="dark"] .katex [style*="color:#74439d"] { color: #c8a8f4 !important; }
+body[data-presentation-theme="dark"] .katex [style*="color:#92470f"] { color: #ffb26b !important; }

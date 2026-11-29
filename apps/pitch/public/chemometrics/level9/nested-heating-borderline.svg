@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 508" data-teaching-stage-count="2" data-teaching-stage-mode="cumulative">
+    <title>Does this second heating run need curvature?</title>
+    <desc>The quadratic has smaller residuals but p is 0.070 in the nested F test.</desc>
+    <text x="75" y="43" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="750" text-anchor="start">Reduced model · linear time trend</text>
+    <text x="75" y="77" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="start">Temperature (°C)</text>
+    <path d="M 75 92 V 325 H 465" fill="none" stroke="#718b99" stroke-width="2"/>
+    <path d="M 75 313.9 H 465" fill="none" stroke="#718b99" stroke-width="1"/>
+    <text x="63" y="319.9" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="end">20</text>
+    <path d="M 75 258.4 H 465" fill="none" stroke="#718b99" stroke-width="1"/>
+    <text x="63" y="264.4" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="end">25</text>
+    <path d="M 75 203.0 H 465" fill="none" stroke="#718b99" stroke-width="1"/>
+    <text x="63" y="209.0" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="end">30</text>
+    <path d="M 75 147.5 H 465" fill="none" stroke="#718b99" stroke-width="1"/>
+    <text x="63" y="153.5" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="end">35</text>
+    <text x="75.0" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">0</text>
+    <text x="172.5" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">1</text>
+    <text x="270.0" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">2</text>
+    <text x="367.5" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">3</text>
+    <text x="465.0" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">4</text>
+    <text x="270.0" y="381" font-family="system-ui,sans-serif" font-size="20" fill="#163349" font-weight="500" text-anchor="middle">Time (min)</text>
+    <path d="M 75.0 305.1 V 312.8" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 172.5 264.3 V 264.0" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 270.0 225.1 V 215.2" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 367.5 176.0 V 166.3" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 465.0 105.2 V 117.5" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 75.0,312.8 83.1,308.7 91.2,304.7 99.4,300.6 107.5,296.5 115.6,292.5 123.8,288.4 131.9,284.3 140.0,280.2 148.1,276.2 156.2,272.1 164.4,268.0 172.5,264.0 180.6,259.9 188.8,255.8 196.9,251.8 205.0,247.7 213.1,243.6 221.2,239.6 229.4,235.5 237.5,231.4 245.6,227.4 253.8,223.3 261.9,219.2 270.0,215.2 278.1,211.1 286.2,207.0 294.4,203.0 302.5,198.9 310.6,194.8 318.8,190.7 326.9,186.7 335.0,182.6 343.1,178.5 351.2,174.5 359.4,170.4 367.5,166.3 375.6,162.3 383.8,158.2 391.9,154.1 400.0,150.1 408.1,146.0 416.2,141.9 424.4,137.9 432.5,133.8 440.6,129.7 448.7,125.7 456.9,121.6 465.0,117.5" fill="none" stroke="#604493" stroke-width="4"/>
+    <circle cx="75.0" cy="305.1" r="7" fill="#163349"/>
+    <circle cx="172.5" cy="264.3" r="7" fill="#163349"/>
+    <circle cx="270.0" cy="225.1" r="7" fill="#163349"/>
+    <circle cx="367.5" cy="176.0" r="7" fill="#163349"/>
+    <circle cx="465.0" cy="105.2" r="7" fill="#163349"/>
+    <text x="625" y="43" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="750" text-anchor="start">Full model · adds squared time</text>
+    <text x="625" y="77" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="start">Temperature (°C)</text>
+    <path d="M 625 92 V 325 H 1015" fill="none" stroke="#718b99" stroke-width="2"/>
+    <path d="M 625 313.9 H 1015" fill="none" stroke="#718b99" stroke-width="1"/>
+    <text x="613" y="319.9" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="end">20</text>
+    <path d="M 625 258.4 H 1015" fill="none" stroke="#718b99" stroke-width="1"/>
+    <text x="613" y="264.4" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="end">25</text>
+    <path d="M 625 203.0 H 1015" fill="none" stroke="#718b99" stroke-width="1"/>
+    <text x="613" y="209.0" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="end">30</text>
+    <path d="M 625 147.5 H 1015" fill="none" stroke="#718b99" stroke-width="1"/>
+    <text x="613" y="153.5" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="end">35</text>
+    <text x="625.0" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">0</text>
+    <text x="722.5" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">1</text>
+    <text x="820.0" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">2</text>
+    <text x="917.5" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">3</text>
+    <text x="1015.0" y="351" font-family="system-ui,sans-serif" font-size="18" fill="#163349" font-weight="500" text-anchor="middle">4</text>
+    <text x="820.0" y="381" font-family="system-ui,sans-serif" font-size="20" fill="#163349" font-weight="500" text-anchor="middle">Time (min)</text>
+    <path d="M 625.0 305.1 V 302.8" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 722.5 264.3 V 269.0" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 820.0 225.1 V 225.1" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 917.5 176.0 V 171.3" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 1015.0 105.2 V 107.5" fill="none" stroke="#a14518" stroke-width="4"/>
+    <path d="M 625.0,302.8 633.1,300.4 641.2,297.9 649.4,295.3 657.5,292.6 665.6,289.9 673.8,287.1 681.9,284.3 690.0,281.4 698.1,278.4 706.2,275.3 714.4,272.2 722.5,269.0 730.6,265.7 738.8,262.4 746.9,258.9 755.0,255.5 763.1,251.9 771.2,248.3 779.4,244.6 787.5,240.9 795.6,237.0 803.8,233.1 811.9,229.2 820.0,225.1 828.1,221.0 836.2,216.9 844.4,212.6 852.5,208.3 860.6,203.9 868.8,199.5 876.9,195.0 885.0,190.4 893.1,185.7 901.2,181.0 909.4,176.2 917.5,171.3 925.6,166.4 933.8,161.4 941.9,156.3 950.0,151.2 958.1,146.0 966.2,140.7 974.4,135.3 982.5,129.9 990.6,124.4 998.8,118.9 1006.9,113.2 1015.0,107.5" fill="none" stroke="#13677e" stroke-width="4"/>
+    <circle cx="625.0" cy="305.1" r="7" fill="#163349"/>
+    <circle cx="722.5" cy="264.3" r="7" fill="#163349"/>
+    <circle cx="820.0" cy="225.1" r="7" fill="#163349"/>
+    <circle cx="917.5" cy="176.0" r="7" fill="#163349"/>
+    <circle cx="1015.0" cy="105.2" r="7" fill="#163349"/>
+    <g font-family="system-ui,sans-serif" font-weight="700">
+      <g data-svg-stage="0" display="none">
+        <text x="75" y="427" font-size="23" fill="#163349">The parabola follows the points more closely. Is the gain large enough?</text>
+      </g>
+      <g data-svg-stage="1">
+        <text x="75" y="426" font-size="23" fill="#604493">SSE 3.276 °C² · 3 residual df</text>
+        <text x="625" y="426" font-size="23" fill="#13677e">SSE 0.441 °C² · 2 residual df</text>
+      </g>
+      <g data-svg-stage="2">
+        <text x="75" y="479" font-size="23" fill="#a14518">F ≈ 12.86 &lt; 18.51 at 5% · p ≈ 0.070 · The improvement is inconclusive.</text>
+      </g>
+    </g>
+</svg>

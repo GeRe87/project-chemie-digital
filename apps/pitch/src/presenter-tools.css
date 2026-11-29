@@ -6,7 +6,7 @@
 body .reveal .controls { color: var(--pcd-accent); }
 body .reveal .controls button:hover { color: var(--pcd-foreground); }
 @media screen and (min-width: 701px) {
-  html:not(.print-pdf) body:not([data-presentation-mode="script"]):has(> .pcd-screen-controls) .reveal {
+  html:not(.print-pdf) body:not([data-presentation-mode="script"], .pcd-regression-uncertainty.pcd-native-mobile):has(> .pcd-screen-controls) .reveal {
     width: calc(100% - 52px);
   }
 }

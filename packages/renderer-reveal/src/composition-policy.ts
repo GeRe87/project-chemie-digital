@@ -87,6 +87,7 @@ export type RevealLearningProfile =
   | "compact-list"
   | "formula-deck"
   | "visual-formula"
+  | "visual-comparison"
   | "formula-experiment"
   | "test-report";
 
@@ -812,6 +813,18 @@ export function inferRevealCompositionPlan(scene: Scene): RevealCompositionPlan 
         placements: [...placementsWithHeading(heading), ...body.map((block, index) =>
           placement(block, block === table ? "primary" : unitIds.has(block.id) ? "secondary" : "footer", index))]};
     }
+  }
+  const pairedImages = body.filter((block): block is Extract<typeof block, {kind: "media-reference"}> =>
+    block.kind === "media-reference" && block.mediaType === "image/svg+xml" && !!block.caption?.trim());
+  const comparisonTakeaways = body.filter(block => block.kind === "prose");
+  if (pairedImages.length === 2 && pairedImages[0]!.caption !== pairedImages[1]!.caption
+    && comparisonTakeaways.length <= 1 && body.length === 2 + comparisonTakeaways.length) {
+    return {kind: "learning-stage", profile: "visual-comparison", mainCount: 2, placements: [
+      ...placementsWithHeading(heading),
+      placement(pairedImages[0]!, "primary", 0),
+      placement(pairedImages[1]!, "secondary", 0),
+      ...comparisonTakeaways.map(block => placement(block, "footer", 0)),
+    ]};
   }
   // A visual and one complete formula/legend unit share two teaching surfaces.
   // Do not demote an interactive visual into the formula deck's short prelude.

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 375" data-teaching-stage-count="4" data-teaching-stage-mode="exclusive">
+  <g data-svg-stage="0" display="none">
+    <text x="50" y="67" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="760" text-anchor="start">Start with the full covariance expression</text>
+    <text x="300.43" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="34" fill="#163349" font-weight="650" text-anchor="end"><tspan fill="#163349">Cov(</tspan></text>
+    <text x="311.01" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="34" fill="#163349" font-weight="650" text-anchor="middle"><tspan fill="#163349">β</tspan></text>
+    <path fill="#163349" d="M 304.04 177.44 L 311.01 173.02 L 317.98 177.44 H 315.43 L 311.01 175.57 L 306.59 177.44 Z"/>
+    <text x="331.45" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="34" fill="#163349" font-weight="650" text-anchor="start"><tspan fill="#163349">∣ X) = </tspan><tspan fill="#604493">(XᵀX)⁻¹Xᵀ</tspan><tspan fill="#a14518"> Cov(ε ∣ X) </tspan><tspan fill="#604493">X(XᵀX)⁻¹</tspan></text>
+    <text x="50" y="289" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">Can we replace the middle matrix using the error assumptions?</text>
+  </g>
+  <g data-svg-stage="1" display="none">
+    <text x="50" y="67" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="760" text-anchor="start">Substitute a scalar times the identity</text>
+    <text x="324.43" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="end"><tspan fill="#163349">Cov(</tspan></text>
+    <text x="335.32" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="middle"><tspan fill="#163349">β</tspan></text>
+    <path fill="#163349" d="M 328.15 176.60 L 335.32 172.05 L 342.50 176.60 H 339.87 L 335.32 174.67 L 330.77 176.60 Z"/>
+    <text x="356.37" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="start"><tspan fill="#163349">∣ X) = </tspan><tspan fill="#604493">(XᵀX)⁻¹Xᵀ</tspan><tspan fill="#a14518"> (σ² Iₙ) </tspan><tspan fill="#604493">X(XᵀX)⁻¹</tspan></text>
+    <text x="50" y="289" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">The same variance appears at each time. Covariances between times are zero.</text>
+  </g>
+  <g data-svg-stage="2" display="none">
+    <text x="50" y="67" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="760" text-anchor="start">Move the scalar σ² outside the product</text>
+    <text x="327.69" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="end"><tspan fill="#163349">Cov(</tspan></text>
+    <text x="338.59" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="middle"><tspan fill="#163349">β</tspan></text>
+    <path fill="#163349" d="M 331.41 176.60 L 338.59 172.05 L 345.76 176.60 H 343.14 L 338.59 174.67 L 334.04 176.60 Z"/>
+    <text x="359.63" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="start"><tspan fill="#163349">∣ X) = </tspan><tspan fill="#a14518">σ² </tspan><tspan fill="#604493">(XᵀX)⁻¹ </tspan><tspan fill="#13677e">Xᵀ Iₙ X </tspan><tspan fill="#604493">(XᵀX)⁻¹</tspan></text>
+    <text x="50" y="289" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">Iₙ is the identity for the n observations. It leaves X unchanged.</text>
+  </g>
+  <g data-svg-stage="3" display="none">
+    <text x="50" y="67" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="760" text-anchor="start">The inverse and its matrix become adjacent</text>
+    <text x="336.27" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="end"><tspan fill="#163349">Cov(</tspan></text>
+    <text x="347.17" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="middle"><tspan fill="#163349">β</tspan></text>
+    <path fill="#163349" d="M 339.99 176.60 L 347.17 172.05 L 354.34 176.60 H 351.72 L 347.17 174.67 L 342.62 176.60 Z"/>
+    <text x="368.21" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="start"><tspan fill="#163349">∣ X) = </tspan><tspan fill="#a14518">σ² </tspan><tspan fill="#13677e">(XᵀX)⁻¹ (XᵀX) </tspan><tspan fill="#604493">(XᵀX)⁻¹</tspan></text>
+    <text x="50" y="289" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">The highlighted pair multiplies to the identity for the p coefficients.</text>
+  </g>
+  <g data-svg-stage="4">
+    <text x="50" y="67" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="760" text-anchor="start">From theoretical covariance to an estimate</text>
+    <text x="418.88" y="154" xml:space="preserve" font-family="system-ui,sans-serif" font-size="43" fill="#163349" font-weight="650" text-anchor="end"><tspan fill="#163349">Cov(</tspan></text>
+    <text x="432.27" y="154" xml:space="preserve" font-family="system-ui,sans-serif" font-size="43" fill="#163349" font-weight="650" text-anchor="middle"><tspan fill="#163349">β</tspan></text>
+    <path fill="#163349" d="M 423.45 117.88 L 432.27 112.29 L 441.08 117.88 H 437.86 L 432.27 115.51 L 426.68 117.88 Z"/>
+    <text x="458.12" y="154" xml:space="preserve" font-family="system-ui,sans-serif" font-size="43" fill="#163349" font-weight="650" text-anchor="start"><tspan fill="#163349">∣ X) = </tspan><tspan fill="#a14518">σ² </tspan><tspan fill="#604493">(XᵀX)⁻¹</tspan></text>
+    <text x="550" y="230" xml:space="preserve" font-family="system-ui,sans-serif" font-size="43" fill="#163349" font-weight="650" text-anchor="middle"><tspan fill="#163349">Ĉ = </tspan><tspan fill="#a14518">MSE </tspan><tspan fill="#604493">(XᵀX)⁻¹</tspan></text>
+    <text x="50" y="320" font-family="system-ui,sans-serif" font-size="25" fill="#163349" font-weight="500" text-anchor="start">Estimate σ² with the MSE we calculated from the detector run.</text>
+  </g>
+</svg>

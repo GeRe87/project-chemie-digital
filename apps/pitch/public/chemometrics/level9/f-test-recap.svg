@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460"><title>What can an F test tell us?</title><g font-family="system-ui,sans-serif">
+<rect x="45" y="32" width="1010" height="137" rx="7" fill="#f6d8d8"/>
+<text x="221" y="112" fill="#a73636" font-size="34" font-weight="750" text-anchor="start">F =</text>
+<text x="571" y="86" fill="#a73636" font-size="26" font-weight="750" text-anchor="middle">(SSEᵣ − SSEꜰ) ÷ (pꜰ − pᵣ)</text>
+<path d="M309 101H831" fill="none" stroke="#a73636" stroke-width="2"/>
+<text x="571" y="132" fill="#a73636" font-size="26" font-weight="750" text-anchor="middle">SSEꜰ ÷ (n − pꜰ)</text>
+<text x="45" y="216" fill="#163349" font-size="24" font-weight="750" text-anchor="start">What do we need?</text>
+<text x="45" y="252" fill="#163349" font-size="20" font-weight="500" text-anchor="start">Both residual sums of squares (SSE), both coefficient counts (p), and the sample size (n).</text>
+<text x="45" y="303" fill="#163349" font-size="22" font-weight="750" text-anchor="start">Question: does the larger model improve the fit enough to keep the added terms?</text>
+<text x="45" y="355" fill="#13677e" font-size="21" font-weight="500" text-anchor="start">Small p-value: evidence that at least one added term contributes.</text>
+<text x="45" y="392" fill="#604493" font-size="21" font-weight="500" text-anchor="start">Large p-value: insufficient evidence to justify the added terms.</text>
+<text x="45" y="435" fill="#163349" font-size="18" font-weight="500" text-anchor="start">R is the reduced model. F as a subscript denotes the full model.</text></g></svg>

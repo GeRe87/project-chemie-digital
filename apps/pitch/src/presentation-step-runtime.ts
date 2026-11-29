@@ -39,6 +39,7 @@ export interface PresentationStageNavigationTarget {
 export interface PresentationStageNavigationOptions {
   readonly view?: "scroll" | "deck";
   readonly root?: HTMLElement;
+  readonly allowNativeSlideScroll?: () => boolean;
 }
 
 export interface PresentationStageLockWindow {
@@ -409,7 +410,7 @@ export function mountPresentationSwipeNavigation(
   let start: { x: number; y: number } | undefined;
   const begin = (event: TouchEvent): void => {
     start = undefined;
-    if (event.touches.length !== 1 || !isStageLockedSlide(deck.getCurrentSlide())
+    if (options.allowNativeSlideScroll?.() || event.touches.length !== 1 || !isStageLockedSlide(deck.getCurrentSlide())
       || (event.target as Element).closest("button, input, textarea, select, a, dialog, [contenteditable], [data-presentation-interactive='true']")) return;
     start = { x: event.touches[0]!.clientX, y: event.touches[0]!.clientY };
   };
@@ -452,6 +453,7 @@ export function mountPresentationWheelNavigation(
     if (event.ctrlKey || !event.deltaY || Math.abs(event.deltaX ?? 0) > Math.abs(event.deltaY)) return;
     if (options.root?.ownerDocument.body.classList.contains("pcd-course-world-active") || options.root?.ownerDocument.body.dataset?.presentationMode === "script") return;
     if ((event.target as Element).closest("dialog, input, textarea, select, .cm-editor, [data-presentation-interactive='true']")) return;
+    if (options.allowNativeSlideScroll?.() && event.target instanceof Node && deck.getCurrentSlide()?.contains(event.target)) return;
     // A readable phone scene or a bounded evidence panel owns its native scroll
     // until the requested edge is reached. Do not turn reading into a page turn.
     if (typeof HTMLElement !== "undefined" && event.target instanceof HTMLElement) {
@@ -495,6 +497,7 @@ export function mountPresentationStageLock(
   root: HTMLElement,
   deck: PresentationStageLockDeck,
   browserWindow: PresentationStageLockWindow,
+  allowNativeSlideScroll?: () => boolean,
 ): () => void {
   const viewport = deck.getViewportElement?.() ?? null;
   const body = root.ownerDocument?.body ?? null;
@@ -584,6 +587,9 @@ export function mountPresentationStageLock(
     if (!locked || body?.dataset?.presentationMode === "script"
       || (event.type === "wheel" && (event as WheelEvent).ctrlKey)
       || (event.type === "touchmove" && (event as TouchEvent).touches.length > 1)) return;
+    // Preserve the outer deck lock while allowing a native reading panel to pan
+    // inside its own slide.
+    if (allowNativeSlideScroll?.() && event.target instanceof Node && targetSlide?.contains(event.target)) return;
     event.preventDefault();
     queueRestore();
   };

@@ -59,6 +59,7 @@ CHEMOMETRICS_ROWS = [
     (70, str(EX["unit-placement-chemometrics-statistical-tests"]), str(EX["learning-unit-statistical-tests"])),
     (80, str(EX["unit-placement-chemometrics-anova"]), str(EX["learning-unit-chemometrics-anova"])),
     (90, str(EX["unit-placement-chemometrics-linear-regression"]), str(EX["learning-unit-linear-regression-foundations"])),
+    (100, str(EX["unit-placement-chemometrics-regression-uncertainty"]), str(EX["l9-unit"])),
 ]
 
 SECTION_SPECS = [
@@ -97,7 +98,7 @@ SECTION_SPECS = [
         EX["offering-section-chemometrics-data-modeling"],
         "Data Modeling",
         "Linear and non-linear regression, model diagnostics and machine-learning methods for prediction and classification.",
-        (EX["unit-placement-chemometrics-linear-regression"],),
+        (EX["unit-placement-chemometrics-linear-regression"], EX["unit-placement-chemometrics-regression-uncertainty"]),
     ),
     (
         50,

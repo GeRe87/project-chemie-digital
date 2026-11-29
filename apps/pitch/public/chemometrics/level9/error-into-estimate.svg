@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 375" data-teaching-stage-count="3" data-teaching-stage-mode="exclusive">
+  <g data-svg-stage="0" display="none">
+    <text x="50" y="67" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="760" text-anchor="start">Bring the measurement model and the fit together</text>
+    <text x="550" y="129" xml:space="preserve" font-family="system-ui,sans-serif" font-size="29" fill="#163349" font-weight="650" text-anchor="middle"><tspan fill="#163349">y = Xβ + </tspan><tspan fill="#a14518">ε</tspan></text>
+    <text x="445.59" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="middle"><tspan fill="#163349">β</tspan></text>
+    <path fill="#163349" d="M 438.42 176.60 L 445.59 172.05 L 452.77 176.60 H 450.14 L 445.59 174.67 L 441.04 176.60 Z"/>
+    <text x="466.63" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="start"><tspan fill="#163349">= (XᵀX)⁻¹Xᵀy</tspan></text>
+    <text x="50" y="289" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">The response column y changes every time we repeat the experiment.</text>
+  </g>
+  <g data-svg-stage="1" display="none">
+    <text x="50" y="67" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="760" text-anchor="start">Substitute the measurement model</text>
+    <text x="389.61" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="middle"><tspan fill="#163349">β</tspan></text>
+    <path fill="#163349" d="M 382.44 176.60 L 389.61 172.05 L 396.79 176.60 H 394.16 L 389.61 174.67 L 385.06 176.60 Z"/>
+    <text x="410.65" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="start"><tspan fill="#163349">= (XᵀX)⁻¹Xᵀ</tspan><tspan fill="#a14518">(Xβ + ε)</tspan></text>
+    <text x="50" y="289" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">The same least-squares operation acts on the mean response and on the errors.</text>
+  </g>
+  <g data-svg-stage="2" display="none">
+    <text x="50" y="67" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="760" text-anchor="start">Distribute the matrix product</text>
+    <text x="329.56" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="middle"><tspan fill="#163349">β</tspan></text>
+    <path fill="#163349" d="M 322.38 176.60 L 329.56 172.05 L 336.73 176.60 H 334.11 L 329.56 174.67 L 325.01 176.60 Z"/>
+    <text x="350.60" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="start"><tspan fill="#163349">= </tspan><tspan fill="#604493">(XᵀX)⁻¹XᵀXβ</tspan><tspan fill="#163349"> + </tspan><tspan fill="#a14518">(XᵀX)⁻¹Xᵀε</tspan></text>
+    <text x="50" y="289" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">The inverse and XᵀX in the first term multiply to the identity.</text>
+  </g>
+  <g data-svg-stage="3">
+    <text x="50" y="67" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="760" text-anchor="start">Only the error term changes across runs</text>
+    <text x="413.99" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="middle"><tspan fill="#163349">β</tspan></text>
+    <path fill="#163349" d="M 406.82 176.60 L 413.99 172.05 L 421.17 176.60 H 418.54 L 413.99 174.67 L 409.44 176.60 Z"/>
+    <text x="435.03" y="206" xml:space="preserve" font-family="system-ui,sans-serif" font-size="35" fill="#163349" font-weight="650" text-anchor="start"><tspan fill="#163349">= </tspan><tspan fill="#604493">β</tspan><tspan fill="#163349"> + </tspan><tspan fill="#a14518">(XᵀX)⁻¹Xᵀε</tspan></text>
+    <text x="50" y="289" font-family="system-ui,sans-serif" font-size="24" fill="#163349" font-weight="500" text-anchor="start">β is fixed. The second term carries the changing errors into the fitted coefficients.</text>
+  </g>
+</svg>

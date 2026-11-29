@@ -89,7 +89,21 @@ class SelfStudyCourseBundleTests(unittest.TestCase):
         self.assertEqual([{"value": "Linear Regression · TERMIN 1", "language": "en"}], level8["labels"])
         self.assertEqual("/course-world/linear-regression.svg", level8["thumbnail"]["uri"])
         self.assertTrue(any(script["id"] == f"{EX}l8-thematic-script" for script in artifact["thematicScripts"]))
-        expected_renderable_count = 9 if introduction_id in placements else 8
+        level9_path = f"{EX}l9-path"
+        level9_graph = f"{GRAPH}paths/level9-linear-regression-uncertainty"
+        self.assertIn((level9_path, level9_graph), binding_pairs)
+        level9 = next(unit for unit in document["units"] if unit["id"] == f"{EX}l9-unit")
+        self.assertEqual([{"value": "Linear Regression II", "language": "en"}], level9["labels"])
+        self.assertEqual("/course-world/regression-uncertainty.svg", level9["thumbnail"]["uri"])
+        level9_binding = next(binding for binding in artifact["sceneDocumentBindings"]
+                              if (binding["pathId"], binding["pathGraphId"]) == (level9_path, level9_graph))
+        level9_scene_document = next(scene for scene in artifact["sceneDocuments"]
+                                     if scene["id"] == level9_binding["sceneDocumentId"])
+        self.assertEqual(35, len(level9_scene_document["scenes"]))
+        self.assertTrue(any(script["id"] == f"{EX}l9-thematic-script"
+                            and script["pathId"] == level9_path and script["pathGraphId"] == level9_graph
+                            for script in artifact["thematicScripts"]))
+        expected_renderable_count = 10 if introduction_id in placements else 9
         self.assertEqual(
             expected_renderable_count,
             len(artifact["sceneDocuments"]),

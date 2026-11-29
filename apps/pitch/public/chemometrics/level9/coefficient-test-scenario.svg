@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" data-teaching-stage-count="1" data-teaching-stage-mode="cumulative">
+<title>Can we distinguish the detector slope from zero?</title>
+<g font-family="system-ui,sans-serif">
+<path d="M590 81V357H1049" fill="none" stroke="#718b99" stroke-width="2"/>
+<text x="590" y="68" fill="#163349" font-size="18" font-weight="500" text-anchor="start">Signal (mV)</text>
+<text x="819.5" y="393" fill="#163349" font-size="18" font-weight="500" text-anchor="middle">Time (min)</text>
+<text x="590.0" y="375" fill="#163349" font-size="14" font-weight="500" text-anchor="middle">0</text>
+<text x="704.75" y="375" fill="#163349" font-size="14" font-weight="500" text-anchor="middle">1</text>
+<text x="819.5" y="375" fill="#163349" font-size="14" font-weight="500" text-anchor="middle">2</text>
+<text x="934.25" y="375" fill="#163349" font-size="14" font-weight="500" text-anchor="middle">3</text>
+<text x="1049.0" y="375" fill="#163349" font-size="14" font-weight="500" text-anchor="middle">4</text>
+<path d="M590 357.0H1049" fill="none" stroke="#718b99" stroke-width="1"/>
+<path d="M590 288.0H1049" fill="none" stroke="#718b99" stroke-width="1"/>
+<path d="M590 219.0H1049" fill="none" stroke="#718b99" stroke-width="1"/>
+<path d="M590 150.0H1049" fill="none" stroke="#718b99" stroke-width="1"/>
+<path d="M590 81.0H1049" fill="none" stroke="#718b99" stroke-width="1"/>
+<path d="M590.0 219.0 L600.4 219.0 L610.9 219.0 L621.3 219.0 L631.7 219.0 L642.2 219.0 L652.6 219.0 L663.0 219.0 L673.5 219.0 L683.9 219.0 L694.3 219.0 L704.8 219.0 L715.2 219.0 L725.6 219.0 L736.0 219.0 L746.5 219.0 L756.9 219.0 L767.3 219.0 L777.8 219.0 L788.2 219.0 L798.6 219.0 L809.1 219.0 L819.5 219.0 L829.9 219.0 L840.4 219.0 L850.8 219.0 L861.2 219.0 L871.7 219.0 L882.1 219.0 L892.5 219.0 L903.0 219.0 L913.4 219.0 L923.8 219.0 L934.2 219.0 L944.7 219.0 L955.1 219.0 L965.5 219.0 L976.0 219.0 L986.4 219.0 L996.8 219.0 L1007.3 219.0 L1017.7 219.0 L1028.1 219.0 L1038.6 219.0 L1049.0 219.0" fill="none" stroke="#604493" stroke-width="3.5"/>
+<path d="M590.0 328.8 L600.4 323.9 L610.9 318.9 L621.3 313.9 L631.7 308.9 L642.2 303.9 L652.6 298.9 L663.0 293.9 L673.5 288.9 L683.9 283.9 L694.3 278.9 L704.8 273.9 L715.2 268.9 L725.6 263.9 L736.0 258.9 L746.5 254.0 L756.9 249.0 L767.3 244.0 L777.8 239.0 L788.2 234.0 L798.6 229.0 L809.1 224.0 L819.5 219.0 L829.9 214.0 L840.4 209.0 L850.8 204.0 L861.2 199.0 L871.7 194.0 L882.1 189.0 L892.5 184.0 L903.0 179.1 L913.4 174.1 L923.8 169.1 L934.2 164.1 L944.7 159.1 L955.1 154.1 L965.5 149.1 L976.0 144.1 L986.4 139.1 L996.8 134.1 L1007.3 129.1 L1017.7 124.1 L1028.1 119.1 L1038.6 114.1 L1049.0 109.2" fill="none" stroke="#13677e" stroke-width="3.5"/>
+<circle cx="590.0" cy="326.6" r="5.5" fill="#163349"/>
+<circle cx="704.8" cy="279.7" r="5.5" fill="#163349"/>
+<circle cx="819.5" cy="213.5" r="5.5" fill="#163349"/>
+<circle cx="934.2" cy="166.6" r="5.5" fill="#163349"/>
+<circle cx="1049.0" cy="108.6" r="5.5" fill="#163349"/>
+<rect x="45" y="64" width="485" height="135" rx="7" fill="#dceef5"/>
+<text x="65" y="98" fill="#13677e" font-size="24" font-weight="750" text-anchor="start">Does the signal really trend with time?</text>
+<text x="65" y="129" fill="#13677e" font-size="20" font-weight="500" text-anchor="start">The fitted slope is 1.99 mV/min.</text>
+<text x="65" y="157" fill="#13677e" font-size="20" font-weight="500" text-anchor="start">A zero slope would give a horizontal line.</text>
+<text x="45" y="235" fill="#13677e" font-size="20" font-weight="750" text-anchor="start">Teal: the original fit</text>
+<text x="45" y="272" fill="#604493" font-size="20" font-weight="750" text-anchor="start">Purple: fit with a zero slope</text>
+<g data-svg-stage="1">
+<rect x="45" y="306" width="485" height="117" rx="7" fill="#e9def2"/>
+<text x="65" y="340" fill="#604493" font-size="24" font-weight="750" text-anchor="start">Test the slope with a t-test</text>
+<text x="65" y="371" fill="#604493" font-size="20" font-weight="500" text-anchor="start">First we need the slope’s standard error.</text>
+</g>
+</g>
+</svg>
