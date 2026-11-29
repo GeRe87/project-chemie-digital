@@ -182,3 +182,32 @@ body[data-presentation-theme="dark"]:is([data-authoring-frame="lecture"], :has(.
 body[data-presentation-theme="dark"] .katex [style*="color:#176b91"] { color: #66c5ec !important; }
 body[data-presentation-theme="dark"] .katex [style*="color:#74439d"] { color: #c8a8f4 !important; }
 body[data-presentation-theme="dark"] .katex [style*="color:#92470f"] { color: #ffb26b !important; }
+.reveal .pcd-svg-parameter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .5em;
+  font-size: .8em;
+  padding: .35em .5em;
+}
+
+.reveal .pcd-svg-parameter label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5em;
+}
+
+.reveal .pcd-svg-parameter input {
+  width: min(11em, 50vw);
+}
+
+.reveal .pcd-svg-parameter output {
+  min-width: 2ch;
+  font-variant-numeric: tabular-nums;
+}
+
+.reveal .pcd-svg-parameter button {
+  font: inherit;
+}

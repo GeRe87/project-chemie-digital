@@ -1,0 +1,97 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/data/level10-doe-i> {
+    ex:l10-c1-r1 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C1-R1"@en ;
+        cd:position 1 ;
+        cd:numericValue "1"^^xsd:decimal ;
+        cd:pairedValue "53"^^xsd:decimal .
+
+    ex:l10-c1-r2 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C1-R2"@en ;
+        cd:position 2 ;
+        cd:numericValue "1"^^xsd:decimal ;
+        cd:pairedValue "56"^^xsd:decimal .
+
+    ex:l10-c1-r3 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C1-R3"@en ;
+        cd:position 3 ;
+        cd:numericValue "1"^^xsd:decimal ;
+        cd:pairedValue "59"^^xsd:decimal .
+
+    ex:l10-c2-r1 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C2-R1"@en ;
+        cd:position 4 ;
+        cd:numericValue "2"^^xsd:decimal ;
+        cd:pairedValue "59"^^xsd:decimal .
+
+    ex:l10-c2-r2 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C2-R2"@en ;
+        cd:position 5 ;
+        cd:numericValue "2"^^xsd:decimal ;
+        cd:pairedValue "62"^^xsd:decimal .
+
+    ex:l10-c2-r3 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C2-R3"@en ;
+        cd:position 6 ;
+        cd:numericValue "2"^^xsd:decimal ;
+        cd:pairedValue "65"^^xsd:decimal .
+
+    ex:l10-c3-r1 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C3-R1"@en ;
+        cd:position 7 ;
+        cd:numericValue "3"^^xsd:decimal ;
+        cd:pairedValue "45"^^xsd:decimal .
+
+    ex:l10-c3-r2 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C3-R2"@en ;
+        cd:position 8 ;
+        cd:numericValue "3"^^xsd:decimal ;
+        cd:pairedValue "48"^^xsd:decimal .
+
+    ex:l10-c3-r3 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C3-R3"@en ;
+        cd:position 9 ;
+        cd:numericValue "3"^^xsd:decimal ;
+        cd:pairedValue "51"^^xsd:decimal .
+
+    ex:l10-c4-r1 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C4-R1"@en ;
+        cd:position 10 ;
+        cd:numericValue "4"^^xsd:decimal ;
+        cd:pairedValue "71"^^xsd:decimal .
+
+    ex:l10-c4-r2 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C4-R2"@en ;
+        cd:position 11 ;
+        cd:numericValue "4"^^xsd:decimal ;
+        cd:pairedValue "74"^^xsd:decimal .
+
+    ex:l10-c4-r3 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C4-R3"@en ;
+        cd:position 12 ;
+        cd:numericValue "4"^^xsd:decimal ;
+        cd:pairedValue "77"^^xsd:decimal .
+
+    ex:l10-recovery a cd:Dataset ;
+        cd:authoredResource true ;
+        skos:prefLabel "Synthetic extraction recovery"@en ;
+        cd:body "numericValue identifies the condition C1–C4 in standard order. pairedValue is recovery in percent. Each row represents one independently prepared and extracted aliquot in this synthetic teaching case."@en ;
+        cd:hasObservation ex:l10-c1-r1, ex:l10-c1-r2, ex:l10-c1-r3, ex:l10-c2-r1, ex:l10-c2-r2, ex:l10-c2-r3, ex:l10-c3-r1, ex:l10-c3-r2, ex:l10-c3-r3, ex:l10-c4-r1, ex:l10-c4-r2, ex:l10-c4-r3 .
+}

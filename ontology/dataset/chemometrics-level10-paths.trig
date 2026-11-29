@@ -1,0 +1,254 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/paths/level10-doe-i> {
+    ex:l10-step-title a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 1 ;
+        cd:usesResource ex:l10-heading-title, ex:l10-media-title, ex:l10-cue-title ;
+        cd:usesScene ex:l10-scene-title .
+
+    ex:l10-step-lab a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 2 ;
+        cd:usesResource ex:l10-heading-lab, ex:l10-media-lab, ex:l10-reference-1, ex:l10-question-lab, ex:l10-cue-lab ;
+        cd:usesScene ex:l10-scene-lab .
+
+    ex:l10-step-unit a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 3 ;
+        cd:usesResource ex:l10-heading-unit, ex:l10-media-unit, ex:l10-reference-1, ex:l10-cue-unit ;
+        cd:usesScene ex:l10-scene-unit .
+
+    ex:l10-step-types a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 4 ;
+        cd:usesResource ex:l10-heading-types, ex:l10-media-types, ex:l10-reference-13, ex:l10-cue-types ;
+        cd:usesScene ex:l10-scene-types .
+
+    ex:l10-step-recall a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 5 ;
+        cd:usesResource ex:l10-heading-recall, ex:l10-media-recall, ex:l10-reference-1, ex:l10-cue-recall ;
+        cd:usesScene ex:l10-scene-recall .
+
+    ex:l10-step-ofat a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 6 ;
+        cd:usesResource ex:l10-heading-ofat, ex:l10-media-ofat, ex:l10-reference-2, ex:l10-question-ofat, ex:l10-cue-ofat ;
+        cd:usesScene ex:l10-scene-ofat .
+
+    ex:l10-step-cross a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 7 ;
+        cd:usesResource ex:l10-heading-cross, ex:l10-media-cross, ex:l10-reference-3, ex:l10-question-cross, ex:l10-cue-cross ;
+        cd:usesScene ex:l10-scene-cross .
+
+    ex:l10-step-cube a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 8 ;
+        cd:usesResource ex:l10-heading-cube, ex:l10-media-cube, ex:l10-reference-3, ex:l10-cue-cube ;
+        cd:usesScene ex:l10-scene-cube .
+
+    ex:l10-step-count a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 9 ;
+        cd:usesResource ex:l10-heading-count, ex:l10-media-count, ex:l10-formula-count, ex:l10-reference-3, ex:l10-cue-count ;
+        cd:usesScene ex:l10-scene-count .
+
+    ex:l10-step-order a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 10 ;
+        cd:usesResource ex:l10-heading-order, ex:l10-media-order, ex:l10-reference-4, ex:l10-cue-order ;
+        cd:usesScene ex:l10-scene-order .
+
+    ex:l10-step-coding a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 11 ;
+        cd:usesResource ex:l10-heading-coding, ex:l10-media-coding, ex:l10-formula-coding, ex:l10-reference-13, ex:l10-cue-coding ;
+        cd:usesScene ex:l10-scene-coding .
+
+    ex:l10-step-matrix a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 12 ;
+        cd:usesResource ex:l10-heading-matrix, ex:l10-media-matrix, ex:l10-formula-matrix, ex:l10-reference-3, ex:l10-cue-matrix ;
+        cd:usesScene ex:l10-scene-matrix .
+
+    ex:l10-step-observations a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 13 ;
+        cd:usesResource ex:l10-heading-observations, ex:l10-media-observations, ex:l10-reference-4, ex:l10-cue-observations ;
+        cd:usesScene ex:l10-scene-observations .
+
+    ex:l10-step-model a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 14 ;
+        cd:usesResource ex:l10-heading-model, ex:l10-media-model, ex:l10-formula-model, ex:l10-reference-5, ex:l10-cue-model ;
+        cd:usesScene ex:l10-scene-model .
+
+    ex:l10-step-gram a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 15 ;
+        cd:usesResource ex:l10-heading-gram, ex:l10-media-gram, ex:l10-formula-gram, ex:l10-reference-3, ex:l10-cue-gram ;
+        cd:usesScene ex:l10-scene-gram .
+
+    ex:l10-step-fit a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 16 ;
+        cd:usesResource ex:l10-heading-fit, ex:l10-media-fit, ex:l10-formula-fit, ex:l10-reference-3, ex:l10-cue-fit ;
+        cd:usesScene ex:l10-scene-fit .
+
+    ex:l10-step-residuals a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 17 ;
+        cd:usesResource ex:l10-heading-residuals, ex:l10-media-residuals, ex:l10-formula-residuals, ex:l10-reference-14, ex:l10-reference-16, ex:l10-cue-residuals ;
+        cd:usesScene ex:l10-scene-residuals .
+
+    ex:l10-step-effect a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 18 ;
+        cd:usesResource ex:l10-heading-effect, ex:l10-media-effect, ex:l10-formula-effect, ex:l10-reference-5, ex:l10-cue-effect ;
+        cd:usesScene ex:l10-scene-effect .
+
+    ex:l10-step-interaction a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 19 ;
+        cd:usesResource ex:l10-heading-interaction, ex:l10-media-interaction, ex:l10-reference-5, ex:l10-reference-14, ex:l10-cue-interaction ;
+        cd:usesScene ex:l10-scene-interaction .
+
+    ex:l10-step-interaction-comparison a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 20 ;
+        cd:usesResource ex:l10-heading-interaction-comparison, ex:l10-media-interaction-comparison, ex:l10-reference-14, ex:l10-cue-interaction-comparison ;
+        cd:usesScene ex:l10-scene-interaction-comparison .
+
+    ex:l10-step-simple a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 21 ;
+        cd:usesResource ex:l10-heading-simple, ex:l10-media-simple, ex:l10-formula-simple, ex:l10-reference-14, ex:l10-cue-simple ;
+        cd:usesScene ex:l10-scene-simple .
+
+    ex:l10-step-difference a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 22 ;
+        cd:usesResource ex:l10-heading-difference, ex:l10-media-difference, ex:l10-formula-difference, ex:l10-reference-5, ex:l10-cue-difference ;
+        cd:usesScene ex:l10-scene-difference .
+
+    ex:l10-step-hierarchy a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 23 ;
+        cd:usesResource ex:l10-heading-hierarchy, ex:l10-media-hierarchy, ex:l10-reference-5, ex:l10-reference-8, ex:l10-cue-hierarchy ;
+        cd:usesScene ex:l10-scene-hierarchy .
+
+    ex:l10-step-saturated a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 24 ;
+        cd:usesResource ex:l10-heading-saturated, ex:l10-media-saturated, ex:l10-reference-4, ex:l10-cue-saturated ;
+        cd:usesScene ex:l10-scene-saturated .
+
+    ex:l10-step-repeat a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 25 ;
+        cd:usesResource ex:l10-heading-repeat, ex:l10-media-repeat, ex:l10-formula-repeat, ex:l10-reference-6, ex:l10-reference-11, ex:l10-cue-repeat ;
+        cd:usesScene ex:l10-scene-repeat .
+
+    ex:l10-step-se a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 26 ;
+        cd:usesResource ex:l10-heading-se, ex:l10-media-se, ex:l10-formula-se, ex:l10-reference-6, ex:l10-cue-se ;
+        cd:usesScene ex:l10-scene-se .
+
+    ex:l10-step-t a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 27 ;
+        cd:usesResource ex:l10-heading-t, ex:l10-media-t, ex:l10-formula-t, ex:l10-reference-6, ex:l10-cue-t ;
+        cd:usesScene ex:l10-scene-t .
+
+    ex:l10-step-nested a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 28 ;
+        cd:usesResource ex:l10-heading-nested, ex:l10-media-nested, ex:l10-formula-nested, ex:l10-reference-15, ex:l10-cue-nested ;
+        cd:usesScene ex:l10-scene-nested .
+
+    ex:l10-step-global a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 29 ;
+        cd:usesResource ex:l10-heading-global, ex:l10-media-global, ex:l10-formula-global, ex:l10-reference-15, ex:l10-cue-global ;
+        cd:usesScene ex:l10-scene-global .
+
+    ex:l10-step-intervals a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 30 ;
+        cd:usesResource ex:l10-heading-intervals, ex:l10-media-intervals, ex:l10-formula-intervals, ex:l10-reference-7, ex:l10-reference-8, ex:l10-cue-intervals ;
+        cd:usesScene ex:l10-scene-intervals .
+
+    ex:l10-step-conditional a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 31 ;
+        cd:usesResource ex:l10-heading-conditional, ex:l10-media-conditional, ex:l10-formula-conditional, ex:l10-reference-7, ex:l10-cue-conditional ;
+        cd:usesScene ex:l10-scene-conditional .
+
+    ex:l10-step-eta a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 32 ;
+        cd:usesResource ex:l10-heading-eta, ex:l10-media-eta, ex:l10-formula-eta, ex:l10-reference-6, ex:l10-reference-8, ex:l10-cue-eta ;
+        cd:usesScene ex:l10-scene-eta .
+
+    ex:l10-step-squares a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 33 ;
+        cd:usesResource ex:l10-heading-squares, ex:l10-media-squares, ex:l10-reference-9, ex:l10-cue-squares ;
+        cd:usesScene ex:l10-scene-squares .
+
+    ex:l10-step-center a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 34 ;
+        cd:usesResource ex:l10-heading-center, ex:l10-media-center, ex:l10-formula-center, ex:l10-reference-12, ex:l10-cue-center ;
+        cd:usesScene ex:l10-scene-center .
+
+    ex:l10-step-three a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 35 ;
+        cd:usesResource ex:l10-heading-three, ex:l10-media-three, ex:l10-formula-three, ex:l10-reference-10, ex:l10-cue-three ;
+        cd:usesScene ex:l10-scene-three .
+
+    ex:l10-step-shape a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 36 ;
+        cd:usesResource ex:l10-heading-shape, ex:l10-media-shape, ex:l10-reference-9, ex:l10-reference-12, ex:l10-cue-shape ;
+        cd:usesScene ex:l10-scene-shape .
+
+    ex:l10-step-exit a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 37 ;
+        cd:usesResource ex:l10-heading-exit, ex:l10-media-exit, ex:l10-reference-3, ex:l10-reference-7, ex:l10-reference-11, ex:l10-cue-exit ;
+        cd:usesScene ex:l10-scene-exit .
+
+    ex:l10-path a cd:LearningPath ;
+        cd:authoredResource true ;
+        dct:language "en" ;
+        skos:prefLabel "Design of Experiments I"@en ;
+        cd:forLearningUnit ex:l10-unit ;
+        cd:forTopic ex:l10-topic ;
+        cd:hasStep ex:l10-step-title, ex:l10-step-lab, ex:l10-step-unit, ex:l10-step-types, ex:l10-step-recall, ex:l10-step-ofat, ex:l10-step-cross, ex:l10-step-cube, ex:l10-step-count, ex:l10-step-order, ex:l10-step-coding, ex:l10-step-matrix, ex:l10-step-observations, ex:l10-step-model, ex:l10-step-gram, ex:l10-step-fit, ex:l10-step-residuals, ex:l10-step-effect, ex:l10-step-interaction, ex:l10-step-interaction-comparison, ex:l10-step-simple, ex:l10-step-difference, ex:l10-step-hierarchy, ex:l10-step-saturated, ex:l10-step-repeat, ex:l10-step-se, ex:l10-step-t, ex:l10-step-nested, ex:l10-step-global, ex:l10-step-intervals, ex:l10-step-conditional, ex:l10-step-eta, ex:l10-step-squares, ex:l10-step-center, ex:l10-step-three, ex:l10-step-shape, ex:l10-step-exit .
+}
+
+<https://w3id.org/project-chemie-digital/graph/specifications/course-scale> {
+    ex:l10-offering-local a cd:TeachingOffering ;
+        cd:authoredResource true ;
+        skos:prefLabel "Level 10 · local authoring only"@en ;
+        cd:hasUnitPlacement ex:l10-placement-local .
+
+    ex:l10-placement-local a cd:UnitPlacement ;
+        cd:authoredResource true ;
+        cd:placesLearningUnit ex:l10-unit ;
+        cd:position 1 .
+
+    ex:l10-unit a cd:LearningUnit ;
+        cd:authoredResource true ;
+        skos:prefLabel "Design of Experiments I"@en ;
+        cd:hasFocusConcept ex:l10-topic .
+}

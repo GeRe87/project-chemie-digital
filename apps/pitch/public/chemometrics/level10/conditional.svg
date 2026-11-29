@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif">
+<title>At low time the estimated methanol effect is minus eight; at high time it is plus twelve. Both 95% intervals exclude zero but the negative interval crosses the minus-five practical threshold.</title>
+<rect x="455.6521739130435" y="75" width="136.9565217391305" height="265" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="524.1304347826087" y="58" font-size="24" text-anchor="middle" fill="#697883" font-weight="700">±5 pp</text>
+<line x1="305" y1="395" x2="935" y2="395" stroke="#697883" stroke-width="2" />
+<line x1="524.1304347826087" y1="75" x2="524.1304347826087" y2="395" stroke="#697883" stroke-width="2" />
+<line x1="318.69565217391306" y1="395" x2="318.69565217391306" y2="404" stroke="#697883" stroke-width="2" />
+<text x="318.69565217391306" y="429" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">-15</text>
+<line x1="387.17391304347825" y1="395" x2="387.17391304347825" y2="404" stroke="#697883" stroke-width="2" />
+<text x="387.17391304347825" y="429" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">-10</text>
+<line x1="455.6521739130435" y1="395" x2="455.6521739130435" y2="404" stroke="#697883" stroke-width="2" />
+<text x="455.6521739130435" y="429" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">-5</text>
+<line x1="524.1304347826087" y1="395" x2="524.1304347826087" y2="404" stroke="#697883" stroke-width="2" />
+<text x="524.1304347826087" y="429" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">0</text>
+<line x1="592.608695652174" y1="395" x2="592.608695652174" y2="404" stroke="#697883" stroke-width="2" />
+<text x="592.608695652174" y="429" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">5</text>
+<line x1="661.0869565217391" y1="395" x2="661.0869565217391" y2="404" stroke="#697883" stroke-width="2" />
+<text x="661.0869565217391" y="429" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">10</text>
+<line x1="729.5652173913044" y1="395" x2="729.5652173913044" y2="404" stroke="#697883" stroke-width="2" />
+<text x="729.5652173913044" y="429" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">15</text>
+<line x1="798.0434782608695" y1="395" x2="798.0434782608695" y2="404" stroke="#697883" stroke-width="2" />
+<text x="798.0434782608695" y="429" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">20</text>
+<line x1="866.5217391304348" y1="395" x2="866.5217391304348" y2="404" stroke="#697883" stroke-width="2" />
+<text x="866.5217391304348" y="429" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">25</text>
+<line x1="935.0" y1="395" x2="935.0" y2="404" stroke="#697883" stroke-width="2" />
+<text x="935.0" y="429" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">30</text>
+<text x="935" y="466" font-size="24" text-anchor="end" fill="currentColor" font-weight="400">Effect (pp)</text>
+<text x="38" y="130" font-size="28" text-anchor="start" fill="#13677e" font-weight="700">B at A low</text>
+<text x="38" y="158" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">[-13.65, -2.35]</text>
+<line x1="337.1847826086956" y1="123" x2="491.945652173913" y2="123" stroke="#13677e" stroke-width="5" />
+<circle cx="414.5652173913044" cy="123" r="8" fill="#13677e" />
+<line x1="337.1847826086956" y1="114" x2="337.1847826086956" y2="132" stroke="#13677e" stroke-width="3" />
+<line x1="491.945652173913" y1="114" x2="491.945652173913" y2="132" stroke="#13677e" stroke-width="3" />
+<text x="38" y="216" font-size="28" text-anchor="start" fill="#5c3a98" font-weight="700">B at A high</text>
+<text x="38" y="244" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">[+6.35, +17.65]</text>
+<line x1="611.0978260869565" y1="209" x2="765.858695652174" y2="209" stroke="#5c3a98" stroke-width="5" />
+<circle cx="688.4782608695652" cy="209" r="8" fill="#5c3a98" />
+<line x1="611.0978260869565" y1="200" x2="611.0978260869565" y2="218" stroke="#5c3a98" stroke-width="3" />
+<line x1="765.858695652174" y1="200" x2="765.858695652174" y2="218" stroke="#5c3a98" stroke-width="3" />
+</svg>

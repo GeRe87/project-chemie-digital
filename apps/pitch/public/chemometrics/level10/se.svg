@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif">
+<title>The standard error of each coefficient is square root of nine over twelve. Factorial effects double both the estimate and its standard error.</title>
+<rect x="58.0" y="95" width="434.0" height="255" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="78.0" y="147" font-size="27" text-anchor="start" fill="#13677e" font-weight="700">Coefficients</text>
+<text x="78.0" y="207" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">√(9 / 12) = 0.866 pp</text>
+<text x="78.0" y="251" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">Variance = 0.75 pp²</text>
+<rect x="508.0" y="95" width="434.0" height="255" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="528.0" y="147" font-size="27" text-anchor="start" fill="#5c3a98" font-weight="700">Factorial contrasts</text>
+<text x="528.0" y="207" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">2 × 0.866 = 1.732 pp</text>
+<text x="528.0" y="251" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">Use the same 8 error df</text>
+</svg>

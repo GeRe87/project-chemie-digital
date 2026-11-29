@@ -210,20 +210,23 @@ const unmountPresentationLaserPointer = appearance.profile.presenterCapabilities
 // Interactive observation decks require real-sized form controls on portrait
 // screens rather than a scaled-down desktop canvas. Capability, not scene ID.
 const hasObservationExplorer = documents.some(document => document.scenes.some(scene => [...walkSceneBlocks(scene.blocks)].some(block => block.kind === "chart" && block.chartType === "observations" || block.kind === "diagram" && !!block.binaryExperiment)));
+const hasTeachingParameter = !!root.querySelector(".pcd-svg-parameter");
 const isRegressionUncertainty = documents.some(document => document.sourcePathId === "ex:l9-path");
 const isRegressionLecture = isRegressionUncertainty
   || documents.some(document => document.sourcePathId === "ex:path-level8-linear-regression");
-const nativePortraitEnabled = appearance.profile.viewportPolicy === "native-portrait" || hasObservationExplorer || isRegressionLecture;
-const nativePortraitQuery = `(max-width: ${isRegressionLecture ? 900 : 700}px) and (orientation: portrait)`;
+const usesWideTeachingFigures = isRegressionLecture || hasTeachingParameter;
+const usesScrollablePortrait = isRegressionUncertainty || hasTeachingParameter;
+const nativePortraitEnabled = appearance.profile.viewportPolicy === "native-portrait" || hasObservationExplorer || usesWideTeachingFigures;
+const nativePortraitQuery = `(max-width: ${usesWideTeachingFigures ? 900 : 700}px) and (orientation: portrait)`;
 const nativePortraitViewport = !slidesPdf && nativePortraitEnabled && window.matchMedia(nativePortraitQuery).matches;
 document.body.classList.toggle("pcd-native-mobile", nativePortraitViewport);
-document.body.classList.toggle("pcd-regression-lecture", isRegressionLecture);
-document.body.classList.toggle("pcd-regression-uncertainty", isRegressionUncertainty);
-const unmountPresentationSymbols = !slidesPdf && isRegressionLecture
-  ? mountPresentationSymbols(root, { stagedFigures: isRegressionUncertainty }) : () => {};
-const portraitPanFigures = isRegressionLecture
+document.body.classList.toggle("pcd-regression-lecture", usesWideTeachingFigures);
+document.body.classList.toggle("pcd-regression-uncertainty", usesScrollablePortrait);
+const unmountPresentationSymbols = !slidesPdf && usesWideTeachingFigures
+  ? mountPresentationSymbols(root, { stagedFigures: usesScrollablePortrait }) : () => {};
+const portraitPanFigures = usesWideTeachingFigures
   ? root.querySelectorAll<HTMLElement>('figure[data-dense-svg]:not(:has([data-teaching-orbit]))') : [];
-if (isRegressionUncertainty) {
+if (usesScrollablePortrait) {
   for (const figure of portraitPanFigures) {
     const svg = figure.querySelector("svg");
     const fontSizes = [...svg?.querySelectorAll("text[font-size]") ?? []]
@@ -390,7 +393,7 @@ const initialSceneId = /^\d+(?:\/0)?$/.test(initialHash)
 const slideWidth = 1440;
 const slideHeight = 900;
 const fixedCanvas = appearance.view === "deck" && !slidesPdf && !nativePortraitViewport;
-if (fixedCanvas || (isRegressionLecture && appearance.view === "deck" && !slidesPdf)) {
+if (fixedCanvas || (usesWideTeachingFigures && appearance.view === "deck" && !slidesPdf)) {
   if (fixedCanvas) presentation.dataset.fixedSlideCanvas = "true";
   presentation.style.setProperty("--pcd-slide-width", `${slideWidth}px`);
   presentation.style.setProperty("--pcd-slide-height", `${slideHeight}px`);
@@ -398,7 +401,7 @@ if (fixedCanvas || (isRegressionLecture && appearance.view === "deck" && !slides
 const deck = new Reveal({
   hash: true,
   keyboard: true,
-  touch: !(isRegressionUncertainty && nativePortraitViewport),
+  touch: !(usesScrollablePortrait && nativePortraitViewport),
   controls: true,
   progress: true,
   transition: reducedMotion ? "none" : "slide",
@@ -455,14 +458,14 @@ const syncNativeViewport = () => {
   const height = Math.max(560, Math.round(window.innerHeight));
   document.body.classList.toggle("pcd-native-mobile", native);
   syncPortraitPan(native);
-  if (isRegressionLecture && appearance.view === "deck") {
+  if (usesWideTeachingFigures && appearance.view === "deck") {
     if (native) delete presentation.dataset.fixedSlideCanvas;
     else presentation.dataset.fixedSlideCanvas = "true";
   }
   const key = `${native}:${width}:${height}`;
   if (key === viewportKey) return;
   viewportKey = key;
-  deck.configure({width: native ? width : 1440, height: native ? height : 900, margin: native ? 0 : .04, touch: !(isRegressionUncertainty && native)});
+  deck.configure({width: native ? width : 1440, height: native ? height : 900, margin: native ? 0 : .04, touch: !(usesScrollablePortrait && native)});
   deck.layout();
 };
 window.addEventListener("resize", syncNativeViewport);
@@ -491,7 +494,7 @@ const unmountPresentationStageNavigation = mountPresentationStageNavigation(
   presentation,
   { view: appearance.view, root },
 );
-const allowNativeSlideScroll = () => isRegressionUncertainty && document.body.classList.contains("pcd-native-mobile");
+const allowNativeSlideScroll = () => usesScrollablePortrait && document.body.classList.contains("pcd-native-mobile");
 const unmountPresentationStageLock = mountPresentationStageLock(root, deck, window, allowNativeSlideScroll);
 const unmountNavigationControls = appearance.view === "scroll" ? mountPresentationNavigationControls(presentation) : () => undefined;
 const nativeScrollOptions = { view: appearance.view, root, allowNativeSlideScroll };

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-group="cross" data-teaching-stage-mode="exclusive">
+<title>Two mixing times crossed with two methanol fractions define four conditions and their standard order.</title>
+<g data-svg-stage="0" display="none">
+<text x="57" y="110" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B high</text>
+<text x="57" y="290" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B low</text>
+<text x="345" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A low</text>
+<text x="689" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A high</text>
+<rect x="202" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="345" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C1</text>
+<text x="345" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">included</text>
+<rect x="546" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="689" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C2</text>
+<text x="689" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">included</text>
+<rect x="202" y="73" width="286" height="113" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="345" y="114" font-size="30" text-anchor="middle" fill="#697883" font-weight="700">C3</text>
+<text x="345" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">unmeasured</text>
+<rect x="546" y="73" width="286" height="113" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="689" y="114" font-size="30" text-anchor="middle" fill="#697883" font-weight="700">C4</text>
+<text x="689" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">unmeasured</text>
+</g>
+<g data-svg-stage="1" display="none">
+<text x="57" y="110" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B high</text>
+<text x="57" y="290" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B low</text>
+<text x="345" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A low</text>
+<text x="689" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A high</text>
+<rect x="202" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="345" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C1</text>
+<text x="345" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">included</text>
+<rect x="546" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="689" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C2</text>
+<text x="689" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">included</text>
+<rect x="202" y="73" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="345" y="114" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C3</text>
+<text x="345" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">included</text>
+<rect x="546" y="73" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="689" y="114" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C4</text>
+<text x="689" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">included</text>
+</g>
+<g data-svg-stage="2">
+<text x="196.66666666666666" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Condition</text>
+<text x="500.0" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">A · time</text>
+<text x="803.3333333333334" y="68" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="700">B · methanol</text>
+<line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
+<text x="196.66666666666666" y="144" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
+<text x="500.0" y="144" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">5 min</text>
+<text x="803.3333333333334" y="144" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">30 vol %</text>
+<line x1="45" y1="156" x2="955" y2="156" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="220" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
+<text x="500.0" y="220" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">15 min</text>
+<text x="803.3333333333334" y="220" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">30 vol %</text>
+<line x1="45" y1="232" x2="955" y2="232" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="296" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
+<text x="500.0" y="296" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">5 min</text>
+<text x="803.3333333333334" y="296" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">60 vol %</text>
+<line x1="45" y1="308" x2="955" y2="308" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="372" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
+<text x="500.0" y="372" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">15 min</text>
+<text x="803.3333333333334" y="372" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">60 vol %</text>
+</g>
+</svg>

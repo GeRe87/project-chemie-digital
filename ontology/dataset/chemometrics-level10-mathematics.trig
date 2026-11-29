@@ -1,0 +1,871 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/mathematics/level10-doe-i> {
+    ex:l10-formula-count a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Count settings first, then multiply by the number of independent replicates per setting."@en ;
+        dct:hasPart ex:l10-legend-count ;
+        cd:formulaLabel "Count conditions and independent runs"@en ;
+        cd:hasSymbol ex:l10-symbol-count-1, ex:l10-symbol-count-2 ;
+        cd:latex "N_\\mathrm{cells}=2^k,\\qquad n=r\\,2^k" .
+
+    ex:l10-legend-count a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-count-1, ex:l10-entry-count-2 .
+
+    ex:l10-symbol-count-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Numbers of settings and observations."@en ;
+        cd:mathNotation "N_\\mathrm{cells},n" ;
+        cd:symbol "N_\\mathrm{cells},n" .
+
+    ex:l10-entry-count-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-count-1 ;
+        skos:prefLabel "N_\\mathrm{cells},n"@en ;
+        cd:body "Numbers of settings and observations."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-count-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Numbers of two-level factors and independent replicates per setting."@en ;
+        cd:mathNotation "k,r" ;
+        cd:symbol "k,r" .
+
+    ex:l10-entry-count-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-count-2 ;
+        skos:prefLabel "k,r"@en ;
+        cd:body "Numbers of two-level factors and independent replicates per setting."@en ;
+        cd:position 2 .
+
+    ex:l10-formula-coding a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Subtract the midpoint and divide by the half-span."@en ;
+        dct:hasPart ex:l10-legend-coding ;
+        cd:formulaLabel "Keep both real and coded settings"@en ;
+        cd:hasSymbol ex:l10-symbol-coding-1, ex:l10-symbol-coding-2 ;
+        cd:latex "x_j=\\frac{z_j-(z_{j,+}+z_{j,-})/2}{(z_{j,+}-z_{j,-})/2}" .
+
+    ex:l10-legend-coding a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-coding-1, ex:l10-entry-coding-2 .
+
+    ex:l10-symbol-coding-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Coded and actual factor setting."@en ;
+        cd:mathNotation "x_j,z_j" ;
+        cd:symbol "x_j,z_j" .
+
+    ex:l10-entry-coding-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-coding-1 ;
+        skos:prefLabel "x_j,z_j"@en ;
+        cd:body "Coded and actual factor setting."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-coding-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Actual low and high settings."@en ;
+        cd:mathNotation "z_{j,-},z_{j,+}" ;
+        cd:symbol "z_{j,-},z_{j,+}" .
+
+    ex:l10-entry-coding-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-coding-2 ;
+        skos:prefLabel "z_{j,-},z_{j,+}"@en ;
+        cd:body "Actual low and high settings."@en ;
+        cd:position 2 .
+
+    ex:l10-formula-matrix a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "The product of the two codes in one row fills that row’s interaction entry."@en ;
+        dct:hasPart ex:l10-legend-matrix ;
+        cd:formulaLabel "Where does each column of X come from?"@en ;
+        cd:hasSymbol ex:l10-symbol-matrix-1, ex:l10-symbol-matrix-2, ex:l10-symbol-matrix-3 ;
+        cd:latex "X=[\\mathbf 1,\\ x_A,\\ x_B,\\ x_Ax_B]" .
+
+    ex:l10-legend-matrix a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-matrix-1, ex:l10-entry-matrix-2, ex:l10-entry-matrix-3 .
+
+    ex:l10-symbol-matrix-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Design matrix, one row per observation."@en ;
+        cd:mathNotation "X" ;
+        cd:symbol "X" .
+
+    ex:l10-entry-matrix-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-matrix-1 ;
+        skos:prefLabel "X"@en ;
+        cd:body "Design matrix, one row per observation."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-matrix-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Intercept and the two coded factor columns."@en ;
+        cd:mathNotation "\\mathbf 1,x_A,x_B" ;
+        cd:symbol "\\mathbf 1,x_A,x_B" .
+
+    ex:l10-entry-matrix-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-matrix-2 ;
+        skos:prefLabel "\\mathbf 1,x_A,x_B"@en ;
+        cd:body "Intercept and the two coded factor columns."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-matrix-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Entrywise product of the two coded columns."@en ;
+        cd:mathNotation "x_Ax_B" ;
+        cd:symbol "x_Ax_B" .
+
+    ex:l10-entry-matrix-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-matrix-3 ;
+        skos:prefLabel "x_Ax_B"@en ;
+        cd:body "Entrywise product of the two coded columns."@en ;
+        cd:position 3 .
+
+    ex:l10-formula-model a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Each observation adds an error to the model mean."@en ;
+        dct:hasPart ex:l10-legend-model ;
+        cd:formulaLabel "What do the four coefficients describe?"@en ;
+        cd:hasSymbol ex:l10-symbol-model-1, ex:l10-symbol-model-2, ex:l10-symbol-model-3, ex:l10-symbol-model-4 ;
+        cd:latex "y_i=\\beta_0+\\beta_Ax_{Ai}+\\beta_Bx_{Bi}+\\beta_{AB}x_{Ai}x_{Bi}+\\varepsilon_i" .
+
+    ex:l10-legend-model a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-model-1, ex:l10-entry-model-2, ex:l10-entry-model-3, ex:l10-entry-model-4 .
+
+    ex:l10-symbol-model-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Recovery of aliquot i, measured in percent."@en ;
+        cd:mathNotation "y_i" ;
+        cd:symbol "y_i" .
+
+    ex:l10-entry-model-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-model-1 ;
+        skos:prefLabel "y_i"@en ;
+        cd:body "Recovery of aliquot i, measured in percent."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-model-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Coded factor levels for aliquot i."@en ;
+        cd:mathNotation "x_{Ai},x_{Bi}" ;
+        cd:symbol "x_{Ai},x_{Bi}" .
+
+    ex:l10-entry-model-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-model-2 ;
+        skos:prefLabel "x_{Ai},x_{Bi}"@en ;
+        cd:body "Coded factor levels for aliquot i."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-model-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Intercept in percent and model coefficients in percentage points."@en ;
+        cd:mathNotation "\\beta_0,\\beta_A,\\beta_B,\\beta_{AB}" ;
+        cd:symbol "\\beta_0,\\beta_A,\\beta_B,\\beta_{AB}" .
+
+    ex:l10-entry-model-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-model-3 ;
+        skos:prefLabel "\\beta_0,\\beta_A,\\beta_B,\\beta_{AB}"@en ;
+        cd:body "Intercept in percent and model coefficients in percentage points."@en ;
+        cd:position 3 .
+
+    ex:l10-symbol-model-4 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Error for aliquot i, in percentage points."@en ;
+        cd:mathNotation "\\varepsilon_i" ;
+        cd:symbol "\\varepsilon_i" .
+
+    ex:l10-entry-model-4 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-model-4 ;
+        skos:prefLabel "\\varepsilon_i"@en ;
+        cd:body "Error for aliquot i, in percentage points."@en ;
+        cd:position 4 .
+
+    ex:l10-formula-gram a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "At this balanced two-level design every different pair of columns has zero dot product."@en ;
+        dct:hasPart ex:l10-legend-gram ;
+        cd:formulaLabel "Why do the columns separate?"@en ;
+        cd:hasSymbol ex:l10-symbol-gram-1, ex:l10-symbol-gram-2 ;
+        cd:latex "X^{\\mathsf T}X=nI_4" .
+
+    ex:l10-legend-gram a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-gram-1, ex:l10-entry-gram-2 .
+
+    ex:l10-symbol-gram-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Design matrix and its transpose."@en ;
+        cd:mathNotation "X,X^{\\mathsf T}" ;
+        cd:symbol "X,X^{\\mathsf T}" .
+
+    ex:l10-entry-gram-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-gram-1 ;
+        skos:prefLabel "X,X^{\\mathsf T}"@en ;
+        cd:body "Design matrix and its transpose."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-gram-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Number of observations and identity matrix of order four."@en ;
+        cd:mathNotation "n,I_4" ;
+        cd:symbol "n,I_4" .
+
+    ex:l10-entry-gram-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-gram-2 ;
+        skos:prefLabel "n,I_4"@en ;
+        cd:body "Number of observations and identity matrix of order four."@en ;
+        cd:position 2 .
+
+    ex:l10-formula-fit a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "The balanced cross-product matrix turns four simultaneous equations into four separate divisions."@en ;
+        dct:hasPart ex:l10-legend-fit ;
+        cd:formulaLabel "From Xᵀy to the fitted coefficients"@en ;
+        cd:hasSymbol ex:l10-symbol-fit-1, ex:l10-symbol-fit-2, ex:l10-symbol-fit-3 ;
+        cd:latex "\\widehat\\beta=(X^{\\mathsf T}X)^{-1}X^{\\mathsf T}y=\\frac{X^{\\mathsf T}y}{12}" .
+
+    ex:l10-legend-fit a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-fit-1, ex:l10-entry-fit-2, ex:l10-entry-fit-3 .
+
+    ex:l10-symbol-fit-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Column of four fitted coefficients."@en ;
+        cd:mathNotation "\\widehat\\beta" ;
+        cd:symbol "\\widehat\\beta" .
+
+    ex:l10-entry-fit-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-fit-1 ;
+        skos:prefLabel "\\widehat\\beta"@en ;
+        cd:body "Column of four fitted coefficients."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-fit-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Design matrix and its transpose."@en ;
+        cd:mathNotation "X,X^{\\mathsf T}" ;
+        cd:symbol "X,X^{\\mathsf T}" .
+
+    ex:l10-entry-fit-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-fit-2 ;
+        skos:prefLabel "X,X^{\\mathsf T}"@en ;
+        cd:body "Design matrix and its transpose."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-fit-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Column of twelve observed recoveries."@en ;
+        cd:mathNotation "y" ;
+        cd:symbol "y" .
+
+    ex:l10-entry-fit-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-fit-3 ;
+        skos:prefLabel "y"@en ;
+        cd:body "Column of twelve observed recoveries."@en ;
+        cd:position 3 .
+
+    ex:l10-formula-residuals a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Compare each observed recovery with the fitted mean at its condition and square the differences."@en ;
+        dct:hasPart ex:l10-legend-residuals ;
+        cd:formulaLabel "Connect each observation to its fit"@en ;
+        cd:hasSymbol ex:l10-symbol-residuals-1, ex:l10-symbol-residuals-2, ex:l10-symbol-residuals-3 ;
+        cd:latex "e=y-\\widehat y,\\qquad \\widehat y=X\\widehat\\beta,\\qquad \\mathrm{SSE}=e^{\\mathsf T}e" .
+
+    ex:l10-legend-residuals a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-residuals-1, ex:l10-entry-residuals-2, ex:l10-entry-residuals-3 .
+
+    ex:l10-symbol-residuals-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Observed and fitted response columns."@en ;
+        cd:mathNotation "y,\\widehat y" ;
+        cd:symbol "y,\\widehat y" .
+
+    ex:l10-entry-residuals-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-residuals-1 ;
+        skos:prefLabel "y,\\widehat y"@en ;
+        cd:body "Observed and fitted response columns."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-residuals-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Design matrix and fitted coefficient column."@en ;
+        cd:mathNotation "X,\\widehat\\beta" ;
+        cd:symbol "X,\\widehat\\beta" .
+
+    ex:l10-entry-residuals-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-residuals-2 ;
+        skos:prefLabel "X,\\widehat\\beta"@en ;
+        cd:body "Design matrix and fitted coefficient column."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-residuals-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Residual column in pp and residual sum of squares in pp²."@en ;
+        cd:mathNotation "e,\\mathrm{SSE}" ;
+        cd:symbol "e,\\mathrm{SSE}" .
+
+    ex:l10-entry-residuals-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-residuals-3 ;
+        skos:prefLabel "e,\\mathrm{SSE}"@en ;
+        cd:body "Residual column in pp and residual sum of squares in pp²."@en ;
+        cd:position 3 .
+
+    ex:l10-formula-effect a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Subtract the mean of rows with negative code from the mean of rows with positive code."@en ;
+        dct:hasPart ex:l10-legend-effect ;
+        cd:formulaLabel "Why is the A effect twice its coefficient?"@en ;
+        cd:hasSymbol ex:l10-symbol-effect-1, ex:l10-symbol-effect-2 ;
+        cd:latex "\\widehat E_j=\\bar y_{j,+}-\\bar y_{j,-}=2\\widehat\\beta_j,\\qquad j\\in\\{A,B,AB\\}" .
+
+    ex:l10-legend-effect a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-effect-1, ex:l10-entry-effect-2 .
+
+    ex:l10-symbol-effect-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Estimated two-level factorial effect and coefficient for term j, in pp."@en ;
+        cd:mathNotation "\\widehat E_j,\\widehat\\beta_j" ;
+        cd:symbol "\\widehat E_j,\\widehat\\beta_j" .
+
+    ex:l10-entry-effect-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-effect-1 ;
+        skos:prefLabel "\\widehat E_j,\\widehat\\beta_j"@en ;
+        cd:body "Estimated two-level factorial effect and coefficient for term j, in pp."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-effect-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Mean recoveries in rows with positive and negative code for column j."@en ;
+        cd:mathNotation "\\bar y_{j,+},\\bar y_{j,-}" ;
+        cd:symbol "\\bar y_{j,+},\\bar y_{j,-}" .
+
+    ex:l10-entry-effect-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-effect-2 ;
+        skos:prefLabel "\\bar y_{j,+},\\bar y_{j,-}"@en ;
+        cd:body "Mean recoveries in rows with positive and negative code for column j."@en ;
+        cd:position 2 .
+
+    ex:l10-formula-simple a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Hold the other factor fixed while taking the high-minus-low difference."@en ;
+        dct:hasPart ex:l10-legend-simple ;
+        cd:formulaLabel "When can an average hide the result?"@en ;
+        cd:hasSymbol ex:l10-symbol-simple-1, ex:l10-symbol-simple-2, ex:l10-symbol-simple-3 ;
+        cd:latex "\\widehat\\Delta_A(b)=2(\\widehat\\beta_A+b\\widehat\\beta_{AB}),\\qquad \\widehat\\Delta_B(a)=2(\\widehat\\beta_B+a\\widehat\\beta_{AB})" .
+
+    ex:l10-legend-simple a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-simple-1, ex:l10-entry-simple-2, ex:l10-entry-simple-3 .
+
+    ex:l10-symbol-simple-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Fixed coded levels of A and B."@en ;
+        cd:mathNotation "a,b" ;
+        cd:symbol "a,b" .
+
+    ex:l10-entry-simple-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-simple-1 ;
+        skos:prefLabel "a,b"@en ;
+        cd:body "Fixed coded levels of A and B."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-simple-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Estimated simple effects in pp."@en ;
+        cd:mathNotation "\\widehat\\Delta_A(b),\\widehat\\Delta_B(a)" ;
+        cd:symbol "\\widehat\\Delta_A(b),\\widehat\\Delta_B(a)" .
+
+    ex:l10-entry-simple-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-simple-2 ;
+        skos:prefLabel "\\widehat\\Delta_A(b),\\widehat\\Delta_B(a)"@en ;
+        cd:body "Estimated simple effects in pp."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-simple-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Fitted main and interaction coefficients."@en ;
+        cd:mathNotation "\\widehat\\beta_A,\\widehat\\beta_B,\\widehat\\beta_{AB}" ;
+        cd:symbol "\\widehat\\beta_A,\\widehat\\beta_B,\\widehat\\beta_{AB}" .
+
+    ex:l10-entry-simple-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-simple-3 ;
+        skos:prefLabel "\\widehat\\beta_A,\\widehat\\beta_B,\\widehat\\beta_{AB}"@en ;
+        cd:body "Fitted main and interaction coefficients."@en ;
+        cd:position 3 .
+
+    ex:l10-formula-difference a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "The difference of the two simple effects is twenty percentage points."@en ;
+        dct:hasPart ex:l10-legend-difference ;
+        cd:formulaLabel "What exactly is the AB effect?"@en ;
+        cd:hasSymbol ex:l10-symbol-difference-1, ex:l10-symbol-difference-2 ;
+        cd:latex "\\widehat\\Delta_A(+1)-\\widehat\\Delta_A(-1)=4\\widehat\\beta_{AB}=2\\widehat E_{AB}" .
+
+    ex:l10-legend-difference a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-difference-1, ex:l10-entry-difference-2 .
+
+    ex:l10-symbol-difference-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Estimated simple effect of A at the given level of B."@en ;
+        cd:mathNotation "\\widehat\\Delta_A" ;
+        cd:symbol "\\widehat\\Delta_A" .
+
+    ex:l10-entry-difference-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-difference-1 ;
+        skos:prefLabel "\\widehat\\Delta_A"@en ;
+        cd:body "Estimated simple effect of A at the given level of B."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-difference-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Fitted interaction coefficient and factorial interaction effect."@en ;
+        cd:mathNotation "\\widehat\\beta_{AB},\\widehat E_{AB}" ;
+        cd:symbol "\\widehat\\beta_{AB},\\widehat E_{AB}" .
+
+    ex:l10-entry-difference-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-difference-2 ;
+        skos:prefLabel "\\widehat\\beta_{AB},\\widehat E_{AB}"@en ;
+        cd:body "Fitted interaction coefficient and factorial interaction effect."@en ;
+        cd:position 2 .
+
+    ex:l10-formula-repeat a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Divide residual sum of squares by the residual degrees of freedom."@en ;
+        dct:hasPart ex:l10-legend-repeat ;
+        cd:formulaLabel "What do independent repeats add?"@en ;
+        cd:hasSymbol ex:l10-symbol-repeat-1, ex:l10-symbol-repeat-2 ;
+        cd:latex "\\nu=n-p,\\qquad \\mathrm{MSE}=\\frac{\\mathrm{SSE}}{\\nu}" .
+
+    ex:l10-legend-repeat a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-repeat-1, ex:l10-entry-repeat-2 .
+
+    ex:l10-symbol-repeat-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Observations, fitted coefficients and residual degrees of freedom."@en ;
+        cd:mathNotation "n,p,\\nu" ;
+        cd:symbol "n,p,\\nu" .
+
+    ex:l10-entry-repeat-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-repeat-1 ;
+        skos:prefLabel "n,p,\\nu"@en ;
+        cd:body "Observations, fitted coefficients and residual degrees of freedom."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-repeat-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Residual sum of squares and residual mean square, both in pp²."@en ;
+        cd:mathNotation "\\mathrm{SSE},\\mathrm{MSE}" ;
+        cd:symbol "\\mathrm{SSE},\\mathrm{MSE}" .
+
+    ex:l10-entry-repeat-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-repeat-2 ;
+        skos:prefLabel "\\mathrm{SSE},\\mathrm{MSE}"@en ;
+        cd:body "Residual sum of squares and residual mean square, both in pp²."@en ;
+        cd:position 2 .
+
+    ex:l10-formula-se a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Read the coefficient variance from the diagonal and take its square root."@en ;
+        dct:hasPart ex:l10-legend-se ;
+        cd:formulaLabel "How does response noise reach an effect?"@en ;
+        cd:hasSymbol ex:l10-symbol-se-1, ex:l10-symbol-se-2, ex:l10-symbol-se-3, ex:l10-symbol-se-4 ;
+        cd:latex "\\widehat C=\\mathrm{MSE}(X^{\\mathsf T}X)^{-1},\\quad \\mathrm{SE}(\\widehat\\beta_j)=\\sqrt{\\widehat C_{jj}},\\quad \\mathrm{SE}(\\widehat E_j)=2\\,\\mathrm{SE}(\\widehat\\beta_j)" .
+
+    ex:l10-legend-se a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-se-1, ex:l10-entry-se-2, ex:l10-entry-se-3, ex:l10-entry-se-4 .
+
+    ex:l10-symbol-se-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Estimated coefficient covariance matrix and its jth diagonal element."@en ;
+        cd:mathNotation "\\widehat C,\\widehat C_{jj}" ;
+        cd:symbol "\\widehat C,\\widehat C_{jj}" .
+
+    ex:l10-entry-se-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-se-1 ;
+        skos:prefLabel "\\widehat C,\\widehat C_{jj}"@en ;
+        cd:body "Estimated coefficient covariance matrix and its jth diagonal element."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-se-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Residual mean square and design matrix."@en ;
+        cd:mathNotation "\\mathrm{MSE},X" ;
+        cd:symbol "\\mathrm{MSE},X" .
+
+    ex:l10-entry-se-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-se-2 ;
+        skos:prefLabel "\\mathrm{MSE},X"@en ;
+        cd:body "Residual mean square and design matrix."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-se-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Fitted coefficient and estimated factorial effect for term j."@en ;
+        cd:mathNotation "\\widehat\\beta_j,\\widehat E_j" ;
+        cd:symbol "\\widehat\\beta_j,\\widehat E_j" .
+
+    ex:l10-entry-se-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-se-3 ;
+        skos:prefLabel "\\widehat\\beta_j,\\widehat E_j"@en ;
+        cd:body "Fitted coefficient and estimated factorial effect for term j."@en ;
+        cd:position 3 .
+
+    ex:l10-symbol-se-4 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Estimated standard error, in pp."@en ;
+        cd:mathNotation "\\mathrm{SE}" ;
+        cd:symbol "\\mathrm{SE}" .
+
+    ex:l10-entry-se-4 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-se-4 ;
+        skos:prefLabel "\\mathrm{SE}"@en ;
+        cd:body "Estimated standard error, in pp."@en ;
+        cd:position 4 .
+
+    ex:l10-formula-t a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Divide the departure from the null coefficient by its standard error."@en ;
+        dct:hasPart ex:l10-legend-t ;
+        cd:formulaLabel "What does a single planned t-test ask?"@en ;
+        cd:hasSymbol ex:l10-symbol-t-1, ex:l10-symbol-t-2 ;
+        cd:latex "t_j=\\frac{\\widehat\\beta_j-\\beta_{j,0}}{\\mathrm{SE}(\\widehat\\beta_j)}" .
+
+    ex:l10-legend-t a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-t-1, ex:l10-entry-t-2 .
+
+    ex:l10-symbol-t-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Test statistic and the null value for coefficient j, zero here."@en ;
+        cd:mathNotation "t_j,\\beta_{j,0}" ;
+        cd:symbol "t_j,\\beta_{j,0}" .
+
+    ex:l10-entry-t-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-t-1 ;
+        skos:prefLabel "t_j,\\beta_{j,0}"@en ;
+        cd:body "Test statistic and the null value for coefficient j, zero here."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-t-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Fitted coefficient and its estimated standard error."@en ;
+        cd:mathNotation "\\widehat\\beta_j,\\mathrm{SE}(\\widehat\\beta_j)" ;
+        cd:symbol "\\widehat\\beta_j,\\mathrm{SE}(\\widehat\\beta_j)" .
+
+    ex:l10-entry-t-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-t-2 ;
+        skos:prefLabel "\\widehat\\beta_j,\\mathrm{SE}(\\widehat\\beta_j)"@en ;
+        cd:body "Fitted coefficient and its estimated standard error."@en ;
+        cd:position 2 .
+
+    ex:l10-formula-nested a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Divide the improvement per restriction by the full-model residual mean square."@en ;
+        dct:hasPart ex:l10-legend-nested ;
+        cd:formulaLabel "One restriction or several together?"@en ;
+        cd:hasSymbol ex:l10-symbol-nested-1, ex:l10-symbol-nested-2, ex:l10-symbol-nested-3 ;
+        cd:latex "F=\\frac{(\\mathrm{SSE}_R-\\mathrm{SSE}_F)/q}{\\mathrm{SSE}_F/\\nu_F},\\qquad q=\\nu_R-\\nu_F" .
+
+    ex:l10-legend-nested a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-nested-1, ex:l10-entry-nested-2, ex:l10-entry-nested-3 .
+
+    ex:l10-symbol-nested-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "F statistic and number of dropped terms for this full-rank design."@en ;
+        cd:mathNotation "F,q" ;
+        cd:symbol "F,q" .
+
+    ex:l10-entry-nested-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-nested-1 ;
+        skos:prefLabel "F,q"@en ;
+        cd:body "F statistic and number of dropped terms for this full-rank design."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-nested-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Reduced and full model residual sums of squares."@en ;
+        cd:mathNotation "\\mathrm{SSE}_R,\\mathrm{SSE}_F" ;
+        cd:symbol "\\mathrm{SSE}_R,\\mathrm{SSE}_F" .
+
+    ex:l10-entry-nested-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-nested-2 ;
+        skos:prefLabel "\\mathrm{SSE}_R,\\mathrm{SSE}_F"@en ;
+        cd:body "Reduced and full model residual sums of squares."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-nested-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Reduced and full model residual degrees of freedom."@en ;
+        cd:mathNotation "\\nu_R,\\nu_F" ;
+        cd:symbol "\\nu_R,\\nu_F" .
+
+    ex:l10-entry-nested-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-nested-3 ;
+        skos:prefLabel "\\nu_R,\\nu_F"@en ;
+        cd:body "Reduced and full model residual degrees of freedom."@en ;
+        cd:position 3 .
+
+    ex:l10-formula-global a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "The common-mean model is the reduced model of the global F test."@en ;
+        dct:hasPart ex:l10-legend-global ;
+        cd:formulaLabel "What does the global F test compare?"@en ;
+        cd:hasSymbol ex:l10-symbol-global-1 ;
+        cd:latex "F=\\frac{(1152-72)/3}{72/8}=40" .
+
+    ex:l10-legend-global a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-global-1 .
+
+    ex:l10-symbol-global-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Global F statistic with three numerator and eight denominator degrees of freedom."@en ;
+        cd:mathNotation "F" ;
+        cd:symbol "F" .
+
+    ex:l10-entry-global-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-global-1 ;
+        skos:prefLabel "F"@en ;
+        cd:body "Global F statistic with three numerator and eight denominator degrees of freedom."@en ;
+        cd:position 1 .
+
+    ex:l10-formula-intervals a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Multiply the contrast’s standard error by the critical t value for a two-sided interval."@en ;
+        dct:hasPart ex:l10-legend-intervals ;
+        cd:formulaLabel "Which changes matter to the lab?"@en ;
+        cd:hasSymbol ex:l10-symbol-intervals-1, ex:l10-symbol-intervals-2 ;
+        cd:latex "\\widehat E_j\\ \\pm\\ t_{1-\\alpha/2,\\nu}\\,\\mathrm{SE}(\\widehat E_j)" .
+
+    ex:l10-legend-intervals a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-intervals-1, ex:l10-entry-intervals-2 .
+
+    ex:l10-symbol-intervals-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Estimated contrast and its standard error, both in pp."@en ;
+        cd:mathNotation "\\widehat E_j,\\mathrm{SE}(\\widehat E_j)" ;
+        cd:symbol "\\widehat E_j,\\mathrm{SE}(\\widehat E_j)" .
+
+    ex:l10-entry-intervals-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-intervals-1 ;
+        skos:prefLabel "\\widehat E_j,\\mathrm{SE}(\\widehat E_j)"@en ;
+        cd:body "Estimated contrast and its standard error, both in pp."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-intervals-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Critical Student t quantile for residual degrees of freedom ν and total tail probability α."@en ;
+        cd:mathNotation "t_{1-\\alpha/2,\\nu}" ;
+        cd:symbol "t_{1-\\alpha/2,\\nu}" .
+
+    ex:l10-entry-intervals-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-intervals-2 ;
+        skos:prefLabel "t_{1-\\alpha/2,\\nu}"@en ;
+        cd:body "Critical Student t quantile for residual degrees of freedom ν and total tail probability α."@en ;
+        cd:position 2 .
+
+    ex:l10-formula-conditional a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "The simple effect combines two coefficients. Their covariance is zero in this balanced design."@en ;
+        dct:hasPart ex:l10-legend-conditional ;
+        cd:formulaLabel "Report changes where they apply"@en ;
+        cd:hasSymbol ex:l10-symbol-conditional-1, ex:l10-symbol-conditional-2 ;
+        cd:latex "\\mathrm{SE}(\\widehat\\Delta_B(a))=\\sqrt{4(0.75)+4a^2(0.75)}=\\sqrt{6}\\quad(a=\\pm1)" .
+
+    ex:l10-legend-conditional a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-conditional-1, ex:l10-entry-conditional-2 .
+
+    ex:l10-symbol-conditional-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Estimated effect of B at fixed coded level a of A."@en ;
+        cd:mathNotation "\\widehat\\Delta_B(a)" ;
+        cd:symbol "\\widehat\\Delta_B(a)" .
+
+    ex:l10-entry-conditional-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-conditional-1 ;
+        skos:prefLabel "\\widehat\\Delta_B(a)"@en ;
+        cd:body "Estimated effect of B at fixed coded level a of A."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-conditional-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Estimated standard error in pp. The two coefficients each have estimated variance 0.75 pp²."@en ;
+        cd:mathNotation "\\mathrm{SE}" ;
+        cd:symbol "\\mathrm{SE}" .
+
+    ex:l10-entry-conditional-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-conditional-2 ;
+        skos:prefLabel "\\mathrm{SE}"@en ;
+        cd:body "Estimated standard error in pp. The two coefficients each have estimated variance 0.75 pp²."@en ;
+        cd:position 2 .
+
+    ex:l10-formula-eta a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "The two effect size indices use different denominators."@en ;
+        dct:hasPart ex:l10-legend-eta ;
+        cd:formulaLabel "How does this connect to η²?"@en ;
+        cd:hasSymbol ex:l10-symbol-eta-1, ex:l10-symbol-eta-2 ;
+        cd:latex "\\eta_A^2=\\frac{\\mathrm{SS}_A}{\\mathrm{SST}},\\qquad \\eta_{A,\\mathrm{partial}}^2=\\frac{\\mathrm{SS}_A}{\\mathrm{SS}_A+\\mathrm{SSE}}" .
+
+    ex:l10-legend-eta a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-eta-1, ex:l10-entry-eta-2 .
+
+    ex:l10-symbol-eta-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Eta squared and partial eta squared for the A contrast."@en ;
+        cd:mathNotation "\\eta_A^2,\\eta_{A,\\mathrm{partial}}^2" ;
+        cd:symbol "\\eta_A^2,\\eta_{A,\\mathrm{partial}}^2" .
+
+    ex:l10-entry-eta-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-eta-1 ;
+        skos:prefLabel "\\eta_A^2,\\eta_{A,\\mathrm{partial}}^2"@en ;
+        cd:body "Eta squared and partial eta squared for the A contrast."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-eta-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Term sum of squares, corrected total sum of squares and full-model residual sum of squares."@en ;
+        cd:mathNotation "\\mathrm{SS}_A,\\mathrm{SST},\\mathrm{SSE}" ;
+        cd:symbol "\\mathrm{SS}_A,\\mathrm{SST},\\mathrm{SSE}" .
+
+    ex:l10-entry-eta-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-eta-2 ;
+        skos:prefLabel "\\mathrm{SS}_A,\\mathrm{SST},\\mathrm{SSE}"@en ;
+        cd:body "Term sum of squares, corrected total sum of squares and full-model residual sum of squares."@en ;
+        cd:position 2 .
+
+    ex:l10-formula-center a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "A common centre estimates a combined curvature contrast."@en ;
+        dct:hasPart ex:l10-legend-center ;
+        cd:formulaLabel "What does a shared centre point tell us?"@en ;
+        cd:hasSymbol ex:l10-symbol-center-1, ex:l10-symbol-center-2 ;
+        cd:latex "\\bar y_{\\mathrm{corner}}-\\bar y_{\\mathrm{centre}}=\\beta_{AA}+\\beta_{BB}\\quad\\text{in expectation}" .
+
+    ex:l10-legend-center a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-center-1, ex:l10-entry-center-2 .
+
+    ex:l10-symbol-center-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Mean of the four corner means and mean of the independent centre responses."@en ;
+        cd:mathNotation "\\bar y_{\\mathrm{corner}},\\bar y_{\\mathrm{centre}}" ;
+        cd:symbol "\\bar y_{\\mathrm{corner}},\\bar y_{\\mathrm{centre}}" .
+
+    ex:l10-entry-center-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-center-1 ;
+        skos:prefLabel "\\bar y_{\\mathrm{corner}},\\bar y_{\\mathrm{centre}}"@en ;
+        cd:body "Mean of the four corner means and mean of the independent centre responses."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-center-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Quadratic coefficients in the second-order model."@en ;
+        cd:mathNotation "\\beta_{AA},\\beta_{BB}" ;
+        cd:symbol "\\beta_{AA},\\beta_{BB}" .
+
+    ex:l10-entry-center-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-center-2 ;
+        skos:prefLabel "\\beta_{AA},\\beta_{BB}"@en ;
+        cd:body "Quadratic coefficients in the second-order model."@en ;
+        cd:position 2 .
+
+    ex:l10-formula-three a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "The three-level grid gives these six columns distinct, linearly independent patterns."@en ;
+        dct:hasPart ex:l10-legend-three ;
+        cd:formulaLabel "Which settings separate the two squares?"@en ;
+        cd:hasSymbol ex:l10-symbol-three-1, ex:l10-symbol-three-2 ;
+        cd:latex "X=[\\mathbf1,\\ x_A,\\ x_B,\\ x_Ax_B,\\ x_A^2,\\ x_B^2]" .
+
+    ex:l10-legend-three a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-three-1, ex:l10-entry-three-2 .
+
+    ex:l10-symbol-three-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Second-order design matrix and intercept column."@en ;
+        cd:mathNotation "X,\\mathbf1" ;
+        cd:symbol "X,\\mathbf1" .
+
+    ex:l10-entry-three-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-three-1 ;
+        skos:prefLabel "X,\\mathbf1"@en ;
+        cd:body "Second-order design matrix and intercept column."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-three-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Coded factor columns. Products and squares are entrywise."@en ;
+        cd:mathNotation "x_A,x_B" ;
+        cd:symbol "x_A,x_B" .
+
+    ex:l10-entry-three-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-three-2 ;
+        skos:prefLabel "x_A,x_B"@en ;
+        cd:body "Coded factor columns. Products and squares are entrywise."@en ;
+        cd:position 2 .
+}

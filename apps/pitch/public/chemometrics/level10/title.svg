@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif">
+<title>Two controllable factors form a factorial grid. This lesson moves from planning experiments to estimating effects and designing for curvature.</title>
+<text x="50" y="44" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">Chemometrics · Level 10</text>
+<text x="57" y="110" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B high</text>
+<text x="57" y="290" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B low</text>
+<text x="345" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A low</text>
+<text x="689" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A high</text>
+<rect x="202" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="345" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C1</text>
+<text x="345" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">planned</text>
+<rect x="546" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="689" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C2</text>
+<text x="689" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">planned</text>
+<rect x="202" y="73" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="345" y="114" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C3</text>
+<text x="345" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">planned</text>
+<rect x="546" y="73" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="689" y="114" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C4</text>
+<text x="689" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">planned</text>
+</svg>

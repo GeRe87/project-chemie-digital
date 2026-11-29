@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="fit" data-teaching-stage-mode="exclusive">
+<title>Cross-products with the twelve observations give 720, 96, 12 and 60. Divide each by 12 to get the four estimates.</title>
+<g data-svg-stage="0" display="none">
+<text x="272.5" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Term</text>
+<text x="727.5" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Xᵀy</text>
+<line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
+<text x="272.5" y="137" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">Intercept</text>
+<text x="727.5" y="137" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">720</text>
+<line x1="45" y1="149" x2="955" y2="149" stroke="#697883" stroke-width="1" />
+<text x="272.5" y="206" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">A</text>
+<text x="727.5" y="206" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">96</text>
+<line x1="45" y1="218" x2="955" y2="218" stroke="#697883" stroke-width="1" />
+<text x="272.5" y="275" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">B</text>
+<text x="727.5" y="275" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">12</text>
+<line x1="45" y1="287" x2="955" y2="287" stroke="#697883" stroke-width="1" />
+<text x="272.5" y="344" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">AB</text>
+<text x="727.5" y="344" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">60</text>
+</g>
+<g data-svg-stage="1">
+<text x="196.66666666666666" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Term</text>
+<text x="500.0" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">Xᵀy</text>
+<text x="803.3333333333334" y="68" font-size="26" text-anchor="middle" fill="#a14518" font-weight="700">Coefficient</text>
+<line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
+<text x="196.66666666666666" y="137" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">Intercept</text>
+<text x="500.0" y="137" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">720</text>
+<text x="803.3333333333334" y="137" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">60</text>
+<line x1="45" y1="149" x2="955" y2="149" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="206" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">A</text>
+<text x="500.0" y="206" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">96</text>
+<text x="803.3333333333334" y="206" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">8</text>
+<line x1="45" y1="218" x2="955" y2="218" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="275" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">B</text>
+<text x="500.0" y="275" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">12</text>
+<text x="803.3333333333334" y="275" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<line x1="45" y1="287" x2="955" y2="287" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="344" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">AB</text>
+<text x="500.0" y="344" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">60</text>
+<text x="803.3333333333334" y="344" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">5</text>
+<text x="500" y="422" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">AB: (168 − 186 − 144 + 222) / 12 = 5 pp</text>
+</g>
+</svg>

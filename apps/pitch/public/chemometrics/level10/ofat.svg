@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="ofat" data-teaching-stage-mode="exclusive">
+<title>From the low-low baseline OFAT measures three corners. Its additive estimate is 54% at the missing corner. The factorial mean is 74%.</title>
+<g data-svg-stage="0" display="none">
+<text x="57" y="110" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B high</text>
+<text x="57" y="290" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B low</text>
+<text x="345" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A low</text>
+<text x="689" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A high</text>
+<rect x="202" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="345" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C1</text>
+<text x="345" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">56% recovery</text>
+<rect x="546" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="689" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C2</text>
+<text x="689" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">62% recovery</text>
+<rect x="202" y="73" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="345" y="114" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C3</text>
+<text x="345" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">48% recovery</text>
+<rect x="546" y="73" width="286" height="113" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="689" y="114" font-size="30" text-anchor="middle" fill="#697883" font-weight="700">C4</text>
+<text x="689" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">unmeasured</text>
+</g>
+<g data-svg-stage="1">
+<text x="57" y="110" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B high</text>
+<text x="57" y="290" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B low</text>
+<text x="345" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A low</text>
+<text x="689" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A high</text>
+<rect x="202" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="345" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C1</text>
+<text x="345" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">56% recovery</text>
+<rect x="546" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="689" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C2</text>
+<text x="689" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">62% recovery</text>
+<rect x="202" y="73" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="345" y="114" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C3</text>
+<text x="345" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">48% recovery</text>
+<rect x="546" y="73" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="689" y="114" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C4</text>
+<text x="689" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">74% recovery</text>
+<text x="500" y="460" font-size="27" text-anchor="middle" fill="#a14518" font-weight="700">At C4   additive estimate 54%   |   factorial mean 74%</text>
+</g>
+</svg>

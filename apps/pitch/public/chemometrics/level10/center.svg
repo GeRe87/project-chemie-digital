@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif">
+<title>At the shared centre both squared columns fall to zero. The centre distinguishes a combined quadratic contrast but cannot separate the two quadratic coefficients.</title>
+<text x="120.83333333333333" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="272.5" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">1</text>
+<text x="424.1666666666667" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">xA</text>
+<text x="575.8333333333334" y="68" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="700">xB</text>
+<text x="727.5" y="68" font-size="26" text-anchor="middle" fill="#a14518" font-weight="700">xA²</text>
+<text x="879.1666666666666" y="68" font-size="26" text-anchor="middle" fill="#a14518" font-weight="700">xB²</text>
+<line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
+<text x="120.83333333333333" y="121" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
+<text x="272.5" y="121" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="424.1666666666667" y="121" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
+<text x="575.8333333333334" y="121" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">−1</text>
+<text x="727.5" y="121" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="879.1666666666666" y="121" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<line x1="45" y1="133" x2="955" y2="133" stroke="#697883" stroke-width="1" />
+<text x="120.83333333333333" y="174" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
+<text x="272.5" y="174" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="424.1666666666667" y="174" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
+<text x="575.8333333333334" y="174" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">−1</text>
+<text x="727.5" y="174" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="879.1666666666666" y="174" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<line x1="45" y1="186" x2="955" y2="186" stroke="#697883" stroke-width="1" />
+<text x="120.83333333333333" y="227" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
+<text x="272.5" y="227" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="424.1666666666667" y="227" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
+<text x="575.8333333333334" y="227" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">+1</text>
+<text x="727.5" y="227" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="879.1666666666666" y="227" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<line x1="45" y1="239" x2="955" y2="239" stroke="#697883" stroke-width="1" />
+<text x="120.83333333333333" y="280" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
+<text x="272.5" y="280" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="424.1666666666667" y="280" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
+<text x="575.8333333333334" y="280" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">+1</text>
+<text x="727.5" y="280" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="879.1666666666666" y="280" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<line x1="45" y1="292" x2="955" y2="292" stroke="#697883" stroke-width="1" />
+<text x="120.83333333333333" y="333" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">Centre</text>
+<text x="272.5" y="333" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="424.1666666666667" y="333" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
+<text x="575.8333333333334" y="333" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
+<text x="727.5" y="333" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
+<text x="879.1666666666666" y="333" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
+<text x="500" y="415" font-size="27" text-anchor="middle" fill="#a14518" font-weight="700">Rank 5 of 6   ·   centre identifies the combined curvature</text>
+</svg>

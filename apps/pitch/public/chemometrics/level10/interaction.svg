@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-parameter="-6,8,5,1" data-parameter-label="Interaction coefficient βAB (pp)">
+<title>An adjustable model interaction changes the four model predictions and the two simple mixing-time effects. At five percentage points the fitted effects are six and twenty-six.</title>
+<line x1="110" y1="380" x2="655" y2="380" stroke="#697883" stroke-width="2" />
+<line x1="110" y1="380" x2="110" y2="105" stroke="#697883" stroke-width="2" />
+<line x1="110" y1="380.0" x2="655" y2="380.0" stroke="#697883" stroke-width="1" />
+<text x="97" y="387.0" font-size="22" text-anchor="end" fill="currentColor" font-weight="400">40</text>
+<line x1="110" y1="318.8888888888889" x2="655" y2="318.8888888888889" stroke="#697883" stroke-width="1" />
+<text x="97" y="325.8888888888889" font-size="22" text-anchor="end" fill="currentColor" font-weight="400">50</text>
+<line x1="110" y1="257.77777777777777" x2="655" y2="257.77777777777777" stroke="#697883" stroke-width="1" />
+<text x="97" y="264.77777777777777" font-size="22" text-anchor="end" fill="currentColor" font-weight="400">60</text>
+<line x1="110" y1="196.66666666666666" x2="655" y2="196.66666666666666" stroke="#697883" stroke-width="1" />
+<text x="97" y="203.66666666666666" font-size="22" text-anchor="end" fill="currentColor" font-weight="400">70</text>
+<line x1="110" y1="135.55555555555554" x2="655" y2="135.55555555555554" stroke="#697883" stroke-width="1" />
+<text x="97" y="142.55555555555554" font-size="22" text-anchor="end" fill="currentColor" font-weight="400">80</text>
+<text x="110" y="85" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Predicted recovery (%)</text>
+<text x="110" y="418" font-size="22" text-anchor="middle" fill="currentColor" font-weight="400">5 min</text>
+<text x="655" y="418" font-size="22" text-anchor="middle" fill="currentColor" font-weight="400">15 min</text>
+<line x1="110" y1="282.22222222222223" x2="655" y2="245.55555555555554" stroke="#13677e" stroke-width="5" data-parameter-binding="y1:312.7778:-6.1111,y2:215.0000:6.1111"/>
+<circle cx="110.0" cy="282.22222222222223" r="9" fill="#13677e" data-parameter-binding="cy:312.7778:-6.1111"/>
+<circle cx="655.0" cy="245.55555555555554" r="9" fill="#13677e" data-parameter-binding="cy:215.0000:6.1111"/>
+<line x1="110" y1="331.1111111111111" x2="655" y2="172.22222222222223" stroke="#5c3a98" stroke-width="5" data-parameter-binding="y1:300.5556:6.1111,y2:202.7778:-6.1111"/>
+<circle cx="110.0" cy="331.1111111111111" r="9" fill="#5c3a98" data-parameter-binding="cy:300.5556:6.1111"/>
+<circle cx="655.0" cy="172.22222222222223" r="9" fill="#5c3a98" data-parameter-binding="cy:202.7778:-6.1111"/>
+<text x="697" y="146" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">B low · 30%</text>
+<text data-parameter-binding="text:51:1" x="697" y="188" font-size="26" text-anchor="start" fill="#13677e" font-weight="400">56</text>
+<text data-parameter-binding="text:67:-1" x="809" y="188" font-size="26" text-anchor="start" fill="#13677e" font-weight="400">62</text>
+<text x="758" y="188" font-size="24" text-anchor="start" fill="#13677e" font-weight="400">→</text>
+<text x="697" y="230" font-size="23" text-anchor="start" fill="currentColor" font-weight="400">A effect (pp)</text>
+<text data-parameter-binding="text:16:-2" x="875" y="230" font-size="26" text-anchor="start" fill="#13677e" font-weight="400">6</text>
+<text x="697" y="277" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="700">B high · 60%</text>
+<text data-parameter-binding="text:53:-1" x="697" y="319" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">48</text>
+<text data-parameter-binding="text:69:1" x="809" y="319" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">74</text>
+<text x="758" y="319" font-size="24" text-anchor="start" fill="#5c3a98" font-weight="400">→</text>
+<text x="697" y="361" font-size="23" text-anchor="start" fill="currentColor" font-weight="400">A effect (pp)</text>
+<text data-parameter-binding="text:16:2" x="875" y="361" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">26</text>
+</svg>

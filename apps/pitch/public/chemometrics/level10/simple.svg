@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif">
+<title>Mixing for longer adds six points in the low-methanol condition and twenty-six in the high condition. The two simple methanol effects are minus eight and plus twelve.</title>
+<text x="196.66666666666666" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Change</text>
+<text x="500.0" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">At low setting</text>
+<text x="803.3333333333334" y="68" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="700">At high setting</text>
+<line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
+<text x="196.66666666666666" y="173" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">A at fixed B</text>
+<text x="500.0" y="173" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">62 − 56 = +6 pp</text>
+<text x="803.3333333333334" y="173" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">74 − 48 = +26 pp</text>
+<line x1="45" y1="185" x2="955" y2="185" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="278" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">B at fixed A</text>
+<text x="500.0" y="278" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">48 − 56 = −8 pp</text>
+<text x="803.3333333333334" y="278" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">74 − 62 = +12 pp</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif">
+<title>Different straight slopes across methanol levels indicate interaction. Bending within a methanol level indicates curvature.</title>
+<text x="278" y="73" font-size="28" text-anchor="middle" fill="#13677e" font-weight="700">Interaction across B levels</text>
+<text x="764" y="73" font-size="28" text-anchor="middle" fill="#5c3a98" font-weight="700">Curvature within a B level</text>
+<line x1="98" y1="332" x2="449" y2="332" stroke="#697883" stroke-width="2" />
+<line x1="98" y1="332" x2="98" y2="110" stroke="#697883" stroke-width="2" />
+<polyline points="98.0,250.0 115.3,248.6 132.6,247.2 149.9,245.8 167.2,244.4 184.5,243.0 201.8,241.6 219.1,240.2 236.4,238.8 253.7,237.4 271.0,236.0 288.3,234.6 305.6,233.2 322.9,231.8 340.2,230.4 357.5,229.0 374.8,227.6 392.1,226.2 409.4,224.8 426.7,223.4 444.0,222.0" fill="none" stroke="#13677e" stroke-width="5"/>
+<polyline points="98.0,262.0 115.3,255.7 132.6,249.4 149.9,243.1 167.2,236.8 184.5,230.5 201.8,224.2 219.1,217.9 236.4,211.6 253.7,205.3 271.0,199.0 288.3,192.7 305.6,186.4 322.9,180.1 340.2,173.8 357.5,167.5 374.8,161.2 392.1,154.9 409.4,148.6 426.7,142.3 444.0,136.0" fill="none" stroke="#5c3a98" stroke-width="5"/>
+<text x="273" y="374" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">Mixing time →</text>
+<line x1="587" y1="332" x2="938" y2="332" stroke="#697883" stroke-width="2" />
+<line x1="587" y1="332" x2="587" y2="110" stroke="#697883" stroke-width="2" />
+<polyline points="587.0,239.0 604.3,241.5 621.6,243.4 638.9,244.6 656.2,245.2 673.5,245.2 690.8,244.6 708.1,243.4 725.4,241.6 742.7,239.1 760.0,236.0 777.3,232.3 794.6,228.0 811.9,223.0 829.2,217.4 846.5,211.2 863.8,204.4 881.1,197.0 898.4,189.0 915.7,180.3 933.0,171.0" fill="none" stroke="#13677e" stroke-width="5"/>
+<polyline points="587.0,202.0 604.3,204.5 621.6,206.4 638.9,207.6 656.2,208.2 673.5,208.2 690.8,207.6 708.1,206.4 725.4,204.6 742.7,202.1 760.0,199.0 777.3,195.3 794.6,191.0 811.9,186.0 829.2,180.4 846.5,174.2 863.8,167.4 881.1,160.0 898.4,152.0 915.7,143.3 933.0,134.0" fill="none" stroke="#5c3a98" stroke-width="5"/>
+<text x="762" y="374" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">Mixing time →</text>
+<text x="500" y="435" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">Blue: B low     Purple: B high. Schematic responses.</text>
+</svg>

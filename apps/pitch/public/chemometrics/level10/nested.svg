@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="nested" data-teaching-stage-mode="exclusive">
+<title>The partial interaction F test compares four columns to the additive three. Testing B and AB together drops two columns.</title>
+<g data-svg-stage="0" display="none">
+<text x="196.66666666666666" y="68" font-size="27" text-anchor="middle" fill="currentColor" font-weight="700">Reduced model</text>
+<text x="500.0" y="68" font-size="27" text-anchor="middle" fill="currentColor" font-weight="700">Added terms</text>
+<text x="803.3333333333334" y="68" font-size="27" text-anchor="middle" fill="currentColor" font-weight="700">SSE reduced</text>
+<line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
+<text x="196.66666666666666" y="173" font-size="27" text-anchor="middle" fill="currentColor" font-weight="400">1 + A + B</text>
+<text x="500.0" y="173" font-size="27" text-anchor="middle" fill="currentColor" font-weight="400">AB</text>
+<text x="803.3333333333334" y="173" font-size="27" text-anchor="middle" fill="currentColor" font-weight="400">372</text>
+<line x1="45" y1="185" x2="955" y2="185" stroke="#697883" stroke-width="1" />
+<text x="196.66666666666666" y="278" font-size="27" text-anchor="middle" fill="currentColor" font-weight="400">1 + A</text>
+<text x="500.0" y="278" font-size="27" text-anchor="middle" fill="currentColor" font-weight="400">B and AB</text>
+<text x="803.3333333333334" y="278" font-size="27" text-anchor="middle" fill="currentColor" font-weight="400">384</text>
+<text x="500" y="420" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">The same 12 measurements are used in both fits.</text>
+</g>
+<g data-svg-stage="1">
+<text x="136.0" y="68" font-size="24" text-anchor="middle" fill="currentColor" font-weight="700">Reduced model</text>
+<text x="318.0" y="68" font-size="24" text-anchor="middle" fill="currentColor" font-weight="700">Added terms</text>
+<text x="500.0" y="68" font-size="24" text-anchor="middle" fill="currentColor" font-weight="700">SSE reduced</text>
+<text x="682.0" y="68" font-size="24" text-anchor="middle" fill="currentColor" font-weight="700">F</text>
+<text x="864.0" y="68" font-size="24" text-anchor="middle" fill="currentColor" font-weight="700">df</text>
+<line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
+<text x="136.0" y="173" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">1 + A + B</text>
+<text x="318.0" y="173" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">AB</text>
+<text x="500.0" y="173" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">372</text>
+<text x="682.0" y="173" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">33.33</text>
+<text x="864.0" y="173" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">1, 8</text>
+<line x1="45" y1="185" x2="955" y2="185" stroke="#697883" stroke-width="1" />
+<text x="136.0" y="278" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">1 + A</text>
+<text x="318.0" y="278" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">B and AB</text>
+<text x="500.0" y="278" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">384</text>
+<text x="682.0" y="278" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">17.33</text>
+<text x="864.0" y="278" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">2, 8</text>
+<text x="500" y="424" font-size="27" text-anchor="middle" fill="#a14518" font-weight="700">Both comparisons use full-model SSE = 72 and MSE = 9</text>
+</g>
+</svg>

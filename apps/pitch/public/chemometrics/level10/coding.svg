@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="coding" data-teaching-stage-mode="exclusive">
+<title>Subtract a factor midpoint and divide by its half-range to obtain codes minus one and plus one.</title>
+<g data-svg-stage="0" display="none">
+<text x="136.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Factor</text>
+<text x="318.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Low</text>
+<text x="500.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Midpoint</text>
+<text x="682.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">High</text>
+<text x="864.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Half-range</text>
+<line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
+<text x="136.0" y="144" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">A · min</text>
+<text x="318.0" y="144" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">5</text>
+<text x="500.0" y="144" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">10</text>
+<text x="682.0" y="144" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">15</text>
+<text x="864.0" y="144" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">5</text>
+<line x1="45" y1="156" x2="955" y2="156" stroke="#697883" stroke-width="1" />
+<text x="136.0" y="220" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">B · vol %</text>
+<text x="318.0" y="220" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">30</text>
+<text x="500.0" y="220" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">45</text>
+<text x="682.0" y="220" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">60</text>
+<text x="864.0" y="220" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">15</text>
+</g>
+<g data-svg-stage="1">
+<text x="136.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Factor</text>
+<text x="318.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Low</text>
+<text x="500.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Midpoint</text>
+<text x="682.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">High</text>
+<text x="864.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Half-range</text>
+<line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
+<text x="136.0" y="144" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">A · min</text>
+<text x="318.0" y="144" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">5</text>
+<text x="500.0" y="144" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">10</text>
+<text x="682.0" y="144" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">15</text>
+<text x="864.0" y="144" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">5</text>
+<line x1="45" y1="156" x2="955" y2="156" stroke="#697883" stroke-width="1" />
+<text x="136.0" y="220" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">B · vol %</text>
+<text x="318.0" y="220" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">30</text>
+<text x="500.0" y="220" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">45</text>
+<text x="682.0" y="220" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">60</text>
+<text x="864.0" y="220" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">15</text>
+<text x="500" y="358" font-size="29" text-anchor="middle" fill="#13677e" font-weight="700">A: (5 − 10) / 5 = −1   |   B: (60 − 45) / 15 = +1</text>
+</g>
+</svg>

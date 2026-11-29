@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="cube" data-teaching-stage-mode="exclusive">
+<title>Two layers at distinct values of C each contain the same complete four conditions for factors A and B.</title>
+<g data-svg-stage="0" display="none">
+<text x="245" y="85" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C low</text>
+<rect x="122" y="119" width="115" height="77" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="179" y="167" font-size="22" text-anchor="middle" fill="#13677e" font-weight="400">A− B+</text>
+<rect x="122" y="212" width="115" height="77" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="179" y="260" font-size="22" text-anchor="middle" fill="#13677e" font-weight="400">A− B−</text>
+<rect x="255" y="119" width="115" height="77" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="312" y="167" font-size="22" text-anchor="middle" fill="#13677e" font-weight="400">A+ B+</text>
+<rect x="255" y="212" width="115" height="77" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="312" y="260" font-size="22" text-anchor="middle" fill="#13677e" font-weight="400">A+ B−</text>
+</g>
+<g data-svg-stage="1">
+<text x="245" y="85" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C low</text>
+<rect x="122" y="119" width="115" height="77" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="179" y="167" font-size="22" text-anchor="middle" fill="#13677e" font-weight="400">A− B+</text>
+<rect x="122" y="212" width="115" height="77" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="179" y="260" font-size="22" text-anchor="middle" fill="#13677e" font-weight="400">A− B−</text>
+<rect x="255" y="119" width="115" height="77" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="312" y="167" font-size="22" text-anchor="middle" fill="#13677e" font-weight="400">A+ B+</text>
+<rect x="255" y="212" width="115" height="77" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="312" y="260" font-size="22" text-anchor="middle" fill="#13677e" font-weight="400">A+ B−</text>
+<text x="753" y="85" font-size="30" text-anchor="middle" fill="#5c3a98" font-weight="700">C high</text>
+<rect x="630" y="119" width="115" height="77" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="687" y="167" font-size="22" text-anchor="middle" fill="#5c3a98" font-weight="400">A− B+</text>
+<rect x="630" y="212" width="115" height="77" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="687" y="260" font-size="22" text-anchor="middle" fill="#5c3a98" font-weight="400">A− B−</text>
+<rect x="763" y="119" width="115" height="77" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="820" y="167" font-size="22" text-anchor="middle" fill="#5c3a98" font-weight="400">A+ B+</text>
+<rect x="763" y="212" width="115" height="77" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="820" y="260" font-size="22" text-anchor="middle" fill="#5c3a98" font-weight="400">A+ B−</text>
+<text x="500" y="405" font-size="31" text-anchor="middle" fill="currentColor" font-weight="700">2 × 2 × 2 = 8 distinct conditions</text>
+</g>
+</svg>
