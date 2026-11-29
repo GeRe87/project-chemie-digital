@@ -17,7 +17,10 @@ test("Quantiles and Moments has source-backed artwork through the existing world
   const html=renderPitchCourseWorldHtml(model);
   assert.match(html,/src="\/course-world\/quantiles-moments\.svg"/u);
   assert(html.includes(unit.thumbnail!.alternativeText));
-  assert.equal(model.units.filter(u=>u.thumbnail).length,9);
+  assert.equal(model.units.filter(u=>u.thumbnail).length,10);
+  const regressionUncertainty=model.units.find(u=>u.unitId.endsWith("/l9-unit"));
+  assert.equal(regressionUncertainty?.thumbnail?.uri,"/course-world/regression-uncertainty.svg");
+  assert.equal(regressionUncertainty?.thumbnail?.graphId,"https://w3id.org/project-chemie-digital/graph/specifications/course-world-artwork");
 });
 
 test("the local thumbnail is a small self-contained SVG matching the existing island canvas",()=>{
