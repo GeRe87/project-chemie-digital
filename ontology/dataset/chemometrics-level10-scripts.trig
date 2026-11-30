@@ -5,385 +5,340 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://w3id.org/project-chemie-digital/graph/scripts/level10-doe-i> {
-    ex:l10-material-1-figure-ofat a cd:ScriptMaterial ;
+    ex:l10-material-1-formula-title a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "A baseline and two single-factor changes imply 54% if additive. The absent high-high combination has constructed mean 74%."@en ;
+        dct:title "Measured concentration reduction"@en ;
         cd:position 1 ;
-        cd:scriptResource ex:l10-media-ofat .
+        cd:scriptResource ex:l10-formula-title .
+
+    ex:l10-material-1-figure-esi a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Voltage acts at the sprayer and heat in the drying zone. Ions pass to the analyser; the measured response is target-ion signal-to-noise at fixed concentration."@en ;
+        cd:position 2 ;
+        cd:scriptResource ex:l10-media-esi .
 
     ex:l10-material-1-reference-1 a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Introduction to experimental design"@en ;
-        cd:position 2 ;
+        cd:position 3 ;
         cd:scriptResource ex:l10-reference-1 .
 
-    ex:l10-material-1-reference-2 a cd:ScriptMaterial ;
+    ex:l10-material-1-reference-17 a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "One factor at a time"@en ;
-        cd:position 3 ;
-        cd:scriptResource ex:l10-reference-2 .
-
-    ex:l10-material-1-reference-13 a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Glossary of DOE terminology"@en ;
+        dct:title "Xevo TQ source settings"@en ;
         cd:position 4 ;
-        cd:scriptResource ex:l10-reference-13 .
+        cd:scriptResource ex:l10-reference-17 .
 
     ex:l10-section-1 a cd:ScriptSection ;
         cd:authoredResource true ;
-        dct:references ex:l10-material-1-figure-ofat, ex:l10-material-1-reference-1, ex:l10-material-1-reference-2, ex:l10-material-1-reference-13 ;
-        dct:title "Plan before measuring"@en ;
-        cd:body "Design of experiments (DOE) specifies factor settings, combinations, independent replicates and execution order before measurements are collected, so that the data can answer a defined scientific question. The extraction experiment asks whether longer mixing improves recovery equally at both solvent settings. The experimental unit is a separately spiked and extracted aliquot. Two injections of the same extract could measure instrument repeatability, but they share the preparation and extraction. They cannot stand in for two independent trials of the process.\n\nChoose 5 and 15 minutes for time, and 30 and 60 vol % for methanol. These are feasible illustrative settings, not recommendations for a real analyte. Keep matrix, solvent volume and measurement protocol fixed. A quantitative factor such as time has interpretable distances and a meaningful midpoint. Alternative treatments such as the Level 7 NOM, phosphate and ozone conditions are levels of one categorical factor.\n\nThe missing corner in [[ref:ex:l10-material-1-figure-ofat]] makes the planning question concrete. If the baseline recovery is 56%, changing time adds 6 pp and changing solvent subtracts 8 pp at that baseline. The additive prediction for the joint change is 54%. The constructed value 74% at the joint setting shows the limitation of this specific three-condition design for assessing interaction. Compare plans against the question and available runs.\n\n**References**\n\n- [[ref:ex:l10-material-1-reference-1]]\n- [[ref:ex:l10-material-1-reference-2]]\n- [[ref:ex:l10-material-1-reference-13]]"@en ;
-        cd:hasScriptMaterial ex:l10-material-1-figure-ofat, ex:l10-material-1-reference-1, ex:l10-material-1-reference-2, ex:l10-material-1-reference-13 ;
+        dct:references ex:l10-material-1-formula-title, ex:l10-material-1-figure-esi, ex:l10-material-1-reference-1, ex:l10-material-1-reference-17 ;
+        dct:title "Plan a process investigation"@en ;
+        cd:body "The reactor turns a process question into a measurement. At a consistent reference volume, the ratio of final to initial target-analyte concentration gives the fraction remaining. Subtraction from one gives the fraction removed, as shown in [[ref:ex:l10-material-1-formula-title]]. The example 100 to 40 µmol/L gives a 60% reduction. Loss of this analyte alone does not establish mineralization or lower toxicity.\n\nTemperature, reaction time and pH are factors. The levels are settings chosen within each factor. Prepare one independent reactor for each end time and each repeat, and record its sample concentration. Multiple samples from one preparation do not establish variance between independent runs.\n\nThe same distinction between inputs, process and response applies at the ion source in [[ref:ex:l10-material-1-figure-esi]]. Spray voltage acts at the capillary, and desolvation temperature acts where droplets dry. Here the response is signal-to-noise for a specified ion at fixed concentration and instrument settings. It is not a calibration slope. Settings and responses are instrument-specific, but the planning question is the same.\n\n**References**\n\n- [[ref:ex:l10-material-1-reference-1]]\n- [[ref:ex:l10-material-1-reference-17]]"@en ;
+        cd:hasScriptMaterial ex:l10-material-1-formula-title, ex:l10-material-1-figure-esi, ex:l10-material-1-reference-1, ex:l10-material-1-reference-17 ;
         cd:position 1 ;
-        cd:relatedScene ex:l10-scene-title, ex:l10-scene-lab, ex:l10-scene-unit, ex:l10-scene-types, ex:l10-scene-recall, ex:l10-scene-ofat .
+        cd:relatedScene ex:l10-scene-title, ex:l10-scene-lab, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions .
 
-    ex:l10-material-2-figure-cross a cd:ScriptMaterial ;
+    ex:l10-material-2-formula-line a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Two times crossed with two methanol levels define all four combinations."@en ;
+        dct:title "A fitted response on the middle-time slice"@en ;
         cd:position 1 ;
-        cd:scriptResource ex:l10-media-cross .
+        cd:scriptResource ex:l10-formula-line .
 
-    ex:l10-material-2-formula-count a cd:ScriptMaterial ;
+    ex:l10-material-2-figure-interaction a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Number of conditions and independent runs"@en ;
+        dct:title "The two models share settings and axis scales. The interaction changes the surface and the temperature slopes in fixed-time sections."@en ;
         cd:position 2 ;
-        cd:scriptResource ex:l10-formula-count .
+        cd:scriptResource ex:l10-media-interaction .
 
-    ex:l10-material-2-reference-3 a cd:ScriptMaterial ;
+    ex:l10-material-2-formula-interaction a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "A product term changes a slice slope"@en ;
+        cd:position 3 ;
+        cd:scriptResource ex:l10-formula-interaction .
+
+    ex:l10-material-2-reference-5 a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "How to model DOE data"@en ;
+        cd:position 4 ;
+        cd:scriptResource ex:l10-reference-5 .
+
+    ex:l10-material-2-reference-14 a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "DOE interaction effects plot"@en ;
+        cd:position 5 ;
+        cd:scriptResource ex:l10-reference-14 .
+
+    ex:l10-section-2 a cd:ScriptSection ;
+        cd:authoredResource true ;
+        dct:references ex:l10-material-2-formula-line, ex:l10-material-2-figure-interaction, ex:l10-material-2-formula-interaction, ex:l10-material-2-reference-5, ex:l10-material-2-reference-14 ;
+        dct:title "Extend the regression"@en ;
+        cd:body "An initial one-factor series holds time and pH fixed. [[ref:ex:l10-material-2-formula-line]] represents the fitted line through five synthetic temperature measurements separate from the later corner dataset. The residual is the observed response minus the fitted response at that temperature. Walking horizontally by 10 K along the fitted line raises the prediction by 8 pp.\n\nA second predictor adds a direction in the input space. If time only shifts the response by a constant amount at each temperature, the fixed-time temperature lines remain parallel and their graph is a plane. In [[ref:ex:l10-material-2-figure-interaction]] the lines tilt relative to one another. [[ref:ex:l10-material-2-formula-interaction]] represents this with the product of the two input codes. Each fixed-time line is still straight. A third factor adds a coordinate in the input space. One can display the response with colour in that space, or take a fixed-pH slice and draw its response surface.\n\n**References**\n\n- [[ref:ex:l10-material-2-reference-5]]\n- [[ref:ex:l10-material-2-reference-14]]"@en ;
+        cd:hasScriptMaterial ex:l10-material-2-formula-line, ex:l10-material-2-figure-interaction, ex:l10-material-2-formula-interaction, ex:l10-material-2-reference-5, ex:l10-material-2-reference-14 ;
+        cd:position 2 ;
+        cd:relatedScene ex:l10-scene-one, ex:l10-scene-line, ex:l10-scene-surface, ex:l10-scene-interaction, ex:l10-scene-cube .
+
+    ex:l10-material-3-figure-count a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Five temperature points grow to 25 temperature-time pairs and 125 settings when five pH levels are crossed."@en ;
+        cd:position 1 ;
+        cd:scriptResource ex:l10-media-count .
+
+    ex:l10-material-3-reference-2 a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Choice and coding of factors"@en ;
+        cd:position 2 ;
+        cd:scriptResource ex:l10-reference-2 .
+
+    ex:l10-material-3-reference-3 a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Two-level full factorial designs"@en ;
         cd:position 3 ;
         cd:scriptResource ex:l10-reference-3 .
 
-    ex:l10-material-2-reference-4 a cd:ScriptMaterial ;
+    ex:l10-material-3-reference-4 a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Full factorial example"@en ;
         cd:position 4 ;
         cd:scriptResource ex:l10-reference-4 .
 
-    ex:l10-section-2 a cd:ScriptSection ;
+    ex:l10-section-3 a cd:ScriptSection ;
         cd:authoredResource true ;
-        dct:references ex:l10-material-2-figure-cross, ex:l10-material-2-formula-count, ex:l10-material-2-reference-3, ex:l10-material-2-reference-4 ;
-        dct:title "Cross the levels"@en ;
-        cd:body "A full factorial contains every combination of the levels selected for each factor. In [[ref:ex:l10-material-2-figure-cross]], each mixing time occurs at both methanol levels. A third two-level factor duplicates that grid at a second setting. [[ref:ex:l10-material-2-formula-count]] counts distinct conditions first and multiplies by independent repeats to count the measurements.\n\nStandard order fixes which condition is called C1, C2, C3 or C4. Randomization assigns the order of execution without changing those labels. Otherwise a drift over the afternoon could, for example, coincide with the high methanol condition. Record known sources of nuisance variation before execution. Randomization helps prevent systematic association with a factor, and repeated independent extractions measure variation at fixed conditions.\n\n**References**\n\n- [[ref:ex:l10-material-2-reference-3]]\n- [[ref:ex:l10-material-2-reference-4]]"@en ;
-        cd:hasScriptMaterial ex:l10-material-2-figure-cross, ex:l10-material-2-formula-count, ex:l10-material-2-reference-3, ex:l10-material-2-reference-4 ;
-        cd:position 2 ;
-        cd:relatedScene ex:l10-scene-cross, ex:l10-scene-cube, ex:l10-scene-count, ex:l10-scene-order .
+        dct:references ex:l10-material-3-figure-count, ex:l10-material-3-reference-2, ex:l10-material-3-reference-3, ex:l10-material-3-reference-4 ;
+        dct:title "Count the measurements"@en ;
+        cd:body "The measurements multiply because a complete grid crosses all selected levels. [[ref:ex:l10-material-3-figure-count]] builds five temperatures, 25 temperature-time pairs and 125 three-factor settings. With three independent preparations per setting, there are 375 runs. Conditions and runs are different counts.\n\nA design starts with the scientific question and the required model features. Design of experiments specifies settings, combinations, independent replicates and execution order before measurements are collected. Model fitting and adequacy checks then help interpret the outcome. Reducing the number of levels limits the shapes the data can distinguish.\n\n**References**\n\n- [[ref:ex:l10-material-3-reference-2]]\n- [[ref:ex:l10-material-3-reference-3]]\n- [[ref:ex:l10-material-3-reference-4]]"@en ;
+        cd:hasScriptMaterial ex:l10-material-3-figure-count, ex:l10-material-3-reference-2, ex:l10-material-3-reference-3, ex:l10-material-3-reference-4 ;
+        cd:position 3 ;
+        cd:relatedScene ex:l10-scene-count, ex:l10-scene-repeat-count, ex:l10-scene-budget, ex:l10-scene-doe .
 
-    ex:l10-material-3-formula-coding a cd:ScriptMaterial ;
+    ex:l10-material-4-figure-ofat a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Coding by midpoint and half-range"@en ;
+        dct:title "Three corner means imply 66 percent at the fourth under additivity. The observed synthetic mean is 82 percent."@en ;
         cd:position 1 ;
+        cd:scriptResource ex:l10-media-ofat .
+
+    ex:l10-material-4-figure-cross a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "A complete two-level cross contains all eight corners. Three runs per corner and three at the centre give 27 versus 375 for the dense plan."@en ;
+        cd:position 2 ;
+        cd:scriptResource ex:l10-media-cross .
+
+    ex:l10-material-4-reference-11 a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Testing adequacy of the model"@en ;
+        cd:position 3 ;
+        cd:scriptResource ex:l10-reference-11 .
+
+    ex:l10-material-4-reference-12 a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Adding center points"@en ;
+        cd:position 4 ;
+        cd:scriptResource ex:l10-reference-12 .
+
+    ex:l10-section-4 a cd:ScriptSection ;
+        cd:authoredResource true ;
+        dct:references ex:l10-material-4-figure-ofat, ex:l10-material-4-figure-cross, ex:l10-material-4-reference-11, ex:l10-material-4-reference-12 ;
+        dct:title "Identify the model"@en ;
+        cd:body "A line uses two parameters. Two distinct levels give two independent rows; one more independent observation leaves one error degree of freedom. The latter observation can repeat an existing setting. A new level supplies additional information on shape. The two purposes should be planned separately.\n\nIn two dimensions, collinear settings cannot identify two separate slopes. Three noncollinear settings can identify the additive plane, but [[ref:ex:l10-material-4-figure-ofat]] shows why the fourth corner matters when the slopes differ. The first three responses predict 66% under additivity, compared with the constructed fourth mean of 82%.\n\nLet k denote the number of factors, p the number of columns including the intercept, m the number of distinct conditions, and n the number of independent observations. A unique coefficient estimate requires full column rank. To estimate an unknown error variance in the usual way, n must also exceed p. At four corners with one observation each, adding a fifth observation at the centre leaves one residual degree of freedom. It cannot provide a precise variance estimate or separate curvature from noise by itself.\n\n[[ref:ex:l10-material-4-figure-cross]] displays all eight low-high combinations of three factors. Main effects alone require four coefficients, including the intercept; adding all pairwise interactions requires seven; including the triple product gives eight. One run at each corner gives respectively four, one and zero residual degrees of freedom for those models. Three preparations per corner plus three centre checks give 27 runs. Fewer levels save runs at the cost of information about general curvature.\n\n**References**\n\n- [[ref:ex:l10-material-4-reference-11]]\n- [[ref:ex:l10-material-4-reference-12]]"@en ;
+        cd:hasScriptMaterial ex:l10-material-4-figure-ofat, ex:l10-material-4-figure-cross, ex:l10-material-4-reference-11, ex:l10-material-4-reference-12 ;
+        cd:position 4 ;
+        cd:relatedScene ex:l10-scene-support-line, ex:l10-scene-plane, ex:l10-scene-ofat, ex:l10-scene-saturated, ex:l10-scene-cross .
+
+    ex:l10-material-5-figure-slice a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Fixed pH 7 isolates the temperature-time plane. At fixed pH, five levels each with three repeats cost 75, versus 15 for corners plus centre."@en ;
+        cd:position 1 ;
+        cd:scriptResource ex:l10-media-slice .
+
+    ex:l10-material-5-formula-coding a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Code each setting by its half-span"@en ;
+        cd:position 2 ;
         cd:scriptResource ex:l10-formula-coding .
 
-    ex:l10-material-3-formula-matrix a cd:ScriptMaterial ;
+    ex:l10-material-5-formula-matrix a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Model columns for the full two-factor interaction"@en ;
-        cd:position 2 ;
+        dct:title "Model matrix at the four corners"@en ;
+        cd:position 3 ;
         cd:scriptResource ex:l10-formula-matrix .
 
-    ex:l10-material-3-table-observations a cd:ScriptMaterial ;
+    ex:l10-section-5 a cd:ScriptSection ;
         cd:authoredResource true ;
-        dct:title "Independent recoveries and their design rows"@en ;
-        cd:position 3 ;
-        cd:scriptResource ex:l10-table-observations .
-
-    ex:l10-material-3-formula-model a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Mean and error model for recovery"@en ;
-        cd:position 4 ;
-        cd:scriptResource ex:l10-formula-model .
-
-    ex:l10-material-3-formula-gram a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Cross-products of the balanced two-level columns"@en ;
+        dct:references ex:l10-material-5-figure-slice, ex:l10-material-5-formula-coding, ex:l10-material-5-formula-matrix ;
+        dct:title "Build the model matrix"@en ;
+        cd:body "[[ref:ex:l10-material-5-figure-slice]] fixes pH at 7 for the rest of the reactor calculation. Five levels of both remaining factors with three independent runs each give 75 observations. The illustrated two-level cross uses twelve corner runs and three centre checks. This compares budgets for two factors at fixed pH.\n\n[[ref:ex:l10-material-5-formula-coding]] puts the two ranges on dimensionless scales. A move of one temperature code unit is 10 K; a move of one time code unit is 10 min. Applying the transformation to C3 at 20 °C and 30 min gives the codes −1 and +1. [[ref:ex:l10-material-5-formula-matrix]] places the four corners into rows, then adds the columns required by the model. The intercept contributes one for each row, and the final column multiplies the two existing codes in each row.\n\nThe standard order makes A vary fastest. It is a way to identify conditions, not a schedule. Randomize the twelve corner preparations and interleave the three centre controls. With three runs per corner, X has twelve rows and four columns, the response has twelve entries, and the parameter vector has four entries."@en ;
+        cd:hasScriptMaterial ex:l10-material-5-figure-slice, ex:l10-material-5-formula-coding, ex:l10-material-5-formula-matrix ;
         cd:position 5 ;
-        cd:scriptResource ex:l10-formula-gram .
+        cd:relatedScene ex:l10-scene-slice, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order .
 
-    ex:l10-material-3-figure-fit a cd:ScriptMaterial ;
+    ex:l10-material-6-figure-fit a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Six positive and six negative products give 408 minus 312 equals 96. Divide by twelve to obtain the A coefficient 8 pp."@en ;
-        cd:position 6 ;
+        dct:title "The measured high-temperature group totals 408 and the low-temperature group 312. Their difference is 96, yielding a temperature coefficient of 8."@en ;
+        cd:position 1 ;
         cd:scriptResource ex:l10-media-fit .
 
-    ex:l10-material-3-formula-fit a cd:ScriptMaterial ;
+    ex:l10-material-6-formula-fit a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Coefficient estimates from the diagonal normal equations"@en ;
-        cd:position 7 ;
+        dct:title "Normal equation on the balanced corner design"@en ;
+        cd:position 2 ;
         cd:scriptResource ex:l10-formula-fit .
 
-    ex:l10-material-3-figure-residuals a cd:ScriptMaterial ;
+    ex:l10-material-6-formula-prediction a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "C2 has codes plus one, minus one and product minus one. Predict 62 percent, then subtract it from 59 percent to get minus three points."@en ;
-        cd:position 8 ;
-        cd:scriptResource ex:l10-media-residuals .
+        dct:title "Fitted corner model in coded variables"@en ;
+        cd:position 3 ;
+        cd:scriptResource ex:l10-formula-prediction .
 
-    ex:l10-material-3-formula-residuals a cd:ScriptMaterial ;
+    ex:l10-material-6-formula-residuals a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Fitted responses, residuals and their sum of squares"@en ;
-        cd:position 9 ;
+        dct:title "Residuals and the corner mean square"@en ;
+        cd:position 4 ;
         cd:scriptResource ex:l10-formula-residuals .
 
-    ex:l10-material-3-reference-5 a cd:ScriptMaterial ;
+    ex:l10-material-6-figure-diagnostics a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "How to model DOE data"@en ;
+        dct:title "C2-R1 is the orange diamond on both plots. The open purple markers are centre observations held out from fitting."@en ;
+        cd:position 5 ;
+        cd:scriptResource ex:l10-media-diagnostics .
+
+    ex:l10-material-6-formula-intervals a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Estimated coefficient covariance and signed effects"@en ;
+        cd:position 6 ;
+        cd:scriptResource ex:l10-formula-intervals .
+
+    ex:l10-material-6-figure-nested a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "The additive and interaction models use the same twelve observations. SSE falls from 264 to 72; the partial test supports retaining the product term."@en ;
+        cd:position 7 ;
+        cd:scriptResource ex:l10-media-nested .
+
+    ex:l10-material-6-formula-nested a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Partial F comparison for a retained interaction"@en ;
+        cd:position 8 ;
+        cd:scriptResource ex:l10-formula-nested .
+
+    ex:l10-material-6-reference-6 a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Statistical significance of effects"@en ;
+        cd:position 9 ;
+        cd:scriptResource ex:l10-reference-6 .
+
+    ex:l10-material-6-reference-7 a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "How to look at DOE data"@en ;
         cd:position 10 ;
-        cd:scriptResource ex:l10-reference-5 .
+        cd:scriptResource ex:l10-reference-7 .
 
-    ex:l10-material-3-reference-14 a cd:ScriptMaterial ;
+    ex:l10-material-6-reference-15 a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "DOE interaction effects plot"@en ;
+        dct:title "The general linear F test"@en ;
         cd:position 11 ;
-        cd:scriptResource ex:l10-reference-14 .
+        cd:scriptResource ex:l10-reference-15 .
 
-    ex:l10-material-3-reference-16 a cd:ScriptMaterial ;
+    ex:l10-material-6-reference-16 a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Use the model for prediction"@en ;
         cd:position 12 ;
         cd:scriptResource ex:l10-reference-16 .
 
-    ex:l10-section-3 a cd:ScriptSection ;
+    ex:l10-material-6-reference-19 a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:references ex:l10-material-3-formula-coding, ex:l10-material-3-formula-matrix, ex:l10-material-3-table-observations, ex:l10-material-3-formula-model, ex:l10-material-3-formula-gram, ex:l10-material-3-figure-fit, ex:l10-material-3-formula-fit, ex:l10-material-3-figure-residuals, ex:l10-material-3-formula-residuals, ex:l10-material-3-reference-5, ex:l10-material-3-reference-14, ex:l10-material-3-reference-16 ;
-        dct:title "Build the model matrix"@en ;
-        cd:body "The physical run plan is fixed before a regression is fitted. Its setting pairs determine the rows. The model determines which columns to fit. [[ref:ex:l10-material-3-formula-coding]] subtracts the midpoint and divides by the half-range, so a move from the low setting to the high setting spans two coded units. [[ref:ex:l10-material-3-formula-matrix]] adds the intercept and the entrywise product. C3 is at 5 min and 60 vol %, so its row is (1, −1, +1, −1). [[ref:ex:l10-material-3-table-observations]] keeps the original twelve responses with their codes. [[ref:ex:l10-material-3-formula-model]] gives the corresponding mean and an error for each independent run.\n\nThe intercept and A columns have zero dot product: their products are minus, plus, minus, plus in standard order, repeated three times. The same sign balance applies to the other distinct pairs. The squared lengths are twelve, giving [[ref:ex:l10-material-3-formula-gram]]. This diagonal system is a consequence of this balanced coding.\n\n[[ref:ex:l10-material-3-formula-fit]] turns the twelve responses into the estimates. In [[ref:ex:l10-material-3-figure-fit]], the A weighting gives six positive contributions. The three C2 responses sum to 186 and the three C4 responses to 222, giving 408. The corresponding sums for C1 and C3 are 168 and 144, giving 312 to subtract. The dot product is 96, so the A coefficient is 96 divided by 12, or 8 pp per coded unit. The four coefficients are 60, 8, 1 and 5 in model-column order.\n\nThe fitted model and error calculation in [[ref:ex:l10-material-3-formula-residuals]] can now be evaluated on one row. For C2, [[ref:ex:l10-material-3-figure-residuals]] substitutes +1, −1 and −1 to give 60 + 8 − 1 − 5 = 62%. The observed first C2 value is 59%, so the residual is −3 pp. The twelve squared residuals total 72 pp².\n\n**References**\n\n- [[ref:ex:l10-material-3-reference-5]]\n- [[ref:ex:l10-material-3-reference-14]]\n- [[ref:ex:l10-material-3-reference-16]]"@en ;
-        cd:hasScriptMaterial ex:l10-material-3-formula-coding, ex:l10-material-3-formula-matrix, ex:l10-material-3-table-observations, ex:l10-material-3-formula-model, ex:l10-material-3-formula-gram, ex:l10-material-3-figure-fit, ex:l10-material-3-formula-fit, ex:l10-material-3-figure-residuals, ex:l10-material-3-formula-residuals, ex:l10-material-3-reference-5, ex:l10-material-3-reference-14, ex:l10-material-3-reference-16 ;
-        cd:position 3 ;
-        cd:relatedScene ex:l10-scene-chapter-model, ex:l10-scene-coding, ex:l10-scene-matrix, ex:l10-scene-observations, ex:l10-scene-model, ex:l10-scene-gram, ex:l10-scene-fit, ex:l10-scene-residuals .
-
-    ex:l10-material-4-formula-effect a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "High-minus-low contrast in a balanced two-level column"@en ;
-        cd:position 1 ;
-        cd:scriptResource ex:l10-formula-effect .
-
-    ex:l10-material-4-figure-interaction-comparison a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "At zero interaction the slopes are parallel. At the fitted interaction the simple slopes differ."@en ;
-        cd:position 2 ;
-        cd:scriptResource ex:l10-media-interaction-comparison .
-
-    ex:l10-material-4-table-simple a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Simple effects at the indicated fixed settings"@en ;
-        cd:position 3 ;
-        cd:scriptResource ex:l10-table-simple .
-
-    ex:l10-material-4-formula-simple a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Simple changes at fixed levels of the other factor"@en ;
-        cd:position 4 ;
-        cd:scriptResource ex:l10-formula-simple .
-
-    ex:l10-material-4-formula-difference a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Interaction coefficient, factorial effect and difference of simple effects"@en ;
-        cd:position 5 ;
-        cd:scriptResource ex:l10-formula-difference .
-
-    ex:l10-material-4-reference-8 a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "How to interpret DOE results"@en ;
-        cd:position 6 ;
-        cd:scriptResource ex:l10-reference-8 .
-
-    ex:l10-section-4 a cd:ScriptSection ;
-        cd:authoredResource true ;
-        dct:references ex:l10-material-4-formula-effect, ex:l10-material-4-figure-interaction-comparison, ex:l10-material-4-table-simple, ex:l10-material-4-formula-simple, ex:l10-material-4-formula-difference, ex:l10-material-4-reference-8 ;
-        dct:title "Interpret effects and interactions"@en ;
-        cd:body "A coded coefficient multiplies a one-unit change. The conventional two-level contrast in [[ref:ex:l10-material-4-formula-effect]] spans two units, so the A coefficient of 8 corresponds to an A effect of 16 pp. Sign groups come from the column being contrasted. In particular, the positive AB group is C1 and C4, which share the sign of their product rather than a physical factor level.\n\n[[ref:ex:l10-material-4-figure-interaction-comparison]] holds the intercept and both main coefficients fixed. At zero interaction both lines rise by 16 pp. At the fitted interaction they rise by 6 and 26 pp. At a fixed level of the other factor, [[ref:ex:l10-material-4-formula-simple]] gives the simple effect. The average B effect is only +2 pp, although B lowers fitted recovery by 8 pp at low A and raises it by 12 pp at high A. [[ref:ex:l10-material-4-table-simple]] puts the conditional comparisons beside the settings.\n\nThe difference of the two A effects is 20 pp. [[ref:ex:l10-material-4-formula-difference]] relates those 20 points to the conventional AB contrast of 10 pp and the AB coefficient of 5 pp. With an interaction in a hierarchical model, retain the parent main terms. Dropping B based solely on its average would force a constraint that depends on the choice of origin.\n\n**References**\n\n- [[ref:ex:l10-material-4-reference-8]]"@en ;
-        cd:hasScriptMaterial ex:l10-material-4-formula-effect, ex:l10-material-4-figure-interaction-comparison, ex:l10-material-4-table-simple, ex:l10-material-4-formula-simple, ex:l10-material-4-formula-difference, ex:l10-material-4-reference-8 ;
-        cd:position 4 ;
-        cd:relatedScene ex:l10-scene-effect, ex:l10-scene-interaction, ex:l10-scene-interaction-comparison, ex:l10-scene-simple, ex:l10-scene-difference, ex:l10-scene-hierarchy .
-
-    ex:l10-material-5-figure-repeat a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Three independent extractions at each condition yield twelve observations and eight residual degrees of freedom."@en ;
-        cd:position 1 ;
-        cd:scriptResource ex:l10-media-repeat .
-
-    ex:l10-material-5-formula-repeat a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Residual degrees of freedom and residual mean square"@en ;
-        cd:position 2 ;
-        cd:scriptResource ex:l10-formula-repeat .
-
-    ex:l10-material-5-formula-se a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Covariance and standard errors of coefficient and effect estimates"@en ;
-        cd:position 3 ;
-        cd:scriptResource ex:l10-formula-se .
-
-    ex:l10-material-5-formula-t a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Student t statistic for a planned coefficient test"@en ;
-        cd:position 4 ;
-        cd:scriptResource ex:l10-formula-t .
-
-    ex:l10-material-5-figure-nested a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "The partial interaction F test compares four columns to the additive three. Testing B and AB together drops two columns."@en ;
-        cd:position 5 ;
-        cd:scriptResource ex:l10-media-nested .
-
-    ex:l10-material-5-formula-nested a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Extra mean square versus full-model residual mean square"@en ;
-        cd:position 6 ;
-        cd:scriptResource ex:l10-formula-nested .
-
-    ex:l10-material-5-formula-global a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Global factorial test against a common mean"@en ;
-        cd:position 7 ;
-        cd:scriptResource ex:l10-formula-global .
-
-    ex:l10-material-5-reference-6 a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Statistical significance of effects"@en ;
-        cd:position 8 ;
-        cd:scriptResource ex:l10-reference-6 .
-
-    ex:l10-material-5-reference-11 a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Testing adequacy of the model"@en ;
-        cd:position 9 ;
-        cd:scriptResource ex:l10-reference-11 .
-
-    ex:l10-material-5-reference-15 a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "The general linear F test"@en ;
-        cd:position 10 ;
-        cd:scriptResource ex:l10-reference-15 .
-
-    ex:l10-section-5 a cd:ScriptSection ;
-        cd:authoredResource true ;
-        dct:references ex:l10-material-5-figure-repeat, ex:l10-material-5-formula-repeat, ex:l10-material-5-formula-se, ex:l10-material-5-formula-t, ex:l10-material-5-figure-nested, ex:l10-material-5-formula-nested, ex:l10-material-5-formula-global, ex:l10-material-5-reference-6, ex:l10-material-5-reference-11, ex:l10-material-5-reference-15 ;
-        dct:title "Estimate uncertainty and test planned contrasts"@en ;
-        cd:body "Four observations at the four distinct combinations can fit four coefficients exactly. Their residual degrees of freedom are zero, so neither a residual mean square nor an ordinary coefficient test follows from the exact fit. With independent extractions, [[ref:ex:l10-material-5-figure-repeat]] summarizes the resulting error estimate and [[ref:ex:l10-material-5-formula-repeat]] gives eight error degrees of freedom and MSE 9 pp².\n\n[[ref:ex:l10-material-5-formula-se]] propagates that variance through the model columns. Dividing 9 by 12 gives a coefficient variance of 0.75 pp², so a coefficient standard error is about 0.866 pp. Doubling the contrast doubles its standard error. The B test in [[ref:ex:l10-material-5-formula-t]] compares 1 pp with its 0.866 pp standard error, giving a two-sided p value of about 0.282. Exact t and F reference distributions presume independent, mean-zero normal errors with a common variance and a suitable mean model. The constructed recoveries illustrate the calculation.\n\n[[ref:ex:l10-material-5-formula-nested]] compares two fits to the same twelve values. [[ref:ex:l10-material-5-figure-nested]] compares the full fit first to an additive fit and then to an A-only fit. AB alone gives F = 33.33 and p ≈ 0.000418. For this single restriction F equals the square of the full-model t statistic for AB. B and AB jointly give F = 17.33 and p ≈ 0.00124. A non-significant average B term does not answer that joint question. Testing hypotheses selected after examining the results is exploratory.\n\nThe same logic with a mean-only reduced model gives [[ref:ex:l10-material-5-formula-global]]. Its residual sum of squares is the corrected total, 1152 pp², compared with 72 pp² from the full fit. The three additional degrees of freedom explain 1080 pp² and give F(3,8) = 40. Orthogonality partitions the gain into 768, 12 and 300 pp² for A, B and AB, connecting the regression with factorial ANOVA.\n\n**References**\n\n- [[ref:ex:l10-material-5-reference-6]]\n- [[ref:ex:l10-material-5-reference-11]]\n- [[ref:ex:l10-material-5-reference-15]]"@en ;
-        cd:hasScriptMaterial ex:l10-material-5-figure-repeat, ex:l10-material-5-formula-repeat, ex:l10-material-5-formula-se, ex:l10-material-5-formula-t, ex:l10-material-5-figure-nested, ex:l10-material-5-formula-nested, ex:l10-material-5-formula-global, ex:l10-material-5-reference-6, ex:l10-material-5-reference-11, ex:l10-material-5-reference-15 ;
-        cd:position 5 ;
-        cd:relatedScene ex:l10-scene-chapter-tests, ex:l10-scene-saturated, ex:l10-scene-repeat, ex:l10-scene-se, ex:l10-scene-t, ex:l10-scene-nested, ex:l10-scene-global .
-
-    ex:l10-material-6-figure-intervals a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Pointwise 95% intervals for the three factorial effects are about 12 to 20, minus 2 to 6 and 6 to 14 percentage points."@en ;
-        cd:position 1 ;
-        cd:scriptResource ex:l10-media-intervals .
-
-    ex:l10-material-6-formula-intervals a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Student t interval for a planned factorial contrast"@en ;
-        cd:position 2 ;
-        cd:scriptResource ex:l10-formula-intervals .
-
-    ex:l10-material-6-figure-conditional a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "At low time the estimated methanol effect is minus eight; at high time it is plus twelve. Both 95% intervals exclude zero but the negative interval crosses the minus-five practical threshold."@en ;
-        cd:position 3 ;
-        cd:scriptResource ex:l10-media-conditional .
-
-    ex:l10-material-6-formula-conditional a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Standard error of the methanol contrast at fixed mixing time"@en ;
-        cd:position 4 ;
-        cd:scriptResource ex:l10-formula-conditional .
-
-    ex:l10-material-6-formula-eta a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Total and partial eta squared"@en ;
-        cd:position 5 ;
-        cd:scriptResource ex:l10-formula-eta .
-
-    ex:l10-material-6-reference-7 a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "How to look at DOE data"@en ;
-        cd:position 6 ;
-        cd:scriptResource ex:l10-reference-7 .
+        dct:title "Model hierarchy and checks"@en ;
+        cd:position 13 ;
+        cd:scriptResource ex:l10-reference-19 .
 
     ex:l10-section-6 a cd:ScriptSection ;
         cd:authoredResource true ;
-        dct:references ex:l10-material-6-figure-intervals, ex:l10-material-6-formula-intervals, ex:l10-material-6-figure-conditional, ex:l10-material-6-formula-conditional, ex:l10-material-6-formula-eta, ex:l10-material-6-reference-7 ;
-        dct:title "Judge practical importance"@en ;
-        cd:body "Judge a retention or method decision in the original response units. In [[ref:ex:l10-material-6-figure-intervals]], the pointwise 95% intervals compare the signed contrasts with zero and with an illustrative practical margin of ±5 pp. The B interval includes zero and values above 5 pp. That uncertainty does not establish a practically negligible average change.\n\n[[ref:ex:l10-material-6-figure-conditional]] shows the conditional B comparisons. At 15 minutes the change to 60 vol % methanol improves estimated mean recovery by 12 pp. The interval [6.35, 17.65] lies wholly above the assumed margin at this setting. At 5 minutes the estimated change is −8 pp and its interval crosses −5 pp while remaining below zero. Interval calculations use [[ref:ex:l10-material-6-formula-intervals]]; [[ref:ex:l10-material-6-formula-conditional]] accounts for both coefficient uncertainties in the simple contrast. These intervals are individual, not simultaneous.\n\n[[ref:ex:l10-material-6-formula-eta]] changes the denominator of the reporting question. For A, eta squared compares 768 with the total 1152, about 0.667. Partial eta squared compares 768 with 768 plus residual 72, about 0.914. These fractions and the estimated percentage-point gain answer different questions.\n\n**References**\n\n- [[ref:ex:l10-material-6-reference-7]]"@en ;
-        cd:hasScriptMaterial ex:l10-material-6-figure-intervals, ex:l10-material-6-formula-intervals, ex:l10-material-6-figure-conditional, ex:l10-material-6-formula-conditional, ex:l10-material-6-formula-eta, ex:l10-material-6-reference-7 ;
+        dct:references ex:l10-material-6-figure-fit, ex:l10-material-6-formula-fit, ex:l10-material-6-formula-prediction, ex:l10-material-6-formula-residuals, ex:l10-material-6-figure-diagnostics, ex:l10-material-6-formula-intervals, ex:l10-material-6-figure-nested, ex:l10-material-6-formula-nested, ex:l10-material-6-reference-6, ex:l10-material-6-reference-7, ex:l10-material-6-reference-15, ex:l10-material-6-reference-16, ex:l10-material-6-reference-19 ;
+        dct:title "Fit and check the reactor model"@en ;
+        cd:body "At pH 7 sample a fresh reactor for each run and record its concentration reduction. The twelve corner values in standard order are (43, 46, 49), (51, 54, 57), (55, 58, 61) and (79, 82, 85), in percent. The mean at a condition averages independent preparations.\n\nThe signs in [[ref:ex:l10-material-6-figure-fit]] make the temperature calculation concrete. The six high-temperature responses total 408 and the low-temperature responses total 312. Their dot product with the temperature column is 96. [[ref:ex:l10-material-6-formula-fit]] divides by twelve because all four squared column lengths are twelve and the cross-products vanish. The four signed sums are 720, 96, 120 and 48; the fitted coefficients are 60, 8, 10 and 4. The denominator and orthogonality depend on the balanced corner design.\n\n[[ref:ex:l10-material-6-formula-prediction]] predicts 54% for C2, where temperature is 40 °C and time is 10 min. Measured concentrations convert to reductions 51, 54 and 57% at that setting. The first run has residual −3 pp. [[ref:ex:l10-material-6-formula-residuals]] gives SSE 72 pp² and MSE 9 pp² with eight error degrees of freedom. Here that spread is entirely within corners, since the model uses a coefficient for each independent corner direction.\n\n[[ref:ex:l10-material-6-figure-diagnostics]] marks the same C2-R1 residual on both charts. The separately planned centre runs 57, 60 and 63% have mean 60%, matching the prediction at this setting. This is a local held-out check, not evidence about every interior point. The centre runs never enter the twelve-run fit.\n\nThe estimated covariance in [[ref:ex:l10-material-6-formula-intervals]] gives an estimated coefficient standard error of 0.866 pp, and a standard error of 1.732 pp for each two-level contrast. The three effects are 16, 20 and 8 pp. Their individual 95% intervals exclude zero under the ordinary independent homoskedastic normal-error model and a suitable mean function.\n\nThe comparison in [[ref:ex:l10-material-6-figure-nested]] keeps the same observations and tests whether the full interaction can be removed. [[ref:ex:l10-material-6-formula-nested]] compares 264 pp² to 72 pp² and gives F(1,8) = 21.33, with p about 0.00171. For this single restriction the test equals the squared corresponding t statistic. The reactor fit retains both main terms and the interaction. A weak test result elsewhere would neither prove no practical effect nor justify deleting a parent term. Data-driven selection would make ordinary subsequent intervals exploratory.\n\n**References**\n\n- [[ref:ex:l10-material-6-reference-6]]\n- [[ref:ex:l10-material-6-reference-7]]\n- [[ref:ex:l10-material-6-reference-15]]\n- [[ref:ex:l10-material-6-reference-16]]\n- [[ref:ex:l10-material-6-reference-19]]"@en ;
+        cd:hasScriptMaterial ex:l10-material-6-figure-fit, ex:l10-material-6-formula-fit, ex:l10-material-6-formula-prediction, ex:l10-material-6-formula-residuals, ex:l10-material-6-figure-diagnostics, ex:l10-material-6-formula-intervals, ex:l10-material-6-figure-nested, ex:l10-material-6-formula-nested, ex:l10-material-6-reference-6, ex:l10-material-6-reference-7, ex:l10-material-6-reference-15, ex:l10-material-6-reference-16, ex:l10-material-6-reference-19 ;
         cd:position 6 ;
-        cd:relatedScene ex:l10-scene-intervals, ex:l10-scene-conditional, ex:l10-scene-eta .
+        cd:relatedScene ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy .
 
-    ex:l10-material-7-figure-squares a cd:ScriptMaterial ;
+    ex:l10-material-7-formula-units a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "The complete four-row matrix includes AB. Its intercept, A squared and B squared columns are identical, so rank is 4 of 6."@en ;
+        dct:title "Fitted model in centred physical units"@en ;
         cd:position 1 ;
-        cd:scriptResource ex:l10-media-squares .
+        cd:scriptResource ex:l10-formula-units .
 
-    ex:l10-material-7-formula-squares a cd:ScriptMaterial ;
+    ex:l10-material-7-figure-delta a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Six-term second-order recovery model"@en ;
+        dct:title "At 20 minutes and pH 7, moving from 30 to 37 degrees moves code zero to 0.7. Predicted reduction rises from 60.0 to 65.6 percent."@en ;
         cd:position 2 ;
-        cd:scriptResource ex:l10-formula-squares .
+        cd:scriptResource ex:l10-media-delta .
 
-    ex:l10-material-7-figure-center a cd:ScriptMaterial ;
+    ex:l10-material-7-formula-delta a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "The complete five-row matrix includes an all-zero centre row after its intercept. Rank is 5 of 6 because the square columns still agree."@en ;
+        dct:title "Difference of two fitted responses at fixed time"@en ;
         cd:position 3 ;
-        cd:scriptResource ex:l10-media-center .
+        cd:scriptResource ex:l10-formula-delta .
 
-    ex:l10-material-7-formula-center a cd:ScriptMaterial ;
+    ex:l10-material-7-reference-18 a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Combined curvature contrast at the common centre"@en ;
+        dct:title "Interpret coded coefficients"@en ;
         cd:position 4 ;
-        cd:scriptResource ex:l10-formula-center .
-
-    ex:l10-material-7-figure-three a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Two edge midpoints separate the squared factor columns. The complete nine-row matrix has rank 6 of 6."@en ;
-        cd:position 5 ;
-        cd:scriptResource ex:l10-media-three .
-
-    ex:l10-material-7-formula-three a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Six columns of the second-order design matrix"@en ;
-        cd:position 6 ;
-        cd:scriptResource ex:l10-formula-three .
-
-    ex:l10-material-7-figure-shape a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Different straight slopes across methanol levels indicate interaction. Bending within a methanol level indicates curvature."@en ;
-        cd:position 7 ;
-        cd:scriptResource ex:l10-media-shape .
-
-    ex:l10-material-7-reference-9 a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Response surface designs"@en ;
-        cd:position 8 ;
-        cd:scriptResource ex:l10-reference-9 .
-
-    ex:l10-material-7-reference-10 a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Three-level factorial designs"@en ;
-        cd:position 9 ;
-        cd:scriptResource ex:l10-reference-10 .
-
-    ex:l10-material-7-reference-12 a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Adding center points"@en ;
-        cd:position 10 ;
-        cd:scriptResource ex:l10-reference-12 .
+        cd:scriptResource ex:l10-reference-18 .
 
     ex:l10-section-7 a cd:ScriptSection ;
         cd:authoredResource true ;
-        dct:references ex:l10-material-7-figure-squares, ex:l10-material-7-formula-squares, ex:l10-material-7-figure-center, ex:l10-material-7-formula-center, ex:l10-material-7-figure-three, ex:l10-material-7-formula-three, ex:l10-material-7-figure-shape, ex:l10-material-7-reference-9, ex:l10-material-7-reference-10, ex:l10-material-7-reference-12 ;
-        dct:title "Design for curvature"@en ;
-        cd:body "Interaction and curvature require different information. In [[ref:ex:l10-material-7-figure-shape]], different straight slopes across solvent settings indicate an interaction. Bending within a fixed solvent setting indicates pure curvature. [[ref:ex:l10-material-7-formula-squares]] adds the A-squared and B-squared columns while keeping AB. The mean model remains linear in the unknown coefficients.\n\nAt the four corners of [[ref:ex:l10-material-7-figure-squares]], all squared codes equal one. Both square columns equal the intercept, so the six-column model has rank four. A run at 10 min and 45 vol % adds the row (1, 0, 0, 0, 0, 0) in [[ref:ex:l10-material-7-figure-center]]. That makes the intercept distinct while leaving the two square columns equal. Rank increases to five. [[ref:ex:l10-material-7-formula-center]] identifies the sum of the two quadratic terms at these symmetric settings. Equal and opposite curvature can cancel in that comparison. With one factor, a central point can separate its one square term from the intercept.\n\nIn [[ref:ex:l10-material-7-figure-three]], the setting (0, +1) has squared codes (0, 1) and (+1, 0) has squared codes (1, 0). [[ref:ex:l10-material-7-formula-three]] is the same six-column model, evaluated on all nine combinations. Its rank is six. Independent replicates at repeated settings can additionally estimate pure error for an assessment of lack of fit when degrees of freedom are available.\n\nFor the next extraction study, cross both settings and replicate independently to estimate and test AB. If the question concerns separate curvature of the two controls, add the intermediate levels to the complete cross.\n\n**References**\n\n- [[ref:ex:l10-material-7-reference-9]]\n- [[ref:ex:l10-material-7-reference-10]]\n- [[ref:ex:l10-material-7-reference-12]]"@en ;
-        cd:hasScriptMaterial ex:l10-material-7-figure-squares, ex:l10-material-7-formula-squares, ex:l10-material-7-figure-center, ex:l10-material-7-formula-center, ex:l10-material-7-figure-three, ex:l10-material-7-formula-three, ex:l10-material-7-figure-shape, ex:l10-material-7-reference-9, ex:l10-material-7-reference-10, ex:l10-material-7-reference-12 ;
+        dct:references ex:l10-material-7-formula-units, ex:l10-material-7-figure-delta, ex:l10-material-7-formula-delta, ex:l10-material-7-reference-18 ;
+        dct:title "Return to the laboratory"@en ;
+        cd:body "A coded coefficient of eight refers to one code unit at the middle time. The conventional factorial temperature effect compares low and high, two units apart, giving 16 pp. At 10 and 30 minutes those simple effects are 8 and 24 pp, so their difference is 16 pp, four times the product coefficient. The conventional AB effect is half that difference. The centred physical form in [[ref:ex:l10-material-7-formula-units]] gives slopes in pp per kelvin or per minute at the other factor's centre.\n\nFor a seven-kelvin increase at 20 min, [[ref:ex:l10-material-7-figure-delta]] aligns 30 to 37 °C with coded temperatures 0 to 0.7. The fitted response moves from 60.0 to 65.6%. Its difference is 5.6 percentage points. [[ref:ex:l10-material-7-formula-delta]] compares two predictions in the same pH 7 slice. At 10 min the change is 2.8 pp; at 30 min it is 8.4 pp. These are changes of the fitted mean within the investigated factor ranges. With a pure quadratic term the finite change can also depend on the starting temperature; compare the two full model predictions.\n\n**References**\n\n- [[ref:ex:l10-material-7-reference-18]]"@en ;
+        cd:hasScriptMaterial ex:l10-material-7-formula-units, ex:l10-material-7-figure-delta, ex:l10-material-7-formula-delta, ex:l10-material-7-reference-18 ;
         cd:position 7 ;
-        cd:relatedScene ex:l10-scene-chapter-curvature, ex:l10-scene-squares, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-shape, ex:l10-scene-exit .
+        cd:relatedScene ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional .
+
+    ex:l10-material-8-figure-shape a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "A straight and bent slice share sampled endpoints. The two corresponding surfaces share all four corners."@en ;
+        cd:position 1 ;
+        cd:scriptResource ex:l10-media-shape .
+
+    ex:l10-material-8-figure-center a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "At corners both square columns equal the intercept. A shared centre separates the intercept but leaves the two square columns equal."@en ;
+        cd:position 2 ;
+        cd:scriptResource ex:l10-media-center .
+
+    ex:l10-material-8-formula-center a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "The six-term second-order model"@en ;
+        cd:position 3 ;
+        cd:scriptResource ex:l10-formula-center .
+
+    ex:l10-material-8-figure-three a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Intermediate settings at (0,+1) and (+1,0) separate the square columns. Nine rows identify the six-term model."@en ;
+        cd:position 4 ;
+        cd:scriptResource ex:l10-media-three .
+
+    ex:l10-material-8-reference-9 a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Response surface designs"@en ;
+        cd:position 5 ;
+        cd:scriptResource ex:l10-reference-9 .
+
+    ex:l10-material-8-reference-10 a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Three-level factorial designs"@en ;
+        cd:position 6 ;
+        cd:scriptResource ex:l10-reference-10 .
+
+    ex:l10-section-8 a cd:ScriptSection ;
+        cd:authoredResource true ;
+        dct:references ex:l10-material-8-figure-shape, ex:l10-material-8-figure-center, ex:l10-material-8-formula-center, ex:l10-material-8-figure-three, ex:l10-material-8-reference-9, ex:l10-material-8-reference-10 ;
+        dct:title "Plan for curvature"@en ;
+        cd:body "As [[ref:ex:l10-material-8-figure-shape]] shows, equal responses at the endpoints may conceal different interior shapes. A bilinear interaction changes slice slopes but leaves each slice straight. A pure square bends the corresponding slices.\n\n[[ref:ex:l10-material-8-formula-center]] adds two pure square columns. In [[ref:ex:l10-material-8-figure-center]] they equal the intercept at the corners, then both drop to zero at the shared centre. The ranks rise from four to five. Opposite quadratic coefficients can cancel in the centre contrast, so agreement at the midpoint does not establish global linearity. With one predictor, three distinct levels can identify a quadratic; if there is only one observation per level, no error degrees of freedom remain.\n\nIn [[ref:ex:l10-material-8-figure-three]], the two edge midpoints (0,+1) and (+1,0) separate the square columns. All nine combinations make the six model columns independent. The raw square columns are not orthogonal to the intercept, so the corner shortcut XᵀX = nI does not apply to this raw design. Choose repetitions and checks separately. To transfer the procedure to ESI-MS, define the ion and response first, justify the settings and plan which model features to assess.\n\n**References**\n\n- [[ref:ex:l10-material-8-reference-9]]\n- [[ref:ex:l10-material-8-reference-10]]"@en ;
+        cd:hasScriptMaterial ex:l10-material-8-figure-shape, ex:l10-material-8-figure-center, ex:l10-material-8-formula-center, ex:l10-material-8-figure-three, ex:l10-material-8-reference-9, ex:l10-material-8-reference-10 ;
+        cd:position 8 ;
+        cd:relatedScene ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit .
 
     ex:l10-script a cd:ThematicScript ;
         cd:authoredResource true ;
         dct:title "Design of Experiments I · Full factorial designs"@en ;
-        cd:hasScriptSection ex:l10-section-1, ex:l10-section-2, ex:l10-section-3, ex:l10-section-4, ex:l10-section-5, ex:l10-section-6, ex:l10-section-7 ;
+        cd:hasScriptSection ex:l10-section-1, ex:l10-section-2, ex:l10-section-3, ex:l10-section-4, ex:l10-section-5, ex:l10-section-6, ex:l10-section-7, ex:l10-section-8 ;
         cd:scriptForPath ex:l10-path ;
         cd:scriptPathGraph <https://w3id.org/project-chemie-digital/graph/paths/level10-doe-i> .
 }

@@ -21,20 +21,30 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-media-title .
 
-    ex:l10-item-title-takeaway a cd:SceneItem ;
+    ex:l10-item-title-formula a cd:SceneItem ;
         cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
+        cd:communicativeRole cd:FormulaRole ;
         cd:language "en" ;
         cd:position 3 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-title .
+        cd:selectionPath "cd:latex" ;
+        cd:selectsResource ex:l10-formula-title ;
+        cd:revealAtStage 1 ;
+        cd:revealOn ex:l10-media-title .
+
+    ex:l10-item-title-reference-1 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-1 .
 
     ex:l10-scene-title a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-title-heading, ex:l10-item-title-media, ex:l10-item-title-takeaway ;
-        cd:hasSource ex:l10-source-teaching ;
-        cd:narration "How can we plan recovery measurements that separate the effects of mixing time and solvent?"@en ;
+        cd:hasSceneItem ex:l10-item-title-heading, ex:l10-item-title-media, ex:l10-item-title-formula, ex:l10-item-title-reference-1 ;
+        cd:hasSource ex:l10-source-1, ex:l10-source-teaching ;
+        cd:narration "The reactor lowers the concentration of a specified analyte. Comparing before and after at constant volume gives a concentration reduction of 60% for the illustrated 100 to 40 µmol/L change. This alone does not establish mineralization or lower toxicity."@en ;
         cd:teachingSceneType cd:TitleSlide .
 
     ex:l10-item-lab-heading a cd:SceneItem ;
@@ -61,49 +71,63 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-1 .
 
-    ex:l10-item-lab-question a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-question-lab .
-
-    ex:l10-item-lab-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-lab ;
-        cd:revealAtStage 2 ;
-        cd:revealOn ex:l10-media-lab .
-
     ex:l10-scene-lab a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-lab-heading, ex:l10-item-lab-media, ex:l10-item-lab-reference-1, ex:l10-item-lab-question, ex:l10-item-lab-takeaway ;
+        cd:hasSceneItem ex:l10-item-lab-heading, ex:l10-item-lab-media, ex:l10-item-lab-reference-1 ;
         cd:hasSource ex:l10-source-1, ex:l10-source-teaching ;
-        cd:narration "In this teaching case, extract an analyte from separately prepared spiked samples and measure the recovery. Mixing time A is 5 or 15 min. Methanol volume fraction B is 30% or 60%. Both controls can be combined independently. The ranges illustrate a short versus long extraction and a more aqueous versus more organic solvent. They are assumed feasible for this teaching process. They are not recommendations for a real analyte. The response y is recovered amount as a percentage of the spiked amount."@en ;
+        cd:narration "A is temperature, B is reaction time and C is pH. The settings chosen for each factor are its levels. The response is measured concentration reduction. Each end time is assigned to a new reactor preparation."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
-    ex:l10-item-unit-heading a cd:SceneItem ;
+    ex:l10-item-esi-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
         cd:language "en" ;
         cd:position 1 ;
         cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-unit .
+        cd:selectsResource ex:l10-heading-esi .
 
-    ex:l10-item-unit-media a cd:SceneItem ;
+    ex:l10-item-esi-media a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 2 ;
         cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-unit .
+        cd:selectsResource ex:l10-media-esi .
 
-    ex:l10-item-unit-reference-1 a cd:SceneItem ;
+    ex:l10-item-esi-reference-17 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-17 .
+
+    ex:l10-scene-esi a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-esi-heading, ex:l10-item-esi-media, ex:l10-item-esi-reference-17 ;
+        cd:hasSource ex:l10-source-17, ex:l10-source-teaching ;
+        cd:narration "The spray voltage acts at the capillary and the desolvation temperature acts in the drying region. Measure signal-to-noise for a fixed target ion at fixed analyte concentration and acquisition settings. This response is distinct from a calibration slope."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-process-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-process .
+
+    ex:l10-item-process-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-process .
+
+    ex:l10-item-process-reference-1 a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
@@ -111,79 +135,307 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-1 .
 
-    ex:l10-item-unit-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-unit .
-
-    ex:l10-scene-unit a cd:SceneDefinition ;
+    ex:l10-scene-process a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-unit-heading, ex:l10-item-unit-media, ex:l10-item-unit-reference-1, ex:l10-item-unit-takeaway ;
+        cd:hasSceneItem ex:l10-item-process-heading, ex:l10-item-process-media, ex:l10-item-process-reference-1 ;
         cd:hasSource ex:l10-source-1, ex:l10-source-teaching ;
-        cd:narration "Each aliquot is prepared, assigned a pair of settings, extracted and measured as its own run. Repeat injections may help estimate instrumental repeatability, but they share one extraction. They cannot replace independent extractions when estimating the variation of the process. Hold the sample matrix, solvent volume and measurement protocol fixed. Record batch, day and instrument drift as possible nuisance sources."@en ;
+        cd:narration "Keep the physical process and measurement distinct. Both experiments change controlled inputs, generate a response and compare its size and uncertainty."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
-    ex:l10-item-types-heading a cd:SceneItem ;
+    ex:l10-item-questions-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
         cd:language "en" ;
         cd:position 1 ;
         cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-types .
+        cd:selectsResource ex:l10-heading-questions .
 
-    ex:l10-item-types-media a cd:SceneItem ;
+    ex:l10-item-questions-media a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 2 ;
         cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-types .
+        cd:selectsResource ex:l10-media-questions .
 
-    ex:l10-item-types-reference-13 a cd:SceneItem ;
+    ex:l10-scene-questions a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-questions-heading, ex:l10-item-questions-media ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:narration "Ask whether reduction can be increased, how much an increase in temperature buys, and whether the improvement depends on the chosen reaction time."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-one-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-one .
+
+    ex:l10-item-one-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-one .
+
+    ex:l10-scene-one a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-one-heading, ex:l10-item-one-media ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:narration "These five synthetic illustrative measurements vary temperature from 20 to 40 °C at 20 min and pH 7. They orient us to the trend. The main analysis later uses a separately defined 12-run teaching dataset."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-line-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-line .
+
+    ex:l10-item-line-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-line .
+
+    ex:l10-item-line-formula a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:FormulaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:latex" ;
+        cd:selectsResource ex:l10-formula-line ;
+        cd:revealAtStage 2 ;
+        cd:revealOn ex:l10-media-line .
+
+    ex:l10-scene-line a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-line-heading, ex:l10-item-line-media, ex:l10-item-line-formula ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:narration "The fitted line passes through 60% at 30 °C and rises 0.8 percentage points per K in this illustrative trace. The vertical segments run from prediction to measurement. The slope is the change in fitted response, not a count of measurements."@en ;
+        cd:teachingSceneType cd:WorkedCalculationSlide .
+
+    ex:l10-item-surface-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-surface .
+
+    ex:l10-item-surface-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-surface .
+
+    ex:l10-item-surface-reference-5 a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 3 ;
         cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-13 .
+        cd:selectsResource ex:l10-reference-5 .
 
-    ex:l10-item-types-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-types .
-
-    ex:l10-scene-types a cd:SceneDefinition ;
+    ex:l10-scene-surface a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-types-heading, ex:l10-item-types-media, ex:l10-item-types-reference-13, ex:l10-item-types-takeaway ;
-        cd:hasSource ex:l10-source-13, ex:l10-source-teaching ;
-        cd:narration "Time and solvent fraction are quantitative. Intermediate values and distances have physical meaning. Cartridge type is categorical. A numeric code can distinguish cartridge types without imposing a meaningful midpoint or distance. In the Level 7 water-treatment example, NOM, phosphate and ozone were alternative levels of one factor. They do not constitute three switchable treatments."@en ;
-        cd:teachingSceneType cd:InterpretationSlide .
+        cd:hasSceneItem ex:l10-item-surface-heading, ex:l10-item-surface-media, ex:l10-item-surface-reference-5 ;
+        cd:hasSource ex:l10-source-5, ex:l10-source-teaching ;
+        cd:narration "The additive illustration starts with the middle-temperature line at fixed time, then varies time. At each fixed time the temperature slopes are parallel. Adding time shifts the lines and produces a plane."@en ;
+        cd:teachingSceneType cd:ExplorationSlide .
 
-    ex:l10-item-recall-heading a cd:SceneItem ;
+    ex:l10-item-interaction-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
         cd:language "en" ;
         cd:position 1 ;
         cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-recall .
+        cd:selectsResource ex:l10-heading-interaction .
 
-    ex:l10-item-recall-media a cd:SceneItem ;
+    ex:l10-item-interaction-media a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 2 ;
         cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-recall .
+        cd:selectsResource ex:l10-media-interaction .
 
-    ex:l10-item-recall-reference-1 a cd:SceneItem ;
+    ex:l10-item-interaction-formula a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:FormulaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:latex" ;
+        cd:selectsResource ex:l10-formula-interaction ;
+        cd:revealAtStage 1 ;
+        cd:revealOn ex:l10-media-interaction .
+
+    ex:l10-item-interaction-reference-14 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-14 .
+
+    ex:l10-scene-interaction a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-interaction-heading, ex:l10-item-interaction-media, ex:l10-item-interaction-formula, ex:l10-item-interaction-reference-14 ;
+        cd:hasSource ex:l10-source-14, ex:l10-source-teaching ;
+        cd:narration "The additive and bilinear views use the same axes and baseline. Changing the product coefficient changes the surface and the paired fixed-time slopes. A fixed-time slice remains a straight line. These are model variants."@en ;
+        cd:teachingSceneType cd:WorkedCalculationSlide .
+
+    ex:l10-item-cube-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-cube .
+
+    ex:l10-item-cube-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-cube .
+
+    ex:l10-scene-cube a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-cube-heading, ex:l10-item-cube-media ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:narration "The third axis is an input, pH. Response is represented by colour in the factor cube, and a pH slice can be shown as a temperature-time response surface. Colours here illustrate variation only, without asserting a pH response model."@en ;
+        cd:teachingSceneType cd:ExplorationSlide .
+
+    ex:l10-item-count-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-count .
+
+    ex:l10-item-count-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-count .
+
+    ex:l10-item-count-reference-3 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-3 .
+
+    ex:l10-scene-count a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-count-heading, ex:l10-item-count-media, ex:l10-item-count-reference-3 ;
+        cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
+        cd:narration "Five temperatures are crossed with five times, then with five pH settings. Predict the next count before revealing it. There are 5, 25 and 125 different settings."@en ;
+        cd:teachingSceneType cd:ExplorationSlide .
+
+    ex:l10-item-repeat-count-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-repeat-count .
+
+    ex:l10-item-repeat-count-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-repeat-count .
+
+    ex:l10-item-repeat-count-reference-4 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-4 .
+
+    ex:l10-scene-repeat-count a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-repeat-count-heading, ex:l10-item-repeat-count-media, ex:l10-item-repeat-count-reference-4 ;
+        cd:hasSource ex:l10-source-4, ex:l10-source-teaching ;
+        cd:narration "A planned point specifies a condition. Three separate preparations at that condition give three observations; three measurements of one sample do not. The 125 conditions give 375 independent runs."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-budget-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-budget .
+
+    ex:l10-item-budget-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-budget .
+
+    ex:l10-item-budget-reference-2 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-2 .
+
+    ex:l10-scene-budget a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-budget-heading, ex:l10-item-budget-media, ex:l10-item-budget-reference-2 ;
+        cd:hasSource ex:l10-source-2, ex:l10-source-teaching ;
+        cd:narration "Decide which features of the response matter before fixing the number of levels. A straight change and a bend require different information. A smaller design is justified by a narrower question about model form."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-doe-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-doe .
+
+    ex:l10-item-doe-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-doe .
+
+    ex:l10-item-doe-reference-1 a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
@@ -191,20 +443,76 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-1 .
 
-    ex:l10-item-recall-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-recall .
-
-    ex:l10-scene-recall a cd:SceneDefinition ;
+    ex:l10-scene-doe a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-recall-heading, ex:l10-item-recall-media, ex:l10-item-recall-reference-1, ex:l10-item-recall-takeaway ;
+        cd:hasSceneItem ex:l10-item-doe-heading, ex:l10-item-doe-media, ex:l10-item-doe-reference-1 ;
         cd:hasSource ex:l10-source-1, ex:l10-source-teaching ;
-        cd:narration "The Level 8 multiple-regression example measured three concentrations at each of two temperatures. Six combinations supplied rows. The additive model then supplied the intercept and two predictor columns. Here we make both decisions explicitly before collecting any measurements."@en ;
+        cd:narration "Design of experiments sets levels, combinations, independent repeats and execution order to answer a defined question. Fit and model checks turn those measurements into a decision about the process."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-support-line-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-support-line .
+
+    ex:l10-item-support-line-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-support-line .
+
+    ex:l10-item-support-line-reference-11 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-11 .
+
+    ex:l10-scene-support-line a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-support-line-heading, ex:l10-item-support-line-media, ex:l10-item-support-line-reference-11 ;
+        cd:hasSource ex:l10-source-11, ex:l10-source-teaching ;
+        cd:narration "Two distinct temperature settings identify a line. With two observations and two coefficients, there is no residual degree of freedom. A third observation can be a new preparation at an existing setting. A different level also informs about shape."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-plane-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-plane .
+
+    ex:l10-item-plane-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-plane .
+
+    ex:l10-item-plane-reference-2 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-2 .
+
+    ex:l10-scene-plane a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-plane-heading, ex:l10-item-plane-media, ex:l10-item-plane-reference-2 ;
+        cd:hasSource ex:l10-source-2, ex:l10-source-teaching ;
+        cd:narration "For an additive two-factor model, an intercept and two distinct slopes require three independent columns. Three noncollinear conditions can provide them. Three collinear points leave a direction unobserved."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-ofat-heading a cd:SceneItem ;
@@ -231,30 +539,44 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-2 .
 
-    ex:l10-item-ofat-question a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-question-ofat .
-
-    ex:l10-item-ofat-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-ofat ;
-        cd:revealAtStage 2 ;
-        cd:revealOn ex:l10-media-ofat .
-
     ex:l10-scene-ofat a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-ofat-heading, ex:l10-item-ofat-media, ex:l10-item-ofat-reference-2, ex:l10-item-ofat-question, ex:l10-item-ofat-takeaway ;
+        cd:hasSceneItem ex:l10-item-ofat-heading, ex:l10-item-ofat-media, ex:l10-item-ofat-reference-2 ;
         cd:hasSource ex:l10-source-2, ex:l10-source-teaching ;
-        cd:narration "From the low–low baseline, change just A and then just B. These three conditions provide no observation of the high–high corner. Under an additive model the observed cell means would predict 54% there, but the constructed high–high mean is 74%. The four-condition factorial adds one distinct condition in this comparison. Other budgets and scientific questions need not favor a full factorial."@en ;
+        cd:narration "The first three corner means are 46, 54 and 58%. Additivity implies 46 + 8 + 12 = 66% at the fourth. The fourth mean is 82%. The gain of 8 pp at short time contrasts with 24 pp at long time."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-saturated-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-saturated .
+
+    ex:l10-item-saturated-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-saturated .
+
+    ex:l10-item-saturated-reference-12 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-12 .
+
+    ex:l10-scene-saturated a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-saturated-heading, ex:l10-item-saturated-media, ex:l10-item-saturated-reference-12 ;
+        cd:hasSource ex:l10-source-12, ex:l10-source-teaching ;
+        cd:narration "Four independent corner rows identify four coefficients; observing one at each corner leaves no residual degrees of freedom. Adding one independently measured centre leaves one. That single discrepancy cannot by itself separate curvature and random error or provide precise inference."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-cross-heading a cd:SceneItem ;
@@ -281,49 +603,31 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-3 .
 
-    ex:l10-item-cross-question a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-question-cross .
-
-    ex:l10-item-cross-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-cross ;
-        cd:revealAtStage 2 ;
-        cd:revealOn ex:l10-media-cross .
-
     ex:l10-scene-cross a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-cross-heading, ex:l10-item-cross-media, ex:l10-item-cross-reference-3, ex:l10-item-cross-question, ex:l10-item-cross-takeaway ;
+        cd:hasSceneItem ex:l10-item-cross-heading, ex:l10-item-cross-media, ex:l10-item-cross-reference-3 ;
         cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
-        cd:narration "Use the two A levels at B low. Repeat the pair at B high. Label the four conditions C1 through C4 in standard order, with A changing fastest. The diagram and table use the same labels throughout."@en ;
+        cd:narration "Choose every low-high combination of temperature, time and pH. This gives eight corners. With three independent repeats at each and three centre runs the total is 27, versus 375 for three factors with five levels each. The plans address different model forms. On the eight corners the main-only, two-factor-interaction and full models use 4, 7 and 8 coefficients respectively."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
-    ex:l10-item-cube-heading a cd:SceneItem ;
+    ex:l10-item-slice-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
         cd:language "en" ;
         cd:position 1 ;
         cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-cube .
+        cd:selectsResource ex:l10-heading-slice .
 
-    ex:l10-item-cube-media a cd:SceneItem ;
+    ex:l10-item-slice-media a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 2 ;
         cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-cube .
+        cd:selectsResource ex:l10-media-slice .
 
-    ex:l10-item-cube-reference-3 a cd:SceneItem ;
+    ex:l10-item-slice-reference-3 a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
@@ -331,137 +635,13 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-3 .
 
-    ex:l10-item-cube-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-cube ;
-        cd:revealAtStage 1 ;
-        cd:revealOn ex:l10-media-cube .
-
-    ex:l10-scene-cube a cd:SceneDefinition ;
+    ex:l10-scene-slice a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-cube-heading, ex:l10-item-cube-media, ex:l10-item-cube-reference-3, ex:l10-item-cube-takeaway ;
+        cd:hasSceneItem ex:l10-item-slice-heading, ex:l10-item-slice-media, ex:l10-item-slice-reference-3 ;
         cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
-        cd:narration "A third independent two-level factor adds another layer with the same four A–B settings. The layer labels represent levels of C. Scan across the two layers to count all eight combinations."@en ;
-        cd:teachingSceneType cd:InterpretationSlide .
-
-    ex:l10-item-count-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-count .
-
-    ex:l10-item-count-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-count .
-
-    ex:l10-item-count-formula a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:FormulaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-count .
-
-    ex:l10-item-count-reference-3 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-3 .
-
-    ex:l10-item-count-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-count .
-
-    ex:l10-scene-count a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-count-heading, ex:l10-item-count-media, ex:l10-item-count-formula, ex:l10-item-count-reference-3, ex:l10-item-count-takeaway ;
-        cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
-        cd:narration "Multiply the number of levels of every factor to count the conditions. With the same number of independent preparations per condition, multiply again by the number of replicates. Additional centre runs are counted separately."@en ;
-        cd:teachingSceneType cd:WorkedCalculationSlide .
-
-    ex:l10-item-order-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-order .
-
-    ex:l10-item-order-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-order .
-
-    ex:l10-item-order-reference-4 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-4 .
-
-    ex:l10-item-order-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-order ;
-        cd:revealAtStage 1 ;
-        cd:revealOn ex:l10-media-order .
-
-    ex:l10-scene-order a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-order-heading, ex:l10-item-order-media, ex:l10-item-order-reference-4, ex:l10-item-order-takeaway ;
-        cd:hasSource ex:l10-source-4, ex:l10-source-teaching ;
-        cd:narration "Standard order makes a design auditable. Before execution, label the twelve independently prepared aliquots as C1-R1 through C4-R3, assign settings and generate an order with a random-number generator. The displayed sequence is a seeded illustration, not a report of a real run. Randomization helps prevent time trends from consistently tracking factor levels. It does not fix infeasible combinations or remove the need to account for known batches."@en ;
-        cd:teachingSceneType cd:InterpretationSlide .
-
-    ex:l10-item-chapter-model-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-chapter-model .
-
-    ex:l10-item-chapter-model-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-chapter-model .
-
-    ex:l10-scene-chapter-model a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-chapter-model-heading, ex:l10-item-chapter-model-media ;
-        cd:hasSource ex:l10-source-teaching ;
-        cd:narration "How do twelve recovery values determine four coefficients?"@en ;
-        cd:teachingSceneType cd:ChapterSlide .
+        cd:narration "From now on pH is held at 7. Crossing five temperature and five time levels, each with three runs, costs 75 runs. Crossing two levels of each plus three centre checks costs 15. This comparison keeps pH and the number of factors fixed."@en ;
+        cd:teachingSceneType cd:ExplorationSlide .
 
     ex:l10-item-coding-heading a cd:SceneItem ;
         cd:authoredResource true ;
@@ -489,31 +669,85 @@
         cd:revealAtStage 1 ;
         cd:revealOn ex:l10-media-coding .
 
-    ex:l10-item-coding-reference-13 a cd:SceneItem ;
+    ex:l10-item-coding-reference-2 a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 4 ;
         cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-13 .
-
-    ex:l10-item-coding-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-coding ;
-        cd:revealAtStage 1 ;
-        cd:revealOn ex:l10-media-coding .
+        cd:selectsResource ex:l10-reference-2 .
 
     ex:l10-scene-coding a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-coding-heading, ex:l10-item-coding-media, ex:l10-item-coding-formula, ex:l10-item-coding-reference-13, ex:l10-item-coding-takeaway ;
-        cd:hasSource ex:l10-source-13, ex:l10-source-teaching ;
-        cd:narration "Subtract the midpoint and divide by half the range of each quantitative factor. Mixing time has midpoint 10 min and half-range 5 min. The methanol fraction has midpoint 45% and half-range 15 percentage points. Reporting the code alone conceals the range over which effects apply."@en ;
+        cd:hasSceneItem ex:l10-item-coding-heading, ex:l10-item-coding-media, ex:l10-item-coding-formula, ex:l10-item-coding-reference-2 ;
+        cd:hasSource ex:l10-source-2, ex:l10-source-teaching ;
+        cd:narration "Subtract the centre and divide by the half-span. One temperature code unit is 10 K and one time code unit is 10 min. The response remains expressed in percent."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
+
+    ex:l10-item-corners-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-corners .
+
+    ex:l10-item-corners-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-corners .
+
+    ex:l10-item-corners-reference-3 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-3 .
+
+    ex:l10-scene-corners a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-corners-heading, ex:l10-item-corners-media, ex:l10-item-corners-reference-3 ;
+        cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
+        cd:narration "The selected location C3 is 20 °C and 30 min at pH 7. The same row holds the codes −1 and +1. A varies fastest in standard order."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-intercept-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-intercept .
+
+    ex:l10-item-intercept-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-intercept .
+
+    ex:l10-item-intercept-reference-2 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-2 .
+
+    ex:l10-scene-intercept a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-intercept-heading, ex:l10-item-intercept-media, ex:l10-item-intercept-reference-2 ;
+        cd:hasSource ex:l10-source-2, ex:l10-source-teaching ;
+        cd:narration "The plan specifies settings and rows. Choosing an intercept adds a column of ones to represent the common model term. These ones are not another experimental setting."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-matrix-heading a cd:SceneItem ;
         cd:authoredResource true ;
@@ -538,7 +772,7 @@
         cd:position 3 ;
         cd:selectionPath "cd:latex" ;
         cd:selectsResource ex:l10-formula-matrix ;
-        cd:revealAtStage 2 ;
+        cd:revealAtStage 1 ;
         cd:revealOn ex:l10-media-matrix .
 
     ex:l10-item-matrix-reference-3 a cd:SceneItem ;
@@ -549,23 +783,45 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-3 .
 
-    ex:l10-item-matrix-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-matrix ;
-        cd:revealAtStage 2 ;
-        cd:revealOn ex:l10-media-matrix .
-
     ex:l10-scene-matrix a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-matrix-heading, ex:l10-item-matrix-media, ex:l10-item-matrix-formula, ex:l10-item-matrix-reference-3, ex:l10-item-matrix-takeaway ;
+        cd:hasSceneItem ex:l10-item-matrix-heading, ex:l10-item-matrix-media, ex:l10-item-matrix-formula, ex:l10-item-matrix-reference-3 ;
         cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
-        cd:narration "NIST calls the factor-value table the design table and the extended table the model or analysis matrix. Level 8 used design matrix for regression X. Here the run table supplies x_A and x_B. For the model, prepend an intercept column and multiply the factor codes within each row to get the interaction column. Predict the product for C3 before revealing it."@en ;
+        cd:narration "The interaction column is the rowwise product of temperature and time codes. For C3 the product is −1. A complete three-factor model would have columns 1, A, B, C, AB, AC, BC and ABC."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
+
+    ex:l10-item-order-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-order .
+
+    ex:l10-item-order-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-order .
+
+    ex:l10-item-order-reference-4 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-4 .
+
+    ex:l10-scene-order a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-order-heading, ex:l10-item-order-media, ex:l10-item-order-reference-4 ;
+        cd:hasSource ex:l10-source-4, ex:l10-source-teaching ;
+        cd:narration "Standard order labels the combinations. Randomize the twelve independent corner runs. Interleave three planned centre checks to observe the interior over time. Each run starts with a new reactor preparation."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-observations-heading a cd:SceneItem ;
         cd:authoredResource true ;
@@ -575,137 +831,21 @@
         cd:selectionPath "skos:prefLabel@en" ;
         cd:selectsResource ex:l10-heading-observations .
 
-    ex:l10-item-observations-table a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:TableRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:hasTableRow" ;
-        cd:selectsResource ex:l10-table-observations .
-
-    ex:l10-item-observations-reference-4 a cd:SceneItem ;
+    ex:l10-item-observations-media a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
-        cd:position 3 ;
+        cd:position 2 ;
         cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-4 .
-
-    ex:l10-item-observations-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-observations .
+        cd:selectsResource ex:l10-media-observations .
 
     ex:l10-scene-observations a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-observations-heading, ex:l10-item-observations-table, ex:l10-item-observations-reference-4, ex:l10-item-observations-takeaway ;
-        cd:hasSource ex:l10-source-4, ex:l10-source-teaching ;
-        cd:narration "Show one row per independent aliquot. The response values are constructed for teaching, with three observations per condition. The four cell means explain the fitted response but they are not the twelve observations needed for the error calculation. A compressed mean analysis must preserve weights and within-cell scatter."@en ;
+        cd:hasSceneItem ex:l10-item-observations-heading, ex:l10-item-observations-media ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:narration "Each row is an independent reactor preparation at one specified end time. Multiple preparations share settings and model rows, yet supply distinct responses. Three other preparations at the centre are held aside for checking."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
-
-    ex:l10-item-model-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-model .
-
-    ex:l10-item-model-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-model .
-
-    ex:l10-item-model-formula a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:FormulaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-model .
-
-    ex:l10-item-model-reference-5 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-5 .
-
-    ex:l10-item-model-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-model .
-
-    ex:l10-scene-model a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-model-heading, ex:l10-item-model-media, ex:l10-item-model-formula, ex:l10-item-model-reference-5, ex:l10-item-model-takeaway ;
-        cd:hasSource ex:l10-source-5, ex:l10-source-teaching ;
-        cd:narration "The model is linear in the four unknown coefficients. The intercept sets the average response at the coded origin. The main terms describe changes in A and B, and the product term allows one factor’s slope to vary with the other. The signed codes and their product are known before fitting."@en ;
-        cd:teachingSceneType cd:WorkedCalculationSlide .
-
-    ex:l10-item-gram-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-gram .
-
-    ex:l10-item-gram-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-gram .
-
-    ex:l10-item-gram-formula a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:FormulaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-gram ;
-        cd:revealAtStage 1 ;
-        cd:revealOn ex:l10-media-gram .
-
-    ex:l10-item-gram-reference-3 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-3 .
-
-    ex:l10-item-gram-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-gram ;
-        cd:revealAtStage 1 ;
-        cd:revealOn ex:l10-media-gram .
-
-    ex:l10-scene-gram a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-gram-heading, ex:l10-item-gram-media, ex:l10-item-gram-formula, ex:l10-item-gram-reference-3, ex:l10-item-gram-takeaway ;
-        cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
-        cd:narration "Multiply the intercept column by the A column row by row. For one observation per corner, the products are −1, +1, −1, +1. Three aliquots per corner repeat this pattern, so their sum is still zero. Every column has a squared length of twelve. The other cross-products vanish by the same balance."@en ;
-        cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-fit-heading a cd:SceneItem ;
         cd:authoredResource true ;
@@ -741,22 +881,54 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-3 .
 
-    ex:l10-item-fit-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-fit ;
-        cd:revealAtStage 3 ;
-        cd:revealOn ex:l10-media-fit .
-
     ex:l10-scene-fit a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-fit-heading, ex:l10-item-fit-media, ex:l10-item-fit-formula, ex:l10-item-fit-reference-3, ex:l10-item-fit-takeaway ;
+        cd:hasSceneItem ex:l10-item-fit-heading, ex:l10-item-fit-media, ex:l10-item-fit-formula, ex:l10-item-fit-reference-3 ;
         cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
-        cd:narration "Track the six positive and six negative contributions from the A column. Their subtotals are 408 and 312; the dot product is 96. Balance makes each squared column length twelve, so the A coefficient is 8 pp. Read the other coefficients from the final table."@en ;
+        cd:narration "Balance gives XᵀX = 12I₄. At high temperature the six values sum to 408, and at low temperature they sum to 312. The signed difference is 96; dividing by twelve gives 8 pp per code unit. The four cross-products are 720, 96, 120 and 48, giving 60, 8, 10 and 4."@en ;
+        cd:teachingSceneType cd:WorkedCalculationSlide .
+
+    ex:l10-item-prediction-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-prediction .
+
+    ex:l10-item-prediction-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-prediction .
+
+    ex:l10-item-prediction-formula a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:FormulaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:latex" ;
+        cd:selectsResource ex:l10-formula-prediction ;
+        cd:revealAtStage 1 ;
+        cd:revealOn ex:l10-media-prediction .
+
+    ex:l10-item-prediction-reference-16 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-16 .
+
+    ex:l10-scene-prediction a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-prediction-heading, ex:l10-item-prediction-media, ex:l10-item-prediction-formula, ex:l10-item-prediction-reference-16 ;
+        cd:hasSource ex:l10-source-16, ex:l10-source-teaching ;
+        cd:narration "C2 uses 40 °C and 10 min, hence +1, −1 and −1 in the model columns. The fit gives 60 + 8 − 10 − 4 = 54%. The independently observed C2 values are 51, 54 and 57%."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-residuals-heading a cd:SceneItem ;
@@ -782,476 +954,82 @@
         cd:position 3 ;
         cd:selectionPath "cd:latex" ;
         cd:selectsResource ex:l10-formula-residuals ;
-        cd:revealAtStage 2 ;
+        cd:revealAtStage 1 ;
         cd:revealOn ex:l10-media-residuals .
 
-    ex:l10-item-residuals-reference-14 a cd:SceneItem ;
+    ex:l10-item-residuals-reference-11 a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 4 ;
         cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-14 .
-
-    ex:l10-item-residuals-reference-16 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-16 .
-
-    ex:l10-item-residuals-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 6 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-residuals ;
-        cd:revealAtStage 2 ;
-        cd:revealOn ex:l10-media-residuals .
+        cd:selectsResource ex:l10-reference-11 .
 
     ex:l10-scene-residuals a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-residuals-heading, ex:l10-item-residuals-media, ex:l10-item-residuals-formula, ex:l10-item-residuals-reference-14, ex:l10-item-residuals-reference-16, ex:l10-item-residuals-takeaway ;
-        cd:hasSource ex:l10-source-14, ex:l10-source-16, ex:l10-source-teaching ;
-        cd:narration "The fitted model predicts 60 + 8x_A + x_B + 5x_Ax_B. C2 has A high and B low, giving codes +1, −1 and product −1. Its fitted recovery is 62%. The first independent C2 recovery was 59%, so the residual is −3 pp. The complete residual pattern produces SSE = 72 pp²."@en ;
+        cd:hasSceneItem ex:l10-item-residuals-heading, ex:l10-item-residuals-media, ex:l10-item-residuals-formula, ex:l10-item-residuals-reference-11 ;
+        cd:hasSource ex:l10-source-11, ex:l10-source-teaching ;
+        cd:narration "C2-R1 gives 51 − 54 = −3 pp. All four cells have residuals −3, 0, +3. SSE is 72 pp²; with 12 observations and four coefficients, MSE is 9 pp² on eight error df. The corner-fit residuals are pure within-condition error here."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
-    ex:l10-item-effect-heading a cd:SceneItem ;
+    ex:l10-item-diagnostics-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
         cd:language "en" ;
         cd:position 1 ;
         cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-effect .
+        cd:selectsResource ex:l10-heading-diagnostics .
 
-    ex:l10-item-effect-media a cd:SceneItem ;
+    ex:l10-item-diagnostics-media a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 2 ;
         cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-effect .
+        cd:selectsResource ex:l10-media-diagnostics .
 
-    ex:l10-item-effect-formula a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:FormulaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-effect .
-
-    ex:l10-item-effect-reference-5 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-5 .
-
-    ex:l10-item-effect-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-effect .
-
-    ex:l10-scene-effect a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-effect-heading, ex:l10-item-effect-media, ex:l10-item-effect-formula, ex:l10-item-effect-reference-5, ex:l10-item-effect-takeaway ;
-        cd:hasSource ex:l10-source-5, ex:l10-source-teaching ;
-        cd:narration "A low averages 52% over both B levels. A high averages 68%. Their difference is 16 percentage points. Moving from −1 to +1 changes the coded A predictor by two. Balance cancels the B and AB contributions in this marginal contrast. Use high minus low for the DOE effect. The NIST glossary uses half this contrast in its entry for Effect. The intercept 60 is the grand mean and is never doubled."@en ;
-        cd:teachingSceneType cd:WorkedCalculationSlide .
-
-    ex:l10-item-interaction-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-interaction .
-
-    ex:l10-item-interaction-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-interaction .
-
-    ex:l10-item-interaction-reference-5 a cd:SceneItem ;
+    ex:l10-item-diagnostics-reference-11 a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 3 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-5 .
-
-    ex:l10-item-interaction-reference-14 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-14 .
-
-    ex:l10-item-interaction-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-interaction .
-
-    ex:l10-scene-interaction a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-interaction-heading, ex:l10-item-interaction-media, ex:l10-item-interaction-reference-5, ex:l10-item-interaction-reference-14, ex:l10-item-interaction-takeaway ;
-        cd:hasSource ex:l10-source-5, ex:l10-source-14, ex:l10-source-teaching ;
-        cd:narration "The live diagram holds the intercept and main coefficients at 60, 8 and 1. Adjust only the interaction coefficient. With it at zero both lines rise by 16 percentage points. At the fitted value of five they rise by 6 and 26 percentage points. All displayed endpoints are model predictions. Only the fitted setting coincides with all four constructed cell means."@en ;
-        cd:teachingSceneType cd:ExplorationSlide .
-
-    ex:l10-item-interaction-comparison-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-interaction-comparison .
-
-    ex:l10-item-interaction-comparison-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-interaction-comparison .
-
-    ex:l10-item-interaction-comparison-reference-14 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-14 .
-
-    ex:l10-item-interaction-comparison-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-interaction-comparison .
-
-    ex:l10-scene-interaction-comparison a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-interaction-comparison-heading, ex:l10-item-interaction-comparison-media, ex:l10-item-interaction-comparison-reference-14, ex:l10-item-interaction-comparison-takeaway ;
-        cd:hasSource ex:l10-source-14, ex:l10-source-teaching ;
-        cd:narration "Hold the intercept and both main coefficients fixed. On the left both lines rise by 16 pp. On the right the low-methanol line rises by 6 pp and the high-methanol line rises by 26 pp. Compare equal axis scales. The additive illustration fixes the other coefficients at their full-model values, which also equal the reduced-model estimates here because the design is balanced."@en ;
-        cd:teachingSceneType cd:InterpretationSlide .
-
-    ex:l10-item-simple-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-simple .
-
-    ex:l10-item-simple-table a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:TableRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:hasTableRow" ;
-        cd:selectsResource ex:l10-table-simple .
-
-    ex:l10-item-simple-formula a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:FormulaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-simple .
-
-    ex:l10-item-simple-reference-14 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-14 .
-
-    ex:l10-item-simple-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-simple .
-
-    ex:l10-scene-simple a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-simple-heading, ex:l10-item-simple-table, ex:l10-item-simple-formula, ex:l10-item-simple-reference-14, ex:l10-item-simple-takeaway ;
-        cd:hasSource ex:l10-source-14, ex:l10-source-teaching ;
-        cd:narration "Ask whether the average B effect of +2 percentage points means B has little effect at either A setting. At A low, increasing B changes the mean from 56% to 48%. At A high it changes 62% to 74%. The opposite directions explain the small average. Nonparallel lines can indicate interaction without crossing. Geometry describes the estimated pattern rather than supplying a significance test."@en ;
-        cd:teachingSceneType cd:WorkedCalculationSlide .
-
-    ex:l10-item-difference-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-difference .
-
-    ex:l10-item-difference-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-difference .
-
-    ex:l10-item-difference-formula a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:FormulaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-difference ;
-        cd:revealAtStage 1 ;
-        cd:revealOn ex:l10-media-difference .
-
-    ex:l10-item-difference-reference-5 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-5 .
-
-    ex:l10-item-difference-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-difference ;
-        cd:revealAtStage 1 ;
-        cd:revealOn ex:l10-media-difference .
-
-    ex:l10-scene-difference a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-difference-heading, ex:l10-item-difference-media, ex:l10-item-difference-formula, ex:l10-item-difference-reference-5, ex:l10-item-difference-takeaway ;
-        cd:hasSource ex:l10-source-5, ex:l10-source-teaching ;
-        cd:narration "The A effect is 6 at B low and 26 at B high. The difference of these changes is 20 percentage points, which is four times the AB coefficient. The conventional AB effect is twice the coefficient, or 10 percentage points. Keeping these three numbers separate avoids a factor-of-two error."@en ;
-        cd:teachingSceneType cd:WorkedCalculationSlide .
-
-    ex:l10-item-hierarchy-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-hierarchy .
-
-    ex:l10-item-hierarchy-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-hierarchy .
-
-    ex:l10-item-hierarchy-reference-5 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-5 .
-
-    ex:l10-item-hierarchy-reference-8 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-8 .
-
-    ex:l10-item-hierarchy-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-hierarchy .
-
-    ex:l10-scene-hierarchy a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-hierarchy-heading, ex:l10-item-hierarchy-media, ex:l10-item-hierarchy-reference-5, ex:l10-item-hierarchy-reference-8, ex:l10-item-hierarchy-takeaway ;
-        cd:hasSource ex:l10-source-5, ex:l10-source-8, ex:l10-source-teaching ;
-        cd:narration "The conditional A slope is the A coefficient plus the AB coefficient times the B code. The average B test addresses the B coefficient at the coded reference, and its small average can coexist with an interaction. Hierarchy retains dependent lower-order terms for interpretation and protects predictions from artificial constraints caused by a change of origin."@en ;
-        cd:teachingSceneType cd:InterpretationSlide .
-
-    ex:l10-item-chapter-tests-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-chapter-tests .
-
-    ex:l10-item-chapter-tests-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-chapter-tests .
-
-    ex:l10-scene-chapter-tests a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-chapter-tests-heading, ex:l10-item-chapter-tests-media ;
-        cd:hasSource ex:l10-source-teaching ;
-        cd:narration "Which changes are distinguishable from experimental error?"@en ;
-        cd:teachingSceneType cd:ChapterSlide .
-
-    ex:l10-item-saturated-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-saturated .
-
-    ex:l10-item-saturated-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-saturated .
-
-    ex:l10-item-saturated-reference-4 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-4 .
-
-    ex:l10-item-saturated-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-saturated .
-
-    ex:l10-scene-saturated a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-saturated-heading, ex:l10-item-saturated-media, ex:l10-item-saturated-reference-4, ex:l10-item-saturated-takeaway ;
-        cd:hasSource ex:l10-source-4, ex:l10-source-teaching ;
-        cd:narration "Four independent observations at four corners and a full four-parameter model give full rank, but a saturated fit has no residual degrees of freedom. Exact interpolation is guaranteed by flexibility. It provides neither a residual variance nor ordinary coefficient t or F tests. Removing interactions merely to obtain an error estimate changes the assumptions."@en ;
-        cd:teachingSceneType cd:InterpretationSlide .
-
-    ex:l10-item-repeat-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-repeat .
-
-    ex:l10-item-repeat-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-repeat .
-
-    ex:l10-item-repeat-formula a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:FormulaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-repeat ;
-        cd:revealAtStage 1 ;
-        cd:revealOn ex:l10-media-repeat .
-
-    ex:l10-item-repeat-reference-6 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-6 .
-
-    ex:l10-item-repeat-reference-11 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 5 ;
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-11 .
 
-    ex:l10-item-repeat-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 6 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-repeat ;
-        cd:revealAtStage 1 ;
-        cd:revealOn ex:l10-media-repeat .
-
-    ex:l10-scene-repeat a cd:SceneDefinition ;
+    ex:l10-scene-diagnostics a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-repeat-heading, ex:l10-item-repeat-media, ex:l10-item-repeat-formula, ex:l10-item-repeat-reference-6, ex:l10-item-repeat-reference-11, ex:l10-item-repeat-takeaway ;
-        cd:hasSource ex:l10-source-6, ex:l10-source-11, ex:l10-source-teaching ;
-        cd:narration "The replicated model has twelve response values and four fitted cell means. Each group of three contributes two independent residual contrasts. Each contributes 18 to the squared residuals in these constructed teaching data. Dividing 72 by eight yields MSE 9 pp². The residual standard deviation is 3 pp."@en ;
-        cd:teachingSceneType cd:WorkedCalculationSlide .
+        cd:hasSceneItem ex:l10-item-diagnostics-heading, ex:l10-item-diagnostics-media, ex:l10-item-diagnostics-reference-11 ;
+        cd:hasSource ex:l10-source-11, ex:l10-source-teaching ;
+        cd:narration "The linked observation C2-R1 has the same residual in each plot. All four sampled settings have a fitted cell mean. The three separately planned centre values 57, 60 and 63% average 60%, the fitted prediction at the centre. This is one local check, with no claim about unobserved interior settings."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
 
-    ex:l10-item-se-heading a cd:SceneItem ;
+    ex:l10-item-intervals-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
         cd:language "en" ;
         cd:position 1 ;
         cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-se .
+        cd:selectsResource ex:l10-heading-intervals .
 
-    ex:l10-item-se-media a cd:SceneItem ;
+    ex:l10-item-intervals-media a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 2 ;
         cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-se .
+        cd:selectsResource ex:l10-media-intervals .
 
-    ex:l10-item-se-formula a cd:SceneItem ;
+    ex:l10-item-intervals-formula a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:FormulaRole ;
         cd:language "en" ;
         cd:position 3 ;
         cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-se .
+        cd:selectsResource ex:l10-formula-intervals .
 
-    ex:l10-item-se-reference-6 a cd:SceneItem ;
+    ex:l10-item-intervals-reference-6 a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
@@ -1259,68 +1037,12 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-6 .
 
-    ex:l10-item-se-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-se .
-
-    ex:l10-scene-se a cd:SceneDefinition ;
+    ex:l10-scene-intervals a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-se-heading, ex:l10-item-se-media, ex:l10-item-se-formula, ex:l10-item-se-reference-6, ex:l10-item-se-takeaway ;
+        cd:hasSceneItem ex:l10-item-intervals-heading, ex:l10-item-intervals-media, ex:l10-item-intervals-formula, ex:l10-item-intervals-reference-6 ;
         cd:hasSource ex:l10-source-6, ex:l10-source-teaching ;
-        cd:narration "The classical covariance estimate depends on residual MSE and the inverse cross-product. Its diagonal is 9/12 for all four coefficients. Taking the square root gives 0.866 pp per coefficient. Multiplying the coefficient by two to report an effect also multiplies its standard error by two. More independently replicated rows at constant noise reduce the standard error for this plan."@en ;
-        cd:teachingSceneType cd:WorkedCalculationSlide .
-
-    ex:l10-item-t-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-t .
-
-    ex:l10-item-t-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-t .
-
-    ex:l10-item-t-formula a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:FormulaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-t .
-
-    ex:l10-item-t-reference-6 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-6 .
-
-    ex:l10-item-t-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-t .
-
-    ex:l10-scene-t a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-t-heading, ex:l10-item-t-media, ex:l10-item-t-formula, ex:l10-item-t-reference-6, ex:l10-item-t-takeaway ;
-        cd:hasSource ex:l10-source-6, ex:l10-source-teaching ;
-        cd:narration "Test a preselected coefficient against zero using the estimate divided by its standard error. With eight residual degrees of freedom, B has t = 1.155 and two-sided p = 0.282. Its conventional effect interval is approximately [−1.994, 5.994] pp. A and AB have two-sided p approximately 0.0000153 and 0.000418. Exact inference assumes a suitable linear mean and independent, mean-zero, homoscedastic normal errors. These constructed values cannot validate those assumptions."@en ;
+        cd:narration "At the two coded levels the estimates are 16, 20 and 8 pp. Their standard errors are 1.732 pp, with eight error df. The individual 95% intervals all exclude zero. They presume independent, normally distributed, constant-variance errors and a suitable mean model."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-nested-heading a cd:SceneItem ;
@@ -1357,130 +1079,136 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-15 .
 
-    ex:l10-item-nested-takeaway a cd:SceneItem ;
+    ex:l10-item-nested-reference-19 a cd:SceneItem ;
         cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
+        cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-nested ;
-        cd:revealAtStage 1 ;
-        cd:revealOn ex:l10-media-nested .
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-19 .
 
     ex:l10-scene-nested a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-nested-heading, ex:l10-item-nested-media, ex:l10-item-nested-formula, ex:l10-item-nested-reference-15, ex:l10-item-nested-takeaway ;
-        cd:hasSource ex:l10-source-15, ex:l10-source-teaching ;
-        cd:narration "The additive model restricts AB to zero. Its SSE is 372 compared with 72, so the one-restriction partial F is 33.33 with 1 and 8 degrees of freedom. This equals the square of the AB t statistic from the full model. To test the B family together, compare the A-only mean model with the full model. SSE rises to 384 and two terms are constrained, giving F = 17.33 and p approximately 0.00124. Individual nonsignificance does not establish that a joint restriction is appropriate. These are planned comparisons; choosing tests after viewing the results is exploratory."@en ;
+        cd:hasSceneItem ex:l10-item-nested-heading, ex:l10-item-nested-media, ex:l10-item-nested-formula, ex:l10-item-nested-reference-15, ex:l10-item-nested-reference-19 ;
+        cd:hasSource ex:l10-source-15, ex:l10-source-19, ex:l10-source-teaching ;
+        cd:narration "On the same 12 runs, the additive SSE is 264 and the full SSE is 72. The extra mean square is 192/1 and the full residual mean square is 72/8. F(1,8) = 21.33, p ≈ 0.00171. In this one-restriction comparison F equals t squared. Retain the product term in the reactor model."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
-    ex:l10-item-global-heading a cd:SceneItem ;
+    ex:l10-item-hierarchy-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
         cd:language "en" ;
         cd:position 1 ;
         cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-global .
+        cd:selectsResource ex:l10-heading-hierarchy .
 
-    ex:l10-item-global-media a cd:SceneItem ;
+    ex:l10-item-hierarchy-media a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 2 ;
         cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-global .
+        cd:selectsResource ex:l10-media-hierarchy .
 
-    ex:l10-item-global-formula a cd:SceneItem ;
+    ex:l10-item-hierarchy-reference-7 a cd:SceneItem ;
         cd:authoredResource true ;
-        cd:communicativeRole cd:FormulaRole ;
+        cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 3 ;
-        cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-global ;
-        cd:revealAtStage 1 ;
-        cd:revealOn ex:l10-media-global .
-
-    ex:l10-item-global-reference-15 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-15 .
-
-    ex:l10-item-global-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-global ;
-        cd:revealAtStage 1 ;
-        cd:revealOn ex:l10-media-global .
-
-    ex:l10-scene-global a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-global-heading, ex:l10-item-global-media, ex:l10-item-global-formula, ex:l10-item-global-reference-15, ex:l10-item-global-takeaway ;
-        cd:hasSource ex:l10-source-15, ex:l10-source-teaching ;
-        cd:narration "Compare the full model with an intercept-only fit. The centred total sum of squares is 1152. The extra sum of squares is 1080, across three degrees of freedom. The global F statistic is (1080/3)/(72/8) = 40. Orthogonality partitions the explained sum into 768 for A, 12 for B and 300 for AB. This is the crossed-factor ANOVA decomposition of the same OLS fit."@en ;
-        cd:teachingSceneType cd:WorkedCalculationSlide .
-
-    ex:l10-item-intervals-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-intervals .
-
-    ex:l10-item-intervals-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-intervals .
-
-    ex:l10-item-intervals-formula a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:FormulaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-intervals .
-
-    ex:l10-item-intervals-reference-7 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 4 ;
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-7 .
 
-    ex:l10-item-intervals-reference-8 a cd:SceneItem ;
+    ex:l10-scene-hierarchy a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-hierarchy-heading, ex:l10-item-hierarchy-media, ex:l10-item-hierarchy-reference-7 ;
+        cd:hasSource ex:l10-source-7, ex:l10-source-teaching ;
+        cd:narration "A temperature effect is meaningful at a specified time. The product term changes it across times. Retain temperature and time as parent terms. A high p-value would not prove negligible effect or justify deleting a parent. Data-driven simplification is exploratory."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-units-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-units .
+
+    ex:l10-item-units-media a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
-        cd:position 5 ;
+        cd:position 2 ;
         cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-8 .
+        cd:selectsResource ex:l10-media-units .
 
-    ex:l10-item-intervals-takeaway a cd:SceneItem ;
+    ex:l10-item-units-formula a cd:SceneItem ;
         cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
+        cd:communicativeRole cd:FormulaRole ;
         cd:language "en" ;
-        cd:position 6 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-intervals .
+        cd:position 3 ;
+        cd:selectionPath "cd:latex" ;
+        cd:selectsResource ex:l10-formula-units ;
+        cd:revealAtStage 1 ;
+        cd:revealOn ex:l10-media-units .
 
-    ex:l10-scene-intervals a cd:SceneDefinition ;
+    ex:l10-item-units-reference-18 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-18 .
+
+    ex:l10-scene-units a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-intervals-heading, ex:l10-item-intervals-media, ex:l10-item-intervals-formula, ex:l10-item-intervals-reference-7, ex:l10-item-intervals-reference-8, ex:l10-item-intervals-takeaway ;
-        cd:hasSource ex:l10-source-7, ex:l10-source-8, ex:l10-source-teaching ;
-        cd:narration "Suppose changes smaller than 5 percentage points would not justify changing our process. This is an illustrative decision threshold, not a universal analytical standard. The A interval [12.006, 19.994] is entirely above +5. The AB interval [6.006, 13.994] lies above +5 for the conventional interaction contrast. The B interval [−1.994, 5.994] crosses zero and the assumed +5 boundary. It supports neither a demonstrated average change nor an equivalence conclusion."@en ;
+        cd:hasSceneItem ex:l10-item-units-heading, ex:l10-item-units-media, ex:l10-item-units-formula, ex:l10-item-units-reference-18 ;
+        cd:hasSource ex:l10-source-18, ex:l10-source-teaching ;
+        cd:narration "A code step of one corresponds to 10 K. At the middle time the fitted temperature change is 8 pp per code unit, or 0.8 pp/K. From low to high is two units, so the conventional temperature effect is 16 pp. The centred coefficients in physical units are 0.8 pp/K, 1 pp/min and 0.04 pp/(K·min)."@en ;
+        cd:teachingSceneType cd:WorkedCalculationSlide .
+
+    ex:l10-item-delta-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-delta .
+
+    ex:l10-item-delta-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-delta .
+
+    ex:l10-item-delta-formula a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:FormulaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:latex" ;
+        cd:selectsResource ex:l10-formula-delta ;
+        cd:revealAtStage 2 ;
+        cd:revealOn ex:l10-media-delta .
+
+    ex:l10-item-delta-reference-18 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-18 .
+
+    ex:l10-scene-delta a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-delta-heading, ex:l10-item-delta-media, ex:l10-item-delta-formula, ex:l10-item-delta-reference-18 ;
+        cd:hasSource ex:l10-source-18, ex:l10-source-teaching ;
+        cd:narration "At 20 min and pH 7, moving from 30 to 37 °C is a move from 0 to 0.7 on the temperature code. The two fitted responses are 60.0 and 65.6%. The predicted gain is 5.6 percentage points."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-conditional-heading a cd:SceneItem ;
@@ -1499,279 +1227,21 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-media-conditional .
 
-    ex:l10-item-conditional-formula a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:FormulaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-conditional .
-
-    ex:l10-item-conditional-reference-7 a cd:SceneItem ;
+    ex:l10-item-conditional-reference-14 a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
-        cd:position 4 ;
+        cd:position 3 ;
         cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-7 .
-
-    ex:l10-item-conditional-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-conditional .
+        cd:selectsResource ex:l10-reference-14 .
 
     ex:l10-scene-conditional a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-conditional-heading, ex:l10-item-conditional-media, ex:l10-item-conditional-formula, ex:l10-item-conditional-reference-7, ex:l10-item-conditional-takeaway ;
-        cd:hasSource ex:l10-source-7, ex:l10-source-teaching ;
-        cd:narration "For fixed A, B combines a main coefficient and an interaction coefficient. In this orthogonal example their estimated covariance is zero, giving a conditional contrast standard error of 2.449 pp. The approximate 95% intervals are [−13.65, −2.35] pp at A low and [6.35, 17.65] pp at A high. These are pointwise intervals for planned conditional changes. The high-A interval clears the assumed +5 margin. At low A the fitted direction is down, but its interval straddles −5."@en ;
-        cd:teachingSceneType cd:WorkedCalculationSlide .
-
-    ex:l10-item-eta-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-eta .
-
-    ex:l10-item-eta-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-eta .
-
-    ex:l10-item-eta-formula a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:FormulaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-eta .
-
-    ex:l10-item-eta-reference-6 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-6 .
-
-    ex:l10-item-eta-reference-8 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-8 .
-
-    ex:l10-item-eta-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 6 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-eta .
-
-    ex:l10-scene-eta a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-eta-heading, ex:l10-item-eta-media, ex:l10-item-eta-formula, ex:l10-item-eta-reference-6, ex:l10-item-eta-reference-8, ex:l10-item-eta-takeaway ;
-        cd:hasSource ex:l10-source-6, ex:l10-source-8, ex:l10-source-teaching ;
-        cd:narration "In this orthogonal model, the A sum of squares is twelve times the square of eight, or 768. Divide by the centred total of 1152 for η² = 0.667. For partial η² use the term sum plus the residual sum in the denominator, giving 768/840 = 0.914. The intercept is excluded from the decomposition. Neither these ratios nor overall R² replace the effect and its original units."@en ;
-        cd:teachingSceneType cd:WorkedCalculationSlide .
-
-    ex:l10-item-chapter-curvature-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-chapter-curvature .
-
-    ex:l10-item-chapter-curvature-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-chapter-curvature .
-
-    ex:l10-scene-chapter-curvature a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-chapter-curvature-heading, ex:l10-item-chapter-curvature-media ;
-        cd:hasSource ex:l10-source-teaching ;
-        cd:narration "Which extra measurements separate the two quadratic terms?"@en ;
-        cd:teachingSceneType cd:ChapterSlide .
-
-    ex:l10-item-squares-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-squares .
-
-    ex:l10-item-squares-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-squares .
-
-    ex:l10-item-squares-formula a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:FormulaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-squares .
-
-    ex:l10-item-squares-reference-9 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-9 .
-
-    ex:l10-item-squares-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-squares ;
-        cd:revealAtStage 2 ;
-        cd:revealOn ex:l10-media-squares .
-
-    ex:l10-scene-squares a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-squares-heading, ex:l10-item-squares-media, ex:l10-item-squares-formula, ex:l10-item-squares-reference-9, ex:l10-item-squares-takeaway ;
-        cd:hasSource ex:l10-source-9, ex:l10-source-teaching ;
-        cd:narration "Propose adding pure quadratics. At the corners, every code is −1 or +1, so both squared columns are one. Ask which columns are identical before revealing the answer. Repeated rows cannot resolve the resulting rank four of the proposed six-column matrix."@en ;
-        cd:teachingSceneType cd:WorkedCalculationSlide .
-
-    ex:l10-item-center-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-center .
-
-    ex:l10-item-center-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-center .
-
-    ex:l10-item-center-formula a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:FormulaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-center ;
-        cd:revealAtStage 2 ;
-        cd:revealOn ex:l10-media-center .
-
-    ex:l10-item-center-reference-12 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-12 .
-
-    ex:l10-item-center-question a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-question-center .
-
-    ex:l10-item-center-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 6 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-center ;
-        cd:revealAtStage 2 ;
-        cd:revealOn ex:l10-media-center .
-
-    ex:l10-scene-center a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-center-heading, ex:l10-item-center-media, ex:l10-item-center-formula, ex:l10-item-center-reference-12, ex:l10-item-center-question, ex:l10-item-center-takeaway ;
-        cd:hasSource ex:l10-source-12, ex:l10-source-teaching ;
-        cd:narration "At the centre both square columns become zero while the intercept stays one. This raises the rank to five. The expected corner average minus the expected centre equals the sum of the two pure-quadratic coefficients. Opposite curvature contributions may cancel. For a single factor the two ends and the centre suffice for one quadratic. In practice choose centre runs and their placement for the scientific purpose, rather than copying a universal number of replicates."@en ;
-        cd:teachingSceneType cd:WorkedCalculationSlide .
-
-    ex:l10-item-three-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-three .
-
-    ex:l10-item-three-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-three .
-
-    ex:l10-item-three-formula a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:FormulaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-three ;
-        cd:revealAtStage 2 ;
-        cd:revealOn ex:l10-media-three .
-
-    ex:l10-item-three-reference-10 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-10 .
-
-    ex:l10-item-three-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-three ;
-        cd:revealAtStage 2 ;
-        cd:revealOn ex:l10-media-three .
-
-    ex:l10-scene-three a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-three-heading, ex:l10-item-three-media, ex:l10-item-three-formula, ex:l10-item-three-reference-10, ex:l10-item-three-takeaway ;
-        cd:hasSource ex:l10-source-10, ex:l10-source-teaching ;
-        cd:narration "Set both quantitative factors at −1, 0 and +1 and cross all nine combinations. Along an edge midpoint one square is zero and the other is one. The quadratic columns therefore separate. The six-column second-order model differs from a saturated nine-cell mean model. Raw square columns are not orthogonal to the intercept. Our symmetric code differs from the 0, 1, 2 example in the NIST handbook."@en ;
-        cd:teachingSceneType cd:WorkedCalculationSlide .
+        cd:hasSceneItem ex:l10-item-conditional-heading, ex:l10-item-conditional-media, ex:l10-item-conditional-reference-14 ;
+        cd:hasSource ex:l10-source-14, ex:l10-source-teaching ;
+        cd:narration "At pH 7, the same horizontal 7 K shift yields 2.8 pp at 10 min, 5.6 pp at 20 min and 8.4 pp at 30 min. The temperature slope differs across the three time slices. In each case compare two fitted values within the studied range."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-shape-heading a cd:SceneItem ;
         cd:authoredResource true ;
@@ -1797,28 +1267,100 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-9 .
 
-    ex:l10-item-shape-reference-12 a cd:SceneItem ;
+    ex:l10-scene-shape a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-shape-heading, ex:l10-item-shape-media, ex:l10-item-shape-reference-9 ;
+        cd:hasSource ex:l10-source-9, ex:l10-source-teaching ;
+        cd:narration "Different mean curves can share the two endpoints of a fixed-time slice. The two surfaces illustrate this with equal corner values. An interaction changes straight section slopes, whereas a pure quadratic term bends the sections."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-center-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-center .
+
+    ex:l10-item-center-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-center .
+
+    ex:l10-item-center-formula a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:FormulaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:latex" ;
+        cd:selectsResource ex:l10-formula-center .
+
+    ex:l10-item-center-reference-9 a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 4 ;
         cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-12 .
+        cd:selectsResource ex:l10-reference-9 .
 
-    ex:l10-item-shape-takeaway a cd:SceneItem ;
+    ex:l10-item-center-reference-12 a cd:SceneItem ;
         cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
+        cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-shape .
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-12 .
 
-    ex:l10-scene-shape a cd:SceneDefinition ;
+    ex:l10-scene-center a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-shape-heading, ex:l10-item-shape-media, ex:l10-item-shape-reference-9, ex:l10-item-shape-reference-12, ex:l10-item-shape-takeaway ;
+        cd:hasSceneItem ex:l10-item-center-heading, ex:l10-item-center-media, ex:l10-item-center-formula, ex:l10-item-center-reference-9, ex:l10-item-center-reference-12 ;
         cd:hasSource ex:l10-source-9, ex:l10-source-12, ex:l10-source-teaching ;
-        cd:narration "Hold B fixed and move along A. In the product-only surface all slices are straight, but their slopes may differ. Add A² and each slice bends along A. A fixed term such as x_A² is known from the design, so its unknown coefficient still enters linearly."@en ;
+        cd:narration "At each corner [1, xT², xt²] is [1, 1, 1]; at the shared centre it becomes [1, 0, 0]. The whole six-column matrix goes from rank 4 to 5. The two quadratic columns remain identical and opposite curvatures can cancel. In the one-factor case three distinct levels do identify a quadratic, but three observations have zero error df."@en ;
+        cd:teachingSceneType cd:WorkedCalculationSlide .
+
+    ex:l10-item-three-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-three .
+
+    ex:l10-item-three-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-three .
+
+    ex:l10-item-three-reference-9 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-9 .
+
+    ex:l10-item-three-reference-10 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-10 .
+
+    ex:l10-scene-three a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-three-heading, ex:l10-item-three-media, ex:l10-item-three-reference-9, ex:l10-item-three-reference-10 ;
+        cd:hasSource ex:l10-source-9, ex:l10-source-10, ex:l10-source-teaching ;
+        cd:narration "Cross all three levels of temperature and time at pH 7. At code (0,+1) the squares are (0,1), while (+1,0) has (1,0). The complete 9×6 matrix has rank 6. Replication remains a separate choice."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-exit-heading a cd:SceneItem ;
@@ -1837,45 +1379,19 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-media-exit .
 
-    ex:l10-item-exit-reference-3 a cd:SceneItem ;
+    ex:l10-item-exit-reference-1 a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 3 ;
         cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-3 .
-
-    ex:l10-item-exit-reference-7 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-7 .
-
-    ex:l10-item-exit-reference-11 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-11 .
-
-    ex:l10-item-exit-takeaway a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 6 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l10-cue-exit ;
-        cd:revealAtStage 1 ;
-        cd:revealOn ex:l10-media-exit .
+        cd:selectsResource ex:l10-reference-1 .
 
     ex:l10-scene-exit a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-exit-heading, ex:l10-item-exit-media, ex:l10-item-exit-reference-3, ex:l10-item-exit-reference-7, ex:l10-item-exit-reference-11, ex:l10-item-exit-takeaway ;
-        cd:hasSource ex:l10-source-3, ex:l10-source-7, ex:l10-source-11, ex:l10-source-teaching ;
-        cd:narration "To estimate a two-factor interaction, use all four corners and replicate the independent experiment to estimate error. To distinguish separate quantitative curvatures, add the missing combinations of the full three-level plan. At two levels each additional factor doubles the number of distinct settings. This growth motivates the next appointment."@en ;
+        cd:hasSceneItem ex:l10-item-exit-heading, ex:l10-item-exit-media, ex:l10-item-exit-reference-1 ;
+        cd:hasSource ex:l10-source-1, ex:l10-source-teaching ;
+        cd:narration "To estimate the change in reactor reduction at a stated time and pH, cross the chosen temperature and time levels with independent repeats and check the model. To distinguish pure curvatures use intermediate levels. Transfer the question to ESI-MS and identify its own response and factor ranges."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 }

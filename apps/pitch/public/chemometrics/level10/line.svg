@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-group="line" data-teaching-stage-mode="exclusive">
+<title>The illustrative least-squares line changes eight percentage points per ten kelvin. Vertical residuals connect predictions and measurements.</title>
+<g data-svg-stage="0" display="none">
+<line x1="154" y1="95" x2="154" y2="367" stroke="#697883" stroke-width="2" />
+<line x1="154" y1="367" x2="786" y2="367" stroke="#697883" stroke-width="2" />
+<text x="154" y="78" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Reduction (%)</text>
+<line x1="154" y1="367.0" x2="786" y2="367.0" stroke="#697883" stroke-width="1" />
+<text x="146" y="373.0" font-size="17" text-anchor="end" fill="#697883" font-weight="400">40</text>
+<line x1="154" y1="307.8695652173913" x2="786" y2="307.8695652173913" stroke="#697883" stroke-width="1" />
+<text x="146" y="313.8695652173913" font-size="17" text-anchor="end" fill="#697883" font-weight="400">50</text>
+<line x1="154" y1="248.7391304347826" x2="786" y2="248.7391304347826" stroke="#697883" stroke-width="1" />
+<text x="146" y="254.7391304347826" font-size="17" text-anchor="end" fill="#697883" font-weight="400">60</text>
+<line x1="154" y1="189.6086956521739" x2="786" y2="189.6086956521739" stroke="#697883" stroke-width="1" />
+<text x="146" y="195.6086956521739" font-size="17" text-anchor="end" fill="#697883" font-weight="400">70</text>
+<line x1="154" y1="130.47826086956522" x2="786" y2="130.47826086956522" stroke="#697883" stroke-width="1" />
+<text x="146" y="136.47826086956522" font-size="17" text-anchor="end" fill="#697883" font-weight="400">80</text>
+<text x="154.0" y="393" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">20</text>
+<text x="470.0" y="393" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">30</text>
+<text x="786.0" y="393" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">40</text>
+<text x="470.0" y="424" font-size="22" text-anchor="middle" fill="currentColor" font-weight="400">Temperature (°C)</text>
+<circle cx="154.0" cy="301.95652173913044" r="7" fill="#13677e" />
+<circle cx="312.0" cy="260.5652173913044" r="7" fill="#13677e" />
+<circle cx="470.0" cy="248.7391304347826" r="7" fill="#13677e" />
+<circle cx="628.0" cy="236.91304347826087" r="7" fill="#13677e" />
+<circle cx="786.0" cy="195.52173913043478" r="7" fill="#13677e" />
+<text x="993" y="55" font-size="23" text-anchor="end" fill="#5c3a98" font-weight="700">20 min · pH 7</text>
+<text x="987" y="458" font-size="19" text-anchor="end" fill="#697883" font-weight="400">Synthetic measurements</text>
+</g>
+<g data-svg-stage="1" display="none">
+<line x1="154" y1="95" x2="154" y2="367" stroke="#697883" stroke-width="2" />
+<line x1="154" y1="367" x2="786" y2="367" stroke="#697883" stroke-width="2" />
+<text x="154" y="78" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Reduction (%)</text>
+<line x1="154" y1="367.0" x2="786" y2="367.0" stroke="#697883" stroke-width="1" />
+<text x="146" y="373.0" font-size="17" text-anchor="end" fill="#697883" font-weight="400">40</text>
+<line x1="154" y1="307.8695652173913" x2="786" y2="307.8695652173913" stroke="#697883" stroke-width="1" />
+<text x="146" y="313.8695652173913" font-size="17" text-anchor="end" fill="#697883" font-weight="400">50</text>
+<line x1="154" y1="248.7391304347826" x2="786" y2="248.7391304347826" stroke="#697883" stroke-width="1" />
+<text x="146" y="254.7391304347826" font-size="17" text-anchor="end" fill="#697883" font-weight="400">60</text>
+<line x1="154" y1="189.6086956521739" x2="786" y2="189.6086956521739" stroke="#697883" stroke-width="1" />
+<text x="146" y="195.6086956521739" font-size="17" text-anchor="end" fill="#697883" font-weight="400">70</text>
+<line x1="154" y1="130.47826086956522" x2="786" y2="130.47826086956522" stroke="#697883" stroke-width="1" />
+<text x="146" y="136.47826086956522" font-size="17" text-anchor="end" fill="#697883" font-weight="400">80</text>
+<text x="154.0" y="393" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">20</text>
+<text x="470.0" y="393" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">30</text>
+<text x="786.0" y="393" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">40</text>
+<text x="470.0" y="424" font-size="22" text-anchor="middle" fill="currentColor" font-weight="400">Temperature (°C)</text>
+<circle cx="154.0" cy="301.95652173913044" r="7" fill="#13677e" />
+<circle cx="312.0" cy="260.5652173913044" r="7" fill="#13677e" />
+<circle cx="470.0" cy="248.7391304347826" r="7" fill="#13677e" />
+<circle cx="628.0" cy="236.91304347826087" r="7" fill="#13677e" />
+<circle cx="786.0" cy="195.52173913043478" r="7" fill="#13677e" />
+<line x1="154.0" y1="296.04347826086956" x2="786.0" y2="201.43478260869566" stroke="#5c3a98" stroke-width="4" />
+<text x="993" y="55" font-size="23" text-anchor="end" fill="#5c3a98" font-weight="700">20 min · pH 7</text>
+<text x="987" y="458" font-size="19" text-anchor="end" fill="#697883" font-weight="400">Synthetic measurements</text>
+</g>
+<g data-svg-stage="2">
+<line x1="154" y1="95" x2="154" y2="367" stroke="#697883" stroke-width="2" />
+<line x1="154" y1="367" x2="786" y2="367" stroke="#697883" stroke-width="2" />
+<text x="154" y="78" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Reduction (%)</text>
+<line x1="154" y1="367.0" x2="786" y2="367.0" stroke="#697883" stroke-width="1" />
+<text x="146" y="373.0" font-size="17" text-anchor="end" fill="#697883" font-weight="400">40</text>
+<line x1="154" y1="307.8695652173913" x2="786" y2="307.8695652173913" stroke="#697883" stroke-width="1" />
+<text x="146" y="313.8695652173913" font-size="17" text-anchor="end" fill="#697883" font-weight="400">50</text>
+<line x1="154" y1="248.7391304347826" x2="786" y2="248.7391304347826" stroke="#697883" stroke-width="1" />
+<text x="146" y="254.7391304347826" font-size="17" text-anchor="end" fill="#697883" font-weight="400">60</text>
+<line x1="154" y1="189.6086956521739" x2="786" y2="189.6086956521739" stroke="#697883" stroke-width="1" />
+<text x="146" y="195.6086956521739" font-size="17" text-anchor="end" fill="#697883" font-weight="400">70</text>
+<line x1="154" y1="130.47826086956522" x2="786" y2="130.47826086956522" stroke="#697883" stroke-width="1" />
+<text x="146" y="136.47826086956522" font-size="17" text-anchor="end" fill="#697883" font-weight="400">80</text>
+<text x="154.0" y="393" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">20</text>
+<text x="470.0" y="393" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">30</text>
+<text x="786.0" y="393" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">40</text>
+<text x="470.0" y="424" font-size="22" text-anchor="middle" fill="currentColor" font-weight="400">Temperature (°C)</text>
+<circle cx="154.0" cy="301.95652173913044" r="7" fill="#13677e" />
+<circle cx="312.0" cy="260.5652173913044" r="7" fill="#13677e" />
+<circle cx="470.0" cy="248.7391304347826" r="7" fill="#13677e" />
+<circle cx="628.0" cy="236.91304347826087" r="7" fill="#13677e" />
+<circle cx="786.0" cy="195.52173913043478" r="7" fill="#13677e" />
+<line x1="154.0" y1="296.04347826086956" x2="786.0" y2="201.43478260869566" stroke="#5c3a98" stroke-width="4" />
+<line x1="154.0" y1="296.04347826086956" x2="154.0" y2="301.95652173913044" stroke="#a14518" stroke-width="3" />
+<line x1="312.0" y1="272.3913043478261" x2="312.0" y2="260.5652173913044" stroke="#a14518" stroke-width="3" />
+<line x1="470.0" y1="248.7391304347826" x2="470.0" y2="248.7391304347826" stroke="#a14518" stroke-width="3" />
+<line x1="628.0" y1="225.08695652173913" x2="628.0" y2="236.91304347826087" stroke="#a14518" stroke-width="3" />
+<line x1="786.0" y1="201.43478260869566" x2="786.0" y2="195.52173913043478" stroke="#a14518" stroke-width="3" />
+<line x1="248.8" y1="281.8521739130435" x2="564.8" y2="281.8521739130435" stroke="#13677e" stroke-width="3" />
+<polygon points="564.8,281.9 552.8,276.9 552.8,286.9" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<line x1="564.8" y1="281.8521739130435" x2="564.8" y2="234.54782608695655" stroke="#a14518" stroke-width="3" />
+<polygon points="564.8,234.5 559.8,246.5 569.8,246.5" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="375.2" y="292.04347826086956" font-size="19" text-anchor="middle" fill="#13677e" font-weight="700">10 K</text>
+<text x="574.8" y="260.5652173913044" font-size="19" text-anchor="start" fill="#a14518" font-weight="400">8 pp</text>
+<text x="993" y="55" font-size="23" text-anchor="end" fill="#5c3a98" font-weight="700">20 min · pH 7</text>
+<text x="987" y="458" font-size="19" text-anchor="end" fill="#697883" font-weight="400">Synthetic measurements</text>
+</g>
+</svg>

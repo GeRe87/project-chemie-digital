@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="support-line" data-teaching-stage-mode="exclusive">
+<title>Two distinct points determine a straight line. A new independent observation supplies one residual degree of freedom.</title>
+<g data-svg-stage="0" display="none">
+<line x1="130" y1="105" x2="130" y2="374" stroke="#697883" stroke-width="2" />
+<line x1="130" y1="374" x2="700" y2="374" stroke="#697883" stroke-width="2" />
+<text x="130" y="88" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Reduction (%)</text>
+<line x1="130" y1="374.0" x2="700" y2="374.0" stroke="#697883" stroke-width="1" />
+<text x="122" y="380.0" font-size="17" text-anchor="end" fill="#697883" font-weight="400">40</text>
+<line x1="130" y1="315.52173913043475" x2="700" y2="315.52173913043475" stroke="#697883" stroke-width="1" />
+<text x="122" y="321.52173913043475" font-size="17" text-anchor="end" fill="#697883" font-weight="400">50</text>
+<line x1="130" y1="257.04347826086956" x2="700" y2="257.04347826086956" stroke="#697883" stroke-width="1" />
+<text x="122" y="263.04347826086956" font-size="17" text-anchor="end" fill="#697883" font-weight="400">60</text>
+<line x1="130" y1="198.56521739130434" x2="700" y2="198.56521739130434" stroke="#697883" stroke-width="1" />
+<text x="122" y="204.56521739130434" font-size="17" text-anchor="end" fill="#697883" font-weight="400">70</text>
+<line x1="130" y1="140.08695652173913" x2="700" y2="140.08695652173913" stroke="#697883" stroke-width="1" />
+<text x="122" y="146.08695652173913" font-size="17" text-anchor="end" fill="#697883" font-weight="400">80</text>
+<text x="130.0" y="400" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">20</text>
+<text x="415.0" y="400" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">30</text>
+<text x="700.0" y="400" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">40</text>
+<text x="415.0" y="431" font-size="22" text-anchor="middle" fill="currentColor" font-weight="400">Temperature (°C)</text>
+<line x1="130.0" y1="303.82608695652175" x2="700.0" y2="210.26086956521738" stroke="#13677e" stroke-width="4" />
+<circle cx="130.0" cy="303.82608695652175" r="8" fill="#13677e" />
+<circle cx="700.0" cy="210.26086956521738" r="8" fill="#13677e" />
+<text x="746" y="180" font-size="29" text-anchor="start" fill="#13677e" font-weight="700">n = 2, p = 2</text>
+<text x="746" y="233" font-size="27" text-anchor="start" fill="#a14518" font-weight="400">n − p = 0</text>
+</g>
+<g data-svg-stage="1">
+<line x1="130" y1="105" x2="130" y2="374" stroke="#697883" stroke-width="2" />
+<line x1="130" y1="374" x2="700" y2="374" stroke="#697883" stroke-width="2" />
+<text x="130" y="88" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Reduction (%)</text>
+<line x1="130" y1="374.0" x2="700" y2="374.0" stroke="#697883" stroke-width="1" />
+<text x="122" y="380.0" font-size="17" text-anchor="end" fill="#697883" font-weight="400">40</text>
+<line x1="130" y1="315.52173913043475" x2="700" y2="315.52173913043475" stroke="#697883" stroke-width="1" />
+<text x="122" y="321.52173913043475" font-size="17" text-anchor="end" fill="#697883" font-weight="400">50</text>
+<line x1="130" y1="257.04347826086956" x2="700" y2="257.04347826086956" stroke="#697883" stroke-width="1" />
+<text x="122" y="263.04347826086956" font-size="17" text-anchor="end" fill="#697883" font-weight="400">60</text>
+<line x1="130" y1="198.56521739130434" x2="700" y2="198.56521739130434" stroke="#697883" stroke-width="1" />
+<text x="122" y="204.56521739130434" font-size="17" text-anchor="end" fill="#697883" font-weight="400">70</text>
+<line x1="130" y1="140.08695652173913" x2="700" y2="140.08695652173913" stroke="#697883" stroke-width="1" />
+<text x="122" y="146.08695652173913" font-size="17" text-anchor="end" fill="#697883" font-weight="400">80</text>
+<text x="130.0" y="400" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">20</text>
+<text x="415.0" y="400" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">30</text>
+<text x="700.0" y="400" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">40</text>
+<text x="415.0" y="431" font-size="22" text-anchor="middle" fill="currentColor" font-weight="400">Temperature (°C)</text>
+<line x1="130.0" y1="303.82608695652175" x2="700.0" y2="210.26086956521738" stroke="#13677e" stroke-width="4" />
+<circle cx="130.0" cy="303.82608695652175" r="8" fill="#13677e" />
+<circle cx="700.0" cy="210.26086956521738" r="8" fill="#13677e" />
+<circle cx="415.0" cy="239.5" r="8" fill="#a14518" />
+<line x1="415.0" y1="257.04347826086956" x2="415.0" y2="239.5" stroke="#a14518" stroke-width="4" />
+<text x="746" y="180" font-size="29" text-anchor="start" fill="#13677e" font-weight="700">n = 3, p = 2</text>
+<text x="746" y="233" font-size="27" text-anchor="start" fill="#a14518" font-weight="400">n − p = 1</text>
+</g>
+</svg>

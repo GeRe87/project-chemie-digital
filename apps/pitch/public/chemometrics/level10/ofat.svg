@@ -1,59 +1,74 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-group="ofat" data-teaching-stage-mode="exclusive">
-<title>A baseline and two single-factor changes imply 54% if additive. The absent high-high combination has constructed mean 74%.</title>
+<title>Three corner means imply 66 percent at the fourth under additivity. The observed synthetic mean is 82 percent.</title>
 <g data-svg-stage="0" display="none">
-<text x="57" y="110" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B high</text>
-<text x="57" y="290" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B low</text>
-<text x="345" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A low</text>
-<text x="689" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A high</text>
-<rect x="202" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="345" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C1</text>
-<text x="345" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">56% recovery</text>
-<rect x="546" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="689" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C2</text>
-<text x="689" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">62% recovery</text>
-<rect x="202" y="73" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="345" y="114" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C3</text>
-<text x="345" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">48% recovery</text>
-<rect x="546" y="73" width="286" height="113" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
-<text x="689" y="114" font-size="30" text-anchor="middle" fill="#697883" font-weight="700">C4</text>
-<text x="689" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">unmeasured</text>
+<line x1="90" y1="374" x2="545" y2="374" stroke="#13677e" stroke-width="3" />
+<polygon points="545.0,374.0 533.0,369.0 533.0,379.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<line x1="90" y1="374" x2="90" y2="69" stroke="#a14518" stroke-width="3" />
+<polygon points="90.0,69.0 85.0,81.0 95.0,81.0" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="536" y="404" font-size="22" text-anchor="start" fill="#13677e" font-weight="400">T (°C)</text>
+<text x="59" y="60" font-size="22" text-anchor="start" fill="#a14518" font-weight="400">t (min)</text>
+<polygon points="114.0,367.0 490.0,367.0 490.0,123.0 114.0,123.0" fill="#697883" stroke="#697883" fill-opacity="0.045" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="114.0" cy="367.0" r="10" fill="#13677e" />
+<text x="130.0" y="373.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C1  46%</text>
+<circle cx="490.0" cy="367.0" r="10" fill="#13677e" />
+<text x="506.0" y="373.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C2  54%</text>
+<circle cx="114.0" cy="123.0" r="10" fill="#13677e" />
+<text x="130.0" y="129.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C3  58%</text>
+<circle cx="490.0" cy="123.0" r="10" fill="none" stroke="#697883" stroke-width="3"/>
+<text x="506.0" y="129.0" font-size="21" text-anchor="start" fill="#697883" font-weight="700">C4</text>
+<text x="114" y="405" font-size="21" text-anchor="middle" fill="#13677e" font-weight="400">20</text>
+<text x="490" y="405" font-size="21" text-anchor="middle" fill="#13677e" font-weight="400">40</text>
+<text x="78" y="372" font-size="19" text-anchor="end" fill="#a14518" font-weight="400">10</text>
+<text x="78" y="129" font-size="19" text-anchor="end" fill="#a14518" font-weight="400">30</text>
+<text x="650" y="154" font-size="31" text-anchor="start" fill="#a14518" font-weight="700">Predict C4?</text>
 </g>
 <g data-svg-stage="1" display="none">
-<text x="57" y="110" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B high</text>
-<text x="57" y="290" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B low</text>
-<text x="345" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A low</text>
-<text x="689" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A high</text>
-<rect x="202" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="345" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C1</text>
-<text x="345" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">56% recovery</text>
-<rect x="546" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="689" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C2</text>
-<text x="689" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">62% recovery</text>
-<rect x="202" y="73" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="345" y="114" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C3</text>
-<text x="345" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">48% recovery</text>
-<rect x="546" y="73" width="286" height="113" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
-<text x="689" y="114" font-size="30" text-anchor="middle" fill="#697883" font-weight="700">C4</text>
-<text x="689" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">unmeasured</text>
-<text x="500" y="451" font-size="26" text-anchor="middle" fill="#a14518" font-weight="700">If additive: 56 + (62 − 56) + (48 − 56) = 54%</text>
+<line x1="90" y1="374" x2="545" y2="374" stroke="#13677e" stroke-width="3" />
+<polygon points="545.0,374.0 533.0,369.0 533.0,379.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<line x1="90" y1="374" x2="90" y2="69" stroke="#a14518" stroke-width="3" />
+<polygon points="90.0,69.0 85.0,81.0 95.0,81.0" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="536" y="404" font-size="22" text-anchor="start" fill="#13677e" font-weight="400">T (°C)</text>
+<text x="59" y="60" font-size="22" text-anchor="start" fill="#a14518" font-weight="400">t (min)</text>
+<polygon points="114.0,367.0 490.0,367.0 490.0,123.0 114.0,123.0" fill="#697883" stroke="#697883" fill-opacity="0.045" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="114.0" cy="367.0" r="10" fill="#13677e" />
+<text x="130.0" y="373.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C1  46%</text>
+<circle cx="490.0" cy="367.0" r="10" fill="#13677e" />
+<text x="506.0" y="373.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C2  54%</text>
+<circle cx="114.0" cy="123.0" r="10" fill="#13677e" />
+<text x="130.0" y="129.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C3  58%</text>
+<circle cx="490.0" cy="123.0" r="10" fill="none" stroke="#697883" stroke-width="3"/>
+<text x="506.0" y="129.0" font-size="21" text-anchor="start" fill="#697883" font-weight="700">C4</text>
+<text x="114" y="405" font-size="21" text-anchor="middle" fill="#13677e" font-weight="400">20</text>
+<text x="490" y="405" font-size="21" text-anchor="middle" fill="#13677e" font-weight="400">40</text>
+<text x="78" y="372" font-size="19" text-anchor="end" fill="#a14518" font-weight="400">10</text>
+<text x="78" y="129" font-size="19" text-anchor="end" fill="#a14518" font-weight="400">30</text>
+<text x="645" y="152" font-size="28" text-anchor="start" fill="#a14518" font-weight="700">If additive</text>
+<text x="633" y="209" font-size="24" text-anchor="start" fill="currentColor" font-weight="400">46 + (54 − 46)</text>
+<text x="633" y="245" font-size="24" text-anchor="start" fill="currentColor" font-weight="400">+ (58 − 46) = 66%</text>
 </g>
 <g data-svg-stage="2">
-<text x="57" y="110" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B high</text>
-<text x="57" y="290" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B low</text>
-<text x="345" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A low</text>
-<text x="689" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A high</text>
-<rect x="202" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="345" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C1</text>
-<text x="345" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">56% recovery</text>
-<rect x="546" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="689" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C2</text>
-<text x="689" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">62% recovery</text>
-<rect x="202" y="73" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="345" y="114" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C3</text>
-<text x="345" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">48% recovery</text>
-<rect x="546" y="73" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="689" y="114" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C4</text>
-<text x="689" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">74% recovery</text>
-<text x="500" y="451" font-size="26" text-anchor="middle" fill="#a14518" font-weight="700">C4: 54% under additivity  →  74% in the factorial data</text>
+<line x1="90" y1="374" x2="545" y2="374" stroke="#13677e" stroke-width="3" />
+<polygon points="545.0,374.0 533.0,369.0 533.0,379.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<line x1="90" y1="374" x2="90" y2="69" stroke="#a14518" stroke-width="3" />
+<polygon points="90.0,69.0 85.0,81.0 95.0,81.0" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="536" y="404" font-size="22" text-anchor="start" fill="#13677e" font-weight="400">T (°C)</text>
+<text x="59" y="60" font-size="22" text-anchor="start" fill="#a14518" font-weight="400">t (min)</text>
+<polygon points="114.0,367.0 490.0,367.0 490.0,123.0 114.0,123.0" fill="#697883" stroke="#697883" fill-opacity="0.045" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="114.0" cy="367.0" r="10" fill="#13677e" />
+<text x="130.0" y="373.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C1  46%</text>
+<circle cx="490.0" cy="367.0" r="10" fill="#13677e" />
+<text x="506.0" y="373.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C2  54%</text>
+<circle cx="114.0" cy="123.0" r="10" fill="#13677e" />
+<text x="130.0" y="129.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C3  58%</text>
+<circle cx="490.0" cy="123.0" r="10" fill="#13677e" />
+<text x="506.0" y="129.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C4  82%</text>
+<text x="114" y="405" font-size="21" text-anchor="middle" fill="#13677e" font-weight="400">20</text>
+<text x="490" y="405" font-size="21" text-anchor="middle" fill="#13677e" font-weight="400">40</text>
+<text x="78" y="372" font-size="19" text-anchor="end" fill="#a14518" font-weight="400">10</text>
+<text x="78" y="129" font-size="19" text-anchor="end" fill="#a14518" font-weight="400">30</text>
+<text x="647" y="150" font-size="30" text-anchor="start" fill="#a14518" font-weight="700">C4 goes to 82%</text>
+<text x="645" y="221" font-size="24" text-anchor="start" fill="currentColor" font-weight="400">Temperature gain</text>
+<text x="645" y="265" font-size="24" text-anchor="start" fill="#13677e" font-weight="400">Short time  +8 pp</text>
+<text x="645" y="305" font-size="24" text-anchor="start" fill="#5c3a98" font-weight="400">Long time  +24 pp</text>
 </g>
 </svg>

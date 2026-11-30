@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="observations" data-teaching-stage-mode="exclusive">
+<title>Three independent C2 runs at 40 degrees and 10 minutes have observed reductions 51, 54 and 57 percent. The model rows repeat.</title>
+<g data-svg-stage="0" display="none">
+<line x1="95.0" y1="364.0" x2="344.9904" y2="403.1776" stroke="#13677e" stroke-width="3" />
+<polygon points="345.0,403.2 333.9,396.4 332.4,406.3" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="347.9904" y="396.1776" font-size="19" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="95.0" y1="364.0" x2="235.04319999999998" y2="275.7536" stroke="#5c3a98" stroke-width="3" />
+<polygon points="235.0,275.8 222.2,277.9 227.6,286.4" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="238.04319999999998" y="268.7536" font-size="19" text-anchor="start" fill="#5c3a98" font-weight="700">t</text>
+<line x1="95.0" y1="364.0" x2="95.0" y2="175.504" stroke="#697883" stroke-width="3" />
+<polygon points="95.0,175.5 90.0,187.5 100.0,187.5" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="98.0" y="168.504" font-size="19" text-anchor="start" fill="#697883" font-weight="700">R (%)</text>
+<polygon points="95.0,334.4 154.0,336.3 186.1,301.3 127.1,303.1" fill="#13677e" stroke="#13677e" fill-opacity="0.12" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="127.1,303.1 186.1,301.3 218.2,266.2 159.2,271.8" fill="#13677e" stroke="#13677e" fill-opacity="0.145" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="159.2,271.8 218.2,266.2 250.3,231.2 191.4,240.4" fill="#13677e" stroke="#13677e" fill-opacity="0.16999999999999998" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="191.4,240.4 250.3,231.2 282.4,196.2 223.5,209.1" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="154.0,336.3 212.9,338.1 245.0,299.4 186.1,301.3" fill="#13677e" stroke="#13677e" fill-opacity="0.145" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="186.1,301.3 245.0,299.4 277.2,260.7 218.2,266.2" fill="#13677e" stroke="#13677e" fill-opacity="0.16999999999999998" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="218.2,266.2 277.2,260.7 309.3,222.0 250.3,231.2" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="250.3,231.2 309.3,222.0 341.4,183.2 282.4,196.2" fill="#13677e" stroke="#13677e" fill-opacity="0.22" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="212.9,338.1 271.9,340.0 304.0,297.6 245.0,299.4" fill="#13677e" stroke="#13677e" fill-opacity="0.16999999999999998" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="245.0,299.4 304.0,297.6 336.1,255.1 277.2,260.7" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="277.2,260.7 336.1,255.1 368.2,212.7 309.3,222.0" fill="#13677e" stroke="#13677e" fill-opacity="0.22" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="309.3,222.0 368.2,212.7 400.4,170.3 341.4,183.2" fill="#13677e" stroke="#13677e" fill-opacity="0.245" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="271.9,340.0 330.8,341.8 363.0,295.7 304.0,297.6" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="304.0,297.6 363.0,295.7 395.1,249.6 336.1,255.1" fill="#13677e" stroke="#13677e" fill-opacity="0.22" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="336.1,255.1 395.1,249.6 427.2,203.5 368.2,212.7" fill="#13677e" stroke="#13677e" fill-opacity="0.245" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="368.2,212.7 427.2,203.5 459.3,157.4 400.4,170.3" fill="#13677e" stroke="#13677e" fill-opacity="0.27" stroke-opacity=".75" stroke-width="2"/>
+<polyline points="95.0,334.4 154.0,336.3 212.9,338.1 271.9,340.0 330.8,341.8" fill="none" stroke="#13677e" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<polyline points="159.2,271.8 218.2,266.2 277.2,260.7 336.1,255.1 395.1,249.6" fill="none" stroke="#697883" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<polyline points="223.5,209.1 282.4,196.2 341.4,183.2 400.4,170.3 459.3,157.4" fill="none" stroke="#5c3a98" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<circle cx="330.84000000000003" cy="352.912" r="7" fill="#a14518" />
+<text x="531.8333333333334" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">Run</text>
+<text x="613.5" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">1</text>
+<text x="695.1666666666666" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">xT</text>
+<text x="776.8333333333333" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">xt</text>
+<text x="858.5" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">xT xt</text>
+<text x="940.1666666666667" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">R (%)</text>
+<line x1="491" y1="144" x2="981" y2="144" stroke="#697883" stroke-width="2" />
+<text x="531.8333333333334" y="179" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">C2-R1</text>
+<text x="613.5" y="179" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="695.1666666666666" y="179" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="776.8333333333333" y="179" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="858.5" y="179" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="940.1666666666667" y="179" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">51</text>
+<text x="505" y="375" font-size="23" text-anchor="start" fill="#13677e" font-weight="700">C2 · 40 °C · 10 min · pH 7</text>
+</g>
+<g data-svg-stage="1">
+<line x1="95.0" y1="364.0" x2="344.9904" y2="403.1776" stroke="#13677e" stroke-width="3" />
+<polygon points="345.0,403.2 333.9,396.4 332.4,406.3" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="347.9904" y="396.1776" font-size="19" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="95.0" y1="364.0" x2="235.04319999999998" y2="275.7536" stroke="#5c3a98" stroke-width="3" />
+<polygon points="235.0,275.8 222.2,277.9 227.6,286.4" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="238.04319999999998" y="268.7536" font-size="19" text-anchor="start" fill="#5c3a98" font-weight="700">t</text>
+<line x1="95.0" y1="364.0" x2="95.0" y2="175.504" stroke="#697883" stroke-width="3" />
+<polygon points="95.0,175.5 90.0,187.5 100.0,187.5" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="98.0" y="168.504" font-size="19" text-anchor="start" fill="#697883" font-weight="700">R (%)</text>
+<polygon points="95.0,334.4 154.0,336.3 186.1,301.3 127.1,303.1" fill="#13677e" stroke="#13677e" fill-opacity="0.12" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="127.1,303.1 186.1,301.3 218.2,266.2 159.2,271.8" fill="#13677e" stroke="#13677e" fill-opacity="0.145" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="159.2,271.8 218.2,266.2 250.3,231.2 191.4,240.4" fill="#13677e" stroke="#13677e" fill-opacity="0.16999999999999998" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="191.4,240.4 250.3,231.2 282.4,196.2 223.5,209.1" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="154.0,336.3 212.9,338.1 245.0,299.4 186.1,301.3" fill="#13677e" stroke="#13677e" fill-opacity="0.145" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="186.1,301.3 245.0,299.4 277.2,260.7 218.2,266.2" fill="#13677e" stroke="#13677e" fill-opacity="0.16999999999999998" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="218.2,266.2 277.2,260.7 309.3,222.0 250.3,231.2" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="250.3,231.2 309.3,222.0 341.4,183.2 282.4,196.2" fill="#13677e" stroke="#13677e" fill-opacity="0.22" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="212.9,338.1 271.9,340.0 304.0,297.6 245.0,299.4" fill="#13677e" stroke="#13677e" fill-opacity="0.16999999999999998" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="245.0,299.4 304.0,297.6 336.1,255.1 277.2,260.7" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="277.2,260.7 336.1,255.1 368.2,212.7 309.3,222.0" fill="#13677e" stroke="#13677e" fill-opacity="0.22" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="309.3,222.0 368.2,212.7 400.4,170.3 341.4,183.2" fill="#13677e" stroke="#13677e" fill-opacity="0.245" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="271.9,340.0 330.8,341.8 363.0,295.7 304.0,297.6" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="304.0,297.6 363.0,295.7 395.1,249.6 336.1,255.1" fill="#13677e" stroke="#13677e" fill-opacity="0.22" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="336.1,255.1 395.1,249.6 427.2,203.5 368.2,212.7" fill="#13677e" stroke="#13677e" fill-opacity="0.245" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="368.2,212.7 427.2,203.5 459.3,157.4 400.4,170.3" fill="#13677e" stroke="#13677e" fill-opacity="0.27" stroke-opacity=".75" stroke-width="2"/>
+<polyline points="95.0,334.4 154.0,336.3 212.9,338.1 271.9,340.0 330.8,341.8" fill="none" stroke="#13677e" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<polyline points="159.2,271.8 218.2,266.2 277.2,260.7 336.1,255.1 395.1,249.6" fill="none" stroke="#697883" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<polyline points="223.5,209.1 282.4,196.2 341.4,183.2 400.4,170.3 459.3,157.4" fill="none" stroke="#5c3a98" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<circle cx="330.84000000000003" cy="352.912" r="7" fill="#a14518" />
+<circle cx="339.84000000000003" cy="341.824" r="7" fill="#a14518" />
+<circle cx="348.84000000000003" cy="330.736" r="7" fill="#a14518" />
+<text x="531.8333333333334" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">Run</text>
+<text x="613.5" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">1</text>
+<text x="695.1666666666666" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">xT</text>
+<text x="776.8333333333333" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">xt</text>
+<text x="858.5" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">xT xt</text>
+<text x="940.1666666666667" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">R (%)</text>
+<line x1="491" y1="144" x2="981" y2="144" stroke="#697883" stroke-width="2" />
+<text x="531.8333333333334" y="179" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">C2-R1</text>
+<text x="613.5" y="179" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="695.1666666666666" y="179" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="776.8333333333333" y="179" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="858.5" y="179" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="940.1666666666667" y="179" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">51</text>
+<line x1="491" y1="191" x2="981" y2="191" stroke="#697883" stroke-width="1" />
+<text x="531.8333333333334" y="231" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">C2-R2</text>
+<text x="613.5" y="231" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="695.1666666666666" y="231" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="776.8333333333333" y="231" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="858.5" y="231" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="940.1666666666667" y="231" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">54</text>
+<line x1="491" y1="243" x2="981" y2="243" stroke="#697883" stroke-width="1" />
+<text x="531.8333333333334" y="283" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">C2-R3</text>
+<text x="613.5" y="283" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="695.1666666666666" y="283" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="776.8333333333333" y="283" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="858.5" y="283" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="940.1666666666667" y="283" font-size="19" text-anchor="middle" fill="currentColor" font-weight="400">57</text>
+<text x="505" y="375" font-size="23" text-anchor="start" fill="#13677e" font-weight="700">C2 · 40 °C · 10 min · pH 7</text>
+</g>
+</svg>

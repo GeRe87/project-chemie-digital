@@ -1,11 +1,197 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif">
-<title>Factor-level counts multiply to give conditions. With three independent replicates at each of four conditions there are twelve experiments.</title>
-<rect x="58.0" y="95" width="434.0" height="255" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="78.0" y="147" font-size="27" text-anchor="start" fill="#13677e" font-weight="700">Conditions</text>
-<text x="78.0" y="207" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">2 × 2 = 4</text>
-<text x="78.0" y="251" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">2ᵏ at k two-level factors</text>
-<rect x="508.0" y="95" width="434.0" height="255" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
-<text x="528.0" y="147" font-size="27" text-anchor="start" fill="#5c3a98" font-weight="700">Independent runs</text>
-<text x="528.0" y="207" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">4 × 3 = 12</text>
-<text x="528.0" y="251" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">3 preparations per setting</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-group="count" data-teaching-stage-mode="exclusive">
+<title>Five temperature points grow to 25 temperature-time pairs and 125 settings when five pH levels are crossed.</title>
+<g data-svg-stage="0" display="none">
+<line x1="104" y1="356" x2="575" y2="356" stroke="#13677e" stroke-width="3" />
+<polygon points="575.0,356.0 563.0,351.0 563.0,361.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="104" cy="356" r="8" fill="#13677e" />
+<circle cx="214" cy="356" r="8" fill="#13677e" />
+<circle cx="324" cy="356" r="8" fill="#13677e" />
+<circle cx="434" cy="356" r="8" fill="#13677e" />
+<circle cx="544" cy="356" r="8" fill="#13677e" />
+<text x="579" y="378" font-size="24" text-anchor="start" fill="#13677e" font-weight="400">T</text>
+<text x="698" y="172" font-size="74" text-anchor="start" fill="#13677e" font-weight="700">5</text>
+<text x="704" y="218" font-size="27" text-anchor="start" fill="currentColor" font-weight="400">conditions</text>
+<text x="704" y="268" font-size="24" text-anchor="start" fill="#a14518" font-weight="400">5 temperatures</text>
+</g>
+<g data-svg-stage="1" display="none">
+<polygon points="115.0,360.0 431.8,390.0 561.4,283.2 244.6,253.2" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="115.0" cy="360.0" r="5" fill="#13677e" />
+<circle cx="147.4" cy="333.3" r="5" fill="#13677e" />
+<circle cx="179.8" cy="306.6" r="5" fill="#13677e" />
+<circle cx="212.2" cy="279.9" r="5" fill="#13677e" />
+<circle cx="244.6" cy="253.2" r="5" fill="#5c3a98" />
+<circle cx="194.2" cy="367.5" r="5" fill="#13677e" />
+<circle cx="226.6" cy="340.8" r="5" fill="#13677e" />
+<circle cx="259.0" cy="314.1" r="5" fill="#13677e" />
+<circle cx="291.4" cy="287.4" r="5" fill="#5c3a98" />
+<circle cx="323.79999999999995" cy="260.7" r="5" fill="#5c3a98" />
+<circle cx="273.4" cy="375.0" r="5" fill="#13677e" />
+<circle cx="305.79999999999995" cy="348.3" r="5" fill="#13677e" />
+<circle cx="338.2" cy="321.6" r="5" fill="#5c3a98" />
+<circle cx="370.6" cy="294.9" r="5" fill="#5c3a98" />
+<circle cx="403.0" cy="268.2" r="5" fill="#5c3a98" />
+<circle cx="352.6" cy="382.5" r="5" fill="#13677e" />
+<circle cx="385.0" cy="355.8" r="5" fill="#5c3a98" />
+<circle cx="417.4" cy="329.1" r="5" fill="#5c3a98" />
+<circle cx="449.8" cy="302.4" r="5" fill="#5c3a98" />
+<circle cx="482.2" cy="275.7" r="5" fill="#5c3a98" />
+<circle cx="431.8" cy="390.0" r="5" fill="#5c3a98" />
+<circle cx="464.2" cy="363.3" r="5" fill="#5c3a98" />
+<circle cx="496.59999999999997" cy="336.6" r="5" fill="#5c3a98" />
+<circle cx="529.0" cy="309.9" r="5" fill="#5c3a98" />
+<circle cx="561.4" cy="283.2" r="5" fill="#a14518" />
+<line x1="115.0" y1="360.0" x2="511.0" y2="397.5" stroke="#13677e" stroke-width="3" />
+<polygon points="511.0,397.5 499.5,391.4 498.6,401.3" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="520.0" y="397.5" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="115.0" y1="360.0" x2="277.0" y2="226.5" stroke="#a14518" stroke-width="3" />
+<polygon points="277.0,226.5 264.6,230.3 270.9,238.0" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="286.0" y="226.5" font-size="22" text-anchor="start" fill="#a14518" font-weight="700">t</text>
+<text x="698" y="172" font-size="74" text-anchor="start" fill="#13677e" font-weight="700">25</text>
+<text x="704" y="218" font-size="27" text-anchor="start" fill="currentColor" font-weight="400">conditions</text>
+<text x="704" y="268" font-size="24" text-anchor="start" fill="#a14518" font-weight="400">5 temperatures × 5 times</text>
+</g>
+<g data-svg-stage="2">
+<polygon points="115.0,381.0 392.2,407.2 505.6,313.8 228.4,287.6" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="115.0" cy="381.0" r="5" fill="#13677e" />
+<circle cx="143.35" cy="357.6375" r="5" fill="#13677e" />
+<circle cx="171.7" cy="334.275" r="5" fill="#13677e" />
+<circle cx="200.05" cy="310.9125" r="5" fill="#13677e" />
+<circle cx="228.4" cy="287.55" r="5" fill="#5c3a98" />
+<circle cx="184.3" cy="387.5625" r="5" fill="#13677e" />
+<circle cx="212.65" cy="364.2" r="5" fill="#13677e" />
+<circle cx="241.0" cy="340.8375" r="5" fill="#13677e" />
+<circle cx="269.35" cy="317.475" r="5" fill="#5c3a98" />
+<circle cx="297.70000000000005" cy="294.1125" r="5" fill="#5c3a98" />
+<circle cx="253.6" cy="394.125" r="5" fill="#13677e" />
+<circle cx="281.95000000000005" cy="370.7625" r="5" fill="#13677e" />
+<circle cx="310.3" cy="347.4" r="5" fill="#5c3a98" />
+<circle cx="338.65" cy="324.0375" r="5" fill="#5c3a98" />
+<circle cx="367.0" cy="300.675" r="5" fill="#5c3a98" />
+<circle cx="322.9" cy="400.6875" r="5" fill="#13677e" />
+<circle cx="351.25" cy="377.325" r="5" fill="#5c3a98" />
+<circle cx="379.6" cy="353.9625" r="5" fill="#5c3a98" />
+<circle cx="407.95" cy="330.6" r="5" fill="#5c3a98" />
+<circle cx="436.3" cy="307.2375" r="5" fill="#5c3a98" />
+<circle cx="392.2" cy="407.25" r="5" fill="#5c3a98" />
+<circle cx="420.55" cy="383.8875" r="5" fill="#5c3a98" />
+<circle cx="448.90000000000003" cy="360.525" r="5" fill="#5c3a98" />
+<circle cx="477.25" cy="337.1625" r="5" fill="#5c3a98" />
+<circle cx="505.6" cy="313.8" r="5" fill="#a14518" />
+<polygon points="115.0,325.1 392.2,351.3 505.6,257.9 228.4,231.6" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="115.0" cy="325.0875" r="5" fill="#13677e" />
+<circle cx="143.35" cy="301.725" r="5" fill="#13677e" />
+<circle cx="171.7" cy="278.3625" r="5" fill="#13677e" />
+<circle cx="200.05" cy="255.0" r="5" fill="#5c3a98" />
+<circle cx="228.4" cy="231.6375" r="5" fill="#5c3a98" />
+<circle cx="184.3" cy="331.65" r="5" fill="#13677e" />
+<circle cx="212.65" cy="308.2875" r="5" fill="#13677e" />
+<circle cx="241.0" cy="284.925" r="5" fill="#5c3a98" />
+<circle cx="269.35" cy="261.5625" r="5" fill="#5c3a98" />
+<circle cx="297.70000000000005" cy="238.2" r="5" fill="#5c3a98" />
+<circle cx="253.6" cy="338.2125" r="5" fill="#13677e" />
+<circle cx="281.95000000000005" cy="314.85" r="5" fill="#5c3a98" />
+<circle cx="310.3" cy="291.4875" r="5" fill="#5c3a98" />
+<circle cx="338.65" cy="268.125" r="5" fill="#5c3a98" />
+<circle cx="367.0" cy="244.7625" r="5" fill="#5c3a98" />
+<circle cx="322.9" cy="344.775" r="5" fill="#5c3a98" />
+<circle cx="351.25" cy="321.4125" r="5" fill="#5c3a98" />
+<circle cx="379.6" cy="298.05" r="5" fill="#5c3a98" />
+<circle cx="407.95" cy="274.6875" r="5" fill="#5c3a98" />
+<circle cx="436.3" cy="251.325" r="5" fill="#a14518" />
+<circle cx="392.2" cy="351.3375" r="5" fill="#5c3a98" />
+<circle cx="420.55" cy="327.975" r="5" fill="#5c3a98" />
+<circle cx="448.90000000000003" cy="304.6125" r="5" fill="#5c3a98" />
+<circle cx="477.25" cy="281.25" r="5" fill="#a14518" />
+<circle cx="505.6" cy="257.8875" r="5" fill="#a14518" />
+<polygon points="115.0,269.2 392.2,295.4 505.6,202.0 228.4,175.7" fill="#13677e" stroke="#13677e" fill-opacity="0.1" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="115.0" cy="269.175" r="5" fill="#13677e" />
+<circle cx="143.35" cy="245.8125" r="5" fill="#13677e" />
+<circle cx="171.7" cy="222.45" r="5" fill="#5c3a98" />
+<circle cx="200.05" cy="199.0875" r="5" fill="#5c3a98" />
+<circle cx="228.4" cy="175.725" r="5" fill="#5c3a98" />
+<circle cx="184.3" cy="275.7375" r="5" fill="#13677e" />
+<circle cx="212.65" cy="252.375" r="5" fill="#5c3a98" />
+<circle cx="241.0" cy="229.0125" r="5" fill="#5c3a98" />
+<circle cx="269.35" cy="205.65" r="5" fill="#5c3a98" />
+<circle cx="297.70000000000005" cy="182.2875" r="5" fill="#5c3a98" />
+<circle cx="253.6" cy="282.3" r="5" fill="#5c3a98" />
+<circle cx="281.95000000000005" cy="258.9375" r="5" fill="#5c3a98" />
+<circle cx="310.3" cy="235.575" r="5" fill="#5c3a98" />
+<circle cx="338.65" cy="212.2125" r="5" fill="#5c3a98" />
+<circle cx="367.0" cy="188.85" r="5" fill="#a14518" />
+<circle cx="322.9" cy="288.8625" r="5" fill="#5c3a98" />
+<circle cx="351.25" cy="265.5" r="5" fill="#5c3a98" />
+<circle cx="379.6" cy="242.1375" r="5" fill="#5c3a98" />
+<circle cx="407.95" cy="218.775" r="5" fill="#a14518" />
+<circle cx="436.3" cy="195.4125" r="5" fill="#a14518" />
+<circle cx="392.2" cy="295.425" r="5" fill="#5c3a98" />
+<circle cx="420.55" cy="272.0625" r="5" fill="#5c3a98" />
+<circle cx="448.90000000000003" cy="248.7" r="5" fill="#a14518" />
+<circle cx="477.25" cy="225.3375" r="5" fill="#a14518" />
+<circle cx="505.6" cy="201.975" r="5" fill="#a14518" />
+<polygon points="115.0,213.3 392.2,239.5 505.6,146.1 228.4,119.8" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="115.0" cy="213.2625" r="5" fill="#13677e" />
+<circle cx="143.35" cy="189.9" r="5" fill="#5c3a98" />
+<circle cx="171.7" cy="166.5375" r="5" fill="#5c3a98" />
+<circle cx="200.05" cy="143.17499999999998" r="5" fill="#5c3a98" />
+<circle cx="228.4" cy="119.8125" r="5" fill="#5c3a98" />
+<circle cx="184.3" cy="219.825" r="5" fill="#5c3a98" />
+<circle cx="212.65" cy="196.4625" r="5" fill="#5c3a98" />
+<circle cx="241.0" cy="173.1" r="5" fill="#5c3a98" />
+<circle cx="269.35" cy="149.73749999999998" r="5" fill="#5c3a98" />
+<circle cx="297.70000000000005" cy="126.375" r="5" fill="#a14518" />
+<circle cx="253.6" cy="226.3875" r="5" fill="#5c3a98" />
+<circle cx="281.95000000000005" cy="203.025" r="5" fill="#5c3a98" />
+<circle cx="310.3" cy="179.6625" r="5" fill="#5c3a98" />
+<circle cx="338.65" cy="156.29999999999998" r="5" fill="#a14518" />
+<circle cx="367.0" cy="132.9375" r="5" fill="#a14518" />
+<circle cx="322.9" cy="232.95" r="5" fill="#5c3a98" />
+<circle cx="351.25" cy="209.5875" r="5" fill="#5c3a98" />
+<circle cx="379.6" cy="186.225" r="5" fill="#a14518" />
+<circle cx="407.95" cy="162.86249999999998" r="5" fill="#a14518" />
+<circle cx="436.3" cy="139.5" r="5" fill="#a14518" />
+<circle cx="392.2" cy="239.5125" r="5" fill="#5c3a98" />
+<circle cx="420.55" cy="216.15" r="5" fill="#a14518" />
+<circle cx="448.90000000000003" cy="192.7875" r="5" fill="#a14518" />
+<circle cx="477.25" cy="169.42499999999998" r="5" fill="#a14518" />
+<circle cx="505.6" cy="146.0625" r="5" fill="#a14518" />
+<polygon points="115.0,157.3 392.2,183.6 505.6,90.1 228.4,63.9" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="115.0" cy="157.35" r="5" fill="#5c3a98" />
+<circle cx="143.35" cy="133.98749999999998" r="5" fill="#5c3a98" />
+<circle cx="171.7" cy="110.625" r="5" fill="#5c3a98" />
+<circle cx="200.05" cy="87.26249999999999" r="5" fill="#5c3a98" />
+<circle cx="228.4" cy="63.89999999999998" r="5" fill="#a14518" />
+<circle cx="184.3" cy="163.9125" r="5" fill="#5c3a98" />
+<circle cx="212.65" cy="140.54999999999998" r="5" fill="#5c3a98" />
+<circle cx="241.0" cy="117.1875" r="5" fill="#5c3a98" />
+<circle cx="269.35" cy="93.82499999999999" r="5" fill="#a14518" />
+<circle cx="297.70000000000005" cy="70.46249999999998" r="5" fill="#a14518" />
+<circle cx="253.6" cy="170.475" r="5" fill="#5c3a98" />
+<circle cx="281.95000000000005" cy="147.11249999999998" r="5" fill="#5c3a98" />
+<circle cx="310.3" cy="123.75" r="5" fill="#a14518" />
+<circle cx="338.65" cy="100.38749999999999" r="5" fill="#a14518" />
+<circle cx="367.0" cy="77.02499999999998" r="5" fill="#a14518" />
+<circle cx="322.9" cy="177.0375" r="5" fill="#5c3a98" />
+<circle cx="351.25" cy="153.67499999999998" r="5" fill="#a14518" />
+<circle cx="379.6" cy="130.3125" r="5" fill="#a14518" />
+<circle cx="407.95" cy="106.94999999999999" r="5" fill="#a14518" />
+<circle cx="436.3" cy="83.58749999999998" r="5" fill="#a14518" />
+<circle cx="392.2" cy="183.6" r="5" fill="#a14518" />
+<circle cx="420.55" cy="160.23749999999998" r="5" fill="#a14518" />
+<circle cx="448.90000000000003" cy="136.875" r="5" fill="#a14518" />
+<circle cx="477.25" cy="113.51249999999999" r="5" fill="#a14518" />
+<circle cx="505.6" cy="90.14999999999998" r="5" fill="#a14518" />
+<line x1="115.0" y1="381.0" x2="461.5" y2="413.8125" stroke="#13677e" stroke-width="3" />
+<polygon points="461.5,413.8 450.0,407.7 449.1,417.7" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="470.5" y="413.8125" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="115.0" y1="381.0" x2="256.75" y2="264.1875" stroke="#a14518" stroke-width="3" />
+<polygon points="256.8,264.2 244.3,268.0 250.7,275.7" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="265.75" y="264.1875" font-size="22" text-anchor="start" fill="#a14518" font-weight="700">t</text>
+<line x1="115.0" y1="381.0" x2="115.0" y2="108.14699999999999" stroke="#5c3a98" stroke-width="3" />
+<polygon points="115.0,108.1 110.0,120.1 120.0,120.1" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="124.0" y="108.14699999999999" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="700">pH</text>
+<text x="698" y="172" font-size="74" text-anchor="start" fill="#13677e" font-weight="700">125</text>
+<text x="704" y="218" font-size="27" text-anchor="start" fill="currentColor" font-weight="400">conditions</text>
+<text x="704" y="268" font-size="24" text-anchor="start" fill="#a14518" font-weight="400">5 settings on each axis</text>
+</g>
 </svg>

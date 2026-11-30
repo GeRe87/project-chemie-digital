@@ -1,35 +1,56 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="cube" data-teaching-stage-mode="exclusive">
-<title>Two layers at distinct values of C each contain the same complete four conditions for factors A and B.</title>
+<title>The third coordinate is pH, an input. Colours illustrate possible response values, and the middle plane is a fixed-pH slice.</title>
 <g data-svg-stage="0" display="none">
-<text x="245" y="85" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C low</text>
-<rect x="122" y="119" width="115" height="77" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="179" y="167" font-size="22" text-anchor="middle" fill="#13677e" font-weight="400">A− B+</text>
-<rect x="122" y="212" width="115" height="77" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="179" y="260" font-size="22" text-anchor="middle" fill="#13677e" font-weight="400">A− B−</text>
-<rect x="255" y="119" width="115" height="77" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="312" y="167" font-size="22" text-anchor="middle" fill="#13677e" font-weight="400">A+ B+</text>
-<rect x="255" y="212" width="115" height="77" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="312" y="260" font-size="22" text-anchor="middle" fill="#13677e" font-weight="400">A+ B−</text>
+<polygon points="218.0,387.0 482.0,412.0 590.0,323.0 326.0,298.0" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="218" cy="387" r="8" fill="#13677e" />
+<circle cx="326" cy="298" r="8" fill="#5c3a98" />
+<circle cx="482" cy="412" r="8" fill="#5c3a98" />
+<circle cx="590" cy="323" r="8" fill="#a14518" />
+<polygon points="218.0,174.0 482.0,199.0 590.0,110.0 326.0,85.0" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="218" cy="174" r="8" fill="#5c3a98" />
+<circle cx="326" cy="85" r="8" fill="#a14518" />
+<circle cx="482" cy="199" r="8" fill="#a14518" />
+<circle cx="590" cy="110" r="8" fill="#a14518" />
+<line x1="218" y1="387" x2="548.0" y2="418.25" stroke="#13677e" stroke-width="3" />
+<polygon points="548.0,418.2 536.5,412.1 535.6,422.1" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="557.0" y="418.25" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="218" y1="387" x2="353.0" y2="275.75" stroke="#a14518" stroke-width="3" />
+<polygon points="353.0,275.8 340.6,279.5 346.9,287.2" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="362.0" y="275.75" font-size="22" text-anchor="start" fill="#a14518" font-weight="700">t</text>
+<line x1="218" y1="387" x2="218" y2="127.13999999999999" stroke="#5c3a98" stroke-width="3" />
+<polygon points="218.0,127.1 213.0,139.1 223.0,139.1" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="227" y="127.13999999999999" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="700">pH</text>
+<text x="760" y="143" font-size="28" text-anchor="start" fill="#5c3a98" font-weight="400">pH high</text>
+<text x="760" y="350" font-size="28" text-anchor="start" fill="#5c3a98" font-weight="400">pH low</text>
 </g>
 <g data-svg-stage="1">
-<text x="245" y="85" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C low</text>
-<rect x="122" y="119" width="115" height="77" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="179" y="167" font-size="22" text-anchor="middle" fill="#13677e" font-weight="400">A− B+</text>
-<rect x="122" y="212" width="115" height="77" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="179" y="260" font-size="22" text-anchor="middle" fill="#13677e" font-weight="400">A− B−</text>
-<rect x="255" y="119" width="115" height="77" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="312" y="167" font-size="22" text-anchor="middle" fill="#13677e" font-weight="400">A+ B+</text>
-<rect x="255" y="212" width="115" height="77" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="312" y="260" font-size="22" text-anchor="middle" fill="#13677e" font-weight="400">A+ B−</text>
-<text x="753" y="85" font-size="30" text-anchor="middle" fill="#5c3a98" font-weight="700">C high</text>
-<rect x="630" y="119" width="115" height="77" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
-<text x="687" y="167" font-size="22" text-anchor="middle" fill="#5c3a98" font-weight="400">A− B+</text>
-<rect x="630" y="212" width="115" height="77" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
-<text x="687" y="260" font-size="22" text-anchor="middle" fill="#5c3a98" font-weight="400">A− B−</text>
-<rect x="763" y="119" width="115" height="77" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
-<text x="820" y="167" font-size="22" text-anchor="middle" fill="#5c3a98" font-weight="400">A+ B+</text>
-<rect x="763" y="212" width="115" height="77" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
-<text x="820" y="260" font-size="22" text-anchor="middle" fill="#5c3a98" font-weight="400">A+ B−</text>
-<text x="500" y="405" font-size="31" text-anchor="middle" fill="currentColor" font-weight="700">2 × 2 × 2 = 8 distinct conditions</text>
+<polygon points="218.0,387.0 482.0,412.0 590.0,323.0 326.0,298.0" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="218" cy="387" r="8" fill="#13677e" />
+<circle cx="326" cy="298" r="8" fill="#5c3a98" />
+<circle cx="482" cy="412" r="8" fill="#5c3a98" />
+<circle cx="590" cy="323" r="8" fill="#a14518" />
+<polygon points="218.0,280.5 482.0,305.5 590.0,216.5 326.0,191.5" fill="#13677e" stroke="#13677e" fill-opacity="0.1" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="218" cy="280.5" r="8" fill="#13677e" />
+<circle cx="326" cy="191.5" r="8" fill="#5c3a98" />
+<circle cx="482" cy="305.5" r="8" fill="#5c3a98" />
+<circle cx="590" cy="216.5" r="8" fill="#a14518" />
+<polygon points="218.0,174.0 482.0,199.0 590.0,110.0 326.0,85.0" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="218" cy="174" r="8" fill="#5c3a98" />
+<circle cx="326" cy="85" r="8" fill="#a14518" />
+<circle cx="482" cy="199" r="8" fill="#a14518" />
+<circle cx="590" cy="110" r="8" fill="#a14518" />
+<line x1="218" y1="387" x2="548.0" y2="418.25" stroke="#13677e" stroke-width="3" />
+<polygon points="548.0,418.2 536.5,412.1 535.6,422.1" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="557.0" y="418.25" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="218" y1="387" x2="353.0" y2="275.75" stroke="#a14518" stroke-width="3" />
+<polygon points="353.0,275.8 340.6,279.5 346.9,287.2" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="362.0" y="275.75" font-size="22" text-anchor="start" fill="#a14518" font-weight="700">t</text>
+<line x1="218" y1="387" x2="218" y2="127.13999999999999" stroke="#5c3a98" stroke-width="3" />
+<polygon points="218.0,127.1 213.0,139.1 223.0,139.1" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="227" y="127.13999999999999" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="700">pH</text>
+<text x="744" y="143" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="400">pH high</text>
+<text x="744" y="248" font-size="27" text-anchor="start" fill="#13677e" font-weight="700">pH 7 slice</text>
+<text x="744" y="350" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="400">pH low</text>
+<text x="500" y="467" font-size="24" text-anchor="middle" fill="#5c3a98" font-weight="700">Colour can encode response · pH stays an input axis</text>
 </g>
 </svg>

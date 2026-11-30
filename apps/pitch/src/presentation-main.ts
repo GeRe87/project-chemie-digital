@@ -214,8 +214,10 @@ const hasTeachingParameter = !!root.querySelector(".pcd-svg-parameter");
 const isRegressionUncertainty = documents.some(document => document.sourcePathId === "ex:l9-path");
 const isRegressionLecture = isRegressionUncertainty
   || documents.some(document => document.sourcePathId === "ex:path-level8-linear-regression");
-const usesWideTeachingFigures = isRegressionLecture || hasTeachingParameter;
-const usesScrollablePortrait = isRegressionUncertainty || hasTeachingParameter;
+const hasOptInWideFigures = new URLSearchParams(window.location.search).get("viewport") === "native-portrait"
+  && !!root.querySelector("figure[data-dense-svg]");
+const usesWideTeachingFigures = isRegressionLecture || hasTeachingParameter || hasOptInWideFigures;
+const usesScrollablePortrait = isRegressionUncertainty || hasTeachingParameter || hasOptInWideFigures;
 const nativePortraitEnabled = appearance.profile.viewportPolicy === "native-portrait" || hasObservationExplorer || usesWideTeachingFigures;
 const nativePortraitQuery = `(max-width: ${usesWideTeachingFigures ? 900 : 700}px) and (orientation: portrait)`;
 const nativePortraitViewport = !slidesPdf && nativePortraitEnabled && window.matchMedia(nativePortraitQuery).matches;

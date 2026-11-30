@@ -1,12 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif">
-<title>Four observations at four conditions fit exactly with four parameters. No residual degrees of freedom remain.</title>
-<rect x="58.0" y="95" width="434.0" height="255" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="78.0" y="147" font-size="27" text-anchor="start" fill="#13677e" font-weight="700">One per condition</text>
-<text x="78.0" y="207" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">4 observations</text>
-<text x="78.0" y="251" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">4 fitted coefficients</text>
-<rect x="508.0" y="95" width="434.0" height="255" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
-<text x="528.0" y="147" font-size="27" text-anchor="start" fill="#5c3a98" font-weight="700">Residual error</text>
-<text x="528.0" y="207" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">SSE = 0 pp²</text>
-<text x="528.0" y="251" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">0 residual df</text>
-<text x="528.0" y="295" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">MSE is undefined</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="saturated" data-teaching-stage-mode="exclusive">
+<title>Four independent model columns and four observations leave zero residual df. One centre run adds one observation and one degree of freedom.</title>
+<g data-svg-stage="0" display="none">
+<line x1="90" y1="369" x2="545" y2="369" stroke="#13677e" stroke-width="3" />
+<polygon points="545.0,369.0 533.0,364.0 533.0,374.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<line x1="90" y1="369" x2="90" y2="69" stroke="#a14518" stroke-width="3" />
+<polygon points="90.0,69.0 85.0,81.0 95.0,81.0" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="536" y="399" font-size="22" text-anchor="start" fill="#13677e" font-weight="400">T (°C)</text>
+<text x="59" y="60" font-size="22" text-anchor="start" fill="#a14518" font-weight="400">t (min)</text>
+<polygon points="114.0,362.0 490.0,362.0 490.0,123.0 114.0,123.0" fill="#697883" stroke="#697883" fill-opacity="0.045" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="114.0" cy="362.0" r="10" fill="#13677e" />
+<text x="130.0" y="368.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C1</text>
+<circle cx="490.0" cy="362.0" r="10" fill="#13677e" />
+<text x="506.0" y="368.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C2</text>
+<circle cx="114.0" cy="123.0" r="10" fill="#13677e" />
+<text x="130.0" y="129.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C3</text>
+<circle cx="490.0" cy="123.0" r="10" fill="#13677e" />
+<text x="506.0" y="129.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C4</text>
+<text x="114" y="400" font-size="21" text-anchor="middle" fill="#13677e" font-weight="400">20</text>
+<text x="490" y="400" font-size="21" text-anchor="middle" fill="#13677e" font-weight="400">40</text>
+<text x="78" y="367" font-size="19" text-anchor="end" fill="#a14518" font-weight="400">10</text>
+<text x="78" y="129" font-size="19" text-anchor="end" fill="#a14518" font-weight="400">30</text>
+<text x="640" y="166" font-size="27" text-anchor="start" fill="#13677e" font-weight="400">m = 4 settings</text>
+<text x="640" y="218" font-size="27" text-anchor="start" fill="#5c3a98" font-weight="400">p = 4 coefficients</text>
+<text x="640" y="270" font-size="27" text-anchor="start" fill="#a14518" font-weight="400">n = 4 runs</text>
+<text x="640" y="342" font-size="32" text-anchor="start" fill="currentColor" font-weight="700">n − p = 0</text>
+</g>
+<g data-svg-stage="1">
+<line x1="90" y1="369" x2="545" y2="369" stroke="#13677e" stroke-width="3" />
+<polygon points="545.0,369.0 533.0,364.0 533.0,374.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<line x1="90" y1="369" x2="90" y2="69" stroke="#a14518" stroke-width="3" />
+<polygon points="90.0,69.0 85.0,81.0 95.0,81.0" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="536" y="399" font-size="22" text-anchor="start" fill="#13677e" font-weight="400">T (°C)</text>
+<text x="59" y="60" font-size="22" text-anchor="start" fill="#a14518" font-weight="400">t (min)</text>
+<polygon points="114.0,362.0 490.0,362.0 490.0,123.0 114.0,123.0" fill="#697883" stroke="#697883" fill-opacity="0.045" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="114.0" cy="362.0" r="10" fill="#13677e" />
+<text x="130.0" y="368.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C1</text>
+<circle cx="490.0" cy="362.0" r="10" fill="#13677e" />
+<text x="506.0" y="368.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C2</text>
+<circle cx="114.0" cy="123.0" r="10" fill="#13677e" />
+<text x="130.0" y="129.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C3</text>
+<circle cx="490.0" cy="123.0" r="10" fill="#13677e" />
+<text x="506.0" y="129.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C4</text>
+<text x="114" y="400" font-size="21" text-anchor="middle" fill="#13677e" font-weight="400">20</text>
+<text x="490" y="400" font-size="21" text-anchor="middle" fill="#13677e" font-weight="400">40</text>
+<text x="78" y="367" font-size="19" text-anchor="end" fill="#a14518" font-weight="400">10</text>
+<text x="78" y="129" font-size="19" text-anchor="end" fill="#a14518" font-weight="400">30</text>
+<polygon points="292.0,242.5 302.0,232.5 312.0,242.5 302.0,252.5" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="640" y="166" font-size="27" text-anchor="start" fill="#13677e" font-weight="400">m = 5 settings</text>
+<text x="640" y="218" font-size="27" text-anchor="start" fill="#5c3a98" font-weight="400">p = 4 coefficients</text>
+<text x="640" y="270" font-size="27" text-anchor="start" fill="#a14518" font-weight="400">n = 5 runs</text>
+<text x="640" y="342" font-size="32" text-anchor="start" fill="currentColor" font-weight="700">n − p = 1</text>
+</g>
 </svg>

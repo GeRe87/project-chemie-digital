@@ -1,60 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-group="cross" data-teaching-stage-mode="exclusive">
-<title>Two times crossed with two methanol levels define all four combinations.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="cross" data-teaching-stage-mode="exclusive">
+<title>A complete two-level cross contains all eight corners. Three runs per corner and three at the centre give 27 versus 375 for the dense plan.</title>
 <g data-svg-stage="0" display="none">
-<text x="57" y="110" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B high</text>
-<text x="57" y="290" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B low</text>
-<text x="345" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A low</text>
-<text x="689" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A high</text>
-<rect x="202" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="345" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C1</text>
-<text x="345" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">included</text>
-<rect x="546" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="689" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C2</text>
-<text x="689" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">included</text>
-<rect x="202" y="73" width="286" height="113" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
-<text x="345" y="114" font-size="30" text-anchor="middle" fill="#697883" font-weight="700">C3</text>
-<text x="345" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">unmeasured</text>
-<rect x="546" y="73" width="286" height="113" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
-<text x="689" y="114" font-size="30" text-anchor="middle" fill="#697883" font-weight="700">C4</text>
-<text x="689" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">unmeasured</text>
+<polygon points="135.0,370.0 399.0,395.0 507.0,306.0 243.0,281.0" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="135" cy="370" r="8" fill="#13677e" />
+<circle cx="243" cy="281" r="8" fill="#5c3a98" />
+<circle cx="399" cy="395" r="8" fill="#5c3a98" />
+<circle cx="507" cy="306" r="8" fill="#a14518" />
+<polygon points="135.0,157.0 399.0,182.0 507.0,93.0 243.0,68.0" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="135" cy="157" r="8" fill="#5c3a98" />
+<circle cx="243" cy="68" r="8" fill="#a14518" />
+<circle cx="399" cy="182" r="8" fill="#a14518" />
+<circle cx="507" cy="93" r="8" fill="#a14518" />
+<line x1="135" y1="370" x2="465.0" y2="401.25" stroke="#13677e" stroke-width="3" />
+<polygon points="465.0,401.2 453.5,395.1 452.6,405.1" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="474.0" y="401.25" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="135" y1="370" x2="270.0" y2="258.75" stroke="#a14518" stroke-width="3" />
+<polygon points="270.0,258.8 257.6,262.5 263.9,270.2" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="279.0" y="258.75" font-size="22" text-anchor="start" fill="#a14518" font-weight="700">t</text>
+<line x1="135" y1="370" x2="135" y2="110.13999999999999" stroke="#5c3a98" stroke-width="3" />
+<polygon points="135.0,110.1 130.0,122.1 140.0,122.1" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="144" y="110.13999999999999" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="700">pH</text>
+<text x="620" y="170" font-size="32" text-anchor="start" fill="#13677e" font-weight="700">2 × 2 × 2 = 8 corners</text>
 </g>
-<g data-svg-stage="1" display="none">
-<text x="57" y="110" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B high</text>
-<text x="57" y="290" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">B low</text>
-<text x="345" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A low</text>
-<text x="689" y="407" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">A high</text>
-<rect x="202" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="345" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C1</text>
-<text x="345" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">included</text>
-<rect x="546" y="251" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="689" y="292" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C2</text>
-<text x="689" y="330" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">included</text>
-<rect x="202" y="73" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="345" y="114" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C3</text>
-<text x="345" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">included</text>
-<rect x="546" y="73" width="286" height="113" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
-<text x="689" y="114" font-size="30" text-anchor="middle" fill="#13677e" font-weight="700">C4</text>
-<text x="689" y="152" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">included</text>
-</g>
-<g data-svg-stage="2">
-<text x="196.66666666666666" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Condition</text>
-<text x="500.0" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">A · time</text>
-<text x="803.3333333333334" y="68" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="700">B · methanol</text>
-<line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
-<text x="196.66666666666666" y="144" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
-<text x="500.0" y="144" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">5 min</text>
-<text x="803.3333333333334" y="144" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">30 vol %</text>
-<line x1="45" y1="156" x2="955" y2="156" stroke="#697883" stroke-width="1" />
-<text x="196.66666666666666" y="220" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
-<text x="500.0" y="220" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">15 min</text>
-<text x="803.3333333333334" y="220" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">30 vol %</text>
-<line x1="45" y1="232" x2="955" y2="232" stroke="#697883" stroke-width="1" />
-<text x="196.66666666666666" y="296" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
-<text x="500.0" y="296" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">5 min</text>
-<text x="803.3333333333334" y="296" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">60 vol %</text>
-<line x1="45" y1="308" x2="955" y2="308" stroke="#697883" stroke-width="1" />
-<text x="196.66666666666666" y="372" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
-<text x="500.0" y="372" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">15 min</text>
-<text x="803.3333333333334" y="372" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">60 vol %</text>
+<g data-svg-stage="1">
+<polygon points="135.0,370.0 399.0,395.0 507.0,306.0 243.0,281.0" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="135" cy="370" r="8" fill="#13677e" />
+<circle cx="243" cy="281" r="8" fill="#5c3a98" />
+<circle cx="399" cy="395" r="8" fill="#5c3a98" />
+<circle cx="507" cy="306" r="8" fill="#a14518" />
+<polygon points="135.0,157.0 399.0,182.0 507.0,93.0 243.0,68.0" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="135" cy="157" r="8" fill="#5c3a98" />
+<circle cx="243" cy="68" r="8" fill="#a14518" />
+<circle cx="399" cy="182" r="8" fill="#a14518" />
+<circle cx="507" cy="93" r="8" fill="#a14518" />
+<line x1="135" y1="370" x2="465.0" y2="401.25" stroke="#13677e" stroke-width="3" />
+<polygon points="465.0,401.2 453.5,395.1 452.6,405.1" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="474.0" y="401.25" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="135" y1="370" x2="270.0" y2="258.75" stroke="#a14518" stroke-width="3" />
+<polygon points="270.0,258.8 257.6,262.5 263.9,270.2" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="279.0" y="258.75" font-size="22" text-anchor="start" fill="#a14518" font-weight="700">t</text>
+<line x1="135" y1="370" x2="135" y2="110.13999999999999" stroke="#5c3a98" stroke-width="3" />
+<polygon points="135.0,110.1 130.0,122.1 140.0,122.1" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="144" y="110.13999999999999" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="700">pH</text>
+<polygon points="311.0,231.0 321.0,221.0 331.0,231.0 321.0,241.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="604" y="132" font-size="32" text-anchor="start" fill="#13677e" font-weight="700">3 × 8 + 3 = 27 runs</text>
+<rect x="604" y="185" width="27" height="24" rx="7" fill="#13677e" fill-opacity="0.16" stroke="#13677e" stroke-width="2"/>
+<text x="643" y="204" font-size="20" text-anchor="start" fill="#13677e" font-weight="400">Two levels + centre checks</text>
+<rect x="604" y="239" width="320" height="24" rx="7" fill="#a14518" fill-opacity="0.16" stroke="#a14518" stroke-width="2"/>
+<text x="605" y="297" font-size="22" text-anchor="start" fill="#a14518" font-weight="400">375 runs · five levels per factor</text>
+<text x="500" y="450" font-size="24" text-anchor="middle" fill="#5c3a98" font-weight="700">Fit the corner model · use the centre to check the interior</text>
 </g>
 </svg>

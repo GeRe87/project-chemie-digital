@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="surface" data-teaching-stage-mode="exclusive">
+<title>The fixed-time temperature line extends to an additive plane as reaction time varies. Temperature slopes stay parallel.</title>
+<g data-svg-stage="0" display="none">
+<line x1="135.0" y1="350.0" x2="396.35360000000003" y2="390.9584" stroke="#13677e" stroke-width="3" />
+<polygon points="396.4,391.0 385.3,384.2 383.7,394.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="399.35360000000003" y="383.9584" font-size="19" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="135.0" y1="350.0" x2="281.4088" y2="257.7424" stroke="#5c3a98" stroke-width="3" />
+<polygon points="281.4,257.7 268.6,259.9 273.9,268.4" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="284.4088" y="250.74239999999998" font-size="19" text-anchor="start" fill="#5c3a98" font-weight="700">t</text>
+<line x1="135.0" y1="350.0" x2="135.0" y2="152.93599999999998" stroke="#697883" stroke-width="3" />
+<polygon points="135.0,152.9 130.0,164.9 140.0,164.9" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="138.0" y="145.93599999999998" font-size="19" text-anchor="start" fill="#697883" font-weight="700">R (%)</text>
+<polyline points="202.2,253.6 263.8,247.8 325.4,242.0 387.1,236.2 448.7,230.4" fill="none" stroke="#697883" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<line x1="630" y1="105" x2="630" y2="345" stroke="#697883" stroke-width="2" />
+<line x1="630" y1="345" x2="910" y2="345" stroke="#697883" stroke-width="2" />
+<text x="630" y="88" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Reduction (%)</text>
+<line x1="630" y1="345.0" x2="910" y2="345.0" stroke="#697883" stroke-width="1" />
+<text x="622" y="351.0" font-size="17" text-anchor="end" fill="#697883" font-weight="400">40</text>
+<line x1="630" y1="292.82608695652175" x2="910" y2="292.82608695652175" stroke="#697883" stroke-width="1" />
+<text x="622" y="298.82608695652175" font-size="17" text-anchor="end" fill="#697883" font-weight="400">50</text>
+<line x1="630" y1="240.65217391304347" x2="910" y2="240.65217391304347" stroke="#697883" stroke-width="1" />
+<text x="622" y="246.65217391304347" font-size="17" text-anchor="end" fill="#697883" font-weight="400">60</text>
+<line x1="630" y1="188.47826086956522" x2="910" y2="188.47826086956522" stroke="#697883" stroke-width="1" />
+<text x="622" y="194.47826086956522" font-size="17" text-anchor="end" fill="#697883" font-weight="400">70</text>
+<line x1="630" y1="136.30434782608697" x2="910" y2="136.30434782608697" stroke="#697883" stroke-width="1" />
+<text x="622" y="142.30434782608697" font-size="17" text-anchor="end" fill="#697883" font-weight="400">80</text>
+<text x="630.0" y="371" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">20</text>
+<text x="770.0" y="371" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">30</text>
+<text x="910.0" y="371" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">40</text>
+<text x="770.0" y="402" font-size="22" text-anchor="middle" fill="currentColor" font-weight="400">Temperature (°C)</text>
+<line x1="630.0" y1="282.3913043478261" x2="910.0" y2="198.91304347826087" stroke="#697883" stroke-width="4" />
+<text x="916.0" y="203.91304347826087" font-size="18" text-anchor="start" fill="#697883" font-weight="400">20 min</text>
+</g>
+<g data-svg-stage="1">
+<line x1="135.0" y1="350.0" x2="396.35360000000003" y2="390.9584" stroke="#13677e" stroke-width="3" />
+<polygon points="396.4,391.0 385.3,384.2 383.7,394.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="399.35360000000003" y="383.9584" font-size="19" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="135.0" y1="350.0" x2="281.4088" y2="257.7424" stroke="#5c3a98" stroke-width="3" />
+<polygon points="281.4,257.7 268.6,259.9 273.9,268.4" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="284.4088" y="250.74239999999998" font-size="19" text-anchor="start" fill="#5c3a98" font-weight="700">t</text>
+<line x1="135.0" y1="350.0" x2="135.0" y2="152.93599999999998" stroke="#697883" stroke-width="3" />
+<polygon points="135.0,152.9 130.0,164.9 140.0,164.9" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="138.0" y="145.93599999999998" font-size="19" text-anchor="start" fill="#697883" font-weight="700">R (%)</text>
+<polygon points="135.0,334.5 196.6,328.7 230.2,288.3 168.6,294.1" fill="#13677e" stroke="#13677e" fill-opacity="0.12" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="168.6,294.1 230.2,288.3 263.8,247.8 202.2,253.6" fill="#13677e" stroke="#13677e" fill-opacity="0.145" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="202.2,253.6 263.8,247.8 297.4,207.3 235.7,213.1" fill="#13677e" stroke="#13677e" fill-opacity="0.16999999999999998" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="235.7,213.1 297.4,207.3 331.0,166.8 269.3,172.6" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="196.6,328.7 258.3,323.0 291.9,282.5 230.2,288.3" fill="#13677e" stroke="#13677e" fill-opacity="0.145" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="230.2,288.3 291.9,282.5 325.4,242.0 263.8,247.8" fill="#13677e" stroke="#13677e" fill-opacity="0.16999999999999998" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="263.8,247.8 325.4,242.0 359.0,201.5 297.4,207.3" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="297.4,207.3 359.0,201.5 392.6,161.0 331.0,166.8" fill="#13677e" stroke="#13677e" fill-opacity="0.22" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="258.3,323.0 319.9,317.2 353.5,276.7 291.9,282.5" fill="#13677e" stroke="#13677e" fill-opacity="0.16999999999999998" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="291.9,282.5 353.5,276.7 387.1,236.2 325.4,242.0" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="325.4,242.0 387.1,236.2 420.7,195.7 359.0,201.5" fill="#13677e" stroke="#13677e" fill-opacity="0.22" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="359.0,201.5 420.7,195.7 454.2,155.2 392.6,161.0" fill="#13677e" stroke="#13677e" fill-opacity="0.245" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="319.9,317.2 381.6,311.4 415.1,270.9 353.5,276.7" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="353.5,276.7 415.1,270.9 448.7,230.4 387.1,236.2" fill="#13677e" stroke="#13677e" fill-opacity="0.22" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="387.1,236.2 448.7,230.4 482.3,189.9 420.7,195.7" fill="#13677e" stroke="#13677e" fill-opacity="0.245" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="420.7,195.7 482.3,189.9 515.9,149.4 454.2,155.2" fill="#13677e" stroke="#13677e" fill-opacity="0.27" stroke-opacity=".75" stroke-width="2"/>
+<polyline points="135.0,334.5 196.6,328.7 258.3,323.0 319.9,317.2 381.6,311.4" fill="none" stroke="#13677e" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<polyline points="202.2,253.6 263.8,247.8 325.4,242.0 387.1,236.2 448.7,230.4" fill="none" stroke="#697883" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<polyline points="269.3,172.6 331.0,166.8 392.6,161.0 454.2,155.2 515.9,149.4" fill="none" stroke="#5c3a98" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<line x1="630" y1="105" x2="630" y2="345" stroke="#697883" stroke-width="2" />
+<line x1="630" y1="345" x2="910" y2="345" stroke="#697883" stroke-width="2" />
+<text x="630" y="88" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Reduction (%)</text>
+<line x1="630" y1="345.0" x2="910" y2="345.0" stroke="#697883" stroke-width="1" />
+<text x="622" y="351.0" font-size="17" text-anchor="end" fill="#697883" font-weight="400">40</text>
+<line x1="630" y1="292.82608695652175" x2="910" y2="292.82608695652175" stroke="#697883" stroke-width="1" />
+<text x="622" y="298.82608695652175" font-size="17" text-anchor="end" fill="#697883" font-weight="400">50</text>
+<line x1="630" y1="240.65217391304347" x2="910" y2="240.65217391304347" stroke="#697883" stroke-width="1" />
+<text x="622" y="246.65217391304347" font-size="17" text-anchor="end" fill="#697883" font-weight="400">60</text>
+<line x1="630" y1="188.47826086956522" x2="910" y2="188.47826086956522" stroke="#697883" stroke-width="1" />
+<text x="622" y="194.47826086956522" font-size="17" text-anchor="end" fill="#697883" font-weight="400">70</text>
+<line x1="630" y1="136.30434782608697" x2="910" y2="136.30434782608697" stroke="#697883" stroke-width="1" />
+<text x="622" y="142.30434782608697" font-size="17" text-anchor="end" fill="#697883" font-weight="400">80</text>
+<text x="630.0" y="371" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">20</text>
+<text x="770.0" y="371" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">30</text>
+<text x="910.0" y="371" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">40</text>
+<text x="770.0" y="402" font-size="22" text-anchor="middle" fill="currentColor" font-weight="400">Temperature (°C)</text>
+<line x1="630.0" y1="334.5652173913044" x2="910.0" y2="251.08695652173913" stroke="#13677e" stroke-width="4" />
+<text x="916.0" y="256.0869565217391" font-size="18" text-anchor="start" fill="#13677e" font-weight="400">10 min</text>
+<line x1="630.0" y1="282.3913043478261" x2="910.0" y2="198.91304347826087" stroke="#697883" stroke-width="4" />
+<text x="916.0" y="203.91304347826087" font-size="18" text-anchor="start" fill="#697883" font-weight="400">20 min</text>
+<line x1="630.0" y1="230.2173913043478" x2="910.0" y2="146.73913043478262" stroke="#5c3a98" stroke-width="4" />
+<text x="916.0" y="151.73913043478262" font-size="18" text-anchor="start" fill="#5c3a98" font-weight="400">30 min</text>
+<text x="500" y="458" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">Additive model · same temperature slope in every time slice</text>
+</g>
+</svg>

@@ -10,607 +10,115 @@
         skos:prefLabel "C1-R1"@en ;
         cd:position 1 ;
         cd:numericValue "1"^^xsd:decimal ;
-        cd:pairedValue "53"^^xsd:decimal .
+        cd:pairedValue "43"^^xsd:decimal .
 
     ex:l10-c1-r2 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C1-R2"@en ;
         cd:position 2 ;
         cd:numericValue "1"^^xsd:decimal ;
-        cd:pairedValue "56"^^xsd:decimal .
+        cd:pairedValue "46"^^xsd:decimal .
 
     ex:l10-c1-r3 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C1-R3"@en ;
         cd:position 3 ;
         cd:numericValue "1"^^xsd:decimal ;
-        cd:pairedValue "59"^^xsd:decimal .
+        cd:pairedValue "49"^^xsd:decimal .
 
     ex:l10-c2-r1 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C2-R1"@en ;
         cd:position 4 ;
         cd:numericValue "2"^^xsd:decimal ;
-        cd:pairedValue "59"^^xsd:decimal .
+        cd:pairedValue "51"^^xsd:decimal .
 
     ex:l10-c2-r2 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C2-R2"@en ;
         cd:position 5 ;
         cd:numericValue "2"^^xsd:decimal ;
-        cd:pairedValue "62"^^xsd:decimal .
+        cd:pairedValue "54"^^xsd:decimal .
 
     ex:l10-c2-r3 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C2-R3"@en ;
         cd:position 6 ;
         cd:numericValue "2"^^xsd:decimal ;
-        cd:pairedValue "65"^^xsd:decimal .
+        cd:pairedValue "57"^^xsd:decimal .
 
     ex:l10-c3-r1 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C3-R1"@en ;
         cd:position 7 ;
         cd:numericValue "3"^^xsd:decimal ;
-        cd:pairedValue "45"^^xsd:decimal .
+        cd:pairedValue "55"^^xsd:decimal .
 
     ex:l10-c3-r2 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C3-R2"@en ;
         cd:position 8 ;
         cd:numericValue "3"^^xsd:decimal ;
-        cd:pairedValue "48"^^xsd:decimal .
+        cd:pairedValue "58"^^xsd:decimal .
 
     ex:l10-c3-r3 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C3-R3"@en ;
         cd:position 9 ;
         cd:numericValue "3"^^xsd:decimal ;
-        cd:pairedValue "51"^^xsd:decimal .
+        cd:pairedValue "61"^^xsd:decimal .
 
     ex:l10-c4-r1 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C4-R1"@en ;
         cd:position 10 ;
         cd:numericValue "4"^^xsd:decimal ;
-        cd:pairedValue "71"^^xsd:decimal .
+        cd:pairedValue "79"^^xsd:decimal .
 
     ex:l10-c4-r2 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C4-R2"@en ;
         cd:position 11 ;
         cd:numericValue "4"^^xsd:decimal ;
-        cd:pairedValue "74"^^xsd:decimal .
+        cd:pairedValue "82"^^xsd:decimal .
 
     ex:l10-c4-r3 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C4-R3"@en ;
         cd:position 12 ;
         cd:numericValue "4"^^xsd:decimal ;
-        cd:pairedValue "77"^^xsd:decimal .
+        cd:pairedValue "85"^^xsd:decimal .
 
-    ex:l10-recovery a cd:Dataset ;
+    ex:l10-reactor-corners a cd:Dataset ;
         cd:authoredResource true ;
-        skos:prefLabel "Synthetic extraction recovery"@en ;
-        cd:body "numericValue identifies the condition C1–C4 in standard order. pairedValue is recovery in percent. Each row represents one independently prepared and extracted aliquot in this synthetic teaching case."@en ;
+        skos:prefLabel "Synthetic reactor corner observations"@en ;
+        cd:body "numericValue identifies the condition C1–C4 in standard order. pairedValue is target-analyte concentration reduction in percent at pH 7. C1 is 20 °C and 10 min; C2 is 40 °C and 10 min; C3 is 20 °C and 30 min; C4 is 40 °C and 30 min. Each row represents one independent reactor preparation in this synthetic teaching case."@en ;
         cd:hasObservation ex:l10-c1-r1, ex:l10-c1-r2, ex:l10-c1-r3, ex:l10-c2-r1, ex:l10-c2-r2, ex:l10-c2-r3, ex:l10-c3-r1, ex:l10-c3-r2, ex:l10-c3-r3, ex:l10-c4-r1, ex:l10-c4-r2, ex:l10-c4-r3 .
 
-    ex:l10-table-observations a cd:TableDefinition ;
+    ex:l10-centre-r1 a cd:Observation ;
         cd:authoredResource true ;
-        skos:prefLabel "Twelve independent extraction runs"@en ;
-        cd:hasTableColumn ex:l10-table-observations-col-1, ex:l10-table-observations-col-2, ex:l10-table-observations-col-3, ex:l10-table-observations-col-4, ex:l10-table-observations-col-5, ex:l10-table-observations-col-6 ;
-        cd:hasTableRow ex:l10-table-observations-row-1, ex:l10-table-observations-row-2, ex:l10-table-observations-row-3, ex:l10-table-observations-row-4, ex:l10-table-observations-row-5, ex:l10-table-observations-row-6, ex:l10-table-observations-row-7, ex:l10-table-observations-row-8, ex:l10-table-observations-row-9, ex:l10-table-observations-row-10, ex:l10-table-observations-row-11, ex:l10-table-observations-row-12 ;
-        cd:hasSource ex:l10-source-teaching .
-
-    ex:l10-table-observations-col-1 a cd:TableColumn ;
-        cd:authoredResource true ;
+        skos:prefLabel "centre-r1"@en ;
         cd:position 1 ;
-        skos:prefLabel "Aliquot"@en .
+        cd:numericValue "5"^^xsd:decimal ;
+        cd:pairedValue "57"^^xsd:decimal .
 
-    ex:l10-table-observations-col-2 a cd:TableColumn ;
+    ex:l10-centre-r2 a cd:Observation ;
         cd:authoredResource true ;
+        skos:prefLabel "centre-r2"@en ;
         cd:position 2 ;
-        skos:prefLabel "1"@en .
+        cd:numericValue "5"^^xsd:decimal ;
+        cd:pairedValue "60"^^xsd:decimal .
 
-    ex:l10-table-observations-col-3 a cd:TableColumn ;
+    ex:l10-centre-r3 a cd:Observation ;
         cd:authoredResource true ;
+        skos:prefLabel "centre-r3"@en ;
         cd:position 3 ;
-        skos:prefLabel "xA"@en .
+        cd:numericValue "5"^^xsd:decimal ;
+        cd:pairedValue "63"^^xsd:decimal .
 
-    ex:l10-table-observations-col-4 a cd:TableColumn ;
+    ex:l10-reactor-centre a cd:Dataset ;
         cd:authoredResource true ;
-        cd:position 4 ;
-        skos:prefLabel "xB"@en .
-
-    ex:l10-table-observations-col-5 a cd:TableColumn ;
-        cd:authoredResource true ;
-        cd:position 5 ;
-        skos:prefLabel "xA xB"@en .
-
-    ex:l10-table-observations-col-6 a cd:TableColumn ;
-        cd:authoredResource true ;
-        cd:position 6 ;
-        skos:prefLabel "Recovery (%)"@en .
-
-    ex:l10-table-observations-row-1 a cd:TableRow ;
-        cd:authoredResource true ;
-        cd:position 1 ;
-        cd:hasTableCell ex:l10-table-observations-row-1-cell-1, ex:l10-table-observations-row-1-cell-2, ex:l10-table-observations-row-1-cell-3, ex:l10-table-observations-row-1-cell-4, ex:l10-table-observations-row-1-cell-5, ex:l10-table-observations-row-1-cell-6 .
-
-    ex:l10-table-observations-row-1-cell-1 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 1 ;
-        cd:body "C1-R1"@en .
-
-    ex:l10-table-observations-row-1-cell-2 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 2 ;
-        cd:body "1"@en .
-
-    ex:l10-table-observations-row-1-cell-3 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 3 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-1-cell-4 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 4 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-1-cell-5 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 5 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-1-cell-6 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 6 ;
-        cd:body "53"@en .
-
-    ex:l10-table-observations-row-2 a cd:TableRow ;
-        cd:authoredResource true ;
-        cd:position 2 ;
-        cd:hasTableCell ex:l10-table-observations-row-2-cell-1, ex:l10-table-observations-row-2-cell-2, ex:l10-table-observations-row-2-cell-3, ex:l10-table-observations-row-2-cell-4, ex:l10-table-observations-row-2-cell-5, ex:l10-table-observations-row-2-cell-6 .
-
-    ex:l10-table-observations-row-2-cell-1 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 1 ;
-        cd:body "C1-R2"@en .
-
-    ex:l10-table-observations-row-2-cell-2 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 2 ;
-        cd:body "1"@en .
-
-    ex:l10-table-observations-row-2-cell-3 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 3 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-2-cell-4 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 4 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-2-cell-5 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 5 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-2-cell-6 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 6 ;
-        cd:body "56"@en .
-
-    ex:l10-table-observations-row-3 a cd:TableRow ;
-        cd:authoredResource true ;
-        cd:position 3 ;
-        cd:hasTableCell ex:l10-table-observations-row-3-cell-1, ex:l10-table-observations-row-3-cell-2, ex:l10-table-observations-row-3-cell-3, ex:l10-table-observations-row-3-cell-4, ex:l10-table-observations-row-3-cell-5, ex:l10-table-observations-row-3-cell-6 .
-
-    ex:l10-table-observations-row-3-cell-1 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 1 ;
-        cd:body "C1-R3"@en .
-
-    ex:l10-table-observations-row-3-cell-2 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 2 ;
-        cd:body "1"@en .
-
-    ex:l10-table-observations-row-3-cell-3 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 3 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-3-cell-4 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 4 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-3-cell-5 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 5 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-3-cell-6 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 6 ;
-        cd:body "59"@en .
-
-    ex:l10-table-observations-row-4 a cd:TableRow ;
-        cd:authoredResource true ;
-        cd:position 4 ;
-        cd:hasTableCell ex:l10-table-observations-row-4-cell-1, ex:l10-table-observations-row-4-cell-2, ex:l10-table-observations-row-4-cell-3, ex:l10-table-observations-row-4-cell-4, ex:l10-table-observations-row-4-cell-5, ex:l10-table-observations-row-4-cell-6 .
-
-    ex:l10-table-observations-row-4-cell-1 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 1 ;
-        cd:body "C2-R1"@en .
-
-    ex:l10-table-observations-row-4-cell-2 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 2 ;
-        cd:body "1"@en .
-
-    ex:l10-table-observations-row-4-cell-3 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 3 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-4-cell-4 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 4 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-4-cell-5 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 5 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-4-cell-6 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 6 ;
-        cd:body "59"@en .
-
-    ex:l10-table-observations-row-5 a cd:TableRow ;
-        cd:authoredResource true ;
-        cd:position 5 ;
-        cd:hasTableCell ex:l10-table-observations-row-5-cell-1, ex:l10-table-observations-row-5-cell-2, ex:l10-table-observations-row-5-cell-3, ex:l10-table-observations-row-5-cell-4, ex:l10-table-observations-row-5-cell-5, ex:l10-table-observations-row-5-cell-6 .
-
-    ex:l10-table-observations-row-5-cell-1 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 1 ;
-        cd:body "C2-R2"@en .
-
-    ex:l10-table-observations-row-5-cell-2 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 2 ;
-        cd:body "1"@en .
-
-    ex:l10-table-observations-row-5-cell-3 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 3 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-5-cell-4 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 4 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-5-cell-5 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 5 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-5-cell-6 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 6 ;
-        cd:body "62"@en .
-
-    ex:l10-table-observations-row-6 a cd:TableRow ;
-        cd:authoredResource true ;
-        cd:position 6 ;
-        cd:hasTableCell ex:l10-table-observations-row-6-cell-1, ex:l10-table-observations-row-6-cell-2, ex:l10-table-observations-row-6-cell-3, ex:l10-table-observations-row-6-cell-4, ex:l10-table-observations-row-6-cell-5, ex:l10-table-observations-row-6-cell-6 .
-
-    ex:l10-table-observations-row-6-cell-1 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 1 ;
-        cd:body "C2-R3"@en .
-
-    ex:l10-table-observations-row-6-cell-2 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 2 ;
-        cd:body "1"@en .
-
-    ex:l10-table-observations-row-6-cell-3 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 3 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-6-cell-4 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 4 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-6-cell-5 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 5 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-6-cell-6 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 6 ;
-        cd:body "65"@en .
-
-    ex:l10-table-observations-row-7 a cd:TableRow ;
-        cd:authoredResource true ;
-        cd:position 7 ;
-        cd:hasTableCell ex:l10-table-observations-row-7-cell-1, ex:l10-table-observations-row-7-cell-2, ex:l10-table-observations-row-7-cell-3, ex:l10-table-observations-row-7-cell-4, ex:l10-table-observations-row-7-cell-5, ex:l10-table-observations-row-7-cell-6 .
-
-    ex:l10-table-observations-row-7-cell-1 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 1 ;
-        cd:body "C3-R1"@en .
-
-    ex:l10-table-observations-row-7-cell-2 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 2 ;
-        cd:body "1"@en .
-
-    ex:l10-table-observations-row-7-cell-3 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 3 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-7-cell-4 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 4 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-7-cell-5 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 5 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-7-cell-6 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 6 ;
-        cd:body "45"@en .
-
-    ex:l10-table-observations-row-8 a cd:TableRow ;
-        cd:authoredResource true ;
-        cd:position 8 ;
-        cd:hasTableCell ex:l10-table-observations-row-8-cell-1, ex:l10-table-observations-row-8-cell-2, ex:l10-table-observations-row-8-cell-3, ex:l10-table-observations-row-8-cell-4, ex:l10-table-observations-row-8-cell-5, ex:l10-table-observations-row-8-cell-6 .
-
-    ex:l10-table-observations-row-8-cell-1 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 1 ;
-        cd:body "C3-R2"@en .
-
-    ex:l10-table-observations-row-8-cell-2 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 2 ;
-        cd:body "1"@en .
-
-    ex:l10-table-observations-row-8-cell-3 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 3 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-8-cell-4 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 4 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-8-cell-5 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 5 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-8-cell-6 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 6 ;
-        cd:body "48"@en .
-
-    ex:l10-table-observations-row-9 a cd:TableRow ;
-        cd:authoredResource true ;
-        cd:position 9 ;
-        cd:hasTableCell ex:l10-table-observations-row-9-cell-1, ex:l10-table-observations-row-9-cell-2, ex:l10-table-observations-row-9-cell-3, ex:l10-table-observations-row-9-cell-4, ex:l10-table-observations-row-9-cell-5, ex:l10-table-observations-row-9-cell-6 .
-
-    ex:l10-table-observations-row-9-cell-1 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 1 ;
-        cd:body "C3-R3"@en .
-
-    ex:l10-table-observations-row-9-cell-2 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 2 ;
-        cd:body "1"@en .
-
-    ex:l10-table-observations-row-9-cell-3 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 3 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-9-cell-4 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 4 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-9-cell-5 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 5 ;
-        cd:body "−1"@en .
-
-    ex:l10-table-observations-row-9-cell-6 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 6 ;
-        cd:body "51"@en .
-
-    ex:l10-table-observations-row-10 a cd:TableRow ;
-        cd:authoredResource true ;
-        cd:position 10 ;
-        cd:hasTableCell ex:l10-table-observations-row-10-cell-1, ex:l10-table-observations-row-10-cell-2, ex:l10-table-observations-row-10-cell-3, ex:l10-table-observations-row-10-cell-4, ex:l10-table-observations-row-10-cell-5, ex:l10-table-observations-row-10-cell-6 .
-
-    ex:l10-table-observations-row-10-cell-1 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 1 ;
-        cd:body "C4-R1"@en .
-
-    ex:l10-table-observations-row-10-cell-2 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 2 ;
-        cd:body "1"@en .
-
-    ex:l10-table-observations-row-10-cell-3 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 3 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-10-cell-4 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 4 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-10-cell-5 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 5 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-10-cell-6 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 6 ;
-        cd:body "71"@en .
-
-    ex:l10-table-observations-row-11 a cd:TableRow ;
-        cd:authoredResource true ;
-        cd:position 11 ;
-        cd:hasTableCell ex:l10-table-observations-row-11-cell-1, ex:l10-table-observations-row-11-cell-2, ex:l10-table-observations-row-11-cell-3, ex:l10-table-observations-row-11-cell-4, ex:l10-table-observations-row-11-cell-5, ex:l10-table-observations-row-11-cell-6 .
-
-    ex:l10-table-observations-row-11-cell-1 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 1 ;
-        cd:body "C4-R2"@en .
-
-    ex:l10-table-observations-row-11-cell-2 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 2 ;
-        cd:body "1"@en .
-
-    ex:l10-table-observations-row-11-cell-3 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 3 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-11-cell-4 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 4 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-11-cell-5 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 5 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-11-cell-6 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 6 ;
-        cd:body "74"@en .
-
-    ex:l10-table-observations-row-12 a cd:TableRow ;
-        cd:authoredResource true ;
-        cd:position 12 ;
-        cd:hasTableCell ex:l10-table-observations-row-12-cell-1, ex:l10-table-observations-row-12-cell-2, ex:l10-table-observations-row-12-cell-3, ex:l10-table-observations-row-12-cell-4, ex:l10-table-observations-row-12-cell-5, ex:l10-table-observations-row-12-cell-6 .
-
-    ex:l10-table-observations-row-12-cell-1 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 1 ;
-        cd:body "C4-R3"@en .
-
-    ex:l10-table-observations-row-12-cell-2 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 2 ;
-        cd:body "1"@en .
-
-    ex:l10-table-observations-row-12-cell-3 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 3 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-12-cell-4 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 4 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-12-cell-5 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 5 ;
-        cd:body "+1"@en .
-
-    ex:l10-table-observations-row-12-cell-6 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 6 ;
-        cd:body "77"@en .
-
-    ex:l10-table-simple a cd:TableDefinition ;
-        cd:authoredResource true ;
-        skos:prefLabel "Simple effects in percentage points"@en ;
-        cd:hasTableColumn ex:l10-table-simple-col-1, ex:l10-table-simple-col-2, ex:l10-table-simple-col-3 ;
-        cd:hasTableRow ex:l10-table-simple-row-1, ex:l10-table-simple-row-2 ;
-        cd:hasSource ex:l10-source-teaching .
-
-    ex:l10-table-simple-col-1 a cd:TableColumn ;
-        cd:authoredResource true ;
-        cd:position 1 ;
-        skos:prefLabel "Comparison"@en .
-
-    ex:l10-table-simple-col-2 a cd:TableColumn ;
-        cd:authoredResource true ;
-        cd:position 2 ;
-        skos:prefLabel "At the other factor's low level"@en .
-
-    ex:l10-table-simple-col-3 a cd:TableColumn ;
-        cd:authoredResource true ;
-        cd:position 3 ;
-        skos:prefLabel "At the other factor's high level"@en .
-
-    ex:l10-table-simple-row-1 a cd:TableRow ;
-        cd:authoredResource true ;
-        cd:position 1 ;
-        cd:hasTableCell ex:l10-table-simple-row-1-cell-1, ex:l10-table-simple-row-1-cell-2, ex:l10-table-simple-row-1-cell-3 .
-
-    ex:l10-table-simple-row-1-cell-1 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 1 ;
-        cd:body "Time at fixed methanol"@en .
-
-    ex:l10-table-simple-row-1-cell-2 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 2 ;
-        cd:body "62 − 56 = +6 pp"@en .
-
-    ex:l10-table-simple-row-1-cell-3 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 3 ;
-        cd:body "74 − 48 = +26 pp"@en .
-
-    ex:l10-table-simple-row-2 a cd:TableRow ;
-        cd:authoredResource true ;
-        cd:position 2 ;
-        cd:hasTableCell ex:l10-table-simple-row-2-cell-1, ex:l10-table-simple-row-2-cell-2, ex:l10-table-simple-row-2-cell-3 .
-
-    ex:l10-table-simple-row-2-cell-1 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 1 ;
-        cd:body "Methanol at fixed time"@en .
-
-    ex:l10-table-simple-row-2-cell-2 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 2 ;
-        cd:body "48 − 56 = −8 pp"@en .
-
-    ex:l10-table-simple-row-2-cell-3 a cd:TableCell ;
-        cd:authoredResource true ;
-        cd:position 3 ;
-        cd:body "74 − 62 = +12 pp"@en .
+        skos:prefLabel "Synthetic reactor centre checks"@en ;
+        cd:body "Independent holdout preparations at 30 °C, 20 min and pH 7. pairedValue is concentration reduction in percent. Excluded from the corner fit."@en ;
+        cd:hasObservation ex:l10-centre-r1, ex:l10-centre-r2, ex:l10-centre-r3 .
 }
