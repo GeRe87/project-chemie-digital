@@ -320,7 +320,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-cube-heading, ex:l10-item-cube-media ;
         cd:hasSource ex:l10-source-teaching ;
-        cd:narration "The third axis is an input, pH. Response is represented by colour in the factor cube, and a pH slice can be shown as a temperature-time response surface. Colours here illustrate variation only, without asserting a pH response model."@en ;
+        cd:narration "The vertical axis adds pH as an input. The grey dots show settings. The next view encodes example responses as low, medium or high using colour and shape. The highlighted slice fixes pH at 7."@en ;
         cd:teachingSceneType cd:ExplorationSlide .
 
     ex:l10-item-count-heading a cd:SceneItem ;
@@ -480,7 +480,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-support-line-heading, ex:l10-item-support-line-media, ex:l10-item-support-line-reference-11 ;
         cd:hasSource ex:l10-source-11, ex:l10-source-teaching ;
-        cd:narration "Two distinct temperature settings identify a line. With two observations and two coefficients, there is no residual degree of freedom. A third observation can be a new preparation at an existing setting. A different level also informs about shape."@en ;
+        cd:narration "In this separate synthetic example the first two observations determine a line with zero residual degrees of freedom. The new observation at 30 °C sits 3 pp above that line. Refitting to all three changes the predictions to 53, 61 and 69%, with residuals −1, +2 and −1 pp and one residual degree of freedom."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-plane-heading a cd:SceneItem ;
@@ -844,7 +844,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-observations-heading, ex:l10-item-observations-media ;
         cd:hasSource ex:l10-source-teaching ;
-        cd:narration "Each row is an independent reactor preparation at one specified end time. Multiple preparations share settings and model rows, yet supply distinct responses. Three other preparations at the centre are held aside for checking."@en ;
+        cd:narration "Each row is an independent reactor preparation at one specified end time. The three C2 preparations share a factor position and a model row. Their response heights are 51, 54 and 57%. Three other preparations at the centre are held aside for checking."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-fit-heading a cd:SceneItem ;
@@ -1111,19 +1111,19 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-media-hierarchy .
 
-    ex:l10-item-hierarchy-reference-7 a cd:SceneItem ;
+    ex:l10-item-hierarchy-reference-19 a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 3 ;
         cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-7 .
+        cd:selectsResource ex:l10-reference-19 .
 
     ex:l10-scene-hierarchy a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-hierarchy-heading, ex:l10-item-hierarchy-media, ex:l10-item-hierarchy-reference-7 ;
-        cd:hasSource ex:l10-source-7, ex:l10-source-teaching ;
+        cd:hasSceneItem ex:l10-item-hierarchy-heading, ex:l10-item-hierarchy-media, ex:l10-item-hierarchy-reference-19 ;
+        cd:hasSource ex:l10-source-19, ex:l10-source-teaching ;
         cd:narration "A temperature effect is meaningful at a specified time. The product term changes it across times. Retain temperature and time as parent terms. A high p-value would not prove negligible effect or justify deleting a parent. Data-driven simplification is exploratory."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
@@ -1166,7 +1166,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-units-heading, ex:l10-item-units-media, ex:l10-item-units-formula, ex:l10-item-units-reference-18 ;
         cd:hasSource ex:l10-source-18, ex:l10-source-teaching ;
-        cd:narration "A code step of one corresponds to 10 K. At the middle time the fitted temperature change is 8 pp per code unit, or 0.8 pp/K. From low to high is two units, so the conventional temperature effect is 16 pp. The centred coefficients in physical units are 0.8 pp/K, 1 pp/min and 0.04 pp/(K·min)."@en ;
+        cd:narration "A code step of one corresponds to 10 K. At 20 min and pH 7, a 10 K increase changes the prediction by +8 pp, or 0.8 pp/K. At those same settings the increase from low to high spans two code units and gives +16 pp. The centred coefficients in physical units are 0.8 pp/K, 1 pp/min and 0.04 pp/(K·min)."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-delta-heading a cd:SceneItem ;

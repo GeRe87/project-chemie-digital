@@ -36,13 +36,13 @@
 <text x="73" y="69" font-size="22" text-anchor="start" fill="#a14518" font-weight="400">t (min)</text>
 <polygon points="128.0,361.0 491.0,361.0 491.0,132.0 128.0,132.0" fill="#697883" stroke="#697883" fill-opacity="0.045" stroke-opacity=".75" stroke-width="2"/>
 <circle cx="128.0" cy="361.0" r="10" fill="#13677e" />
-<text x="144.0" y="367.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C1</text>
+<text x="144.0" y="345.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C1</text>
 <circle cx="491.0" cy="361.0" r="10" fill="#13677e" />
-<text x="507.0" y="367.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C2</text>
+<text x="507.0" y="345.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C2</text>
 <circle cx="128.0" cy="132.0" r="10" fill="#13677e" />
-<text x="144.0" y="138.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C3</text>
+<text x="144.0" y="116.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C3</text>
 <circle cx="491.0" cy="132.0" r="10" fill="#13677e" />
-<text x="507.0" y="138.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C4</text>
+<text x="507.0" y="116.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C4</text>
 <text x="128" y="399" font-size="21" text-anchor="middle" fill="#13677e" font-weight="400">20</text>
 <text x="491" y="399" font-size="21" text-anchor="middle" fill="#13677e" font-weight="400">40</text>
 <text x="92" y="366" font-size="19" text-anchor="end" fill="#a14518" font-weight="400">10</text>

@@ -1,56 +1,62 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="cube" data-teaching-stage-mode="exclusive">
-<title>The third coordinate is pH, an input. Colours illustrate possible response values, and the middle plane is a fixed-pH slice.</title>
+<title>Grey dots first show the input settings. In the second view, circle, diamond and square markers encode low, medium and high illustrative responses. The vertical axis is pH, and the middle plane fixes pH at 7.</title>
 <g data-svg-stage="0" display="none">
-<polygon points="218.0,387.0 482.0,412.0 590.0,323.0 326.0,298.0" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
-<circle cx="218" cy="387" r="8" fill="#13677e" />
-<circle cx="326" cy="298" r="8" fill="#5c3a98" />
-<circle cx="482" cy="412" r="8" fill="#5c3a98" />
-<circle cx="590" cy="323" r="8" fill="#a14518" />
-<polygon points="218.0,174.0 482.0,199.0 590.0,110.0 326.0,85.0" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
-<circle cx="218" cy="174" r="8" fill="#5c3a98" />
-<circle cx="326" cy="85" r="8" fill="#a14518" />
-<circle cx="482" cy="199" r="8" fill="#a14518" />
-<circle cx="590" cy="110" r="8" fill="#a14518" />
-<line x1="218" y1="387" x2="548.0" y2="418.25" stroke="#13677e" stroke-width="3" />
-<polygon points="548.0,418.2 536.5,412.1 535.6,422.1" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
-<text x="557.0" y="418.25" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">T</text>
-<line x1="218" y1="387" x2="353.0" y2="275.75" stroke="#a14518" stroke-width="3" />
-<polygon points="353.0,275.8 340.6,279.5 346.9,287.2" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
-<text x="362.0" y="275.75" font-size="22" text-anchor="start" fill="#a14518" font-weight="700">t</text>
-<line x1="218" y1="387" x2="218" y2="127.13999999999999" stroke="#5c3a98" stroke-width="3" />
-<polygon points="218.0,127.1 213.0,139.1 223.0,139.1" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
-<text x="227" y="127.13999999999999" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="700">pH</text>
-<text x="760" y="143" font-size="28" text-anchor="start" fill="#5c3a98" font-weight="400">pH high</text>
-<text x="760" y="350" font-size="28" text-anchor="start" fill="#5c3a98" font-weight="400">pH low</text>
+<polygon points="173.0,387.0 437.0,412.0 545.0,323.0 281.0,298.0" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="173" cy="387" r="8" fill="#697883" />
+<circle cx="281" cy="298" r="8" fill="#697883" />
+<circle cx="437" cy="412" r="8" fill="#697883" />
+<circle cx="545" cy="323" r="8" fill="#697883" />
+<polygon points="173.0,174.0 437.0,199.0 545.0,110.0 281.0,85.0" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="173" cy="174" r="8" fill="#697883" />
+<circle cx="281" cy="85" r="8" fill="#697883" />
+<circle cx="437" cy="199" r="8" fill="#697883" />
+<circle cx="545" cy="110" r="8" fill="#697883" />
+<line x1="173" y1="387" x2="503.0" y2="418.25" stroke="#13677e" stroke-width="3" />
+<polygon points="503.0,418.2 491.5,412.1 490.6,422.1" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="512.0" y="418.25" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="173" y1="387" x2="308.0" y2="275.75" stroke="#a14518" stroke-width="3" />
+<polygon points="308.0,275.8 295.6,279.5 301.9,287.2" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="317.0" y="275.75" font-size="22" text-anchor="start" fill="#a14518" font-weight="700">t</text>
+<line x1="173" y1="387" x2="173" y2="127.13999999999999" stroke="#5c3a98" stroke-width="3" />
+<polygon points="173.0,127.1 168.0,139.1 178.0,139.1" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="182" y="127.13999999999999" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="700">pH</text>
+<text x="678" y="143" font-size="27" text-anchor="start" fill="#5c3a98" font-weight="700">pH input axis</text>
+<text x="678" y="211" font-size="23" text-anchor="start" fill="#697883" font-weight="400">Grey dots: input settings</text>
 </g>
 <g data-svg-stage="1">
-<polygon points="218.0,387.0 482.0,412.0 590.0,323.0 326.0,298.0" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
-<circle cx="218" cy="387" r="8" fill="#13677e" />
-<circle cx="326" cy="298" r="8" fill="#5c3a98" />
-<circle cx="482" cy="412" r="8" fill="#5c3a98" />
-<circle cx="590" cy="323" r="8" fill="#a14518" />
-<polygon points="218.0,280.5 482.0,305.5 590.0,216.5 326.0,191.5" fill="#13677e" stroke="#13677e" fill-opacity="0.1" stroke-opacity=".75" stroke-width="2"/>
-<circle cx="218" cy="280.5" r="8" fill="#13677e" />
-<circle cx="326" cy="191.5" r="8" fill="#5c3a98" />
-<circle cx="482" cy="305.5" r="8" fill="#5c3a98" />
-<circle cx="590" cy="216.5" r="8" fill="#a14518" />
-<polygon points="218.0,174.0 482.0,199.0 590.0,110.0 326.0,85.0" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
-<circle cx="218" cy="174" r="8" fill="#5c3a98" />
-<circle cx="326" cy="85" r="8" fill="#a14518" />
-<circle cx="482" cy="199" r="8" fill="#a14518" />
-<circle cx="590" cy="110" r="8" fill="#a14518" />
-<line x1="218" y1="387" x2="548.0" y2="418.25" stroke="#13677e" stroke-width="3" />
-<polygon points="548.0,418.2 536.5,412.1 535.6,422.1" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
-<text x="557.0" y="418.25" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">T</text>
-<line x1="218" y1="387" x2="353.0" y2="275.75" stroke="#a14518" stroke-width="3" />
-<polygon points="353.0,275.8 340.6,279.5 346.9,287.2" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
-<text x="362.0" y="275.75" font-size="22" text-anchor="start" fill="#a14518" font-weight="700">t</text>
-<line x1="218" y1="387" x2="218" y2="127.13999999999999" stroke="#5c3a98" stroke-width="3" />
-<polygon points="218.0,127.1 213.0,139.1 223.0,139.1" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
-<text x="227" y="127.13999999999999" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="700">pH</text>
-<text x="744" y="143" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="400">pH high</text>
-<text x="744" y="248" font-size="27" text-anchor="start" fill="#13677e" font-weight="700">pH 7 slice</text>
-<text x="744" y="350" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="400">pH low</text>
-<text x="500" y="467" font-size="24" text-anchor="middle" fill="#5c3a98" font-weight="700">Colour can encode response · pH stays an input axis</text>
+<polygon points="173.0,387.0 437.0,412.0 545.0,323.0 281.0,298.0" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="173" cy="387" r="8" fill="#13677e" />
+<polygon points="272.0,298.0 281.0,289.0 290.0,298.0 281.0,307.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="430.0,405.0 444.0,405.0 444.0,419.0 430.0,419.0" fill="#a14518" stroke="#a14518" fill-opacity="0.92" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="545" cy="323" r="8" fill="#13677e" />
+<polygon points="173.0,280.5 437.0,305.5 545.0,216.5 281.0,191.5" fill="#13677e" stroke="#13677e" fill-opacity="0.1" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="164.0,280.5 173.0,271.5 182.0,280.5 173.0,289.5" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="274.0,184.5 288.0,184.5 288.0,198.5 274.0,198.5" fill="#a14518" stroke="#a14518" fill-opacity="0.92" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="437" cy="305.5" r="8" fill="#13677e" />
+<polygon points="536.0,216.5 545.0,207.5 554.0,216.5 545.0,225.5" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="173.0,174.0 437.0,199.0 545.0,110.0 281.0,85.0" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="166.0,167.0 180.0,167.0 180.0,181.0 166.0,181.0" fill="#a14518" stroke="#a14518" fill-opacity="0.92" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="281" cy="85" r="8" fill="#13677e" />
+<polygon points="428.0,199.0 437.0,190.0 446.0,199.0 437.0,208.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="538.0,103.0 552.0,103.0 552.0,117.0 538.0,117.0" fill="#a14518" stroke="#a14518" fill-opacity="0.92" stroke-opacity=".75" stroke-width="2"/>
+<line x1="173" y1="387" x2="503.0" y2="418.25" stroke="#13677e" stroke-width="3" />
+<polygon points="503.0,418.2 491.5,412.1 490.6,422.1" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="512.0" y="418.25" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="173" y1="387" x2="308.0" y2="275.75" stroke="#a14518" stroke-width="3" />
+<polygon points="308.0,275.8 295.6,279.5 301.9,287.2" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="317.0" y="275.75" font-size="22" text-anchor="start" fill="#a14518" font-weight="700">t</text>
+<line x1="173" y1="387" x2="173" y2="127.13999999999999" stroke="#5c3a98" stroke-width="3" />
+<polygon points="173.0,127.1 168.0,139.1 178.0,139.1" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="182" y="127.13999999999999" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="700">pH</text>
+<text x="678" y="143" font-size="27" text-anchor="start" fill="#5c3a98" font-weight="700">pH input axis</text>
+<text x="678" y="211" font-size="25" text-anchor="start" fill="currentColor" font-weight="700">Illustrative response</text>
+<circle cx="690" cy="250" r="8" fill="#13677e" />
+<text x="712" y="257" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">Low</text>
+<polygon points="681.0,296.0 690.0,287.0 699.0,296.0 690.0,305.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="712" y="303" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">Medium</text>
+<polygon points="683.0,335.0 697.0,335.0 697.0,349.0 683.0,349.0" fill="#a14518" stroke="#a14518" fill-opacity="0.92" stroke-opacity=".75" stroke-width="2"/>
+<text x="712" y="349" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">High</text>
+<text x="542" y="286" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">pH 7 slice</text>
+<line x1="536" y1="281" x2="471" y2="277" stroke="#13677e" stroke-width="2" />
 </g>
 </svg>

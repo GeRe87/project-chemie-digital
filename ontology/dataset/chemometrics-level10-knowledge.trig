@@ -132,7 +132,7 @@
 
     ex:l10-media-cube a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "The third coordinate is pH, an input. Colours illustrate possible response values, and the middle plane is a fixed-pH slice."@en ;
+        cd:alternativeText "Grey dots first show the input settings. In the second view, circle, diamond and square markers encode low, medium and high illustrative responses. The vertical axis is pH, and the middle plane fixes pH at 7."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/cube.svg"^^xsd:anyURI .
@@ -192,7 +192,7 @@
 
     ex:l10-media-support-line a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Two distinct points determine a straight line. A new independent observation supplies one residual degree of freedom."@en ;
+        cd:alternativeText "A separate synthetic example distinguishes the two-point reference line from the fit to all three observations. The new observation is 3 percentage points above the old line. The refit has predictions 53, 61 and 69 percent and residuals minus 1, plus 2 and minus 1 percentage points."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/support-line.svg"^^xsd:anyURI .
@@ -420,7 +420,7 @@
 
     ex:l10-media-units a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "The same displacement spans ten kelvin and one code unit. At 20 minutes this raises the prediction by eight percentage points."@en ;
+        cd:alternativeText "The same displacement spans ten kelvin and one code unit. At 20 minutes and pH 7, ten kelvin raises the prediction by eight percentage points and twenty kelvin raises it by sixteen."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/units.svg"^^xsd:anyURI .
@@ -587,21 +587,6 @@
         dct:title "Statistical significance of effects"@en ;
         cd:supportsResource ex:l10-reference-6, ex:l10-scene-intervals .
 
-    ex:l10-reference-7 a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "NIST/SEMATECH: How to look at DOE data"@en ;
-        cd:hasSource ex:l10-source-7 ;
-        cd:mediaType "text/html" ;
-        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section4/pri42.htm"^^xsd:anyURI .
-
-    ex:l10-source-7 a cd:Source ;
-        cd:authoredResource true ;
-        dct:creator "NIST/SEMATECH" ;
-        dct:identifier "l10-reference-7" ;
-        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section4/pri42.htm> ;
-        dct:title "How to look at DOE data"@en ;
-        cd:supportsResource ex:l10-reference-7, ex:l10-scene-hierarchy .
-
     ex:l10-reference-9 a cd:MediaAsset ;
         cd:authoredResource true ;
         cd:alternativeText "NIST/SEMATECH: Response surface designs"@en ;
@@ -739,7 +724,7 @@
 
     ex:l10-reference-19 a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "NIST/SEMATECH: Model hierarchy and checks"@en ;
+        cd:alternativeText "NIST/SEMATECH: Model hierarchy"@en ;
         cd:hasSource ex:l10-source-19 ;
         cd:mediaType "text/html" ;
         cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section4/pri473.htm"^^xsd:anyURI .
@@ -749,8 +734,8 @@
         dct:creator "NIST/SEMATECH" ;
         dct:identifier "l10-reference-19" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pri/section4/pri473.htm> ;
-        dct:title "Model hierarchy and checks"@en ;
-        cd:supportsResource ex:l10-reference-19, ex:l10-scene-nested .
+        dct:title "Model hierarchy"@en ;
+        cd:supportsResource ex:l10-reference-19, ex:l10-scene-nested, ex:l10-scene-hierarchy .
 
     ex:l10-source-teaching a cd:Source ;
         cd:authoredResource true ;

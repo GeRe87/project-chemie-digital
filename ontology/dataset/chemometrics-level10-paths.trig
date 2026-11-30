@@ -200,7 +200,7 @@
     ex:l10-step-hierarchy a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 33 ;
-        cd:usesResource ex:l10-heading-hierarchy, ex:l10-media-hierarchy, ex:l10-reference-7 ;
+        cd:usesResource ex:l10-heading-hierarchy, ex:l10-media-hierarchy, ex:l10-reference-19 ;
         cd:usesScene ex:l10-scene-hierarchy .
 
     ex:l10-step-units a cd:PathStep ;

@@ -29,7 +29,7 @@
 <polyline points="95.0,334.4 154.0,336.3 212.9,338.1 271.9,340.0 330.8,341.8" fill="none" stroke="#13677e" stroke-width="4" opacity="1" stroke-linejoin="round"/>
 <polyline points="159.2,271.8 218.2,266.2 277.2,260.7 336.1,255.1 395.1,249.6" fill="none" stroke="#697883" stroke-width="4" opacity="1" stroke-linejoin="round"/>
 <polyline points="223.5,209.1 282.4,196.2 341.4,183.2 400.4,170.3 459.3,157.4" fill="none" stroke="#5c3a98" stroke-width="4" opacity="1" stroke-linejoin="round"/>
-<circle cx="330.84000000000003" cy="352.912" r="7" fill="#a14518" />
+<circle cx="330.84000000000003" cy="352.912" r="5" fill="#a14518" />
 <text x="531.8333333333334" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">Run</text>
 <text x="613.5" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">1</text>
 <text x="695.1666666666666" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">xT</text>
@@ -74,9 +74,9 @@
 <polyline points="95.0,334.4 154.0,336.3 212.9,338.1 271.9,340.0 330.8,341.8" fill="none" stroke="#13677e" stroke-width="4" opacity="1" stroke-linejoin="round"/>
 <polyline points="159.2,271.8 218.2,266.2 277.2,260.7 336.1,255.1 395.1,249.6" fill="none" stroke="#697883" stroke-width="4" opacity="1" stroke-linejoin="round"/>
 <polyline points="223.5,209.1 282.4,196.2 341.4,183.2 400.4,170.3 459.3,157.4" fill="none" stroke="#5c3a98" stroke-width="4" opacity="1" stroke-linejoin="round"/>
-<circle cx="330.84000000000003" cy="352.912" r="7" fill="#a14518" />
-<circle cx="339.84000000000003" cy="341.824" r="7" fill="#a14518" />
-<circle cx="348.84000000000003" cy="330.736" r="7" fill="#a14518" />
+<circle cx="330.84000000000003" cy="352.912" r="5" fill="#a14518" />
+<circle cx="330.84000000000003" cy="341.824" r="5" fill="#a14518" />
+<circle cx="330.84000000000003" cy="330.736" r="5" fill="#a14518" />
 <text x="531.8333333333334" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">Run</text>
 <text x="613.5" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">1</text>
 <text x="695.1666666666666" y="127" font-size="19" text-anchor="middle" fill="currentColor" font-weight="700">xT</text>

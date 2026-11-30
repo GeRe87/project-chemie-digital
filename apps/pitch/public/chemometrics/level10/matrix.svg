@@ -9,13 +9,13 @@
 <text x="34" y="78" font-size="22" text-anchor="start" fill="#a14518" font-weight="400">t (min)</text>
 <polygon points="89.0,349.0 327.0,349.0 327.0,141.0 89.0,141.0" fill="#697883" stroke="#697883" fill-opacity="0.045" stroke-opacity=".75" stroke-width="2"/>
 <circle cx="89.0" cy="349.0" r="10" fill="none" stroke="#697883" stroke-width="3"/>
-<text x="105.0" y="355.0" font-size="21" text-anchor="start" fill="#697883" font-weight="700">C1</text>
+<text x="105.0" y="333.0" font-size="21" text-anchor="start" fill="#697883" font-weight="700">C1</text>
 <circle cx="327.0" cy="349.0" r="10" fill="none" stroke="#697883" stroke-width="3"/>
-<text x="343.0" y="355.0" font-size="21" text-anchor="start" fill="#697883" font-weight="700">C2</text>
+<text x="343.0" y="333.0" font-size="21" text-anchor="start" fill="#697883" font-weight="700">C2</text>
 <circle cx="89.0" cy="141.0" r="10" fill="#13677e" />
-<text x="105.0" y="147.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C3</text>
+<text x="105.0" y="125.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C3</text>
 <circle cx="327.0" cy="141.0" r="10" fill="none" stroke="#697883" stroke-width="3"/>
-<text x="343.0" y="147.0" font-size="21" text-anchor="start" fill="#697883" font-weight="700">C4</text>
+<text x="343.0" y="125.0" font-size="21" text-anchor="start" fill="#697883" font-weight="700">C4</text>
 <text x="89" y="387" font-size="21" text-anchor="middle" fill="#13677e" font-weight="400">20</text>
 <text x="327" y="387" font-size="21" text-anchor="middle" fill="#13677e" font-weight="400">40</text>
 <text x="53" y="354" font-size="19" text-anchor="end" fill="#a14518" font-weight="400">10</text>
@@ -78,13 +78,13 @@
 <text x="34" y="78" font-size="22" text-anchor="start" fill="#a14518" font-weight="400">t (min)</text>
 <polygon points="89.0,349.0 327.0,349.0 327.0,141.0 89.0,141.0" fill="#697883" stroke="#697883" fill-opacity="0.045" stroke-opacity=".75" stroke-width="2"/>
 <circle cx="89.0" cy="349.0" r="10" fill="none" stroke="#697883" stroke-width="3"/>
-<text x="105.0" y="355.0" font-size="21" text-anchor="start" fill="#697883" font-weight="700">C1</text>
+<text x="105.0" y="333.0" font-size="21" text-anchor="start" fill="#697883" font-weight="700">C1</text>
 <circle cx="327.0" cy="349.0" r="10" fill="none" stroke="#697883" stroke-width="3"/>
-<text x="343.0" y="355.0" font-size="21" text-anchor="start" fill="#697883" font-weight="700">C2</text>
+<text x="343.0" y="333.0" font-size="21" text-anchor="start" fill="#697883" font-weight="700">C2</text>
 <circle cx="89.0" cy="141.0" r="10" fill="#13677e" />
-<text x="105.0" y="147.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C3</text>
+<text x="105.0" y="125.0" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">C3</text>
 <circle cx="327.0" cy="141.0" r="10" fill="none" stroke="#697883" stroke-width="3"/>
-<text x="343.0" y="147.0" font-size="21" text-anchor="start" fill="#697883" font-weight="700">C4</text>
+<text x="343.0" y="125.0" font-size="21" text-anchor="start" fill="#697883" font-weight="700">C4</text>
 <text x="89" y="387" font-size="21" text-anchor="middle" fill="#13677e" font-weight="400">20</text>
 <text x="327" y="387" font-size="21" text-anchor="middle" fill="#13677e" font-weight="400">40</text>
 <text x="53" y="354" font-size="19" text-anchor="end" fill="#a14518" font-weight="400">10</text>
