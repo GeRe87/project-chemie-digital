@@ -1,0 +1,141 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/scenes/cogniflow-workshop-nts> {
+  ex:scene-cogniflow-workshop-nts-design a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-nts-design-heading, ex:item-cogniflow-workshop-nts-design-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-nts-design-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-nts-design-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-nts-design-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-nts-design-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-nts-market a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-nts-market-heading, ex:item-cogniflow-workshop-nts-market-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-nts-market-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-nts-market-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-nts-market-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-nts-market-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-nts-daily a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-nts-daily-heading, ex:item-cogniflow-workshop-nts-daily-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-nts-daily-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-nts-daily-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-nts-daily-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-nts-daily-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-nts-align a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-nts-align-heading, ex:item-cogniflow-workshop-nts-align-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-nts-align-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-nts-align-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-nts-align-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-nts-align-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-nts-trend a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-nts-trend-heading, ex:item-cogniflow-workshop-nts-trend-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-nts-trend-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-nts-trend-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-nts-trend-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-nts-trend-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-nts-network a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-nts-network-heading, ex:item-cogniflow-workshop-nts-network-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-nts-network-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-nts-network-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-nts-network-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-nts-network-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/knowledge/cogniflow-workshop-nts> {
+  ex:cogniflow-workshop-nts-design-heading a cd:Interpretation ;
+    skos:prefLabel "Drei Wege zur NTS-Pipeline"@de, "Three ways to build an NTS pipeline"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-nts-design-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-nts-design.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Drei Wege führen zur neuen Pipeline für das Non-Target-Screening (NTS): die Konstruktionsdatei direkt schreiben, Schritte im interaktiven Pipeline-Designer des Web-UI verbinden oder einen KI-Agenten über die MCP-Schnittstelle einsetzen. Das Beispiel folgt dem visuellen Designer."@de,
+      "There are three ways to develop a non-target screening (NTS) pipeline: write the pipeline definition directly, connect steps in the interactive web designer, or use an AI agent through the MCP interface. The example follows the visual designer."@en ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-nts-market-heading a cd:Interpretation ;
+    skos:prefLabel "Module aus dem Paketmarktplatz"@de, "Modules from the package marketplace"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-nts-market-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-nts-market.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "In der Web-Paketverwaltung lässt sich ein NTS-Schrittpaket mit Peak Detector und traceFind bei Bedarf installieren. Der von der Universität Duisburg-Essen gehostete Marktplatz ist ein zentrales Register, in dem Module registriert und von anderen Instanzen installiert oder nachinstalliert werden können. Installierte Schritte stehen im Pipeline-Designer bereit."@de,
+      "In the web package manager, the NTS step package with Peak Detector and traceFind can be installed as needed. The marketplace hosted by the University of Duisburg-Essen is a central registry where modules can be registered and installed by other instances. Installed steps become available in the pipeline designer."@en ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-nts-daily-heading a cd:Interpretation ;
+    skos:prefLabel "Von der täglichen Messung zur Featuretabelle"@de, "From daily measurement to a feature table"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-nts-daily-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-nts-daily.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Im Monitoring startet jeden Tag eine LC-HRMS-Messung die NTS-Pipeline. Der Peak Detector erkennt Signale in HRMS-Profilen, traceFind extrahiert Ionenchromatogramme (EICs), und der Peak Detector integriert die chromatographischen Peaks in den EIC-Profilen. Die Pipeline schreibt eine Featuretabelle mit m/z, Retentionszeit und Intensität. Der erfolgreiche Abschluss löst direkt die zweite Pipeline aus."@de,
+      "One LC–HRMS measurement each day triggers the NTS pipeline. Peak Detector detects peaks in HRMS profiles, traceFind extracts ion chromatograms (EICs), and Peak Detector integrates chromatographic peaks in the EIC profiles. The pipeline emits a feature table with m/z, retention time and intensity. Successful completion directly triggers the second pipeline."@en ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-nts-align-heading a cd:Interpretation ;
+    skos:prefLabel "Ein rollierendes Sieben-Tage-Fenster"@de, "A rolling seven-day window"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-nts-align-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-nts-align.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Die zweite Pipeline nimmt die aktuelle Featuretabelle auf, entfernt den ältesten Tag und richtet die neue Liste über m/z und Retentionszeit an der Sieben-Tage-Tabelle aus. Bekannte Features erhalten einen neuen Tageswert. Neue Features werden als Zeilen mit leeren historischen Werten ergänzt. Die Tabelle enthält ein Intensitätsprofil je Feature."@de,
+      "The second pipeline ingests the latest feature table, drops the oldest day and aligns the new list with the seven-day table using m/z and retention time. Existing features receive a new daily value. New features are appended as rows with missing historical values. The table contains one intensity profile per feature."@en ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-nts-trend-heading a cd:Interpretation ;
+    skos:prefLabel "Trends in den Intensitätsprofilen"@de, "Trends in the intensity profiles"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-nts-trend-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-nts-trend.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Ein auf ASCA-Profilen trainierter Klassifikator ordnet beispielhafte Intensitätsverläufe den Klassen steigend, fallend, Peak und flach zu. Features mit zu wenig Historie bleiben vorerst ohne Klasse. Die Beispielprofile zeigen jeweils ein rollierendes Sieben-Tage-Fenster."@de,
+      "A classifier trained on ASCA profiles assigns example intensity profiles to rising, falling, peak and flat classes. Features with insufficient history remain unclassified. Each example profile covers a rolling seven-day window."@en ;
+    cd:hasSource ex:cogniflow-workshop-source-asca ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-nts-network-heading a cd:Interpretation ;
+    skos:prefLabel "Ähnliche Features im Netzwerk erkunden"@de, "Explore similar features in the network"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-nts-network-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-nts-network.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Jedes Feature ist ein Knoten. Die Ähnlichkeit zweier Intensitätsprofile wird beispielhaft per Spearman-Rangkorrelation oder über Korrelation der Tagesdifferenzen berechnet und als Kantengewicht verwendet. Die Clusteranalyse gruppiert Features mit ähnlichen Profilen. In der aktuellen Ansicht werden steigende Features hervorgehoben. Für F-010 öffnet sich das Intensitätsprofil der letzten sieben Tage."@de,
+      "Each feature is a node. Pairwise intensity-profile similarity is computed, for example using Spearman rank correlation or correlation of daily differences, and used as an edge weight. Cluster analysis groups features with similar profiles. Rising features are highlighted in the current network. The last seven days of F-010's intensity profile are displayed."@en ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-source-asca a cd:Source ;
+    dct:title "ANOVA-simultaneous component analysis (ASCA): a new tool for analyzing designed metabolomics data"@en ;
+    dct:source <https://doi.org/10.1093/bioinformatics/bti476> ;
+    cd:supportsResource ex:cogniflow-workshop-nts-trend-media ; cd:authoredResource true .
+}

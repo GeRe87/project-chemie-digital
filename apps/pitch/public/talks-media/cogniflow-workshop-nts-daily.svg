@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 611" data-portrait-viewbox="0 0 385 724" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+  <g>
+    <title>Presentation build steps</title>
+    <g>
+      <g transform="translate(55 51) scale(1)" data-portrait-transform="translate(25 30) scale(0.76)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="31" lang="de" font-weight="750">Jeden Tag eine LC-HRMS-Messung</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="31" lang="en" opacity="0" font-weight="750">One LC–HRMS measurement each day</text>
+        <text x="0" y="35" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">Die tägliche Messdatei startet die NTS-Pipeline.</text>
+        <text x="0" y="35" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">The daily acquisition triggers the NTS pipeline.</text>
+      </g>
+      <g transform="translate(956 21) scale(0.81)" data-portrait-transform="translate(305 74) scale(0.63)">
+        <g data-svg-continuity-slot="nts-package"/>
+        <g data-svg-continuity-fallback="">
+          <path d="M4 23 43 4l43 18-3 42-39 17L4 63Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="3"/>
+          <path d="M4 23l40 19 42-20M44 42v39M21 15l41 18v12" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.7"/>
+        </g>
+      </g>
+      <g transform="translate(621 34) scale(0.85)" data-portrait-transform="translate(26 105) scale(0.53)">
+        <path d="M2 2q43-3 86 0l-1 62q-43 2-85 0Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.2"/>
+        <path d="M5 17q42-1 80 0m-63 25 20-3m16 0 15-1" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.4"/>
+        <circle cx="20" cy="42" r="6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+        <circle cx="49" cy="39" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+        <circle cx="75" cy="38" r="5" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(55 155) scale(1)" data-portrait-transform="translate(25 172) scale(0.61)">
+        <g>
+          <title>Snap module</title>
+          <path d="M0 -8q22-3 44 0l-1 31q-22 2-43 0Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.2"/>
+          <text x="10" y="14" fill="light-dark(#1f59bf, #91baff)" font-size="18" font-family="monospace" font-weight="650">01</text>
+        </g>
+        <g transform="translate(0 41)">
+          <path d="M0 10v87l205 2" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2"/>
+          <path d="M6 97l10-3 10-19 8 19 13 0 7-42 9 40 14-1 6-14 9 13 14 2 15-74 11 67 11 4 9-30 6 29 15 1 11-27 10 29 7 0" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="3"/>
+          <text x="178" y="127" fill="light-dark(#1f59bf, #91baff)" font-size="16" font-family="monospace" font-weight="650">m/z</text>
+        </g>
+        <text x="0" y="206" fill="light-dark(#1f59bf, #91baff)" font-size="29" lang="de" font-weight="750">Massensignale erkennen</text>
+        <text x="0" y="206" fill="light-dark(#1f59bf, #91baff)" font-size="29" lang="en" opacity="0" font-weight="750">Detect mass peaks</text>
+        <text x="0" y="233" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Peak Detector · HRMS-Profile</text>
+        <text x="0" y="233" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Peak Detector · HRMS profiles</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M334 193q37 -4 75 0m-11-8 11 8-11 8" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="3"/>
+      </g>
+      <g transform="translate(438 155) scale(1)" data-portrait-transform="translate(203 172) scale(0.61)">
+        <g>
+          <title>Snap module</title>
+          <path d="M0 -8q22-3 44 0l-1 31q-22 2-43 0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.2"/>
+          <text x="10" y="14" fill="light-dark(#006e83, #61e3ed)" font-size="18" font-family="monospace" font-weight="650">02</text>
+        </g>
+        <g transform="translate(0 41)">
+          <path d="M0 11v86l205 1" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2"/>
+          <path d="M5 95q24 1 44-7 12-6 28-36 11-19 22-4 17 30 32 34 31 11 68 11" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="3.8"/>
+          <path d="M5 96q63 0 91-8 12-8 29-19 21-14 32 0 20 24 42 23" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.5"/>
+          <text x="183" y="126" fill="light-dark(#006e83, #61e3ed)" font-size="16" font-family="monospace" font-weight="650">RT</text>
+        </g>
+        <text x="0" y="206" fill="light-dark(#006e83, #61e3ed)" font-size="29" lang="de" font-weight="750">EICs extrahieren</text>
+        <text x="0" y="206" fill="light-dark(#006e83, #61e3ed)" font-size="29" lang="en" opacity="0" font-weight="750">Extract EICs</text>
+        <text x="0" y="233" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">traceFind · Ionenchromatogramme</text>
+        <text x="0" y="233" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">traceFind · ion chromatograms</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M704 193q37 -4 75 0m-11-8 11 8-11 8" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3"/>
+      </g>
+      <g transform="translate(808 155) scale(1)" data-portrait-transform="translate(25 326) scale(0.61)">
+        <g>
+          <title>Snap module</title>
+          <path d="M0 -8q22-3 44 0l-1 31q-22 2-43 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.2"/>
+          <text x="10" y="14" fill="light-dark(#00704b, #7bf0ab)" font-size="18" font-family="monospace" font-weight="650">03</text>
+        </g>
+        <g transform="translate(0 41)">
+          <path d="M0 10v87l205 1" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2"/>
+          <path d="M32 94q23-1 48-40 16-26 24-27 12 0 22 17 31 47 54 50Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.4"/>
+          <path d="M5 94q42 3 62-22 14-17 19-28 15-27 27-9 12 14 25 36 16 22 60 23" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3.5"/>
+          <path d="M31 95v9m150-10v10" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+          <text x="183" y="127" fill="light-dark(#00704b, #7bf0ab)" font-size="16" font-family="monospace" font-weight="650">RT</text>
+        </g>
+        <text x="0" y="206" fill="light-dark(#00704b, #7bf0ab)" font-size="29" lang="de" font-weight="750">LC-Peaks integrieren</text>
+        <text x="0" y="206" fill="light-dark(#00704b, #7bf0ab)" font-size="29" lang="en" opacity="0" font-weight="750">Integrate LC peaks</text>
+        <text x="0" y="233" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Peak Detector · EIC-Profile</text>
+        <text x="0" y="233" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Peak Detector · EIC profiles</text>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(52 449) scale(1)" data-portrait-transform="translate(25 494) scale(0.69)">
+        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="29" lang="de" font-weight="750">Featuretabelle des Tages</text>
+        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="29" lang="en" opacity="0" font-weight="750">Daily feature table</text>
+        <text x="0" y="37" fill="light-dark(#525267, #d9cce9)" font-size="17" font-family="monospace" font-weight="650">ID</text>
+        <text x="61" y="37" fill="light-dark(#525267, #d9cce9)" font-size="17" font-family="monospace" font-weight="650">m/z</text>
+        <text x="151" y="37" fill="light-dark(#525267, #d9cce9)" font-size="17" font-family="monospace" font-weight="650">RT</text>
+        <text x="226" y="37" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="de" font-weight="750">Intensität</text>
+        <text x="226" y="37" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="en" opacity="0" font-weight="750">Intensity</text>
+        <path d="M0 48q174-3 352 0" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.3"/>
+        <text x="0" y="76" fill="light-dark(#006e83, #61e3ed)" font-size="17" font-family="monospace" font-weight="650">F-010  241.0842  4.95</text>
+        <text x="226" y="76" fill="light-dark(#006e83, #61e3ed)" font-size="17" font-family="monospace" font-weight="650">78</text>
+        <text x="0" y="99" fill="light-dark(#006e83, #61e3ed)" font-size="17" font-family="monospace" font-weight="650">F-022  226.0714  4.62</text>
+        <text x="226" y="99" fill="light-dark(#006e83, #61e3ed)" font-size="17" font-family="monospace" font-weight="650">27</text>
+        <text x="0" y="122" fill="light-dark(#006e83, #61e3ed)" font-size="17" font-family="monospace" font-weight="650">F-036  312.1381  5.43</text>
+        <text x="226" y="122" fill="light-dark(#006e83, #61e3ed)" font-size="17" font-family="monospace" font-weight="650">62</text>
+        <text x="0" y="145" fill="light-dark(#006e83, #61e3ed)" font-size="17" font-family="monospace" font-weight="650">F-053  287.1120  4.82</text>
+        <text x="226" y="145" fill="light-dark(#006e83, #61e3ed)" font-size="17" font-family="monospace" font-weight="650">34</text>
+      </g>
+      <g transform="translate(439 465) scale(1.08)" data-portrait-transform="translate(303 505) scale(0.65)">
+        <g data-svg-continuity-source="nts-features">
+          <path d="M2 3q46-3 92 0l-1 63q-46 2-91 0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.2"/>
+          <path d="M3 19q46-1 89 0M3 35h90M3 51l90-1M46 4v60M73 4v60" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M581 511q59 -4 119 0m-11-8 11 8-11 8" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="3"/>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <path d="M41 601q2 14 0 29m-7-8 7 8 7-8" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+      </g>
+      <g transform="translate(730 501) scale(1)" data-portrait-transform="translate(24 659) scale(0.72)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="27" lang="de" font-weight="750">NTS-Run erfolgreich beendet</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="27" lang="en" opacity="0" font-weight="750">NTS run completed</text>
+        <text x="0" y="32" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Startet direkt die 7-Tage-Pipeline</text>
+        <text x="0" y="32" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Triggers the 7-day pipeline immediately</text>
+      </g>
+    </g>
+  </g>
+</svg>

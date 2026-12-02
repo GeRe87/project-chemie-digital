@@ -70,7 +70,10 @@
     cd:forTopic ex:cogniflow-wastewater-monitoring ;
     cd:hasStep ex:step-cogniflow-workshop-title, ex:step-cogniflow-workshop-lab, ex:step-cogniflow-workshop-plant,
       ex:step-cogniflow-workshop-profiles, ex:step-cogniflow-workshop-trigger, ex:step-cogniflow-workshop-processing,
-      ex:step-cogniflow-workshop-workspace, ex:step-cogniflow-workshop-review ; cd:authoredResource true .
+      ex:step-cogniflow-workshop-workspace, ex:step-cogniflow-workshop-review,
+      ex:step-cogniflow-workshop-nts-design, ex:step-cogniflow-workshop-nts-market, ex:step-cogniflow-workshop-nts-daily,
+      ex:step-cogniflow-workshop-nts-align, ex:step-cogniflow-workshop-nts-trend, ex:step-cogniflow-workshop-nts-network ;
+    cd:authoredResource true .
   ex:step-cogniflow-workshop-title a cd:PathStep ; cd:position 1 ;
     cd:usesResource ex:talk-cogniflow-workshop-2026 ;
     cd:usesScene ex:scene-cogniflow-workshop-title ; cd:authoredResource true .
@@ -95,6 +98,24 @@
   ex:step-cogniflow-workshop-review a cd:PathStep ; cd:position 8 ;
     cd:usesResource ex:cogniflow-wastewater-monitoring ;
     cd:usesScene ex:scene-cogniflow-workshop-review ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-nts-design a cd:PathStep ; cd:position 9 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-nts-design ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-nts-market a cd:PathStep ; cd:position 10 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-nts-market ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-nts-daily a cd:PathStep ; cd:position 11 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-nts-daily ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-nts-align a cd:PathStep ; cd:position 12 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-nts-align ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-nts-trend a cd:PathStep ; cd:position 13 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-nts-trend ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-nts-network a cd:PathStep ; cd:position 14 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-nts-network ; cd:authoredResource true .
 }
 
 <https://w3id.org/project-chemie-digital/graph/scenes/talk-cogniflow-workshop-2026> {

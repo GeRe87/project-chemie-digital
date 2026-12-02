@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 510" data-portrait-viewbox="0 0 385 744" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+  <g>
+    <title>Presentation build steps</title>
+    <g>
+      <g transform="translate(54 36) scale(1)" data-portrait-transform="translate(23 29) scale(0.69)">
+        <text x="0" y="0" fill="light-dark(#525267, #d9cce9)" font-size="28" lang="de">Non-Target-Screening (NTS) für das Monitoring</text>
+        <text x="0" y="0" fill="light-dark(#525267, #d9cce9)" font-size="28" lang="en" opacity="0">Non-target screening (NTS) for monitoring</text>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(55 80) scale(1)" data-portrait-transform="translate(24 110) scale(0.64)">
+        <text x="0" y="0" fill="light-dark(#a94b18, #ffb479)" font-size="29" lang="de" font-weight="750">Konstruktionsdatei</text>
+        <text x="0" y="0" fill="light-dark(#a94b18, #ffb479)" font-size="29" lang="en" opacity="0" font-weight="750">Pipeline definition</text>
+        <path d="M0 15q132-4 265 0" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.7"/>
+        <g transform="translate(10 44) scale(1)" data-portrait-transform="translate(10 44) scale(1)">
+          <path d="M14 4q43-2 79 1l27 25-2 97-104 1Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="3"/>
+          <path d="M93 5l-1 27 28-2M32 43l-8 10 8 10m43-20 8 10-8 10m-38 25 50-2m-50 13 36-1" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.8"/>
+          <text x="132" y="71" fill="light-dark(#a94b18, #ffb479)" font-size="18" font-family="monospace" font-weight="650">pipeline.yml</text>
+        </g>
+        <text x="0" y="198" fill="light-dark(#a94b18, #ffb479)" font-size="25" lang="de" font-weight="750">Datei direkt schreiben</text>
+        <text x="0" y="198" fill="light-dark(#a94b18, #ffb479)" font-size="25" lang="en" opacity="0" font-weight="750">Write the file directly</text>
+        <text x="0" y="231" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="de">Für erfahrene Anwender</text>
+        <text x="0" y="231" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="en" opacity="0">For expert users</text>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(435 80) scale(1)" data-portrait-transform="translate(24 293) scale(0.64)">
+        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="29" lang="de" font-weight="750">Web-UI</text>
+        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="29" lang="en" opacity="0" font-weight="750">Web UI</text>
+        <path d="M0 15q132-4 265 0" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.7"/>
+        <g transform="translate(10 44) scale(1)" data-portrait-transform="translate(10 44) scale(1)">
+          <path d="M0 4q116-3 237 0l-1 106-236 1Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.6"/>
+          <path d="M1 24q113 1 231 0M29 70l175-2" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.6"/>
+          <circle cx="12" cy="14" r="2.4" fill="light-dark(#006e83, #61e3ed)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+          <circle cx="23" cy="14" r="2.4" fill="light-dark(#006e83, #61e3ed)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+          <circle cx="34" cy="14" r="2.4" fill="light-dark(#006e83, #61e3ed)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+          <path d="M19 52q24-3 48 0l-1 32q-24 2-47 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.2"/>
+          <path d="M95 51q24-3 48 0l-1 32q-24 2-47 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.2"/>
+          <path d="M170 51q23-3 46 0l-1 33q-23 2-45 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.2"/>
+        </g>
+        <text x="0" y="198" fill="light-dark(#006e83, #61e3ed)" font-size="25" lang="de" font-weight="750">Pipeline-Designer</text>
+        <text x="0" y="198" fill="light-dark(#006e83, #61e3ed)" font-size="25" lang="en" opacity="0" font-weight="750">Pipeline designer</text>
+        <text x="0" y="231" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="de">Schritte visuell verbinden</text>
+        <text x="0" y="231" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="en" opacity="0">Connect steps visually</text>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(815 80) scale(1)" data-portrait-transform="translate(24 477) scale(0.64)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="29" lang="de" font-weight="750">KI-Agent + MCP</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="29" lang="en" opacity="0" font-weight="750">AI agent + MCP</text>
+        <path d="M0 15q132-4 265 0" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.7"/>
+        <g transform="translate(10 44) scale(1)" data-portrait-transform="translate(10 44) scale(1)">
+          <path d="M4 9q67-4 128 1l1 46-90 3-20 14 2-15-21-1Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.8"/>
+          <path d="M94 69q72-3 131 0l1 45-25 1 1 14-23-13-86-1Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.8"/>
+          <text x="23" y="40" fill="light-dark(#673c9f, #d6b1ff)" font-size="20" font-family="monospace" font-weight="650">Agent</text>
+          <text x="117" y="98" fill="light-dark(#673c9f, #d6b1ff)" font-size="20" font-family="monospace" font-weight="650">MCP</text>
+          <path d="M178 26h30m-15-15v30m-10-24 20 20m0-20-20 20" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+        </g>
+        <text x="0" y="198" fill="light-dark(#673c9f, #d6b1ff)" font-size="25" lang="de" font-weight="750">Pipeline mit KI entwerfen</text>
+        <text x="0" y="198" fill="light-dark(#673c9f, #d6b1ff)" font-size="25" lang="en" opacity="0" font-weight="750">Design with AI assistance</text>
+        <text x="0" y="231" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="de">Über CogniFlow MCP</text>
+        <text x="0" y="231" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="en" opacity="0">Through CogniFlow MCP</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M442 348q89 31 173 1" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.6"/>
+      </g>
+      <g transform="translate(390 404) scale(1)" data-portrait-transform="translate(24 702) scale(0.66)">
+        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="28" lang="de" font-weight="750">Im Beispiel: Pipeline-Designer</text>
+        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="28" lang="en" opacity="0" font-weight="750">Example: pipeline designer</text>
+      </g>
+      <g transform="translate(995 383) scale(0.86)" data-portrait-transform="translate(302 668) scale(0.58)">
+        <g data-svg-continuity-source="nts-blueprint">
+          <path d="M2 2q43-3 86 0l-1 62q-43 2-85 0Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.2"/>
+          <path d="M5 17q42-1 80 0m-63 25 20-3m16 0 15-1" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.4"/>
+          <circle cx="20" cy="42" r="6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+          <circle cx="49" cy="39" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+          <circle cx="75" cy="38" r="5" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

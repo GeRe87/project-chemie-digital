@@ -36,7 +36,7 @@ class PresentationCollectionTest(unittest.TestCase):
             for document in artifact["sceneDocuments"]
         }
         self.assertEqual({
-            "ex:path-talk-cogniflow-workshop-2026": 8,
+            "ex:path-talk-cogniflow-workshop-2026": 14,
             "ex:path-talk-microplastics-ted-gc-ms": 29,
             "ex:path-talk-environmental-health-2026": 15,
         }, documents)
@@ -62,7 +62,7 @@ class PresentationCollectionTest(unittest.TestCase):
         self.assertTrue(profiles_media["uri"].endswith("cogniflow-workshop-profiles.svg?stages=build"))
         self.assertIn("Basic plus Chromatography", profiles_media["translations"]["en"])
         self.assertIn("Minimal plus Online Monitoring", profiles_media["translations"]["en"])
-        workflow = [scene["blocks"] for scene in workshop["scenes"][4:]]
+        workflow = [scene["blocks"] for scene in workshop["scenes"][4:8]]
         self.assertEqual([heading["translations"]["de"] for heading, _ in workflow], [
             "Eine Messung löst einen Run aus",
             "Die Pipeline wertet die Messung aus",
@@ -73,6 +73,19 @@ class PresentationCollectionTest(unittest.TestCase):
         self.assertIn("compute slot becomes free", workflow[1][1]["translations"]["en"])
         self.assertIn("local database", workflow[2][1]["translations"]["en"])
         self.assertIn("FAIR", workflow[3][1]["translations"]["en"])
+        monitoring = [scene["blocks"] for scene in workshop["scenes"][8:]]
+        self.assertEqual([heading["translations"]["de"] for heading, _ in monitoring], [
+            "Drei Wege zur NTS-Pipeline",
+            "Module aus dem Paketmarktplatz",
+            "Von der täglichen Messung zur Featuretabelle",
+            "Ein rollierendes Sieben-Tage-Fenster",
+            "Trends in den Intensitätsprofilen",
+            "Ähnliche Features im Netzwerk erkunden",
+        ])
+        for (_, media), detail in zip(monitoring, ["MCP", "University of Duisburg-Essen", "EICs",
+                                                  "missing historical values", "ASCA", "Spearman"]):
+            self.assertTrue(media["uri"].endswith("?stages=build"))
+            self.assertIn(detail, media["translations"]["en"])
         self.assertEqual([logo["label"] for logo in title["logos"] if logo.get("funder")],
                          ["Ministerium für Umwelt, Naturschutz und Verkehr des Landes Nordrhein-Westfalen"])
 
