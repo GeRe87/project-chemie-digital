@@ -19,6 +19,10 @@ export function safeSvgAttribute(name: string, value: string): boolean {
   if (name === "lang") return value === "de" || value === "en";
   if (name === "data-portrait-viewbox") return /^0 0 [1-9]\d{0,3} [1-9]\d{0,3}$/u.test(value);
   if (name === "data-zoom-center") return /^\d{1,4} \d{1,4}$/u.test(value);
+  if (name === "data-svg-continuity-source" || name === "data-svg-continuity-slot") {
+    return /^[a-z][a-z0-9-]{0,40}$/u.test(value);
+  }
+  if (name === "data-svg-continuity-fallback" || name === "data-svg-continuity-replacement") return value === "";
   if (name === "data-portrait-transform") {
     return /^translate\(-?\d{1,4} -?\d{1,4}\) scale\(\d(?:\.\d{1,6})?(?: \d(?:\.\d{1,6})?)?\)$/u.test(value);
   }

@@ -12,6 +12,8 @@
         <g fill="light-dark(#15354a, #e9f4fa)" font-size="22" font-weight="750">
           <text x="69" y="91" lang="de" >Labor</text><text x="69" y="91" lang="en" opacity="0" >Laboratory</text>
         </g>
+        <g data-svg-continuity-slot="laboratory-floor-plan" transform="translate(48 81) scale(0.43)"/>
+        <g data-svg-continuity-fallback="">
         <g transform="translate(0 136)">
           <rect x="69" y="-2" width="297" height="47" rx="6" fill="light-dark(#f0f6f7, #1c3348)" stroke="light-dark(#a5bac4, #375166)" stroke-width="1.5"/>
           <rect x="86" y="6" width="28" height="31" rx="4" fill="light-dark(#a8c4d1, #9fb9cd)"/>
@@ -38,6 +40,7 @@
           <circle cx="142" cy="21" r="6" fill="light-dark(#a8c4d1, #9fb9cd)"/>
           <rect x="298" y="5" width="41" height="24" rx="3" fill="light-dark(#badce9, #254f64)" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2"/>
           <path d="M319 29v7m-12 0h24" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2" stroke-linecap="round"/>
+        </g>
         </g>
       </g>
       <g data-portrait-transform="translate(-190 263) scale(0.5)">
@@ -137,12 +140,18 @@
     </g>
     <g>
       <g data-portrait-transform="translate(-10 -28) scale(0.9)" stroke="light-dark(#995015, #ffbd77)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <g data-svg-continuity-fallback="">
         <path d="M182 157h108m-10-6 10 6-10 6"/>
         <circle cx="182" cy="157" r="3" fill="light-dark(#995015, #ffbd77)"/>
         <path d="M182 218h108m-10-6 10 6-10 6"/>
         <circle cx="182" cy="218" r="3" fill="light-dark(#995015, #ffbd77)"/>
         <path d="M182 279h108m-10-6 10 6-10 6"/>
         <circle cx="182" cy="279" r="3" fill="light-dark(#995015, #ffbd77)"/>
+        </g>
+        <g data-svg-continuity-replacement="" opacity="0" transform="translate(48 81) scale(0.43)" stroke-width="4">
+          <path d="M630 117h39m-9-6 9 6-9 6M630 282h39m-9-6 9 6-9 6M630 448h39m-9-6 9 6-9 6"/>
+          <path d="M630 117h1m-1 165h1m-1 166h1" stroke-width="9"/>
+        </g>
         <g fill="light-dark(#995015, #ffbd77)" stroke="none" font-size="15" font-weight="720">
           <text x="70" y="327" lang="de" >Proprietäre Rohdaten</text><text x="70" y="327" lang="en" opacity="0" >Proprietary raw data</text>
           <text x="366" y="327" lang="de" text-anchor="end">Lokale Rechner</text><text x="366" y="327" lang="en" opacity="0" text-anchor="end">Local PCs</text>

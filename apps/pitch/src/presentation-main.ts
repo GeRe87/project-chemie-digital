@@ -41,6 +41,7 @@ import { mountScriptView } from "./script-view.ts";
 import { prependLectureTitle, resolveLectureTitle } from "./lecture-title.ts";
 import { mountMathematicalDerivations } from "./mathematical-derivation-runtime.ts";
 import { authoredSvgUris, hasAuthoredSvgBuild, mountTeachingSvgMedia } from "./teaching-svg-runtime.ts";
+import { mountTeachingSvgContinuity } from "./teaching-svg-continuity.ts";
 import type { CanonicalRuntimeArtifact } from "./graph-scene-data.ts";
 import { validateCanonicalRuntimeArtifact } from "../../../packages/core/src/canonical-runtime.ts";
 import type { PitchCourseWorldModel } from "./course-world.ts";
@@ -311,6 +312,7 @@ await deck.initialize();
 const unmountPresentationLanguage = mountPresentationLanguage(
   root, document.querySelector<HTMLElement>(".pcd-screen-controls")!, documents, () => deck.layout(),
 );
+const unmountTeachingSvgContinuity = mountTeachingSvgContinuity(root, deck, appearance.view === "deck");
 let viewportKey = `${nativePortraitViewport}:${nativeViewportWidth}:${nativeViewportHeight}`;
 const syncNativeViewport = () => {
   if (!hasObservationExplorer && appearance.profile.viewportPolicy !== "native-portrait") return;
@@ -526,6 +528,7 @@ window.addEventListener("pagehide", () => {
   pollRuntime?.destroy();
   localPollRuntime?.destroy();
   codeRuntime?.destroy();
+  unmountTeachingSvgContinuity();
   destroyTeachingMedia();
   deck.off("slidechanged", syncPresentationVideos);
   deck.off("slidechanged", syncFullMediaMode);

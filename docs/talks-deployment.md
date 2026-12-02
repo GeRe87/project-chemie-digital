@@ -26,6 +26,10 @@ organization's `schema:logo` to identify a funding logo in the talk's logo list.
 SVG media can opt into the shared cumulative build with `?stages=build` and a
 top-level group titled `Presentation build steps`. Its first group appears on
 slide entry. Later groups advance through the deck's normal navigation.
+Two consecutive SVG scenes can share a drawing through matching
+`data-svg-continuity-source` and `data-svg-continuity-slot` keys. The plant
+scene reuses the sanitized laboratory floor plan and keeps its schematic as
+the static fallback.
 
 ## Production build
 
