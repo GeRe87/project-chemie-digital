@@ -25,7 +25,7 @@ export function safeSvgAttribute(name: string, value: string): boolean {
   if (name === "data-teaching-stage-group") return /^[a-z][a-z\d-]{0,47}$/u.test(value);
   if (name === "data-teaching-stage-mode") return value === "exclusive" || value === "cumulative";
   if (name === "data-svg-stage") return /^[0-4]$/u.test(value);
-  if (name === "data-stage-motion") return /^(stir|warm|clock|deplete|sample|spray|evaporate|transfer|signal)$/u.test(value);
+  if (name === "data-stage-motion") return /^(stir|warm|clock|deplete|sample|spray|evaporate|transfer|signal|liquid|particle|feed)$/u.test(value);
   if (name === "data-pair-reveal") return value === "true";
   if (name === "data-pair-points") return value === "selected" || value === "context";
   if (name === "data-teaching-orbit") return value === "true";

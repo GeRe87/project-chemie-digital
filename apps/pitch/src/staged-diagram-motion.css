@@ -4,47 +4,75 @@
     [data-stage-motion="stir"] {
       transform-box: fill-box;
       transform-origin: center;
-      animation: pcd-stir 430ms ease-in-out 4;
+      animation: pcd-stir 540ms ease-in-out infinite;
     }
 
-    [data-stage-motion="warm"] { animation: pcd-warm 550ms ease-out 3; }
+    [data-stage-motion="liquid"] > path { animation: pcd-liquid 2.8s ease-in-out infinite alternate; }
+
+    [data-stage-motion="particle"] {
+      animation: pcd-particle 2.8s ease-in-out infinite;
+    }
+
+    [data-stage-motion="particle"]:nth-child(3n + 2) { animation-delay: -.9s; }
+    [data-stage-motion="particle"]:nth-child(3n + 3) { animation-delay: -1.8s; }
+    [data-stage-motion="feed"] { animation: pcd-feed 1.6s linear infinite; }
+
+    [data-stage-motion="warm"] { animation: pcd-warm 1.4s ease-out infinite; }
 
     [data-stage-motion="clock"] {
       transform-box: fill-box;
       transform-origin: center;
-      animation: pcd-clock 2s linear;
+      animation: pcd-clock 4.8s linear infinite;
     }
 
-    [data-stage-motion="deplete"] { animation: pcd-deplete 2s linear; }
-    [data-stage-motion="sample"] { animation: pcd-sample 880ms ease-in; }
-    [data-stage-motion="spray"] { animation: pcd-spray 630ms ease-out 3; }
+    [data-stage-motion="deplete"] { animation: pcd-deplete 4.8s linear infinite; }
+    [data-stage-motion="sample"] { animation: pcd-sample 2.4s ease-in infinite; }
+    [data-stage-motion="spray"] { animation: pcd-spray 1.25s ease-out infinite; }
 
     [data-stage-motion="evaporate"] {
       transform-box: fill-box;
       transform-origin: center;
-      animation: pcd-evaporate 710ms ease-in 3;
+      animation: pcd-evaporate 1.5s ease-in infinite;
     }
 
-    [data-stage-motion="transfer"] { animation: pcd-transfer 980ms ease-in-out; }
+    [data-stage-motion="transfer"] { animation: pcd-transfer 2.8s ease-in-out infinite; }
 
     [data-stage-motion="signal"] {
       transform-box: fill-box;
       transform-origin: bottom;
-      animation: pcd-signal 1.6s ease-out;
+      animation: pcd-signal 2.8s ease-out infinite;
     }
   }
 }
 
+@keyframes pcd-liquid {
+  50% { d: path("M192 237 Q240 251 290 237 T394 237 T499 237 L499 343 Q499 373 457 373 L232 373 Q192 373 192 343 Z"); }
+  to { d: path("M192 237 Q240 232 290 237 T394 237 T499 237 L499 343 Q499 373 457 373 L232 373 Q192 373 192 343 Z"); }
+}
+@keyframes pcd-particle {
+  0%, 100% { transform: translate(-5px, 0); }
+  25% { transform: translate(0, -6px); }
+  50% { transform: translate(7px, 0); }
+  75% { transform: translate(0, 5px); }
+}
+@keyframes pcd-feed {
+  0% { opacity: 0; transform: translateX(0); }
+  20%, 75% { opacity: .9; }
+  100% { opacity: 0; transform: translateX(50px); }
+}
 @keyframes pcd-stir { 50% { transform: scaleX(-.2); } }
 @keyframes pcd-warm {
   from { opacity: 0; transform: translateY(10px); }
   45% { opacity: 1; }
   to { opacity: 0; transform: translateY(-17px); }
 }
-@keyframes pcd-clock { from { transform: rotate(-220deg); } }
+@keyframes pcd-clock {
+  0%, 12% { transform: rotate(-220deg); }
+  76%, 100% { transform: rotate(0deg); }
+}
 @keyframes pcd-deplete {
   0%, 15% { opacity: 1; }
-  90%, 100% { opacity: 0; }
+  76%, 100% { opacity: 0; }
 }
 @keyframes pcd-sample {
   0% { opacity: 0; transform: translate(-13px, -6px); }
@@ -67,6 +95,6 @@
   100% { opacity: 0; transform: translateX(205px); }
 }
 @keyframes pcd-signal {
-  0%, 52% { opacity: 0; transform: scaleY(.1); }
-  100% { opacity: 1; }
+  0%, 42% { opacity: 0; transform: scaleY(.1); }
+  68%, 100% { opacity: 1; transform: scaleY(1); }
 }
