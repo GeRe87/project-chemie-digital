@@ -65,6 +65,30 @@
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/questions.svg"^^xsd:anyURI .
 
+    ex:l10-heading-strategies a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "How can we explore several factors?"@en ;
+        cd:body "How can we explore several factors?"@en .
+
+    ex:l10-media-strategies a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Compare changing one factor at a time with choosing joint settings. A predefined factorial design selects runs in advance. Iterative optimization such as Nelder–Mead chooses new settings using observed outcomes. This lecture focuses on OFAT and predefined DOE."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/strategies.svg"^^xsd:anyURI .
+
+    ex:l10-heading-ofat-path a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What can one factor at a time miss?"@en ;
+        cd:body "What can one factor at a time miss?"@en .
+
+    ex:l10-media-ofat-path a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "One-factor-at-a-time optimization from 20 degrees and 10 minutes keeps 40 degrees and 10 minutes at 68 percent. The crossed settings reveal 70 percent at 20 degrees and 30 minutes. The temperature effect reverses from plus 8 to minus 15 percentage points between the two times."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/ofat-path.svg"^^xsd:anyURI .
+
     ex:l10-heading-line a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Start with one factor"@en ;
@@ -653,10 +677,40 @@
         dct:title "Model hierarchy"@en ;
         cd:supportsResource ex:l10-reference-19, ex:l10-scene-nested, ex:l10-scene-hierarchy .
 
+    ex:l10-reference-20 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Nelder and Mead: Nelder–Mead simplex method"@en ;
+        cd:hasSource ex:l10-source-20 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://doi.org/10.1093/comjnl/7.4.308"^^xsd:anyURI .
+
+    ex:l10-source-20 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "Nelder and Mead" ;
+        dct:identifier "l10-reference-20" ;
+        dct:source <https://doi.org/10.1093/comjnl/7.4.308> ;
+        dct:title "Nelder–Mead simplex method"@en ;
+        cd:supportsResource ex:l10-reference-20, ex:l10-scene-strategies .
+
+    ex:l10-reference-21 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: One variable at a time"@en ;
+        cd:hasSource ex:l10-source-21 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section2/pri212.htm"^^xsd:anyURI .
+
+    ex:l10-source-21 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-21" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section2/pri212.htm> ;
+        dct:title "One variable at a time"@en ;
+        cd:supportsResource ex:l10-reference-21, ex:l10-scene-ofat-path .
+
     ex:l10-source-teaching a cd:Source ;
         cd:authoredResource true ;
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l10-synthetic-reactor-v1" ;
         dct:title "Original synthetic reactor illustrations and measurements"@en ;
-        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-design-terms, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-cross, ex:l10-media-corner-models, ex:l10-media-centre-plan, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-design-terms, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit .
+        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-strategies, ex:l10-media-ofat-path, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-design-terms, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-cross, ex:l10-media-corner-models, ex:l10-media-centre-plan, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-strategies, ex:l10-scene-ofat-path, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-design-terms, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit .
 }

@@ -17,26 +17,50 @@
         cd:position 2 ;
         cd:scriptResource ex:l10-media-esi .
 
+    ex:l10-material-1-figure-strategies a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Compare changing one factor at a time with choosing joint settings. A predefined factorial design selects runs in advance. Iterative optimization such as Nelder–Mead chooses new settings using observed outcomes. This lecture focuses on OFAT and predefined DOE."@en ;
+        cd:position 3 ;
+        cd:scriptResource ex:l10-media-strategies .
+
+    ex:l10-material-1-figure-ofat-path a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "One-factor-at-a-time optimization from 20 degrees and 10 minutes keeps 40 degrees and 10 minutes at 68 percent. The crossed settings reveal 70 percent at 20 degrees and 30 minutes. The temperature effect reverses from plus 8 to minus 15 percentage points between the two times."@en ;
+        cd:position 4 ;
+        cd:scriptResource ex:l10-media-ofat-path .
+
     ex:l10-material-1-reference-1 a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Introduction to experimental design"@en ;
-        cd:position 3 ;
+        cd:position 5 ;
         cd:scriptResource ex:l10-reference-1 .
 
     ex:l10-material-1-reference-17 a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Xevo TQ source settings"@en ;
-        cd:position 4 ;
+        cd:position 6 ;
         cd:scriptResource ex:l10-reference-17 .
+
+    ex:l10-material-1-reference-20 a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Nelder–Mead simplex method"@en ;
+        cd:position 7 ;
+        cd:scriptResource ex:l10-reference-20 .
+
+    ex:l10-material-1-reference-21 a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "One variable at a time"@en ;
+        cd:position 8 ;
+        cd:scriptResource ex:l10-reference-21 .
 
     ex:l10-section-1 a cd:ScriptSection ;
         cd:authoredResource true ;
-        dct:references ex:l10-material-1-formula-title, ex:l10-material-1-figure-esi, ex:l10-material-1-reference-1, ex:l10-material-1-reference-17 ;
+        dct:references ex:l10-material-1-formula-title, ex:l10-material-1-figure-esi, ex:l10-material-1-figure-strategies, ex:l10-material-1-figure-ofat-path, ex:l10-material-1-reference-1, ex:l10-material-1-reference-17, ex:l10-material-1-reference-20, ex:l10-material-1-reference-21 ;
         dct:title "Plan a process investigation"@en ;
-        cd:body "The reactor turns a process question into a measurement. Take a start sample, then operate the stirrer and heater at the chosen settings. Take a second sample at the planned end time. At a consistent reference volume, the ratio of final to initial target-analyte concentration gives the fraction remaining. Subtraction from one gives the fraction removed, as shown in [[ref:ex:l10-material-1-formula-title]]. The example 100 to 40 µmol/L gives a 60% reduction. Loss of this analyte alone does not establish mineralization or lower toxicity.\n\nTemperature, reaction time and pH are factors. The levels are settings chosen within each factor. Prepare one independent reactor for each end time and each repeat, and record its sample concentration. Multiple samples from one preparation do not establish variance between independent runs.\n\nThe same distinction between inputs, process and response applies at the ion source in [[ref:ex:l10-material-1-figure-esi]]. Spray voltage acts at the capillary, and desolvation temperature acts where droplets dry. Here the response is signal-to-noise for a specified ion at fixed concentration and instrument settings. It is not a calibration slope. Settings and responses are instrument-specific, but the planning question is the same.\n\n**References**\n\n- [[ref:ex:l10-material-1-reference-1]]\n- [[ref:ex:l10-material-1-reference-17]]"@en ;
-        cd:hasScriptMaterial ex:l10-material-1-formula-title, ex:l10-material-1-figure-esi, ex:l10-material-1-reference-1, ex:l10-material-1-reference-17 ;
+        cd:body "The reactor turns a process question into a measurement. Take a start sample, then operate the stirrer and heater at the chosen settings. Take a second sample at the planned end time. At a consistent reference volume, the ratio of final to initial target-analyte concentration gives the fraction remaining. Subtraction from one gives the fraction removed, as shown in [[ref:ex:l10-material-1-formula-title]]. The example 100 to 40 µmol/L gives a 60% reduction. Loss of this analyte alone does not establish mineralization or lower toxicity.\n\nTemperature, reaction time and pH are factors. The levels are settings chosen within each factor. Prepare one independent reactor for each end time and each repeat, and record its sample concentration. Multiple samples from one preparation do not establish variance between independent runs.\n\nThe same distinction between inputs, process and response applies at the ion source in [[ref:ex:l10-material-1-figure-esi]]. Spray voltage acts at the capillary, and desolvation temperature acts where droplets dry. Here the response is signal-to-noise for a specified ion at fixed concentration and instrument settings. It is not a calibration slope. Settings and responses are instrument-specific, but the planning question is the same.\n\n[[ref:ex:l10-material-1-figure-strategies]] separates changing one factor at a time from exploring input combinations. A predefined design of experiments uses planned comparisons to estimate effects. Iterative optimization such as the Nelder–Mead downhill simplex chooses successive settings based on the responses already observed. The rest of this lecture focuses on why OFAT can miss an interaction and how to set up a factorial plan.\n\nIn [[ref:ex:l10-material-1-figure-ofat-path]], the illustrative starting condition gives 60% reduction at 20 °C and 10 min. Increasing temperature gives 68%. At 40 °C, increasing time lowers the response to 55%, so the sequential path keeps the 68% condition. Crossing the two levels of both factors reveals a fourth setting at 20 °C and 30 min with 70%. The temperature effect reverses from +8 pp at 10 min to −15 pp at 30 min. This is the same interaction idea used in two-way ANOVA and in a regression product term. The comparison needs measurements at the relevant combinations; it can leave other points in the continuous design space unmeasured.\n\n**References**\n\n- [[ref:ex:l10-material-1-reference-1]]\n- [[ref:ex:l10-material-1-reference-17]]\n- [[ref:ex:l10-material-1-reference-20]]\n- [[ref:ex:l10-material-1-reference-21]]"@en ;
+        cd:hasScriptMaterial ex:l10-material-1-formula-title, ex:l10-material-1-figure-esi, ex:l10-material-1-figure-strategies, ex:l10-material-1-figure-ofat-path, ex:l10-material-1-reference-1, ex:l10-material-1-reference-17, ex:l10-material-1-reference-20, ex:l10-material-1-reference-21 ;
         cd:position 1 ;
-        cd:relatedScene ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions .
+        cd:relatedScene ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-strategies, ex:l10-scene-ofat-path .
 
     ex:l10-material-2-formula-line a cd:ScriptMaterial ;
         cd:authoredResource true ;

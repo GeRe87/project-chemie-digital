@@ -135,6 +135,70 @@
         cd:narration "Ask how much analyte is removed, how temperature affects removal, and whether this effect depends on reaction time."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
+    ex:l10-item-strategies-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-strategies .
+
+    ex:l10-item-strategies-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-strategies .
+
+    ex:l10-item-strategies-reference-20 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-20 .
+
+    ex:l10-scene-strategies a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-strategies-heading, ex:l10-item-strategies-media, ex:l10-item-strategies-reference-20 ;
+        cd:hasSource ex:l10-source-20, ex:l10-source-teaching ;
+        cd:narration "One factor at a time varies one input while the others are fixed. Multifactor approaches choose combinations. A predefined DOE chooses settings in advance to answer a question about effects. Iterative optimization such as Nelder–Mead uses outcomes to choose the next settings. We focus on OFAT limitations and on setting up a factorial DOE."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-ofat-path-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-ofat-path .
+
+    ex:l10-item-ofat-path-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-ofat-path .
+
+    ex:l10-item-ofat-path-reference-21 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-21 .
+
+    ex:l10-scene-ofat-path a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-ofat-path-heading, ex:l10-item-ofat-path-media, ex:l10-item-ofat-path-reference-21 ;
+        cd:hasSource ex:l10-source-21, ex:l10-source-teaching ;
+        cd:narration "At fixed pH, first raise temperature at 10 minutes. Reduction goes from 60 to 68 percent. At 40 degrees, increasing time lowers it to 55 percent, so the sequence keeps the 68 percent setting. The crossed settings reveal 70 percent at 20 degrees and 30 minutes. The temperature effect is plus 8 points at 10 minutes and minus 15 points at 30 minutes. This is the interaction from ANOVA and regression. Cross the relevant settings to observe both effects."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
     ex:l10-item-line-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
