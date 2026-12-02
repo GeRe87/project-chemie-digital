@@ -312,7 +312,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-budget-heading, ex:l10-item-budget-media, ex:l10-item-budget-reference-2 ;
         cd:hasSource ex:l10-source-2, ex:l10-source-teaching ;
-        cd:narration "Hold time and pH fixed. Two temperatures determine the assumed straight line. Three independent runs at each end give a scatter estimate and a pointwise 95% confidence band for the fitted mean. This band describes uncertainty in the mean, whereas a single new measurement has its own prediction uncertainty. The midpoint run gives 66% against the straight prediction of 60%. The quadratic model fits all three level means. Its pointwise 95% confidence band is wider near 30 °C, where it relies on one run. Further independent midpoint runs help check whether the bend is reproducible."@en ;
+        cd:narration "Hold time and pH fixed. Two temperatures determine the assumed straight line. Three independent runs at each end give a scatter estimate and a pointwise 95% confidence band for the fitted mean. This band describes uncertainty in the mean, whereas a single new measurement has its own prediction uncertainty. The midpoint run gives 66% against the straight prediction of 60%. The quadratic model fits all three level means. Its pointwise 95% confidence band is wider near 30 °C, where it relies on one run. An alternative uses one run at each endpoint and three at the midpoint. This saves two runs. If error variance is common to all temperatures, the midpoint repeats estimate it. The comparison of quadratic bands shows lower precision near the endpoints, with a modest improvement at the midpoint in this example."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-doe-heading a cd:SceneItem ;
