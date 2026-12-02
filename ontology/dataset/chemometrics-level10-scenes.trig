@@ -135,30 +135,6 @@
         cd:narration "Ask how much analyte is removed, how temperature affects removal, and whether this effect depends on reaction time."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
-    ex:l10-item-one-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-one .
-
-    ex:l10-item-one-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-one .
-
-    ex:l10-scene-one a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-one-heading, ex:l10-item-one-media ;
-        cd:hasSource ex:l10-source-teaching ;
-        cd:narration "These five synthetic illustrative measurements vary temperature from 20 to 40 °C at 20 min and pH 7. They orient us to the trend. The main analysis later uses a separately defined 12-run teaching dataset."@en ;
-        cd:teachingSceneType cd:InterpretationSlide .
-
     ex:l10-item-line-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
@@ -182,7 +158,7 @@
         cd:position 3 ;
         cd:selectionPath "cd:latex" ;
         cd:selectsResource ex:l10-formula-line ;
-        cd:revealAtStage 2 ;
+        cd:revealAtStage 3 ;
         cd:revealOn ex:l10-media-line .
 
     ex:l10-scene-line a cd:SceneDefinition ;
@@ -190,7 +166,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-line-heading, ex:l10-item-line-media, ex:l10-item-line-formula ;
         cd:hasSource ex:l10-source-teaching ;
-        cd:narration "The fitted line passes through 60% at 30 °C and rises 0.8 percentage points per K in this illustrative trace. The vertical segments run from prediction to measurement. The slope is the change in fitted response, not a count of measurements."@en ;
+        cd:narration "Vary temperature from 20 to 40 °C at 20 min and pH 7. Fit a straight line to the five runs. The fitted response is 60% at 30 °C and rises by 0.8 percentage points per K. The vertical segments show the residuals. The factorial analysis later uses a separate twelve-run dataset."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-surface-heading a cd:SceneItem ;
