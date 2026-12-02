@@ -27,21 +27,39 @@
 
     [data-stage-motion="deplete"] { animation: pcd-deplete 4.8s linear infinite; }
     [data-stage-motion="sample"] { animation: pcd-sample 2.4s ease-in infinite; }
-    [data-stage-motion="spray"] { animation: pcd-spray 1.25s ease-out infinite; }
+    :is([data-stage-motion="spray"], [data-stage-motion="evaporate"], [data-stage-motion="transfer"]) {
+      animation-duration: 3.6s;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+      animation-delay: var(--esi-phase, 0s);
 
-    [data-stage-motion="evaporate"] {
+      /* Even spacing keeps the stream moving across the loop boundary. */
+      &:nth-child(2) { --esi-phase: -.4s; }
+      &:nth-child(3) { --esi-phase: -.8s; }
+      &:nth-child(4) { --esi-phase: -1.2s; }
+      &:nth-child(5) { --esi-phase: -1.6s; }
+      &:nth-child(6) { --esi-phase: -2s; }
+      &:nth-child(7) { --esi-phase: -2.4s; }
+      &:nth-child(8) { --esi-phase: -2.8s; }
+      &:nth-child(9) { --esi-phase: -3.2s; }
+    }
+
+    [data-stage-motion="spray"] { animation-name: pcd-spray; }
+    [data-stage-motion="evaporate"] { animation-name: pcd-evaporate; }
+    [data-stage-motion="transfer"] { animation-name: pcd-transfer; }
+
+    :is([data-stage-motion="esi-drop"], [data-stage-motion="esi-vapor"], [data-stage-motion="esi-ion"]) {
       transform-box: fill-box;
       transform-origin: center;
-      animation: pcd-evaporate 1.5s ease-in infinite;
+      animation-duration: 3.6s;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+      animation-delay: var(--esi-phase, 0s);
     }
 
-    [data-stage-motion="transfer"] { animation: pcd-transfer 2.8s ease-in-out infinite; }
-
-    [data-stage-motion="signal"] {
-      transform-box: fill-box;
-      transform-origin: bottom;
-      animation: pcd-signal 2.8s ease-out infinite;
-    }
+    [data-stage-motion="esi-drop"] { animation-name: pcd-esi-drop; }
+    [data-stage-motion="esi-vapor"] { animation-name: pcd-esi-vapor; }
+    [data-stage-motion="esi-ion"] { animation-name: pcd-esi-ion; }
   }
 }
 
@@ -56,9 +74,8 @@
   75% { transform: translate(0, 5px); }
 }
 @keyframes pcd-feed {
-  0% { opacity: 0; transform: translateX(0); }
-  20%, 75% { opacity: .9; }
-  100% { opacity: 0; transform: translateX(50px); }
+  from { opacity: .9; transform: translateX(0); }
+  to { opacity: .9; transform: translateX(13px); }
 }
 @keyframes pcd-stir { 50% { transform: scaleX(-.2); } }
 @keyframes pcd-warm {
@@ -80,21 +97,33 @@
   100% { opacity: 0; transform: translate(-14px, 72px); }
 }
 @keyframes pcd-spray {
-  0% { opacity: 0; transform: translateX(-14px); }
-  22%, 62% { opacity: .9; }
-  100% { opacity: 0; transform: translateX(53px); }
+  0% { opacity: 0; transform: translateX(0); }
+  8%, 83% { opacity: 1; }
+  100% { opacity: 0; transform: translateX(177px); }
 }
 @keyframes pcd-evaporate {
-  0% { opacity: 0; transform: scale(1.25); }
-  25% { opacity: .95; }
-  100% { opacity: 0; transform: translateX(20px) scale(.24); }
+  0% { opacity: 0; transform: translateX(0); }
+  6%, 91% { opacity: 1; }
+  60% { transform: translateX(196px); }
+  100% { opacity: 0; transform: translateX(252px); }
 }
 @keyframes pcd-transfer {
-  0% { opacity: 0; }
-  14%, 72% { opacity: 1; }
-  100% { opacity: 0; transform: translateX(205px); }
+  0% { opacity: 0; transform: translateX(0); }
+  6%, 96% { opacity: 1; }
+  60% { transform: translateX(196px); }
+  100% { opacity: 0; transform: translateX(429px); }
 }
-@keyframes pcd-signal {
-  0%, 42% { opacity: 0; transform: scaleY(.1); }
-  68%, 100% { opacity: 1; transform: scaleY(1); }
+@keyframes pcd-esi-drop {
+  0%, 16% { opacity: 1; transform: scale(1); }
+  52% { opacity: 1; transform: scale(.42); }
+  60%, 100% { opacity: 0; transform: scale(.3); }
+}
+@keyframes pcd-esi-vapor {
+  0%, 19% { opacity: 0; transform: translateY(3px); }
+  28%, 42% { opacity: 1; }
+  55%, 100% { opacity: 0; transform: translateY(-13px); }
+}
+@keyframes pcd-esi-ion {
+  0%, 52% { opacity: 0; }
+  60%, 100% { opacity: 1; }
 }

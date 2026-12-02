@@ -13,7 +13,7 @@
 
     ex:l10-material-1-figure-esi a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Voltage acts at the sprayer and heat in the drying zone. Ions pass to the analyser; the measured response is target-ion signal-to-noise at fixed concentration."@en ;
+        dct:title "A high voltage creates charged droplets at the capillary tip. Heated drying gas promotes solvent evaporation, leaving smaller droplets from which gas-phase ions form. The analyser selects ions by mass-to-charge ratio, and the detector records signal-to-noise for the target ion at fixed concentration."@en ;
         cd:position 2 ;
         cd:scriptResource ex:l10-media-esi .
 
