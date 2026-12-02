@@ -32,6 +32,8 @@ test("inert SVG drawing attributes allow theme color but reject external paints 
   assert.equal(safeSvgAttribute("data-zoom-center", "220 translate(206)"), false);
   assert.equal(safeSvgAttribute("data-svg-continuity-source", "laboratory-floor-plan"), true);
   assert.equal(safeSvgAttribute("data-svg-continuity-slot", "url(/external)"), false);
+  assert.equal(safeSvgAttribute("data-svg-build-temporary", ""), true);
+  assert.equal(safeSvgAttribute("data-svg-build-temporary", "2–4"), false);
   for (const [key, value] of [["href", "/evil"], ["onload", "bad()"], ["style", "fill:red"],
     ["fill", "url(https://example.invalid/a)"], ["fill", "u\\72l(/a)"], ["stroke", "javascript:bad()"],
     ["fill", "light-dark(#f1f7fa, url(/external))"]]) {

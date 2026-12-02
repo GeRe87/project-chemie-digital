@@ -224,7 +224,7 @@ section[data-source-path-id="ex:path-talk-environmental-health-2026"]:has(> .d3-
 
 @media (prefers-reduced-motion: no-preference) {
   .teaching-svg-build > g { transition: opacity .22s ease, visibility .22s; }
-  .teaching-svg-build > g.is-focused:not(:nth-child(2)) {
+  .teaching-svg-build > g.is-focused:not(:nth-child(2), [data-svg-build-temporary]) {
     transform-box: fill-box;
     transform-origin: center;
     animation: teaching-svg-arrival .55s cubic-bezier(.2,.7,.3,1) both;
@@ -280,6 +280,7 @@ section[data-source-path-id="ex:path-talk-environmental-health-2026"]:has(> .d3-
 
 @media print {
   .teaching-svg-build > g { opacity: 1; visibility: visible; }
+  .teaching-svg-build > g[data-svg-build-temporary] { display: none; }
   .teaching-svg-build g { animation: none !important; }
 }
 

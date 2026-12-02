@@ -23,7 +23,8 @@ export function safeSvgAttribute(name: string, value: string): boolean {
   if (name === "data-svg-continuity-source" || name === "data-svg-continuity-slot") {
     return /^[a-z][a-z0-9-]{0,40}$/u.test(value);
   }
-  if (name === "data-svg-continuity-fallback" || name === "data-svg-continuity-replacement") return value === "";
+  if (name === "data-svg-continuity-fallback" || name === "data-svg-continuity-replacement"
+    || name === "data-svg-build-temporary") return value === "";
   if (name === "data-portrait-transform") {
     return /^translate\(-?\d{1,4} -?\d{1,4}\) scale\(\d(?:\.\d{1,6})?(?: \d(?:\.\d{1,6})?)?\)$/u.test(value);
   }
@@ -129,8 +130,12 @@ function mountSvgSteps(figure: HTMLElement, svg: SVGSVGElement): () => void {
         (animation as CSSAnimation).animationName === "teaching-svg-zoom-out")?.finish();
     }
     regions.forEach((region, index) => {
-      region.classList.toggle("is-focused", index + 1 === step);
-      if (build) region.classList.toggle("is-visible", index < Math.max(1, step));
+      const focused = index + 1 === step;
+      region.classList.toggle("is-focused", focused);
+      if (build) {
+        const visible = region.hasAttribute("data-svg-build-temporary") ? focused : index < Math.max(1, step);
+        region.classList.toggle("is-visible", visible);
+      }
     });
   };
   figure.addEventListener("pcd-presentation-step", update);
