@@ -347,134 +347,6 @@
         cd:narration "Design of experiments sets levels, combinations, independent repeats and execution order to answer a defined question. Fit and model checks turn those measurements into a decision about the process."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
-    ex:l10-item-support-line-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-support-line .
-
-    ex:l10-item-support-line-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-support-line .
-
-    ex:l10-item-support-line-reference-11 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-11 .
-
-    ex:l10-scene-support-line a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-support-line-heading, ex:l10-item-support-line-media, ex:l10-item-support-line-reference-11 ;
-        cd:hasSource ex:l10-source-11, ex:l10-source-teaching ;
-        cd:narration "In this separate synthetic example the first two observations determine a line with zero residual degrees of freedom. The new observation at 30 °C sits 3 pp above that line. Refitting to all three changes the predictions to 53, 61 and 69%, with residuals −1, +2 and −1 pp and one residual degree of freedom."@en ;
-        cd:teachingSceneType cd:InterpretationSlide .
-
-    ex:l10-item-plane-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-plane .
-
-    ex:l10-item-plane-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-plane .
-
-    ex:l10-item-plane-reference-2 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-2 .
-
-    ex:l10-scene-plane a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-plane-heading, ex:l10-item-plane-media, ex:l10-item-plane-reference-2 ;
-        cd:hasSource ex:l10-source-2, ex:l10-source-teaching ;
-        cd:narration "For an additive two-factor model, an intercept and two distinct slopes require three independent columns. Three noncollinear conditions can provide them. Three collinear points leave a direction unobserved."@en ;
-        cd:teachingSceneType cd:InterpretationSlide .
-
-    ex:l10-item-ofat-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-ofat .
-
-    ex:l10-item-ofat-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-ofat .
-
-    ex:l10-item-ofat-reference-2 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-2 .
-
-    ex:l10-scene-ofat a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-ofat-heading, ex:l10-item-ofat-media, ex:l10-item-ofat-reference-2 ;
-        cd:hasSource ex:l10-source-2, ex:l10-source-teaching ;
-        cd:narration "The first three corner means are 46, 54 and 58%. Additivity implies 46 + 8 + 12 = 66% at the fourth. The fourth mean is 82%. The gain of 8 pp at short time contrasts with 24 pp at long time."@en ;
-        cd:teachingSceneType cd:InterpretationSlide .
-
-    ex:l10-item-saturated-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-saturated .
-
-    ex:l10-item-saturated-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-saturated .
-
-    ex:l10-item-saturated-reference-12 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-12 .
-
-    ex:l10-scene-saturated a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-saturated-heading, ex:l10-item-saturated-media, ex:l10-item-saturated-reference-12 ;
-        cd:hasSource ex:l10-source-12, ex:l10-source-teaching ;
-        cd:narration "Four independent corner rows identify four coefficients; observing one at each corner leaves no residual degrees of freedom. Adding one independently measured centre leaves one. That single discrepancy cannot by itself separate curvature and random error or provide precise inference."@en ;
-        cd:teachingSceneType cd:InterpretationSlide .
-
     ex:l10-item-cross-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
@@ -504,8 +376,82 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-cross-heading, ex:l10-item-cross-media, ex:l10-item-cross-reference-3 ;
         cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
-        cd:narration "Choose every low-high combination of temperature, time and pH. This gives eight corners. With three independent repeats at each and three centre runs the total is 27, versus 375 for three factors with five levels each. The plans address different model forms. On the eight corners the main-only, two-factor-interaction and full models use 4, 7 and 8 coefficients respectively."@en ;
+        cd:narration "Start with low and high temperature. Cross both with low and high time to get four corners. Repeat the four-setting plan at low and high pH to get eight corners. Each added two-level factor doubles the number of combinations."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-corner-models-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-corner-models .
+
+    ex:l10-item-corner-models-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-corner-models .
+
+    ex:l10-item-corner-models-reference-2 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-2 .
+
+    ex:l10-scene-corner-models a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-corner-models-heading, ex:l10-item-corner-models-media, ex:l10-item-corner-models-reference-2 ;
+        cd:hasSource ex:l10-source-2, ex:l10-source-teaching ;
+        cd:narration "With one run per corner, the intercept and three main effects use four coefficients. Add three pairwise interactions to get seven, or add the three-way interaction to get eight. The main-effects and pairwise models leave four and one residual degrees of freedom, respectively. Their residuals can contain omitted interactions. In the full model there is no residual degree of freedom at the corners."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-centre-plan-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-centre-plan .
+
+    ex:l10-item-centre-plan-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-centre-plan .
+
+    ex:l10-item-centre-plan-formula a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:FormulaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:latex" ;
+        cd:selectsResource ex:l10-formula-centre-plan ;
+        cd:revealAtStage 3 ;
+        cd:revealOn ex:l10-media-centre-plan .
+
+    ex:l10-item-centre-plan-reference-12 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-12 .
+
+    ex:l10-scene-centre-plan a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-centre-plan-heading, ex:l10-item-centre-plan-media, ex:l10-item-centre-plan-formula, ex:l10-item-centre-plan-reference-12 ;
+        cd:hasSource ex:l10-source-12, ex:l10-source-teaching ;
+        cd:narration "Start with one run at each corner. Add the common centre, with every factor at its midlevel. Compare the centre mean with the corner mean to check for overall curvature. Three separate preparations at the centre give two degrees of freedom for pure error there. Using this scatter across the design assumes a common variance. Three is a planning choice. For three factors this gives eleven runs. A single curvature contrast does not resolve individual squared terms."@en ;
+        cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-slice-heading a cd:SceneItem ;
         cd:authoredResource true ;

@@ -158,6 +158,70 @@
         cd:body "Estimated baseline in percent and the temperature, time and product coefficients in percentage points per unit of the corresponding model column."@en ;
         cd:position 3 .
 
+    ex:l10-formula-centre-plan a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Take one run at each low-high combination, then add three independent runs at the common centre."@en ;
+        dct:hasPart ex:l10-legend-centre-plan ;
+        cd:formulaLabel "Run allocation for a two-level factorial"@en ;
+        cd:hasSymbol ex:l10-symbol-centre-plan-1, ex:l10-symbol-centre-plan-2, ex:l10-symbol-centre-plan-3, ex:l10-symbol-centre-plan-4 ;
+        cd:latex "n=2^k+3" .
+
+    ex:l10-legend-centre-plan a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-centre-plan-1, ex:l10-entry-centre-plan-2, ex:l10-entry-centre-plan-3, ex:l10-entry-centre-plan-4 .
+
+    ex:l10-symbol-centre-plan-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Total number of independent experimental runs."@en ;
+        cd:mathNotation "n" ;
+        cd:symbol "n" .
+
+    ex:l10-entry-centre-plan-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-centre-plan-1 ;
+        skos:prefLabel "n"@en ;
+        cd:body "Total number of independent experimental runs."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-centre-plan-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Number of factors crossed at two levels each."@en ;
+        cd:mathNotation "k" ;
+        cd:symbol "k" .
+
+    ex:l10-entry-centre-plan-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-centre-plan-2 ;
+        skos:prefLabel "k"@en ;
+        cd:body "Number of factors crossed at two levels each."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-centre-plan-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Two levels per factor, low and high. The power counts all distinct combinations."@en ;
+        cd:mathNotation "2" ;
+        cd:symbol "2" .
+
+    ex:l10-entry-centre-plan-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-centre-plan-3 ;
+        skos:prefLabel "2"@en ;
+        cd:body "Two levels per factor, low and high. The power counts all distinct combinations."@en ;
+        cd:position 3 .
+
+    ex:l10-symbol-centre-plan-4 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "The chosen number of independent runs at the same centre setting. The plus sign adds them to the corner runs."@en ;
+        cd:mathNotation "3" ;
+        cd:symbol "3" .
+
+    ex:l10-entry-centre-plan-4 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-centre-plan-4 ;
+        skos:prefLabel "3"@en ;
+        cd:body "The chosen number of independent runs at the same centre setting. The plus sign adds them to the corner runs."@en ;
+        cd:position 4 .
+
     ex:l10-formula-coding a cd:MathExpression ;
         cd:authoredResource true ;
         cd:body "Subtract the midpoint and divide by half the range."@en ;

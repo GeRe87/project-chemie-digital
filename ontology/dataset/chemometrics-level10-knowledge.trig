@@ -137,65 +137,41 @@
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/doe.svg"^^xsd:anyURI .
 
-    ex:l10-heading-support-line a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Two points determine a line. What is missing?"@en ;
-        cd:body "Two points determine a line. What is missing?"@en .
-
-    ex:l10-media-support-line a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "A separate synthetic example distinguishes the two-point reference line from the fit to all three observations. The new observation is 3 percentage points above the old line. The refit has predictions 53, 61 and 69 percent and residuals minus 1, plus 2 and minus 1 percentage points."@en ;
-        cd:hasSource ex:l10-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level10/support-line.svg"^^xsd:anyURI .
-
-    ex:l10-heading-plane a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Which points can support a plane?"@en ;
-        cd:body "Which points can support a plane?"@en .
-
-    ex:l10-media-plane a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "Three collinear design points leave one direction undetermined. Three noncollinear points identify an additive plane."@en ;
-        cd:hasSource ex:l10-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level10/plane.svg"^^xsd:anyURI .
-
-    ex:l10-heading-ofat a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "What does the fourth corner reveal?"@en ;
-        cd:body "What does the fourth corner reveal?"@en .
-
-    ex:l10-media-ofat a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "Three corner means imply 66 percent at the fourth under additivity. The observed synthetic mean is 82 percent."@en ;
-        cd:hasSource ex:l10-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level10/ofat.svg"^^xsd:anyURI .
-
-    ex:l10-heading-saturated a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "What does one extra observation buy?"@en ;
-        cd:body "What does one extra observation buy?"@en .
-
-    ex:l10-media-saturated a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "Four independent model columns and four observations leave zero residual df. One centre run adds one observation and one degree of freedom."@en ;
-        cd:hasSource ex:l10-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level10/saturated.svg"^^xsd:anyURI .
-
     ex:l10-heading-cross a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "What is a full factorial at two levels?"@en ;
-        cd:body "What is a full factorial at two levels?"@en .
+        skos:prefLabel "How do two levels per factor build the design?"@en ;
+        cd:body "How do two levels per factor build the design?"@en .
 
     ex:l10-media-cross a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "A complete two-level cross contains all eight corners. Three runs per corner and three at the centre give 27 versus 375 for the dense plan."@en ;
+        cd:alternativeText "Choose two levels per factor. Adding each factor doubles the number of corners: two temperatures, four temperature-time settings, then eight temperature-time-pH settings."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/cross.svg"^^xsd:anyURI .
+
+    ex:l10-heading-corner-models a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Which terms can the eight corners estimate?"@en ;
+        cd:body "Which terms can the eight corners estimate?"@en .
+
+    ex:l10-media-corner-models a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "The eight corner runs support an intercept and three main effects, then three pairwise interactions, then one three-way interaction. The models use four, seven and eight coefficients, leaving four, one and zero residual degrees of freedom respectively."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/corner-models.svg"^^xsd:anyURI .
+
+    ex:l10-heading-centre-plan a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What do three centre runs add?"@en ;
+        cd:body "What do three centre runs add?"@en .
+
+    ex:l10-media-centre-plan a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "One run at each corner leaves no residual degrees of freedom in the full interaction model. An extra centre setting lets us compare the centre and corner means. Three independent runs at the centre give two pure-error degrees of freedom. The 11-run plan supports one overall curvature contrast."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/centre-plan.svg"^^xsd:anyURI .
 
     ex:l10-heading-slice a cd:Interpretation ;
         cd:authoredResource true ;
@@ -477,7 +453,7 @@
         dct:identifier "l10-reference-2" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri32.htm> ;
         dct:title "Choice and coding of factors"@en ;
-        cd:supportsResource ex:l10-reference-2, ex:l10-scene-budget, ex:l10-scene-plane, ex:l10-scene-ofat, ex:l10-scene-coding, ex:l10-scene-intercept .
+        cd:supportsResource ex:l10-reference-2, ex:l10-scene-budget, ex:l10-scene-corner-models, ex:l10-scene-coding, ex:l10-scene-intercept .
 
     ex:l10-reference-3 a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -582,7 +558,7 @@
         dct:identifier "l10-reference-11" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd446.htm> ;
         dct:title "Testing adequacy of the model"@en ;
-        cd:supportsResource ex:l10-reference-11, ex:l10-scene-support-line, ex:l10-scene-residuals, ex:l10-scene-diagnostics .
+        cd:supportsResource ex:l10-reference-11, ex:l10-scene-residuals, ex:l10-scene-diagnostics .
 
     ex:l10-reference-12 a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -597,7 +573,7 @@
         dct:identifier "l10-reference-12" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri337.htm> ;
         dct:title "Adding center points"@en ;
-        cd:supportsResource ex:l10-reference-12, ex:l10-scene-saturated, ex:l10-scene-center .
+        cd:supportsResource ex:l10-reference-12, ex:l10-scene-centre-plan, ex:l10-scene-center .
 
     ex:l10-reference-14 a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -694,5 +670,5 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l10-synthetic-reactor-v1" ;
         dct:title "Original synthetic reactor illustrations and measurements"@en ;
-        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-doe, ex:l10-media-support-line, ex:l10-media-plane, ex:l10-media-ofat, ex:l10-media-saturated, ex:l10-media-cross, ex:l10-media-slice, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-doe, ex:l10-scene-support-line, ex:l10-scene-plane, ex:l10-scene-ofat, ex:l10-scene-saturated, ex:l10-scene-cross, ex:l10-scene-slice, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit .
+        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-doe, ex:l10-media-cross, ex:l10-media-corner-models, ex:l10-media-centre-plan, ex:l10-media-slice, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-doe, ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan, ex:l10-scene-slice, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit .
 }

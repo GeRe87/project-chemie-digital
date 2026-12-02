@@ -122,29 +122,29 @@
         cd:position 3 ;
         cd:relatedScene ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-doe .
 
-    ex:l10-material-4-figure-support-line a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "A separate synthetic example distinguishes the two-point reference line from the fit to all three observations. The new observation is 3 percentage points above the old line. The refit has predictions 53, 61 and 69 percent and residuals minus 1, plus 2 and minus 1 percentage points."@en ;
-        cd:position 1 ;
-        cd:scriptResource ex:l10-media-support-line .
-
-    ex:l10-material-4-figure-ofat a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Three corner means imply 66 percent at the fourth under additivity. The observed synthetic mean is 82 percent."@en ;
-        cd:position 2 ;
-        cd:scriptResource ex:l10-media-ofat .
-
     ex:l10-material-4-figure-cross a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "A complete two-level cross contains all eight corners. Three runs per corner and three at the centre give 27 versus 375 for the dense plan."@en ;
-        cd:position 3 ;
+        dct:title "Choose two levels per factor. Adding each factor doubles the number of corners: two temperatures, four temperature-time settings, then eight temperature-time-pH settings."@en ;
+        cd:position 1 ;
         cd:scriptResource ex:l10-media-cross .
 
-    ex:l10-material-4-reference-11 a cd:ScriptMaterial ;
+    ex:l10-material-4-figure-corner-models a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Testing adequacy of the model"@en ;
+        dct:title "The eight corner runs support an intercept and three main effects, then three pairwise interactions, then one three-way interaction. The models use four, seven and eight coefficients, leaving four, one and zero residual degrees of freedom respectively."@en ;
+        cd:position 2 ;
+        cd:scriptResource ex:l10-media-corner-models .
+
+    ex:l10-material-4-figure-centre-plan a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "One run at each corner leaves no residual degrees of freedom in the full interaction model. An extra centre setting lets us compare the centre and corner means. Three independent runs at the centre give two pure-error degrees of freedom. The 11-run plan supports one overall curvature contrast."@en ;
+        cd:position 3 ;
+        cd:scriptResource ex:l10-media-centre-plan .
+
+    ex:l10-material-4-formula-centre-plan a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Run allocation for a two-level factorial"@en ;
         cd:position 4 ;
-        cd:scriptResource ex:l10-reference-11 .
+        cd:scriptResource ex:l10-formula-centre-plan .
 
     ex:l10-material-4-reference-12 a cd:ScriptMaterial ;
         cd:authoredResource true ;
@@ -154,12 +154,12 @@
 
     ex:l10-section-4 a cd:ScriptSection ;
         cd:authoredResource true ;
-        dct:references ex:l10-material-4-figure-support-line, ex:l10-material-4-figure-ofat, ex:l10-material-4-figure-cross, ex:l10-material-4-reference-11, ex:l10-material-4-reference-12 ;
-        dct:title "Identify the model"@en ;
-        cd:body "[[ref:ex:l10-material-4-figure-support-line]] uses a separate synthetic example. The observations at 20 and 40 °C give reductions of 52 and 68%. They determine a line with zero residual degrees of freedom. At 30 °C this line predicts 60%. The third observation is 63%, or 3 pp above the original line. Fitting the three points together moves the prediction at 30 °C to 61% while the slope stays at 0.8 pp/K. In order of increasing temperature, the fitted values are 53, 61 and 69%, leaving residuals of −1, +2 and −1 pp. Three observations and two fitted coefficients leave one residual degree of freedom. A repeat can add residual information at an existing level, while a new level also helps assess shape.\n\nIn two dimensions, collinear settings cannot identify two separate slopes. Three noncollinear settings can identify the additive plane, but [[ref:ex:l10-material-4-figure-ofat]] shows why the fourth corner matters when the slopes differ. The first three responses predict 66% under additivity, compared with the constructed fourth mean of 82%.\n\nLet k denote the number of factors, p the number of columns including the intercept, m the number of distinct conditions, and n the number of independent observations. A unique coefficient estimate requires full column rank. To estimate an unknown error variance in the usual way, n must also exceed p. At four corners with one observation each, adding a fifth observation at the centre leaves one residual degree of freedom. It cannot provide a precise variance estimate or separate curvature from noise by itself.\n\n[[ref:ex:l10-material-4-figure-cross]] displays all eight low-high combinations of three factors. Main effects alone require four coefficients, including the intercept; adding all pairwise interactions requires seven; including the triple product gives eight. One run at each corner gives respectively four, one and zero residual degrees of freedom for those models. Three preparations per corner plus three centre checks give 27 runs. Fewer levels save runs at the cost of information about general curvature.\n\n**References**\n\n- [[ref:ex:l10-material-4-reference-11]]\n- [[ref:ex:l10-material-4-reference-12]]"@en ;
-        cd:hasScriptMaterial ex:l10-material-4-figure-support-line, ex:l10-material-4-figure-ofat, ex:l10-material-4-figure-cross, ex:l10-material-4-reference-11, ex:l10-material-4-reference-12 ;
+        dct:references ex:l10-material-4-figure-cross, ex:l10-material-4-figure-corner-models, ex:l10-material-4-figure-centre-plan, ex:l10-material-4-formula-centre-plan, ex:l10-material-4-reference-12 ;
+        dct:title "Build a factorial design"@en ;
+        cd:body "[[ref:ex:l10-material-4-figure-cross]] starts with two temperatures. Crossing them with two times yields four distinct corners. Adding two pH levels doubles the design again to eight corners. In general, a complete crossing of k factors with two levels each gives two raised to the power k combinations.\n\n[[ref:ex:l10-material-4-figure-corner-models]] compares three hierarchical models on the same eight corner observations. The intercept and three main effects use four coefficients. The three pairwise products bring the total to seven. The three-way product brings it to eight. All eight columns are independent on the complete corner grid. With one run per corner, the three models leave respectively four, one and zero residual degrees of freedom. The reduced-model residuals may include omitted interactions, so the residual degrees of freedom do not by themselves establish a pure-error estimate.\n\n[[ref:ex:l10-material-4-figure-centre-plan]] adds one new setting with every factor at its midpoint. The average corner response is the full corner model's prediction at the common centre. The average of three independent centre preparations gives a comparison, and their spread estimates pure error with two degrees of freedom. Judging the gap using this estimate assumes independent runs and a common variance. Only one overall curvature contrast is available; different squared terms can cancel and their separate effects require more settings. Three centre runs are a resource choice. With one run per corner, [[ref:ex:l10-material-4-formula-centre-plan]] gives eleven runs for three factors. If corner replication is useful, the total changes. The later two-factor reactor calculation uses three runs per corner and three separate checks at the centre.\n\n**References**\n\n- [[ref:ex:l10-material-4-reference-12]]"@en ;
+        cd:hasScriptMaterial ex:l10-material-4-figure-cross, ex:l10-material-4-figure-corner-models, ex:l10-material-4-figure-centre-plan, ex:l10-material-4-formula-centre-plan, ex:l10-material-4-reference-12 ;
         cd:position 4 ;
-        cd:relatedScene ex:l10-scene-support-line, ex:l10-scene-plane, ex:l10-scene-ofat, ex:l10-scene-saturated, ex:l10-scene-cross .
+        cd:relatedScene ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan .
 
     ex:l10-material-5-figure-slice a cd:ScriptMaterial ;
         cd:authoredResource true ;
@@ -242,30 +242,36 @@
         cd:position 9 ;
         cd:scriptResource ex:l10-reference-6 .
 
+    ex:l10-material-6-reference-11 a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Testing adequacy of the model"@en ;
+        cd:position 10 ;
+        cd:scriptResource ex:l10-reference-11 .
+
     ex:l10-material-6-reference-15 a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "The general linear F test"@en ;
-        cd:position 10 ;
+        cd:position 11 ;
         cd:scriptResource ex:l10-reference-15 .
 
     ex:l10-material-6-reference-16 a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Use the model for prediction"@en ;
-        cd:position 11 ;
+        cd:position 12 ;
         cd:scriptResource ex:l10-reference-16 .
 
     ex:l10-material-6-reference-19 a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Model hierarchy"@en ;
-        cd:position 12 ;
+        cd:position 13 ;
         cd:scriptResource ex:l10-reference-19 .
 
     ex:l10-section-6 a cd:ScriptSection ;
         cd:authoredResource true ;
-        dct:references ex:l10-material-6-figure-fit, ex:l10-material-6-formula-fit, ex:l10-material-6-formula-prediction, ex:l10-material-6-formula-residuals, ex:l10-material-6-figure-diagnostics, ex:l10-material-6-formula-intervals, ex:l10-material-6-figure-nested, ex:l10-material-6-formula-nested, ex:l10-material-6-reference-6, ex:l10-material-6-reference-15, ex:l10-material-6-reference-16, ex:l10-material-6-reference-19 ;
+        dct:references ex:l10-material-6-figure-fit, ex:l10-material-6-formula-fit, ex:l10-material-6-formula-prediction, ex:l10-material-6-formula-residuals, ex:l10-material-6-figure-diagnostics, ex:l10-material-6-formula-intervals, ex:l10-material-6-figure-nested, ex:l10-material-6-formula-nested, ex:l10-material-6-reference-6, ex:l10-material-6-reference-11, ex:l10-material-6-reference-15, ex:l10-material-6-reference-16, ex:l10-material-6-reference-19 ;
         dct:title "Fit and check the reactor model"@en ;
-        cd:body "At pH 7 sample a fresh reactor for each run and record its concentration reduction. The twelve corner values in standard order are (43, 46, 49), (51, 54, 57), (55, 58, 61) and (79, 82, 85), in percent. The mean at a condition averages independent preparations. The three C2 markers share one factor position and differ only in response height.\n\nThe signs in [[ref:ex:l10-material-6-figure-fit]] make the temperature calculation concrete. The six high-temperature responses total 408 and the low-temperature responses total 312. Their dot product with the temperature column is 96. [[ref:ex:l10-material-6-formula-fit]] divides by twelve because all four squared column lengths are twelve and the cross-products vanish. The four signed sums are 720, 96, 120 and 48; the fitted coefficients are 60, 8, 10 and 4. The denominator and orthogonality depend on the balanced corner design.\n\n[[ref:ex:l10-material-6-formula-prediction]] predicts 54% for C2, where temperature is 40 °C and time is 10 min. Measured concentrations convert to reductions 51, 54 and 57% at that setting. The first run has residual −3 pp. [[ref:ex:l10-material-6-formula-residuals]] gives SSE 72 pp² and MSE 9 pp² with eight error degrees of freedom. Here that spread is entirely within corners, since the model uses a coefficient for each independent corner direction.\n\n[[ref:ex:l10-material-6-figure-diagnostics]] marks the same C2-R1 residual on both charts. The separately planned centre runs 57, 60 and 63% have mean 60%, matching the prediction at this setting. This is a local held-out check, not evidence about every interior point. The centre runs never enter the twelve-run fit.\n\nThe estimated covariance in [[ref:ex:l10-material-6-formula-intervals]] gives an estimated coefficient standard error of 0.866 pp, and a standard error of 1.732 pp for each two-level contrast. The three effects are 16, 20 and 8 pp. Their individual 95% intervals exclude zero under the ordinary independent homoskedastic normal-error model and a suitable mean function.\n\nThe comparison in [[ref:ex:l10-material-6-figure-nested]] keeps the same observations and tests whether the full interaction can be removed. [[ref:ex:l10-material-6-formula-nested]] compares 264 pp² to 72 pp² and gives F(1,8) = 21.33, with p about 0.00171. For this single restriction the test equals the squared corresponding t statistic. The reactor fit retains both main terms and the interaction. A weak test result elsewhere would neither prove no practical effect nor justify deleting a parent term. Data-driven selection would make ordinary subsequent intervals exploratory.\n\n**References**\n\n- [[ref:ex:l10-material-6-reference-6]]\n- [[ref:ex:l10-material-6-reference-15]]\n- [[ref:ex:l10-material-6-reference-16]]\n- [[ref:ex:l10-material-6-reference-19]]"@en ;
-        cd:hasScriptMaterial ex:l10-material-6-figure-fit, ex:l10-material-6-formula-fit, ex:l10-material-6-formula-prediction, ex:l10-material-6-formula-residuals, ex:l10-material-6-figure-diagnostics, ex:l10-material-6-formula-intervals, ex:l10-material-6-figure-nested, ex:l10-material-6-formula-nested, ex:l10-material-6-reference-6, ex:l10-material-6-reference-15, ex:l10-material-6-reference-16, ex:l10-material-6-reference-19 ;
+        cd:body "At pH 7 sample a fresh reactor for each run and record its concentration reduction. The twelve corner values in standard order are (43, 46, 49), (51, 54, 57), (55, 58, 61) and (79, 82, 85), in percent. The mean at a condition averages independent preparations. The three C2 markers share one factor position and differ only in response height.\n\nThe signs in [[ref:ex:l10-material-6-figure-fit]] make the temperature calculation concrete. The six high-temperature responses total 408 and the low-temperature responses total 312. Their dot product with the temperature column is 96. [[ref:ex:l10-material-6-formula-fit]] divides by twelve because all four squared column lengths are twelve and the cross-products vanish. The four signed sums are 720, 96, 120 and 48; the fitted coefficients are 60, 8, 10 and 4. The denominator and orthogonality depend on the balanced corner design.\n\n[[ref:ex:l10-material-6-formula-prediction]] predicts 54% for C2, where temperature is 40 °C and time is 10 min. Measured concentrations convert to reductions 51, 54 and 57% at that setting. The first run has residual −3 pp. [[ref:ex:l10-material-6-formula-residuals]] gives SSE 72 pp² and MSE 9 pp² with eight error degrees of freedom. Here that spread is entirely within corners, since the model uses a coefficient for each independent corner direction.\n\n[[ref:ex:l10-material-6-figure-diagnostics]] marks the same C2-R1 residual on both charts. The separately planned centre runs 57, 60 and 63% have mean 60%, matching the prediction at this setting. This is a local held-out check, not evidence about every interior point. The centre runs never enter the twelve-run fit.\n\nThe estimated covariance in [[ref:ex:l10-material-6-formula-intervals]] gives an estimated coefficient standard error of 0.866 pp, and a standard error of 1.732 pp for each two-level contrast. The three effects are 16, 20 and 8 pp. Their individual 95% intervals exclude zero under the ordinary independent homoskedastic normal-error model and a suitable mean function.\n\nThe comparison in [[ref:ex:l10-material-6-figure-nested]] keeps the same observations and tests whether the full interaction can be removed. [[ref:ex:l10-material-6-formula-nested]] compares 264 pp² to 72 pp² and gives F(1,8) = 21.33, with p about 0.00171. For this single restriction the test equals the squared corresponding t statistic. The reactor fit retains both main terms and the interaction. A weak test result elsewhere would neither prove no practical effect nor justify deleting a parent term. Data-driven selection would make ordinary subsequent intervals exploratory.\n\n**References**\n\n- [[ref:ex:l10-material-6-reference-6]]\n- [[ref:ex:l10-material-6-reference-11]]\n- [[ref:ex:l10-material-6-reference-15]]\n- [[ref:ex:l10-material-6-reference-16]]\n- [[ref:ex:l10-material-6-reference-19]]"@en ;
+        cd:hasScriptMaterial ex:l10-material-6-figure-fit, ex:l10-material-6-formula-fit, ex:l10-material-6-formula-prediction, ex:l10-material-6-formula-residuals, ex:l10-material-6-figure-diagnostics, ex:l10-material-6-formula-intervals, ex:l10-material-6-figure-nested, ex:l10-material-6-formula-nested, ex:l10-material-6-reference-6, ex:l10-material-6-reference-11, ex:l10-material-6-reference-15, ex:l10-material-6-reference-16, ex:l10-material-6-reference-19 ;
         cd:position 6 ;
         cd:relatedScene ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy .
 
