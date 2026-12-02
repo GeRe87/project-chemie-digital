@@ -344,39 +344,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-budget-heading, ex:l10-item-budget-media, ex:l10-item-budget-reference-2 ;
         cd:hasSource ex:l10-source-2, ex:l10-source-teaching ;
-        cd:narration "Hold time and pH fixed. Two temperatures determine the assumed straight line. Three independent runs at each end give a scatter estimate and a pointwise 95% confidence band for the fitted mean. This band describes uncertainty in the mean, whereas a single new measurement has its own prediction uncertainty. The midpoint run gives 66% against the straight prediction of 60%. The quadratic model fits all three level means. Its pointwise 95% confidence band is wider near 30 °C, where it relies on one run. An alternative uses one run at each endpoint and three at the midpoint. This saves two runs. If error variance is common to all temperatures, the midpoint repeats estimate it. The comparison of quadratic bands shows lower precision near the endpoints, with a modest improvement at the midpoint in this example."@en ;
-        cd:teachingSceneType cd:InterpretationSlide .
-
-    ex:l10-item-doe-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-doe .
-
-    ex:l10-item-doe-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-doe .
-
-    ex:l10-item-doe-reference-1 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-1 .
-
-    ex:l10-scene-doe a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-doe-heading, ex:l10-item-doe-media, ex:l10-item-doe-reference-1 ;
-        cd:hasSource ex:l10-source-1, ex:l10-source-teaching ;
-        cd:narration "Design of experiments sets levels, combinations, independent repeats and execution order to answer a defined question. Fit and model checks turn those measurements into a decision about the process."@en ;
+        cd:narration "The large grid makes us choose where repeated runs are useful. At fixed time and pH, compare two allocations for temperature. Three independent runs at each endpoint estimate scatter for the straight fit. A seventh run at 30 °C enables the quadratic fit. Moving the repeats to the midpoint uses five runs and gives more uncertainty near the endpoints. This assumes a common variance. Next decide which settings to combine when several factors vary."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-cross-heading a cd:SceneItem ;
@@ -408,7 +376,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-cross-heading, ex:l10-item-cross-media, ex:l10-item-cross-reference-3 ;
         cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
-        cd:narration "Start with low and high temperature. Cross both with low and high time to get four corners. Repeat the four-setting plan at low and high pH to get eight corners. Each added two-level factor doubles the number of combinations."@en ;
+        cd:narration "We now choose the settings for a model with several factors. Start with low and high temperature. Cross both with low and high time to get four corners. Repeat the four-setting plan at low and high pH to get eight corners. Each added two-level factor doubles the number of combinations."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-corner-models-heading a cd:SceneItem ;
@@ -482,7 +450,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-centre-plan-heading, ex:l10-item-centre-plan-media, ex:l10-item-centre-plan-formula, ex:l10-item-centre-plan-reference-12 ;
         cd:hasSource ex:l10-source-12, ex:l10-source-teaching ;
-        cd:narration "Start with one run at each corner. Add the common centre, with every factor at its midlevel. Compare the centre mean with the corner mean to check for overall curvature. Three separate preparations at the centre give two degrees of freedom for pure error there. Using this scatter across the design assumes a common variance. Three is a planning choice. For three factors this gives eleven runs. A single curvature contrast does not resolve individual squared terms."@en ;
+        cd:narration "Start with one run at each corner. Add the common centre, with every factor at its midlevel. Apply the midpoint idea to all factors at once: compare the centre mean with the corner mean to check for overall curvature. Three separate preparations at the centre give two degrees of freedom for pure error there. Using this scatter across the design assumes a common variance. Three is a planning choice. For three factors this gives eleven runs. A single curvature contrast does not resolve individual squared terms."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-slice-heading a cd:SceneItem ;

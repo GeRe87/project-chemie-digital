@@ -9,8 +9,8 @@
 <text x="419" y="371" font-size="22" text-anchor="start" fill="#697883" font-weight="400">High</text>
 <text x="500" y="343" font-size="23" text-anchor="start" fill="#13677e" font-weight="700">T</text>
 <text x="598" y="143" font-size="33" text-anchor="start" fill="#13677e" font-weight="700">2 settings</text>
-<text x="598" y="208" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">Choose a low and high temperature.</text>
-<text x="598" y="245" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">Hold time and pH fixed.</text>
+<text x="598" y="208" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">Choose low and high temperature.</text>
+<text x="598" y="245" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">Then cross them with the other factors.</text>
 </g>
 <g data-svg-stage="1" display="none">
 <polygon points="105.0,373.0 406.0,401.5 529.1,300.0 228.1,271.5" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
