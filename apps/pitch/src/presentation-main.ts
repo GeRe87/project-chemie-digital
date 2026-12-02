@@ -1,5 +1,6 @@
 import { mountAuthoredSvgStages } from "./authored-svg-stages.ts";
 import "./anova-spread.css";
+import "./staged-diagram-motion.css";
 import { mountAnovaTableBuild, mountAnovaSpreadPanelTabs, mountAnovaPairReveal, mountAnovaSpreadLab, mountStagedTeachingSvg } from "./anova-spread.ts";
 import { mountTeachingMarkers } from "./teaching-markers.ts";
 import "./process-columns.css";

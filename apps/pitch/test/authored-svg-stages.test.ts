@@ -15,3 +15,12 @@ test('authored stages accept only a bounded inert drawing contract',()=>{
  }
  assert.equal(safeSvgAttribute('onclick','doSomething()'),false);
 });
+
+test('authored stage motion accepts only built-in presets', () => {
+  for (const preset of ['stir', 'warm', 'clock', 'deplete', 'sample', 'spray', 'evaporate', 'transfer', 'signal']) {
+    assert.equal(safeSvgAttribute('data-stage-motion', preset), true);
+  }
+  for (const value of ['spin', 'stir warm', 'stir; color:red', 'url(https://example.invalid)']) {
+    assert.equal(safeSvgAttribute('data-stage-motion', value), false);
+  }
+});

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="title" data-teaching-stage-mode="exclusive">
-<title>A stirred, heated reactor lowers target-analyte concentration from 100 to 40 micromoles per litre, a reduction of 60 percent.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="4" data-teaching-stage-group="title" data-teaching-stage-mode="exclusive">
+<title>The reactor runs with chosen temperature, pH and end time. A start sample measures 100 micromoles per litre and an end sample measures 40. At consistent volume that is a 60 percent reduction in target-analyte concentration.</title>
 <g data-svg-stage="0" display="none">
 <path d="M188 152 L188 342 Q188 378 236 378 L456 378 Q503 378 503 342 L503 152" fill="none" stroke="#697883" stroke-width="5"/>
 <path d="M192 237 Q240 223 290 237 T394 237 T499 237 L499 343 Q499 373 457 373 L232 373 Q192 373 192 343 Z" fill="#13677e" fill-opacity=".20" stroke="#13677e" stroke-width="2"/>
@@ -26,32 +26,16 @@
 <circle cx="408" cy="275" r="5" fill="#a14518" />
 <circle cx="476" cy="325" r="5" fill="#a14518" />
 <circle cx="424" cy="351" r="5" fill="#a14518" />
+<circle cx="281" cy="289" r="5" fill="#a14518" />
+<circle cx="370" cy="260" r="5" fill="#a14518" />
+<circle cx="443" cy="313" r="5" fill="#a14518" />
 <text x="301" y="33" font-size="22" text-anchor="start" fill="#697883" font-weight="400">Stirrer</text>
 <text x="301" y="470" font-size="22" text-anchor="start" fill="#a14518" font-weight="400">Heater</text>
 <text x="512" y="397" font-size="21" text-anchor="start" fill="#697883" font-weight="400">Sample</text>
-<text x="697" y="79" font-size="30" text-anchor="start" fill="currentColor" font-weight="700">Target analyte</text>
-<text x="697" y="125" font-size="25" text-anchor="start" fill="#13677e" font-weight="400">Before  ·  100 µmol/L</text>
-<circle cx="716" cy="157" r="9" fill="#13677e" />
-<circle cx="763" cy="157" r="9" fill="#13677e" />
-<circle cx="810" cy="157" r="9" fill="#13677e" />
-<circle cx="857" cy="157" r="9" fill="#13677e" />
-<circle cx="904" cy="157" r="9" fill="#13677e" />
-<circle cx="716" cy="192" r="9" fill="#13677e" />
-<circle cx="763" cy="192" r="9" fill="#13677e" />
-<circle cx="810" cy="192" r="9" fill="#13677e" />
-<circle cx="857" cy="192" r="9" fill="#13677e" />
-<circle cx="904" cy="192" r="9" fill="#13677e" />
-<line x1="813" y1="210" x2="813" y2="246" stroke="#697883" stroke-width="3" />
-<polygon points="813.0,246.0 818.0,234.0 808.0,234.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
-<text x="658" y="238" font-size="22" text-anchor="start" fill="#697883" font-weight="400">Process</text>
-<text x="697" y="280" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="400">After  ·  40 µmol/L</text>
-<circle cx="716" cy="320" r="9" fill="#5c3a98" />
-<circle cx="763" cy="320" r="9" fill="#5c3a98" />
-<circle cx="810" cy="320" r="9" fill="#5c3a98" />
-<circle cx="857" cy="320" r="9" fill="#5c3a98" />
-<text x="678" y="40" font-size="22" text-anchor="start" fill="#697883" font-weight="400">Can we improve the process?</text>
+<text x="628" y="169" font-size="33" text-anchor="start" fill="currentColor" font-weight="700">Which settings</text>
+<text x="628" y="210" font-size="33" text-anchor="start" fill="currentColor" font-weight="700">can we change?</text>
 </g>
-<g data-svg-stage="1">
+<g data-svg-stage="1" display="none">
 <path d="M188 152 L188 342 Q188 378 236 378 L456 378 Q503 378 503 342 L503 152" fill="none" stroke="#697883" stroke-width="5"/>
 <path d="M192 237 Q240 223 290 237 T394 237 T499 237 L499 343 Q499 373 457 373 L232 373 Q192 373 192 343 Z" fill="#13677e" fill-opacity=".20" stroke="#13677e" stroke-width="2"/>
 <line x1="174" y1="152" x2="516" y2="152" stroke="#697883" stroke-width="4" />
@@ -70,6 +54,9 @@
 <circle cx="553" cy="128" r="40" fill="none" stroke="#697883" stroke-width="3"/>
 <line x1="553" y1="129" x2="553" y2="102" stroke="#697883" stroke-width="3" />
 <line x1="553" y1="129" x2="573" y2="139" stroke="#697883" stroke-width="3" />
+<g data-stage-motion="sample" opacity="0">
+<circle cx="580" cy="272" r="7" fill="#13677e" />
+</g>
 <circle cx="226" cy="263" r="5" fill="#a14518" />
 <circle cx="260" cy="329" r="5" fill="#a14518" />
 <circle cx="304" cy="277" r="5" fill="#a14518" />
@@ -77,30 +64,207 @@
 <circle cx="408" cy="275" r="5" fill="#a14518" />
 <circle cx="476" cy="325" r="5" fill="#a14518" />
 <circle cx="424" cy="351" r="5" fill="#a14518" />
+<circle cx="281" cy="289" r="5" fill="#a14518" />
+<circle cx="370" cy="260" r="5" fill="#a14518" />
+<circle cx="443" cy="313" r="5" fill="#a14518" />
 <text x="301" y="33" font-size="22" text-anchor="start" fill="#697883" font-weight="400">Stirrer</text>
 <text x="301" y="470" font-size="22" text-anchor="start" fill="#a14518" font-weight="400">Heater</text>
 <text x="512" y="397" font-size="21" text-anchor="start" fill="#697883" font-weight="400">Sample</text>
-<text x="697" y="79" font-size="30" text-anchor="start" fill="currentColor" font-weight="700">Target analyte</text>
-<text x="697" y="125" font-size="25" text-anchor="start" fill="#13677e" font-weight="400">Before  ·  100 µmol/L</text>
-<circle cx="716" cy="157" r="9" fill="#13677e" />
-<circle cx="763" cy="157" r="9" fill="#13677e" />
-<circle cx="810" cy="157" r="9" fill="#13677e" />
-<circle cx="857" cy="157" r="9" fill="#13677e" />
-<circle cx="904" cy="157" r="9" fill="#13677e" />
-<circle cx="716" cy="192" r="9" fill="#13677e" />
-<circle cx="763" cy="192" r="9" fill="#13677e" />
-<circle cx="810" cy="192" r="9" fill="#13677e" />
-<circle cx="857" cy="192" r="9" fill="#13677e" />
-<circle cx="904" cy="192" r="9" fill="#13677e" />
-<line x1="813" y1="210" x2="813" y2="246" stroke="#697883" stroke-width="3" />
-<polygon points="813.0,246.0 818.0,234.0 808.0,234.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
-<text x="658" y="238" font-size="22" text-anchor="start" fill="#697883" font-weight="400">Process</text>
-<text x="697" y="280" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="400">After  ·  40 µmol/L</text>
-<circle cx="716" cy="320" r="9" fill="#5c3a98" />
-<circle cx="763" cy="320" r="9" fill="#5c3a98" />
-<circle cx="810" cy="320" r="9" fill="#5c3a98" />
-<circle cx="857" cy="320" r="9" fill="#5c3a98" />
-<text x="695" y="401" font-size="35" text-anchor="start" fill="#a14518" font-weight="700">60% reduction</text>
-<text x="678" y="40" font-size="22" text-anchor="start" fill="#697883" font-weight="400">Can we improve the process?</text>
+<polyline points="637.0,143.0 637.0,217.0 649.0,230.0 754.0,230.0 766.0,217.0 766.0,143.0" fill="none" stroke="#697883" stroke-width="3" opacity="1" stroke-linejoin="round"/>
+<circle cx="654" cy="170" r="7" fill="#13677e" />
+<circle cx="678" cy="170" r="7" fill="#13677e" />
+<circle cx="702" cy="170" r="7" fill="#13677e" />
+<circle cx="726" cy="170" r="7" fill="#13677e" />
+<circle cx="750" cy="170" r="7" fill="#13677e" />
+<circle cx="654" cy="204" r="7" fill="#13677e" />
+<circle cx="678" cy="204" r="7" fill="#13677e" />
+<circle cx="702" cy="204" r="7" fill="#13677e" />
+<circle cx="726" cy="204" r="7" fill="#13677e" />
+<circle cx="750" cy="204" r="7" fill="#13677e" />
+<text x="637" y="117" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">Start sample (t₀)</text>
+<text x="637" y="263" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">100 µmol/L</text>
+<text x="637" y="344" font-size="24" text-anchor="start" fill="currentColor" font-weight="700">Measure the target analyte</text>
+<text x="637" y="377" font-size="23" text-anchor="start" fill="#697883" font-weight="400">at the start of the run.</text>
+</g>
+<g data-svg-stage="2" display="none">
+<path d="M188 152 L188 342 Q188 378 236 378 L456 378 Q503 378 503 342 L503 152" fill="none" stroke="#697883" stroke-width="5"/>
+<path d="M192 237 Q240 223 290 237 T394 237 T499 237 L499 343 Q499 373 457 373 L232 373 Q192 373 192 343 Z" fill="#13677e" fill-opacity=".20" stroke="#13677e" stroke-width="2"/>
+<line x1="174" y1="152" x2="516" y2="152" stroke="#697883" stroke-width="4" />
+<rect x="310" y="52" width="68" height="54" rx="7" fill="#697883" fill-opacity="0.16" stroke="#697883" stroke-width="2"/>
+<text x="344" y="87" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">M</text>
+<line x1="344" y1="105" x2="344" y2="315" stroke="#697883" stroke-width="5" />
+<g data-stage-motion="stir">
+<polyline points="314.0,303.0 344.0,323.0 374.0,303.0" fill="none" stroke="#697883" stroke-width="6" opacity="1" stroke-linejoin="round"/>
+</g>
+<rect x="173" y="387" width="346" height="49" rx="7" fill="#a14518" fill-opacity="0.16" stroke="#a14518" stroke-width="2"/>
+<polyline points="200.0,413.0 219.0,422.0 238.0,414.3 257.0,404.2 276.0,410.5 295.0,421.4 314.0,416.7 333.0,405.1 352.0,408.2 371.0,420.2 390.0,418.9 409.0,406.6 428.0,406.2 447.0,418.4 466.0,420.5 485.0,408.6" fill="none" stroke="#a14518" stroke-width="3" opacity="1" stroke-linejoin="round"/>
+<polyline points="239.0,111.0 239.0,302.0" fill="none" stroke="#13677e" stroke-width="6" opacity="1" stroke-linejoin="round"/>
+<circle cx="239" cy="303" r="8" fill="none" stroke="#13677e" stroke-width="3"/>
+<polyline points="453.0,107.0 453.0,286.0" fill="none" stroke="#5c3a98" stroke-width="7" opacity="1" stroke-linejoin="round"/>
+<line x1="443" y1="288" x2="463" y2="288" stroke="#5c3a98" stroke-width="5" />
+<polyline points="501.0,266.0 564.0,266.0 564.0,319.0" fill="none" stroke="#697883" stroke-width="5" opacity="1" stroke-linejoin="round"/>
+<rect x="547" y="322" width="34" height="49" rx="7" fill="#13677e" fill-opacity="0.16" stroke="#13677e" stroke-width="2"/>
+<circle cx="553" cy="128" r="40" fill="none" stroke="#697883" stroke-width="3"/>
+<line x1="553" y1="129" x2="553" y2="102" stroke="#697883" stroke-width="3" />
+<line x1="553" y1="129" x2="573" y2="139" stroke="#697883" stroke-width="3" />
+<g data-stage-motion="warm">
+<path d="M210 380 q -8 -9 0 -18 t 0 -18" fill="none" stroke="#a14518" stroke-width="3"/>
+<path d="M261 380 q -8 -9 0 -18 t 0 -18" fill="none" stroke="#a14518" stroke-width="3"/>
+<path d="M311 380 q -8 -9 0 -18 t 0 -18" fill="none" stroke="#a14518" stroke-width="3"/>
+<path d="M361 380 q -8 -9 0 -18 t 0 -18" fill="none" stroke="#a14518" stroke-width="3"/>
+<path d="M411 380 q -8 -9 0 -18 t 0 -18" fill="none" stroke="#a14518" stroke-width="3"/>
+<path d="M461 380 q -8 -9 0 -18 t 0 -18" fill="none" stroke="#a14518" stroke-width="3"/>
+</g>
+<circle cx="226" cy="263" r="5" fill="#a14518" />
+<circle cx="260" cy="329" r="5" fill="#a14518" />
+<circle cx="304" cy="277" r="5" fill="#a14518" />
+<circle cx="380" cy="331" r="5" fill="#a14518" />
+<circle cx="408" cy="275" r="5" fill="#a14518" />
+<circle cx="476" cy="325" r="5" fill="#a14518" />
+<circle cx="424" cy="351" r="5" fill="#a14518" />
+<circle cx="281" cy="289" r="5" fill="#a14518" />
+<circle cx="370" cy="260" r="5" fill="#a14518" />
+<circle cx="443" cy="313" r="5" fill="#a14518" />
+<text x="301" y="33" font-size="22" text-anchor="start" fill="#697883" font-weight="400">Stirrer</text>
+<text x="301" y="470" font-size="22" text-anchor="start" fill="#a14518" font-weight="400">Heater</text>
+<text x="512" y="397" font-size="21" text-anchor="start" fill="#697883" font-weight="400">Sample</text>
+<text x="37" y="94" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">A · Temperature</text>
+<line x1="189" y1="108" x2="229" y2="171" stroke="#13677e" stroke-width="3" />
+<polygon points="229.0,171.0 226.8,158.2 218.3,163.5" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="414" y="86" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="700">C · pH</text>
+<line x1="481" y1="91" x2="459" y2="141" stroke="#5c3a98" stroke-width="3" />
+<polygon points="459.0,141.0 468.4,132.0 459.3,128.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<polyline points="637.0,143.0 637.0,217.0 649.0,230.0 754.0,230.0 766.0,217.0 766.0,143.0" fill="none" stroke="#697883" stroke-width="3" opacity="1" stroke-linejoin="round"/>
+<circle cx="654" cy="170" r="7" fill="#13677e" />
+<circle cx="678" cy="170" r="7" fill="#13677e" />
+<circle cx="702" cy="170" r="7" fill="#13677e" />
+<circle cx="726" cy="170" r="7" fill="#13677e" />
+<circle cx="750" cy="170" r="7" fill="#13677e" />
+<circle cx="654" cy="204" r="7" fill="#13677e" />
+<circle cx="678" cy="204" r="7" fill="#13677e" />
+<circle cx="702" cy="204" r="7" fill="#13677e" />
+<circle cx="726" cy="204" r="7" fill="#13677e" />
+<circle cx="750" cy="204" r="7" fill="#13677e" />
+<text x="637" y="117" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">Start sample (t₀)</text>
+<text x="637" y="263" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">100 µmol/L</text>
+<text x="637" y="319" font-size="24" text-anchor="start" fill="currentColor" font-weight="700">Choose the factor levels</text>
+<text x="637" y="355" font-size="24" text-anchor="start" fill="#a14518" font-weight="400">Temperature and pH</text>
+<text x="637" y="387" font-size="24" text-anchor="start" fill="#5c3a98" font-weight="400">End time</text>
+</g>
+<g data-svg-stage="3" display="none">
+<path d="M188 152 L188 342 Q188 378 236 378 L456 378 Q503 378 503 342 L503 152" fill="none" stroke="#697883" stroke-width="5"/>
+<path d="M192 237 Q240 223 290 237 T394 237 T499 237 L499 343 Q499 373 457 373 L232 373 Q192 373 192 343 Z" fill="#13677e" fill-opacity=".20" stroke="#13677e" stroke-width="2"/>
+<line x1="174" y1="152" x2="516" y2="152" stroke="#697883" stroke-width="4" />
+<rect x="310" y="52" width="68" height="54" rx="7" fill="#697883" fill-opacity="0.16" stroke="#697883" stroke-width="2"/>
+<text x="344" y="87" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">M</text>
+<line x1="344" y1="105" x2="344" y2="315" stroke="#697883" stroke-width="5" />
+<polyline points="314.0,303.0 344.0,323.0 374.0,303.0" fill="none" stroke="#697883" stroke-width="6" opacity="1" stroke-linejoin="round"/>
+<rect x="173" y="387" width="346" height="49" rx="7" fill="#a14518" fill-opacity="0.16" stroke="#a14518" stroke-width="2"/>
+<polyline points="200.0,413.0 219.0,422.0 238.0,414.3 257.0,404.2 276.0,410.5 295.0,421.4 314.0,416.7 333.0,405.1 352.0,408.2 371.0,420.2 390.0,418.9 409.0,406.6 428.0,406.2 447.0,418.4 466.0,420.5 485.0,408.6" fill="none" stroke="#a14518" stroke-width="3" opacity="1" stroke-linejoin="round"/>
+<polyline points="239.0,111.0 239.0,302.0" fill="none" stroke="#13677e" stroke-width="6" opacity="1" stroke-linejoin="round"/>
+<circle cx="239" cy="303" r="8" fill="none" stroke="#13677e" stroke-width="3"/>
+<polyline points="453.0,107.0 453.0,286.0" fill="none" stroke="#5c3a98" stroke-width="7" opacity="1" stroke-linejoin="round"/>
+<line x1="443" y1="288" x2="463" y2="288" stroke="#5c3a98" stroke-width="5" />
+<polyline points="501.0,266.0 564.0,266.0 564.0,319.0" fill="none" stroke="#697883" stroke-width="5" opacity="1" stroke-linejoin="round"/>
+<rect x="547" y="322" width="34" height="49" rx="7" fill="#13677e" fill-opacity="0.16" stroke="#13677e" stroke-width="2"/>
+<circle cx="553" cy="128" r="40" fill="none" stroke="#697883" stroke-width="3"/>
+<g data-stage-motion="clock">
+<circle cx="553" cy="128" r="29" fill="#697883" opacity="0"/>
+<line x1="553" y1="128" x2="571" y2="150" stroke="#697883" stroke-width="4" />
+</g>
+<circle cx="226" cy="263" r="5" fill="#a14518" />
+<circle cx="260" cy="329" r="5" fill="#a14518" />
+<circle cx="304" cy="277" r="5" fill="#a14518" />
+<circle cx="380" cy="331" r="5" fill="#a14518" />
+<g data-stage-motion="deplete" opacity="0">
+<circle cx="408" cy="275" r="5" fill="#a14518" />
+<circle cx="476" cy="325" r="5" fill="#a14518" />
+<circle cx="424" cy="351" r="5" fill="#a14518" />
+<circle cx="281" cy="289" r="5" fill="#a14518" />
+<circle cx="370" cy="260" r="5" fill="#a14518" />
+<circle cx="443" cy="313" r="5" fill="#a14518" />
+</g>
+<text x="301" y="33" font-size="22" text-anchor="start" fill="#697883" font-weight="400">Stirrer</text>
+<text x="301" y="470" font-size="22" text-anchor="start" fill="#a14518" font-weight="400">Heater</text>
+<text x="512" y="397" font-size="21" text-anchor="start" fill="#697883" font-weight="400">Sample</text>
+<polyline points="637.0,143.0 637.0,217.0 649.0,230.0 754.0,230.0 766.0,217.0 766.0,143.0" fill="none" stroke="#697883" stroke-width="3" opacity="1" stroke-linejoin="round"/>
+<circle cx="654" cy="170" r="7" fill="#13677e" />
+<circle cx="678" cy="170" r="7" fill="#13677e" />
+<circle cx="702" cy="170" r="7" fill="#13677e" />
+<circle cx="726" cy="170" r="7" fill="#13677e" />
+<circle cx="750" cy="170" r="7" fill="#13677e" />
+<circle cx="654" cy="204" r="7" fill="#13677e" />
+<circle cx="678" cy="204" r="7" fill="#13677e" />
+<circle cx="702" cy="204" r="7" fill="#13677e" />
+<circle cx="726" cy="204" r="7" fill="#13677e" />
+<circle cx="750" cy="204" r="7" fill="#13677e" />
+<text x="637" y="117" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">Start sample (t₀)</text>
+<text x="637" y="263" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">100 µmol/L</text>
+<polyline points="818.0,143.0 818.0,217.0 830.0,230.0 935.0,230.0 947.0,217.0 947.0,143.0" fill="none" stroke="#697883" stroke-width="3" opacity="1" stroke-linejoin="round"/>
+<circle cx="835" cy="170" r="7" fill="#5c3a98" />
+<circle cx="859" cy="170" r="7" fill="#5c3a98" />
+<circle cx="883" cy="170" r="7" fill="#5c3a98" />
+<circle cx="907" cy="170" r="7" fill="#5c3a98" />
+<g data-stage-motion="deplete" opacity="0">
+<circle cx="931" cy="170" r="7" fill="#5c3a98" />
+<circle cx="835" cy="204" r="7" fill="#5c3a98" />
+<circle cx="859" cy="204" r="7" fill="#5c3a98" />
+<circle cx="883" cy="204" r="7" fill="#5c3a98" />
+<circle cx="907" cy="204" r="7" fill="#5c3a98" />
+<circle cx="931" cy="204" r="7" fill="#5c3a98" />
+</g>
+<text x="818" y="117" font-size="21" text-anchor="start" fill="#5c3a98" font-weight="700">During the run</text>
+<text x="637" y="353" font-size="24" text-anchor="start" fill="currentColor" font-weight="700">The target analyte decreases.</text>
+<text x="637" y="385" font-size="21" text-anchor="start" fill="#697883" font-weight="400">Shown in accelerated time.</text>
+</g>
+<g data-svg-stage="4">
+<path d="M188 152 L188 342 Q188 378 236 378 L456 378 Q503 378 503 342 L503 152" fill="none" stroke="#697883" stroke-width="5"/>
+<path d="M192 237 Q240 223 290 237 T394 237 T499 237 L499 343 Q499 373 457 373 L232 373 Q192 373 192 343 Z" fill="#13677e" fill-opacity=".20" stroke="#13677e" stroke-width="2"/>
+<line x1="174" y1="152" x2="516" y2="152" stroke="#697883" stroke-width="4" />
+<rect x="310" y="52" width="68" height="54" rx="7" fill="#697883" fill-opacity="0.16" stroke="#697883" stroke-width="2"/>
+<text x="344" y="87" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">M</text>
+<line x1="344" y1="105" x2="344" y2="315" stroke="#697883" stroke-width="5" />
+<polyline points="314.0,303.0 344.0,323.0 374.0,303.0" fill="none" stroke="#697883" stroke-width="6" opacity="1" stroke-linejoin="round"/>
+<rect x="173" y="387" width="346" height="49" rx="7" fill="#a14518" fill-opacity="0.16" stroke="#a14518" stroke-width="2"/>
+<polyline points="200.0,413.0 219.0,422.0 238.0,414.3 257.0,404.2 276.0,410.5 295.0,421.4 314.0,416.7 333.0,405.1 352.0,408.2 371.0,420.2 390.0,418.9 409.0,406.6 428.0,406.2 447.0,418.4 466.0,420.5 485.0,408.6" fill="none" stroke="#a14518" stroke-width="3" opacity="1" stroke-linejoin="round"/>
+<polyline points="239.0,111.0 239.0,302.0" fill="none" stroke="#13677e" stroke-width="6" opacity="1" stroke-linejoin="round"/>
+<circle cx="239" cy="303" r="8" fill="none" stroke="#13677e" stroke-width="3"/>
+<polyline points="453.0,107.0 453.0,286.0" fill="none" stroke="#5c3a98" stroke-width="7" opacity="1" stroke-linejoin="round"/>
+<line x1="443" y1="288" x2="463" y2="288" stroke="#5c3a98" stroke-width="5" />
+<polyline points="501.0,266.0 564.0,266.0 564.0,319.0" fill="none" stroke="#697883" stroke-width="5" opacity="1" stroke-linejoin="round"/>
+<rect x="547" y="322" width="34" height="49" rx="7" fill="#13677e" fill-opacity="0.16" stroke="#13677e" stroke-width="2"/>
+<circle cx="553" cy="128" r="40" fill="none" stroke="#697883" stroke-width="3"/>
+<line x1="553" y1="128" x2="571" y2="150" stroke="#697883" stroke-width="4" />
+<g data-stage-motion="sample" opacity="0">
+<circle cx="580" cy="272" r="7" fill="#13677e" />
+</g>
+<circle cx="226" cy="263" r="5" fill="#a14518" />
+<circle cx="260" cy="329" r="5" fill="#a14518" />
+<circle cx="304" cy="277" r="5" fill="#a14518" />
+<circle cx="380" cy="331" r="5" fill="#a14518" />
+<text x="301" y="33" font-size="22" text-anchor="start" fill="#697883" font-weight="400">Stirrer</text>
+<text x="301" y="470" font-size="22" text-anchor="start" fill="#a14518" font-weight="400">Heater</text>
+<text x="512" y="397" font-size="21" text-anchor="start" fill="#697883" font-weight="400">Sample</text>
+<polyline points="637.0,143.0 637.0,217.0 649.0,230.0 754.0,230.0 766.0,217.0 766.0,143.0" fill="none" stroke="#697883" stroke-width="3" opacity="1" stroke-linejoin="round"/>
+<circle cx="654" cy="170" r="7" fill="#13677e" />
+<circle cx="678" cy="170" r="7" fill="#13677e" />
+<circle cx="702" cy="170" r="7" fill="#13677e" />
+<circle cx="726" cy="170" r="7" fill="#13677e" />
+<circle cx="750" cy="170" r="7" fill="#13677e" />
+<circle cx="654" cy="204" r="7" fill="#13677e" />
+<circle cx="678" cy="204" r="7" fill="#13677e" />
+<circle cx="702" cy="204" r="7" fill="#13677e" />
+<circle cx="726" cy="204" r="7" fill="#13677e" />
+<circle cx="750" cy="204" r="7" fill="#13677e" />
+<text x="637" y="117" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">Start sample (t₀)</text>
+<text x="637" y="263" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">100 µmol/L</text>
+<polyline points="818.0,143.0 818.0,217.0 830.0,230.0 935.0,230.0 947.0,217.0 947.0,143.0" fill="none" stroke="#697883" stroke-width="3" opacity="1" stroke-linejoin="round"/>
+<circle cx="835" cy="170" r="7" fill="#5c3a98" />
+<circle cx="859" cy="170" r="7" fill="#5c3a98" />
+<circle cx="883" cy="170" r="7" fill="#5c3a98" />
+<circle cx="907" cy="170" r="7" fill="#5c3a98" />
+<text x="818" y="117" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">End sample</text>
+<text x="818" y="263" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="700">40 µmol/L</text>
+<text x="637" y="355" font-size="38" text-anchor="start" fill="#a14518" font-weight="700">60% reduction</text>
 </g>
 </svg>
