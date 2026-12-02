@@ -62,26 +62,32 @@
         cd:position 4 ;
         cd:scriptResource ex:l10-media-cube .
 
+    ex:l10-material-2-figure-design-terms a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Factors are the inputs we vary. The experimental design space is the region of allowed input combinations; a point marks a setting. A response is the output measured in a run. With one factor it can be plotted as a curve, with two as a surface, and with three using colour in the search volume or slices."@en ;
+        cd:position 5 ;
+        cd:scriptResource ex:l10-media-design-terms .
+
     ex:l10-material-2-reference-5 a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "How to model DOE data"@en ;
-        cd:position 5 ;
+        cd:position 6 ;
         cd:scriptResource ex:l10-reference-5 .
 
     ex:l10-material-2-reference-14 a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "DOE interaction effects plot"@en ;
-        cd:position 6 ;
+        cd:position 7 ;
         cd:scriptResource ex:l10-reference-14 .
 
     ex:l10-section-2 a cd:ScriptSection ;
         cd:authoredResource true ;
-        dct:references ex:l10-material-2-formula-line, ex:l10-material-2-figure-interaction, ex:l10-material-2-formula-interaction, ex:l10-material-2-figure-cube, ex:l10-material-2-reference-5, ex:l10-material-2-reference-14 ;
+        dct:references ex:l10-material-2-formula-line, ex:l10-material-2-figure-interaction, ex:l10-material-2-formula-interaction, ex:l10-material-2-figure-cube, ex:l10-material-2-figure-design-terms, ex:l10-material-2-reference-5, ex:l10-material-2-reference-14 ;
         dct:title "Extend the regression"@en ;
-        cd:body "An initial one-factor series holds time and pH fixed. [[ref:ex:l10-material-2-formula-line]] represents the fitted line through five synthetic temperature measurements separate from the later corner dataset. The residual is the observed response minus the fitted response at that temperature. Walking horizontally by 10 K along the fitted line raises the prediction by 8 pp.\n\nA second predictor adds a direction in the input space. If time only shifts the response by a constant amount at each temperature, the fixed-time temperature lines remain parallel and their graph is a plane. In [[ref:ex:l10-material-2-figure-interaction]] the lines tilt relative to one another. [[ref:ex:l10-material-2-formula-interaction]] represents this with the product of the two input codes. Each fixed-time line is still straight. A third factor adds a coordinate in the input space. [[ref:ex:l10-material-2-figure-cube]] crosses five levels of each factor to give 125 settings. The grey markers show the settings first. The coloured markers use a continuous scale for illustrative concentration reduction in percent. The highlighted pH 7 plane is a fixed input slice. The colours outside this plane illustrate how a response could be displayed.\n\n**References**\n\n- [[ref:ex:l10-material-2-reference-5]]\n- [[ref:ex:l10-material-2-reference-14]]"@en ;
-        cd:hasScriptMaterial ex:l10-material-2-formula-line, ex:l10-material-2-figure-interaction, ex:l10-material-2-formula-interaction, ex:l10-material-2-figure-cube, ex:l10-material-2-reference-5, ex:l10-material-2-reference-14 ;
+        cd:body "An initial one-factor series holds time and pH fixed. [[ref:ex:l10-material-2-formula-line]] represents the fitted line through five synthetic temperature measurements separate from the later corner dataset. The residual is the observed response minus the fitted response at that temperature. Walking horizontally by 10 K along the fitted line raises the prediction by 8 pp.\n\nA second predictor adds a direction in the input space. If time only shifts the response by a constant amount at each temperature, the fixed-time temperature lines remain parallel and their graph is a plane. In [[ref:ex:l10-material-2-figure-interaction]] the lines tilt relative to one another. [[ref:ex:l10-material-2-formula-interaction]] represents this with the product of the two input codes. Each fixed-time line is still straight. A third factor adds a coordinate in the input space. [[ref:ex:l10-material-2-figure-cube]] crosses five levels of each factor to give 125 settings. The grey markers show the settings first. The coloured markers use a continuous scale for illustrative concentration reduction in percent. The highlighted pH 7 plane is a fixed input slice. The colours outside this plane illustrate how a response could be displayed.\n\n[[ref:ex:l10-material-2-figure-design-terms]] distinguishes factors, the experimental design space and the response. Temperature, reaction time and pH are the inputs we deliberately vary. Their allowed combinations form the design space, and the experimental design selects settings within it. Physical or operational constraints can restrict that region. A fresh reactor run at a setting yields a measured response, here the target-analyte concentration reduction. With one varying factor, the fitted response is a line or curve. With two, the fitted values can be plotted as height over the design plane. With three, the input space itself is a volume, and colour or fixed-factor slices can represent the scalar output.\n\n**References**\n\n- [[ref:ex:l10-material-2-reference-5]]\n- [[ref:ex:l10-material-2-reference-14]]"@en ;
+        cd:hasScriptMaterial ex:l10-material-2-formula-line, ex:l10-material-2-figure-interaction, ex:l10-material-2-formula-interaction, ex:l10-material-2-figure-cube, ex:l10-material-2-figure-design-terms, ex:l10-material-2-reference-5, ex:l10-material-2-reference-14 ;
         cd:position 2 ;
-        cd:relatedScene ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube .
+        cd:relatedScene ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-design-terms .
 
     ex:l10-material-3-figure-count a cd:ScriptMaterial ;
         cd:authoredResource true ;

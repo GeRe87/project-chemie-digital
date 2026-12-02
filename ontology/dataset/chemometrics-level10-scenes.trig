@@ -243,6 +243,38 @@
         cd:narration "Choose five levels each of temperature, time and pH. Each dot is one of the resulting 125 settings. The middle layer fixes pH at 7. Colours show illustrative concentration reductions on a continuous scale."@en ;
         cd:teachingSceneType cd:ExplorationSlide .
 
+    ex:l10-item-design-terms-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-design-terms .
+
+    ex:l10-item-design-terms-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-design-terms .
+
+    ex:l10-item-design-terms-reference-1 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-1 .
+
+    ex:l10-scene-design-terms a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-design-terms-heading, ex:l10-item-design-terms-media, ex:l10-item-design-terms-reference-1 ;
+        cd:hasSource ex:l10-source-1, ex:l10-source-teaching ;
+        cd:narration "A factor is an input we vary deliberately. The experimental design space contains all combinations allowed by the chosen ranges and constraints. A design selects settings from that space. A response is what we measure after a run. With one varying factor, plot a line or curve. With two, plot the response as height over the two input axes. With three, the three input axes already span a volume, so use colour or hold one factor fixed and look at slices."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
     ex:l10-item-count-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;

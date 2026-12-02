@@ -101,6 +101,18 @@
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/cube.svg"^^xsd:anyURI .
 
+    ex:l10-heading-design-terms a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What are factors, design space and response?"@en ;
+        cd:body "What are factors, design space and response?"@en .
+
+    ex:l10-media-design-terms a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Factors are the inputs we vary. The experimental design space is the region of allowed input combinations; a point marks a setting. A response is the output measured in a run. With one factor it can be plotted as a curve, with two as a surface, and with three using colour in the search volume or slices."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/design-terms.svg"^^xsd:anyURI .
+
     ex:l10-heading-count a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Five settings for each factor?"@en ;
@@ -438,7 +450,7 @@
         dct:identifier "l10-reference-1" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pri/section1/pri11.htm> ;
         dct:title "Introduction to experimental design"@en ;
-        cd:supportsResource ex:l10-reference-1, ex:l10-definition, ex:l10-scene-title, ex:l10-scene-process, ex:l10-scene-doe, ex:l10-scene-exit .
+        cd:supportsResource ex:l10-reference-1, ex:l10-definition, ex:l10-scene-title, ex:l10-scene-process, ex:l10-scene-design-terms, ex:l10-scene-doe, ex:l10-scene-exit .
 
     ex:l10-reference-2 a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -670,5 +682,5 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l10-synthetic-reactor-v1" ;
         dct:title "Original synthetic reactor illustrations and measurements"@en ;
-        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-doe, ex:l10-media-cross, ex:l10-media-corner-models, ex:l10-media-centre-plan, ex:l10-media-slice, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-doe, ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan, ex:l10-scene-slice, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit .
+        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-design-terms, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-doe, ex:l10-media-cross, ex:l10-media-corner-models, ex:l10-media-centre-plan, ex:l10-media-slice, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-design-terms, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-doe, ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan, ex:l10-scene-slice, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit .
 }
