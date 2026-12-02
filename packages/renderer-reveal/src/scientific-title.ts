@@ -5,17 +5,31 @@ function escape(value: string): string {
 }
 
 /** Standard layout for any semantically authored scientific work, not a talk-specific slide. */
-export function renderScientificTitle(metadata: PresentationTitleMetadata, assetUrl: (uri: string) => string = uri => uri): string {
+export function renderScientificTitle(
+  metadata: PresentationTitleMetadata,
+  assetUrl: (uri: string) => string = uri => uri,
+  language: "de" | "en" = metadata.german ? "de" : "en",
+): string {
   validatePresentationTitle(metadata);
   const event = metadata.event;
-  return `<div class="scientific-title" data-presentation-id="${escape(metadata.id)}">
-    ${event ? `<p class="scientific-title-event">${escape(event.name)}</p>` : ""}
-    <h1>${escape(metadata.title)}</h1>
-    ${metadata.subtitle ? `<p class="scientific-title-subtitle">${escape(metadata.subtitle)}</p>` : ""}
-    ${event?.date || event?.location ? `<p>${escape([event.date, event.location].filter(Boolean).join(" · "))}</p>` : ""}
-    <ol class="scientific-title-authors" aria-label="Authors">${metadata.authors.map(author => `<li data-author-id="${escape(author.id)}"><strong>${escape(author.name)}</strong>${author.affiliations.map(a => `<span class="scientific-title-affiliation" data-affiliation-id="${escape(a.id)}">${a.lines.map(escape).join("<br>")}</span>`).join("")}</li>`).join("")}</ol>
-    ${metadata.logos.length ? `<div class="scientific-title-logos" aria-label="Institutional and project logos">${metadata.logos.map(logo => logo.uri
-      ? `<span class="scientific-title-logo"><img class="logo-light" src="${escape(assetUrl(logo.uri))}" alt="${escape(logo.label)}">${logo.darkUri ? `<img class="logo-dark" src="${escape(assetUrl(logo.darkUri))}" alt="${escape(logo.label)}">` : ""}</span>`
-      : `<span class="scientific-title-logo-placeholder">${escape(logo.label)}</span>`).join("")}</div>` : ""}
+  const german = language === "de" ? metadata.german : undefined;
+  const localized = german ?? metadata;
+  const date = event?.date && metadata.german
+    ? new Intl.DateTimeFormat(language === "de" ? "de-DE" : "en-GB", { dateStyle: "long", timeZone: "UTC" })
+      .format(new Date(event.date))
+    : event?.date;
+  const funders = metadata.logos.filter(logo => logo.funder);
+  const partners = metadata.logos.filter(logo => !logo.funder);
+  const renderLogo = (logo: PresentationTitleMetadata["logos"][number]) => logo.uri
+      ? `<span class="scientific-title-logo"><img class="logo-light" src="${escape(assetUrl(logo.uri))}" alt="${escape(logo.label)}">${logo.darkUri && !funders.length ? `<img class="logo-dark" src="${escape(assetUrl(logo.darkUri))}" alt="${escape(logo.label)}">` : ""}</span>`
+      : `<span class="scientific-title-logo-placeholder">${escape(logo.label)}</span>`;
+  return `<div class="scientific-title" data-presentation-id="${escape(metadata.id)}"${metadata.german ? ` lang="${language}"` : ""}>
+    ${event ? `<p class="scientific-title-event">${escape(german?.eventName ?? event.name)}</p>` : ""}
+    <h1>${escape(localized.title)}</h1>
+    ${localized.subtitle ? `<p class="scientific-title-subtitle">${escape(localized.subtitle)}</p>` : ""}
+    ${date || event?.location ? `<p>${escape([date, event?.location].filter(Boolean).join(" · "))}</p>` : ""}
+    <ol class="scientific-title-authors" aria-label="${german ? "Vortragende" : "Authors"}">${metadata.authors.map(author => `<li data-author-id="${escape(author.id)}"><strong>${escape(author.name)}</strong>${author.affiliations.map(a => `<span class="scientific-title-affiliation" data-affiliation-id="${escape(a.id)}">${(german && a.germanLines ? a.germanLines : a.lines).map(escape).join("<br>")}</span>`).join("")}</li>`).join("")}</ol>
+    ${partners.length ? `<div class="scientific-title-logos" aria-label="${german ? "Logos der Projektpartner" : "Institutional and project logos"}">${partners.map(renderLogo).join("")}</div>` : ""}
+    ${funders.length ? `<div class="scientific-title-funding"><p>${german ? "Gefördert durch" : "Funded by"}</p><div>${funders.map(renderLogo).join("")}</div></div>` : ""}
   </div>`;
 }

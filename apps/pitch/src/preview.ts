@@ -561,7 +561,7 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
       section.setAttribute("data-scene-document-id", document.id);
       section.setAttribute("data-source-path-id", document.sourcePathId);
       section.setAttribute("data-scientific-title", "true");
-      section.setAttribute("aria-label", scene.presentationTitle.title);
+      section.setAttribute("aria-label", scene.presentationTitle.german?.title ?? scene.presentationTitle.title);
       sourceAttributes(section, scene.source);
       section.innerHTML = renderScientificTitle(scene.presentationTitle, resolvePublicAssetUrl);
       dom.root.appendChild(section);

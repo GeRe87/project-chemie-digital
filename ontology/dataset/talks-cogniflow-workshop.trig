@@ -1,0 +1,83 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/presentations/talks> {
+  ex:talks schema:hasPart ex:talk-cogniflow-workshop-2026 .
+  ex:talk-cogniflow-workshop-2026 a cd:ScientificTalk ;
+    skos:prefLabel "CogniFlow: Einführung und Vision"@de, "CogniFlow: Introduction and Vision"@en ;
+    cd:presentationPath ex:path-talk-cogniflow-workshop-2026 ;
+    schema:about ex:cogniflow-wastewater-monitoring ;
+    schema:author ex:cogniflow-workshop-author-1, ex:cogniflow-workshop-author-2 ;
+    schema:recordedAt ex:event-cogniflow-workshop-2026 ;
+    schema:funder ex:cogniflow-workshop-munv ;
+    schema:logo ex:ude-logo-placeholder, ex:cogniflow-workshop-logo-iuta, ex:cogniflow-workshop-logo-lineg,
+      ex:cogniflow-workshop-logo-ruhrverband, ex:cogniflow-workshop-logo-eglv, ex:cogniflow-workshop-logo-lwv,
+      ex:cogniflow-workshop-logo-bfg, ex:cogniflow-workshop-logo-munv ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-author-1 a schema:Role ; schema:position 1 ; schema:author ex:gerrit-renner .
+  ex:cogniflow-workshop-author-2 a schema:Role ; schema:position 2 ; schema:author ex:ricardo-cunha .
+  ex:ricardo-cunha a schema:Person ; schema:name "Ricardo Cunha" ; schema:affiliation ex:cogniflow-iuta .
+  ex:cogniflow-iuta a schema:Organization ; schema:name "IUTA" .
+  ex:ude skos:prefLabel "Universität Duisburg-Essen"@de .
+  ex:ude-chemistry skos:prefLabel "Fakultät für Chemie"@de .
+  ex:ude-iac skos:prefLabel "Instrumentelle Analytische Chemie"@de .
+
+  ex:event-cogniflow-workshop-2026 a schema:Event ;
+    schema:name "First CogniFlow Workshop" ;
+    skos:prefLabel "Erster CogniFlow Workshop"@de ;
+    schema:startDate "2026-12-07"^^xsd:date ;
+    schema:location "Duisburg-Rheinhausen" .
+
+  ex:cogniflow-workshop-logo-iuta a schema:ImageObject ;
+    schema:name "IUTA" ; schema:position 2 ; schema:contentUrl "/talks-media/cogniflow-workshop-iuta.png" .
+  ex:cogniflow-workshop-logo-lineg a schema:ImageObject ;
+    schema:name "LINEG" ; schema:position 3 ; schema:contentUrl "/talks-media/cogniflow-workshop-lineg.svg" .
+  ex:cogniflow-workshop-logo-ruhrverband a schema:ImageObject ;
+    schema:name "Ruhrverband" ; schema:position 4 ; schema:contentUrl "/talks-media/cogniflow-workshop-ruhrverband.png" .
+  ex:cogniflow-workshop-logo-eglv a schema:ImageObject ;
+    schema:name "Emschergenossenschaft und Lippeverband" ; schema:position 5 ; schema:contentUrl "/talks-media/cogniflow-workshop-eglv.png" .
+  ex:cogniflow-workshop-logo-lwv a schema:ImageObject ;
+    schema:name "Zweckverband Landeswasserversorgung" ; schema:position 6 ; schema:contentUrl "/talks-media/cogniflow-workshop-lwv.svg" ;
+    dct:source <https://www.lw-online.de/> .
+  ex:cogniflow-workshop-logo-bfg a schema:ImageObject ;
+    schema:name "Bundesanstalt für Gewässerkunde" ; schema:position 7 ; schema:contentUrl "/talks-media/cogniflow-workshop-bfg.svg" ;
+    dct:source <https://www.bafg.de/> .
+  ex:cogniflow-workshop-logo-munv a schema:ImageObject ;
+    schema:name "Ministerium für Umwelt, Naturschutz und Verkehr des Landes Nordrhein-Westfalen" ;
+    schema:position 8 ; schema:contentUrl "/talks-media/cogniflow-workshop-munv.png" .
+  ex:cogniflow-workshop-munv a schema:Organization ;
+    schema:name "Ministerium für Umwelt, Naturschutz und Verkehr des Landes Nordrhein-Westfalen" ;
+    schema:logo ex:cogniflow-workshop-logo-munv .
+
+  ex:cogniflow-wastewater-monitoring a cd:Concept ;
+    skos:prefLabel "Datengestütztes Abwassermonitoring"@de, "Data-driven wastewater monitoring"@en ;
+    cd:hasDefinition ex:def-cogniflow-wastewater-monitoring .
+  ex:def-cogniflow-wastewater-monitoring a cd:Definition, cd:LearningResource ;
+    cd:body "Überwachung der Abwasserqualität mit transparenten und nachvollziehbaren Verarbeitungspipelines für analytische Daten."@de,
+      "Monitoring wastewater quality with transparent and traceable processing pipelines for analytical data."@en .
+}
+
+<https://w3id.org/project-chemie-digital/graph/paths/talk-cogniflow-workshop-2026> {
+  ex:path-talk-cogniflow-workshop-2026 a cd:LearningPath ;
+    skos:prefLabel "CogniFlow: Einführung und Vision"@de, "CogniFlow: Introduction and Vision"@en ;
+    cd:forTopic ex:cogniflow-wastewater-monitoring ;
+    cd:hasStep ex:step-cogniflow-workshop-title ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-title a cd:PathStep ; cd:position 1 ;
+    cd:usesResource ex:talk-cogniflow-workshop-2026 ;
+    cd:usesScene ex:scene-cogniflow-workshop-title ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/talk-cogniflow-workshop-2026> {
+  ex:scene-cogniflow-workshop-title a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:presentationTitleOf ex:talk-cogniflow-workshop-2026 ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-title ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-title a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:talk-cogniflow-workshop-2026 ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+}

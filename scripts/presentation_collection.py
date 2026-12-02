@@ -44,8 +44,10 @@ def build_collection_artifact(collection_id: str, *, snapshot_language="en"):
         documents.append(document)
         bindings.append(R.scene_document_binding(reference, document))
         metadata = project_title(dataset, talk)
-        records.append({"id": str(talk), "title": metadata["title"],
-                        **({"event": metadata["event"]} if "event" in metadata else {}),
+        localized = metadata.get("german", metadata)
+        event = metadata.get("event")
+        records.append({"id": str(talk), "title": localized["title"],
+                        **({"event": {**event, "name": localized.get("eventName", event["name"])}} if event else {}),
                         "pathId": str(path), "pathGraphId": str(graphs[0])})
     fingerprint = R.dataset_fingerprint(dataset)
     bindings.sort(key=lambda item: (item["pathId"], item["pathGraphId"]))

@@ -15,6 +15,13 @@ metadata fields and optional values. There is no invented date, location or logo
 For local authoring, `npm run talks:dev` generates the same semantic manifest and
 starts the shared Pitch Vite app on port 5186; `npm run generate:talks` only generates.
 
+The CogniFlow workshop currently has one title scene. Its German and English
+titles use `skos:prefLabel` in `talks-cogniflow-workshop.trig`. The top-right
+language switch defaults to German and stores the choice in the `lang` URL
+parameter. An event or affiliation can provide its German name via
+`skos:prefLabel@de`. The shared title renderer uses `schema:funder` and the
+organization's `schema:logo` to identify a funding logo in the talk's logo list.
+
 ## Production build
 
 Required: Node.js **22.12+**, npm, Python **3.11+**. The lockfile currently selects

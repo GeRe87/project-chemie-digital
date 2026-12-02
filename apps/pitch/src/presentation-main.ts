@@ -72,6 +72,7 @@ import {
   preparePresentationStepFragments,
 } from "./presentation-step-runtime.ts";
 import { installNoNetworkGuard, mountSceneDocuments } from "./preview.ts";
+import { mountPresentationLanguage } from "./presentation-language.ts";
 import { resolvePublicAssetPath, resolvePublicAssetUrl } from "./public-asset-url.ts";
 import { mountBackgroundRuntime } from "../../../packages/renderer-reveal/src/background/background-runtime.ts";
 import {
@@ -306,6 +307,9 @@ const deck = new Reveal({
     : { scrollActivationWidth: 0 }),
 });
 await deck.initialize();
+const unmountPresentationLanguage = mountPresentationLanguage(
+  root, document.querySelector<HTMLElement>(".pcd-screen-controls")!, documents, () => deck.layout(),
+);
 let viewportKey = `${nativePortraitViewport}:${nativeViewportWidth}:${nativeViewportHeight}`;
 const syncNativeViewport = () => {
   if (!hasObservationExplorer && appearance.profile.viewportPolicy !== "native-portrait") return;
@@ -556,6 +560,7 @@ window.addEventListener("pagehide", () => {
   void deck.destroy();
   unmountShell();
   shellRoot.remove();
+  unmountPresentationLanguage();
   unmountScenes();
   removeNetworkGuard();
 }, { once: true });

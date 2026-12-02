@@ -13,14 +13,16 @@ def project_title(dataset, work):
         result = R.one(dataset, subject, URIRef(SCHEMA + predicate), required=required)
         return str(result) if result is not None else None
 
-    def organization(subject, seen=None):
+    def organization(subject, *, language=None, seen=None):
         seen = set() if seen is None else seen
         if subject in seen:
             raise ValueError("Cyclic affiliation hierarchy")
         seen.add(subject)
-        name = value(subject, "name", True)
+        name = R.literal(dataset, subject, SKOS.prefLabel, language) if language else None
+        if not name:
+            name = value(subject, "name", True)
         parent = value(subject, "parentOrganization")
-        return (organization(URIRef(parent), seen) if parent else []) + [name]
+        return (organization(URIRef(parent), language=language, seen=seen) if parent else []) + [name]
 
     def ordered(predicate):
         records = R.objects(dataset, work, URIRef(SCHEMA + predicate))
@@ -38,23 +40,46 @@ def project_title(dataset, work):
     subtitle = R.deterministic_authored_literal(dataset, work, DCTERMS.alternative, "en")
     if subtitle:
         result["subtitle"] = subtitle
+    german_title = R.literal(dataset, work, SKOS.prefLabel, "de")
+    if german_title and R.literal(dataset, work, SKOS.prefLabel, "en"):
+        result["german"] = {"title": german_title}
+        german_subtitle = R.literal(dataset, work, DCTERMS.alternative, "de")
+        if german_subtitle:
+            result["german"]["subtitle"] = german_subtitle
     event = value(work, "recordedAt")
     if event:
         event = URIRef(event)
         result["event"] = {"id": str(event), "name": value(event, "name", True)}
+        german_event_name = R.literal(dataset, event, SKOS.prefLabel, "de")
+        if "german" in result and german_event_name:
+            result["german"]["eventName"] = german_event_name
         for key, predicate in [("date", "startDate"), ("location", "location")]:
             optional = value(event, predicate)
             if optional:
                 result["event"][key] = optional
     for role in ordered("author"):
         author = URIRef(value(role, "author", True))
+        affiliations = []
+        for affiliation in R.objects(dataset, author, URIRef(SCHEMA + "affiliation")):
+            record = {"id": str(affiliation), "lines": organization(affiliation)}
+            if "german" in result:
+                german_lines = organization(affiliation, language="de")
+                if german_lines != record["lines"]:
+                    record["germanLines"] = german_lines
+            affiliations.append(record)
         result["authors"].append({"id": str(author), "name": value(author, "name", True),
-            "affiliations": [{"id": str(affiliation), "lines": organization(affiliation)}
-                             for affiliation in R.objects(dataset, author, URIRef(SCHEMA + "affiliation"))]})
+                                  "affiliations": affiliations})
     if not result["authors"]:
         raise ValueError("Scientific presentation requires at least one author")
+    funder_logos = {
+        logo
+        for funder in R.objects(dataset, work, URIRef(SCHEMA + "funder"))
+        for logo in R.objects(dataset, funder, URIRef(SCHEMA + "logo"))
+    }
     for logo in ordered("logo"):
         record = {"id": str(logo), "label": value(logo, "name", True)}
+        if logo in funder_logos:
+            record["funder"] = True
         uri = value(logo, "contentUrl")
         if uri:
             import re
@@ -75,14 +100,19 @@ def title_fallback(metadata):
     import html
     e = html.escape
     event = metadata.get("event", {})
-    content = f'<h1>{e(metadata["title"])}</h1>'
-    if metadata.get("subtitle"):
-        content += f'<p>{e(metadata["subtitle"])}</p>'
-    content += '<p>' + e(" · ".join(event[k] for k in ["name", "date", "location"] if event.get(k))) + '</p>'
+    localized = metadata.get("german", metadata)
+    content = f'<h1>{e(localized["title"])}</h1>'
+    if localized.get("subtitle"):
+        content += f'<p>{e(localized["subtitle"])}</p>'
+    event_details = [localized.get("eventName", event.get("name")), event.get("date"), event.get("location")]
+    content += '<p>' + e(" · ".join(filter(None, event_details))) + '</p>'
     for author in metadata["authors"]:
         content += f'<h2>{e(author["name"])}</h2>'
-        content += ''.join('<p>' + '<br>'.join(e(line) for line in a["lines"]) + '</p>' for a in author["affiliations"])
+        content += ''.join('<p>' + '<br>'.join(e(line) for line in a.get("germanLines", a["lines"])) + '</p>'
+                           for a in author["affiliations"])
     for logo in metadata["logos"]:
+        if logo.get("funder"):
+            content += '<p>Gefördert durch</p>' if "german" in metadata else '<p>Funded by</p>'
         content += (f'<img src="{e(logo["uri"], quote=True)}" alt="{e(logo["label"], quote=True)}">'
                     if logo.get("uri") else f'<p>{e(logo["label"])}</p>')
     return content

@@ -15,14 +15,23 @@ resolvePresentationCollection(collection, artifact.sceneDocuments.map((d: {id: s
 // A source IRI is not an assertion that a product name should appear in copy.
 const CANONICAL_SOURCE_IRI = /https:\/\/cogniflow\.odea-project\.org\/[A-Za-z0-9_./#%~-]+/g;
 const FORBIDDEN_BRAND = /cogniflow/i;
+const WORKSHOP_ID = "https://w3id.org/project-chemie-digital/resource/talk-cogniflow-workshop-2026";
+const WORKSHOP_DOCUMENT_ID = "ex:path-talk-cogniflow-workshop-2026--scene-document";
+const WORKSHOP_TITLES = new Set([
+  "CogniFlow: Einführung und Vision",
+  "CogniFlow: Introduction and Vision",
+  "Erster CogniFlow Workshop",
+  "First CogniFlow Workshop",
+]);
 const VISIBLE_TEXT_FIELDS = new Set([
-  "title", "subtitle", "name", "label", "description", "text", "term",
+  "title", "subtitle", "name", "eventName", "label", "description", "text", "term",
   "narration", "prompt", "alternativeText", "body",
 ]);
 function assertPublicPresentationPolicy(value: unknown): void {
-  const check = (node: unknown, path: string, key?: string): void => {
+  const check = (node: unknown, path: string, key?: string, workshop = false): void => {
     if (typeof node === "string") {
-      if (key && VISIBLE_TEXT_FIELDS.has(key) && FORBIDDEN_BRAND.test(node)) {
+      if (key && VISIBLE_TEXT_FIELDS.has(key) && FORBIDDEN_BRAND.test(node)
+        && !(workshop && WORKSHOP_TITLES.has(node))) {
         throw new Error(`Internal branding in presentation text at ${path}`);
       }
       if (key === "code" || key === "fallback") {
@@ -36,9 +45,12 @@ function assertPublicPresentationPolicy(value: unknown): void {
     }
     if (!node || typeof node !== "object") return;
     if (Array.isArray(node)) {
-      node.forEach((item, index) => check(item, `${path}[${index}]`));
+      node.forEach((item, index) => check(item, `${path}[${index}]`, undefined, workshop));
     } else {
-      for (const [field, child] of Object.entries(node)) check(child, `${path}.${field}`, field);
+      const id = (node as { id?: string }).id;
+      const workshopRecord = (path.startsWith("collection.talks[") && key === undefined && id === WORKSHOP_ID)
+        || (path.startsWith("sceneDocuments[") && key === undefined && id === WORKSHOP_DOCUMENT_ID);
+      for (const [field, child] of Object.entries(node)) check(child, `${path}.${field}`, field, workshop || workshopRecord);
     }
   };
   // Do not mistake machine-readable snapshot identifiers or reference URLs for

@@ -3,6 +3,10 @@
 .pcd-screen-controls button svg { width:24px;height:24px; }
 .pcd-theme-toggle[aria-pressed="true"] { color:#8a6400;box-shadow:0 0 10px #ffdb6090;background:#fff4c5; }
 .pcd-screen-controls button:focus-visible { outline:3px solid var(--pcd-accent);outline-offset:2px; }
+.pcd-language-switch { display:flex; gap:4px; }
+.pcd-language-switch button { font:600 0.75rem/1 system-ui,sans-serif; }
+.pcd-language-switch button[aria-pressed="true"] { color:var(--pcd-surface-strong);background:var(--pcd-accent); }
+.pcd-screen-controls:has(.pcd-language-switch) { align-items:flex-end;right:12px; }
 .code-output[role="button"] { cursor:zoom-in; }
 .code-output[role="button"]:focus-visible { outline:3px solid var(--pcd-accent);outline-offset:2px; }
 .pcd-enlarged-output { margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:clamp(19px,2.3vw,32px)/1.5 Consolas,monospace;color:inherit;background:transparent; }

@@ -29,16 +29,26 @@ class PresentationCollectionTest(unittest.TestCase):
         with patch.object(R, "assemble_dataset", return_value=self.dataset):
             return P.build_collection_artifact(EX + "talks")
 
-    def test_published_collection_keeps_ted_and_environmental_health(self):
+    def test_collection_contains_independent_talks_with_their_own_scenes(self):
         artifact = P.build_collection_artifact(EX + "talks")
         documents = {
             document["sourcePathId"]: len(document["scenes"])
             for document in artifact["sceneDocuments"]
         }
         self.assertEqual({
+            "ex:path-talk-cogniflow-workshop-2026": 1,
             "ex:path-talk-microplastics-ted-gc-ms": 29,
             "ex:path-talk-environmental-health-2026": 15,
         }, documents)
+        workshop = next(document for document in artifact["sceneDocuments"]
+                        if document["sourcePathId"] == "ex:path-talk-cogniflow-workshop-2026")
+        title = workshop["scenes"][0]["presentationTitle"]
+        self.assertEqual(title["title"], "CogniFlow: Introduction and Vision")
+        self.assertEqual(title["german"]["title"], "CogniFlow: Einführung und Vision")
+        self.assertEqual([author["name"] for author in title["authors"]], ["Gerrit Renner", "Ricardo Cunha"])
+        self.assertEqual(len(title["logos"]), 8)
+        self.assertEqual([logo["label"] for logo in title["logos"] if logo.get("funder")],
+                         ["Ministerium für Umwelt, Naturschutz und Verkehr des Landes Nordrhein-Westfalen"])
 
     def test_exact_bindings_and_title_are_semantic(self):
         before = set(self.dataset.quads((None, None, None, None)))

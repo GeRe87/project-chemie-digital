@@ -11,4 +11,22 @@
 body[data-presentation-theme="dark"] .scientific-title-logo:has(.logo-dark) .logo-light { display:none; }
 body[data-presentation-theme="dark"] .scientific-title-logo .logo-dark { display:block; }
 .scientific-title-logo-placeholder { border:1px dashed currentColor; border-radius:8px; padding:12px; font-size:18px; }
+.scientific-title:has(.scientific-title-funding) { gap:16px; }
+.scientific-title:has(.scientific-title-funding) .scientific-title-logos {
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;
+}
+.scientific-title:has(.scientific-title-funding) .scientific-title-logo {
+  display:flex;align-items:center;justify-content:center;min-width:0;background:#fff;border-radius:4px;padding:8px;
+}
+.scientific-title:has(.scientific-title-funding) .scientific-title-logo .logo-light {
+  display:block;width:100%;height:48px;margin:0;
+}
+.scientific-title-funding { display:flex;align-items:flex-start;flex-direction:column;gap:8px;font-size:18px; }
+.scientific-title-funding .scientific-title-logo { width:240px; }
+@media(max-width:700px) {
+  .pcd-native-mobile .scientific-title:has(.scientific-title-funding) .scientific-title-logos {
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+  .pcd-native-mobile .scientific-title:has(.scientific-title-funding) .scientific-title-logo .logo-light { height:32px; }
+}
 @media(max-width:700px) { .pcd-native-mobile .reveal .scientific-title { padding:16px; gap:16px; min-height:0; } .pcd-native-mobile .reveal .scientific-title h1 { font-size:clamp(25px,7vw,38px); } .pcd-native-mobile .reveal .scientific-title-event,.pcd-native-mobile .reveal .scientific-title-authors { font-size:18px; } .pcd-native-mobile .scientific-title-logo-placeholder { font-size:13px; } }
