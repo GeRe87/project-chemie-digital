@@ -23,7 +23,7 @@
       animation: pcd-measure-focus 1.65s ease-out infinite;
     }
 
-    [data-stage-motion="measure-trace"] > line {
+    [data-stage-motion="measure-trace"] > :is(line, polyline) {
       animation: pcd-measure-trace 900ms ease-out;
       stroke-dasharray: 550;
     }
