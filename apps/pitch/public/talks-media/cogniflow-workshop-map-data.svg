@@ -61,6 +61,7 @@
         <text x="0" y="29" fill="light-dark(#a33072, #ff9ed2)" font-size="17" font-family="monospace" font-weight="650">0.1.0.dev1</text>
       </g>
       <g transform="translate(314 155) scale(1)" data-portrait-transform="translate(31 184) scale(0.62)">
+        <path d="M-7 72l224 0 17-11v11l-17 13H-7Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.4"/>
         <path d="M0 16l16-12q115-3 215 0l-15 13Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
         <path d="M216 17l15-13v62l-16 13Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
         <path d="M0 16q115-2 216 1l-1 62-216-1Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.5"/>
@@ -76,7 +77,7 @@
         <text x="13" y="44" fill="light-dark(#a33072, #ff9ed2)" font-size="23" lang="en" opacity="0" font-weight="750">Contract specification</text>
         <text x="13" y="66" fill="light-dark(#a33072, #ff9ed2)" font-size="15" font-family="monospace" font-weight="650">0.1.0.dev1</text>
       </g>
-      <g transform="translate(85 255) scale(1)" data-portrait-transform="translate(28 265) scale(0.5)">
+      <g transform="translate(85 262) scale(1)" data-portrait-transform="translate(28 265) scale(0.5)">
         <text x="0" y="0" fill="light-dark(#a33072, #ff9ed2)" font-size="22" lang="de" font-weight="750">Datenverträge für Schnittstellen</text>
         <text x="0" y="0" fill="light-dark(#a33072, #ff9ed2)" font-size="22" lang="en" opacity="0" font-weight="750">Data contracts for interfaces</text>
       </g>
@@ -116,6 +117,7 @@
         <text x="0" y="29" fill="light-dark(#a33072, #ff9ed2)" font-size="17" font-family="monospace" font-weight="650">0.1.0</text>
       </g>
       <g transform="translate(870 155) scale(1)" data-portrait-transform="translate(208 184) scale(0.62)">
+        <path d="M-7 72l224 0 17-11v11l-17 13H-7Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.4"/>
         <path d="M0 16l16-12q115-3 215 0l-15 13Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
         <path d="M216 17l15-13v62l-16 13Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
         <path d="M0 16q115-2 216 1l-1 62-216-1Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.5"/>
@@ -131,9 +133,35 @@
         <text x="13" y="44" fill="light-dark(#a33072, #ff9ed2)" font-size="23" lang="en" opacity="0" font-weight="750">Workspace store</text>
         <text x="13" y="66" fill="light-dark(#a33072, #ff9ed2)" font-size="15" font-family="monospace" font-weight="650">0.2.0.dev1</text>
       </g>
-      <g transform="translate(641 255) scale(1)" data-portrait-transform="translate(205 265) scale(0.5)">
+      <g transform="translate(641 262) scale(1)" data-portrait-transform="translate(205 265) scale(0.5)">
         <text x="0" y="0" fill="light-dark(#a33072, #ff9ed2)" font-size="22" lang="de" font-weight="750">Datenspeicher mit DuckDB</text>
         <text x="0" y="0" fill="light-dark(#a33072, #ff9ed2)" font-size="22" lang="en" opacity="0" font-weight="750">DuckDB-backed record storage</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <g transform="translate(553 183)">
+          <path d="M0 7l12-7h67v21l-10 9H0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+          <g transform="translate(10 4) scale(0.48)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(52 4) scale(0.48)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          </g>
+        </g>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <g transform="translate(172 251)">
+          <path d="M0 7l12-7h22v21l-10 9H0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+          <g transform="translate(10 4) scale(0.48)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(7 4) scale(0.48)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          </g>
+        </g>
       </g>
     </g>
     <g>
@@ -177,9 +205,35 @@
         <circle cx="49" cy="39" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
         <circle cx="75" cy="38" r="5" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
       </g>
-      <g transform="translate(85 475) scale(1)" data-portrait-transform="translate(28 542) scale(0.5)">
+      <g transform="translate(85 482) scale(1)" data-portrait-transform="translate(28 542) scale(0.5)">
         <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="22" lang="de" font-weight="750">Schritte, Pipelines und Anschlüsse</text>
         <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="22" lang="en" opacity="0" font-weight="750">Steps, pipelines and ports</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <g transform="translate(297 285) rotate(90)">
+          <path d="M0 7l12-7h52v21l-10 9H0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+          <g transform="translate(10 4) scale(0.48)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(37 4) scale(0.48)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          </g>
+        </g>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <g transform="translate(115 310) rotate(90)">
+          <path d="M0 7l12-7h64v21l-10 9H0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+          <g transform="translate(10 4) scale(0.48)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(49 4) scale(0.48)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          </g>
+        </g>
       </g>
     </g>
     <g>
@@ -217,6 +271,7 @@
         <text x="0" y="29" fill="light-dark(#1f59bf, #91baff)" font-size="17" font-family="monospace" font-weight="650">0.1.0</text>
       </g>
       <g transform="translate(870 375) scale(1)" data-portrait-transform="translate(208 461) scale(0.62)">
+        <path d="M-7 72l224 0 17-11v11l-17 13H-7Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.4"/>
         <path d="M0 16l16-12q115-3 215 0l-15 13Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
         <path d="M216 17l15-13v62l-16 13Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
         <path d="M0 16q115-2 216 1l-1 62-216-1Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.5"/>
@@ -232,9 +287,35 @@
         <text x="13" y="44" fill="light-dark(#1f59bf, #91baff)" font-size="23" lang="en" opacity="0" font-weight="750">Dev test harness</text>
         <text x="13" y="66" fill="light-dark(#1f59bf, #91baff)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
       </g>
-      <g transform="translate(641 475) scale(1)" data-portrait-transform="translate(205 542) scale(0.5)">
+      <g transform="translate(641 482) scale(1)" data-portrait-transform="translate(205 542) scale(0.5)">
         <text x="0" y="0" fill="light-dark(#1f59bf, #91baff)" font-size="22" lang="de" font-weight="750">Hilfswerkzeug für Entwicklungstests</text>
         <text x="0" y="0" fill="light-dark(#1f59bf, #91baff)" font-size="22" lang="en" opacity="0" font-weight="750">Tool for development testing</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <g transform="translate(553 403)">
+          <path d="M0 7l12-7h67v21l-10 9H0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+          <g transform="translate(10 4) scale(0.48)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(52 4) scale(0.48)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          </g>
+        </g>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <g transform="translate(172 529)">
+          <path d="M0 7l12-7h22v21l-10 9H0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+          <g transform="translate(10 4) scale(0.48)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(7 4) scale(0.48)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          </g>
+        </g>
       </g>
     </g>
     <g>

@@ -61,6 +61,7 @@
         <text x="0" y="29" fill="light-dark(#00704b, #7bf0ab)" font-size="17" font-family="monospace" font-weight="650">0.1.0.dev1</text>
       </g>
       <g transform="translate(94 235) scale(1)" data-portrait-transform="translate(37 194) scale(0.76)">
+        <path d="M-7 72l337 0 17-11v11l-17 13H-7Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.4"/>
         <path d="M0 16l16-12q172-3 328 0l-15 13Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
         <path d="M329 17l15-13v62l-16 13Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
         <path d="M0 16q172-2 329 1l-1 62-329-1Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.5"/>

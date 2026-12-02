@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 593" data-portrait-viewbox="0 0 385 747" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 568" data-portrait-viewbox="0 0 385 642" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
   <g>
     <title>Presentation build steps</title>
     <g>
@@ -8,7 +8,21 @@
         <text x="0" y="31" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Quellversionen · stonecastle d1905cb</text>
         <text x="0" y="31" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Source versions · stonecastle d1905cb</text>
       </g>
-      <g transform="translate(499 264) scale(1)" data-portrait-transform="translate(126 265) scale(0.73)">
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <g transform="translate(-52 0)">
+          <g transform="translate(0 9)">
+            <path d="M460 247L501 247C508 247 508 249 506 253C504 268 556 268 554 253C552 249 552 247 559 247L636 247L636 276C636 283 638 283 642 281C659 279 659 331 642 329C638 327 636 327 636 334L636 359L575 359C568 359 568 361 570 365C572 381 520 381 522 365C524 361 524 359 517 359L460 359L460 316C460 309 462 309 466 311C483 313 483 261 466 263C462 265 460 265 460 258L460 247Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.4"/>
+          </g>
+          <path d="M460 247L501 247C508 247 508 249 506 253C504 268 556 268 554 253C552 249 552 247 559 247L636 247L636 276C636 283 638 283 642 281C659 279 659 331 642 329C638 327 636 327 636 334L636 359L575 359C568 359 568 361 570 365C572 381 520 381 522 365C524 361 524 359 517 359L460 359L460 316C460 309 462 309 466 311C483 313 483 261 466 263C462 265 460 265 460 258L460 247Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.7"/>
+        </g>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <g transform="translate(0 5)">
+          <path d="M128 223L166 223C173 223 173 225 171 229C169 235 197 235 195 229C193 225 193 223 200 223L237 223L237 267C237 274 239 274 243 272C249 270 249 298 243 296C239 294 237 294 237 301L237 334L200 334C193 334 193 336 195 340C197 346 169 346 171 340C173 336 173 334 166 334L128 334L128 300C128 293 130 293 134 295C140 297 140 269 134 271C130 273 128 273 128 266L128 223Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.4"/>
+        </g>
+        <path d="M128 223L166 223C173 223 173 225 171 229C169 235 197 235 195 229C193 225 193 223 200 223L237 223L237 267C237 274 239 274 243 272C249 270 249 298 243 296C239 294 237 294 237 301L237 334L200 334C193 334 193 336 195 340C197 346 169 346 171 340C173 336 173 334 166 334L128 334L128 300C128 293 130 293 134 295C140 297 140 269 134 271C130 273 128 273 128 266L128 223Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+      </g>
+      <g transform="translate(426 273) scale(0.72)" data-portrait-transform="translate(138 248) scale(0.48)">
         <g data-svg-continuity-source="map-core">
           <path d="M0 16l16-12q95-3 174 0l-15 13Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
           <path d="M175 17l15-13v62l-16 13Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
@@ -28,180 +42,294 @@
       </g>
     </g>
     <g>
-      <g data-portrait-transform="translate(0 0) scale(0)">
-        <path d="M503 266Q392 195 280 178" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
-        <path d="M555 264Q524 223 502 183" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
-        <path d="M660 263Q719 212 795 180" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
+      <g>
+        <title>Snap module</title>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <g transform="translate(-52 0)">
+            <g transform="translate(0 9)">
+              <path d="M222 220L460 220L460 258C460 265 462 265 466 263C483 261 483 313 466 311C462 309 460 309 460 316L460 350L357 350C350 350 350 352 352 356C354 373 302 373 304 356C306 352 306 350 299 350L222 350L222 220Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.4"/>
+            </g>
+            <path d="M222 220L460 220L460 258C460 265 462 265 466 263C483 261 483 313 466 311C462 309 460 309 460 316L460 350L357 350C350 350 350 352 352 356C354 373 302 373 304 356C306 352 306 350 299 350L222 350L222 220Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.7"/>
+            <g transform="translate(412 243) scale(0.65)">
+              <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+              <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+            </g>
+            <text x="243" y="280" fill="light-dark(#a94b18, #ffb479)" font-size="28" lang="de" font-weight="750">Installation</text>
+            <text x="243" y="280" fill="light-dark(#a94b18, #ffb479)" font-size="28" lang="en" opacity="0" font-weight="750">Installation</text>
+            <text x="243" y="308" fill="light-dark(#a94b18, #ffb479)" font-size="17" font-family="monospace" font-weight="650">0.1.4</text>
+          </g>
+        </g>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <g transform="translate(0 5)">
+            <path d="M17 223L128 223L128 266C128 273 130 273 134 271C140 269 140 297 134 295C130 293 128 293 128 300L128 351L85 351C78 351 78 353 80 357C82 364 54 364 56 357C58 353 58 351 51 351L17 351L17 223Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.4"/>
+          </g>
+          <path d="M17 223L128 223L128 266C128 273 130 273 134 271C140 269 140 297 134 295C130 293 128 293 128 300L128 351L85 351C78 351 78 353 80 357C82 364 54 364 56 357C58 353 58 351 51 351L17 351L17 223Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+          <g transform="translate(96 243) scale(0.43)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          </g>
+          <text x="27" y="276" fill="light-dark(#a94b18, #ffb479)" font-size="16.5" lang="de" font-weight="750">Installation</text>
+          <text x="27" y="276" fill="light-dark(#a94b18, #ffb479)" font-size="16.5" lang="en" opacity="0" font-weight="750">Installation</text>
+          <text x="27" y="298" fill="light-dark(#a94b18, #ffb479)" font-size="11" font-family="monospace" font-weight="650">0.1.4</text>
+        </g>
       </g>
-      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
-        <path d="M128 288Q12 255 26 143" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
-        <path d="M259 276Q371 250 316 144" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
-        <path d="M152 266l-40-58" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
-      </g>
-      <g transform="translate(95 108) scale(1)" data-portrait-transform="translate(26 85) scale(0.8)">
-        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.4"/>
-        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.4"/>
-        <g transform="translate(27 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+      <g>
+        <title>Snap module</title>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <g transform="translate(-52 0)">
+            <g transform="translate(0 9)">
+              <path d="M395 114L636 114L636 155C636 162 638 162 642 160C660 158 660 210 642 208C638 206 636 206 636 213L636 247L559 247C552 247 552 249 554 253C556 268 504 268 506 253C508 249 508 247 501 247L395 247L395 114Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.4"/>
+            </g>
+            <path d="M395 114L636 114L636 155C636 162 638 162 642 160C660 158 660 210 642 208C638 206 636 206 636 213L636 247L559 247C552 247 552 249 554 253C556 268 504 268 506 253C508 249 508 247 501 247L395 247L395 114Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.7"/>
+            <g transform="translate(588 137) scale(0.65)">
+              <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+              <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+            </g>
+            <text x="416" y="174" fill="light-dark(#a94b18, #ffb479)" font-size="28" lang="de" font-weight="750">Pakete</text>
+            <text x="416" y="174" fill="light-dark(#a94b18, #ffb479)" font-size="28" lang="en" opacity="0" font-weight="750">Packages</text>
+            <text x="416" y="202" fill="light-dark(#a94b18, #ffb479)" font-size="17" font-family="monospace" font-weight="650">0.1.0</text>
+          </g>
         </g>
-        <g transform="translate(135 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <g transform="translate(0 5)">
+            <path d="M128 91L245 91L245 139C245 146 247 146 251 144C257 142 257 170 251 168C247 166 245 166 245 173L245 223L200 223C193 223 193 225 195 229C197 235 169 235 171 229C173 225 173 223 166 223L128 223L128 91Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.4"/>
+          </g>
+          <path d="M128 91L245 91L245 139C245 146 247 146 251 144C257 142 257 170 251 168C247 166 245 166 245 173L245 223L200 223C193 223 193 225 195 229C197 235 169 235 171 229C173 225 173 223 166 223L128 223L128 91Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+          <g transform="translate(213 111) scale(0.43)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          </g>
+          <text x="138" y="144" fill="light-dark(#a94b18, #ffb479)" font-size="16.5" lang="de" font-weight="750">Pakete</text>
+          <text x="138" y="144" fill="light-dark(#a94b18, #ffb479)" font-size="16.5" lang="en" opacity="0" font-weight="750">Packages</text>
+          <text x="138" y="166" fill="light-dark(#a94b18, #ffb479)" font-size="11" font-family="monospace" font-weight="650">0.1.0</text>
         </g>
-        <text x="15" y="57" fill="light-dark(#a94b18, #ffb479)" font-size="24" lang="de" font-weight="750">Installation</text>
-        <text x="15" y="57" fill="light-dark(#a94b18, #ffb479)" font-size="24" lang="en" opacity="0" font-weight="750">Installation</text>
-        <text x="15" y="79" fill="light-dark(#a94b18, #ffb479)" font-size="15" font-family="monospace" font-weight="650">0.1.4</text>
-      </g>
-      <g transform="translate(395 85) scale(1)" data-portrait-transform="translate(200 85) scale(0.8)">
-        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.4"/>
-        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.4"/>
-        <g transform="translate(27 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-        </g>
-        <g transform="translate(135 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-        </g>
-        <text x="15" y="57" fill="light-dark(#a94b18, #ffb479)" font-size="24" lang="de" font-weight="750">Pakete</text>
-        <text x="15" y="57" fill="light-dark(#a94b18, #ffb479)" font-size="24" lang="en" opacity="0" font-weight="750">Packages</text>
-        <text x="15" y="79" fill="light-dark(#a94b18, #ffb479)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
-      </g>
-      <g transform="translate(785 108) scale(1)" data-portrait-transform="translate(26 176) scale(0.8)">
-        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.4"/>
-        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.4"/>
-        <g transform="translate(27 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
-        </g>
-        <g transform="translate(135 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
-        </g>
-        <text x="15" y="57" fill="light-dark(#006e83, #61e3ed)" font-size="24" lang="de" font-weight="750">Dienste</text>
-        <text x="15" y="57" fill="light-dark(#006e83, #61e3ed)" font-size="24" lang="en" opacity="0" font-weight="750">Services</text>
-        <text x="15" y="79" fill="light-dark(#006e83, #61e3ed)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
-      </g>
-    </g>
-    <g>
-      <g data-portrait-transform="translate(0 0) scale(0)">
-        <path d="M499 297Q389 289 244 299" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
-        <path d="M688 298q100-13 210-1" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
-      </g>
-      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
-        <path d="M237 267l40-59" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
-        <path d="M153 323q-29 32-61 72" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
-      </g>
-      <g transform="translate(56 255) scale(1)" data-portrait-transform="translate(200 176) scale(0.8)">
-        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.4"/>
-        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.4"/>
-        <g transform="translate(27 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
-        </g>
-        <g transform="translate(135 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
-        </g>
-        <text x="15" y="57" fill="light-dark(#006e83, #61e3ed)" font-size="24" lang="de" font-weight="750">Verarbeitung</text>
-        <text x="15" y="57" fill="light-dark(#006e83, #61e3ed)" font-size="24" lang="en" opacity="0" font-weight="750">Processing</text>
-        <text x="15" y="79" fill="light-dark(#006e83, #61e3ed)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
-      </g>
-      <g transform="translate(890 253) scale(1)" data-portrait-transform="translate(26 381) scale(0.8)">
-        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.4"/>
-        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.4"/>
-        <g transform="translate(27 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
-        </g>
-        <g transform="translate(135 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
-        </g>
-        <text x="15" y="57" fill="light-dark(#a33072, #ff9ed2)" font-size="24" lang="de" font-weight="750">Workspace</text>
-        <text x="15" y="57" fill="light-dark(#a33072, #ff9ed2)" font-size="24" lang="en" opacity="0" font-weight="750">Workspace</text>
-        <text x="15" y="79" fill="light-dark(#a33072, #ff9ed2)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
       </g>
     </g>
     <g>
-      <g data-portrait-transform="translate(0 0) scale(0)">
-        <path d="M501 342Q352 409 228 474" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
-        <path d="M540 343q-87 67-96 129" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
-        <path d="M625 343q43 71 59 125" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
-      </g>
-      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
-        <path d="M242 323q35 30 65 70" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
-        <path d="M136 323Q95 351 19 358q-3 78 0 157l7 3" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
-        <path d="M254 323Q294 349 362 355q3 81 0 157l-11 0" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
-      </g>
-      <g transform="translate(45 426) scale(1)" data-portrait-transform="translate(200 381) scale(0.8)">
-        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.4"/>
-        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.4"/>
-        <g transform="translate(27 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+      <g>
+        <title>Snap module</title>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <g transform="translate(-52 0)">
+            <g transform="translate(0 9)">
+              <path d="M636 124L865 124L865 247L636 247L636 213C636 206 638 206 642 208C660 210 660 158 642 160C638 162 636 162 636 155L636 124Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.4"/>
+            </g>
+            <path d="M636 124L865 124L865 247L636 247L636 213C636 206 638 206 642 208C660 210 660 158 642 160C638 162 636 162 636 155L636 124Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.7"/>
+            <g transform="translate(817 147) scale(0.65)">
+              <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+              <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+            </g>
+            <text x="665" y="184" fill="light-dark(#006e83, #61e3ed)" font-size="28" lang="de" font-weight="750">Dienste</text>
+            <text x="665" y="184" fill="light-dark(#006e83, #61e3ed)" font-size="28" lang="en" opacity="0" font-weight="750">Services</text>
+            <text x="665" y="212" fill="light-dark(#006e83, #61e3ed)" font-size="17" font-family="monospace" font-weight="650">0.1.0</text>
+          </g>
         </g>
-        <g transform="translate(135 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <g transform="translate(0 5)">
+            <path d="M245 103L366 103L366 223L245 223L245 173C245 166 247 166 251 168C257 170 257 142 251 144C247 146 245 146 245 139L245 103Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.4"/>
+          </g>
+          <path d="M245 103L366 103L366 223L245 223L245 173C245 166 247 166 251 168C257 170 257 142 251 144C247 146 245 146 245 139L245 103Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+          <g transform="translate(334 123) scale(0.43)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          </g>
+          <text x="262" y="156" fill="light-dark(#006e83, #61e3ed)" font-size="16.5" lang="de" font-weight="750">Dienste</text>
+          <text x="262" y="156" fill="light-dark(#006e83, #61e3ed)" font-size="16.5" lang="en" opacity="0" font-weight="750">Services</text>
+          <text x="262" y="178" fill="light-dark(#006e83, #61e3ed)" font-size="11" font-family="monospace" font-weight="650">0.1.0</text>
         </g>
-        <text x="15" y="57" fill="light-dark(#673c9f, #d6b1ff)" font-size="24" lang="de" font-weight="750">Provider</text>
-        <text x="15" y="57" fill="light-dark(#673c9f, #d6b1ff)" font-size="24" lang="en" opacity="0" font-weight="750">Providers</text>
-        <text x="15" y="79" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
-      </g>
-      <g transform="translate(330 456) scale(1)" data-portrait-transform="translate(26 478) scale(0.8)">
-        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.4"/>
-        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.4"/>
-        <g transform="translate(27 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
-        </g>
-        <g transform="translate(135 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
-        </g>
-        <text x="15" y="57" fill="light-dark(#a33072, #ff9ed2)" font-size="24" lang="de" font-weight="750">Datenverträge</text>
-        <text x="15" y="57" fill="light-dark(#a33072, #ff9ed2)" font-size="24" lang="en" opacity="0" font-weight="750">Data contracts</text>
-        <text x="15" y="79" fill="light-dark(#a33072, #ff9ed2)" font-size="15" font-family="monospace" font-weight="650">0.1.0.dev1</text>
-      </g>
-      <g transform="translate(614 450) scale(1)" data-portrait-transform="translate(200 478) scale(0.8)">
-        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.4"/>
-        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.4"/>
-        <g transform="translate(27 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-        </g>
-        <g transform="translate(135 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-        </g>
-        <text x="15" y="57" fill="light-dark(#1f59bf, #91baff)" font-size="24" lang="de" font-weight="750">Tests</text>
-        <text x="15" y="57" fill="light-dark(#1f59bf, #91baff)" font-size="24" lang="en" opacity="0" font-weight="750">Testing</text>
-        <text x="15" y="79" fill="light-dark(#1f59bf, #91baff)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
       </g>
     </g>
     <g>
-      <g data-portrait-transform="translate(0 0) scale(0)">
-        <path d="M668 343q132 64 227 122" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
-      </g>
-      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
-        <path d="M195 323v262" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
-      </g>
-      <g transform="translate(883 431) scale(1)" data-portrait-transform="translate(114 578) scale(0.8)">
-        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.4"/>
-        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.4"/>
-        <g transform="translate(27 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
+      <g>
+        <title>Snap module</title>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <g transform="translate(-52 0)">
+            <g transform="translate(0 9)">
+              <path d="M636 247L867 247L867 283C867 290 869 290 873 288C889 286 889 338 873 336C869 334 867 334 867 341L867 359L636 359L636 334C636 327 638 327 642 329C659 331 659 279 642 281C638 283 636 283 636 276L636 247Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.4"/>
+            </g>
+            <path d="M636 247L867 247L867 283C867 290 869 290 873 288C889 286 889 338 873 336C869 334 867 334 867 341L867 359L636 359L636 334C636 327 638 327 642 329C659 331 659 279 642 281C638 283 636 283 636 276L636 247Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.7"/>
+            <g transform="translate(819 270) scale(0.65)">
+              <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+              <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+            </g>
+            <text x="665" y="307" fill="light-dark(#006e83, #61e3ed)" font-size="28" lang="de" font-weight="750">Verarbeitung</text>
+            <text x="665" y="307" fill="light-dark(#006e83, #61e3ed)" font-size="28" lang="en" opacity="0" font-weight="750">Processing</text>
+            <text x="665" y="335" fill="light-dark(#006e83, #61e3ed)" font-size="17" font-family="monospace" font-weight="650">0.1.0</text>
+          </g>
         </g>
-        <g transform="translate(135 15) scale(0.61)">
-          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <g transform="translate(0 5)">
+            <path d="M237 223L366 223L366 345L314 345C307 345 307 347 309 351C311 357 283 357 285 351C287 347 287 345 280 345L237 345L237 301C237 294 239 294 243 296C249 298 249 270 243 272C239 274 237 274 237 267L237 223Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.4"/>
+          </g>
+          <path d="M237 223L366 223L366 345L314 345C307 345 307 347 309 351C311 357 283 357 285 351C287 347 287 345 280 345L237 345L237 301C237 294 239 294 243 296C249 298 249 270 243 272C239 274 237 274 237 267L237 223Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+          <g transform="translate(334 243) scale(0.43)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          </g>
+          <text x="254" y="276" fill="light-dark(#006e83, #61e3ed)" font-size="16.5" lang="de" font-weight="750">Verarbeitung</text>
+          <text x="254" y="276" fill="light-dark(#006e83, #61e3ed)" font-size="16.5" lang="en" opacity="0" font-weight="750">Processing</text>
+          <text x="254" y="298" fill="light-dark(#006e83, #61e3ed)" font-size="11" font-family="monospace" font-weight="650">0.1.0</text>
         </g>
-        <text x="15" y="57" fill="light-dark(#00704b, #7bf0ab)" font-size="24" lang="de" font-weight="750">Pipeline-Engine</text>
-        <text x="15" y="57" fill="light-dark(#00704b, #7bf0ab)" font-size="24" lang="en" opacity="0" font-weight="750">Pipeline engine</text>
-        <text x="15" y="79" fill="light-dark(#00704b, #7bf0ab)" font-size="15" font-family="monospace" font-weight="650">0.1.0.dev1</text>
+      </g>
+    </g>
+    <g>
+      <g>
+        <title>Snap module</title>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <g transform="translate(-52 0)">
+            <g transform="translate(0 9)">
+              <path d="M867 265L1104 265L1104 392L1024 392C1017 392 1017 394 1019 398C1021 416 969 416 971 398C973 394 973 392 966 392L867 392L867 341C867 334 869 334 873 336C889 338 889 286 873 288C869 290 867 290 867 283L867 265Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.4"/>
+            </g>
+            <path d="M867 265L1104 265L1104 392L1024 392C1017 392 1017 394 1019 398C1021 416 969 416 971 398C973 394 973 392 966 392L867 392L867 341C867 334 869 334 873 336C889 338 889 286 873 288C869 290 867 290 867 283L867 265Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.7"/>
+            <g transform="translate(1056 288) scale(0.65)">
+              <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+              <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+            </g>
+            <text x="896" y="325" fill="light-dark(#a33072, #ff9ed2)" font-size="28" lang="de" font-weight="750">Workspace</text>
+            <text x="896" y="325" fill="light-dark(#a33072, #ff9ed2)" font-size="28" lang="en" opacity="0" font-weight="750">Workspace</text>
+            <text x="896" y="353" fill="light-dark(#a33072, #ff9ed2)" font-size="17" font-family="monospace" font-weight="650">0.1.0</text>
+          </g>
+        </g>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <g transform="translate(0 5)">
+            <path d="M237 345L280 345C287 345 287 347 285 351C283 357 311 357 309 351C307 347 307 345 314 345L366 345L366 469L322 469C315 469 315 471 317 475C319 482 291 482 293 475C295 471 295 469 288 469L237 469L237 345Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.4"/>
+          </g>
+          <path d="M237 345L280 345C287 345 287 347 285 351C283 357 311 357 309 351C307 347 307 345 314 345L366 345L366 469L322 469C315 469 315 471 317 475C319 482 291 482 293 475C295 471 295 469 288 469L237 469L237 345Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+          <g transform="translate(334 365) scale(0.43)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+          </g>
+          <text x="247" y="398" fill="light-dark(#a33072, #ff9ed2)" font-size="16.5" lang="de" font-weight="750">Workspace</text>
+          <text x="247" y="398" fill="light-dark(#a33072, #ff9ed2)" font-size="16.5" lang="en" opacity="0" font-weight="750">Workspace</text>
+          <text x="247" y="420" fill="light-dark(#a33072, #ff9ed2)" font-size="11" font-family="monospace" font-weight="650">0.1.0</text>
+        </g>
+      </g>
+      <g>
+        <title>Snap module</title>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <g transform="translate(-52 0)">
+            <g transform="translate(0 9)">
+              <path d="M222 350L299 350C306 350 306 352 304 356C302 373 354 373 352 356C350 352 350 350 357 350L460 350L460 473L222 473L222 350Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.4"/>
+            </g>
+            <path d="M222 350L299 350C306 350 306 352 304 356C302 373 354 373 352 356C350 352 350 350 357 350L460 350L460 473L222 473L222 350Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.7"/>
+            <g transform="translate(412 373) scale(0.65)">
+              <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+              <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            </g>
+            <text x="243" y="410" fill="light-dark(#673c9f, #d6b1ff)" font-size="28" lang="de" font-weight="750">Provider</text>
+            <text x="243" y="410" fill="light-dark(#673c9f, #d6b1ff)" font-size="28" lang="en" opacity="0" font-weight="750">Providers</text>
+            <text x="243" y="438" fill="light-dark(#673c9f, #d6b1ff)" font-size="17" font-family="monospace" font-weight="650">0.1.0</text>
+          </g>
+        </g>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <g transform="translate(0 5)">
+            <path d="M17 351L51 351C58 351 58 353 56 357C54 364 82 364 80 357C78 353 78 351 85 351L128 351L128 479L85 479C78 479 78 481 80 485C82 492 54 492 56 485C58 481 58 479 51 479L17 479L17 351Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.4"/>
+          </g>
+          <path d="M17 351L51 351C58 351 58 353 56 357C54 364 82 364 80 357C78 353 78 351 85 351L128 351L128 479L85 479C78 479 78 481 80 485C82 492 54 492 56 485C58 481 58 479 51 479L17 479L17 351Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+          <g transform="translate(96 371) scale(0.43)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          </g>
+          <text x="27" y="404" fill="light-dark(#673c9f, #d6b1ff)" font-size="16.5" lang="de" font-weight="750">Provider</text>
+          <text x="27" y="404" fill="light-dark(#673c9f, #d6b1ff)" font-size="16.5" lang="en" opacity="0" font-weight="750">Providers</text>
+          <text x="27" y="426" fill="light-dark(#673c9f, #d6b1ff)" font-size="11" font-family="monospace" font-weight="650">0.1.0</text>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g>
+        <title>Snap module</title>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <g transform="translate(-52 0)">
+            <g transform="translate(0 9)">
+              <path d="M460 359L517 359C524 359 524 361 522 365C520 381 572 381 570 365C568 361 568 359 575 359L666 359L666 405C666 412 668 412 672 410C689 408 689 460 672 458C668 456 666 456 666 463L666 498L460 498L460 359Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.4"/>
+            </g>
+            <path d="M460 359L517 359C524 359 524 361 522 365C520 381 572 381 570 365C568 361 568 359 575 359L666 359L666 405C666 412 668 412 672 410C689 408 689 460 672 458C668 456 666 456 666 463L666 498L460 498L460 359Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.7"/>
+            <g transform="translate(618 382) scale(0.65)">
+              <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+              <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+            </g>
+            <text x="481" y="419" fill="light-dark(#a33072, #ff9ed2)" font-size="28" lang="de" font-weight="750">Datenverträge</text>
+            <text x="481" y="419" fill="light-dark(#a33072, #ff9ed2)" font-size="28" lang="en" opacity="0" font-weight="750">Data contracts</text>
+            <text x="481" y="447" fill="light-dark(#a33072, #ff9ed2)" font-size="17" font-family="monospace" font-weight="650">0.1.0.dev1</text>
+          </g>
+        </g>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <g transform="translate(0 5)">
+            <path d="M128 334L166 334C173 334 173 336 171 340C169 346 197 346 195 340C193 336 193 334 200 334L237 334L237 466L128 466L128 334Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.4"/>
+          </g>
+          <path d="M128 334L166 334C173 334 173 336 171 340C169 346 197 346 195 340C193 336 193 334 200 334L237 334L237 466L128 466L128 334Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+          <g transform="translate(205 354) scale(0.43)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+          </g>
+          <text x="138" y="387" fill="light-dark(#a33072, #ff9ed2)" font-size="16.5" lang="de" font-weight="750">Datenverträge</text>
+          <text x="138" y="387" fill="light-dark(#a33072, #ff9ed2)" font-size="16.5" lang="en" opacity="0" font-weight="750">Data contracts</text>
+          <text x="138" y="409" fill="light-dark(#a33072, #ff9ed2)" font-size="11" font-family="monospace" font-weight="650">0.1.0.dev1</text>
+        </g>
+      </g>
+      <g>
+        <title>Snap module</title>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <g transform="translate(-52 0)">
+            <g transform="translate(0 9)">
+              <path d="M666 359L865 359L865 492L666 492L666 463C666 456 668 456 672 458C689 460 689 408 672 410C668 412 666 412 666 405L666 359Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.4"/>
+            </g>
+            <path d="M666 359L865 359L865 492L666 492L666 463C666 456 668 456 672 458C689 460 689 408 672 410C668 412 666 412 666 405L666 359Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.7"/>
+            <g transform="translate(817 382) scale(0.65)">
+              <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+              <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+            </g>
+            <text x="695" y="419" fill="light-dark(#1f59bf, #91baff)" font-size="28" lang="de" font-weight="750">Tests</text>
+            <text x="695" y="419" fill="light-dark(#1f59bf, #91baff)" font-size="28" lang="en" opacity="0" font-weight="750">Testing</text>
+            <text x="695" y="447" fill="light-dark(#1f59bf, #91baff)" font-size="17" font-family="monospace" font-weight="650">0.1.0</text>
+          </g>
+        </g>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <g transform="translate(0 5)">
+            <path d="M17 479L51 479C58 479 58 481 56 485C54 492 82 492 80 485C78 481 78 479 85 479L128 479L128 603L17 603L17 479Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.4"/>
+          </g>
+          <path d="M17 479L51 479C58 479 58 481 56 485C54 492 82 492 80 485C78 481 78 479 85 479L128 479L128 603L17 603L17 479Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+          <g transform="translate(96 499) scale(0.43)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          </g>
+          <text x="27" y="532" fill="light-dark(#1f59bf, #91baff)" font-size="16.5" lang="de" font-weight="750">Tests</text>
+          <text x="27" y="532" fill="light-dark(#1f59bf, #91baff)" font-size="16.5" lang="en" opacity="0" font-weight="750">Testing</text>
+          <text x="27" y="554" fill="light-dark(#1f59bf, #91baff)" font-size="11" font-family="monospace" font-weight="650">0.1.0</text>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g>
+        <title>Snap module</title>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <g transform="translate(-52 0)">
+            <g transform="translate(0 9)">
+              <path d="M865 392L966 392C973 392 973 394 971 398C969 416 1021 416 1019 398C1017 394 1017 392 1024 392L1104 392L1104 522L865 522L865 392Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.4"/>
+            </g>
+            <path d="M865 392L966 392C973 392 973 394 971 398C969 416 1021 416 1019 398C1017 394 1017 392 1024 392L1104 392L1104 522L865 522L865 392Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.7"/>
+            <g transform="translate(1056 415) scale(0.65)">
+              <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
+              <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
+            </g>
+            <text x="886" y="452" fill="light-dark(#00704b, #7bf0ab)" font-size="28" lang="de" font-weight="750">Pipeline-Engine</text>
+            <text x="886" y="452" fill="light-dark(#00704b, #7bf0ab)" font-size="28" lang="en" opacity="0" font-weight="750">Pipeline engine</text>
+            <text x="886" y="480" fill="light-dark(#00704b, #7bf0ab)" font-size="17" font-family="monospace" font-weight="650">0.1.0.dev1</text>
+          </g>
+        </g>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <g transform="translate(0 5)">
+            <path d="M237 469L288 469C295 469 295 471 293 475C291 482 319 482 317 475C315 471 315 469 322 469L366 469L366 594L237 594L237 469Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.4"/>
+          </g>
+          <path d="M237 469L288 469C295 469 295 471 293 475C291 482 319 482 317 475C315 471 315 469 322 469L366 469L366 594L237 594L237 469Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+          <g transform="translate(334 489) scale(0.43)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
+          </g>
+          <text x="247" y="522" fill="light-dark(#00704b, #7bf0ab)" font-size="16.5" lang="de" font-weight="750">Pipeline-Engine</text>
+          <text x="247" y="522" fill="light-dark(#00704b, #7bf0ab)" font-size="16.5" lang="en" opacity="0" font-weight="750">Pipeline engine</text>
+          <text x="247" y="544" fill="light-dark(#00704b, #7bf0ab)" font-size="11" font-family="monospace" font-weight="650">0.1.0.dev1</text>
+        </g>
       </g>
     </g>
   </g>
