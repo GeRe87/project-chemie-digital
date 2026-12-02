@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 585" data-portrait-viewbox="0 0 385 748" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+  <g>
+    <title>Presentation build steps</title>
+    <g>
+      <g transform="translate(986 28) scale(0.68)" data-portrait-transform="translate(291 49) scale(0.38)">
+        <g data-svg-continuity-slot="map-core" data-svg-continuity-source="map-core"/>
+        <g data-svg-continuity-fallback="">
+          <path d="M0 16l16-12q95-3 174 0l-15 13Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <path d="M175 17l15-13v62l-16 13Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <path d="M0 16q95-2 175 1l-1 62-175-1Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+          <g transform="translate(38 -6) scale(0.7)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(84 -6) scale(0.7)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          </g>
+          <text x="13" y="44" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="de" font-weight="750">cf-ontology</text>
+          <text x="13" y="44" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="en" opacity="0" font-weight="750">cf-ontology</text>
+          <text x="13" y="66" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
+        </g>
+      </g>
+      <g transform="translate(55 42) scale(1)" data-portrait-transform="translate(22 24) scale(0.74)">
+        <text x="0" y="0" fill="light-dark(#302445, #f0e2ff)" font-size="30" lang="de" font-weight="750">Registrieren, bereitstellen und aufrufen</text>
+        <text x="0" y="0" fill="light-dark(#302445, #f0e2ff)" font-size="30" lang="en" opacity="0" font-weight="750">Register, provide and invoke</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <g transform="translate(53 122)">
+          <path d="M0 29l24-29q256-3 488 0l-1 381-24 29L0 410Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.6"/>
+          <path d="M0 410l487 0 24-29 1 11-24 32L0 424Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.7"/>
+          <g transform="translate(410 376) scale(0.64)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(456 376) scale(0.64)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          </g>
+        </g>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <g transform="translate(20 86)">
+          <path d="M0 29l24-29q173-3 322 0l-1 243-24 29L0 272Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.6"/>
+          <path d="M0 272l321 0 24-29 1 11-24 32L0 286Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.7"/>
+          <g transform="translate(244 238) scale(0.64)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(290 238) scale(0.64)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(88 162) scale(1)" data-portrait-transform="translate(36 113) scale(0.66)">
+        <text x="0" y="0" fill="light-dark(#a94b18, #ffb479)" font-size="32" lang="de" font-weight="750">Pakete</text>
+        <text x="0" y="0" fill="light-dark(#a94b18, #ffb479)" font-size="32" lang="en" opacity="0" font-weight="750">Packages</text>
+        <text x="0" y="29" fill="light-dark(#a94b18, #ffb479)" font-size="17" font-family="monospace" font-weight="650">0.1.0</text>
+      </g>
+      <g transform="translate(131 222) scale(1)" data-portrait-transform="translate(75 144) scale(0.68)">
+        <g>
+          <title>Snap module</title>
+          <path d="M0 16l16-12q155-3 295 0l-15 13Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M296 17l15-13v62l-16 13Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M0 16q155-2 296 1l-1 62-296-1Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.5"/>
+          <g transform="translate(38 -6) scale(0.7)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(84 -6) scale(0.7)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          </g>
+          <text x="13" y="44" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="de" font-weight="750">Paketvorlage Basic</text>
+          <text x="13" y="44" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="en" opacity="0" font-weight="750">Basic package template</text>
+          <text x="13" y="66" fill="light-dark(#a94b18, #ffb479)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
+        </g>
+      </g>
+      <g transform="translate(131 319) scale(1)" data-portrait-transform="translate(75 217) scale(0.68)">
+        <g>
+          <title>Snap module</title>
+          <path d="M0 16l16-12q155-3 295 0l-15 13Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M296 17l15-13v62l-16 13Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M0 16q155-2 296 1l-1 62-296-1Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.5"/>
+          <g transform="translate(38 -6) scale(0.7)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(84 -6) scale(0.7)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          </g>
+          <text x="13" y="44" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="de" font-weight="750">Registry-SDK</text>
+          <text x="13" y="44" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="en" opacity="0" font-weight="750">Registry SDK</text>
+          <text x="13" y="66" fill="light-dark(#a94b18, #ffb479)" font-size="15" font-family="monospace" font-weight="650">0.1.1</text>
+        </g>
+      </g>
+      <g transform="translate(131 416) scale(1)" data-portrait-transform="translate(75 290) scale(0.68)">
+        <g>
+          <title>Snap module</title>
+          <path d="M0 16l16-12q155-3 295 0l-15 13Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M296 17l15-13v62l-16 13Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M0 16q155-2 296 1l-1 62-296-1Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.5"/>
+          <g transform="translate(38 -6) scale(0.7)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(84 -6) scale(0.7)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          </g>
+          <text x="13" y="44" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="de" font-weight="750">Rechenbeispiel</text>
+          <text x="13" y="44" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="en" opacity="0" font-weight="750">Arithmetic example</text>
+          <text x="13" y="66" fill="light-dark(#a94b18, #ffb479)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <g transform="translate(620 122)">
+          <path d="M0 29l24-29q256-3 488 0l-1 381-24 29L0 410Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.6"/>
+          <path d="M0 410l487 0 24-29 1 11-24 32L0 424Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.7"/>
+          <g transform="translate(410 376) scale(0.64)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(456 376) scale(0.64)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          </g>
+        </g>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <g transform="translate(20 409)">
+          <path d="M0 29l24-29q173-3 322 0l-1 243-24 29L0 272Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.6"/>
+          <path d="M0 272l321 0 24-29 1 11-24 32L0 286Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.7"/>
+          <g transform="translate(244 238) scale(0.64)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(290 238) scale(0.64)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(655 162) scale(1)" data-portrait-transform="translate(36 436) scale(0.66)">
+        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="32" lang="de" font-weight="750">Dienste</text>
+        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="32" lang="en" opacity="0" font-weight="750">Services</text>
+        <text x="0" y="29" fill="light-dark(#006e83, #61e3ed)" font-size="17" font-family="monospace" font-weight="650">0.1.0</text>
+      </g>
+      <g transform="translate(698 222) scale(1)" data-portrait-transform="translate(75 467) scale(0.68)">
+        <g>
+          <title>Snap module</title>
+          <path d="M0 16l16-12q155-3 295 0l-15 13Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          <path d="M296 17l15-13v62l-16 13Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          <path d="M0 16q155-2 296 1l-1 62-296-1Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
+          <g transform="translate(38 -6) scale(0.7)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(84 -6) scale(0.7)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          </g>
+          <text x="13" y="44" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="de" font-weight="750">Service-Client</text>
+          <text x="13" y="44" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="en" opacity="0" font-weight="750">Service client</text>
+          <text x="13" y="66" fill="light-dark(#006e83, #61e3ed)" font-size="15" font-family="monospace" font-weight="650">0.1.15</text>
+        </g>
+      </g>
+      <g transform="translate(698 319) scale(1)" data-portrait-transform="translate(75 540) scale(0.68)">
+        <g>
+          <title>Snap module</title>
+          <path d="M0 16l16-12q155-3 295 0l-15 13Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          <path d="M296 17l15-13v62l-16 13Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          <path d="M0 16q155-2 296 1l-1 62-296-1Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
+          <g transform="translate(38 -6) scale(0.7)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(84 -6) scale(0.7)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          </g>
+          <text x="13" y="44" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="de" font-weight="750">MCP-Gateway</text>
+          <text x="13" y="44" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="en" opacity="0" font-weight="750">MCP gateway</text>
+          <text x="13" y="66" fill="light-dark(#006e83, #61e3ed)" font-size="15" font-family="monospace" font-weight="650">0.1.15</text>
+        </g>
+      </g>
+      <g transform="translate(698 416) scale(1)" data-portrait-transform="translate(75 613) scale(0.68)">
+        <g>
+          <title>Snap module</title>
+          <path d="M0 16l16-12q155-3 295 0l-15 13Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          <path d="M296 17l15-13v62l-16 13Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          <path d="M0 16q155-2 296 1l-1 62-296-1Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
+          <g transform="translate(38 -6) scale(0.7)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(84 -6) scale(0.7)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          </g>
+          <text x="13" y="44" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="de" font-weight="750">Service-Generator</text>
+          <text x="13" y="44" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="en" opacity="0" font-weight="750">Service generator</text>
+          <text x="13" y="66" fill="light-dark(#006e83, #61e3ed)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M553 345q36 -4 73 0m-11-8 11 8-11 8" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="3"/>
+      </g>
+      <g transform="translate(56 574) scale(1)" data-portrait-transform="translate(22 728) scale(0.58)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="22" lang="de" font-weight="750">Das MCP-Gateway macht registrierte Dienstoperationen aufrufbar.</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="22" lang="en" opacity="0" font-weight="750">The MCP gateway makes registered service operations callable.</text>
+      </g>
+    </g>
+  </g>
+</svg>

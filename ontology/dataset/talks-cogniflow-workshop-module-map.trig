@@ -1,0 +1,128 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/scenes/cogniflow-workshop-module-map> {
+  ex:scene-cogniflow-workshop-map-overview a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-map-overview-heading, ex:item-cogniflow-workshop-map-overview-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-map-overview-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-map-overview-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-map-overview-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-map-overview-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-map-install a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-map-install-heading, ex:item-cogniflow-workshop-map-install-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-map-install-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-map-install-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-map-install-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-map-install-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-map-services a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-map-services-heading, ex:item-cogniflow-workshop-map-services-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-map-services-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-map-services-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-map-services-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-map-services-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-map-data a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-map-data-heading, ex:item-cogniflow-workshop-map-data-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-map-data-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-map-data-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-map-data-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-map-data-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-map-roadmap a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-map-roadmap-heading, ex:item-cogniflow-workshop-map-roadmap-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-map-roadmap-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-map-roadmap-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-map-roadmap-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-map-roadmap-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/knowledge/cogniflow-workshop-module-map> {
+  ex:cogniflow-workshop-map-overview-heading a cd:Interpretation ;
+    skos:prefLabel "Die Stonecastle-Modulkarte"@de, "The Stonecastle module map"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-map-overview-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-map-overview.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "In der Mitte steht cf-ontology 0.1.0. Neun farbige Concept-Platten docken an: Installation 0.1.4, Pakete, Dienste, Verarbeitung, Workspace, Provider und Tests jeweils 0.1.0 sowie Datenverträge und Pipeline-Engine jeweils 0.1.0.dev1. Alle Versionen stammen aus den Paket- oder Cargo-Manifesten im Quellstand d1905cb."@de,
+      "At the centre is cf-ontology 0.1.0. Nine coloured concept plates attach to it: installation 0.1.4, packages, services, processing, workspace, providers and testing at 0.1.0 each, and data contracts and pipeline engine at 0.1.0.dev1 each. All versions are taken from the package or Cargo manifests at source commit d1905cb."@en ;
+    cd:hasSource ex:cogniflow-workshop-module-map-source ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-map-install-heading a cd:Interpretation ;
+    skos:prefLabel "Wie eine Instanz entsteht"@de, "How an instance is set up"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-map-install-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-map-install.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Auf der Installationsplatte erscheinen der Launcher 0.1.28, der Terminal-Installer cf_install_tui_ratatui 0.1.28 und cf-install-services 0.1.20. Hinzu kommen cf-bootstrap-core 0.1.15, cf-bootstrap-orchestrator 0.1.27, cf-bootstrap-instance 0.1.28, die Paketquellen cf-bootstrap-source-local 0.1.11 und cf-bootstrap-source-pypi 0.1.29 sowie cf-runtime 0.1.17."@de,
+      "The installation plate carries the launcher 0.1.28, terminal installer cf_install_tui_ratatui 0.1.28 and cf-install-services 0.1.20. It also shows cf-bootstrap-core 0.1.15, cf-bootstrap-orchestrator 0.1.27, cf-bootstrap-instance 0.1.28, the local and PyPI sources cf-bootstrap-source-local 0.1.11 and cf-bootstrap-source-pypi 0.1.29, and cf-runtime 0.1.17."@en ;
+    cd:hasSource ex:cogniflow-workshop-module-map-source ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-map-services-heading a cd:Interpretation ;
+    skos:prefLabel "Pakete und Dienste"@de, "Packages and services"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-map-services-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-map-services.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Die Paketplatte trägt cf-package-template-basic 0.1.0, cf-package-registry 0.1.1 und cf-package-example-arithmetic 0.1.0. Die Diensteplatte trägt cf-service-client 0.1.15, das MCP-Gateway cf_service_mcp_server 0.1.15 und cf-service-creator 0.1.0. Das Gateway macht registrierte Dienstoperationen aufrufbar. Die angegebenen Versionen sind Quellversionen."@de,
+      "The package plate carries cf-package-template-basic 0.1.0, cf-package-registry 0.1.1 and cf-package-example-arithmetic 0.1.0. The services plate carries cf-service-client 0.1.15, the MCP gateway cf_service_mcp_server 0.1.15 and cf-service-creator 0.1.0. The gateway makes registered service operations callable. These are source versions."@en ;
+    cd:hasSource ex:cogniflow-workshop-module-map-source ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-map-data-heading a cd:Interpretation ;
+    skos:prefLabel "Daten, Verarbeitung und Tests"@de, "Data, processing and testing"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-map-data-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-map-data.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Die Datenvertragsplatte trägt cf-data-contract-spec 0.1.0.dev1, die Workspace-Platte den DuckDB-basierten cf-workspace-store 0.2.0.dev1. Verarbeitung beschreibt Schritte, Pipelines und Anschlüsse. Die Test-Platte trägt das Entwicklungswerkzeug cf-dev-test-harness 0.1.0. Die Provider-Domain verknüpft Pakete, Dienstoperationen und Kompatibilitätsangaben, um passende Anbieter auszuwählen."@de,
+      "The data-contract plate carries cf-data-contract-spec 0.1.0.dev1, and the workspace plate carries the DuckDB-backed cf-workspace-store 0.2.0.dev1. Processing defines steps, pipelines and ports. The testing plate carries the development-only cf-dev-test-harness 0.1.0. The provider domain links packages, service operations and compatibility metadata so a suitable provider can be selected."@en ;
+    cd:hasSource ex:cogniflow-workshop-module-map-source ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-map-roadmap-heading a cd:Interpretation ;
+    skos:prefLabel "Pipeline-Engine und Web-UI"@de, "Pipeline engine and web UI"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-map-roadmap-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-map-roadmap.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Die Pipeline-Engine ist in Arbeit. cf-concept-pipeline-engine und cf-pipeline-engine-spec liegen beide als semantische Entwicklungskandidaten 0.1.0.dev1 im Branch vor. Die Web-UI mit Pipeline-Editor und Run-Ansicht ist geplant und erscheint als Skizze ohne Versionsnummer. Der Terminal-Installer ist bereits implementiert."@de,
+      "The pipeline engine is in development. cf-concept-pipeline-engine and cf-pipeline-engine-spec are both semantic development candidates at 0.1.0.dev1 in the branch. The web UI with pipeline editor and run view is planned and shown as an unversioned sketch. The terminal installer is already implemented."@en ;
+    cd:hasSource ex:cogniflow-workshop-module-map-source ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-module-map-source a cd:Source ;
+    dct:title "Stonecastle source inventory and package versions"@en ;
+    dct:source <https://github.com/GeRe87/cogniflow-playground/tree/d1905cb982c5b21ad1c66fb10be9f2084be76a08/stonecastle> ;
+    dct:hasVersion "d1905cb982c5b21ad1c66fb10be9f2084be76a08" ;
+    dct:description "Versions come from all 29 pyproject.toml and Cargo.toml package manifests in the source snapshot. Some modules use short display names and are grouped by their role for the workshop. Source versions are not release certifications. The web UI status comes from the workshop scope."@en ;
+    cd:supportsResource ex:cogniflow-workshop-map-overview-media, ex:cogniflow-workshop-map-install-media, ex:cogniflow-workshop-map-services-media,
+      ex:cogniflow-workshop-map-data-media, ex:cogniflow-workshop-map-roadmap-media ;
+    cd:authoredResource true .
+}

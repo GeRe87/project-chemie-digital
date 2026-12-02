@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 593" data-portrait-viewbox="0 0 385 747" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+  <g>
+    <title>Presentation build steps</title>
+    <g>
+      <g transform="translate(53 38) scale(1)" data-portrait-transform="translate(21 24) scale(0.67)">
+        <text x="0" y="0" fill="light-dark(#302445, #f0e2ff)" font-size="30" lang="de" font-weight="750">Ein Core. Neun Concept Domains.</text>
+        <text x="0" y="0" fill="light-dark(#302445, #f0e2ff)" font-size="30" lang="en" opacity="0" font-weight="750">One core. Nine concept domains.</text>
+        <text x="0" y="31" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Quellversionen · stonecastle d1905cb</text>
+        <text x="0" y="31" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Source versions · stonecastle d1905cb</text>
+      </g>
+      <g transform="translate(499 264) scale(1)" data-portrait-transform="translate(126 265) scale(0.73)">
+        <g data-svg-continuity-source="map-core">
+          <path d="M0 16l16-12q95-3 174 0l-15 13Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <path d="M175 17l15-13v62l-16 13Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <path d="M0 16q95-2 175 1l-1 62-175-1Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+          <g transform="translate(38 -6) scale(0.7)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          </g>
+          <g transform="translate(84 -6) scale(0.7)">
+            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          </g>
+          <text x="13" y="44" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="de" font-weight="750">cf-ontology</text>
+          <text x="13" y="44" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="en" opacity="0" font-weight="750">cf-ontology</text>
+          <text x="13" y="66" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M503 266Q392 195 280 178" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
+        <path d="M555 264Q524 223 502 183" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
+        <path d="M660 263Q719 212 795 180" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <path d="M128 288Q12 255 26 143" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
+        <path d="M259 276Q371 250 316 144" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
+        <path d="M152 266l-40-58" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
+      </g>
+      <g transform="translate(95 108) scale(1)" data-portrait-transform="translate(26 85) scale(0.8)">
+        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.4"/>
+        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.4"/>
+        <g transform="translate(27 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+        </g>
+        <g transform="translate(135 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+        </g>
+        <text x="15" y="57" fill="light-dark(#a94b18, #ffb479)" font-size="24" lang="de" font-weight="750">Installation</text>
+        <text x="15" y="57" fill="light-dark(#a94b18, #ffb479)" font-size="24" lang="en" opacity="0" font-weight="750">Installation</text>
+        <text x="15" y="79" fill="light-dark(#a94b18, #ffb479)" font-size="15" font-family="monospace" font-weight="650">0.1.4</text>
+      </g>
+      <g transform="translate(395 85) scale(1)" data-portrait-transform="translate(200 85) scale(0.8)">
+        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.4"/>
+        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.4"/>
+        <g transform="translate(27 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+        </g>
+        <g transform="translate(135 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+        </g>
+        <text x="15" y="57" fill="light-dark(#a94b18, #ffb479)" font-size="24" lang="de" font-weight="750">Pakete</text>
+        <text x="15" y="57" fill="light-dark(#a94b18, #ffb479)" font-size="24" lang="en" opacity="0" font-weight="750">Packages</text>
+        <text x="15" y="79" fill="light-dark(#a94b18, #ffb479)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
+      </g>
+      <g transform="translate(785 108) scale(1)" data-portrait-transform="translate(26 176) scale(0.8)">
+        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.4"/>
+        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.4"/>
+        <g transform="translate(27 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+        </g>
+        <g transform="translate(135 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+        </g>
+        <text x="15" y="57" fill="light-dark(#006e83, #61e3ed)" font-size="24" lang="de" font-weight="750">Dienste</text>
+        <text x="15" y="57" fill="light-dark(#006e83, #61e3ed)" font-size="24" lang="en" opacity="0" font-weight="750">Services</text>
+        <text x="15" y="79" fill="light-dark(#006e83, #61e3ed)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M499 297Q389 289 244 299" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
+        <path d="M688 298q100-13 210-1" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <path d="M237 267l40-59" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
+        <path d="M153 323q-29 32-61 72" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
+      </g>
+      <g transform="translate(56 255) scale(1)" data-portrait-transform="translate(200 176) scale(0.8)">
+        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.4"/>
+        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.4"/>
+        <g transform="translate(27 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+        </g>
+        <g transform="translate(135 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+        </g>
+        <text x="15" y="57" fill="light-dark(#006e83, #61e3ed)" font-size="24" lang="de" font-weight="750">Verarbeitung</text>
+        <text x="15" y="57" fill="light-dark(#006e83, #61e3ed)" font-size="24" lang="en" opacity="0" font-weight="750">Processing</text>
+        <text x="15" y="79" fill="light-dark(#006e83, #61e3ed)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
+      </g>
+      <g transform="translate(890 253) scale(1)" data-portrait-transform="translate(26 381) scale(0.8)">
+        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.4"/>
+        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.4"/>
+        <g transform="translate(27 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+        </g>
+        <g transform="translate(135 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+        </g>
+        <text x="15" y="57" fill="light-dark(#a33072, #ff9ed2)" font-size="24" lang="de" font-weight="750">Workspace</text>
+        <text x="15" y="57" fill="light-dark(#a33072, #ff9ed2)" font-size="24" lang="en" opacity="0" font-weight="750">Workspace</text>
+        <text x="15" y="79" fill="light-dark(#a33072, #ff9ed2)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M501 342Q352 409 228 474" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
+        <path d="M540 343q-87 67-96 129" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
+        <path d="M625 343q43 71 59 125" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <path d="M242 323q35 30 65 70" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
+        <path d="M136 323Q95 351 19 358q-3 78 0 157l7 3" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
+        <path d="M254 323Q294 349 362 355q3 81 0 157l-11 0" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
+      </g>
+      <g transform="translate(45 426) scale(1)" data-portrait-transform="translate(200 381) scale(0.8)">
+        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.4"/>
+        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.4"/>
+        <g transform="translate(27 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+        </g>
+        <g transform="translate(135 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+        </g>
+        <text x="15" y="57" fill="light-dark(#673c9f, #d6b1ff)" font-size="24" lang="de" font-weight="750">Provider</text>
+        <text x="15" y="57" fill="light-dark(#673c9f, #d6b1ff)" font-size="24" lang="en" opacity="0" font-weight="750">Providers</text>
+        <text x="15" y="79" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
+      </g>
+      <g transform="translate(330 456) scale(1)" data-portrait-transform="translate(26 478) scale(0.8)">
+        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.4"/>
+        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.4"/>
+        <g transform="translate(27 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+        </g>
+        <g transform="translate(135 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+        </g>
+        <text x="15" y="57" fill="light-dark(#a33072, #ff9ed2)" font-size="24" lang="de" font-weight="750">Datenverträge</text>
+        <text x="15" y="57" fill="light-dark(#a33072, #ff9ed2)" font-size="24" lang="en" opacity="0" font-weight="750">Data contracts</text>
+        <text x="15" y="79" fill="light-dark(#a33072, #ff9ed2)" font-size="15" font-family="monospace" font-weight="650">0.1.0.dev1</text>
+      </g>
+      <g transform="translate(614 450) scale(1)" data-portrait-transform="translate(200 478) scale(0.8)">
+        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.4"/>
+        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.4"/>
+        <g transform="translate(27 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+        </g>
+        <g transform="translate(135 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+        </g>
+        <text x="15" y="57" fill="light-dark(#1f59bf, #91baff)" font-size="24" lang="de" font-weight="750">Tests</text>
+        <text x="15" y="57" fill="light-dark(#1f59bf, #91baff)" font-size="24" lang="en" opacity="0" font-weight="750">Testing</text>
+        <text x="15" y="79" fill="light-dark(#1f59bf, #91baff)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M668 343q132 64 227 122" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.4"/>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <path d="M195 323v262" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
+      </g>
+      <g transform="translate(883 431) scale(1)" data-portrait-transform="translate(114 578) scale(0.8)">
+        <path d="M0 23l24-21q67-4 144 0l23 21-1 61-22 11-144 1L0 83Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.4"/>
+        <path d="M0 83l24 13 144-1 22-11v10l-22 12-144 0L0 94Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.4"/>
+        <g transform="translate(27 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
+        </g>
+        <g transform="translate(135 15) scale(0.61)">
+          <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
+          <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
+        </g>
+        <text x="15" y="57" fill="light-dark(#00704b, #7bf0ab)" font-size="24" lang="de" font-weight="750">Pipeline-Engine</text>
+        <text x="15" y="57" fill="light-dark(#00704b, #7bf0ab)" font-size="24" lang="en" opacity="0" font-weight="750">Pipeline engine</text>
+        <text x="15" y="79" fill="light-dark(#00704b, #7bf0ab)" font-size="15" font-family="monospace" font-weight="650">0.1.0.dev1</text>
+      </g>
+    </g>
+  </g>
+</svg>

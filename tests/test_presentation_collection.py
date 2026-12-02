@@ -36,7 +36,7 @@ class PresentationCollectionTest(unittest.TestCase):
             for document in artifact["sceneDocuments"]
         }
         self.assertEqual({
-            "ex:path-talk-cogniflow-workshop-2026": 18,
+            "ex:path-talk-cogniflow-workshop-2026": 23,
             "ex:path-talk-microplastics-ted-gc-ms": 29,
             "ex:path-talk-environmental-health-2026": 15,
         }, documents)
@@ -86,7 +86,7 @@ class PresentationCollectionTest(unittest.TestCase):
                                                   "missing historical values", "ASCA", "Spearman"]):
             self.assertTrue(media["uri"].endswith("?stages=build"))
             self.assertIn(detail, media["translations"]["en"])
-        architecture = [scene["blocks"] for scene in workshop["scenes"][14:]]
+        architecture = [scene["blocks"] for scene in workshop["scenes"][14:18]]
         self.assertEqual([heading["translations"]["de"] for heading, _ in architecture], [
             "Ein Kern, viele Möglichkeiten",
             "Concept Domains geben die Regeln vor",
@@ -95,6 +95,19 @@ class PresentationCollectionTest(unittest.TestCase):
         ])
         for (_, media), detail in zip(architecture, ["Two extension layers", "several domains",
                                                     "same data contract", "foundation for FAIR"]):
+            self.assertTrue(media["uri"].endswith("?stages=build"))
+            self.assertIn(detail, media["translations"]["en"])
+        module_map = [scene["blocks"] for scene in workshop["scenes"][18:]]
+        self.assertEqual([heading["translations"]["de"] for heading, _ in module_map], [
+            "Die Stonecastle-Modulkarte",
+            "Wie eine Instanz entsteht",
+            "Pakete und Dienste",
+            "Daten, Verarbeitung und Tests",
+            "Pipeline-Engine und Web-UI",
+        ])
+        for (_, media), detail in zip(module_map, ["cf-ontology 0.1.0", "cf-runtime 0.1.17",
+                                                  "cf_service_mcp_server 0.1.15", "cf-workspace-store 0.2.0.dev1",
+                                                  "unversioned sketch"]):
             self.assertTrue(media["uri"].endswith("?stages=build"))
             self.assertIn(detail, media["translations"]["en"])
         self.assertEqual([logo["label"] for logo in title["logos"] if logo.get("funder")],
