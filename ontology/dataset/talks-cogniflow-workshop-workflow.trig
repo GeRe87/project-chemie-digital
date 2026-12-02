@@ -87,8 +87,8 @@
   ex:cogniflow-workshop-review-media a cd:MediaAsset ;
     cd:uri "/talks-media/cogniflow-workshop-review.svg?stages=build"^^xsd:anyURI ;
     cd:mediaType "image/svg+xml" ;
-    cd:alternativeText "Im Web-UI lässt sich report.json ansehen und Run R-042 verwalten. Der Run kann erneut geöffnet und Schritt für Schritt nachvollzogen werden. Jeder Schritt dokumentiert Modul, Version, Parameter, Eingaben, Ausgaben und Prüfdetails. Die Darstellung ordnet diese Funktionen den FAIR-Prinzipien zu: persistente IDs und suchbare Metadaten, ein offenes Zugriffsprotokoll mit Berechtigungen bei Bedarf, maschinenlesbare Schemata und dokumentierte Begriffe sowie Herkunft, Versionen und Nutzungsrechte."@de,
-      "The web UI lets users view report.json, manage run R-042 and reopen it to examine each step. Each step records its module, version, parameters, inputs, outputs and checks. The FAIR principles are illustrated with persistent identifiers and searchable metadata, an open access protocol with permissions where needed, machine-readable schemas and documented vocabularies, and provenance, versions and reuse terms."@en ;
+    cd:alternativeText "Die handgezeichnete Oberfläche zeigt eine Vorschau von report.json mit Chromatogramm und die Verwaltung des abgeschlossenen Runs R-042. Beim erneuten Öffnen des Runs erscheinen die vier Auswertungsschritte nacheinander in einer Tabelle mit Ein- und Ausgaben sowie Beispielen für Modulversionen, Parameter und Prüfdetails. Unter der Oberfläche sind die vier FAIR-Prinzipien mit konkreten Beispielen erklärt."@de,
+      "The hand-drawn interface shows a preview of report.json with a chromatogram and management of completed run R-042. Reopening the run reveals its four processing steps in a table, one at a time, with inputs, outputs, and examples of module versions, parameters and checks. Concrete examples of the four FAIR principles appear below the interface."@en ;
     cd:hasSource ex:cogniflow-workshop-source-fair ;
     cd:authoredResource true .
 
