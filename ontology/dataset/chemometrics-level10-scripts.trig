@@ -162,41 +162,35 @@
         cd:authoredResource true ;
         dct:references ex:l10-material-4-figure-cross, ex:l10-material-4-figure-corner-models, ex:l10-material-4-figure-centre-plan, ex:l10-material-4-formula-centre-plan, ex:l10-material-4-reference-12 ;
         dct:title "Build a factorial design"@en ;
-        cd:body "[[ref:ex:l10-material-4-figure-cross]] starts with two temperatures. Crossing them with two times yields four distinct corners. Adding two pH levels doubles the design again to eight corners. In general, a complete crossing of k factors with two levels each gives two raised to the power k combinations.\n\n[[ref:ex:l10-material-4-figure-corner-models]] compares three hierarchical models on the same eight corner observations. The intercept and three main effects use four coefficients. The three pairwise products bring the total to seven. The three-way product brings it to eight. All eight columns are independent on the complete corner grid. With one run per corner, the three models leave respectively four, one and zero residual degrees of freedom. The reduced-model residuals may include omitted interactions, so the residual degrees of freedom do not by themselves establish a pure-error estimate.\n\n[[ref:ex:l10-material-4-figure-centre-plan]] extends the earlier one-factor midpoint to a common centre. All factors are set to their midlevels. The average corner response is the full corner model's prediction at the common centre. The average of three independent centre preparations gives a comparison, and their spread estimates pure error with two degrees of freedom. Judging the gap using this estimate assumes independent runs and a common variance. Only one overall curvature contrast is available; different squared terms can cancel and their separate effects require more settings. Three centre runs are a resource choice. With one run per corner, [[ref:ex:l10-material-4-formula-centre-plan]] gives eleven runs for three factors. If corner replication is useful, the total changes. The later two-factor reactor calculation uses three runs per corner and three separate checks at the centre.\n\n**References**\n\n- [[ref:ex:l10-material-4-reference-12]]"@en ;
+        cd:body "[[ref:ex:l10-material-4-figure-cross]] starts with two temperatures. Crossing them with two times yields four distinct corners. Adding two pH levels doubles the design again to eight corners. In general, a complete crossing of k factors with two levels each gives two raised to the power k combinations.\n\n[[ref:ex:l10-material-4-figure-corner-models]] compares three hierarchical models on the same eight corner observations. The intercept and three main effects use four coefficients. The three pairwise products bring the total to seven. The three-way product brings it to eight. All eight columns are independent on the complete corner grid. With one run per corner, the three models leave respectively four, one and zero residual degrees of freedom. The reduced-model residuals may include omitted interactions, so the residual degrees of freedom do not by themselves establish a pure-error estimate.\n\n[[ref:ex:l10-material-4-figure-centre-plan]] extends the earlier one-factor midpoint to a common centre. All factors are set to their midlevels. The average corner response is the full corner model's prediction at the common centre. The average of three independent centre preparations gives a comparison, and their spread estimates pure error with two degrees of freedom. Judging the gap using this estimate assumes independent runs and a common variance. Only one overall curvature contrast is available; different squared terms can cancel and their separate effects require more settings. Three centre runs are a resource choice. With one run per corner, [[ref:ex:l10-material-4-formula-centre-plan]] gives eleven runs for three factors. If corner replication is useful, the total changes. The worked three-factor calculation uses three runs per corner and three separate checks at the centre.\n\n**References**\n\n- [[ref:ex:l10-material-4-reference-12]]"@en ;
         cd:hasScriptMaterial ex:l10-material-4-figure-cross, ex:l10-material-4-figure-corner-models, ex:l10-material-4-figure-centre-plan, ex:l10-material-4-formula-centre-plan, ex:l10-material-4-reference-12 ;
         cd:position 4 ;
         cd:relatedScene ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan .
 
-    ex:l10-material-5-figure-slice a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Fixed pH 7 isolates the temperature-time plane. At fixed pH, five levels each with three repeats cost 75, versus 15 for corners plus centre."@en ;
-        cd:position 1 ;
-        cd:scriptResource ex:l10-media-slice .
-
     ex:l10-material-5-formula-coding a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Code each setting by its half-span"@en ;
-        cd:position 2 ;
+        cd:position 1 ;
         cd:scriptResource ex:l10-formula-coding .
 
     ex:l10-material-5-formula-matrix a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Model matrix at the four corners"@en ;
-        cd:position 3 ;
+        dct:title "Model matrix at the eight corners"@en ;
+        cd:position 2 ;
         cd:scriptResource ex:l10-formula-matrix .
 
     ex:l10-section-5 a cd:ScriptSection ;
         cd:authoredResource true ;
-        dct:references ex:l10-material-5-figure-slice, ex:l10-material-5-formula-coding, ex:l10-material-5-formula-matrix ;
+        dct:references ex:l10-material-5-formula-coding, ex:l10-material-5-formula-matrix ;
         dct:title "Build the model matrix"@en ;
-        cd:body "[[ref:ex:l10-material-5-figure-slice]] fixes pH at 7 for the rest of the reactor calculation. Five levels of both remaining factors with three independent runs each give 75 observations. The illustrated two-level cross uses twelve corner runs and three centre checks. This compares budgets for two factors at fixed pH.\n\n[[ref:ex:l10-material-5-formula-coding]] puts the two ranges on dimensionless scales. A move of one temperature code unit is 10 K; a move of one time code unit is 10 min. Applying the transformation to C3 at 20 °C and 30 min gives the codes −1 and +1. [[ref:ex:l10-material-5-formula-matrix]] places the four corners into rows, then adds the columns required by the model. The intercept contributes one for each row, and the final column multiplies the two existing codes in each row.\n\nThe standard order makes A vary fastest. It is a way to identify conditions, not a schedule. Randomize the twelve corner preparations and interleave the three centre controls. With three runs per corner, X has twelve rows and four columns, the response has twelve entries, and the parameter vector has four entries."@en ;
-        cd:hasScriptMaterial ex:l10-material-5-figure-slice, ex:l10-material-5-formula-coding, ex:l10-material-5-formula-matrix ;
+        cd:body "[[ref:ex:l10-material-5-formula-coding]] maps temperature 20/30/40 °C, time 10/20/30 min and pH 6/7/8 to low, midpoint and high codes. One code unit is 10 K, 10 min or one pH unit. Temperature varies fastest in standard order. C2 has codes (+1, −1, −1).\n\n[[ref:ex:l10-material-5-formula-matrix]] places the eight corner settings in standard order. The intercept contributes one for every row. Each pairwise or three-way interaction multiplies the corresponding existing codes. The fitted design X repeats each corner row three times, giving 24 rows and eight columns.\n\nStandard order identifies the conditions. Randomize the 24 corner preparations and interleave three independent centre checks. The worked allocation therefore uses 27 runs. The 24 corner runs estimate the model; the centre runs are held out."@en ;
+        cd:hasScriptMaterial ex:l10-material-5-formula-coding, ex:l10-material-5-formula-matrix ;
         cd:position 5 ;
-        cd:relatedScene ex:l10-scene-slice, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order .
+        cd:relatedScene ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order .
 
     ex:l10-material-6-figure-fit a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "The measured high-temperature group totals 408 and the low-temperature group 312. Their difference is 96, yielding a temperature coefficient of 8."@en ;
+        dct:title "The high-temperature observations total 816 and the low-temperature observations 624. Their difference is 192. Dividing by 24 gives the coefficient 8. Orthogonality gives the same division for each of the eight columns."@en ;
         cd:position 1 ;
         cd:scriptResource ex:l10-media-fit .
 
@@ -208,7 +202,7 @@
 
     ex:l10-material-6-formula-prediction a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Fitted corner model in coded variables"@en ;
+        dct:title "Fitted reactor model in coded variables"@en ;
         cd:position 3 ;
         cd:scriptResource ex:l10-formula-prediction .
 
@@ -220,7 +214,7 @@
 
     ex:l10-material-6-figure-diagnostics a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "C2-R1 is the orange diamond on both plots. The open purple markers are centre observations held out from fitting."@en ;
+        dct:title "The residual plot includes all eight settings; points with identical fits and residuals overlap. The three centre checks are held out and average 60 percent, matching the model at the common centre."@en ;
         cd:position 5 ;
         cd:scriptResource ex:l10-media-diagnostics .
 
@@ -232,13 +226,13 @@
 
     ex:l10-material-6-figure-nested a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "The additive and interaction models use the same twelve observations. SSE falls from 264 to 72; the partial test supports retaining the product term."@en ;
+        dct:title "The main-effects and full interaction models fit the same twenty-four observations. Removing all four interaction terms increases SSE from 144 to 624. The partial F test supports including at least one interaction."@en ;
         cd:position 7 ;
         cd:scriptResource ex:l10-media-nested .
 
     ex:l10-material-6-formula-nested a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Partial F comparison for a retained interaction"@en ;
+        dct:title "Partial F comparison for the interaction terms"@en ;
         cd:position 8 ;
         cd:scriptResource ex:l10-formula-nested .
 
@@ -276,7 +270,7 @@
         cd:authoredResource true ;
         dct:references ex:l10-material-6-figure-fit, ex:l10-material-6-formula-fit, ex:l10-material-6-formula-prediction, ex:l10-material-6-formula-residuals, ex:l10-material-6-figure-diagnostics, ex:l10-material-6-formula-intervals, ex:l10-material-6-figure-nested, ex:l10-material-6-formula-nested, ex:l10-material-6-reference-6, ex:l10-material-6-reference-11, ex:l10-material-6-reference-15, ex:l10-material-6-reference-16, ex:l10-material-6-reference-19 ;
         dct:title "Fit and check the reactor model"@en ;
-        cd:body "At pH 7 sample a fresh reactor for each run and record its concentration reduction. The twelve corner values in standard order are (43, 46, 49), (51, 54, 57), (55, 58, 61) and (79, 82, 85), in percent. The mean at a condition averages independent preparations. The three C2 markers share one factor position and differ only in response height.\n\nThe signs in [[ref:ex:l10-material-6-figure-fit]] make the temperature calculation concrete. The six high-temperature responses total 408 and the low-temperature responses total 312. Their dot product with the temperature column is 96. [[ref:ex:l10-material-6-formula-fit]] divides by twelve because all four squared column lengths are twelve and the cross-products vanish. The four signed sums are 720, 96, 120 and 48; the fitted coefficients are 60, 8, 10 and 4. The denominator and orthogonality depend on the balanced corner design.\n\n[[ref:ex:l10-material-6-formula-prediction]] predicts 54% for C2, where temperature is 40 °C and time is 10 min. Measured concentrations convert to reductions 51, 54 and 57% at that setting. The first run has residual −3 pp. [[ref:ex:l10-material-6-formula-residuals]] gives SSE 72 pp² and MSE 9 pp² with eight error degrees of freedom. Here that spread is entirely within corners, since the model uses a coefficient for each independent corner direction.\n\n[[ref:ex:l10-material-6-figure-diagnostics]] marks the same C2-R1 residual on both charts. The separately planned centre runs 57, 60 and 63% have mean 60%, matching the prediction at this setting. This is a local held-out check, not evidence about every interior point. The centre runs never enter the twelve-run fit.\n\nThe estimated covariance in [[ref:ex:l10-material-6-formula-intervals]] gives an estimated coefficient standard error of 0.866 pp, and a standard error of 1.732 pp for each two-level contrast. The three effects are 16, 20 and 8 pp. Their individual 95% intervals exclude zero under the ordinary independent homoskedastic normal-error model and a suitable mean function.\n\nThe comparison in [[ref:ex:l10-material-6-figure-nested]] keeps the same observations and tests whether the full interaction can be removed. [[ref:ex:l10-material-6-formula-nested]] compares 264 pp² to 72 pp² and gives F(1,8) = 21.33, with p about 0.00171. For this single restriction the test equals the squared corresponding t statistic. The reactor fit retains both main terms and the interaction. A weak test result elsewhere would neither prove no practical effect nor justify deleting a parent term. Data-driven selection would make ordinary subsequent intervals exploratory.\n\n**References**\n\n- [[ref:ex:l10-material-6-reference-6]]\n- [[ref:ex:l10-material-6-reference-11]]\n- [[ref:ex:l10-material-6-reference-15]]\n- [[ref:ex:l10-material-6-reference-16]]\n- [[ref:ex:l10-material-6-reference-19]]"@en ;
+        cd:body "At each corner use three fresh reactors and record concentration reduction. In standard order, the eight corner means are 43, 47, 55, 75, 49, 61, 61 and 89%. Within each condition the three synthetic observations are the mean minus 3 pp, the mean, and the mean plus 3 pp.\n\nIn [[ref:ex:l10-material-6-figure-fit]], observations at high temperature total 816 and at low temperature 624. Their difference 192 is the temperature-column cross-product. [[ref:ex:l10-material-6-formula-fit]] divides by 24 because the squared column lengths are 24 and the cross-products between different design columns are zero. The eight signed totals are 1440, 192, 240, 120, 96, 48, 0 and 0, giving coefficients 60, 8, 10, 5, 4, 2, 0 and 0.\n\n[[ref:ex:l10-material-6-formula-prediction]] uses C2 at 40 °C, 10 min and pH 6. The model predicts 47%; the observations are 44, 47 and 50%. The display shows the pH 6 slice of the three-factor regression. [[ref:ex:l10-material-6-formula-residuals]] gives −3 pp for the first run. Across all eight corners, SSE is 144 pp² and MSE is 9 pp² on 16 residual degrees of freedom. The full corner model fits the eight condition means, so this residual spread is within settings.\n\n[[ref:ex:l10-material-6-figure-diagnostics]] shows residuals against fitted values for all corner runs. Two settings have a mean of 61%, so their residual marks overlap. The held-out centre runs measure 57, 60 and 63%, averaging 60%, which agrees with the prediction at the common centre. This is a local check.\n\nIn [[ref:ex:l10-material-6-formula-intervals]], the seven individual effects are 16, 20, 10, 8, 4, 0 and 0 pp. Their standard errors are 1.225 pp and the individual 95% interval half-width is about 2.60 pp. The last two intervals include zero. The calculation uses a suitable mean model with independent, constant-variance normal errors.\n\n[[ref:ex:l10-material-6-figure-nested]] compares the main-effects model with the full interaction model using the same 24 responses. [[ref:ex:l10-material-6-formula-nested]] uses 624 pp² for the reduced SSE and 144 pp² for the full SSE. The result is F(4,16) = 13.33 and p approximately 0.000058. This gives evidence for at least one interaction. The individual intervals point to the products of temperature with time and with pH. When retaining these products, keep their main effects. Treat any model simplification chosen after inspection as exploratory.\n\n**References**\n\n- [[ref:ex:l10-material-6-reference-6]]\n- [[ref:ex:l10-material-6-reference-11]]\n- [[ref:ex:l10-material-6-reference-15]]\n- [[ref:ex:l10-material-6-reference-16]]\n- [[ref:ex:l10-material-6-reference-19]]"@en ;
         cd:hasScriptMaterial ex:l10-material-6-figure-fit, ex:l10-material-6-formula-fit, ex:l10-material-6-formula-prediction, ex:l10-material-6-formula-residuals, ex:l10-material-6-figure-diagnostics, ex:l10-material-6-formula-intervals, ex:l10-material-6-figure-nested, ex:l10-material-6-formula-nested, ex:l10-material-6-reference-6, ex:l10-material-6-reference-11, ex:l10-material-6-reference-15, ex:l10-material-6-reference-16, ex:l10-material-6-reference-19 ;
         cd:position 6 ;
         cd:relatedScene ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy .
@@ -295,7 +289,7 @@
 
     ex:l10-material-7-formula-delta a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Difference of two fitted responses at fixed time"@en ;
+        dct:title "Temperature change at fixed time and pH"@en ;
         cd:position 3 ;
         cd:scriptResource ex:l10-formula-delta .
 
@@ -309,32 +303,32 @@
         cd:authoredResource true ;
         dct:references ex:l10-material-7-formula-units, ex:l10-material-7-figure-delta, ex:l10-material-7-formula-delta, ex:l10-material-7-reference-18 ;
         dct:title "Return to the laboratory"@en ;
-        cd:body "At 20 min and pH 7, one temperature code unit is a 10 K increase and adds 8 pp to the fitted response. Under those same conditions a move from low to high spans two units and adds 16 pp. At 10 and 30 minutes those simple effects are 8 and 24 pp, so their difference is 16 pp, four times the product coefficient. The conventional AB effect is half that difference. The centred physical form in [[ref:ex:l10-material-7-formula-units]] gives slopes in pp per kelvin or per minute at the other factor's centre.\n\nFor a seven-kelvin increase at 20 min, [[ref:ex:l10-material-7-figure-delta]] aligns 30 to 37 °C with coded temperatures 0 to 0.7. The fitted response moves from 60.0 to 65.6%. Its difference is 5.6 percentage points. [[ref:ex:l10-material-7-formula-delta]] compares two predictions in the same pH 7 slice. At 10 min the change is 2.8 pp; at 30 min it is 8.4 pp. These are changes of the fitted mean within the investigated factor ranges. With a pure quadratic term the finite change can also depend on the starting temperature; compare the two full model predictions.\n\n**References**\n\n- [[ref:ex:l10-material-7-reference-18]]"@en ;
+        cd:body "At 20 min and pH 7, one temperature code unit spans 10 K and adds 8 pp to the fitted response. From low to high, two code units add 16 pp under the same conditions. [[ref:ex:l10-material-7-formula-units]] converts all three main effects and both nonzero interactions into centred physical units.\n\nFor a 7 K increase at 20 min and pH 7, [[ref:ex:l10-material-7-figure-delta]] moves from 30 to 37 °C and from temperature code 0 to 0.7. The fitted response moves from 60.0 to 65.6%, a difference of 5.6 pp. [[ref:ex:l10-material-7-formula-delta]] shows that the change depends on both time and pH. At 20 min the corresponding changes at pH 6 and pH 8 are 4.2 and 7.0 pp. These are fitted mean changes inside the studied factor ranges.\n\n**References**\n\n- [[ref:ex:l10-material-7-reference-18]]"@en ;
         cd:hasScriptMaterial ex:l10-material-7-formula-units, ex:l10-material-7-figure-delta, ex:l10-material-7-formula-delta, ex:l10-material-7-reference-18 ;
         cd:position 7 ;
         cd:relatedScene ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional .
 
     ex:l10-material-8-figure-shape a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "A straight and bent slice share sampled endpoints. The two corresponding surfaces share all four corners."@en ;
+        dct:title "At 20 minutes and pH 7, the straight and bent predictions share endpoints. Adding this temperature curvature also preserves all eight corner predictions of the three-factor model."@en ;
         cd:position 1 ;
         cd:scriptResource ex:l10-media-shape .
 
     ex:l10-material-8-figure-center a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "At corners both square columns equal the intercept. A shared centre separates the intercept but leaves the two square columns equal."@en ;
+        dct:title "All three square columns equal one at the corners and all become zero at the centre. The centre separates one overall contrast while the three square columns remain identical."@en ;
         cd:position 2 ;
         cd:scriptResource ex:l10-media-center .
 
     ex:l10-material-8-formula-center a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "The six-term second-order model"@en ;
+        dct:title "Pure quadratic terms in a second-order model"@en ;
         cd:position 3 ;
         cd:scriptResource ex:l10-formula-center .
 
     ex:l10-material-8-figure-three a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Intermediate settings at (0,+1) and (+1,0) separate the square columns. Nine rows identify the six-term model."@en ;
+        dct:title "Midlevel settings for one factor at a time create distinct patterns in the three square columns. Eight corners, the centre and these three face settings identify all ten columns of the quadratic model."@en ;
         cd:position 4 ;
         cd:scriptResource ex:l10-media-three .
 
@@ -354,7 +348,7 @@
         cd:authoredResource true ;
         dct:references ex:l10-material-8-figure-shape, ex:l10-material-8-figure-center, ex:l10-material-8-formula-center, ex:l10-material-8-figure-three, ex:l10-material-8-reference-9, ex:l10-material-8-reference-10 ;
         dct:title "Plan for curvature"@en ;
-        cd:body "As [[ref:ex:l10-material-8-figure-shape]] shows, equal responses at the endpoints may conceal different interior shapes. A bilinear interaction changes slice slopes but leaves each slice straight. A pure square bends the corresponding slices.\n\n[[ref:ex:l10-material-8-formula-center]] adds two pure square columns. In [[ref:ex:l10-material-8-figure-center]] they equal the intercept at the corners, then both drop to zero at the shared centre. The ranks rise from four to five. Opposite quadratic coefficients can cancel in the centre contrast, so agreement at the midpoint does not establish global linearity. With one predictor, three distinct levels can identify a quadratic; if there is only one observation per level, no error degrees of freedom remain.\n\nIn [[ref:ex:l10-material-8-figure-three]], the two edge midpoints (0,+1) and (+1,0) separate the square columns. All nine combinations make the six model columns independent. The raw square columns are not orthogonal to the intercept, so the corner shortcut XᵀX = nI does not apply to this raw design. Choose repetitions and checks separately. To transfer the procedure to ESI-MS, define the ion and response first, justify the settings and plan which model features to assess.\n\n**References**\n\n- [[ref:ex:l10-material-8-reference-9]]\n- [[ref:ex:l10-material-8-reference-10]]"@en ;
+        cd:body "As [[ref:ex:l10-material-8-figure-shape]] shows, a straight and a curved response can agree at the temperature endpoints. A pure temperature square term can bend the curve while the adjusted intercept keeps all eight corner predictions fixed.\n\nThe ten-term second-order model in [[ref:ex:l10-material-8-formula-center]] includes the intercept, three main effects, three pairwise interactions and three pure squares. [[ref:ex:l10-material-8-figure-center]] shows that the squares are all one at the corners and all zero at the common centre. The rank rises from seven to eight, with only one additional curvature contrast.\n\n[[ref:ex:l10-material-8-figure-three]] places one factor at its midlevel and the other two high for each of three face settings. Different square columns become zero. The corners, centre and three face settings make the ten-column model full rank. Choosing repeat runs, checking the model and comparing prediction precision are separate decisions. For ESI-MS, first define the target ion, response and relevant factor ranges.\n\n**References**\n\n- [[ref:ex:l10-material-8-reference-9]]\n- [[ref:ex:l10-material-8-reference-10]]"@en ;
         cd:hasScriptMaterial ex:l10-material-8-figure-shape, ex:l10-material-8-figure-center, ex:l10-material-8-formula-center, ex:l10-material-8-figure-three, ex:l10-material-8-reference-9, ex:l10-material-8-reference-10 ;
         cd:position 8 ;
         cd:relatedScene ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit .

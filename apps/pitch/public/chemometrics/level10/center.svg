@@ -1,98 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="center" data-teaching-stage-mode="exclusive">
-<title>At corners both square columns equal the intercept. A shared centre separates the intercept but leaves the two square columns equal.</title>
+<title>All three square columns equal one at the corners and all become zero at the centre. The centre separates one overall contrast while the three square columns remain identical.</title>
 <g data-svg-stage="0" display="none">
-<rect x="184" y="39" width="112" height="330" rx="7" fill="#697883" fill-opacity="0.16" stroke="#697883" stroke-width="2"/>
-<rect x="701" y="39" width="256" height="330" rx="7" fill="#5c3a98" fill-opacity="0.16" stroke="#5c3a98" stroke-width="2"/>
-<text x="110.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
-<text x="240.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">1</text>
-<text x="370.0" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">xT</text>
-<text x="500.0" y="68" font-size="26" text-anchor="middle" fill="#a14518" font-weight="700">xt</text>
-<text x="630.0" y="68" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="700">xT xt</text>
-<text x="760.0" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">xT²</text>
-<text x="890.0" y="68" font-size="26" text-anchor="middle" fill="#a14518" font-weight="700">xt²</text>
-<line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
-<text x="110.0" y="126" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
-<text x="240.0" y="126" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="370.0" y="126" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
-<text x="500.0" y="126" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">−1</text>
-<text x="630.0" y="126" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">+1</text>
-<text x="760.0" y="126" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="890.0" y="126" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="45" y1="138" x2="955" y2="138" stroke="#697883" stroke-width="1" />
-<text x="110.0" y="184" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
-<text x="240.0" y="184" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="370.0" y="184" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
-<text x="500.0" y="184" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">−1</text>
-<text x="630.0" y="184" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">−1</text>
-<text x="760.0" y="184" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="890.0" y="184" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="45" y1="196" x2="955" y2="196" stroke="#697883" stroke-width="1" />
-<text x="110.0" y="242" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
-<text x="240.0" y="242" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="370.0" y="242" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
-<text x="500.0" y="242" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">+1</text>
-<text x="630.0" y="242" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">−1</text>
-<text x="760.0" y="242" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="890.0" y="242" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="45" y1="254" x2="955" y2="254" stroke="#697883" stroke-width="1" />
-<text x="110.0" y="300" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
-<text x="240.0" y="300" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="370.0" y="300" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
-<text x="500.0" y="300" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">+1</text>
-<text x="630.0" y="300" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">+1</text>
-<text x="760.0" y="300" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="890.0" y="300" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<text x="500" y="433" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">Both square columns equal the intercept · rank 4 of 6</text>
+<text x="145.5" y="92" font-size="25" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="322.5" y="92" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">1</text>
+<text x="499.5" y="92" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">xT²</text>
+<text x="676.5" y="92" font-size="25" text-anchor="middle" fill="#a14518" font-weight="700">xt²</text>
+<text x="853.5" y="92" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">xpH²</text>
+<line x1="57" y1="109" x2="942" y2="109" stroke="#697883" stroke-width="2" />
+<text x="145.5" y="149" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Each corner</text>
+<text x="322.5" y="149" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="149" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="676.5" y="149" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="853.5" y="149" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<text x="500" y="386" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">Three identical square columns at the corners</text>
 </g>
 <g data-svg-stage="1">
-<rect x="701" y="39" width="256" height="330" rx="7" fill="#5c3a98" fill-opacity="0.16" stroke="#5c3a98" stroke-width="2"/>
-<text x="110.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
-<text x="240.0" y="68" font-size="26" text-anchor="middle" fill="currentColor" font-weight="700">1</text>
-<text x="370.0" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">xT</text>
-<text x="500.0" y="68" font-size="26" text-anchor="middle" fill="#a14518" font-weight="700">xt</text>
-<text x="630.0" y="68" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="700">xT xt</text>
-<text x="760.0" y="68" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">xT²</text>
-<text x="890.0" y="68" font-size="26" text-anchor="middle" fill="#a14518" font-weight="700">xt²</text>
-<line x1="45" y1="85" x2="955" y2="85" stroke="#697883" stroke-width="2" />
-<text x="110.0" y="126" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
-<text x="240.0" y="126" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="370.0" y="126" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
-<text x="500.0" y="126" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">−1</text>
-<text x="630.0" y="126" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">+1</text>
-<text x="760.0" y="126" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="890.0" y="126" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="45" y1="138" x2="955" y2="138" stroke="#697883" stroke-width="1" />
-<text x="110.0" y="184" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
-<text x="240.0" y="184" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="370.0" y="184" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
-<text x="500.0" y="184" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">−1</text>
-<text x="630.0" y="184" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">−1</text>
-<text x="760.0" y="184" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="890.0" y="184" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="45" y1="196" x2="955" y2="196" stroke="#697883" stroke-width="1" />
-<text x="110.0" y="242" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
-<text x="240.0" y="242" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="370.0" y="242" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
-<text x="500.0" y="242" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">+1</text>
-<text x="630.0" y="242" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">−1</text>
-<text x="760.0" y="242" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="890.0" y="242" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="45" y1="254" x2="955" y2="254" stroke="#697883" stroke-width="1" />
-<text x="110.0" y="300" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
-<text x="240.0" y="300" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="370.0" y="300" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
-<text x="500.0" y="300" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">+1</text>
-<text x="630.0" y="300" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">+1</text>
-<text x="760.0" y="300" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="890.0" y="300" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="45" y1="312" x2="955" y2="312" stroke="#697883" stroke-width="1" />
-<text x="110.0" y="358" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">Centre</text>
-<text x="240.0" y="358" font-size="26" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="370.0" y="358" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
-<text x="500.0" y="358" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
-<text x="630.0" y="358" font-size="26" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
-<text x="760.0" y="358" font-size="26" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
-<text x="890.0" y="358" font-size="26" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
-<text x="500" y="433" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">Centre: both squares drop to zero together · rank 5 of 6</text>
+<text x="145.5" y="92" font-size="25" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="322.5" y="92" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">1</text>
+<text x="499.5" y="92" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">xT²</text>
+<text x="676.5" y="92" font-size="25" text-anchor="middle" fill="#a14518" font-weight="700">xt²</text>
+<text x="853.5" y="92" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">xpH²</text>
+<line x1="57" y1="109" x2="942" y2="109" stroke="#697883" stroke-width="2" />
+<text x="145.5" y="149" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Each corner</text>
+<text x="322.5" y="149" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="149" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="676.5" y="149" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="853.5" y="149" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<line x1="57" y1="161" x2="942" y2="161" stroke="#697883" stroke-width="1" />
+<text x="145.5" y="206" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Centre</text>
+<text x="322.5" y="206" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="206" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
+<text x="676.5" y="206" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
+<text x="853.5" y="206" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
+<text x="500" y="386" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">All three squares drop together at the centre</text>
+<text x="500" y="433" font-size="23" text-anchor="middle" fill="#13677e" font-weight="700">The centre supports one overall curvature contrast</text>
 </g>
 </svg>

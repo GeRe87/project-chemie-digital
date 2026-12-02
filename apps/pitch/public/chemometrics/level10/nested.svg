@@ -1,78 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="nested" data-teaching-stage-mode="exclusive">
-<title>The additive and interaction models use the same twelve observations. SSE falls from 264 to 72; the partial test supports retaining the product term.</title>
+<title>The main-effects and full interaction models fit the same twenty-four observations. Removing all four interaction terms increases SSE from 144 to 624. The partial F test supports including at least one interaction.</title>
 <g data-svg-stage="0" display="none">
-<line x1="116" y1="370.0" x2="400.08000000000004" y2="414.52" stroke="#13677e" stroke-width="3" />
-<polygon points="400.1,414.5 389.0,407.7 387.5,417.6" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
-<text x="403.08000000000004" y="407.52" font-size="19" text-anchor="start" fill="#13677e" font-weight="700">T</text>
-<line x1="116" y1="370.0" x2="275.14" y2="269.72" stroke="#5c3a98" stroke-width="3" />
-<polygon points="275.1,269.7 262.3,271.9 267.7,280.3" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
-<text x="278.14" y="262.72" font-size="19" text-anchor="start" fill="#5c3a98" font-weight="700">t</text>
-<line x1="116" y1="370.0" x2="116" y2="155.79999999999998" stroke="#697883" stroke-width="3" />
-<polygon points="116.0,155.8 111.0,167.8 121.0,167.8" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
-<text x="119" y="148.79999999999998" font-size="19" text-anchor="start" fill="#697883" font-weight="700">R (%)</text>
-<polygon points="116.0,353.2 183.0,346.9 219.5,302.9 152.5,309.2" fill="#13677e" stroke="#13677e" fill-opacity="0.12" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="152.5,309.2 219.5,302.9 256.0,258.9 189.0,265.2" fill="#13677e" stroke="#13677e" fill-opacity="0.145" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="189.0,265.2 256.0,258.9 292.5,214.9 225.5,221.2" fill="#13677e" stroke="#13677e" fill-opacity="0.16999999999999998" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="225.5,221.2 292.5,214.9 329.0,170.9 262.0,177.2" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="183.0,346.9 250.0,340.6 286.5,296.6 219.5,302.9" fill="#13677e" stroke="#13677e" fill-opacity="0.145" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="219.5,302.9 286.5,296.6 323.0,252.6 256.0,258.9" fill="#13677e" stroke="#13677e" fill-opacity="0.16999999999999998" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="256.0,258.9 323.0,252.6 359.5,208.6 292.5,214.9" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="292.5,214.9 359.5,208.6 396.0,164.6 329.0,170.9" fill="#13677e" stroke="#13677e" fill-opacity="0.22" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="250.0,340.6 317.0,334.3 353.5,290.3 286.5,296.6" fill="#13677e" stroke="#13677e" fill-opacity="0.16999999999999998" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="286.5,296.6 353.5,290.3 390.0,246.3 323.0,252.6" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="323.0,252.6 390.0,246.3 426.5,202.3 359.5,208.6" fill="#13677e" stroke="#13677e" fill-opacity="0.22" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="359.5,208.6 426.5,202.3 463.0,158.3 396.0,164.6" fill="#13677e" stroke="#13677e" fill-opacity="0.245" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="317.0,334.3 384.0,328.0 420.5,284.0 353.5,290.3" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="353.5,290.3 420.5,284.0 457.0,240.0 390.0,246.3" fill="#13677e" stroke="#13677e" fill-opacity="0.22" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="390.0,246.3 457.0,240.0 493.5,196.0 426.5,202.3" fill="#13677e" stroke="#13677e" fill-opacity="0.245" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="426.5,202.3 493.5,196.0 530.0,152.0 463.0,158.3" fill="#13677e" stroke="#13677e" fill-opacity="0.27" stroke-opacity=".75" stroke-width="2"/>
-<polyline points="116.0,353.2 183.0,346.9 250.0,340.6 317.0,334.3 384.0,328.0" fill="none" stroke="#13677e" stroke-width="4" opacity="1" stroke-linejoin="round"/>
-<polyline points="189.0,265.2 256.0,258.9 323.0,252.6 390.0,246.3 457.0,240.0" fill="none" stroke="#697883" stroke-width="4" opacity="1" stroke-linejoin="round"/>
-<polyline points="262.0,177.2 329.0,170.9 396.0,164.6 463.0,158.3 530.0,152.0" fill="none" stroke="#5c3a98" stroke-width="4" opacity="1" stroke-linejoin="round"/>
-<text x="607" y="143" font-size="27" text-anchor="start" fill="#13677e" font-weight="700">Additive model</text>
-<rect x="607" y="166" width="265" height="25" rx="7" fill="#13677e" fill-opacity="0.16" stroke="#13677e" stroke-width="2"/>
-<text x="881" y="187" font-size="22" text-anchor="start" fill="#13677e" font-weight="400">264</text>
-<text x="607" y="241" font-size="27" text-anchor="start" fill="#5c3a98" font-weight="700">With interaction</text>
-<rect x="607" y="264" width="72" height="25" rx="7" fill="#5c3a98" fill-opacity="0.16" stroke="#5c3a98" stroke-width="2"/>
-<text x="689" y="287" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="400">72</text>
-<text x="607" y="323" font-size="21" text-anchor="start" fill="#697883" font-weight="400">Residual sum of squares (pp²)</text>
+<text x="116" y="111" font-size="30" text-anchor="start" fill="#13677e" font-weight="700">Main effects</text>
+<rect x="116" y="138" width="585" height="42" rx="7" fill="#13677e" fill-opacity="0.16" stroke="#13677e" stroke-width="2"/>
+<text x="724" y="170" font-size="26" text-anchor="start" fill="#13677e" font-weight="400">624 pp²</text>
+<text x="116" y="249" font-size="30" text-anchor="start" fill="#5c3a98" font-weight="700">All interactions</text>
+<rect x="116" y="276" width="135" height="42" rx="7" fill="#5c3a98" fill-opacity="0.16" stroke="#5c3a98" stroke-width="2"/>
+<text x="274" y="308" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">144 pp²</text>
 </g>
 <g data-svg-stage="1">
-<line x1="116" y1="370.0" x2="400.08000000000004" y2="414.52" stroke="#13677e" stroke-width="3" />
-<polygon points="400.1,414.5 389.0,407.7 387.5,417.6" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
-<text x="403.08000000000004" y="407.52" font-size="19" text-anchor="start" fill="#13677e" font-weight="700">T</text>
-<line x1="116" y1="370.0" x2="275.14" y2="269.72" stroke="#5c3a98" stroke-width="3" />
-<polygon points="275.1,269.7 262.3,271.9 267.7,280.3" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
-<text x="278.14" y="262.72" font-size="19" text-anchor="start" fill="#5c3a98" font-weight="700">t</text>
-<line x1="116" y1="370.0" x2="116" y2="155.79999999999998" stroke="#697883" stroke-width="3" />
-<polygon points="116.0,155.8 111.0,167.8 121.0,167.8" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
-<text x="119" y="148.79999999999998" font-size="19" text-anchor="start" fill="#697883" font-weight="700">R (%)</text>
-<polygon points="116.0,336.4 183.0,338.5 219.5,298.7 152.5,300.8" fill="#13677e" stroke="#13677e" fill-opacity="0.12" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="152.5,300.8 219.5,298.7 256.0,258.9 189.0,265.2" fill="#13677e" stroke="#13677e" fill-opacity="0.145" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="189.0,265.2 256.0,258.9 292.5,219.1 225.5,229.6" fill="#13677e" stroke="#13677e" fill-opacity="0.16999999999999998" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="225.5,229.6 292.5,219.1 329.0,179.3 262.0,194.0" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="183.0,338.5 250.0,340.6 286.5,296.6 219.5,298.7" fill="#13677e" stroke="#13677e" fill-opacity="0.145" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="219.5,298.7 286.5,296.6 323.0,252.6 256.0,258.9" fill="#13677e" stroke="#13677e" fill-opacity="0.16999999999999998" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="256.0,258.9 323.0,252.6 359.5,208.6 292.5,219.1" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="292.5,219.1 359.5,208.6 396.0,164.6 329.0,179.3" fill="#13677e" stroke="#13677e" fill-opacity="0.22" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="250.0,340.6 317.0,342.7 353.5,294.5 286.5,296.6" fill="#13677e" stroke="#13677e" fill-opacity="0.16999999999999998" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="286.5,296.6 353.5,294.5 390.0,246.3 323.0,252.6" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="323.0,252.6 390.0,246.3 426.5,198.1 359.5,208.6" fill="#13677e" stroke="#13677e" fill-opacity="0.22" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="359.5,208.6 426.5,198.1 463.0,149.9 396.0,164.6" fill="#13677e" stroke="#13677e" fill-opacity="0.245" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="317.0,342.7 384.0,344.8 420.5,292.4 353.5,294.5" fill="#13677e" stroke="#13677e" fill-opacity="0.195" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="353.5,294.5 420.5,292.4 457.0,240.0 390.0,246.3" fill="#13677e" stroke="#13677e" fill-opacity="0.22" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="390.0,246.3 457.0,240.0 493.5,187.6 426.5,198.1" fill="#13677e" stroke="#13677e" fill-opacity="0.245" stroke-opacity=".75" stroke-width="2"/>
-<polygon points="426.5,198.1 493.5,187.6 530.0,135.2 463.0,149.9" fill="#13677e" stroke="#13677e" fill-opacity="0.27" stroke-opacity=".75" stroke-width="2"/>
-<polyline points="116.0,336.4 183.0,338.5 250.0,340.6 317.0,342.7 384.0,344.8" fill="none" stroke="#13677e" stroke-width="4" opacity="1" stroke-linejoin="round"/>
-<polyline points="189.0,265.2 256.0,258.9 323.0,252.6 390.0,246.3 457.0,240.0" fill="none" stroke="#697883" stroke-width="4" opacity="1" stroke-linejoin="round"/>
-<polyline points="262.0,194.0 329.0,179.3 396.0,164.6 463.0,149.9 530.0,135.2" fill="none" stroke="#5c3a98" stroke-width="4" opacity="1" stroke-linejoin="round"/>
-<text x="607" y="143" font-size="27" text-anchor="start" fill="#13677e" font-weight="700">Additive model</text>
-<rect x="607" y="166" width="265" height="25" rx="7" fill="#13677e" fill-opacity="0.16" stroke="#13677e" stroke-width="2"/>
-<text x="881" y="187" font-size="22" text-anchor="start" fill="#13677e" font-weight="400">264</text>
-<text x="607" y="241" font-size="27" text-anchor="start" fill="#5c3a98" font-weight="700">With interaction</text>
-<rect x="607" y="264" width="72" height="25" rx="7" fill="#5c3a98" fill-opacity="0.16" stroke="#5c3a98" stroke-width="2"/>
-<text x="689" y="287" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="400">72</text>
-<text x="607" y="323" font-size="21" text-anchor="start" fill="#697883" font-weight="400">Residual sum of squares (pp²)</text>
-<text x="607" y="396" font-size="26" text-anchor="start" fill="#a14518" font-weight="700">F(1,8) = 21.33 · p ≈ 0.00171</text>
+<text x="116" y="111" font-size="30" text-anchor="start" fill="#13677e" font-weight="700">Main effects</text>
+<rect x="116" y="138" width="585" height="42" rx="7" fill="#13677e" fill-opacity="0.16" stroke="#13677e" stroke-width="2"/>
+<text x="724" y="170" font-size="26" text-anchor="start" fill="#13677e" font-weight="400">624 pp²</text>
+<text x="116" y="249" font-size="30" text-anchor="start" fill="#5c3a98" font-weight="700">All interactions</text>
+<rect x="116" y="276" width="135" height="42" rx="7" fill="#5c3a98" fill-opacity="0.16" stroke="#5c3a98" stroke-width="2"/>
+<text x="274" y="308" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">144 pp²</text>
+<text x="116" y="396" font-size="30" text-anchor="start" fill="#a14518" font-weight="700">F(4,16) = 13.33    ·    p ≈ 0.000058</text>
 </g>
 </svg>

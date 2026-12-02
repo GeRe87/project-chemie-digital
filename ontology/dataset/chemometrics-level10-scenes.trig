@@ -166,7 +166,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-line-heading, ex:l10-item-line-media, ex:l10-item-line-formula ;
         cd:hasSource ex:l10-source-teaching ;
-        cd:narration "Vary temperature from 20 to 40 °C at 20 min and pH 7. Fit a straight line to the five runs. The fitted response is 60% at 30 °C and rises by 0.8 percentage points per K. The vertical segments show the residuals. The factorial analysis later uses a separate twelve-run dataset."@en ;
+        cd:narration "Vary temperature from 20 to 40 °C at 20 min and pH 7. Fit a straight line to the five runs. The fitted response is 60% at 30 °C and rises by 0.8 percentage points per K. The vertical segments show the residuals. The factorial analysis later uses a separate dataset at eight corner settings."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-interaction-heading a cd:SceneItem ;
@@ -453,38 +453,6 @@
         cd:narration "Start with one run at each corner. Add the common centre, with every factor at its midlevel. Apply the midpoint idea to all factors at once: compare the centre mean with the corner mean to check for overall curvature. Three separate preparations at the centre give two degrees of freedom for pure error there. Using this scatter across the design assumes a common variance. Three is a planning choice. For three factors this gives eleven runs. A single curvature contrast does not resolve individual squared terms."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
-    ex:l10-item-slice-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-slice .
-
-    ex:l10-item-slice-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-slice .
-
-    ex:l10-item-slice-reference-3 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-3 .
-
-    ex:l10-scene-slice a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-slice-heading, ex:l10-item-slice-media, ex:l10-item-slice-reference-3 ;
-        cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
-        cd:narration "From now on pH is held at 7. Crossing five temperature and five time levels, each with three runs, costs 75 runs. Crossing two levels of each plus three centre checks costs 15. This comparison keeps pH and the number of factors fixed."@en ;
-        cd:teachingSceneType cd:ExplorationSlide .
-
     ex:l10-item-coding-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
@@ -524,7 +492,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-coding-heading, ex:l10-item-coding-media, ex:l10-item-coding-formula, ex:l10-item-coding-reference-2 ;
         cd:hasSource ex:l10-source-2, ex:l10-source-teaching ;
-        cd:narration "Subtract the centre and divide by the half-span. One temperature code unit is 10 K and one time code unit is 10 min. The response remains expressed in percent."@en ;
+        cd:narration "Use all three factors. Choose 20 and 40 degrees for temperature, 10 and 30 minutes for reaction time and pH 6 and 8. Code each low, midpoint and high as minus one, zero and plus one."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-corners-heading a cd:SceneItem ;
@@ -556,7 +524,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-corners-heading, ex:l10-item-corners-media, ex:l10-item-corners-reference-3 ;
         cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
-        cd:narration "The selected location C3 is 20 °C and 30 min at pH 7. The same row holds the codes −1 and +1. A varies fastest in standard order."@en ;
+        cd:narration "A row lists all three settings. C2 is 40 °C at 10 min and pH 6, or plus one, minus one and minus one. Temperature varies fastest in standard order, then time, then pH."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-intercept-heading a cd:SceneItem ;
@@ -588,7 +556,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-intercept-heading, ex:l10-item-intercept-media, ex:l10-item-intercept-reference-2 ;
         cd:hasSource ex:l10-source-2, ex:l10-source-teaching ;
-        cd:narration "The plan specifies settings and rows. Choosing an intercept adds a column of ones to represent the common model term. These ones are not another experimental setting."@en ;
+        cd:narration "An intercept contributes a column of ones to the same eight rows. It is the fitted response at the common centre in the coded model."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-matrix-heading a cd:SceneItem ;
@@ -614,7 +582,7 @@
         cd:position 3 ;
         cd:selectionPath "cd:latex" ;
         cd:selectsResource ex:l10-formula-matrix ;
-        cd:revealAtStage 1 ;
+        cd:revealAtStage 2 ;
         cd:revealOn ex:l10-media-matrix .
 
     ex:l10-item-matrix-reference-3 a cd:SceneItem ;
@@ -630,7 +598,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-matrix-heading, ex:l10-item-matrix-media, ex:l10-item-matrix-formula, ex:l10-item-matrix-reference-3 ;
         cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
-        cd:narration "The interaction column is the rowwise product of temperature and time codes. For C3 the product is −1. A complete three-factor model would have columns 1, A, B, C, AB, AC, BC and ABC."@en ;
+        cd:narration "Multiply pairs of factor codes to form temperature by time, temperature by pH and time by pH. Multiply all three for the three-way interaction. The eight distinct settings give eight independent model columns."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-order-heading a cd:SceneItem ;
@@ -662,7 +630,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-order-heading, ex:l10-item-order-media, ex:l10-item-order-reference-4 ;
         cd:hasSource ex:l10-source-4, ex:l10-source-teaching ;
-        cd:narration "Standard order labels the combinations. Randomize the twelve independent corner runs. Interleave three planned centre checks to observe the interior over time. Each run starts with a new reactor preparation."@en ;
+        cd:narration "Plan three independent preparations at each corner and three separate checks at the centre, for 27 runs. Randomize the 24 corner preparations and interleave centre checks to observe possible time drift."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-observations-heading a cd:SceneItem ;
@@ -686,7 +654,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-observations-heading, ex:l10-item-observations-media ;
         cd:hasSource ex:l10-source-teaching ;
-        cd:narration "Each row is an independent reactor preparation at one specified end time. The three C2 preparations share a factor position and a model row. Their response heights are 51, 54 and 57%. Three other preparations at the centre are held aside for checking."@en ;
+        cd:narration "Each observation is a fresh preparation. The three runs at C2 share their temperature, time and pH codes. The reductions are 44, 47 and 50 percent."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-fit-heading a cd:SceneItem ;
@@ -728,7 +696,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-fit-heading, ex:l10-item-fit-media, ex:l10-item-fit-formula, ex:l10-item-fit-reference-3 ;
         cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
-        cd:narration "Balance gives XᵀX = 12I₄. At high temperature the six values sum to 408, and at low temperature they sum to 312. The signed difference is 96; dividing by twelve gives 8 pp per code unit. The four cross-products are 720, 96, 120 and 48, giving 60, 8, 10 and 4."@en ;
+        cd:narration "The high-temperature observations total 816 and the low-temperature observations 624. Their signed difference is 192. Dividing by 24 gives 8. All eight columns are orthogonal with squared length 24, including the intercept."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-prediction-heading a cd:SceneItem ;
@@ -770,7 +738,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-prediction-heading, ex:l10-item-prediction-media, ex:l10-item-prediction-formula, ex:l10-item-prediction-reference-16 ;
         cd:hasSource ex:l10-source-16, ex:l10-source-teaching ;
-        cd:narration "C2 uses 40 °C and 10 min, hence +1, −1 and −1 in the model columns. The fit gives 60 + 8 − 10 − 4 = 54%. The independently observed C2 values are 51, 54 and 57%."@en ;
+        cd:narration "Evaluate the three-factor model at the three C2 codes. The fit predicts 47 percent at 40 °C and 10 min at pH 6. The plot is the pH 6 slice of the fitted output over the three-factor space."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-residuals-heading a cd:SceneItem ;
@@ -812,7 +780,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-residuals-heading, ex:l10-item-residuals-media, ex:l10-item-residuals-formula, ex:l10-item-residuals-reference-11 ;
         cd:hasSource ex:l10-source-11, ex:l10-source-teaching ;
-        cd:narration "C2-R1 gives 51 − 54 = −3 pp. All four cells have residuals −3, 0, +3. SSE is 72 pp²; with 12 observations and four coefficients, MSE is 9 pp² on eight error df. The corner-fit residuals are pure within-condition error here."@en ;
+        cd:narration "C2-R1 gives 44 minus 47, or minus 3 percentage points. At each corner the residuals are minus three, zero and plus three. SSE is 144 on 16 residual degrees of freedom, so MSE is 9. These residuals measure variation within settings."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-diagnostics-heading a cd:SceneItem ;
@@ -844,7 +812,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-diagnostics-heading, ex:l10-item-diagnostics-media, ex:l10-item-diagnostics-reference-11 ;
         cd:hasSource ex:l10-source-11, ex:l10-source-teaching ;
-        cd:narration "The linked observation C2-R1 has the same residual in each plot. All four sampled settings have a fitted cell mean. The three separately planned centre values 57, 60 and 63% average 60%, the fitted prediction at the centre. This is one local check, with no claim about unobserved interior settings."@en ;
+        cd:narration "Plot all 24 fitted observations, highlighting C2-R1. Two settings have the same fitted value and their marks overlap. The held-out centre runs give 57, 60 and 63 percent. Their average matches the model prediction of 60 percent at the centre. This is a local check."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-intervals-heading a cd:SceneItem ;
@@ -884,7 +852,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-intervals-heading, ex:l10-item-intervals-media, ex:l10-item-intervals-formula, ex:l10-item-intervals-reference-6 ;
         cd:hasSource ex:l10-source-6, ex:l10-source-teaching ;
-        cd:narration "At the two coded levels the estimates are 16, 20 and 8 pp. Their standard errors are 1.732 pp, with eight error df. The individual 95% intervals all exclude zero. They presume independent, normally distributed, constant-variance errors and a suitable mean model."@en ;
+        cd:narration "The seven signed factorial effects are 16, 20, 10, 8, 4, zero and zero percentage points. The individual 95% intervals have half-width about 2.60 percentage points on sixteen residual degrees of freedom. Time by pH and the three-way term have intervals containing zero."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-nested-heading a cd:SceneItem ;
@@ -934,7 +902,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-nested-heading, ex:l10-item-nested-media, ex:l10-item-nested-formula, ex:l10-item-nested-reference-15, ex:l10-item-nested-reference-19 ;
         cd:hasSource ex:l10-source-15, ex:l10-source-19, ex:l10-source-teaching ;
-        cd:narration "On the same 12 runs, the additive SSE is 264 and the full SSE is 72. The extra mean square is 192/1 and the full residual mean square is 72/8. F(1,8) = 21.33, p ≈ 0.00171. In this one-restriction comparison F equals t squared. Retain the product term in the reactor model."@en ;
+        cd:narration "Compare main effects alone with the full interaction model using the same 24 responses. SSE falls from 624 to 144. The partial F statistic is 13.33 on four and sixteen degrees of freedom, with p approximately 0.000058. This gives evidence for at least one interaction."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-hierarchy-heading a cd:SceneItem ;
@@ -966,7 +934,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-hierarchy-heading, ex:l10-item-hierarchy-media, ex:l10-item-hierarchy-reference-19 ;
         cd:hasSource ex:l10-source-19, ex:l10-source-teaching ;
-        cd:narration "A temperature effect is meaningful at a specified time. The product term changes it across times. Retain temperature and time as parent terms. A high p-value would not prove negligible effect or justify deleting a parent. Data-driven simplification is exploratory."@en ;
+        cd:narration "The individual intervals point to temperature by time and temperature by pH. Keep their parent main effects when retaining these products. The joint F test alone cannot identify the responsible products. Treat data-driven pruning as exploratory."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-units-heading a cd:SceneItem ;
@@ -1008,7 +976,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-units-heading, ex:l10-item-units-media, ex:l10-item-units-formula, ex:l10-item-units-reference-18 ;
         cd:hasSource ex:l10-source-18, ex:l10-source-teaching ;
-        cd:narration "A code step of one corresponds to 10 K. At 20 min and pH 7, a 10 K increase changes the prediction by +8 pp, or 0.8 pp/K. At those same settings the increase from low to high spans two code units and gives +16 pp. The centred coefficients in physical units are 0.8 pp/K, 1 pp/min and 0.04 pp/(K·min)."@en ;
+        cd:narration "A code step of one corresponds to 10 K. At 20 min and pH 7, a 10 K increase changes the prediction by +8 pp, or 0.8 pp/K. At those same settings the increase from low to high spans two code units and gives +16 pp. The physical-unit formula contains all three main effects and both nonzero interactions."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-delta-heading a cd:SceneItem ;
@@ -1082,7 +1050,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-conditional-heading, ex:l10-item-conditional-media, ex:l10-item-conditional-reference-14 ;
         cd:hasSource ex:l10-source-14, ex:l10-source-teaching ;
-        cd:narration "At pH 7, the same horizontal 7 K shift yields 2.8 pp at 10 min, 5.6 pp at 20 min and 8.4 pp at 30 min. The temperature slope differs across the three time slices. In each case compare two fitted values within the studied range."@en ;
+        cd:narration "At 20 min the temperature increase gives 4.2, 5.6 and 7.0 percentage points at pH 6, 7 and 8. The table then varies time as well. This lets us see how both factors change the temperature effect."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-shape-heading a cd:SceneItem ;
@@ -1114,7 +1082,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-shape-heading, ex:l10-item-shape-media, ex:l10-item-shape-reference-9 ;
         cd:hasSource ex:l10-source-9, ex:l10-source-teaching ;
-        cd:narration "Different mean curves can share the two endpoints of a fixed-time slice. The two surfaces illustrate this with equal corner values. An interaction changes straight section slopes, whereas a pure quadratic term bends the sections."@en ;
+        cd:narration "At the common time and pH, two curves can share the sampled temperature endpoints. A pure squared term can bend the response while preserving all eight fitted corner values."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-center-heading a cd:SceneItem ;
@@ -1162,7 +1130,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-center-heading, ex:l10-item-center-media, ex:l10-item-center-formula, ex:l10-item-center-reference-9, ex:l10-item-center-reference-12 ;
         cd:hasSource ex:l10-source-9, ex:l10-source-12, ex:l10-source-teaching ;
-        cd:narration "At each corner [1, xT², xt²] is [1, 1, 1]; at the shared centre it becomes [1, 0, 0]. The whole six-column matrix goes from rank 4 to 5. The two quadratic columns remain identical and opposite curvatures can cancel. In the one-factor case three distinct levels do identify a quadratic, but three observations have zero error df."@en ;
+        cd:narration "All three pure square columns equal one at the corners and all become zero at the centre. The centre adds one independent curvature contrast. Separate square coefficients remain confounded."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-three-heading a cd:SceneItem ;
@@ -1202,7 +1170,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-three-heading, ex:l10-item-three-media, ex:l10-item-three-reference-9, ex:l10-item-three-reference-10 ;
         cd:hasSource ex:l10-source-9, ex:l10-source-10, ex:l10-source-teaching ;
-        cd:narration "Cross all three levels of temperature and time at pH 7. At code (0,+1) the squares are (0,1), while (+1,0) has (1,0). The complete 9×6 matrix has rank 6. Replication remains a separate choice."@en ;
+        cd:narration "Set one factor to its midpoint while holding the other two high. At these three face settings exactly one square becomes zero at a time. Together with the corners and centre, they distinguish the three square terms in the ten-column second-order model."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-exit-heading a cd:SceneItem ;
@@ -1234,6 +1202,6 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-exit-heading, ex:l10-item-exit-media, ex:l10-item-exit-reference-1 ;
         cd:hasSource ex:l10-source-1, ex:l10-source-teaching ;
-        cd:narration "To estimate the change in reactor reduction at a stated time and pH, cross the chosen temperature and time levels with independent repeats and check the model. To distinguish pure curvatures use intermediate levels. Transfer the question to ESI-MS and identify its own response and factor ranges."@en ;
+        cd:narration "To estimate the change in reactor reduction, state the time and pH of interest, cross all three factor levels, repeat independently and check the model. To distinguish pure curvatures, add intermediate settings. Transfer the question to ESI-MS and define its own response and factor ranges."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 }

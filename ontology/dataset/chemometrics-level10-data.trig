@@ -10,110 +10,194 @@
         skos:prefLabel "C1-R1"@en ;
         cd:position 1 ;
         cd:numericValue "1"^^xsd:decimal ;
-        cd:pairedValue "43"^^xsd:decimal .
+        cd:pairedValue "40"^^xsd:decimal .
 
     ex:l10-c1-r2 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C1-R2"@en ;
         cd:position 2 ;
         cd:numericValue "1"^^xsd:decimal ;
-        cd:pairedValue "46"^^xsd:decimal .
+        cd:pairedValue "43"^^xsd:decimal .
 
     ex:l10-c1-r3 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C1-R3"@en ;
         cd:position 3 ;
         cd:numericValue "1"^^xsd:decimal ;
-        cd:pairedValue "49"^^xsd:decimal .
+        cd:pairedValue "46"^^xsd:decimal .
 
     ex:l10-c2-r1 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C2-R1"@en ;
         cd:position 4 ;
         cd:numericValue "2"^^xsd:decimal ;
-        cd:pairedValue "51"^^xsd:decimal .
+        cd:pairedValue "44"^^xsd:decimal .
 
     ex:l10-c2-r2 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C2-R2"@en ;
         cd:position 5 ;
         cd:numericValue "2"^^xsd:decimal ;
-        cd:pairedValue "54"^^xsd:decimal .
+        cd:pairedValue "47"^^xsd:decimal .
 
     ex:l10-c2-r3 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C2-R3"@en ;
         cd:position 6 ;
         cd:numericValue "2"^^xsd:decimal ;
-        cd:pairedValue "57"^^xsd:decimal .
+        cd:pairedValue "50"^^xsd:decimal .
 
     ex:l10-c3-r1 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C3-R1"@en ;
         cd:position 7 ;
         cd:numericValue "3"^^xsd:decimal ;
-        cd:pairedValue "55"^^xsd:decimal .
+        cd:pairedValue "52"^^xsd:decimal .
 
     ex:l10-c3-r2 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C3-R2"@en ;
         cd:position 8 ;
         cd:numericValue "3"^^xsd:decimal ;
-        cd:pairedValue "58"^^xsd:decimal .
+        cd:pairedValue "55"^^xsd:decimal .
 
     ex:l10-c3-r3 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C3-R3"@en ;
         cd:position 9 ;
         cd:numericValue "3"^^xsd:decimal ;
-        cd:pairedValue "61"^^xsd:decimal .
+        cd:pairedValue "58"^^xsd:decimal .
 
     ex:l10-c4-r1 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C4-R1"@en ;
         cd:position 10 ;
         cd:numericValue "4"^^xsd:decimal ;
-        cd:pairedValue "79"^^xsd:decimal .
+        cd:pairedValue "72"^^xsd:decimal .
 
     ex:l10-c4-r2 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C4-R2"@en ;
         cd:position 11 ;
         cd:numericValue "4"^^xsd:decimal ;
-        cd:pairedValue "82"^^xsd:decimal .
+        cd:pairedValue "75"^^xsd:decimal .
 
     ex:l10-c4-r3 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "C4-R3"@en ;
         cd:position 12 ;
         cd:numericValue "4"^^xsd:decimal ;
-        cd:pairedValue "85"^^xsd:decimal .
+        cd:pairedValue "78"^^xsd:decimal .
+
+    ex:l10-c5-r1 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C5-R1"@en ;
+        cd:position 13 ;
+        cd:numericValue "5"^^xsd:decimal ;
+        cd:pairedValue "46"^^xsd:decimal .
+
+    ex:l10-c5-r2 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C5-R2"@en ;
+        cd:position 14 ;
+        cd:numericValue "5"^^xsd:decimal ;
+        cd:pairedValue "49"^^xsd:decimal .
+
+    ex:l10-c5-r3 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C5-R3"@en ;
+        cd:position 15 ;
+        cd:numericValue "5"^^xsd:decimal ;
+        cd:pairedValue "52"^^xsd:decimal .
+
+    ex:l10-c6-r1 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C6-R1"@en ;
+        cd:position 16 ;
+        cd:numericValue "6"^^xsd:decimal ;
+        cd:pairedValue "58"^^xsd:decimal .
+
+    ex:l10-c6-r2 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C6-R2"@en ;
+        cd:position 17 ;
+        cd:numericValue "6"^^xsd:decimal ;
+        cd:pairedValue "61"^^xsd:decimal .
+
+    ex:l10-c6-r3 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C6-R3"@en ;
+        cd:position 18 ;
+        cd:numericValue "6"^^xsd:decimal ;
+        cd:pairedValue "64"^^xsd:decimal .
+
+    ex:l10-c7-r1 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C7-R1"@en ;
+        cd:position 19 ;
+        cd:numericValue "7"^^xsd:decimal ;
+        cd:pairedValue "58"^^xsd:decimal .
+
+    ex:l10-c7-r2 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C7-R2"@en ;
+        cd:position 20 ;
+        cd:numericValue "7"^^xsd:decimal ;
+        cd:pairedValue "61"^^xsd:decimal .
+
+    ex:l10-c7-r3 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C7-R3"@en ;
+        cd:position 21 ;
+        cd:numericValue "7"^^xsd:decimal ;
+        cd:pairedValue "64"^^xsd:decimal .
+
+    ex:l10-c8-r1 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C8-R1"@en ;
+        cd:position 22 ;
+        cd:numericValue "8"^^xsd:decimal ;
+        cd:pairedValue "86"^^xsd:decimal .
+
+    ex:l10-c8-r2 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C8-R2"@en ;
+        cd:position 23 ;
+        cd:numericValue "8"^^xsd:decimal ;
+        cd:pairedValue "89"^^xsd:decimal .
+
+    ex:l10-c8-r3 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C8-R3"@en ;
+        cd:position 24 ;
+        cd:numericValue "8"^^xsd:decimal ;
+        cd:pairedValue "92"^^xsd:decimal .
 
     ex:l10-reactor-corners a cd:Dataset ;
         cd:authoredResource true ;
         skos:prefLabel "Synthetic reactor corner observations"@en ;
-        cd:body "numericValue identifies the condition C1–C4 in standard order. pairedValue is target-analyte concentration reduction in percent at pH 7. C1 is 20 °C and 10 min; C2 is 40 °C and 10 min; C3 is 20 °C and 30 min; C4 is 40 °C and 30 min. Each row represents one independent reactor preparation in this synthetic teaching case."@en ;
-        cd:hasObservation ex:l10-c1-r1, ex:l10-c1-r2, ex:l10-c1-r3, ex:l10-c2-r1, ex:l10-c2-r2, ex:l10-c2-r3, ex:l10-c3-r1, ex:l10-c3-r2, ex:l10-c3-r3, ex:l10-c4-r1, ex:l10-c4-r2, ex:l10-c4-r3 .
+        cd:body "numericValue identifies C1–C8: temperature (20 or 40 °C) varies fastest, then time (10 or 30 min), then pH (6 or 8). pairedValue is target-analyte concentration reduction in percent. Each row represents one independent reactor preparation in this synthetic teaching case."@en ;
+        cd:hasObservation ex:l10-c1-r1, ex:l10-c1-r2, ex:l10-c1-r3, ex:l10-c2-r1, ex:l10-c2-r2, ex:l10-c2-r3, ex:l10-c3-r1, ex:l10-c3-r2, ex:l10-c3-r3, ex:l10-c4-r1, ex:l10-c4-r2, ex:l10-c4-r3, ex:l10-c5-r1, ex:l10-c5-r2, ex:l10-c5-r3, ex:l10-c6-r1, ex:l10-c6-r2, ex:l10-c6-r3, ex:l10-c7-r1, ex:l10-c7-r2, ex:l10-c7-r3, ex:l10-c8-r1, ex:l10-c8-r2, ex:l10-c8-r3 .
 
     ex:l10-centre-r1 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "centre-r1"@en ;
         cd:position 1 ;
-        cd:numericValue "5"^^xsd:decimal ;
+        cd:numericValue "9"^^xsd:decimal ;
         cd:pairedValue "57"^^xsd:decimal .
 
     ex:l10-centre-r2 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "centre-r2"@en ;
         cd:position 2 ;
-        cd:numericValue "5"^^xsd:decimal ;
+        cd:numericValue "9"^^xsd:decimal ;
         cd:pairedValue "60"^^xsd:decimal .
 
     ex:l10-centre-r3 a cd:Observation ;
         cd:authoredResource true ;
         skos:prefLabel "centre-r3"@en ;
         cd:position 3 ;
-        cd:numericValue "5"^^xsd:decimal ;
+        cd:numericValue "9"^^xsd:decimal ;
         cd:pairedValue "63"^^xsd:decimal .
 
     ex:l10-reactor-centre a cd:Dataset ;

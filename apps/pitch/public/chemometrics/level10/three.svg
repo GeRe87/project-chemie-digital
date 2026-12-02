@@ -1,346 +1,87 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-group="three" data-teaching-stage-mode="exclusive">
-<title>Intermediate settings at (0,+1) and (+1,0) separate the square columns. Nine rows identify the six-term model.</title>
+<title>Midlevel settings for one factor at a time create distinct patterns in the three square columns. Eight corners, the centre and these three face settings identify all ten columns of the quadratic model.</title>
 <g data-svg-stage="0" display="none">
-<text x="131" y="54" font-size="24" text-anchor="middle" fill="#13677e" font-weight="700">Complete 3² grid</text>
-<circle cx="43" cy="310" r="11" fill="#697883" />
-<text x="43" y="340" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(−1,−1)</text>
-<circle cx="124" cy="310" r="10" fill="none" stroke="#697883" stroke-width="3"/>
-<text x="124" y="340" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(0,−1)</text>
-<circle cx="205" cy="310" r="11" fill="#697883" />
-<text x="205" y="340" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(+1,−1)</text>
-<circle cx="43" cy="222" r="10" fill="none" stroke="#697883" stroke-width="3"/>
-<text x="43" y="252" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(−1,0)</text>
-<circle cx="124" cy="222" r="11" fill="#697883" />
-<text x="124" y="252" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(0,0)</text>
-<circle cx="205" cy="222" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
-<text x="205" y="252" font-size="17" text-anchor="middle" fill="#13677e" font-weight="400">(+1,0)</text>
-<circle cx="43" cy="134" r="11" fill="#697883" />
-<text x="43" y="164" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(−1,+1)</text>
-<circle cx="124" cy="134" r="10" fill="none" stroke="#a14518" stroke-width="3"/>
-<text x="124" y="164" font-size="17" text-anchor="middle" fill="#a14518" font-weight="400">(0,+1)</text>
-<circle cx="205" cy="134" r="11" fill="#697883" />
-<text x="205" y="164" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(+1,+1)</text>
-<text x="347.85714285714283" y="60" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
-<text x="443.57142857142856" y="60" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">1</text>
-<text x="539.2857142857142" y="60" font-size="20" text-anchor="middle" fill="#13677e" font-weight="700">xT</text>
-<text x="635.0" y="60" font-size="20" text-anchor="middle" fill="#a14518" font-weight="700">xt</text>
-<text x="730.7142857142858" y="60" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="700">xT xt</text>
-<text x="826.4285714285714" y="60" font-size="20" text-anchor="middle" fill="#13677e" font-weight="700">xT²</text>
-<text x="922.1428571428571" y="60" font-size="20" text-anchor="middle" fill="#a14518" font-weight="700">xt²</text>
-<line x1="300" y1="77" x2="970" y2="77" stroke="#697883" stroke-width="2" />
-<text x="347.85714285714283" y="97" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(−1, −1)</text>
-<text x="443.57142857142856" y="97" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="97" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
-<text x="635.0" y="97" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">−1</text>
-<text x="730.7142857142858" y="97" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">+1</text>
-<text x="826.4285714285714" y="97" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="922.1428571428571" y="97" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="300" y1="109" x2="970" y2="109" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="134" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(0, −1)</text>
-<text x="443.57142857142856" y="134" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
-</text>
-<text x="539.2857142857142" y="134" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">
-</text>
-<text x="635.0" y="134" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">
-</text>
-<text x="730.7142857142858" y="134" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">
-</text>
-<text x="826.4285714285714" y="134" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">
-</text>
-<text x="922.1428571428571" y="134" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">
-</text>
-<line x1="300" y1="146" x2="970" y2="146" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="171" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(+1, −1)</text>
-<text x="443.57142857142856" y="171" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="171" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
-<text x="635.0" y="171" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">−1</text>
-<text x="730.7142857142858" y="171" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">−1</text>
-<text x="826.4285714285714" y="171" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="922.1428571428571" y="171" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="300" y1="183" x2="970" y2="183" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="208" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(−1, 0)</text>
-<text x="443.57142857142856" y="208" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
-</text>
-<text x="539.2857142857142" y="208" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">
-</text>
-<text x="635.0" y="208" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">
-</text>
-<text x="730.7142857142858" y="208" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">
-</text>
-<text x="826.4285714285714" y="208" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">
-</text>
-<text x="922.1428571428571" y="208" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">
-</text>
-<line x1="300" y1="220" x2="970" y2="220" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="245" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(0, 0)</text>
-<text x="443.57142857142856" y="245" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="245" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
-<text x="635.0" y="245" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
-<text x="730.7142857142858" y="245" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
-<text x="826.4285714285714" y="245" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
-<text x="922.1428571428571" y="245" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
-<line x1="300" y1="257" x2="970" y2="257" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="282" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(+1, 0)</text>
-<text x="443.57142857142856" y="282" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
-</text>
-<text x="539.2857142857142" y="282" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">
-</text>
-<text x="635.0" y="282" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">
-</text>
-<text x="730.7142857142858" y="282" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">
-</text>
-<text x="826.4285714285714" y="282" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">
-</text>
-<text x="922.1428571428571" y="282" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">
-</text>
-<line x1="300" y1="294" x2="970" y2="294" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(−1, +1)</text>
-<text x="443.57142857142856" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="319" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
-<text x="635.0" y="319" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">+1</text>
-<text x="730.7142857142858" y="319" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">−1</text>
-<text x="826.4285714285714" y="319" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="922.1428571428571" y="319" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="300" y1="331" x2="970" y2="331" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="356" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(0, +1)</text>
-<text x="443.57142857142856" y="356" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
-</text>
-<text x="539.2857142857142" y="356" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">
-</text>
-<text x="635.0" y="356" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">
-</text>
-<text x="730.7142857142858" y="356" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">
-</text>
-<text x="826.4285714285714" y="356" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">
-</text>
-<text x="922.1428571428571" y="356" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">
-</text>
-<line x1="300" y1="368" x2="970" y2="368" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="393" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(+1, +1)</text>
-<text x="443.57142857142856" y="393" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="393" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
-<text x="635.0" y="393" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">+1</text>
-<text x="730.7142857142858" y="393" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">+1</text>
-<text x="826.4285714285714" y="393" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="922.1428571428571" y="393" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<text x="500" y="445" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">Which new rows would separate the two squares?</text>
+<text x="145.5" y="92" font-size="25" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="322.5" y="92" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">1</text>
+<text x="499.5" y="92" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">xT²</text>
+<text x="676.5" y="92" font-size="25" text-anchor="middle" fill="#a14518" font-weight="700">xt²</text>
+<text x="853.5" y="92" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">xpH²</text>
+<line x1="57" y1="109" x2="942" y2="109" stroke="#697883" stroke-width="2" />
+<text x="145.5" y="149" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Each corner</text>
+<text x="322.5" y="149" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="149" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="676.5" y="149" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="853.5" y="149" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<line x1="57" y1="161" x2="942" y2="161" stroke="#697883" stroke-width="1" />
+<text x="145.5" y="206" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Centre</text>
+<text x="322.5" y="206" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="206" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
+<text x="676.5" y="206" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
+<text x="853.5" y="206" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
+<text x="500" y="439" font-size="24" text-anchor="middle" fill="#5c3a98" font-weight="700">Where could we set just one factor to its midpoint?</text>
 </g>
 <g data-svg-stage="1" display="none">
-<text x="131" y="54" font-size="24" text-anchor="middle" fill="#13677e" font-weight="700">Complete 3² grid</text>
-<circle cx="43" cy="310" r="11" fill="#697883" />
-<text x="43" y="340" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(−1,−1)</text>
-<circle cx="124" cy="310" r="10" fill="none" stroke="#697883" stroke-width="3"/>
-<text x="124" y="340" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(0,−1)</text>
-<circle cx="205" cy="310" r="11" fill="#697883" />
-<text x="205" y="340" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(+1,−1)</text>
-<circle cx="43" cy="222" r="10" fill="none" stroke="#697883" stroke-width="3"/>
-<text x="43" y="252" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(−1,0)</text>
-<circle cx="124" cy="222" r="11" fill="#697883" />
-<text x="124" y="252" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(0,0)</text>
-<circle cx="205" cy="222" r="11" fill="#13677e" />
-<text x="205" y="252" font-size="17" text-anchor="middle" fill="#13677e" font-weight="400">(+1,0)</text>
-<rect x="300" y="257" width="670" height="31" rx="7" fill="#13677e" fill-opacity="0.16" stroke="#13677e" stroke-width="2"/>
-<circle cx="43" cy="134" r="11" fill="#697883" />
-<text x="43" y="164" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(−1,+1)</text>
-<circle cx="124" cy="134" r="11" fill="#a14518" />
-<text x="124" y="164" font-size="17" text-anchor="middle" fill="#a14518" font-weight="400">(0,+1)</text>
-<rect x="300" y="331" width="670" height="31" rx="7" fill="#a14518" fill-opacity="0.16" stroke="#a14518" stroke-width="2"/>
-<circle cx="205" cy="134" r="11" fill="#697883" />
-<text x="205" y="164" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(+1,+1)</text>
-<text x="347.85714285714283" y="60" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
-<text x="443.57142857142856" y="60" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">1</text>
-<text x="539.2857142857142" y="60" font-size="20" text-anchor="middle" fill="#13677e" font-weight="700">xT</text>
-<text x="635.0" y="60" font-size="20" text-anchor="middle" fill="#a14518" font-weight="700">xt</text>
-<text x="730.7142857142858" y="60" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="700">xT xt</text>
-<text x="826.4285714285714" y="60" font-size="20" text-anchor="middle" fill="#13677e" font-weight="700">xT²</text>
-<text x="922.1428571428571" y="60" font-size="20" text-anchor="middle" fill="#a14518" font-weight="700">xt²</text>
-<line x1="300" y1="77" x2="970" y2="77" stroke="#697883" stroke-width="2" />
-<text x="347.85714285714283" y="97" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(−1, −1)</text>
-<text x="443.57142857142856" y="97" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="97" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
-<text x="635.0" y="97" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">−1</text>
-<text x="730.7142857142858" y="97" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">+1</text>
-<text x="826.4285714285714" y="97" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="922.1428571428571" y="97" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="300" y1="109" x2="970" y2="109" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="134" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(0, −1)</text>
-<text x="443.57142857142856" y="134" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
-</text>
-<text x="539.2857142857142" y="134" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">
-</text>
-<text x="635.0" y="134" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">
-</text>
-<text x="730.7142857142858" y="134" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">
-</text>
-<text x="826.4285714285714" y="134" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">
-</text>
-<text x="922.1428571428571" y="134" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">
-</text>
-<line x1="300" y1="146" x2="970" y2="146" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="171" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(+1, −1)</text>
-<text x="443.57142857142856" y="171" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="171" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
-<text x="635.0" y="171" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">−1</text>
-<text x="730.7142857142858" y="171" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">−1</text>
-<text x="826.4285714285714" y="171" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="922.1428571428571" y="171" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="300" y1="183" x2="970" y2="183" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="208" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(−1, 0)</text>
-<text x="443.57142857142856" y="208" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
-</text>
-<text x="539.2857142857142" y="208" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">
-</text>
-<text x="635.0" y="208" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">
-</text>
-<text x="730.7142857142858" y="208" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">
-</text>
-<text x="826.4285714285714" y="208" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">
-</text>
-<text x="922.1428571428571" y="208" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">
-</text>
-<line x1="300" y1="220" x2="970" y2="220" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="245" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(0, 0)</text>
-<text x="443.57142857142856" y="245" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="245" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
-<text x="635.0" y="245" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
-<text x="730.7142857142858" y="245" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
-<text x="826.4285714285714" y="245" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
-<text x="922.1428571428571" y="245" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
-<line x1="300" y1="257" x2="970" y2="257" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="282" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(+1, 0)</text>
-<text x="443.57142857142856" y="282" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="282" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
-<text x="635.0" y="282" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
-<text x="730.7142857142858" y="282" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
-<text x="826.4285714285714" y="282" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="922.1428571428571" y="282" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
-<line x1="300" y1="294" x2="970" y2="294" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(−1, +1)</text>
-<text x="443.57142857142856" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="319" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
-<text x="635.0" y="319" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">+1</text>
-<text x="730.7142857142858" y="319" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">−1</text>
-<text x="826.4285714285714" y="319" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="922.1428571428571" y="319" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="300" y1="331" x2="970" y2="331" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="356" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(0, +1)</text>
-<text x="443.57142857142856" y="356" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="356" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
-<text x="635.0" y="356" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">+1</text>
-<text x="730.7142857142858" y="356" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
-<text x="826.4285714285714" y="356" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
-<text x="922.1428571428571" y="356" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="300" y1="368" x2="970" y2="368" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="393" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(+1, +1)</text>
-<text x="443.57142857142856" y="393" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="393" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
-<text x="635.0" y="393" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">+1</text>
-<text x="730.7142857142858" y="393" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">+1</text>
-<text x="826.4285714285714" y="393" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="922.1428571428571" y="393" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<text x="500" y="445" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">Squares: (0, 1) and (1, 0)</text>
+<text x="145.5" y="92" font-size="25" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="322.5" y="92" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">1</text>
+<text x="499.5" y="92" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">xT²</text>
+<text x="676.5" y="92" font-size="25" text-anchor="middle" fill="#a14518" font-weight="700">xt²</text>
+<text x="853.5" y="92" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">xpH²</text>
+<line x1="57" y1="109" x2="942" y2="109" stroke="#697883" stroke-width="2" />
+<text x="145.5" y="149" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Each corner</text>
+<text x="322.5" y="149" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="149" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="676.5" y="149" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="853.5" y="149" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<line x1="57" y1="161" x2="942" y2="161" stroke="#697883" stroke-width="1" />
+<text x="145.5" y="206" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Centre</text>
+<text x="322.5" y="206" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="206" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
+<text x="676.5" y="206" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
+<text x="853.5" y="206" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
+<line x1="57" y1="218" x2="942" y2="218" stroke="#697883" stroke-width="1" />
+<text x="145.5" y="263" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Temperature midlevel</text>
+<text x="322.5" y="263" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="263" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
+<text x="676.5" y="263" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="853.5" y="263" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<text x="500" y="439" font-size="24" text-anchor="middle" fill="#5c3a98" font-weight="700">Only the temperature square is zero at this new setting</text>
 </g>
 <g data-svg-stage="2">
-<text x="131" y="54" font-size="24" text-anchor="middle" fill="#13677e" font-weight="700">Complete 3² grid</text>
-<circle cx="43" cy="310" r="11" fill="#697883" />
-<text x="43" y="340" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(−1,−1)</text>
-<circle cx="124" cy="310" r="11" fill="#697883" />
-<text x="124" y="340" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(0,−1)</text>
-<circle cx="205" cy="310" r="11" fill="#697883" />
-<text x="205" y="340" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(+1,−1)</text>
-<circle cx="43" cy="222" r="11" fill="#697883" />
-<text x="43" y="252" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(−1,0)</text>
-<circle cx="124" cy="222" r="11" fill="#697883" />
-<text x="124" y="252" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(0,0)</text>
-<circle cx="205" cy="222" r="11" fill="#13677e" />
-<text x="205" y="252" font-size="17" text-anchor="middle" fill="#13677e" font-weight="400">(+1,0)</text>
-<rect x="300" y="257" width="670" height="31" rx="7" fill="#13677e" fill-opacity="0.16" stroke="#13677e" stroke-width="2"/>
-<circle cx="43" cy="134" r="11" fill="#697883" />
-<text x="43" y="164" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(−1,+1)</text>
-<circle cx="124" cy="134" r="11" fill="#a14518" />
-<text x="124" y="164" font-size="17" text-anchor="middle" fill="#a14518" font-weight="400">(0,+1)</text>
-<rect x="300" y="331" width="670" height="31" rx="7" fill="#a14518" fill-opacity="0.16" stroke="#a14518" stroke-width="2"/>
-<circle cx="205" cy="134" r="11" fill="#697883" />
-<text x="205" y="164" font-size="17" text-anchor="middle" fill="#697883" font-weight="400">(+1,+1)</text>
-<text x="347.85714285714283" y="60" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
-<text x="443.57142857142856" y="60" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">1</text>
-<text x="539.2857142857142" y="60" font-size="20" text-anchor="middle" fill="#13677e" font-weight="700">xT</text>
-<text x="635.0" y="60" font-size="20" text-anchor="middle" fill="#a14518" font-weight="700">xt</text>
-<text x="730.7142857142858" y="60" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="700">xT xt</text>
-<text x="826.4285714285714" y="60" font-size="20" text-anchor="middle" fill="#13677e" font-weight="700">xT²</text>
-<text x="922.1428571428571" y="60" font-size="20" text-anchor="middle" fill="#a14518" font-weight="700">xt²</text>
-<line x1="300" y1="77" x2="970" y2="77" stroke="#697883" stroke-width="2" />
-<text x="347.85714285714283" y="97" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(−1, −1)</text>
-<text x="443.57142857142856" y="97" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="97" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
-<text x="635.0" y="97" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">−1</text>
-<text x="730.7142857142858" y="97" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">+1</text>
-<text x="826.4285714285714" y="97" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="922.1428571428571" y="97" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="300" y1="109" x2="970" y2="109" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="134" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(0, −1)</text>
-<text x="443.57142857142856" y="134" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="134" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
-<text x="635.0" y="134" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">−1</text>
-<text x="730.7142857142858" y="134" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
-<text x="826.4285714285714" y="134" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
-<text x="922.1428571428571" y="134" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="300" y1="146" x2="970" y2="146" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="171" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(+1, −1)</text>
-<text x="443.57142857142856" y="171" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="171" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
-<text x="635.0" y="171" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">−1</text>
-<text x="730.7142857142858" y="171" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">−1</text>
-<text x="826.4285714285714" y="171" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="922.1428571428571" y="171" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="300" y1="183" x2="970" y2="183" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="208" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(−1, 0)</text>
-<text x="443.57142857142856" y="208" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="208" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
-<text x="635.0" y="208" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
-<text x="730.7142857142858" y="208" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
-<text x="826.4285714285714" y="208" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="922.1428571428571" y="208" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
-<line x1="300" y1="220" x2="970" y2="220" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="245" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(0, 0)</text>
-<text x="443.57142857142856" y="245" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="245" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
-<text x="635.0" y="245" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
-<text x="730.7142857142858" y="245" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
-<text x="826.4285714285714" y="245" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
-<text x="922.1428571428571" y="245" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
-<line x1="300" y1="257" x2="970" y2="257" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="282" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(+1, 0)</text>
-<text x="443.57142857142856" y="282" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="282" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
-<text x="635.0" y="282" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
-<text x="730.7142857142858" y="282" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
-<text x="826.4285714285714" y="282" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="922.1428571428571" y="282" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
-<line x1="300" y1="294" x2="970" y2="294" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(−1, +1)</text>
-<text x="443.57142857142856" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="319" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">−1</text>
-<text x="635.0" y="319" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">+1</text>
-<text x="730.7142857142858" y="319" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">−1</text>
-<text x="826.4285714285714" y="319" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="922.1428571428571" y="319" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="300" y1="331" x2="970" y2="331" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="356" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(0, +1)</text>
-<text x="443.57142857142856" y="356" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="356" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
-<text x="635.0" y="356" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">+1</text>
-<text x="730.7142857142858" y="356" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
-<text x="826.4285714285714" y="356" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
-<text x="922.1428571428571" y="356" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<line x1="300" y1="368" x2="970" y2="368" stroke="#697883" stroke-width="1" />
-<text x="347.85714285714283" y="393" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">(+1, +1)</text>
-<text x="443.57142857142856" y="393" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
-<text x="539.2857142857142" y="393" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">+1</text>
-<text x="635.0" y="393" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">+1</text>
-<text x="730.7142857142858" y="393" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">+1</text>
-<text x="826.4285714285714" y="393" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
-<text x="922.1428571428571" y="393" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
-<text x="500" y="445" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">Nine conditions · six independent columns</text>
+<text x="145.5" y="92" font-size="25" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="322.5" y="92" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">1</text>
+<text x="499.5" y="92" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">xT²</text>
+<text x="676.5" y="92" font-size="25" text-anchor="middle" fill="#a14518" font-weight="700">xt²</text>
+<text x="853.5" y="92" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">xpH²</text>
+<line x1="57" y1="109" x2="942" y2="109" stroke="#697883" stroke-width="2" />
+<text x="145.5" y="149" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Each corner</text>
+<text x="322.5" y="149" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="149" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="676.5" y="149" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="853.5" y="149" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<line x1="57" y1="161" x2="942" y2="161" stroke="#697883" stroke-width="1" />
+<text x="145.5" y="206" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Centre</text>
+<text x="322.5" y="206" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="206" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
+<text x="676.5" y="206" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
+<text x="853.5" y="206" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
+<line x1="57" y1="218" x2="942" y2="218" stroke="#697883" stroke-width="1" />
+<text x="145.5" y="263" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Temperature midlevel</text>
+<text x="322.5" y="263" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="263" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
+<text x="676.5" y="263" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="853.5" y="263" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<line x1="57" y1="275" x2="942" y2="275" stroke="#697883" stroke-width="1" />
+<text x="145.5" y="320" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Time midlevel</text>
+<text x="322.5" y="320" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="320" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="676.5" y="320" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
+<text x="853.5" y="320" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<line x1="57" y1="332" x2="942" y2="332" stroke="#697883" stroke-width="1" />
+<text x="145.5" y="377" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">pH midlevel</text>
+<text x="322.5" y="377" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="377" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="676.5" y="377" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="853.5" y="377" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
+<text x="500" y="439" font-size="24" text-anchor="middle" fill="#5c3a98" font-weight="700">Different settings separate all three squared terms</text>
 </g>
 </svg>

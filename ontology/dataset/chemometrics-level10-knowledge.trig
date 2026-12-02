@@ -173,18 +173,6 @@
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/centre-plan.svg"^^xsd:anyURI .
 
-    ex:l10-heading-slice a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Make the calculation in one pH slice"@en ;
-        cd:body "Make the calculation in one pH slice"@en .
-
-    ex:l10-media-slice a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "Fixed pH 7 isolates the temperature-time plane. At fixed pH, five levels each with three repeats cost 75, versus 15 for corners plus centre."@en ;
-        cd:hasSource ex:l10-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level10/slice.svg"^^xsd:anyURI .
-
     ex:l10-heading-coding a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Real settings and coded settings"@en ;
@@ -192,7 +180,7 @@
 
     ex:l10-media-coding a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Real and coded scales share positions. One code unit spans 10 kelvin or 10 minutes."@en ;
+        cd:alternativeText "The low, middle and high settings for each of the three factors map to minus one, zero and plus one."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/coding.svg"^^xsd:anyURI .
@@ -204,7 +192,7 @@
 
     ex:l10-media-corners a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "The highlighted point C3 at 20 degrees and 30 minutes points to its fixed row, then codes minus one and plus one are filled."@en ;
+        cd:alternativeText "Temperature varies fastest in standard order, then time, then pH. C2 is 40 degrees, 10 minutes and pH 6, with codes plus one, minus one and minus one."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/corners.svg"^^xsd:anyURI .
@@ -216,19 +204,19 @@
 
     ex:l10-media-intercept a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "At the same four settings, selecting the common intercept fills a column of ones."@en ;
+        cd:alternativeText "The same eight settings each receive a one in the intercept column."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/intercept.svg"^^xsd:anyURI .
 
     ex:l10-heading-matrix a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "How does a change in slope enter X?"@en ;
-        cd:body "How does a change in slope enter X?"@en .
+        skos:prefLabel "How do interactions enter the design matrix?"@en ;
+        cd:body "How do interactions enter the design matrix?"@en .
 
     ex:l10-media-matrix a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "The rowwise product of the existing two codes adds the interaction design column without moving or adding a condition."@en ;
+        cd:alternativeText "Products of the three codes add three pairwise columns and one three-way interaction column. The eight settings remain unchanged."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/matrix.svg"^^xsd:anyURI .
@@ -240,7 +228,7 @@
 
     ex:l10-media-order a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Twelve coded corner runs are randomized. Three planned centre checks are interleaved, with a new preparation for each run."@en ;
+        cd:alternativeText "Randomize twenty-four corner runs and interleave three held-out centre checks. Each run uses a fresh reactor preparation."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/order.svg"^^xsd:anyURI .
@@ -252,19 +240,19 @@
 
     ex:l10-media-observations a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Three independent C2 runs at 40 degrees and 10 minutes have observed reductions 51, 54 and 57 percent. The model rows repeat."@en ;
+        cd:alternativeText "The three C2 runs share their coded settings. Their independently measured reductions are 44, 47 and 50 percent."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/observations.svg"^^xsd:anyURI .
 
     ex:l10-heading-fit a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "How do twelve measurements give a coefficient?"@en ;
-        cd:body "How do twelve measurements give a coefficient?"@en .
+        skos:prefLabel "How do 24 measurements give a coefficient?"@en ;
+        cd:body "How do 24 measurements give a coefficient?"@en .
 
     ex:l10-media-fit a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "The measured high-temperature group totals 408 and the low-temperature group 312. Their difference is 96, yielding a temperature coefficient of 8."@en ;
+        cd:alternativeText "The high-temperature observations total 816 and the low-temperature observations 624. Their difference is 192. Dividing by 24 gives the coefficient 8. Orthogonality gives the same division for each of the eight columns."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/fit.svg"^^xsd:anyURI .
@@ -276,7 +264,7 @@
 
     ex:l10-media-prediction a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "At C2 the model predicts 54 percent at 40 degrees, 10 minutes and pH 7. The filled dots are measured values."@en ;
+        cd:alternativeText "The three-factor model predicts 47 percent at C2, a point on the fixed-pH 6 model slice."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/prediction.svg"^^xsd:anyURI .
@@ -288,7 +276,7 @@
 
     ex:l10-media-residuals a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "The measured value 51 minus fitted value 54 is a residual of minus three percentage points at C2-R1."@en ;
+        cd:alternativeText "C2-R1 has a residual of minus three percentage points. The twenty-four corner runs give a sum of squares of 144 and mean square of 9 on sixteen error degrees of freedom."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/residuals.svg"^^xsd:anyURI .
@@ -300,7 +288,7 @@
 
     ex:l10-media-diagnostics a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "C2-R1 is the orange diamond on both plots. The open purple markers are centre observations held out from fitting."@en ;
+        cd:alternativeText "The residual plot includes all eight settings; points with identical fits and residuals overlap. The three centre checks are held out and average 60 percent, matching the model at the common centre."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/diagnostics.svg"^^xsd:anyURI .
@@ -312,31 +300,31 @@
 
     ex:l10-media-intervals a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "The individual 95 percent confidence intervals are about 12–20, 16–24 and 4–12 percentage points."@en ;
+        cd:alternativeText "Seven factorial effects are estimated. Temperature, time, pH, temperature by time, and temperature by pH have individual intervals excluding zero. Time by pH and the three-way interaction include zero."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/intervals.svg"^^xsd:anyURI .
 
     ex:l10-heading-nested a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "Can we remove the product term?"@en ;
-        cd:body "Can we remove the product term?"@en .
+        skos:prefLabel "Can we remove all the interactions?"@en ;
+        cd:body "Can we remove all the interactions?"@en .
 
     ex:l10-media-nested a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "The additive and interaction models use the same twelve observations. SSE falls from 264 to 72; the partial test supports retaining the product term."@en ;
+        cd:alternativeText "The main-effects and full interaction models fit the same twenty-four observations. Removing all four interaction terms increases SSE from 144 to 624. The partial F test supports including at least one interaction."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/nested.svg"^^xsd:anyURI .
 
     ex:l10-heading-hierarchy a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "Which terms belong with the interaction?"@en ;
-        cd:body "Which terms belong with the interaction?"@en .
+        skos:prefLabel "Which terms belong with the interactions?"@en ;
+        cd:body "Which terms belong with the interactions?"@en .
 
     ex:l10-media-hierarchy a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "An interaction changes the slopes over time. Two arrows link temperature and time as parent terms to the retained interaction."@en ;
+        cd:alternativeText "The individual intervals point to temperature by time and temperature by pH. If these terms are retained, their parent main effects stay in the model."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/hierarchy.svg"^^xsd:anyURI .
@@ -372,7 +360,7 @@
 
     ex:l10-media-conditional a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "At fixed pH 7, apply the same horizontal seven-kelvin temperature step in all three fixed-time slices. The gains are 2.8, 5.6 and 8.4 percentage points."@en ;
+        cd:alternativeText "A seven-kelvin increase changes the fitted reduction by 4.2, 5.6 and 7.0 percentage points at pH 6, 7 and 8 when time is held at 20 minutes. Across all slices the gain depends on both time and pH."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/conditional.svg"^^xsd:anyURI .
@@ -384,19 +372,19 @@
 
     ex:l10-media-shape a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "A straight and bent slice share sampled endpoints. The two corresponding surfaces share all four corners."@en ;
+        cd:alternativeText "At 20 minutes and pH 7, the straight and bent predictions share endpoints. Adding this temperature curvature also preserves all eight corner predictions of the three-factor model."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/shape.svg"^^xsd:anyURI .
 
     ex:l10-heading-center a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "Why does one centre not separate both curvatures?"@en ;
-        cd:body "Why does one centre not separate both curvatures?"@en .
+        skos:prefLabel "Can one centre separate three curvatures?"@en ;
+        cd:body "Can one centre separate three curvatures?"@en .
 
     ex:l10-media-center a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "At corners both square columns equal the intercept. A shared centre separates the intercept but leaves the two square columns equal."@en ;
+        cd:alternativeText "All three square columns equal one at the corners and all become zero at the centre. The centre separates one overall contrast while the three square columns remain identical."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/center.svg"^^xsd:anyURI .
@@ -408,7 +396,7 @@
 
     ex:l10-media-three a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Intermediate settings at (0,+1) and (+1,0) separate the square columns. Nine rows identify the six-term model."@en ;
+        cd:alternativeText "Midlevel settings for one factor at a time create distinct patterns in the three square columns. Eight corners, the centre and these three face settings identify all ten columns of the quadratic model."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/three.svg"^^xsd:anyURI .
@@ -468,7 +456,7 @@
         dct:identifier "l10-reference-3" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri3331.htm> ;
         dct:title "Two-level full factorial designs"@en ;
-        cd:supportsResource ex:l10-reference-3, ex:l10-scene-count, ex:l10-scene-cross, ex:l10-scene-slice, ex:l10-scene-corners, ex:l10-scene-matrix, ex:l10-scene-fit .
+        cd:supportsResource ex:l10-reference-3, ex:l10-scene-count, ex:l10-scene-cross, ex:l10-scene-corners, ex:l10-scene-matrix, ex:l10-scene-fit .
 
     ex:l10-reference-4 a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -670,5 +658,5 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l10-synthetic-reactor-v1" ;
         dct:title "Original synthetic reactor illustrations and measurements"@en ;
-        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-design-terms, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-cross, ex:l10-media-corner-models, ex:l10-media-centre-plan, ex:l10-media-slice, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-design-terms, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan, ex:l10-scene-slice, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit .
+        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-design-terms, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-cross, ex:l10-media-corner-models, ex:l10-media-centre-plan, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-design-terms, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit .
 }
