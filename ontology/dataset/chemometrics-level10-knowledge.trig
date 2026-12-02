@@ -96,7 +96,7 @@
 
     ex:l10-media-cube a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Grey dots first show the input settings. In the second view, circle, diamond and square markers encode low, medium and high illustrative responses. The vertical axis is pH, and the middle plane fixes pH at 7."@en ;
+        cd:alternativeText "A grid of five levels each for temperature, time and pH gives 125 settings. The highlighted middle layer fixes pH at 7. A colour bar maps illustrative concentration reductions from 40 to 85 percent."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/cube.svg"^^xsd:anyURI .

@@ -240,7 +240,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-cube-heading, ex:l10-item-cube-media ;
         cd:hasSource ex:l10-source-teaching ;
-        cd:narration "The vertical axis adds pH as an input. The grey dots show settings. The next view encodes example responses as low, medium or high using colour and shape. The highlighted slice fixes pH at 7."@en ;
+        cd:narration "Choose five levels each of temperature, time and pH. Each dot is one of the resulting 125 settings. The middle layer fixes pH at 7. Colours show illustrative concentration reductions on a continuous scale."@en ;
         cd:teachingSceneType cd:ExplorationSlide .
 
     ex:l10-item-count-heading a cd:SceneItem ;
