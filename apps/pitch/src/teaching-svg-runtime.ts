@@ -17,6 +17,7 @@ const attributes = new Set(["viewBox", "x", "y", "x1", "x2", "y1", "y2", "cx", "
 
 export function safeSvgAttribute(name: string, value: string): boolean {
   if (name === "lang") return value === "de" || value === "en";
+  if (name === "data-drawing-style") return value === "whiteboard";
   if (name === "data-portrait-viewbox") return /^0 0 [1-9]\d{0,3} [1-9]\d{0,3}$/u.test(value);
   if (name === "data-zoom-center") return /^\d{1,4} \d{1,4}$/u.test(value);
   if (name === "data-svg-continuity-source" || name === "data-svg-continuity-slot") {

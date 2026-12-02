@@ -1,3 +1,17 @@
+@font-face {
+  font-family: "Patrick Hand";
+  src: url("./fonts/patrick-hand-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+.reveal .slides section:has(.teaching-svg[data-drawing-style="whiteboard"]) {
+  --pcd-world-panel-bg: light-dark(#fcfdfc, #111b26);
+  --pcd-world-panel-scroll-bg: var(--pcd-world-panel-bg);
+  background-color: var(--pcd-world-panel-bg);
+}
+
 /* Reuse the diagram frame without forcing a diagram layout on a chart or image. */
 .reveal .slides section[data-source-path-id="ex:path-talk-environmental-health-2026"] {
   border: 1px solid var(--pcd-world-panel-border);

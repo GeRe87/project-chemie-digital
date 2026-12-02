@@ -121,7 +121,10 @@ export function mountTeachingSvgContinuity(root: HTMLElement, deck: SvgContinuit
     const stage = doc.createElementNS(pair.from.svg.namespaceURI!, "svg") as SVGSVGElement;
     stage.classList.add("teaching-svg", "teaching-svg-continuity-stage");
     stage.setAttribute("lang", pair.from.svg.getAttribute("lang") ?? "de");
-    stage.setAttribute("font-family", getComputedStyle(pair.from.shape).fontFamily);
+    const drawingStyle = getComputedStyle(pair.from.shape);
+    stage.setAttribute("font-family", drawingStyle.fontFamily);
+    stage.setAttribute("stroke-linecap", drawingStyle.strokeLinecap);
+    stage.setAttribute("stroke-linejoin", drawingStyle.strokeLinejoin);
     const figure = withoutPlacement(pair.from.shape);
     figure.style.transform = cssMatrix(start);
     stage.append(figure);

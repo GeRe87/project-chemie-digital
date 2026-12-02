@@ -1,10 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 573" data-portrait-viewbox="0 0 385 746" font-family="system-ui, sans-serif">
-  <rect x="0" y="0" width="1180" height="573" rx="18" fill="light-dark(#f1f7fa, #0c1a2a)" data-portrait-transform="translate(0 0) scale(0.326272 1.302)"/>
-  <g fill="none" stroke="light-dark(#c8dce8, #243e56)" stroke-width="1" data-portrait-transform="translate(5 7) scale(0.5)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 573" data-portrait-viewbox="0 0 385 746" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="light-dark(#c8dce8, #37526a)" stroke-opacity=".48" stroke-width="1" data-portrait-transform="translate(5 7) scale(0.5)">
     <path d="M40 95h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706"/>
     <path d="M64 59v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476"/>
   </g>
-  <g fill="light-dark(#35586e, #a8c4d9)" font-size="17" font-weight="700">
+  <g fill="light-dark(#35586e, #a8c4d9)" font-size="22" font-weight="700">
     <g data-portrait-transform="translate(-15 -12) scale(1)">
       <text x="40" y="38" lang="de">LABORGRUNDRISS</text><text x="40" y="38" lang="en" opacity="0">LAB FLOOR PLAN</text>
     </g>
@@ -15,24 +14,26 @@
   <g>
     <title>Presentation build steps</title>
     <g data-svg-continuity-source="laboratory-floor-plan" data-portrait-transform="translate(5 7) scale(0.5)">
-      <g fill="light-dark(#e1edf4, #152c42)" opacity=".8">
+      <g fill="light-dark(#e1edf4, #152c42)" opacity=".52">
         <rect x="45" y="64" width="244" height="220"/>
         <rect x="45" y="291" width="244" height="239"/>
         <rect x="397" y="64" width="346" height="153"/>
         <rect x="397" y="221" width="346" height="161"/>
         <rect x="397" y="386" width="346" height="144"/>
       </g>
-      <g fill="none" stroke="light-dark(#58798f, #6b879f)" stroke-width="5" stroke-linecap="square">
-        <path d="M315 533H40V59h708v474H373M290 61v87m0 54v168m0 53v108M40 287h250m103-226v32m0 53v107m0 53v112m0 53v61m0-314h355M393 384h355"/>
+      <g fill="none" stroke="light-dark(#496f85, #83abc0)" stroke-width="4.3">
+        <path d="M315 533Q177 532 41 534L39 285 40 59Q218 61 391 58T748 60L747 293 749 533Q563 534 373 533"/>
+        <path d="M290 61L289 147M290 202Q288 281 290 370M289 423L290 530M41 288Q173 286 289 287"/>
+        <path d="M393 61L392 93M393 146Q392 201 394 253M392 306L394 418M393 470L392 532M393 219Q566 216 746 218M393 384Q572 381 747 385"/>
       </g>
       <g fill="none" stroke="light-dark(#7993a6, #516f86)" stroke-width="2">
         <path d="M315 533v-57a57 57 0 0 1 57 57M290 148h-54a54 54 0 0 0 54 54M290 370h-53a53 53 0 0 0 53 53M393 93h52a52 52 0 0 1-52 53m0 107h52a52 52 0 0 1-52 53m0 112h52a52 52 0 0 1-52 53"/>
       </g>
-      <g fill="light-dark(#395e75, #789bb4)" font-size="18" font-weight="650">
+      <g fill="light-dark(#395e75, #a9c5d6)" font-size="22" font-weight="650">
         <text x="62" y="95" lang="de">Probenvorbereitung</text><text x="62" y="95" lang="en" opacity="0">Sample preparation</text>
         <text x="62" y="321" lang="de">Arbeitsplätze</text><text x="62" y="321" lang="en" opacity="0">Workstations</text>
       </g>
-      <g fill="light-dark(#c3d8e6, #29485f)" stroke="light-dark(#7891a4, #55738a)" stroke-width="2">
+      <g fill="light-dark(#cfdee9, #29485f)" stroke="light-dark(#7891a4, #55738a)" stroke-width="1.7">
         <rect x="65" y="112" width="143" height="42" rx="3"/>
         <rect x="65" y="112" width="42" height="138" rx="3"/>
         <rect x="155" y="199" width="75" height="46" rx="3"/>
@@ -104,16 +105,15 @@
       </g>
       <path d="M650 131H774l29-21h22" fill="none" stroke="light-dark(#006e83, #55e4f3)" stroke-width="2" stroke-linejoin="round" data-portrait-transform="translate(0 0) scale(0)"/>
       <g data-portrait-transform="translate(-680 250) scale(0.875)">
-      <rect x="825" y="58" width="325" height="143" rx="12" fill="light-dark(#ffffff, #18354b)" stroke="light-dark(#006e83, #55e4f3)" stroke-width="2"/>
-      <rect x="843" y="70" width="91" height="26" rx="6" fill="light-dark(#006e83, #55e4f3)"/>
-      <text x="855" y="89" fill="light-dark(#ffffff, #081728)" font-family="monospace" font-size="16" font-weight="700">ID:0021</text>
-      <g fill="light-dark(#405b71, #a9c5d6)" font-size="17">
+      <path d="M825 70v110" stroke="light-dark(#006e83, #55e4f3)" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="843" y="89" fill="light-dark(#006e83, #55e4f3)" font-family="monospace" font-size="17" font-weight="700">ID:0021</text>
+      <g fill="light-dark(#405b71, #a9c5d6)" font-size="21">
         <text x="843" y="123" lang="de">Typ</text><text x="843" y="123" lang="en" opacity="0">Type</text>
         <text x="843" y="149" lang="de">Hersteller</text><text x="843" y="149" lang="en" opacity="0">Vendor</text>
         <text x="843" y="177" lang="de">Rohdaten</text><text x="843" y="177" lang="en" opacity="0">Raw data</text>
         <text x="1037" y="177" lang="de">Datei</text><text x="1037" y="177" lang="en" opacity="0">File</text>
       </g>
-      <g fill="light-dark(#112a40, #f3f9ff)" font-size="22" font-weight="700">
+      <g fill="light-dark(#112a40, #f3f9ff)" font-size="26" font-weight="700">
         <text x="948" y="123">HPLC–MS/MS</text>
         <text x="948" y="149">SCIEX (MS)</text>
       </g>
@@ -133,16 +133,15 @@
       </g>
       <path d="M650 297H774l29-21h22" fill="none" stroke="light-dark(#994600, #ffbf75)" stroke-width="2" stroke-linejoin="round" data-portrait-transform="translate(0 0) scale(0)"/>
       <g data-portrait-transform="translate(-680 250) scale(0.875)">
-      <rect x="825" y="224" width="325" height="143" rx="12" fill="light-dark(#ffffff, #18354b)" stroke="light-dark(#994600, #ffbf75)" stroke-width="2"/>
-      <rect x="843" y="236" width="91" height="26" rx="6" fill="light-dark(#994600, #ffbf75)"/>
-      <text x="855" y="255" fill="light-dark(#ffffff, #081728)" font-family="monospace" font-size="16" font-weight="700">ID:0022</text>
-      <g fill="light-dark(#405b71, #a9c5d6)" font-size="17">
+      <path d="M825 236v110" stroke="light-dark(#994600, #ffbf75)" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="843" y="255" fill="light-dark(#994600, #ffbf75)" font-family="monospace" font-size="17" font-weight="700">ID:0022</text>
+      <g fill="light-dark(#405b71, #a9c5d6)" font-size="21">
         <text x="843" y="289" lang="de">Typ</text><text x="843" y="289" lang="en" opacity="0">Type</text>
         <text x="843" y="315" lang="de">Hersteller</text><text x="843" y="315" lang="en" opacity="0">Vendor</text>
         <text x="843" y="343" lang="de">Rohdaten</text><text x="843" y="343" lang="en" opacity="0">Raw data</text>
         <text x="1037" y="343" lang="de">Datei</text><text x="1037" y="343" lang="en" opacity="0">File</text>
       </g>
-      <g fill="light-dark(#112a40, #f3f9ff)" font-size="22" font-weight="700">
+      <g fill="light-dark(#112a40, #f3f9ff)" font-size="26" font-weight="700">
         <text x="948" y="289">LC–HRMS</text>
         <text x="948" y="315">Thermo Scientific</text>
       </g>
@@ -162,16 +161,15 @@
       </g>
       <path d="M650 463H774l29-21h22" fill="none" stroke="light-dark(#68459a, #c6a9ff)" stroke-width="2" stroke-linejoin="round" data-portrait-transform="translate(0 0) scale(0)"/>
       <g data-portrait-transform="translate(-680 250) scale(0.875)">
-      <rect x="825" y="390" width="325" height="143" rx="12" fill="light-dark(#ffffff, #18354b)" stroke="light-dark(#68459a, #c6a9ff)" stroke-width="2"/>
-      <rect x="843" y="402" width="91" height="26" rx="6" fill="light-dark(#68459a, #c6a9ff)"/>
-      <text x="855" y="421" fill="light-dark(#ffffff, #081728)" font-family="monospace" font-size="16" font-weight="700">ID:0023</text>
-      <g fill="light-dark(#405b71, #a9c5d6)" font-size="17">
+      <path d="M825 402v110" stroke="light-dark(#68459a, #c6a9ff)" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="843" y="421" fill="light-dark(#68459a, #c6a9ff)" font-family="monospace" font-size="17" font-weight="700">ID:0023</text>
+      <g fill="light-dark(#405b71, #a9c5d6)" font-size="21">
         <text x="843" y="455" lang="de">Typ</text><text x="843" y="455" lang="en" opacity="0">Type</text>
         <text x="843" y="481" lang="de">Hersteller</text><text x="843" y="481" lang="en" opacity="0">Vendor</text>
         <text x="843" y="509" lang="de">Rohdaten</text><text x="843" y="509" lang="en" opacity="0">Raw data</text>
         <text x="1037" y="509" lang="de">Ordner</text><text x="1037" y="509" lang="en" opacity="0">Folder</text>
       </g>
-      <g fill="light-dark(#112a40, #f3f9ff)" font-size="22" font-weight="700">
+      <g fill="light-dark(#112a40, #f3f9ff)" font-size="26" font-weight="700">
         <text x="948" y="455">GC–MS</text>
         <text x="948" y="481">Agilent</text>
       </g>
@@ -179,7 +177,7 @@
       </g>
     </g>
   </g>
-  <g fill="light-dark(#466279, #8faec5)" font-size="16" data-portrait-transform="translate(-659 264) scale(0.85)">
+  <g fill="light-dark(#466279, #8faec5)" font-size="18" data-portrait-transform="translate(-659 264) scale(0.85)">
     <text x="825" y="550" lang="de">Beispiele für proprietäre Herstellerformate</text><text x="825" y="550" lang="en" opacity="0">Examples of proprietary vendor formats</text>
   </g>
 </svg>
