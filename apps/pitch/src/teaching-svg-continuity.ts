@@ -79,6 +79,7 @@ export function mountTeachingSvgContinuity(root: HTMLElement, deck: SvgContinuit
     if (!from) continue;
     const clone = withoutPlacement(from.shape);
     clone.removeAttribute("data-svg-continuity-source");
+    clone.removeAttribute("data-svg-continuity-slot");
     slot.append(clone);
     const to = { ...target, shape: clone };
     from.shape.setAttribute("data-svg-continuity-artwork", key);

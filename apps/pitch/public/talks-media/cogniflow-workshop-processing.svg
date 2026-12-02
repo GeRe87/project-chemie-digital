@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 527" data-portrait-viewbox="0 0 385 645" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+  <g>
+    <title>Presentation build steps</title>
+    <g>
+      <g data-portrait-transform="translate(-7 -6) scale(0.65)" >
+      <g data-svg-continuity-slot="workflow-run" data-svg-continuity-source="workflow-run" transform="translate(53 61) scale(1.31)"/>
+      <g data-svg-continuity-fallback="" transform="translate(53 61) scale(1.31)"><path d="M2 4q32-3 62-2l1 39-63 2Z" fill="light-dark(#d5b9ff, #654095)" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="3"/>
+      <path d="M10 15l4 4 7-8m-11 20 4 4 8-8m7-12 26-1m-26 16 24-1" fill="none" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="2.6"/></g>
+      <text x="156" y="91" lang="de" fill="light-dark(#66409e, #d6b2ff)" font-size="30" font-weight="750">J-042 wartet auf Rechenkapazität</text><text x="156" y="91" lang="en" opacity="0" fill="light-dark(#66409e, #d6b2ff)" font-size="30" font-weight="750">J-042 waits for compute capacity</text>
+      <text x="159" y="125" font-family="monospace" font-size="18" font-weight="650" fill="light-dark(#66409e, #d6b2ff)">P-014</text>
+      <text x="234" y="125" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="24">Pipeline ausgewählt</text><text x="234" y="125" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="24">Pipeline selected</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(-483 83) scale(0.65)" >
+      <text x="790" y="87" lang="de" fill="light-dark(#007047, #77edaa)" font-size="28" font-weight="750">Rechenplatz frei</text><text x="790" y="87" lang="en" opacity="0" fill="light-dark(#007047, #77edaa)" font-size="28" font-weight="750">Compute slot available</text>
+      <path data-portrait-transform="translate(0 0) scale(0)" d="M655 92q53-4 110-2m-11-7 11 7-11 8" fill="none" stroke="light-dark(#007047, #77edaa)" stroke-width="3.6" />
+      <text x="790" y="125" lang="de" fill="light-dark(#007047, #77edaa)" font-size="25">Run R-042 startet</text><text x="790" y="125" lang="en" opacity="0" fill="light-dark(#007047, #77edaa)" font-size="25">Run R-042 starts</text>
+      </g>
+      <path data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)" d="M58 93v35m-7-8 7 8 7-8" fill="none" stroke="light-dark(#007047, #77edaa)" stroke-width="2.3" />
+      <g data-portrait-transform="translate(0 80) scale(0.64)" >
+
+      <text x="49" y="216" lang="de" fill="light-dark(#39274d, #f0deff)" font-size="30" font-weight="750">Pipeline P-014</text><text x="49" y="216" lang="en" opacity="0" fill="light-dark(#39274d, #f0deff)" font-size="30" font-weight="750">Pipeline P-014</text>
+      <text x="49" y="270" font-family="monospace" font-size="18" font-weight="650" fill="light-dark(#a74417, #ffb175)">01</text>
+      <g transform="translate(49 293)"><g stroke="light-dark(#a74417, #ffb175)" stroke-width="2.8">
+      <path d="M3 2q20-2 37-1l17 17 1 54-56 2Z" fill="light-dark(#ffc771, #9a541e)"/>
+      <path d="M40 1l-1 18 18-1M12 32q17-2 34-1M12 43l34-1m-33 11 24-1" fill="none"/>
+      </g></g>
+      <text x="49" y="402" lang="de" fill="light-dark(#a74417, #ffb175)" font-size="29" font-weight="750">Rohdaten einlesen</text><text x="49" y="402" lang="en" opacity="0" fill="light-dark(#a74417, #ffb175)" font-size="29" font-weight="750">Read raw data</text>
+      <text x="49" y="435" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="22">Proprietäre Eingabedatei</text><text x="49" y="435" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="22">Proprietary input file</text>
+      <text x="49" y="466" font-family="monospace" font-size="18" font-weight="650" fill="light-dark(#a74417, #ffb175)">probe_021.wiff</text>
+
+
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(-19 80) scale(0.64)" >
+
+
+      <text x="345" y="270" font-family="monospace" font-size="18" font-weight="650" fill="light-dark(#006e83, #63dfed)">02</text>
+      <g transform="translate(345 293)"><path d="M0 60l66-1M5 59q8-1 15-4 8-41 19-43 9 26 12 39 5 7 14 7" fill="none" stroke="light-dark(#006e83, #63dfed)" stroke-width="3"/><path d="M19 58q14-55 20-46 6 6 15 43Z" fill="light-dark(#90f0d7, #237f68)" opacity=".72"/></g>
+      <text x="345" y="402" lang="de" fill="light-dark(#006e83, #63dfed)" font-size="29" font-weight="750">Peaks integrieren</text><text x="345" y="402" lang="en" opacity="0" fill="light-dark(#006e83, #63dfed)" font-size="29" font-weight="750">Integrate peaks</text>
+      <text x="345" y="435" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="22">Peakflächen</text><text x="345" y="435" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="22">Peak areas</text>
+
+      <path d="M270 324q28-3 60-1m-11-7 11 7-10 7" fill="none" stroke="light-dark(#006e83, #63dfed)" stroke-width="3.3" data-portrait-transform="translate(0 0) scale(0)"/>
+
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(-369 296) scale(0.64)" >
+
+
+      <text x="637" y="270" font-family="monospace" font-size="18" font-weight="650" fill="light-dark(#66409e, #d6b2ff)">03</text>
+      <g transform="translate(637 293)"><path d="M1 4l69-2 1 57L0 61Z" fill="light-dark(#d5b9ff, #654095)" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="2.7"/><path d="M0 20l71-1M0 33h71M1 47l70-1M24 4v56M49 4l1 55" fill="none" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="2"/></g>
+      <text x="637" y="402" lang="de" fill="light-dark(#66409e, #d6b2ff)" font-size="29" font-weight="750">Ergebnisse berechnen</text><text x="637" y="402" lang="en" opacity="0" fill="light-dark(#66409e, #d6b2ff)" font-size="29" font-weight="750">Calculate results</text>
+      <text x="637" y="435" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="22">Ergebnistabelle</text><text x="637" y="435" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="22">Results table</text>
+
+      <path d="M562 324q28-3 60-1m-11-7 11 7-10 7" fill="none" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="3.3" data-portrait-transform="translate(0 0) scale(0)"/>
+
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(-394 296) scale(0.64)" >
+
+
+      <text x="931" y="270" font-family="monospace" font-size="18" font-weight="650" fill="light-dark(#007047, #77edaa)">04</text>
+      <g transform="translate(931 293)"><g stroke="light-dark(#007047, #77edaa)" stroke-width="2.8">
+      <path d="M3 2q20-2 37-1l17 17 1 54-56 2Z" fill="light-dark(#90f0d7, #237f68)"/>
+      <path d="M40 1l-1 18 18-1M12 32q17-2 34-1M12 43l34-1m-33 11 24-1" fill="none"/>
+      </g></g>
+      <text x="931" y="402" lang="de" fill="light-dark(#007047, #77edaa)" font-size="29" font-weight="750">Bericht erzeugen</text><text x="931" y="402" lang="en" opacity="0" fill="light-dark(#007047, #77edaa)" font-size="29" font-weight="750">Generate report</text>
+      <text x="931" y="435" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="22">Bericht im Standardformat</text><text x="931" y="435" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="22">Standardized report format</text>
+      <text x="931" y="466" font-family="monospace" font-size="18" font-weight="650" fill="light-dark(#007047, #77edaa)">report.json</text>
+      <path d="M856 324q28-3 60-1m-11-7 11 7-10 7" fill="none" stroke="light-dark(#007047, #77edaa)" stroke-width="3.3" data-portrait-transform="translate(0 0) scale(0)"/>
+
+      </g>
+    </g>
+  </g>
+</svg>

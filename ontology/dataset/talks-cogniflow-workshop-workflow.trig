@@ -1,0 +1,99 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/scenes/cogniflow-workshop-workflow> {
+  ex:scene-cogniflow-workshop-trigger a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-trigger-heading, ex:item-cogniflow-workshop-trigger-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-trigger-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-trigger-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-trigger-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-trigger-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-processing a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-processing-heading, ex:item-cogniflow-workshop-processing-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-processing-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-processing-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-processing-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-processing-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-workspace a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-workspace-heading, ex:item-cogniflow-workshop-workspace-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-workspace-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-workspace-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-workspace-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-workspace-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-review a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-review-heading, ex:item-cogniflow-workshop-review-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-review-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-review-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-review-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-review-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/knowledge/cogniflow-workshop-workflow> {
+  ex:cogniflow-workshop-trigger-heading a cd:Interpretation ;
+    skos:prefLabel "Eine Messung löst einen Run aus"@de, "A measurement triggers a run"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-trigger-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-trigger.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Das HPLC–MS/MS-Gerät ID 0021 speichert probe_021.wiff auf dem Chromatografie-Rechner PC-01. Sobald die proprietäre Datei vollständig im registrierten Ordner eingang/lc-ms/ geschrieben ist, prüft der Event Handler den Ordner und die registrierte Messmethode M-021. Für diese Kombination ist Pipeline P-014 hinterlegt. Der Handler legt Run-Job J-042 an."@de,
+      "The HPLC–MS/MS instrument ID 0021 saves probe_021.wiff on chromatography PC-01. Once the proprietary file has been fully written to the registered incoming folder, the event handler checks the folder and registered method M-021. The input pair maps to pipeline P-014. The handler creates run job J-042."@en ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-processing-heading a cd:Interpretation ;
+    skos:prefLabel "Die Pipeline wertet die Messung aus"@de, "The pipeline processes the measurement"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-processing-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-processing.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Job J-042 wartet auf Rechenkapazität. Sobald Rechenkapazität frei ist, startet Run R-042 mit Pipeline P-014. Die Pipeline liest die proprietäre Datei probe_021.wiff, integriert die Peaks, berechnet Ergebnisse und erzeugt aus ihnen im Berichtsschritt die Datei report.json."@de,
+      "Job J-042 waits for compute capacity. When a compute slot becomes free, run R-042 starts with pipeline P-014. The pipeline reads the proprietary file probe_021.wiff, integrates peaks, calculates results and generates report.json in its reporting step."@en ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-workspace-heading a cd:Interpretation ;
+    skos:prefLabel "Ein Workspace, drei Ausgaben"@de, "One workspace, three outputs"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-workspace-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-workspace.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Run R-042 hinterlegt im Workspace ein Run-Protokoll mit Start- und Endzeit, Run-ID, Pipeline-ID, Versionen von Pipeline und Modulen sowie Prüfstatus und hinterlegter Zertifizierungsreferenz. Ergebnisse werden in einer lokalen Datenbank gespeichert. Berichtsschritt vier schreibt report.json nach einem versionierten, standardisierten Berichtsschema. Alle drei Ausgaben verweisen auf R-042."@de,
+      "Run R-042 saves a workspace log with start and end timestamps, run ID, pipeline ID, pipeline and module versions, verification status and any recorded certification reference. Results are saved in a local database. The fourth step writes report.json using a versioned, standardized report schema. All three outputs reference R-042."@en ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-review-heading a cd:Interpretation ;
+    skos:prefLabel "Run im Web-UI prüfen"@de, "Review the run in the web UI"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-review-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-review.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Im Web-UI lässt sich report.json ansehen und Run R-042 verwalten. Der Run kann erneut geöffnet und Schritt für Schritt nachvollzogen werden. Jeder Schritt dokumentiert Modul, Version, Parameter, Eingaben, Ausgaben und Prüfdetails. Die Darstellung ordnet diese Funktionen den FAIR-Prinzipien zu: persistente IDs und suchbare Metadaten, ein offenes Zugriffsprotokoll mit Berechtigungen bei Bedarf, maschinenlesbare Schemata und dokumentierte Begriffe sowie Herkunft, Versionen und Nutzungsrechte."@de,
+      "The web UI lets users view report.json, manage run R-042 and reopen it to examine each step. Each step records its module, version, parameters, inputs, outputs and checks. The FAIR principles are illustrated with persistent identifiers and searchable metadata, an open access protocol with permissions where needed, machine-readable schemas and documented vocabularies, and provenance, versions and reuse terms."@en ;
+    cd:hasSource ex:cogniflow-workshop-source-fair ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-source-fair a cd:Source ;
+    dct:title "The FAIR Guiding Principles for scientific data management and stewardship"@en ;
+    dct:source <https://doi.org/10.1038/sdata.2016.18> ;
+    cd:supportsResource ex:cogniflow-workshop-review-media ; cd:authoredResource true .
+}

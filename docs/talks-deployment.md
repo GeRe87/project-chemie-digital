@@ -17,8 +17,10 @@ starts the shared Pitch Vite app on port 5186; `npm run generate:talks` only gen
 
 The CogniFlow workshop opens with a title scene, a staged laboratory plan,
 a zoom out to the treatment plant, and a scene showing modular profiles.
+The next four scenes follow one measurement through event matching, execution,
+workspace outputs and a step-by-step review in the web UI.
 The German and English headings use `skos:prefLabel` in
-`talks-cogniflow-workshop.trig`. The top-right
+`talks-cogniflow-workshop.trig` and `talks-cogniflow-workshop-workflow.trig`. The top-right
 language switch defaults to German and stores the choice in the `lang` URL
 parameter. An event or affiliation can provide its German name via
 `skos:prefLabel@de`. The shared title renderer uses `schema:funder` and the
@@ -29,8 +31,10 @@ slide entry. Later groups advance through the deck's normal navigation.
 Two consecutive SVG scenes can share a drawing through matching
 `data-svg-continuity-source` and `data-svg-continuity-slot` keys. The plant
 scene reuses the laboratory floor plan. The profiles scene carries its three
-laboratory PCs and the server into the new layout together. Both scenes
-retain standalone artwork for static previews.
+laboratory PCs and the server into the new layout together. The first PC
+continues into the trigger scene, and the same job/run icon carries through
+execution, workspace outputs and review. The scenes retain standalone artwork
+for static previews.
 
 ## Production build
 

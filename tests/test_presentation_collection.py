@@ -36,7 +36,7 @@ class PresentationCollectionTest(unittest.TestCase):
             for document in artifact["sceneDocuments"]
         }
         self.assertEqual({
-            "ex:path-talk-cogniflow-workshop-2026": 4,
+            "ex:path-talk-cogniflow-workshop-2026": 8,
             "ex:path-talk-microplastics-ted-gc-ms": 29,
             "ex:path-talk-environmental-health-2026": 15,
         }, documents)
@@ -62,6 +62,17 @@ class PresentationCollectionTest(unittest.TestCase):
         self.assertTrue(profiles_media["uri"].endswith("cogniflow-workshop-profiles.svg?stages=build"))
         self.assertIn("Basic plus Chromatography", profiles_media["translations"]["en"])
         self.assertIn("Minimal plus Online Monitoring", profiles_media["translations"]["en"])
+        workflow = [scene["blocks"] for scene in workshop["scenes"][4:]]
+        self.assertEqual([heading["translations"]["de"] for heading, _ in workflow], [
+            "Eine Messung löst einen Run aus",
+            "Die Pipeline wertet die Messung aus",
+            "Ein Workspace, drei Ausgaben",
+            "Run im Web-UI prüfen",
+        ])
+        self.assertIn("J-042", workflow[0][1]["translations"]["en"])
+        self.assertIn("compute slot becomes free", workflow[1][1]["translations"]["en"])
+        self.assertIn("local database", workflow[2][1]["translations"]["en"])
+        self.assertIn("FAIR", workflow[3][1]["translations"]["en"])
         self.assertEqual([logo["label"] for logo in title["logos"] if logo.get("funder")],
                          ["Ministerium für Umwelt, Naturschutz und Verkehr des Landes Nordrhein-Westfalen"])
 

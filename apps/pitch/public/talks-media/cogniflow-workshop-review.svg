@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 575" data-portrait-viewbox="0 0 385 717" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+  <g>
+    <title>Presentation build steps</title>
+    <g>
+      <g data-portrait-transform="translate(-5 4) scale(0.61)" >
+      <text x="53" y="44" fill="light-dark(#39274d, #f0deff)" font-size="35" font-weight="750">CogniFlow Web UI</text>
+      <path d="M53 62q260-5 534-2" fill="none" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="2.5" />
+      </g>
+      <g data-portrait-transform="translate(-341 -1) scale(0.64)" >
+      <g data-svg-continuity-slot="workflow-run"  transform="translate(936 15) scale(0.88)"/>
+      <g data-svg-continuity-fallback="" transform="translate(936 15) scale(0.88)"><path d="M2 4q32-3 62-2l1 39-63 2Z" fill="light-dark(#d5b9ff, #654095)" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="3"/>
+      <path d="M10 15l4 4 7-8m-11 20 4 4 8-8m7-12 26-1m-26 16 24-1" fill="none" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="2.6"/></g>
+      <text x="1008" y="45" font-family="monospace" font-size="18" font-weight="650" fill="light-dark(#66409e, #d6b2ff)">R-042</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(-8 4) scale(0.65)" >
+      <text x="54" y="100" lang="de" fill="light-dark(#a74417, #ffb175)" font-size="28" font-weight="750">Bericht ansehen</text><text x="54" y="100" lang="en" opacity="0" fill="light-dark(#a74417, #ffb175)" font-size="28" font-weight="750">View report</text>
+      <g transform="translate(57 116) scale(.74)"><g stroke="light-dark(#a74417, #ffb175)" stroke-width="2.8">
+      <path d="M3 2q20-2 37-1l17 17 1 54-56 2Z" fill="light-dark(#ffc771, #9a541e)"/>
+      <path d="M40 1l-1 18 18-1M12 32q17-2 34-1M12 43l34-1m-33 11 24-1" fill="none"/>
+      </g></g>
+      <text x="110" y="148" font-family="monospace" font-size="18" font-weight="650" fill="light-dark(#a74417, #ffb175)">report.json</text>
+      <text x="111" y="174" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="23">Ergebnisse und Schema</text><text x="111" y="174" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="23">Results and schema</text>
+      </g>
+      <g data-portrait-transform="translate(-189 4) scale(0.65)" >
+      <text x="622" y="100" lang="de" fill="light-dark(#007047, #77edaa)" font-size="28" font-weight="750">Run verwalten</text><text x="622" y="100" lang="en" opacity="0" fill="light-dark(#007047, #77edaa)" font-size="28" font-weight="750">Manage run</text>
+      <path d="M625 141l13 12 22-27" fill="none" stroke="light-dark(#007047, #77edaa)" stroke-width="4" />
+      <text x="671" y="148" lang="de" fill="light-dark(#007047, #77edaa)" font-size="24">R-042 abgeschlossen</text><text x="671" y="148" lang="en" opacity="0" fill="light-dark(#007047, #77edaa)" font-size="24">R-042 completed</text>
+      <text x="623" y="174" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="23">Status und Run-Protokoll</text><text x="623" y="174" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="23">Status and run log</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)" >
+      <text x="54" y="218" lang="de" fill="light-dark(#66409e, #d6b2ff)" font-size="29" font-weight="750">Run erneut öffnen</text><text x="54" y="218" lang="en" opacity="0" fill="light-dark(#66409e, #d6b2ff)" font-size="29" font-weight="750">Reopen the run</text>
+      <text x="54" y="251" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="23">Jeder Schritt dokumentiert Modul, Version, Parameter, Ein- und Ausgaben sowie Prüfdetails.</text><text x="54" y="251" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="23">Each step records its module, version, parameters, inputs, outputs and checks.</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+      <text x="25" y="198" lang="de" fill="light-dark(#66409e, #d6b2ff)" font-size="21" font-weight="750">Run erneut öffnen</text><text x="25" y="198" lang="en" opacity="0" fill="light-dark(#66409e, #d6b2ff)" font-size="21" font-weight="750">Reopen the run</text>
+      <text x="25" y="217" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="17">Pro Schritt dokumentiert</text><text x="25" y="217" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="17">Recorded for each step</text>
+      <text x="25" y="235" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="17">Version, Parameter, Ein-/Ausgaben, Prüfdetails</text><text x="25" y="235" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="17">Version, parameters, I/O and checks</text>
+      </g>
+      <g data-portrait-transform="translate(-10 77) scale(0.64)" >
+
+      <path d="M54 304q90-4 196-1" stroke="light-dark(#a74417, #ffb175)" stroke-width="3" fill="none"/>
+      <text x="54" y="294" font-family="monospace" font-size="18" font-weight="650" fill="light-dark(#a74417, #ffb175)">01</text>
+      <text x="54" y="342" lang="de" fill="light-dark(#a74417, #ffb175)" font-size="25" font-weight="750">Rohdaten einlesen</text><text x="54" y="342" lang="en" opacity="0" fill="light-dark(#a74417, #ffb175)" font-size="25" font-weight="750">Read raw data</text>
+      <text x="54" y="371" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="21">Datei → Signaltabelle</text><text x="54" y="371" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="21">File → signal table</text>
+      <text x="54" y="397" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="20">Reader-Version · Eingabe</text><text x="54" y="397" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="20">Reader version · input</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(-19 77) scale(0.64)" >
+
+      <path d="M353 304q90-4 196-1" stroke="light-dark(#006e83, #63dfed)" stroke-width="3" fill="none"/>
+      <text x="353" y="294" font-family="monospace" font-size="18" font-weight="650" fill="light-dark(#006e83, #63dfed)">02</text>
+      <text x="353" y="342" lang="de" fill="light-dark(#006e83, #63dfed)" font-size="25" font-weight="750">Peaks integrieren</text><text x="353" y="342" lang="en" opacity="0" fill="light-dark(#006e83, #63dfed)" font-size="25" font-weight="750">Integrate peaks</text>
+      <text x="353" y="371" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="21">Signal → Peakflächen</text><text x="353" y="371" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="21">Signal → peak areas</text>
+      <text x="353" y="397" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="20">Parameter · Integrationsfenster</text><text x="353" y="397" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="20">Parameters · integration window</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(-395 180) scale(0.64)" >
+
+      <path d="M643 304q90-4 196-1" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="3" fill="none"/>
+      <text x="643" y="294" font-family="monospace" font-size="18" font-weight="650" fill="light-dark(#66409e, #d6b2ff)">03</text>
+      <text x="643" y="342" lang="de" fill="light-dark(#66409e, #d6b2ff)" font-size="25" font-weight="750">Ergebnisse berechnen</text><text x="643" y="342" lang="en" opacity="0" fill="light-dark(#66409e, #d6b2ff)" font-size="25" font-weight="750">Calculate results</text>
+      <text x="643" y="371" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="21">Peakflächen → Kennwerte</text><text x="643" y="371" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="21">Peak areas → derived values</text>
+      <text x="643" y="397" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="20">Berechnungsversion · Ausgabe</text><text x="643" y="397" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="20">Calculation version · output</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(-394 180) scale(0.64)" >
+
+      <path d="M937 304q90-4 196-1" stroke="light-dark(#007047, #77edaa)" stroke-width="3" fill="none"/>
+      <text x="937" y="294" font-family="monospace" font-size="18" font-weight="650" fill="light-dark(#007047, #77edaa)">04</text>
+      <text x="937" y="342" lang="de" fill="light-dark(#007047, #77edaa)" font-size="25" font-weight="750">Bericht erzeugen</text><text x="937" y="342" lang="en" opacity="0" fill="light-dark(#007047, #77edaa)" font-size="25" font-weight="750">Generate report</text>
+      <text x="937" y="371" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="21">Kennwerte → Bericht</text><text x="937" y="371" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="21">Derived values → report</text>
+      <text x="937" y="397" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="20">Berichtsschema · Ausgabe</text><text x="937" y="397" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="20">Report schema · output</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(-8 216) scale(0.65)" >
+      <text x="54" y="467" lang="de" fill="light-dark(#39274d, #f0deff)" font-size="31" font-weight="750">FAIR im Workflow</text><text x="54" y="467" lang="en" opacity="0" fill="light-dark(#39274d, #f0deff)" font-size="31" font-weight="750">FAIR in the workflow</text>
+      </g>
+      <g data-portrait-transform="translate(-9 245) scale(0.65)" >
+      <text x="54" y="509" lang="de" fill="light-dark(#a74417, #ffb175)" font-size="24" font-weight="750">F · Auffindbar</text><text x="54" y="509" lang="en" opacity="0" fill="light-dark(#a74417, #ffb175)" font-size="24" font-weight="750">F · Findable</text>
+      <text x="54" y="541" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="19">Persistente IDs</text><text x="54" y="541" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="19">Persistent IDs</text>
+      <text x="54" y="565" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="19">Suchbare Metadaten</text><text x="54" y="565" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="19">Searchable metadata</text>
+      </g>
+      <g data-portrait-transform="translate(-21 245) scale(0.65)" >
+      <text x="353" y="509" lang="de" fill="light-dark(#006e83, #63dfed)" font-size="24" font-weight="750">A · Zugänglich</text><text x="353" y="509" lang="en" opacity="0" fill="light-dark(#006e83, #63dfed)" font-size="24" font-weight="750">A · Accessible</text>
+      <text x="353" y="541" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="19">Offenes Zugriffsprotokoll</text><text x="353" y="541" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="19">Open access protocol</text>
+      <text x="353" y="565" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="19">Mit Rechten, wo nötig</text><text x="353" y="565" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="19">With permissions as needed</text>
+      </g>
+      <g data-portrait-transform="translate(-394 314) scale(0.65)" >
+      <text x="643" y="509" lang="de" fill="light-dark(#66409e, #d6b2ff)" font-size="24" font-weight="750">I · Interoperabel</text><text x="643" y="509" lang="en" opacity="0" fill="light-dark(#66409e, #d6b2ff)" font-size="24" font-weight="750">I · Interoperable</text>
+      <text x="643" y="541" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="19">Maschinenlesbare Schemata</text><text x="643" y="541" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="19">Machine-readable schemas</text>
+      <text x="643" y="565" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="19">Dokumentierte Begriffe</text><text x="643" y="565" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="19">Documented vocabularies</text>
+      </g>
+      <g data-portrait-transform="translate(-401 314) scale(0.65)" >
+      <text x="937" y="509" lang="de" fill="light-dark(#007047, #77edaa)" font-size="24" font-weight="750">R · Wiederverwendbar</text><text x="937" y="509" lang="en" opacity="0" fill="light-dark(#007047, #77edaa)" font-size="24" font-weight="750">R · Reusable</text>
+      <text x="937" y="541" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="19">Herkunft und Versionen</text><text x="937" y="541" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="19">Provenance and versions</text>
+      <text x="937" y="565" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="19">Nutzungsrechte</text><text x="937" y="565" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="19">Reuse terms</text>
+      </g>
+    </g>
+  </g>
+</svg>

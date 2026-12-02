@@ -69,7 +69,7 @@
         <path d="M0 2q16-2 34-1l1 21-35 2Z"/>
         <path d="M18 23l1 9m-10 2 20-1" fill="none"/>
       </g>
-      <g transform="translate(458 89)" stroke="light-dark(#075c65, #a3f4dc)" stroke-width="2.5">
+      <g transform="translate(458 89)" data-svg-continuity-source="workflow-instrument" stroke="light-dark(#075c65, #a3f4dc)" stroke-width="2.5">
         <path d="M8 13Q36 11 57 13L58 59Q57 64 51 63L3 62 2 18Q2 13 8 13Z" fill="light-dark(#37d7bc, #168e86)"/>
         <path d="M4 23q29-2 52 0M3 36l53-1M3 48q29 1 54-1" fill="none" stroke-width="1.7"/>
         <path d="M12 11 13 4l8-1 1 8m7 0 1-10h8l1 10m7 0V5l8-1 1 7" fill="light-dark(#a6f6dd, #42c7b1)"/>

@@ -4,7 +4,7 @@
     <g>
       <g transform="translate(38 45)" data-portrait-transform="translate(24 24) scale(0.66)">
         <g fill="light-dark(#39274d, #f0deff)" font-size="29" font-weight="760"><text x="0" y="0" lang="de" >Chromatografie-Rechner</text><text x="0" y="0" lang="en" opacity="0" >Chromatography PCs</text></g>
-        <g data-svg-continuity-slot="chromatography-pc-1" transform="translate(33 56) scale(1.45)"/>
+        <g data-svg-continuity-slot="chromatography-pc-1" data-svg-continuity-source="workflow-pc" transform="translate(33 56) scale(1.45)"/>
         <g data-svg-continuity-fallback="" transform="translate(33 56) scale(1.45)" stroke="light-dark(#075c65, #a3f4dc)" stroke-width="2.4">
           <path d="M0 2q16-2 34-1l1 21-35 2Z" fill="light-dark(#7ee6c8, #44cba6)"/>
           <path d="M18 23l1 9m-10 2 20-1" fill="none"/>

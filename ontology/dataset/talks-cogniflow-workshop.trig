@@ -69,7 +69,8 @@
     skos:prefLabel "CogniFlow: Einführung und Vision"@de, "CogniFlow: Introduction and Vision"@en ;
     cd:forTopic ex:cogniflow-wastewater-monitoring ;
     cd:hasStep ex:step-cogniflow-workshop-title, ex:step-cogniflow-workshop-lab, ex:step-cogniflow-workshop-plant,
-      ex:step-cogniflow-workshop-profiles ; cd:authoredResource true .
+      ex:step-cogniflow-workshop-profiles, ex:step-cogniflow-workshop-trigger, ex:step-cogniflow-workshop-processing,
+      ex:step-cogniflow-workshop-workspace, ex:step-cogniflow-workshop-review ; cd:authoredResource true .
   ex:step-cogniflow-workshop-title a cd:PathStep ; cd:position 1 ;
     cd:usesResource ex:talk-cogniflow-workshop-2026 ;
     cd:usesScene ex:scene-cogniflow-workshop-title ; cd:authoredResource true .
@@ -82,6 +83,18 @@
   ex:step-cogniflow-workshop-profiles a cd:PathStep ; cd:position 4 ;
     cd:usesResource ex:cogniflow-wastewater-monitoring ;
     cd:usesScene ex:scene-cogniflow-workshop-profiles ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-trigger a cd:PathStep ; cd:position 5 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-trigger ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-processing a cd:PathStep ; cd:position 6 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-processing ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-workspace a cd:PathStep ; cd:position 7 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-workspace ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-review a cd:PathStep ; cd:position 8 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-review ; cd:authoredResource true .
 }
 
 <https://w3id.org/project-chemie-digital/graph/scenes/talk-cogniflow-workshop-2026> {
