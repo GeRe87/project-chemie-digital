@@ -203,6 +203,9 @@
 <text x="37" y="94" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">A · Temperature</text>
 <line x1="189" y1="108" x2="229" y2="171" stroke="#13677e" stroke-width="3" />
 <polygon points="229.0,171.0 226.8,158.2 218.3,163.5" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="509" y="64" font-size="24" text-anchor="start" fill="#a14518" font-weight="700">B · Time</text>
+<line x1="554" y1="73" x2="554" y2="88" stroke="#a14518" stroke-width="3" />
+<polygon points="554.0,88.0 559.0,76.0 549.0,76.0" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
 <text x="414" y="86" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="700">C · pH</text>
 <line x1="481" y1="91" x2="459" y2="141" stroke="#5c3a98" stroke-width="3" />
 <polygon points="459.0,141.0 468.4,132.0 459.3,128.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
