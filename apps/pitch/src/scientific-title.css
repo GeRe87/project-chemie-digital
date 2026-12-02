@@ -1,6 +1,7 @@
 .reveal .scientific-title { text-align:left; padding:clamp(20px,4vw,64px); display:flex; flex-direction:column; justify-content:center; min-height:70vh; gap:22px; }
 .reveal .scientific-title h1 { font-size:clamp(32px,4.3vw,66px); line-height:1.12; text-transform:none; margin:0; overflow-wrap:break-word; }
-.scientific-title-wordmark { white-space:nowrap; }
+.scientific-title-wordmark { display:block; font-size:clamp(74px,8vw,116px); line-height:1; white-space:nowrap; }
+.scientific-title-continuation { display:block; font-size:.76em; font-weight:600; margin-top:.22em; }
 .scientific-title-wordmark > :nth-child(9n+1) { color:light-dark(#a02a53,#ff719b); }
 .scientific-title-wordmark > :nth-child(9n+2) { color:light-dark(#a44513,#ff9e59); }
 .scientific-title-wordmark > :nth-child(9n+3) { color:light-dark(#856000,#ffd463); }
@@ -34,6 +35,7 @@ body[data-presentation-theme="dark"] .scientific-title-logo .logo-dark { display
 .scientific-title-funding { display:flex;align-items:flex-start;flex-direction:column;gap:8px;font-size:18px; }
 .scientific-title-funding .scientific-title-logo { width:240px; }
 @media(max-width:700px) {
+  .pcd-native-mobile .scientific-title-wordmark { font-size:clamp(38px,12.5vw,64px); }
   .pcd-native-mobile .scientific-title:has(.scientific-title-funding) .scientific-title-logos {
     grid-template-columns:repeat(3,minmax(0,1fr));
   }
