@@ -108,22 +108,10 @@
 
     ex:l10-media-count a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Five temperature points grow to 25 temperature-time pairs and 125 settings when five pH levels are crossed."@en ;
+        cd:alternativeText "Cross five temperatures, five times and five pH levels to get 125 conditions. At one selected condition, three fresh reactor preparations illustrate independent repeats. Applying the same plan to all settings gives 375 runs."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/count.svg"^^xsd:anyURI .
-
-    ex:l10-heading-repeat-count a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "What do three independent repeats cost?"@en ;
-        cd:body "What do three independent repeats cost?"@en .
-
-    ex:l10-media-repeat-count a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "125 settings, each with three independently prepared reactors, require 375 runs."@en ;
-        cd:hasSource ex:l10-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level10/repeat-count.svg"^^xsd:anyURI .
 
     ex:l10-heading-budget a cd:Interpretation ;
         cd:authoredResource true ;
@@ -519,7 +507,7 @@
         dct:identifier "l10-reference-4" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri3332.htm> ;
         dct:title "Full factorial example"@en ;
-        cd:supportsResource ex:l10-reference-4, ex:l10-scene-repeat-count, ex:l10-scene-order .
+        cd:supportsResource ex:l10-reference-4, ex:l10-scene-count, ex:l10-scene-order .
 
     ex:l10-reference-5 a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -706,5 +694,5 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l10-synthetic-reactor-v1" ;
         dct:title "Original synthetic reactor illustrations and measurements"@en ;
-        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-count, ex:l10-media-repeat-count, ex:l10-media-budget, ex:l10-media-doe, ex:l10-media-support-line, ex:l10-media-plane, ex:l10-media-ofat, ex:l10-media-saturated, ex:l10-media-cross, ex:l10-media-slice, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-count, ex:l10-scene-repeat-count, ex:l10-scene-budget, ex:l10-scene-doe, ex:l10-scene-support-line, ex:l10-scene-plane, ex:l10-scene-ofat, ex:l10-scene-saturated, ex:l10-scene-cross, ex:l10-scene-slice, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit .
+        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-doe, ex:l10-media-support-line, ex:l10-media-plane, ex:l10-media-ofat, ex:l10-media-saturated, ex:l10-media-cross, ex:l10-media-slice, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-doe, ex:l10-scene-support-line, ex:l10-scene-plane, ex:l10-scene-ofat, ex:l10-scene-saturated, ex:l10-scene-cross, ex:l10-scene-slice, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit .
 }

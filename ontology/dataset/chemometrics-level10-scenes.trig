@@ -267,45 +267,21 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-3 .
 
-    ex:l10-scene-count a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-count-heading, ex:l10-item-count-media, ex:l10-item-count-reference-3 ;
-        cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
-        cd:narration "Five temperatures are crossed with five times, then with five pH settings. Predict the next count before revealing it. There are 5, 25 and 125 different settings."@en ;
-        cd:teachingSceneType cd:ExplorationSlide .
-
-    ex:l10-item-repeat-count-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-repeat-count .
-
-    ex:l10-item-repeat-count-media a cd:SceneItem ;
+    ex:l10-item-count-reference-4 a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-repeat-count .
-
-    ex:l10-item-repeat-count-reference-4 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
+        cd:position 4 ;
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-4 .
 
-    ex:l10-scene-repeat-count a cd:SceneDefinition ;
+    ex:l10-scene-count a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-repeat-count-heading, ex:l10-item-repeat-count-media, ex:l10-item-repeat-count-reference-4 ;
-        cd:hasSource ex:l10-source-4, ex:l10-source-teaching ;
-        cd:narration "A planned point specifies a condition. Three separate preparations at that condition give three observations; three measurements of one sample do not. The 125 conditions give 375 independent runs."@en ;
-        cd:teachingSceneType cd:InterpretationSlide .
+        cd:hasSceneItem ex:l10-item-count-heading, ex:l10-item-count-media, ex:l10-item-count-reference-3, ex:l10-item-count-reference-4 ;
+        cd:hasSource ex:l10-source-3, ex:l10-source-4, ex:l10-source-teaching ;
+        cd:narration "Cross five temperatures with five times and five pH levels. Predict the next count before revealing it. The counts grow from five to 25 and then to 125 conditions. Highlight one condition and prepare three separate reactors at that setting. Applying three independent preparations to every condition gives 375 runs."@en ;
+        cd:teachingSceneType cd:ExplorationSlide .
 
     ex:l10-item-budget-heading a cd:SceneItem ;
         cd:authoredResource true ;

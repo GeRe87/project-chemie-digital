@@ -85,7 +85,7 @@
 
     ex:l10-material-3-figure-count a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Five temperature points grow to 25 temperature-time pairs and 125 settings when five pH levels are crossed."@en ;
+        dct:title "Cross five temperatures, five times and five pH levels to get 125 conditions. At one selected condition, three fresh reactor preparations illustrate independent repeats. Applying the same plan to all settings gives 375 runs."@en ;
         cd:position 1 ;
         cd:scriptResource ex:l10-media-count .
 
@@ -114,7 +114,7 @@
         cd:body "The measurements multiply because a complete grid crosses all selected levels. [[ref:ex:l10-material-3-figure-count]] builds five temperatures, 25 temperature-time pairs and 125 three-factor settings. With three independent preparations per setting, there are 375 runs. Conditions and runs are different counts.\n\nA design starts with the scientific question and the required model features. Design of experiments specifies settings, combinations, independent replicates and execution order before measurements are collected. Model fitting and adequacy checks then help interpret the outcome. Reducing the number of levels limits the shapes the data can distinguish.\n\n**References**\n\n- [[ref:ex:l10-material-3-reference-2]]\n- [[ref:ex:l10-material-3-reference-3]]\n- [[ref:ex:l10-material-3-reference-4]]"@en ;
         cd:hasScriptMaterial ex:l10-material-3-figure-count, ex:l10-material-3-reference-2, ex:l10-material-3-reference-3, ex:l10-material-3-reference-4 ;
         cd:position 3 ;
-        cd:relatedScene ex:l10-scene-count, ex:l10-scene-repeat-count, ex:l10-scene-budget, ex:l10-scene-doe .
+        cd:relatedScene ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-doe .
 
     ex:l10-material-4-figure-support-line a cd:ScriptMaterial ;
         cd:authoredResource true ;
