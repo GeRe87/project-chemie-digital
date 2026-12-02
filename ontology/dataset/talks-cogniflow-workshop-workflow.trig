@@ -77,8 +77,8 @@
   ex:cogniflow-workshop-workspace-media a cd:MediaAsset ;
     cd:uri "/talks-media/cogniflow-workshop-workspace.svg?stages=build"^^xsd:anyURI ;
     cd:mediaType "image/svg+xml" ;
-    cd:alternativeText "Run R-042 hinterlegt im Workspace ein Run-Protokoll mit Start- und Endzeit, Run-ID, Pipeline-ID, Versionen von Pipeline und Modulen sowie Prüfstatus und hinterlegter Zertifizierungsreferenz. Ergebnisse werden in einer lokalen Datenbank gespeichert. Berichtsschritt vier schreibt report.json nach einem versionierten, standardisierten Berichtsschema. Alle drei Ausgaben verweisen auf R-042."@de,
-      "Run R-042 saves a workspace log with start and end timestamps, run ID, pipeline ID, pipeline and module versions, verification status and any recorded certification reference. Results are saved in a local database. The fourth step writes report.json using a versioned, standardized report schema. All three outputs reference R-042."@en ;
+    cd:alternativeText "Run R-042 hinterlegt im Workspace ein Run-Protokoll mit Start- und Endzeit, Run-ID, Pipeline-ID, Versionen von Pipeline und Modulen sowie Prüfstatus und hinterlegter Zertifizierungsreferenz. Ergebnisse werden in einer lokalen Datenbank gespeichert. Berichtsschritt vier schreibt report.json nach einem versionierten, standardisierten Berichtsschema."@de,
+      "Run R-042 saves a workspace log with start and end timestamps, run ID, pipeline ID, pipeline and module versions, verification status and any recorded certification reference. Results are saved in a local database. The fourth step writes report.json using a versioned, standardized report schema."@en ;
     cd:authoredResource true .
 
   ex:cogniflow-workshop-review-heading a cd:Interpretation ;
