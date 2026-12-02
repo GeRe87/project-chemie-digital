@@ -22,7 +22,7 @@
   ex:cogniflow-workshop-author-1 a schema:Role ; schema:position 1 ; schema:author ex:gerrit-renner .
   ex:cogniflow-workshop-author-2 a schema:Role ; schema:position 2 ; schema:author ex:ricardo-cunha .
   ex:ricardo-cunha a schema:Person ; schema:name "Ricardo Cunha" ; schema:affiliation ex:cogniflow-iuta .
-  ex:cogniflow-iuta a schema:Organization ; schema:name "IUTA" .
+  ex:cogniflow-iuta a schema:Organization ; schema:name "Institut für Umwelt & Energie, Technik & Analytik e. V. (IUTA)" .
   ex:ude skos:prefLabel "Universität Duisburg-Essen"@de .
   ex:ude-chemistry skos:prefLabel "Fakultät für Chemie"@de .
   ex:ude-iac skos:prefLabel "Instrumentelle Analytische Chemie"@de .
@@ -34,7 +34,8 @@
     schema:location "Duisburg-Rheinhausen" .
 
   ex:cogniflow-workshop-logo-iuta a schema:ImageObject ;
-    schema:name "IUTA" ; schema:position 2 ; schema:contentUrl "/talks-media/cogniflow-workshop-iuta.png" .
+    schema:name "Institut für Umwelt & Energie, Technik & Analytik e. V. (IUTA)" ;
+    schema:position 2 ; schema:contentUrl "/talks-media/cogniflow-workshop-iuta.png" .
   ex:cogniflow-workshop-logo-lineg a schema:ImageObject ;
     schema:name "LINEG" ; schema:position 3 ; schema:contentUrl "/talks-media/cogniflow-workshop-lineg.svg" .
   ex:cogniflow-workshop-logo-ruhrverband a schema:ImageObject ;
