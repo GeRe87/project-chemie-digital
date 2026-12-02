@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="4" data-teaching-stage-group="budget" data-teaching-stage-mode="exclusive">
-<title>Two distinct temperatures determine a straight line. Independent repeats at both temperatures estimate scatter and give a pointwise 95 percent confidence band for the fitted mean. A run at 30 degrees gives 66 percent against the straight model&#x27;s 60 percent. Adding a quadratic term allows the model to fit all three level means.</title>
+<title>Two distinct temperatures determine a straight line. Independent repeats at both temperatures estimate scatter and give a pointwise 95 percent confidence band for the fitted mean. A run at 30 degrees gives 66 percent against the straight model&#x27;s 60 percent. The quadratic fit matches all three level means. Its pointwise 95 percent confidence band is wider near the midpoint, where there is only one run.</title>
 <g data-svg-stage="0" display="none">
 <line x1="83" y1="111" x2="83" y2="359" stroke="#697883" stroke-width="2" />
 <line x1="83" y1="359" x2="533" y2="359" stroke="#697883" stroke-width="2" />
@@ -167,6 +167,7 @@
 <text x="83" y="59" font-size="24" text-anchor="start" fill="#5c3a98" font-weight="700">20 min · pH 7 fixed</text>
 <text x="594" y="96" font-size="21" text-anchor="start" fill="#697883" font-weight="700">7 runs · 3 temperatures</text>
 <polygon points="83.0,264.7 94.2,262.7 105.5,260.7 116.8,258.7 128.0,256.7 139.2,254.6 150.5,252.6 161.8,250.5 173.0,248.4 184.2,246.2 195.5,244.1 206.8,241.9 218.0,239.7 229.2,237.5 240.5,235.2 251.8,232.9 263.0,230.6 274.2,228.2 285.5,225.8 296.8,223.4 308.0,220.9 319.2,218.4 330.5,215.9 341.8,213.3 353.0,210.7 364.2,208.1 375.5,205.4 386.8,202.7 398.0,200.0 409.2,197.3 420.5,194.5 431.8,191.7 443.0,188.8 454.2,186.0 465.5,183.1 476.8,180.2 488.0,177.3 499.2,174.4 510.5,171.5 521.8,168.5 533.0,165.5 533.0,205.3 521.8,207.3 510.5,209.3 499.2,211.3 488.0,213.3 476.8,215.4 465.5,217.4 454.2,219.5 443.0,221.6 431.8,223.8 420.5,225.9 409.2,228.1 398.0,230.3 386.8,232.5 375.5,234.8 364.2,237.1 353.0,239.4 341.8,241.8 330.5,244.2 319.2,246.6 308.0,249.1 296.8,251.6 285.5,254.1 274.2,256.7 263.0,259.3 251.8,261.9 240.5,264.6 229.2,267.3 218.0,270.0 206.8,272.7 195.5,275.5 184.2,278.3 173.0,281.2 161.8,284.0 150.5,286.9 139.2,289.8 128.0,292.7 116.8,295.6 105.5,298.5 94.2,301.5 83.0,304.5" fill="#13677e" fill-opacity=".26" stroke="none"/>
+<polygon points="83.0,264.7 94.2,259.8 105.5,254.3 116.8,248.5 128.0,242.3 139.2,235.9 150.5,229.5 161.8,223.1 173.0,216.8 184.2,210.8 195.5,204.9 206.8,199.3 218.0,194.0 229.2,189.1 240.5,184.4 251.8,180.0 263.0,176.0 274.2,172.4 285.5,169.0 296.8,166.0 308.0,163.4 319.2,161.1 330.5,159.1 341.8,157.5 353.0,156.2 364.2,155.2 375.5,154.6 386.8,154.3 398.0,154.4 409.2,154.7 420.5,155.3 431.8,156.2 443.0,157.3 454.2,158.6 465.5,160.0 476.8,161.5 488.0,162.9 499.2,164.2 510.5,165.1 521.8,165.5 533.0,165.5 533.0,205.3 521.8,203.0 510.5,201.5 499.2,200.9 488.0,200.9 476.8,201.5 465.5,202.6 454.2,203.9 443.0,205.6 431.8,207.4 420.5,209.3 409.2,211.3 398.0,213.5 386.8,215.7 375.5,217.9 364.2,220.2 353.0,222.5 341.8,224.9 330.5,227.3 319.2,229.8 308.0,232.2 296.8,234.7 285.5,237.2 274.2,239.8 263.0,242.4 251.8,245.0 240.5,247.7 229.2,250.4 218.0,253.1 206.8,256.0 195.5,258.9 184.2,261.9 173.0,265.1 161.8,268.4 150.5,272.0 139.2,275.9 128.0,280.3 116.8,285.2 105.5,290.8 94.2,297.2 83.0,304.5" fill="#5c3a98" fill-opacity=".26" stroke="none"/>
 <line x1="83.0" y1="284.6" x2="533.0" y2="185.4" stroke="#13677e" stroke-width="3" />
 <circle cx="83.0" cy="284.6" r="7" fill="#13677e" />
 <circle cx="533.0" cy="185.4" r="7" fill="#13677e" />
@@ -179,11 +180,11 @@
 <polyline points="83.0,284.6 94.2,278.5 105.5,272.6 116.8,266.8 128.0,261.3 139.2,255.9 150.5,250.7 161.8,245.8 173.0,241.0 184.2,236.3 195.5,231.9 206.8,227.7 218.0,223.6 229.2,219.7 240.5,216.0 251.8,212.5 263.0,209.2 274.2,206.1 285.5,203.1 296.8,200.4 308.0,197.8 319.2,195.4 330.5,193.2 341.8,191.2 353.0,189.4 364.2,187.7 375.5,186.3 386.8,185.0 398.0,183.9 409.2,183.0 420.5,182.3 431.8,181.8 443.0,181.4 454.2,181.3 465.5,181.3 476.8,181.5 488.0,181.9 499.2,182.5 510.5,183.3 521.8,184.3 533.0,185.4" fill="none" stroke="#5c3a98" stroke-width="4" opacity="1" stroke-linejoin="round"/>
 </g>
 <circle cx="308.0" cy="197.8" r="7" fill="#5c3a98" />
-<text x="84" y="475" font-size="19" text-anchor="start" fill="#5c3a98" font-weight="400">Quadratic fit including the midpoint</text>
+<text x="84" y="475" font-size="19" text-anchor="start" fill="#5c3a98" font-weight="400">Quadratic fit incl. midpoint · pointwise 95% CI</text>
 <text x="594" y="151" font-size="24" text-anchor="start" fill="#5c3a98" font-weight="700">Compare straight and quadratic fits</text>
 <text x="594" y="208" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">Both fits agree at 20 and 40 °C.</text>
 <text x="594" y="254" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">The quadratic also fits the midpoint.</text>
-<text x="594" y="300" font-size="22" text-anchor="start" fill="#697883" font-weight="400">Does the bend hold up?</text>
+<text x="594" y="300" font-size="22" text-anchor="start" fill="#697883" font-weight="400">The purple band widens near 30 °C.</text>
 <text x="594" y="346" font-size="22" text-anchor="start" fill="#a14518" font-weight="400">Repeat at 30 °C to check.</text>
 </g>
 </svg>

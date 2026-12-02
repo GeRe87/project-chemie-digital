@@ -120,7 +120,7 @@
 
     ex:l10-media-budget a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Two distinct temperatures determine a straight line. Independent repeats at both temperatures estimate scatter and give a pointwise 95 percent confidence band for the fitted mean. A run at 30 degrees gives 66 percent against the straight model's 60 percent. Adding a quadratic term allows the model to fit all three level means."@en ;
+        cd:alternativeText "Two distinct temperatures determine a straight line. Independent repeats at both temperatures estimate scatter and give a pointwise 95 percent confidence band for the fitted mean. A run at 30 degrees gives 66 percent against the straight model's 60 percent. The quadratic fit matches all three level means. Its pointwise 95 percent confidence band is wider near the midpoint, where there is only one run."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/budget.svg"^^xsd:anyURI .
