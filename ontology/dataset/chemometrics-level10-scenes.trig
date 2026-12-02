@@ -132,7 +132,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-questions-heading, ex:l10-item-questions-media ;
         cd:hasSource ex:l10-source-teaching ;
-        cd:narration "Ask whether reduction can be increased, how much an increase in temperature buys, and whether the improvement depends on the chosen reaction time."@en ;
+        cd:narration "Ask how much analyte is removed, how temperature affects removal, and whether this effect depends on reaction time."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-one-heading a cd:SceneItem ;

@@ -83,7 +83,8 @@
 <polygon points="459.0,141.0 468.4,132.0 459.3,128.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
 </g>
 <text x="570" y="161" font-size="26" text-anchor="start" fill="#13677e" font-weight="700">How much analyte is removed?</text>
-<text x="570" y="227" font-size="26" text-anchor="start" fill="#a14518" font-weight="700">What does more heat buy?</text>
+<text x="570" y="217" font-size="26" text-anchor="start" fill="#a14518" font-weight="700">How does temperature</text>
+<text x="570" y="250" font-size="26" text-anchor="start" fill="#a14518" font-weight="700">affect analyte removal?</text>
 <text x="570" y="293" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="700">Does the answer change</text>
 <text x="570" y="326" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="700">with reaction time?</text>
 </g>
