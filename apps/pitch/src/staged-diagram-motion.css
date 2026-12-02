@@ -17,6 +17,17 @@
     [data-stage-motion="particle"]:nth-child(3n + 3) { animation-delay: -1.8s; }
     [data-stage-motion="feed"] { animation: pcd-feed 1.6s linear infinite; }
 
+    [data-stage-motion="measure-focus"] {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pcd-measure-focus 1.65s ease-out infinite;
+    }
+
+    [data-stage-motion="measure-trace"] > line {
+      animation: pcd-measure-trace 900ms ease-out;
+      stroke-dasharray: 550;
+    }
+
     [data-stage-motion="warm"] { animation: pcd-warm 1.4s ease-out infinite; }
 
     [data-stage-motion="clock"] {
@@ -126,4 +137,13 @@
 @keyframes pcd-esi-ion {
   0%, 52% { opacity: 0; }
   60%, 100% { opacity: 1; }
+}
+
+@keyframes pcd-measure-focus {
+  0% { opacity: .8; transform: scale(.85); }
+  75%, 100% { opacity: 0; transform: scale(1.65); }
+}
+@keyframes pcd-measure-trace {
+  from { stroke-dashoffset: 550; }
+  to { stroke-dashoffset: 0; }
 }

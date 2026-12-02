@@ -120,7 +120,7 @@
 
     ex:l10-media-budget a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "The expensive grid motivates a question about which positions can distinguish a straight response from curvature."@en ;
+        cd:alternativeText "At fixed time and pH, two distinct temperatures determine a straight line. An independent repeat at the same temperature reveals run-to-run scatter. A third distinct temperature lets us check the line in between. Independent repeats help distinguish curvature from scatter."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/budget.svg"^^xsd:anyURI .

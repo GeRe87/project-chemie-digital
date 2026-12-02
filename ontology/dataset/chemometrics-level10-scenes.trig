@@ -312,7 +312,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-budget-heading, ex:l10-item-budget-media, ex:l10-item-budget-reference-2 ;
         cd:hasSource ex:l10-source-2, ex:l10-source-teaching ;
-        cd:narration "Decide which features of the response matter before fixing the number of levels. A straight change and a bend require different information. A smaller design is justified by a narrower question about model form."@en ;
+        cd:narration "Hold time and pH fixed. Two distinct temperatures determine a straight line if that is the model we assume. A new preparation at the same temperature shows how runs can vary at one setting. A third temperature gives an interior point to compare with the line. A gap may reflect scatter or curvature. Independent repeats give a basis for separating the two."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-doe-heading a cd:SceneItem ;

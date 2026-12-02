@@ -89,30 +89,36 @@
         cd:position 1 ;
         cd:scriptResource ex:l10-media-count .
 
+    ex:l10-material-3-figure-budget a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "At fixed time and pH, two distinct temperatures determine a straight line. An independent repeat at the same temperature reveals run-to-run scatter. A third distinct temperature lets us check the line in between. Independent repeats help distinguish curvature from scatter."@en ;
+        cd:position 2 ;
+        cd:scriptResource ex:l10-media-budget .
+
     ex:l10-material-3-reference-2 a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Choice and coding of factors"@en ;
-        cd:position 2 ;
+        cd:position 3 ;
         cd:scriptResource ex:l10-reference-2 .
 
     ex:l10-material-3-reference-3 a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Two-level full factorial designs"@en ;
-        cd:position 3 ;
+        cd:position 4 ;
         cd:scriptResource ex:l10-reference-3 .
 
     ex:l10-material-3-reference-4 a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Full factorial example"@en ;
-        cd:position 4 ;
+        cd:position 5 ;
         cd:scriptResource ex:l10-reference-4 .
 
     ex:l10-section-3 a cd:ScriptSection ;
         cd:authoredResource true ;
-        dct:references ex:l10-material-3-figure-count, ex:l10-material-3-reference-2, ex:l10-material-3-reference-3, ex:l10-material-3-reference-4 ;
+        dct:references ex:l10-material-3-figure-count, ex:l10-material-3-figure-budget, ex:l10-material-3-reference-2, ex:l10-material-3-reference-3, ex:l10-material-3-reference-4 ;
         dct:title "Count the measurements"@en ;
-        cd:body "The measurements multiply because a complete grid crosses all selected levels. [[ref:ex:l10-material-3-figure-count]] builds five temperatures, 25 temperature-time pairs and 125 three-factor settings. With three independent preparations per setting, there are 375 runs. Conditions and runs are different counts.\n\nA design starts with the scientific question and the required model features. Design of experiments specifies settings, combinations, independent replicates and execution order before measurements are collected. Model fitting and adequacy checks then help interpret the outcome. Reducing the number of levels limits the shapes the data can distinguish.\n\n**References**\n\n- [[ref:ex:l10-material-3-reference-2]]\n- [[ref:ex:l10-material-3-reference-3]]\n- [[ref:ex:l10-material-3-reference-4]]"@en ;
-        cd:hasScriptMaterial ex:l10-material-3-figure-count, ex:l10-material-3-reference-2, ex:l10-material-3-reference-3, ex:l10-material-3-reference-4 ;
+        cd:body "The measurements multiply because a complete grid crosses all selected levels. [[ref:ex:l10-material-3-figure-count]] builds five temperatures, 25 temperature-time pairs and 125 three-factor settings. With three independent preparations per setting, there are 375 runs. Conditions and runs are different counts.\n\nA design starts with the scientific question and the required model features. Design of experiments specifies settings, combinations, independent replicates and execution order before measurements are collected. Model fitting and adequacy checks then help interpret the outcome. In [[ref:ex:l10-material-3-figure-budget]], two distinct temperatures identify the assumed straight line. An independent repeat at the same temperature shows variation between runs. A third distinct temperature lets us check the line in between. A single departure can reflect scatter or curvature, so plan independent repeats to help distinguish them.\n\n**References**\n\n- [[ref:ex:l10-material-3-reference-2]]\n- [[ref:ex:l10-material-3-reference-3]]\n- [[ref:ex:l10-material-3-reference-4]]"@en ;
+        cd:hasScriptMaterial ex:l10-material-3-figure-count, ex:l10-material-3-figure-budget, ex:l10-material-3-reference-2, ex:l10-material-3-reference-3, ex:l10-material-3-reference-4 ;
         cd:position 3 ;
         cd:relatedScene ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-doe .
 
