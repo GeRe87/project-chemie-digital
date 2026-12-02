@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 555" data-portrait-viewbox="0 0 385 578" font-family="system-ui, sans-serif">
+  <rect x="0" y="0" width="1180" height="555" rx="18" fill="light-dark(#f1f7fa, #0c1a2a)" data-portrait-transform="translate(0 0) scale(0.326272 1.041441)"/>
+  <g>
+    <title>Presentation build steps</title>
+    <g data-zoom-center="220 206">
+      <g data-portrait-transform="translate(4 -4) scale(0.319 1.215)">
+        <rect x="22" y="27" width="1136" height="352" rx="17" fill="light-dark(#e3eff2, #142739)" stroke="light-dark(#7a98a4, #55748b)" stroke-width="2"/>
+      </g>
+      <g data-portrait-transform="translate(-10 -28) scale(0.9)">
+        <rect x="45" y="60" width="350" height="292" rx="13" fill="light-dark(#e8f0f8, #1f344b)" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2"/>
+        <path d="M65 107h305" stroke="light-dark(#a5bac4, #375166)" stroke-width="1.5"/>
+        <g fill="light-dark(#15354a, #e9f4fa)" font-size="22" font-weight="750">
+          <text x="69" y="91" lang="de" >Labor</text><text x="69" y="91" lang="en" opacity="0" >Laboratory</text>
+        </g>
+        <g transform="translate(0 136)">
+          <rect x="69" y="-2" width="297" height="47" rx="6" fill="light-dark(#f0f6f7, #1c3348)" stroke="light-dark(#a5bac4, #375166)" stroke-width="1.5"/>
+          <rect x="86" y="6" width="28" height="31" rx="4" fill="light-dark(#a8c4d1, #9fb9cd)"/>
+          <path d="M92 13h16m-16 7h16m-16 7h16" stroke="light-dark(#335769, #304e66)" stroke-width="2"/>
+          <rect x="118" y="7" width="53" height="29" rx="4" fill="light-dark(#335769, #304e66)"/>
+          <circle cx="142" cy="21" r="6" fill="light-dark(#a8c4d1, #9fb9cd)"/>
+          <rect x="298" y="5" width="41" height="24" rx="3" fill="light-dark(#badce9, #254f64)" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2"/>
+          <path d="M319 29v7m-12 0h24" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(0 197)">
+          <rect x="69" y="-2" width="297" height="47" rx="6" fill="light-dark(#f0f6f7, #1c3348)" stroke="light-dark(#a5bac4, #375166)" stroke-width="1.5"/>
+          <rect x="86" y="6" width="28" height="31" rx="4" fill="light-dark(#a8c4d1, #9fb9cd)"/>
+          <path d="M92 13h16m-16 7h16m-16 7h16" stroke="light-dark(#335769, #304e66)" stroke-width="2"/>
+          <rect x="118" y="7" width="53" height="29" rx="4" fill="light-dark(#335769, #304e66)"/>
+          <circle cx="142" cy="21" r="6" fill="light-dark(#a8c4d1, #9fb9cd)"/>
+          <rect x="298" y="5" width="41" height="24" rx="3" fill="light-dark(#badce9, #254f64)" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2"/>
+          <path d="M319 29v7m-12 0h24" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(0 258)">
+          <rect x="69" y="-2" width="297" height="47" rx="6" fill="light-dark(#f0f6f7, #1c3348)" stroke="light-dark(#a5bac4, #375166)" stroke-width="1.5"/>
+          <rect x="86" y="6" width="39" height="31" rx="4" fill="light-dark(#a8c4d1, #9fb9cd)"/>
+          <path d="M92 13h16m-16 7h16m-16 7h16" stroke="light-dark(#335769, #304e66)" stroke-width="2"/>
+          <rect x="129" y="7" width="42" height="29" rx="4" fill="light-dark(#335769, #304e66)"/>
+          <circle cx="142" cy="21" r="6" fill="light-dark(#a8c4d1, #9fb9cd)"/>
+          <rect x="298" y="5" width="41" height="24" rx="3" fill="light-dark(#badce9, #254f64)" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2"/>
+          <path d="M319 29v7m-12 0h24" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g data-portrait-transform="translate(-190 263) scale(0.5)">
+        <rect x="421" y="58" width="711" height="295" rx="13" fill="light-dark(#dceae3, #1e363d)" stroke="light-dark(#7a98a4, #55748b)" stroke-width="1.5"/>
+        <path d="M436 303h681v28H436Z" fill="light-dark(#f0f6f7, #1c3348)"/>
+        <path d="M447 130v150m171-150v150m229-150v150m275-150v150" stroke="light-dark(#f0f6f7, #1c3348)" stroke-width="12"/>
+        <g fill="light-dark(#15354a, #e9f4fa)" font-size="22" font-weight="750">
+          <text x="446" y="90" lang="de" >Kläranlage</text><text x="446" y="90" lang="en" opacity="0" >Wastewater treatment plant</text>
+        </g>
+        <g fill="light-dark(#416477, #a8c4d9)" font-size="18" font-weight="620" text-anchor="middle">
+          <text x="457" y="128" lang="de" >Zulauf</text><text x="457" y="128" lang="en" opacity="0" >Inlet</text>
+          <text x="554" y="128" lang="de" >Vorklärung</text><text x="554" y="128" lang="en" opacity="0" >Primary settling</text>
+          <text x="736" y="128" lang="de" >Belebung</text><text x="736" y="128" lang="en" opacity="0" >Aeration</text>
+          <text x="947" y="128" lang="de" >Nachklärung</text><text x="947" y="128" lang="en" opacity="0" >Final clarifier</text>
+          <text x="1086" y="128" lang="de" >Ablauf</text><text x="1086" y="128" lang="en" opacity="0" >Outlet</text>
+        </g>
+        <path d="M432 224h687" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="8" stroke-linecap="round" fill="none"/>
+        <path d="M461 218l8 6-8 6m168-12 8 6-8 6m211-12 8 6-8 6m265-12 8 6-8 6" fill="none" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="495" y="160" width="111" height="99" rx="11" fill="light-dark(#badce9, #254f64)" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2.5"/>
+        <path d="M508 171v76m15-76v76m16-76v76" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="1.5"/>
+        <rect x="659" y="153" width="157" height="117" rx="17" fill="light-dark(#badce9, #254f64)" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2.5"/>
+        <path d="M676 174h124m-124 37h124m-124 38h124m-93-78v75m62-75v75" stroke="light-dark(#34677c, #8cc4d9)" stroke-opacity=".62" stroke-width="1.5" fill="none"/>
+        <g fill="none" stroke="light-dark(#34677c, #8cc4d9)" stroke-opacity=".8" stroke-width="1.5">
+          <circle cx="692" cy="186" r="4"/><circle cx="700" cy="198" r="5"/>
+          <circle cx="779" cy="226" r="4"/><circle cx="789" cy="238" r="5"/>
+        </g>
+        <circle cx="946" cy="217" r="67" fill="light-dark(#badce9, #254f64)" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2.5"/>
+        <circle cx="946" cy="217" r="52" fill="none" stroke="light-dark(#34677c, #8cc4d9)" stroke-opacity=".62" stroke-width="1.5"/>
+        <path d="M946 217l39-34m-39 34-41 33" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2"/>
+        <circle cx="946" cy="217" r="6" fill="light-dark(#34677c, #8cc4d9)"/>
+        <path d="M1036 202h71v44h-71l12-22Z" fill="light-dark(#badce9, #254f64)" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2"/>
+        <g transform="translate(449 224)">
+          <circle r="10" fill="light-dark(#badce9, #254f64)" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2"/>
+          <path d="M-4 0h8M0-4v8" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(558 219)">
+          <circle r="10" fill="light-dark(#badce9, #254f64)" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2"/>
+          <path d="M-4 0h8M0-4v8" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(729 213)">
+          <circle r="10" fill="light-dark(#badce9, #254f64)" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2"/>
+          <path d="M-4 0h8M0-4v8" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(955 224)">
+          <circle r="10" fill="light-dark(#badce9, #254f64)" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2"/>
+          <path d="M-4 0h8M0-4v8" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(1075 224)">
+          <circle r="10" fill="light-dark(#badce9, #254f64)" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2"/>
+          <path d="M-4 0h8M0-4v8" stroke="light-dark(#34677c, #8cc4d9)" stroke-width="2" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(-190 263) scale(0.5)">
+        <g>
+          <rect x="433" y="208" width="32" height="32" rx="4" fill="light-dark(#006c82, #56deef)" fill-opacity=".12"/>
+          <path d="M441 208h-8v8m24-8h8v8m-24 24h-8v-8m24 8h8v-8" fill="none" stroke="light-dark(#006c82, #56deef)" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="386" y="244" width="104" height="28" rx="6" fill="light-dark(#f2fbfe, #18364b)" stroke="light-dark(#006c82, #56deef)" stroke-width="1.5"/>
+          <g fill="light-dark(#006c82, #56deef)" font-size="16" font-weight="700" text-anchor="middle">
+            <text x="438" y="265" lang="de" >Durchfluss</text><text x="438" y="265" lang="en" opacity="0" >Flow</text>
+          </g>
+        </g>
+        <g>
+          <rect x="542" y="203" width="32" height="32" rx="4" fill="light-dark(#006c82, #56deef)" fill-opacity=".12"/>
+          <path d="M550 203h-8v8m24-8h8v8m-24 24h-8v-8m24 8h8v-8" fill="none" stroke="light-dark(#006c82, #56deef)" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="536.5" y="253" width="43" height="28" rx="6" fill="light-dark(#f2fbfe, #18364b)" stroke="light-dark(#006c82, #56deef)" stroke-width="1.5"/>
+          <g fill="light-dark(#006c82, #56deef)" font-size="16" font-weight="700" text-anchor="middle">
+            <text x="558" y="274" lang="de" >pH</text><text x="558" y="274" lang="en" opacity="0" >pH</text>
+          </g>
+        </g>
+        <g>
+          <rect x="713" y="197" width="32" height="32" rx="4" fill="light-dark(#006c82, #56deef)" fill-opacity=".12"/>
+          <path d="M721 197h-8v8m24-8h8v8m-24 24h-8v-8m24 8h8v-8" fill="none" stroke="light-dark(#006c82, #56deef)" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="678.5" y="247" width="101" height="28" rx="6" fill="light-dark(#f2fbfe, #18364b)" stroke="light-dark(#006c82, #56deef)" stroke-width="1.5"/>
+          <g fill="light-dark(#006c82, #56deef)" font-size="16" font-weight="700" text-anchor="middle">
+            <text x="729" y="268" lang="de" >Sauerstoff</text><text x="729" y="268" lang="en" opacity="0" >Oxygen</text>
+          </g>
+        </g>
+        <g>
+          <rect x="939" y="208" width="32" height="32" rx="4" fill="light-dark(#006c82, #56deef)" fill-opacity=".12"/>
+          <path d="M947 208h-8v8m24-8h8v8m-24 24h-8v-8m24 8h8v-8" fill="none" stroke="light-dark(#006c82, #56deef)" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="907.5" y="265" width="95" height="28" rx="6" fill="light-dark(#f2fbfe, #18364b)" stroke="light-dark(#006c82, #56deef)" stroke-width="1.5"/>
+          <g fill="light-dark(#006c82, #56deef)" font-size="16" font-weight="700" text-anchor="middle">
+            <text x="955" y="286" lang="de" >Trübung</text><text x="955" y="286" lang="en" opacity="0" >Turbidity</text>
+          </g>
+        </g>
+        <g>
+          <rect x="1059" y="208" width="32" height="32" rx="4" fill="light-dark(#006c82, #56deef)" fill-opacity=".12"/>
+          <path d="M1067 208h-8v8m24-8h8v8m-24 24h-8v-8m24 8h8v-8" fill="none" stroke="light-dark(#006c82, #56deef)" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="1013" y="254" width="124" height="28" rx="6" fill="light-dark(#f2fbfe, #18364b)" stroke="light-dark(#006c82, #56deef)" stroke-width="1.5"/>
+          <g fill="light-dark(#006c82, #56deef)" font-size="16" font-weight="700" text-anchor="middle">
+            <text x="1075" y="275" lang="de" >Leitfähigkeit</text><text x="1075" y="275" lang="en" opacity="0" >Conductivity</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(-10 -28) scale(0.9)" stroke="light-dark(#995015, #ffbd77)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M182 157h108m-10-6 10 6-10 6"/>
+        <circle cx="182" cy="157" r="3" fill="light-dark(#995015, #ffbd77)"/>
+        <path d="M182 218h108m-10-6 10 6-10 6"/>
+        <circle cx="182" cy="218" r="3" fill="light-dark(#995015, #ffbd77)"/>
+        <path d="M182 279h108m-10-6 10 6-10 6"/>
+        <circle cx="182" cy="279" r="3" fill="light-dark(#995015, #ffbd77)"/>
+        <g fill="light-dark(#995015, #ffbd77)" stroke="none" font-size="15" font-weight="720">
+          <text x="70" y="327" lang="de" >Proprietäre Rohdaten</text><text x="70" y="327" lang="en" opacity="0" >Proprietary raw data</text>
+          <text x="366" y="327" lang="de" text-anchor="end">Lokale Rechner</text><text x="366" y="327" lang="en" opacity="0" text-anchor="end">Local PCs</text>
+        </g>
+      </g>
+      <g data-portrait-transform="translate(-190 263) scale(0.5)" fill="none" stroke="light-dark(#006c82, #56deef)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M449 241V243m0 29V337M558 236V252m0 29V337M729 230v16m0 29V337M955 241v23m0 29V337M1075 241V253m0 29V337M449 337h628"/>
+        <circle cx="449" cy="337" r="4" fill="light-dark(#006c82, #56deef)"/><circle cx="558" cy="337" r="4" fill="light-dark(#006c82, #56deef)"/><circle cx="729" cy="337" r="4" fill="light-dark(#006c82, #56deef)"/><circle cx="955" cy="337" r="4" fill="light-dark(#006c82, #56deef)"/><circle cx="1075" cy="337" r="4" fill="light-dark(#006c82, #56deef)"/>
+      </g>
+      <g stroke="light-dark(#006c82, #56deef)" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M729 337v78m-7-10 7 10 7-10M850 465h58m-10-7 10 7-10 7" data-portrait-transform="translate(0 0) scale(0)"/>
+        <path d="M175 431v19h-58v15m-5-7 5 7 5-7M204 500h13m-5-4 5 4-5 4" transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)"/>
+      </g>
+      <g data-portrait-transform="translate(-391 175) scale(0.7)">
+        <rect x="600" y="415" width="250" height="101" rx="12" fill="light-dark(#f2fbfe, #18364b)" stroke="light-dark(#006c82, #56deef)" stroke-width="2"/>
+        <g fill="light-dark(#006c82, #56deef)" font-weight="750">
+          <text x="620" y="452" font-size="25">LADS / OPC UA</text>
+          <text x="620" y="487" lang="de" font-size="19">Sensor-Gateway</text><text x="620" y="487" lang="en" opacity="0" font-size="19">Sensor gateway</text>
+        </g>
+        <path d="M807 441h16v16h-16Zm-9 33h12v12h-12Zm26 0h12v12h-12Zm-9-17v10h15v7m-15-7h-11v7" stroke="light-dark(#006c82, #56deef)" fill="none" stroke-width="2" stroke-linejoin="round"/>
+      </g>
+      <g data-portrait-transform="translate(-419 175) scale(0.7)">
+        <rect x="909" y="415" width="224" height="101" rx="12" fill="light-dark(#f2fbfe, #18364b)" stroke="light-dark(#006c82, #56deef)" stroke-width="2"/>
+        <g fill="light-dark(#15354a, #e9f4fa)" font-size="22" font-weight="750">
+          <text x="926" y="452" lang="de" >Zentraler Server</text><text x="926" y="452" lang="en" opacity="0" >Central server</text>
+        </g>
+        <g fill="light-dark(#416477, #a8c4d9)" font-size="18">
+          <text x="926" y="484" lang="de" >Sensordaten</text><text x="926" y="484" lang="en" opacity="0" >Sensor data</text>
+        </g>
+        <path d="M1075 475h39v11h-39Zm0 15h39v11h-39Zm31-10h3m-3 15h3" stroke="light-dark(#006c82, #56deef)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+</svg>

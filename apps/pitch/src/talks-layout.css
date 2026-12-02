@@ -218,6 +218,19 @@ section[data-source-path-id="ex:path-talk-environmental-health-2026"]:has(> .d3-
   .teaching-svg-delayed { transform-box: fill-box; transform-origin: center; }
 }
 
+@media (prefers-reduced-motion: no-preference) and (min-width: 701px) {
+  .reveal .slides section.present .teaching-svg-zoom-out {
+    transform-box: view-box;
+    transform-origin: 0 0;
+    animation: teaching-svg-zoom-out 1.35s cubic-bezier(.36,.04,.18,1) both;
+  }
+}
+
+@keyframes teaching-svg-zoom-out {
+  0%, 12% { transform: translate(var(--pcd-zoom-x),var(--pcd-zoom-y)) scale(2.5); }
+  100% { transform: none; }
+}
+
 @keyframes teaching-svg-arrival {
   0% { opacity: 0; transform: translateY(8px) scale(.96); }
   56% { opacity: 1; transform: translateY(-2px) rotate(-1.5deg) scale(1.015); }

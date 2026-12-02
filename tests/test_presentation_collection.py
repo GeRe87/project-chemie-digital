@@ -36,7 +36,7 @@ class PresentationCollectionTest(unittest.TestCase):
             for document in artifact["sceneDocuments"]
         }
         self.assertEqual({
-            "ex:path-talk-cogniflow-workshop-2026": 2,
+            "ex:path-talk-cogniflow-workshop-2026": 3,
             "ex:path-talk-microplastics-ted-gc-ms": 29,
             "ex:path-talk-environmental-health-2026": 15,
         }, documents)
@@ -53,6 +53,10 @@ class PresentationCollectionTest(unittest.TestCase):
         self.assertEqual(media["mediaType"], "image/svg+xml")
         self.assertTrue(media["uri"].endswith("?stages=build"))
         self.assertIn(".D folder", media["translations"]["en"])
+        plant_heading, plant_media = workshop["scenes"][2]["blocks"]
+        self.assertEqual(plant_heading["translations"]["de"], "Vom Labor zur Kläranlage")
+        self.assertTrue(plant_media["uri"].endswith("cogniflow-workshop-plant.svg?stages=build"))
+        self.assertIn("LADS on OPC UA", plant_media["translations"]["en"])
         self.assertEqual([logo["label"] for logo in title["logos"] if logo.get("funder")],
                          ["Ministerium für Umwelt, Naturschutz und Verkehr des Landes Nordrhein-Westfalen"])
 

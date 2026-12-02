@@ -18,6 +18,7 @@ const attributes = new Set(["viewBox", "x", "y", "x1", "x2", "y1", "y2", "cx", "
 export function safeSvgAttribute(name: string, value: string): boolean {
   if (name === "lang") return value === "de" || value === "en";
   if (name === "data-portrait-viewbox") return /^0 0 [1-9]\d{0,3} [1-9]\d{0,3}$/u.test(value);
+  if (name === "data-zoom-center") return /^\d{1,4} \d{1,4}$/u.test(value);
   if (name === "data-portrait-transform") {
     return /^translate\(-?\d{1,4} -?\d{1,4}\) scale\(\d(?:\.\d{1,6})?(?: \d(?:\.\d{1,6})?)?\)$/u.test(value);
   }
@@ -83,6 +84,7 @@ function mountSvgSteps(figure: HTMLElement, svg: SVGSVGElement): () => void {
     return () => {};
   }
   const build = layer.firstElementChild?.textContent === "Presentation build steps";
+  const opening = regions[0]!;
   layer.classList.add(build ? "teaching-svg-build" : "teaching-svg-focus");
   layer.setAttribute("aria-hidden", "true");
   figure.dataset.presentationStepCount = String(regions.length);
@@ -96,6 +98,16 @@ function mountSvgSteps(figure: HTMLElement, svg: SVGSVGElement): () => void {
       ["Dispatch pulse", "teaching-svg-pulse"],
       ["Delayed arrival", "teaching-svg-delayed"],
     ]);
+    const zoomCenter = opening.getAttribute("data-zoom-center");
+    if (zoomCenter) {
+      const [x, y] = zoomCenter.split(" ").map(Number);
+      const [,, width = 0, height = 0] = (svg.getAttribute("viewBox") ?? "").trim().split(/\s+/u).map(Number);
+      if (width > 0 && height > 0) {
+        opening.classList.add("teaching-svg-zoom-out");
+        opening.style.setProperty("--pcd-zoom-x", `${width / 2 - 2.5 * x}px`);
+        opening.style.setProperty("--pcd-zoom-y", `${height / 2 - 2.5 * y}px`);
+      }
+    }
     for (const group of layer.querySelectorAll("g")) {
       if (group.firstElementChild?.localName !== "title") continue;
       const motionClass = motionClasses.get(group.firstElementChild.textContent ?? "");
@@ -106,6 +118,10 @@ function mountSvgSteps(figure: HTMLElement, svg: SVGSVGElement): () => void {
 
   const update = (event: Event) => {
     const step = (event as CustomEvent<{step: number}>).detail.step;
+    if (step > 1 && opening.classList.contains("teaching-svg-zoom-out")) {
+      opening.getAnimations().find(animation =>
+        (animation as CSSAnimation).animationName === "teaching-svg-zoom-out")?.finish();
+    }
     regions.forEach((region, index) => {
       region.classList.toggle("is-focused", index + 1 === step);
       if (build) region.classList.toggle("is-visible", index < Math.max(1, step));

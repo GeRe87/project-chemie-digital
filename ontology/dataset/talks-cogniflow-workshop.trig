@@ -68,13 +68,16 @@
   ex:path-talk-cogniflow-workshop-2026 a cd:LearningPath ;
     skos:prefLabel "CogniFlow: Einführung und Vision"@de, "CogniFlow: Introduction and Vision"@en ;
     cd:forTopic ex:cogniflow-wastewater-monitoring ;
-    cd:hasStep ex:step-cogniflow-workshop-title, ex:step-cogniflow-workshop-lab ; cd:authoredResource true .
+    cd:hasStep ex:step-cogniflow-workshop-title, ex:step-cogniflow-workshop-lab, ex:step-cogniflow-workshop-plant ; cd:authoredResource true .
   ex:step-cogniflow-workshop-title a cd:PathStep ; cd:position 1 ;
     cd:usesResource ex:talk-cogniflow-workshop-2026 ;
     cd:usesScene ex:scene-cogniflow-workshop-title ; cd:authoredResource true .
   ex:step-cogniflow-workshop-lab a cd:PathStep ; cd:position 2 ;
     cd:usesResource ex:cogniflow-wastewater-monitoring ;
     cd:usesScene ex:scene-cogniflow-workshop-lab ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-plant a cd:PathStep ; cd:position 3 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-plant ; cd:authoredResource true .
 }
 
 <https://w3id.org/project-chemie-digital/graph/scenes/talk-cogniflow-workshop-2026> {
@@ -95,6 +98,17 @@
     cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
   ex:item-cogniflow-workshop-lab-plan a cd:SceneItem ; cd:position 2 ;
     cd:selectsResource ex:cogniflow-workshop-lab-plan ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-plant a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-plant-heading, ex:item-cogniflow-workshop-plant-plan ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-plant-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-plant-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-plant-plan a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-plant-plan ; cd:communicativeRole cd:MediaRole ;
     cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
 }
 
@@ -121,4 +135,20 @@
     dct:title "GC/MS Translator for the MS WorkStation Quick Start"@en ;
     dct:source <https://www.agilent.com/cs/library/usermanuals/Public/G3335-90111.PDF> ;
     cd:supportsResource ex:cogniflow-workshop-lab-plan ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/knowledge/cogniflow-workshop-plant> {
+  ex:cogniflow-workshop-plant-heading a cd:Interpretation ;
+    skos:prefLabel "Vom Labor zur Kläranlage"@de, "From the lab to the treatment plant"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-plant-plan a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-plant.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Der Blick weitet sich vom Labor auf den schematischen Grundriss einer Kläranlage. Fünf Messstellen werden gemeinsam markiert: Durchfluss am Zulauf, pH in der Vorklärung, Sauerstoff in der Belebung, Trübung in der Nachklärung und Leitfähigkeit am Ablauf. Die Laborgeräte schreiben ihre proprietären Rohdaten jeweils auf den zugehörigen lokalen Rechner. Die Anlagensensoren liefern Messdaten über ein vorgesehenes Gateway mit LADS auf OPC UA an einen zentralen Server."@de,
+      "The view zooms out from the lab to a schematic wastewater treatment plant. Five sensors are highlighted together: flow at the inlet, pH at primary settling, oxygen in aeration, turbidity at the final clarifier, and conductivity at the outlet. Lab instruments write proprietary raw data to their respective local PCs. Plant sensors send measurements to a central server through a proposed gateway implementing LADS on OPC UA."@en ;
+    cd:hasSource ex:cogniflow-workshop-source-lads-gateway ; cd:authoredResource true .
+  ex:cogniflow-workshop-source-lads-gateway a cd:Source ;
+    dct:title "OPC UA LADS, Service and asset management"@en ;
+    dct:source <https://reference.opcfoundation.org/specs/OPC-30500-1/5.2> ;
+    cd:supportsResource ex:cogniflow-workshop-plant-plan ; cd:authoredResource true .
 }
