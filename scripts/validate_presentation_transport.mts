@@ -18,6 +18,8 @@ const FORBIDDEN_BRAND = /cogniflow/i;
 const WORKSHOP_ID = "https://w3id.org/project-chemie-digital/resource/talk-cogniflow-workshop-2026";
 const WORKSHOP_DOCUMENT_ID = "ex:path-talk-cogniflow-workshop-2026--scene-document";
 const WORKSHOP_TITLES = new Set([
+  "CogniFlow als Baukasten",
+  "CogniFlow as a modular toolkit",
   "CogniFlow",
   "CogniFlow: Einführung und Vision",
   "CogniFlow: Introduction and Vision",

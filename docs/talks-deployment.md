@@ -15,8 +15,8 @@ metadata fields and optional values. There is no invented date, location or logo
 For local authoring, `npm run talks:dev` generates the same semantic manifest and
 starts the shared Pitch Vite app on port 5186; `npm run generate:talks` only generates.
 
-The CogniFlow workshop opens with a title scene, a staged laboratory plan and
-a zoom out to the wastewater treatment plant.
+The CogniFlow workshop opens with a title scene, a staged laboratory plan,
+a zoom out to the treatment plant, and a scene showing modular profiles.
 The German and English headings use `skos:prefLabel` in
 `talks-cogniflow-workshop.trig`. The top-right
 language switch defaults to German and stores the choice in the `lang` URL
@@ -28,8 +28,9 @@ top-level group titled `Presentation build steps`. Its first group appears on
 slide entry. Later groups advance through the deck's normal navigation.
 Two consecutive SVG scenes can share a drawing through matching
 `data-svg-continuity-source` and `data-svg-continuity-slot` keys. The plant
-scene reuses the sanitized laboratory floor plan and keeps its schematic as
-the static fallback.
+scene reuses the laboratory floor plan. The profiles scene carries its three
+laboratory PCs and the server into the new layout together. Both scenes
+retain standalone artwork for static previews.
 
 ## Production build
 

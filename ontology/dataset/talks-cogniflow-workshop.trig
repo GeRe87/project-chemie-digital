@@ -68,7 +68,8 @@
   ex:path-talk-cogniflow-workshop-2026 a cd:LearningPath ;
     skos:prefLabel "CogniFlow: Einführung und Vision"@de, "CogniFlow: Introduction and Vision"@en ;
     cd:forTopic ex:cogniflow-wastewater-monitoring ;
-    cd:hasStep ex:step-cogniflow-workshop-title, ex:step-cogniflow-workshop-lab, ex:step-cogniflow-workshop-plant ; cd:authoredResource true .
+    cd:hasStep ex:step-cogniflow-workshop-title, ex:step-cogniflow-workshop-lab, ex:step-cogniflow-workshop-plant,
+      ex:step-cogniflow-workshop-profiles ; cd:authoredResource true .
   ex:step-cogniflow-workshop-title a cd:PathStep ; cd:position 1 ;
     cd:usesResource ex:talk-cogniflow-workshop-2026 ;
     cd:usesScene ex:scene-cogniflow-workshop-title ; cd:authoredResource true .
@@ -78,6 +79,9 @@
   ex:step-cogniflow-workshop-plant a cd:PathStep ; cd:position 3 ;
     cd:usesResource ex:cogniflow-wastewater-monitoring ;
     cd:usesScene ex:scene-cogniflow-workshop-plant ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-profiles a cd:PathStep ; cd:position 4 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-profiles ; cd:authoredResource true .
 }
 
 <https://w3id.org/project-chemie-digital/graph/scenes/talk-cogniflow-workshop-2026> {
@@ -109,6 +113,17 @@
     cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
   ex:item-cogniflow-workshop-plant-plan a cd:SceneItem ; cd:position 2 ;
     cd:selectsResource ex:cogniflow-workshop-plant-plan ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-profiles a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-profiles-heading, ex:item-cogniflow-workshop-profiles-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-profiles-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-profiles-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-profiles-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-profiles-media ; cd:communicativeRole cd:MediaRole ;
     cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
 }
 
@@ -151,4 +166,16 @@
     dct:title "OPC UA LADS, Service and asset management"@en ;
     dct:source <https://reference.opcfoundation.org/specs/OPC-30500-1/5.2> ;
     cd:supportsResource ex:cogniflow-workshop-plant-plan ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/knowledge/cogniflow-workshop-profiles> {
+  ex:cogniflow-workshop-profiles-heading a cd:Interpretation ;
+    skos:prefLabel "CogniFlow als Baukasten"@de, "CogniFlow as a modular toolkit"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-profiles-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-profiles.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "In der Zielarchitektur läuft auf jedem Gerät eine Instanz mit einem passenden Profil. Chromatografie-Rechner PC-01 bis PC-03: Basic plus Chromatography. Anlagenserver SRV-01: Minimal plus Online Monitoring. Büroarbeitsplatz DEV-01: Full für Entwicklung und Tests. Tablet TAB-01: Viewer zum Anzeigen der Ergebnisse. Die Module rasten wie Klemmbausteine zusammen."@de,
+      "In the proposed architecture, each device runs an instance with a profile suited to its task. Chromatography PCs PC-01 through PC-03: Basic plus Chromatography. Plant server SRV-01: Minimal plus Online Monitoring. Office workstation DEV-01: Full for development and testing. Tablet TAB-01: Viewer for displaying results. The modules snap together like interlocking blocks."@en ;
+    cd:authoredResource true .
 }

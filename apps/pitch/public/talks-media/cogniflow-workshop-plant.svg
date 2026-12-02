@@ -159,7 +159,9 @@
         <g fill="light-dark(#416477, #a8c4d9)" font-size="21">
           <text x="926" y="484" lang="de" >Sensordaten</text><text x="926" y="484" lang="en" opacity="0" >Sensor data</text>
         </g>
-        <path d="M1075 475h39v11h-39Zm0 15h39v11h-39Zm31-10h3m-3 15h3" stroke="light-dark(#007047, #77edaa)" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <g transform="translate(1075 475)" data-svg-continuity-source="monitoring-server" stroke="light-dark(#007047, #77edaa)" fill="none" stroke-width="2">
+          <path d="M0 1q17-1 39-1l-1 11-38 1Z M0 16l38-1 1 11-39 1ZM30 6h4m-4 15h4"/>
+        </g>
       </g>
     </g>
   </g>

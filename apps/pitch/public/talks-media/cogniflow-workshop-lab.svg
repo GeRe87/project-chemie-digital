@@ -54,9 +54,20 @@
         <circle cx="103" cy="403" r="12"/><circle cx="188" cy="403" r="12"/>
         <circle cx="103" cy="500" r="12"/><circle cx="188" cy="500" r="12"/>
       </g>
-      <g fill="light-dark(#7ee6c8, #44cba6)" stroke="light-dark(#075c65, #a3f4dc)" stroke-width="2.4">
-        <path d="M675 105q16-2 34-1l1 21-35 2Z M675 271q16-2 34-1l1 21-35 2Z M675 436q16-2 34-1l1 21-35 2Z"/>
-        <path d="M693 126l1 9m-10 2 20-1M693 292l1 9m-10 2 20-1M693 457l1 9m-10 2 20-1" fill="none"/>
+      <g data-svg-continuity-source="chromatography-pc-1" transform="translate(675 103)"
+        fill="light-dark(#7ee6c8, #44cba6)" stroke="light-dark(#075c65, #a3f4dc)" stroke-width="2.4">
+        <path d="M0 2q16-2 34-1l1 21-35 2Z"/>
+        <path d="M18 23l1 9m-10 2 20-1" fill="none"/>
+      </g>
+      <g data-svg-continuity-source="chromatography-pc-2" transform="translate(675 269)"
+        fill="light-dark(#7ee6c8, #44cba6)" stroke="light-dark(#075c65, #a3f4dc)" stroke-width="2.4">
+        <path d="M0 2q16-2 34-1l1 21-35 2Z"/>
+        <path d="M18 23l1 9m-10 2 20-1" fill="none"/>
+      </g>
+      <g data-svg-continuity-source="chromatography-pc-3" transform="translate(675 434)"
+        fill="light-dark(#7ee6c8, #44cba6)" stroke="light-dark(#075c65, #a3f4dc)" stroke-width="2.4">
+        <path d="M0 2q16-2 34-1l1 21-35 2Z"/>
+        <path d="M18 23l1 9m-10 2 20-1" fill="none"/>
       </g>
       <g transform="translate(458 89)" stroke="light-dark(#075c65, #a3f4dc)" stroke-width="2.5">
         <path d="M8 13Q36 11 57 13L58 59Q57 64 51 63L3 62 2 18Q2 13 8 13Z" fill="light-dark(#37d7bc, #168e86)"/>

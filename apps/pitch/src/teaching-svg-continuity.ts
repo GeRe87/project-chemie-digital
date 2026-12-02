@@ -10,6 +10,18 @@ interface SharedArtwork {
   readonly slide: HTMLElement;
 }
 
+interface ArtworkPair {
+  readonly key: string;
+  readonly from: SharedArtwork;
+  readonly to: SharedArtwork;
+}
+
+interface ArtworkFlight {
+  readonly to: SharedArtwork;
+  readonly figure: SVGGElement;
+  readonly start: DOMMatrix;
+}
+
 function artwork(shape: SVGGElement): SharedArtwork | undefined {
   const svg = shape.ownerSVGElement;
   const slide = svg?.closest<HTMLElement>("section");
@@ -53,44 +65,44 @@ function cssMatrix(matrix: DOMMatrix): string {
 }
 
 export function mountTeachingSvgContinuity(root: HTMLElement, deck: SvgContinuityDeck, animate: boolean): () => void {
-  const pairs = new Map<HTMLElement, { from: SharedArtwork; to: SharedArtwork }>();
+  const pairs: ArtworkPair[] = [];
   const copies: Array<() => void> = [];
-  for (const shape of root.querySelectorAll<SVGGElement>(".teaching-svg g[data-svg-continuity-source]")) {
-    const key = shape.getAttribute("data-svg-continuity-source")!;
-    const slot = root.querySelector<SVGGElement>(`.teaching-svg g[data-svg-continuity-slot="${CSS.escape(key)}"]`);
-    const from = artwork(shape);
-    if (!slot || !from) continue;
-    const clone = withoutPlacement(shape);
+  for (const slot of root.querySelectorAll<SVGGElement>(".teaching-svg g[data-svg-continuity-slot]")) {
+    const key = slot.getAttribute("data-svg-continuity-slot")!;
+    const target = artwork(slot);
+    if (!target) continue;
+    // Visit slots in slide order so a shape copied to one slide can travel on to the next.
+    const shape = Array.from(root.querySelectorAll<SVGGElement>(`.teaching-svg g[data-svg-continuity-source="${CSS.escape(key)}"]`))
+      .findLast(candidate => candidate.closest("section") !== target.slide
+        && Boolean(candidate.compareDocumentPosition(slot) & Node.DOCUMENT_POSITION_FOLLOWING));
+    const from = shape && artwork(shape);
+    if (!from) continue;
+    const clone = withoutPlacement(from.shape);
     clone.removeAttribute("data-svg-continuity-source");
     slot.append(clone);
-    const to = artwork(clone);
-    if (!to || from.slide === to.slide) {
-      clone.remove();
-      continue;
-    }
-    shape.setAttribute("data-svg-continuity-artwork", "");
-    clone.setAttribute("data-svg-continuity-artwork", "");
+    const to = { ...target, shape: clone };
+    from.shape.setAttribute("data-svg-continuity-artwork", key);
+    clone.setAttribute("data-svg-continuity-artwork", key);
     to.svg.setAttribute("data-svg-continuity-ready", "");
-    pairs.set(from.slide, { from, to });
-    pairs.set(to.slide, { from: to, to: from });
+    pairs.push({ key, from, to }, { key, from: to, to: from });
     copies.push(() => {
       clone.remove();
-      shape.removeAttribute("data-svg-continuity-artwork");
+      from.shape.removeAttribute("data-svg-continuity-artwork");
       to.svg.removeAttribute("data-svg-continuity-ready");
     });
   }
-  if (!animate || !pairs.size) return () => copies.forEach(remove => remove());
+  if (!animate || !pairs.length) return () => copies.forEach(remove => remove());
 
   const doc = root.ownerDocument;
   const reveal = root.closest(".reveal")!;
   const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  let pending: { to: SharedArtwork; overlay: HTMLElement; stage: SVGSVGElement; start: DOMMatrix } | undefined;
+  let pending: { slide: HTMLElement; overlay: HTMLElement; flights: ArtworkFlight[] } | undefined;
   let running: (() => void) | undefined;
 
   const finish = () => {
     if (pending) {
       pending.overlay.remove();
-      pending.to.slide.removeAttribute("data-svg-continuity-arrival");
+      pending.slide.removeAttribute("data-svg-continuity-arrival");
     }
     pending = undefined;
     running?.();
@@ -101,81 +113,99 @@ export function mountTeachingSvgContinuity(root: HTMLElement, deck: SvgContinuit
     finish();
     if (motion.matches || deck.isOverview() || doc.body.dataset.presentationMode === "script") return;
     const current = deck.getCurrentSlide();
-    const pair = current && pairs.get(current);
     const { indexh, indexv } = event as Event & { indexh: number; indexv: number };
-    if (!pair || deck.getSlide(indexh, indexv) !== pair.to.slide) return;
-    const start = pair.from.shape.getScreenCTM();
-    if (!start) return;
+    const slide = deck.getSlide(indexh, indexv);
+    if (!current || !slide) return;
+    const moving = pairs.flatMap(pair => {
+      if (pair.from.slide !== current || pair.to.slide !== slide
+        || getComputedStyle(pair.from.shape).visibility === "hidden") return [];
+      const start = pair.from.shape.getScreenCTM();
+      return start ? [{ pair, start }] : [];
+    });
+    if (!moving.length) return;
 
     const overlay = doc.createElement("div");
     overlay.className = "teaching-svg-continuity";
     overlay.setAttribute("aria-hidden", "true");
-    const ghost = pair.from.svg.cloneNode(true) as SVGSVGElement;
-    ghost.classList.add("teaching-svg-continuity-ghost");
-    ghost.querySelector("[data-svg-continuity-artwork]")?.remove();
-    placeAt(ghost, pair.from.svg.getBoundingClientRect());
-    const heading = pair.from.slide.querySelector<HTMLHeadingElement>("h2");
-    overlay.append(ghost);
+    for (const svg of new Set(moving.map(({ pair }) => pair.from.svg))) {
+      const ghost = svg.cloneNode(true) as SVGSVGElement;
+      ghost.classList.add("teaching-svg-continuity-ghost");
+      for (const { pair } of moving) {
+        ghost.querySelector(`[data-svg-continuity-artwork="${CSS.escape(pair.key)}"]`)?.remove();
+      }
+      placeAt(ghost, svg.getBoundingClientRect());
+      overlay.append(ghost);
+    }
+    const heading = current.querySelector<HTMLHeadingElement>("h2");
     if (heading) overlay.append(headingSnapshot(heading));
 
-    const stage = doc.createElementNS(pair.from.svg.namespaceURI!, "svg") as SVGSVGElement;
+    const stage = doc.createElementNS(moving[0]!.pair.from.svg.namespaceURI!, "svg") as SVGSVGElement;
     stage.classList.add("teaching-svg", "teaching-svg-continuity-stage");
-    stage.setAttribute("lang", pair.from.svg.getAttribute("lang") ?? "de");
-    const drawingStyle = getComputedStyle(pair.from.shape);
-    stage.setAttribute("font-family", drawingStyle.fontFamily);
-    stage.setAttribute("stroke-linecap", drawingStyle.strokeLinecap);
-    stage.setAttribute("stroke-linejoin", drawingStyle.strokeLinejoin);
-    const figure = withoutPlacement(pair.from.shape);
-    figure.style.transform = cssMatrix(start);
-    stage.append(figure);
+    stage.setAttribute("lang", moving[0]!.pair.from.svg.getAttribute("lang") ?? "de");
+    const flights = moving.map(({ pair, start }) => {
+      const drawingStyle = getComputedStyle(pair.from.shape);
+      const figure = withoutPlacement(pair.from.shape);
+      figure.setAttribute("font-family", drawingStyle.fontFamily);
+      figure.setAttribute("stroke-linecap", drawingStyle.strokeLinecap);
+      figure.setAttribute("stroke-linejoin", drawingStyle.strokeLinejoin);
+      figure.style.transform = cssMatrix(start);
+      stage.append(figure);
+      return { to: pair.to, figure, start };
+    });
     overlay.append(stage);
     doc.body.append(overlay);
     root.setAttribute("data-svg-continuity-transition", "");
-    pair.to.slide.setAttribute("data-svg-continuity-arrival", "");
-    pending = { to: pair.to, overlay, stage, start };
+    slide.setAttribute("data-svg-continuity-arrival", "");
+    pending = { slide, overlay, flights };
     const prepared = pending;
     requestAnimationFrame(() => { if (pending === prepared) finish(); });
   };
   const changed = () => {
     if (!pending) return;
-    const { to, overlay, stage, start } = pending;
-    if (deck.getCurrentSlide() !== to.slide) {
+    const { slide, overlay, flights } = pending;
+    if (deck.getCurrentSlide() !== slide) {
       finish();
       return;
     }
-    const end = to.shape.getScreenCTM();
-    if (!end) {
+    const destinations = flights.flatMap(flight => {
+      const end = flight.to.shape.getScreenCTM();
+      if (!end || getComputedStyle(flight.to.shape).visibility === "hidden") {
+        flight.figure.remove();
+        return [];
+      }
+      return [{ ...flight, end }];
+    });
+    if (!destinations.length) {
       finish();
       return;
     }
     pending = undefined;
-    to.shape.setAttribute("data-svg-continuity-hidden", "");
-    const figure = stage.firstElementChild as SVGGElement;
-    const travel = figure.animate([
-      { transform: cssMatrix(start) }, { transform: cssMatrix(start), offset: .13 }, { transform: cssMatrix(end) },
-    ], {
-      duration: 1050, easing: "cubic-bezier(.36,.04,.18,1)", fill: "both",
+    const travel = destinations.map(({ to, figure, start, end }) => {
+      to.shape.setAttribute("data-svg-continuity-hidden", "");
+      return figure.animate([
+        { transform: cssMatrix(start) }, { transform: cssMatrix(start), offset: .13 }, { transform: cssMatrix(end) },
+      ], { duration: 1050, easing: "cubic-bezier(.36,.04,.18,1)", fill: "both" });
     });
-    const ghost = overlay.querySelector(".teaching-svg-continuity-ghost")!;
-    const fade = [
+    const fade = Array.from(overlay.querySelectorAll(".teaching-svg-continuity-ghost")).flatMap(ghost => [
       ghost.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 535, easing: "ease-in-out", fill: "both" }),
       ...Array.from(ghost.querySelectorAll(".teaching-svg-build > g.is-visible:not(:first-of-type)"))
         .map(node => node.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 240, easing: "ease-out", fill: "both" })),
-    ];
+    ]);
     const oldHeading = overlay.querySelector("h2");
     if (oldHeading) fade.push(oldHeading.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 225, easing: "ease-out", fill: "both" }));
-    const heading = to.slide.querySelector("h2");
-    const fadeIn = [to.svg.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 605, easing: "ease-in-out", fill: "both" })];
+    const heading = slide.querySelector("h2");
+    const fadeIn = Array.from(new Set(destinations.map(({ to }) => to.svg)), svg =>
+      svg.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 605, easing: "ease-in-out", fill: "both" }));
     if (heading) fadeIn.push(heading.animate([{ opacity: 0 }, { opacity: 1 }], {
       delay: 210, duration: 295, easing: "ease-in-out", fill: "both",
     }));
     running = () => {
       overlay.remove();
-      to.shape.removeAttribute("data-svg-continuity-hidden");
-      for (const animation of [travel, ...fade, ...fadeIn]) animation.cancel();
+      for (const { to } of destinations) to.shape.removeAttribute("data-svg-continuity-hidden");
+      for (const animation of [...travel, ...fade, ...fadeIn]) animation.cancel();
     };
     const completed = running;
-    travel.finished.then(() => { if (running === completed) finish(); }, () => {});
+    Promise.all(travel.map(animation => animation.finished)).then(() => { if (running === completed) finish(); }, () => {});
   };
 
   reveal.addEventListener("beforeslidechange", before);

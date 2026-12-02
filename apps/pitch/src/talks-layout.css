@@ -201,7 +201,8 @@ section[data-source-path-id="ex:path-talk-environmental-health-2026"]:has(> .d3-
 .teaching-svg:not([lang="en"]) [lang="en"] { display: none; }
 .teaching-svg[lang="en"] [lang="en"] { opacity: 1; }
 .reveal .slides h2[data-translation-de][data-translation-en] { text-transform: none; }
-.teaching-svg[data-svg-continuity-ready] [data-svg-continuity-fallback] { display: none; }
+.teaching-svg[data-svg-continuity-ready] [data-svg-continuity-fallback]:not([data-svg-continuity-slot] + [data-svg-continuity-fallback]),
+.teaching-svg [data-svg-continuity-slot]:has(> g) + [data-svg-continuity-fallback] { display: none; }
 .teaching-svg[data-svg-continuity-ready] [data-svg-continuity-replacement] { opacity: 1; }
 .teaching-svg [data-svg-continuity-hidden] { visibility: hidden; }
 .reveal .slides[data-svg-continuity-transition] section { transform: none !important; transition: none !important; }
@@ -238,6 +239,7 @@ section[data-source-path-id="ex:path-talk-environmental-health-2026"]:has(> .d3-
   .teaching-svg-build .is-focused .teaching-svg-turn-reverse { animation-direction: reverse; }
   .teaching-svg-build .is-focused .teaching-svg-delayed { animation: teaching-svg-arrival .55s .8s ease both; }
   .teaching-svg-delayed { transform-box: fill-box; transform-origin: center; }
+  .teaching-svg-build .is-focused .teaching-svg-snap-module { animation: teaching-svg-snap-module .48s .23s ease-out both; }
 }
 
 @media (prefers-reduced-motion: no-preference) and (min-width: 701px) {
@@ -270,6 +272,11 @@ section[data-source-path-id="ex:path-talk-environmental-health-2026"]:has(> .d3-
   100% { transform: translateY(24px); }
 }
 @keyframes teaching-svg-rotate { to { transform: rotate(1turn); } }
+@keyframes teaching-svg-snap-module {
+  0% { opacity: 0; transform: translateX(30px); }
+  72% { opacity: 1; transform: translateX(-3px); }
+  100% { opacity: 1; transform: none; }
+}
 
 @media print {
   .teaching-svg-build > g { opacity: 1; visibility: visible; }

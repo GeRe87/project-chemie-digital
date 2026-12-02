@@ -102,6 +102,7 @@ function mountSvgSteps(figure: HTMLElement, svg: SVGSVGElement): () => void {
       ["Turn counterclockwise", "teaching-svg-turn-reverse"],
       ["Dispatch pulse", "teaching-svg-pulse"],
       ["Delayed arrival", "teaching-svg-delayed"],
+      ["Snap module", "teaching-svg-snap-module"],
     ]);
     const zoomCenter = opening.getAttribute("data-zoom-center");
     if (zoomCenter) {
