@@ -1,6 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="interaction" data-teaching-stage-mode="exclusive">
-<title>The two models share settings and axis scales. The interaction changes the surface and the temperature slopes in fixed-time sections.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-group="interaction" data-teaching-stage-mode="exclusive">
+<title>Start with a temperature line at 20 minutes. Adding a time effect gives a plane with parallel temperature slices. With an interaction, the temperature slopes differ with reaction time. All slices use the same axes.</title>
 <g data-svg-stage="0" display="none">
+<line x1="115.0" y1="350.0" x2="384.87600000000003" y2="392.294" stroke="#13677e" stroke-width="3" />
+<polygon points="384.9,392.3 373.8,385.5 372.2,395.4" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="387.87600000000003" y="385.294" font-size="19" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="115.0" y1="350.0" x2="266.183" y2="254.73400000000004" stroke="#5c3a98" stroke-width="3" />
+<polygon points="266.2,254.7 253.4,256.9 258.7,265.4" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="269.183" y="247.73400000000004" font-size="19" text-anchor="start" fill="#5c3a98" font-weight="700">t</text>
+<line x1="115.0" y1="350.0" x2="115.0" y2="146.51" stroke="#697883" stroke-width="3" />
+<polygon points="115.0,146.5 110.0,158.5 120.0,158.5" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="118.0" y="139.51" font-size="19" text-anchor="start" fill="#697883" font-weight="700">R (%)</text>
+<polyline points="184.3,250.4 248.0,244.5 311.6,238.5 375.3,232.5 438.9,226.5" fill="none" stroke="#697883" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<line x1="623" y1="105" x2="623" y2="345" stroke="#697883" stroke-width="2" />
+<line x1="623" y1="345" x2="907" y2="345" stroke="#697883" stroke-width="2" />
+<text x="623" y="88" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Reduction (%)</text>
+<line x1="623" y1="345.0" x2="907" y2="345.0" stroke="#697883" stroke-width="1" />
+<text x="615" y="351.0" font-size="17" text-anchor="end" fill="#697883" font-weight="400">40</text>
+<line x1="623" y1="292.82608695652175" x2="907" y2="292.82608695652175" stroke="#697883" stroke-width="1" />
+<text x="615" y="298.82608695652175" font-size="17" text-anchor="end" fill="#697883" font-weight="400">50</text>
+<line x1="623" y1="240.65217391304347" x2="907" y2="240.65217391304347" stroke="#697883" stroke-width="1" />
+<text x="615" y="246.65217391304347" font-size="17" text-anchor="end" fill="#697883" font-weight="400">60</text>
+<line x1="623" y1="188.47826086956522" x2="907" y2="188.47826086956522" stroke="#697883" stroke-width="1" />
+<text x="615" y="194.47826086956522" font-size="17" text-anchor="end" fill="#697883" font-weight="400">70</text>
+<line x1="623" y1="136.30434782608697" x2="907" y2="136.30434782608697" stroke="#697883" stroke-width="1" />
+<text x="615" y="142.30434782608697" font-size="17" text-anchor="end" fill="#697883" font-weight="400">80</text>
+<text x="623.0" y="371" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">20</text>
+<text x="765.0" y="371" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">30</text>
+<text x="907.0" y="371" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">40</text>
+<text x="765.0" y="402" font-size="22" text-anchor="middle" fill="currentColor" font-weight="400">Temperature (°C)</text>
+<line x1="623.0" y1="282.3913043478261" x2="907.0" y2="198.91304347826087" stroke="#697883" stroke-width="4" />
+<text x="913.0" y="203.91304347826087" font-size="18" text-anchor="start" fill="#697883" font-weight="400">20 min</text>
+</g>
+<g data-svg-stage="1" display="none">
 <line x1="115.0" y1="350.0" x2="384.87600000000003" y2="392.294" stroke="#13677e" stroke-width="3" />
 <polygon points="384.9,392.3 373.8,385.5 372.2,395.4" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
 <text x="387.87600000000003" y="385.294" font-size="19" text-anchor="start" fill="#13677e" font-weight="700">T</text>
@@ -52,9 +83,9 @@
 <text x="913.0" y="203.91304347826087" font-size="18" text-anchor="start" fill="#697883" font-weight="400">20 min</text>
 <line x1="623.0" y1="230.2173913043478" x2="907.0" y2="146.73913043478262" stroke="#5c3a98" stroke-width="4" />
 <text x="913.0" y="151.73913043478262" font-size="18" text-anchor="start" fill="#5c3a98" font-weight="400">30 min</text>
-<text x="500" y="458" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">Model variant 1 · parallel temperature slopes</text>
+<text x="500" y="458" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">Additive model · same temperature slope at every time</text>
 </g>
-<g data-svg-stage="1">
+<g data-svg-stage="2">
 <line x1="115.0" y1="350.0" x2="384.87600000000003" y2="392.294" stroke="#13677e" stroke-width="3" />
 <polygon points="384.9,392.3 373.8,385.5 372.2,395.4" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
 <text x="387.87600000000003" y="385.294" font-size="19" text-anchor="start" fill="#13677e" font-weight="700">T</text>
@@ -106,6 +137,6 @@
 <text x="913.0" y="203.91304347826087" font-size="18" text-anchor="start" fill="#697883" font-weight="400">20 min</text>
 <line x1="623.0" y1="251.08695652173913" x2="907.0" y2="125.86956521739131" stroke="#5c3a98" stroke-width="4" />
 <text x="913.0" y="130.8695652173913" font-size="18" text-anchor="start" fill="#5c3a98" font-weight="400">30 min</text>
-<text x="500" y="458" font-size="25" text-anchor="middle" fill="#a14518" font-weight="700">Model variant 2 · time changes the temperature slope</text>
+<text x="500" y="458" font-size="25" text-anchor="middle" fill="#a14518" font-weight="700">Interaction model · the temperature slope depends on time</text>
 </g>
 </svg>

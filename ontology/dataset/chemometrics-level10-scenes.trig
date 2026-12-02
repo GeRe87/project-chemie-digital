@@ -169,38 +169,6 @@
         cd:narration "Vary temperature from 20 to 40 °C at 20 min and pH 7. Fit a straight line to the five runs. The fitted response is 60% at 30 °C and rises by 0.8 percentage points per K. The vertical segments show the residuals. The factorial analysis later uses a separate twelve-run dataset."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
-    ex:l10-item-surface-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l10-heading-surface .
-
-    ex:l10-item-surface-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-media-surface .
-
-    ex:l10-item-surface-reference-5 a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l10-reference-5 .
-
-    ex:l10-scene-surface a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-surface-heading, ex:l10-item-surface-media, ex:l10-item-surface-reference-5 ;
-        cd:hasSource ex:l10-source-5, ex:l10-source-teaching ;
-        cd:narration "The additive illustration starts with the middle-temperature line at fixed time, then varies time. At each fixed time the temperature slopes are parallel. Adding time shifts the lines and produces a plane."@en ;
-        cd:teachingSceneType cd:ExplorationSlide .
-
     ex:l10-item-interaction-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
@@ -224,23 +192,31 @@
         cd:position 3 ;
         cd:selectionPath "cd:latex" ;
         cd:selectsResource ex:l10-formula-interaction ;
-        cd:revealAtStage 1 ;
+        cd:revealAtStage 2 ;
         cd:revealOn ex:l10-media-interaction .
+
+    ex:l10-item-interaction-reference-5 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-5 .
 
     ex:l10-item-interaction-reference-14 a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
-        cd:position 4 ;
+        cd:position 5 ;
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-14 .
 
     ex:l10-scene-interaction a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-interaction-heading, ex:l10-item-interaction-media, ex:l10-item-interaction-formula, ex:l10-item-interaction-reference-14 ;
-        cd:hasSource ex:l10-source-14, ex:l10-source-teaching ;
-        cd:narration "The additive and bilinear views use the same axes and baseline. Changing the product coefficient changes the surface and the paired fixed-time slopes. A fixed-time slice remains a straight line. These are model variants."@en ;
+        cd:hasSceneItem ex:l10-item-interaction-heading, ex:l10-item-interaction-media, ex:l10-item-interaction-formula, ex:l10-item-interaction-reference-5, ex:l10-item-interaction-reference-14 ;
+        cd:hasSource ex:l10-source-5, ex:l10-source-14, ex:l10-source-teaching ;
+        cd:narration "Start with the temperature line at 20 min. In the additive model, time shifts the line without changing the temperature slope. Then ask whether temperature works equally well at every reaction time. With an interaction, the slices are still straight but their slopes differ. Both model variants use the same axes and baseline."@en ;
         cd:teachingSceneType cd:WorkedCalculationSlide .
 
     ex:l10-item-cube-heading a cd:SceneItem ;
