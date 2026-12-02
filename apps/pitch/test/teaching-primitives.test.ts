@@ -27,8 +27,10 @@ test("inert SVG drawing attributes allow theme color but reject external paints 
   assert.equal(safeSvgAttribute("stroke", "currentColor"), true);
   assert.equal(safeSvgAttribute("fill", "none"), true);
   assert.equal(safeSvgAttribute("fill", "var(--pcd-accent)"), true);
+  assert.equal(safeSvgAttribute("fill", "light-dark(#f1f7fa, #0c1a2a)"), true);
   for (const [key, value] of [["href", "/evil"], ["onload", "bad()"], ["style", "fill:red"],
-    ["fill", "url(https://example.invalid/a)"], ["fill", "u\\72l(/a)"], ["stroke", "javascript:bad()"]]) {
+    ["fill", "url(https://example.invalid/a)"], ["fill", "u\\72l(/a)"], ["stroke", "javascript:bad()"],
+    ["fill", "light-dark(#f1f7fa, url(/external))"]]) {
     assert.equal(safeSvgAttribute(key!, value!), false);
   }
 });

@@ -22,7 +22,9 @@ export function safeSvgAttribute(name: string, value: string): boolean {
     return /^translate\(-?\d{1,4} -?\d{1,4}\) scale\(\d(?:\.\d{1,6})?(?: \d(?:\.\d{1,6})?)?\)$/u.test(value);
   }
   if (!attributes.has(name) || /url\s*\(|[<>\\]|javascript:|https?:|data:/iu.test(value)) return false;
-  if (name === "fill" || name === "stroke") return /^(none|currentColor|#[a-f\d]{3,8}|var\(--pcd-[a-z\d-]+\))$/iu.test(value);
+  if (name === "fill" || name === "stroke") {
+    return /^(?:none|currentColor|#[a-f\d]{3,8}|var\(--pcd-[a-z\d-]+\)|light-dark\(#[a-f\d]{6}, ?#[a-f\d]{6}\))$/iu.test(value);
+  }
   return true;
 }
 
@@ -137,6 +139,9 @@ export async function mountTeachingSvgMedia(
       svg.classList.add("teaching-svg");
       svg.setAttribute("role", "img");
       svg.setAttribute("aria-label", image.alt);
+      if (figure.hasAttribute("data-translation-en")) {
+        svg.setAttribute("lang", figure.ownerDocument.documentElement.lang === "en" ? "en" : "de");
+      }
       image.replaceWith(svg);
       const unmountPortraitLayout = mountPortraitSvgLayout(svg);
       const slide = figure.closest("section");

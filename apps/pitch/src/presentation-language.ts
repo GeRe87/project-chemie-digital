@@ -48,6 +48,7 @@ export function mountPresentationLanguage(
       } else {
         node.querySelector("img")?.setAttribute("alt", translation);
         node.querySelector("svg,video")?.setAttribute("aria-label", translation);
+        node.querySelector("svg")?.setAttribute("lang", language);
       }
     }
     onChange();

@@ -183,9 +183,9 @@ section[data-source-path-id="ex:path-talk-environmental-health-2026"]:has(> .d3-
 }
 
 /* Keep the timed SVG builds and dark-mode contrast of the talk illustrations. */
-:root[lang="en"] .teaching-svg [lang="de"] { display: none; }
-:root[lang="en"] .teaching-svg [lang="en"] { opacity: 1; }
-:root:not([lang="en"]) .teaching-svg [lang="en"] { display: none; }
+.teaching-svg[lang="en"] [lang="de"],
+.teaching-svg:not([lang="en"]) [lang="en"] { display: none; }
+.teaching-svg[lang="en"] [lang="en"] { opacity: 1; }
 .reveal .slides h2[data-translation-de][data-translation-en] { text-transform: none; }
 
 .teaching-svg-focus { opacity: 1; pointer-events: none; }
