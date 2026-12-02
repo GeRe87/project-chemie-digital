@@ -9,7 +9,7 @@
         <text x="0" y="33" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Intensity profiles from the same 7-day window</text>
       </g>
       <g transform="translate(981 19) scale(0.93)" data-portrait-transform="translate(276 65) scale(0.63)">
-        <g data-svg-continuity-slot="nts-rise"/>
+        <g data-svg-continuity-slot="nts-rise" data-svg-continuity-source="nts-rise"/>
         <g data-svg-continuity-fallback="">
           <path d="M3 5v55l116 1" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.3"/>
           <path d="M8 53l17-4 17-11 17 2 17-13 17-7 19-17m-11 3 11-3-3 11" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3.9"/>

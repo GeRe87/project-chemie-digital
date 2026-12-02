@@ -72,7 +72,9 @@
       ex:step-cogniflow-workshop-profiles, ex:step-cogniflow-workshop-trigger, ex:step-cogniflow-workshop-processing,
       ex:step-cogniflow-workshop-workspace, ex:step-cogniflow-workshop-review,
       ex:step-cogniflow-workshop-nts-design, ex:step-cogniflow-workshop-nts-market, ex:step-cogniflow-workshop-nts-daily,
-      ex:step-cogniflow-workshop-nts-align, ex:step-cogniflow-workshop-nts-trend, ex:step-cogniflow-workshop-nts-network ;
+      ex:step-cogniflow-workshop-nts-align, ex:step-cogniflow-workshop-nts-trend, ex:step-cogniflow-workshop-nts-network,
+      ex:step-cogniflow-workshop-arch-core, ex:step-cogniflow-workshop-arch-domains,
+      ex:step-cogniflow-workshop-arch-specs, ex:step-cogniflow-workshop-arch-benefits ;
     cd:authoredResource true .
   ex:step-cogniflow-workshop-title a cd:PathStep ; cd:position 1 ;
     cd:usesResource ex:talk-cogniflow-workshop-2026 ;
@@ -116,6 +118,18 @@
   ex:step-cogniflow-workshop-nts-network a cd:PathStep ; cd:position 14 ;
     cd:usesResource ex:cogniflow-wastewater-monitoring ;
     cd:usesScene ex:scene-cogniflow-workshop-nts-network ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-arch-core a cd:PathStep ; cd:position 15 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-arch-core ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-arch-domains a cd:PathStep ; cd:position 16 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-arch-domains ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-arch-specs a cd:PathStep ; cd:position 17 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-arch-specs ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-arch-benefits a cd:PathStep ; cd:position 18 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-arch-benefits ; cd:authoredResource true .
 }
 
 <https://w3id.org/project-chemie-digital/graph/scenes/talk-cogniflow-workshop-2026> {

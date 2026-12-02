@@ -36,7 +36,7 @@ class PresentationCollectionTest(unittest.TestCase):
             for document in artifact["sceneDocuments"]
         }
         self.assertEqual({
-            "ex:path-talk-cogniflow-workshop-2026": 14,
+            "ex:path-talk-cogniflow-workshop-2026": 18,
             "ex:path-talk-microplastics-ted-gc-ms": 29,
             "ex:path-talk-environmental-health-2026": 15,
         }, documents)
@@ -73,7 +73,7 @@ class PresentationCollectionTest(unittest.TestCase):
         self.assertIn("compute slot becomes free", workflow[1][1]["translations"]["en"])
         self.assertIn("local database", workflow[2][1]["translations"]["en"])
         self.assertIn("FAIR", workflow[3][1]["translations"]["en"])
-        monitoring = [scene["blocks"] for scene in workshop["scenes"][8:]]
+        monitoring = [scene["blocks"] for scene in workshop["scenes"][8:14]]
         self.assertEqual([heading["translations"]["de"] for heading, _ in monitoring], [
             "Drei Wege zur NTS-Pipeline",
             "Module aus dem Paketmarktplatz",
@@ -84,6 +84,17 @@ class PresentationCollectionTest(unittest.TestCase):
         ])
         for (_, media), detail in zip(monitoring, ["MCP", "University of Duisburg-Essen", "EICs",
                                                   "missing historical values", "ASCA", "Spearman"]):
+            self.assertTrue(media["uri"].endswith("?stages=build"))
+            self.assertIn(detail, media["translations"]["en"])
+        architecture = [scene["blocks"] for scene in workshop["scenes"][14:]]
+        self.assertEqual([heading["translations"]["de"] for heading, _ in architecture], [
+            "Ein Kern, viele Möglichkeiten",
+            "Concept Domains geben die Regeln vor",
+            "Spezifikationen machen es konkret",
+            "Was Partner davon haben",
+        ])
+        for (_, media), detail in zip(architecture, ["Two extension layers", "several domains",
+                                                    "same data contract", "foundation for FAIR"]):
             self.assertTrue(media["uri"].endswith("?stages=build"))
             self.assertIn(detail, media["translations"]["en"])
         self.assertEqual([logo["label"] for logo in title["logos"] if logo.get("funder")],

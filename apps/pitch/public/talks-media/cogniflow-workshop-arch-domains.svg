@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 565" data-portrait-viewbox="0 0 385 744" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+  <g>
+    <title>Presentation build steps</title>
+    <g>
+      <g transform="translate(55 30) scale(1)" data-portrait-transform="translate(22 23) scale(0.64)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="28" lang="de" font-weight="750">Der Kern gibt die Form vor. Die Themen bleiben offen.</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="28" lang="en" opacity="0" font-weight="750">The core sets the form. The topics are open.</text>
+      </g>
+      <g transform="translate(498 54) scale(0.9)" data-portrait-transform="translate(143 54) scale(0.69)">
+        <g data-svg-continuity-slot="arch-core"/>
+        <g data-svg-continuity-fallback="">
+          <path d="M4 35l37-21 82 0 29 18-31 22-83 1Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="3.1"/>
+          <path d="M4 35v25l34 19 83 0 31-20V32M38 55v24m83-25v25" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="3.1"/>
+          <path d="M43 32l18 11 25-16m13-1 16 8-16 10" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+        </g>
+      </g>
+      <g transform="translate(447 174) scale(1)" data-portrait-transform="translate(94 137) scale(0.7)">
+        <text x="0" y="0" fill="light-dark(#525267, #d9cce9)" font-size="24" lang="de">Gemeinsame Regeln für jede Domain</text>
+        <text x="0" y="0" fill="light-dark(#525267, #d9cce9)" font-size="24" lang="en" opacity="0">Shared rules for every domain</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M568 105v20M568 185v16m-477 4q554-3 883-1m-883 1v25m293-25v25m295-25v25m295-26v26" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.7"/>
+      </g>
+      <g transform="translate(55 240) scale(1)" data-portrait-transform="translate(24 174) scale(0.64)">
+        <g transform="translate(8 3) scale(0.94)" data-portrait-transform="translate(8 3) scale(0.94)">
+          <path d="M10 55l-1 23q48 3 98 0V55m-91-6 87 1M57 5v54m-17-17 17 17 17-17" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="3.7"/>
+          <path d="M16 51l17 10h50l17-10" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.8"/>
+        </g>
+        <text x="0" y="127" fill="light-dark(#a94b18, #ffb479)" font-size="30" lang="de" font-weight="750">Installation</text>
+        <text x="0" y="127" fill="light-dark(#a94b18, #ffb479)" font-size="30" lang="en" opacity="0" font-weight="750">Installation</text>
+        <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">Profile und Pläne</text>
+        <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">Profiles and plans</text>
+        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">für den Installer</text>
+        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">for the installer</text>
+        <path d="M0 197q101-3 238 0" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.3"/>
+      </g>
+      <g transform="translate(344 240) scale(1)" data-portrait-transform="translate(202 174) scale(0.64)">
+        <g transform="translate(8 3) scale(0.94)" data-portrait-transform="translate(8 3) scale(0.94)">
+          <path d="M4 23 43 4l43 18-3 42-39 17L4 63Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="3"/>
+          <path d="M4 23l40 19 42-20M44 42v39M21 15l41 18v12" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.7"/>
+        </g>
+        <text x="0" y="127" fill="light-dark(#a94b18, #ffb479)" font-size="30" lang="de" font-weight="750">Pakete</text>
+        <text x="0" y="127" fill="light-dark(#a94b18, #ffb479)" font-size="30" lang="en" opacity="0" font-weight="750">Packages</text>
+        <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">CogniFlow-Pakete</text>
+        <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">CogniFlow packages</text>
+        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">Vorlagen und Beiträge</text>
+        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">Templates and contributions</text>
+        <path d="M0 197q101-3 238 0" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.3"/>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(637 240) scale(1)" data-portrait-transform="translate(24 354) scale(0.64)">
+        <g transform="translate(8 3) scale(0.94)" data-portrait-transform="translate(8 3) scale(0.94)">
+          <g data-svg-continuity-source="arch-processing">
+            <path d="M4 6q52-3 104 0l-1 75q-52 2-103 0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.8"/>
+            <path d="M5 22q54-2 102 0M16 66q17 0 27-9 10-13 18-21 6-7 12 7 11 19 24 22" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="3"/>
+            <circle cx="14" cy="14" r="2.1" fill="light-dark(#006e83, #61e3ed)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+            <circle cx="24" cy="14" r="2.1" fill="light-dark(#006e83, #61e3ed)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+            <circle cx="34" cy="14" r="2.1" fill="light-dark(#006e83, #61e3ed)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+          </g>
+        </g>
+        <text x="0" y="127" fill="light-dark(#006e83, #61e3ed)" font-size="30" lang="de" font-weight="750">Verarbeitung</text>
+        <text x="0" y="127" fill="light-dark(#006e83, #61e3ed)" font-size="30" lang="en" opacity="0" font-weight="750">Processing</text>
+        <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">Schritte, Pipelines</text>
+        <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">Steps, pipelines</text>
+        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">und Anschlüsse</text>
+        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">and ports</text>
+        <path d="M0 197q101-3 238 0" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.3"/>
+      </g>
+      <g transform="translate(930 240) scale(1)" data-portrait-transform="translate(202 354) scale(0.64)">
+        <g transform="translate(8 3) scale(0.94)" data-portrait-transform="translate(8 3) scale(0.94)">
+          <path d="M3 14q57-3 115 0l-1 65q-57 2-114 0Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.7"/>
+          <path d="M4 30q55-2 113 0m-95 16 71-1m-70 14 56-1" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.5"/>
+          <circle cx="96" cy="58" r="8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+          <path d="M92 59l3 3 6-8" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.2"/>
+        </g>
+        <text x="0" y="127" fill="light-dark(#a33072, #ff9ed2)" font-size="30" lang="de" font-weight="750">Workspace</text>
+        <text x="0" y="127" fill="light-dark(#a33072, #ff9ed2)" font-size="30" lang="en" opacity="0" font-weight="750">Workspace</text>
+        <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">Arbeitsbereiche und</text>
+        <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">Workspaces and</text>
+        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">ihre Beschreibung</text>
+        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">their description</text>
+        <path d="M0 197q101-3 238 0" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.3"/>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(56 486) scale(1)" data-portrait-transform="translate(23 567) scale(0.61)">
+        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="27" lang="de" font-weight="750">Pipeline-Editor und Web-UI nutzen mehrere Domains</text>
+        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="27" lang="en" opacity="0" font-weight="750">The pipeline editor and web UI use several domains</text>
+        <text x="0" y="32" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Zum Beispiel Verarbeitung, Pakete und Workspace.</text>
+        <text x="0" y="32" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">For example, processing, packages and workspace.</text>
+      </g>
+      <g transform="translate(56 547) scale(1)" data-portrait-transform="translate(23 657) scale(0.6)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="22" lang="de" font-weight="750">Domains definieren Regeln. Bausteine setzen sie um.</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="22" lang="en" opacity="0" font-weight="750">Domains define rules. Components implement them.</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,106 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/scenes/cogniflow-workshop-architecture> {
+  ex:scene-cogniflow-workshop-arch-core a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-arch-core-heading, ex:item-cogniflow-workshop-arch-core-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-arch-core-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-arch-core-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-arch-core-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-arch-core-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-arch-domains a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-arch-domains-heading, ex:item-cogniflow-workshop-arch-domains-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-arch-domains-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-arch-domains-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-arch-domains-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-arch-domains-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-arch-specs a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-arch-specs-heading, ex:item-cogniflow-workshop-arch-specs-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-arch-specs-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-arch-specs-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-arch-specs-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-arch-specs-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-arch-benefits a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-arch-benefits-heading, ex:item-cogniflow-workshop-arch-benefits-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-arch-benefits-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-arch-benefits-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-arch-benefits-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-arch-benefits-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/knowledge/cogniflow-workshop-architecture> {
+  ex:cogniflow-workshop-arch-core-heading a cd:Interpretation ;
+    skos:prefLabel "Ein Kern, viele Möglichkeiten"@de, "One core, many possibilities"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-arch-core-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-arch-core.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Die Architektur erklärt am Ende des NTS-Beispiels die hierarchische Modularität. Der Kern definiert ausschließlich gemeinsame Regeln für Erweiterungen. Darauf folgen zwei Erweiterungsebenen. Concept Domains definieren die Begriffe und Regeln für eine Art von Funktion. Spezifikationen beschreiben konkrete Bausteine nach den Regeln ihrer Domain."@de,
+      "The architecture explains hierarchical modularity after the NTS example. The core defines common extension rules. Two extension layers build on it. Concept domains define the vocabulary and rules for a kind of functionality. Specifications describe concrete components according to their domain rules."@en ;
+    cd:hasSource ex:cogniflow-workshop-stonecastle-reference ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-arch-domains-heading a cd:Interpretation ;
+    skos:prefLabel "Concept Domains geben die Regeln vor"@de, "Concept domains define the rules"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-arch-domains-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-arch-domains.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Der Kern gibt vor, wie eine Domain beschrieben wird. Welche Funktionen als neue Domain beschrieben werden können, bleibt offen. Installation beschreibt Profile und Pläne, Pakete beschreibt Module, Vorlagen und Beiträge, Verarbeitung beschreibt Schritte, Pipelines und Anschlüsse, und Workspace beschreibt Arbeitsbereiche. Pipeline-Editor und Web-UI nutzen mehrere Domains. Die ausführbaren Bausteine setzen die Regeln praktisch um."@de,
+      "The core sets the form of a domain description. New domains can cover new kinds of functionality. Installation describes profiles and plans, packages describe modules, templates and contributions, processing describes steps, pipelines and ports, and workspace describes workspaces. The pipeline editor and web UI draw on several domains. Executable components implement the rules in practice."@en ;
+    cd:hasSource ex:cogniflow-workshop-stonecastle-reference ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-arch-specs-heading a cd:Interpretation ;
+    skos:prefLabel "Spezifikationen machen es konkret"@de, "Specifications make it concrete"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-arch-specs-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-arch-specs.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Die Verarbeitungsdomain gibt vor, wie Eingänge, Ausgänge und Parameter beschrieben werden. Eine Spezifikation beschreibt einen konkreten Schritt und verbindet ihn mit seiner ausführbaren Umsetzung. Im NTS-Beispiel passen der EIC-Ausgang von traceFind und der EIC-Eingang des Peak Detector zusammen, wenn sie denselben Datenvertrag erfüllen."@de,
+      "The processing domain defines how inputs, outputs and parameters are described. A specification describes a concrete step and connects it to its executable implementation. In the NTS example, traceFind's EIC output and Peak Detector's EIC input connect when they satisfy the same data contract."@en ;
+    cd:hasSource ex:cogniflow-workshop-stonecastle-reference ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-arch-benefits-heading a cd:Interpretation ;
+    skos:prefLabel "Was Partner davon haben"@de, "What this means for partners"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-arch-benefits-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-arch-benefits.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Passende Module lassen sich ergänzen oder austauschen. Eine neue Messdatei kann die hinterlegte Pipeline starten. Run-ID, Versionen, Parameter und Datenherkunft bleiben nachvollziehbar. Gemeinsame maschinenlesbare Beschreibungen sind eine Grundlage für FAIR."@de,
+      "Compatible modules can be added or replaced. A new measurement file can trigger the assigned pipeline. Run ID, versions, parameters and data provenance stay traceable. Shared machine-readable descriptions provide a foundation for FAIR."@en ;
+    cd:hasSource ex:cogniflow-workshop-stonecastle-reference ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-stonecastle-reference a cd:Source ;
+    dct:title "Stonecastle semantic layering and concept domains"@en ;
+    dct:source <https://github.com/GeRe87/cogniflow-playground/tree/d1905cb982c5b21ad1c66fb10be9f2084be76a08/stonecastle> ;
+    dct:hasVersion "d1905cb982c5b21ad1c66fb10be9f2084be76a08" ;
+    dct:description "Source references for the shared meta-vocabulary, the installation, package, processing and workspace domains, and concrete package contributions. The workshop uses proposed NTS components and interface examples to explain the design."@en ;
+    cd:supportsResource ex:cogniflow-workshop-arch-core-media, ex:cogniflow-workshop-arch-domains-media,
+      ex:cogniflow-workshop-arch-specs-media, ex:cogniflow-workshop-arch-benefits-media ;
+    cd:authoredResource true .
+}
