@@ -41,6 +41,15 @@ export function mountPresentationLanguage(
       section.setAttribute("aria-label", title);
       if (index === 0) document.title = title;
     }
+    for (const node of root.querySelectorAll<HTMLElement>("[data-translation-de][data-translation-en]")) {
+      const translation = node.getAttribute(`data-translation-${language}`)!;
+      if (node.tagName === "H2") {
+        node.textContent = translation;
+      } else {
+        node.querySelector("img")?.setAttribute("alt", translation);
+        node.querySelector("svg,video")?.setAttribute("aria-label", translation);
+      }
+    }
     onChange();
   };
   for (const [index, [code]] of languages.entries()) {

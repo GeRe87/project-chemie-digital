@@ -51,7 +51,9 @@ function assertPublicPresentationPolicy(value: unknown): void {
       const id = (node as { id?: string }).id;
       const workshopRecord = (path.startsWith("collection.talks[") && key === undefined && id === WORKSHOP_ID)
         || (path.startsWith("sceneDocuments[") && key === undefined && id === WORKSHOP_DOCUMENT_ID);
-      for (const [field, child] of Object.entries(node)) check(child, `${path}.${field}`, field, workshop || workshopRecord);
+      for (const [field, child] of Object.entries(node)) {
+        check(child, `${path}.${field}`, key === "translations" ? "text" : field, workshop || workshopRecord);
+      }
     }
   };
   // Do not mistake machine-readable snapshot identifiers or reference URLs for

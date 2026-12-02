@@ -40,7 +40,7 @@ import { mountPresentationPageMotion, presentationBackgroundProgress } from "./p
 import { mountScriptView } from "./script-view.ts";
 import { prependLectureTitle, resolveLectureTitle } from "./lecture-title.ts";
 import { mountMathematicalDerivations } from "./mathematical-derivation-runtime.ts";
-import { authoredSvgUris, mountTeachingSvgMedia } from "./teaching-svg-runtime.ts";
+import { authoredSvgUris, hasAuthoredSvgBuild, mountTeachingSvgMedia } from "./teaching-svg-runtime.ts";
 import type { CanonicalRuntimeArtifact } from "./graph-scene-data.ts";
 import { validateCanonicalRuntimeArtifact } from "../../../packages/core/src/canonical-runtime.ts";
 import type { PitchCourseWorldModel } from "./course-world.ts";
@@ -186,7 +186,8 @@ const appearance = resolvePresentationAppearance(window.location.search, documen
 shellRoot.hidden = appearance.profile.showToolbar === false;
 for (const message of appearance.diagnostics) console.warn(message);
 const teachingMediaOptions = { stagedTalkSections: new Set<Element>(healthTalkSections) };
-const destroyTalkMedia = healthTalkSections.length ? await mountTeachingSvgMedia(root, teachingMediaOptions) : undefined;
+const destroyTalkMedia = healthTalkSections.length || localSvgUris.some(hasAuthoredSvgBuild)
+  ? await mountTeachingSvgMedia(root, teachingMediaOptions) : undefined;
 preparePresentationStepFragments(root);
 const unmountPresentationProjection = appearance.profile.projectionCapabilities?.publication
   ? mountPresentationProjections(root)

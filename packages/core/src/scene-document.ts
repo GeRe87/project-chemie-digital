@@ -110,6 +110,7 @@ interface SceneBlockBase {
 export interface ProseBlock extends SceneBlockBase {
   readonly kind: "prose";
   readonly text: string;
+  readonly translations?: Readonly<Record<"de" | "en", string>>;
   readonly format?: "plain" | "markdown";
 }
 
@@ -250,6 +251,7 @@ export interface MediaReferenceBlock extends SceneBlockBase {
   readonly version?: string;
   readonly integrity?: string;
   readonly alternativeText: string;
+  readonly translations?: Readonly<Record<"de" | "en", string>>;
   readonly crop?: {readonly x: number; readonly y: number; readonly width: number; readonly height: number};
   readonly redactions?: readonly {readonly x: number; readonly y: number; readonly width: number; readonly height: number; readonly start: number; readonly end: number; readonly label: string}[];
 }
@@ -1168,6 +1170,10 @@ function validateBlocks(blocks: readonly SceneBlock[], label: string, declaredVe
   for (const block of blocks) {
     requireNonEmpty(block.id, `${label} block id`);
     validateSource(block.source, `${label} block ${block.id} source`);
+    if ((block.kind === "prose" || block.kind === "media-reference") && block.translations !== undefined) {
+      requireNonEmpty(block.translations?.de, `${label} block ${block.id} German translation`);
+      requireNonEmpty(block.translations?.en, `${label} block ${block.id} English translation`);
+    }
     if (block.disclosure && (!Number.isInteger(block.disclosure.order) || block.disclosure.order < 0)) {
       throw new SceneContractError(`${label} block ${block.id} disclosure order must be a non-negative integer`);
     }

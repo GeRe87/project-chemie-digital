@@ -36,7 +36,7 @@ class PresentationCollectionTest(unittest.TestCase):
             for document in artifact["sceneDocuments"]
         }
         self.assertEqual({
-            "ex:path-talk-cogniflow-workshop-2026": 1,
+            "ex:path-talk-cogniflow-workshop-2026": 2,
             "ex:path-talk-microplastics-ted-gc-ms": 29,
             "ex:path-talk-environmental-health-2026": 15,
         }, documents)
@@ -47,6 +47,12 @@ class PresentationCollectionTest(unittest.TestCase):
         self.assertEqual(title["german"]["title"], "CogniFlow: Einführung und Vision")
         self.assertEqual([author["name"] for author in title["authors"]], ["Gerrit Renner", "Ricardo Cunha"])
         self.assertEqual(len(title["logos"]), 8)
+        heading, media = workshop["scenes"][1]["blocks"]
+        self.assertEqual(heading["translations"]["de"], "Ein Labor, viele Datenformate")
+        self.assertEqual(heading["translations"]["en"], "One lab, many data formats")
+        self.assertEqual(media["mediaType"], "image/svg+xml")
+        self.assertTrue(media["uri"].endswith("?stages=build"))
+        self.assertIn(".D folder", media["translations"]["en"])
         self.assertEqual([logo["label"] for logo in title["logos"] if logo.get("funder")],
                          ["Ministerium für Umwelt, Naturschutz und Verkehr des Landes Nordrhein-Westfalen"])
 
@@ -140,12 +146,15 @@ class PresentationCollectionTest(unittest.TestCase):
     def test_public_staging_excludes_unselected_presentations_and_host_configuration(self):
         with tempfile.TemporaryDirectory() as temporary:
             public = Path(temporary)
-            for name in ["course-runtime/manifest.json", "course-runtime/static-course.html", "course-runtime/selected.json", "course-runtime/unrelated.json", "talks-assets/back_layer_dark.webp", "private-presentation/image.svg", "CNAME"]:
+            for name in ["course-runtime/manifest.json", "course-runtime/static-course.html", "course-runtime/selected.json", "course-runtime/unrelated.json", "talks-assets/back_layer_dark.webp", "talks-media/staged.svg", "private-presentation/image.svg", "CNAME"]:
                 path = public / name
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text("fixture", encoding="utf-8")
             (public / "course-runtime/manifest.json").write_text('{"documents":[{"runtime":"course-runtime/selected.json"}]}', encoding="utf-8")
             artifact = self.build()
+            artifact["sceneDocuments"][0]["scenes"][0]["blocks"].append({
+                "kind": "media-reference", "uri": "/talks-media/staged.svg?stages=build",
+            })
             for scene in artifact["sceneDocuments"][0]["scenes"]:
                 for logo in scene.get("presentationTitle", {}).get("logos", []):
                     for key in ("uri", "darkUri"):
@@ -155,6 +164,7 @@ class PresentationCollectionTest(unittest.TestCase):
                             asset.write_text("selected logo fixture", encoding="utf-8")
             selected = {path.relative_to(public).as_posix() for path in public_files(public, artifact)}
             self.assertIn("course-runtime/selected.json", selected)
+            self.assertIn("talks-media/staged.svg", selected)
             self.assertNotIn("course-runtime/unrelated.json", selected)
             self.assertNotIn("private-presentation/image.svg", selected)
             self.assertNotIn("CNAME", selected)

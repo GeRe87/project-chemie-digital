@@ -973,6 +973,12 @@ def live_chart_update_payload(dataset: Dataset, chart: URIRef) -> dict[str, Any]
 
 
 
+def bilingual_text(dataset: Dataset, subject: URIRef, predicate: URIRef) -> dict[str, str] | None:
+    german = literal(dataset, subject, predicate, "de")
+    english = literal(dataset, subject, predicate, "en")
+    return {"de": german, "en": english} if german and english else None
+
+
 def media_asset_payload(dataset: Dataset, media: URIRef, language: str | None) -> dict[str, Any]:
     if not is_resource_type(dataset, media, "MediaAsset"):
         raise ValueError(f"MediaRole requires MediaAsset for {compact(media)}")
@@ -982,6 +988,9 @@ def media_asset_payload(dataset: Dataset, media: URIRef, language: str | None) -
     if uri_value is None or media_type is None or alternative is None:
         raise ValueError(f"Incomplete MediaAsset {compact(media)}")
     payload = {"uri": uri_value, "mediaType": media_type, "alternativeText": alternative}
+    translations = bilingual_text(dataset, media, iri(CD, "alternativeText"))
+    if translations:
+        payload["translations"] = translations
     if one(dataset, media, iri(CD, "cropWidth"), required=False) is not None:
         crop = {key: decimal_number(dataset, media, iri(CD, "crop" + key.title())) for key in ("x", "y", "width", "height")}
         if min(crop.values()) < 0 or min(crop["width"], crop["height"]) <= 0 or crop["x"] + crop["width"] > 1 or crop["y"] + crop["height"] > 1:
@@ -1776,6 +1785,9 @@ def compile_scene_document(dataset: Dataset, selected_path: CoursePathReference)
                     "disclosure": {"order": position - 1, "mode": "initial"},
                     "emphasis": "primary", "intent": {"kind": "introduce"},
                 }
+                translations = bilingual_text(dataset, selected, SKOS.prefLabel)
+                if translations:
+                    block["translations"] = translations
             elif role == "KeyPointRole":
                 if relation_path != "cd:hasKeyPoint":
                     raise ValueError(f"KeyPointRole requires direct cd:hasKeyPoint selection in {compact(item)}")

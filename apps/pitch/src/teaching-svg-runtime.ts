@@ -7,14 +7,43 @@ export function authoredSvgUris(blocks: readonly SceneBlock[]): readonly string[
     : block.kind === "media-reference" && block.mediaType === "image/svg+xml" ? [block.uri] : []);
 }
 
+export function hasAuthoredSvgBuild(uri: string): boolean {
+  return new URLSearchParams(uri.split("?", 2)[1]).get("stages") === "build";
+}
+
 const SVG_NS = "http://www.w3.org/2000/svg";
 const tags = new Set(["svg", "g", "path", "rect", "circle", "ellipse", "line", "polyline", "polygon", "text", "tspan", "title", "desc"]);
 const attributes = new Set(["viewBox", "x", "y", "x1", "x2", "y1", "y2", "cx", "cy", "r", "rx", "ry", "width", "height", "d", "points", "fill", "stroke", "stroke-width", "stroke-linecap", "stroke-linejoin", "opacity", "fill-opacity", "stroke-opacity", "transform", "font-family", "font-size", "font-weight", "text-anchor", "dominant-baseline"]);
 
 export function safeSvgAttribute(name: string, value: string): boolean {
+  if (name === "lang") return value === "de" || value === "en";
+  if (name === "data-portrait-viewbox") return /^0 0 [1-9]\d{0,3} [1-9]\d{0,3}$/u.test(value);
+  if (name === "data-portrait-transform") {
+    return /^translate\(-?\d{1,4} -?\d{1,4}\) scale\(\d(?:\.\d{1,6})?(?: \d(?:\.\d{1,6})?)?\)$/u.test(value);
+  }
   if (!attributes.has(name) || /url\s*\(|[<>\\]|javascript:|https?:|data:/iu.test(value)) return false;
   if (name === "fill" || name === "stroke") return /^(none|currentColor|#[a-f\d]{3,8}|var\(--pcd-[a-z\d-]+\))$/iu.test(value);
   return true;
+}
+
+function mountPortraitSvgLayout(svg: SVGSVGElement): () => void {
+  const portraitViewBox = svg.getAttribute("data-portrait-viewbox");
+  const landscapeViewBox = svg.getAttribute("viewBox");
+  if (!portraitViewBox || !landscapeViewBox) return () => {};
+  const viewport = window.matchMedia("(max-width: 700px) and (orientation: portrait)");
+  const parts = Array.from(svg.querySelectorAll("[data-portrait-transform]"), element =>
+    ({ element, landscapeTransform: element.getAttribute("transform") }));
+  const update = () => {
+    svg.setAttribute("viewBox", viewport.matches ? portraitViewBox : landscapeViewBox);
+    for (const { element, landscapeTransform } of parts) {
+      const transform = viewport.matches ? element.getAttribute("data-portrait-transform") : landscapeTransform;
+      if (transform === null) element.removeAttribute("transform");
+      else element.setAttribute("transform", transform);
+    }
+  };
+  update();
+  viewport.addEventListener("change", update);
+  return () => viewport.removeEventListener("change", update);
 }
 
 /** Copy only inert SVG drawing primitives. Never insert fetched markup as HTML. */
@@ -109,10 +138,13 @@ export async function mountTeachingSvgMedia(
       svg.setAttribute("role", "img");
       svg.setAttribute("aria-label", image.alt);
       image.replaceWith(svg);
+      const unmountPortraitLayout = mountPortraitSvgLayout(svg);
       const slide = figure.closest("section");
-      const unmountSteps = slide && stagedTalkSections?.has(slide) ? mountSvgSteps(figure, svg) : undefined;
+      const unmountSteps = hasAuthoredSvgBuild(uri) || (slide && stagedTalkSections?.has(slide))
+        ? mountSvgSteps(figure, svg) : undefined;
       cleanup.push(() => {
         unmountSteps?.();
+        unmountPortraitLayout();
         svg.replaceWith(image);
       });
     } catch {

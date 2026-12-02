@@ -194,6 +194,10 @@ function appendBlock(
     blockPresentationAttributes(figure, block, compositionDensity, compositionPlacement);
     figure.setAttribute("data-media-block-id", block.id);
     figure.setAttribute("data-media-uri", block.uri);
+    if (block.translations) {
+      figure.setAttribute("data-translation-de", block.translations.de);
+      figure.setAttribute("data-translation-en", block.translations.en);
+    }
     if (block.mediaType) figure.setAttribute("data-media-type", block.mediaType);
     sourceAttributes(figure, block.source);
 
@@ -540,7 +544,13 @@ function appendBlock(
   const tag = block.intent?.kind === "introduce" ? "h2" : block.intent?.kind === "explain" ? "blockquote" : "cite";
   const node = dom.createElement(tag);
   blockPresentationAttributes(node, block, compositionDensity, compositionPlacement);
-  if (tag === "h2") node.setAttribute("id", headingId);
+  if (tag === "h2") {
+    node.setAttribute("id", headingId);
+    if (block.translations) {
+      node.setAttribute("data-translation-de", block.translations.de);
+      node.setAttribute("data-translation-en", block.translations.en);
+    }
+  }
   if (tag !== "h2" && block.format === "markdown") node.innerHTML = teachingTextMarkup(block.text);
   else node.textContent = block.text;
   node.className = tag === "blockquote" ? "lead" : tag === "cite" ? "citation" : "";

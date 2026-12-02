@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 573" data-portrait-viewbox="0 0 385 746" font-family="system-ui, sans-serif">
+  <title>Laborgrundriss mit drei instrumentellen Messplätzen</title>
+  <rect x="0" y="0" width="1180" height="573" rx="18" fill="#0c1a2a" data-portrait-transform="translate(0 0) scale(0.326272 1.302)"/>
+  <g fill="none" stroke="#243e56" stroke-width="1" data-portrait-transform="translate(5 7) scale(0.5)">
+    <path d="M40 95h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706m-706 36h706"/>
+    <path d="M64 59v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476m36-476v476"/>
+  </g>
+  <g fill="#a8c4d9" font-size="17" font-weight="700">
+    <g data-portrait-transform="translate(-15 -12) scale(1)">
+      <text x="40" y="38" lang="de">LABORGRUNDRISS</text><text x="40" y="38" lang="en" opacity="0">LAB FLOOR PLAN</text>
+    </g>
+    <g data-portrait-transform="translate(-783 254) scale(1)">
+      <text x="825" y="38" lang="de">GERÄTEANNOTATIONEN</text><text x="825" y="38" lang="en" opacity="0">INSTRUMENT ANNOTATIONS</text>
+    </g>
+  </g>
+  <g>
+    <title>Presentation build steps</title>
+    <g data-portrait-transform="translate(5 7) scale(0.5)">
+      <title>Laborgrundriss</title>
+      <g fill="#152c42" opacity=".8">
+        <rect x="45" y="64" width="244" height="220"/>
+        <rect x="45" y="291" width="244" height="239"/>
+        <rect x="397" y="64" width="346" height="153"/>
+        <rect x="397" y="221" width="346" height="161"/>
+        <rect x="397" y="386" width="346" height="144"/>
+      </g>
+      <g fill="none" stroke="#6b879f" stroke-width="5" stroke-linecap="square">
+        <path d="M315 533H40V59h708v474H373M290 61v87m0 54v168m0 53v108M40 287h250m103-226v32m0 53v107m0 53v112m0 53v61m0-314h355M393 384h355"/>
+      </g>
+      <g fill="none" stroke="#516f86" stroke-width="2">
+        <path d="M315 533v-57a57 57 0 0 1 57 57M290 148h-54a54 54 0 0 0 54 54M290 370h-53a53 53 0 0 0 53 53M393 93h52a52 52 0 0 1-52 53m0 107h52a52 52 0 0 1-52 53m0 112h52a52 52 0 0 1-52 53"/>
+      </g>
+      <g fill="#789bb4" font-size="18" font-weight="650">
+        <text x="62" y="95" lang="de">Probenvorbereitung</text><text x="62" y="95" lang="en" opacity="0">Sample preparation</text>
+        <text x="62" y="321" lang="de">Arbeitsplätze</text><text x="62" y="321" lang="en" opacity="0">Workstations</text>
+      </g>
+      <g fill="#29485f" stroke="#55738a" stroke-width="2">
+        <rect x="65" y="112" width="143" height="42" rx="3"/>
+        <rect x="65" y="112" width="42" height="138" rx="3"/>
+        <rect x="155" y="199" width="75" height="46" rx="3"/>
+        <rect x="64" y="344" width="165" height="45" rx="3"/>
+        <rect x="64" y="441" width="165" height="45" rx="3"/>
+        <rect x="448" y="79" width="274" height="96" rx="4"/>
+        <rect x="448" y="245" width="274" height="96" rx="4"/>
+        <rect x="448" y="408" width="274" height="95" rx="4"/>
+      </g>
+      <g fill="#172e43" stroke="#7ea2b8" stroke-width="2">
+        <rect x="73" y="164" width="26" height="30" rx="5"/>
+        <rect x="73" y="203" width="26" height="30" rx="5"/>
+        <rect x="124" y="121" width="43" height="22" rx="3"/>
+        <rect x="166" y="209" width="53" height="26" rx="4"/>
+        <path d="M177 214v16m10-16v16m10-16v16m10-16v16"/>
+        <rect x="79" y="353" width="48" height="22" rx="3"/>
+        <rect x="164" y="353" width="48" height="22" rx="3"/>
+        <rect x="79" y="450" width="48" height="22" rx="3"/>
+        <rect x="164" y="450" width="48" height="22" rx="3"/>
+        <circle cx="103" cy="403" r="12"/><circle cx="188" cy="403" r="12"/>
+        <circle cx="103" cy="500" r="12"/><circle cx="188" cy="500" r="12"/>
+        <rect x="675" y="103" width="35" height="23" rx="3"/><path d="M683 136h20"/>
+        <rect x="675" y="269" width="35" height="23" rx="3"/><path d="M683 302h20"/>
+        <rect x="675" y="434" width="35" height="23" rx="3"/><path d="M683 467h20"/>
+      </g>
+      <g transform="translate(458 89)">
+        <rect x="1" y="12" width="57" height="51" rx="4" fill="#758696"/>
+        <path d="M1 22h57M1 34h57M1 46h57" stroke="#455d74" stroke-width="2"/>
+        <path d="M12 16h26m-26 12h26m-26 12h26m-26 12h26" stroke="#99b7c9" stroke-width="3"/>
+        <path d="M12 11V4h8v7m9 0V0h8v11m7 0V4h8v7" fill="#254e66" stroke="#83a6bf" stroke-width="2"/>
+        <path d="M60 42h17" stroke="#91b9d1" stroke-width="3"/>
+        <rect x="76" y="4" width="87" height="64" rx="6" fill="#b9c9d4"/>
+        <rect x="86" y="19" width="45" height="34" rx="3" fill="#334c60"/>
+        <path d="M135 18h19m-19 6h19m-19 6h19m-19 6h19" stroke="#70889b" stroke-width="2"/>
+        <circle cx="108" cy="36" r="10" fill="#698599" stroke="#9cd0e5" stroke-width="2"/>
+      </g>
+      <g transform="translate(455 251)">
+        <rect x="4" y="9" width="54" height="62" rx="4" fill="#9db0bf"/>
+        <path d="M4 20h54m-54 15h54m-54 15h54" stroke="#526c82" stroke-width="2"/>
+        <path d="M14 15h26m-26 14h26m-26 15h26m-26 15h26" stroke="#c5e1e9" stroke-width="3"/>
+        <path d="M58 32h19" stroke="#91b9d1" stroke-width="3"/>
+        <rect x="76" y="0" width="91" height="73" rx="8" fill="#c6d6de"/>
+        <rect x="88" y="10" width="38" height="52" rx="4" fill="#486179"/>
+        <circle cx="107" cy="36" r="11" fill="#81a3b6"/>
+        <path d="M138 14h19m-19 7h19m-19 7h19m-19 7h19m-19 7h19m-19 7h19m-19 7h19" stroke="#697f92" stroke-width="2"/>
+      </g>
+      <g transform="translate(462 415)">
+        <rect x="1" y="10" width="64" height="63" rx="5" fill="#9fb4c5"/>
+        <path d="M13 21h41v39H13z" fill="#40596e"/>
+        <path d="M22 46c0-20 23-20 23-3 0 11-16 13-16 3 0-5 8-7 8-1" fill="none" stroke="#bcd4e0" stroke-width="2"/>
+        <rect x="16" y="0" width="36" height="11" rx="2" fill="#526f83"/>
+        <path d="M65 48h11" stroke="#91b9d1" stroke-width="3"/>
+        <rect x="75" y="21" width="81" height="52" rx="5" fill="#a9becb"/>
+        <path d="M88 30h32v31H88z" fill="#4a687d"/>
+        <path d="M128 33h19m-19 6h19m-19 6h19m-19 6h19" stroke="#627e91" stroke-width="2"/>
+        <circle cx="105" cy="45" r="6" fill="#89adbf"/>
+      </g>
+    </g>
+    <g>
+      <title>0021 HPLC–MS/MS</title>
+      <g data-portrait-transform="translate(5 7) scale(0.5)">
+        <rect x="437" y="74" width="207" height="110" rx="5" fill="#55e4f3" fill-opacity=".08"/>
+        <path d="M459 74h-22v21m185-21h22v21M459 184h-22v-21m185 21h22v-21" fill="none" stroke="#55e4f3" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="650" cy="131" r="4" fill="#55e4f3"/>
+        <g opacity="0">
+          <title>Scan sweep</title>
+          <path d="M440 86h200" fill="none" stroke="#55e4f3" stroke-width="2"/>
+        </g>
+      </g>
+      <path d="M650 131H774l29-21h22" fill="none" stroke="#55e4f3" stroke-width="2" stroke-linejoin="round" data-portrait-transform="translate(0 0) scale(0)"/>
+      <g data-portrait-transform="translate(-680 250) scale(0.875)">
+      <rect x="825" y="58" width="325" height="143" rx="12" fill="#18354b" stroke="#55e4f3" stroke-width="2"/>
+      <rect x="843" y="70" width="91" height="26" rx="6" fill="#55e4f3"/>
+      <text x="855" y="89" fill="#081728" font-family="monospace" font-size="16" font-weight="700">ID:0021</text>
+      <g fill="#a9c5d6" font-size="17">
+        <text x="843" y="123" lang="de">Typ</text><text x="843" y="123" lang="en" opacity="0">Type</text>
+        <text x="843" y="149" lang="de">Hersteller</text><text x="843" y="149" lang="en" opacity="0">Vendor</text>
+        <text x="843" y="177" lang="de">Rohdaten</text><text x="843" y="177" lang="en" opacity="0">Raw data</text>
+        <text x="1037" y="177" lang="de">Datei</text><text x="1037" y="177" lang="en" opacity="0">File</text>
+      </g>
+      <g fill="#f3f9ff" font-size="22" font-weight="700">
+        <text x="948" y="123">HPLC–MS/MS</text>
+        <text x="948" y="149">SCIEX (MS)</text>
+      </g>
+      <text x="948" y="177" fill="#55e4f3" font-family="monospace" font-size="20" font-weight="700">.wiff</text>
+      </g>
+    </g>
+    <g>
+      <title>0022 LC–HRMS</title>
+      <g data-portrait-transform="translate(5 7) scale(0.5)">
+        <rect x="437" y="240" width="207" height="110" rx="5" fill="#ffbf75" fill-opacity=".08"/>
+        <path d="M459 240h-22v21m185-21h22v21M459 350h-22v-21m185 21h22v-21" fill="none" stroke="#ffbf75" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="650" cy="297" r="4" fill="#ffbf75"/>
+        <g opacity="0">
+          <title>Scan sweep</title>
+          <path d="M440 252h200" fill="none" stroke="#ffbf75" stroke-width="2"/>
+        </g>
+      </g>
+      <path d="M650 297H774l29-21h22" fill="none" stroke="#ffbf75" stroke-width="2" stroke-linejoin="round" data-portrait-transform="translate(0 0) scale(0)"/>
+      <g data-portrait-transform="translate(-680 250) scale(0.875)">
+      <rect x="825" y="224" width="325" height="143" rx="12" fill="#18354b" stroke="#ffbf75" stroke-width="2"/>
+      <rect x="843" y="236" width="91" height="26" rx="6" fill="#ffbf75"/>
+      <text x="855" y="255" fill="#081728" font-family="monospace" font-size="16" font-weight="700">ID:0022</text>
+      <g fill="#a9c5d6" font-size="17">
+        <text x="843" y="289" lang="de">Typ</text><text x="843" y="289" lang="en" opacity="0">Type</text>
+        <text x="843" y="315" lang="de">Hersteller</text><text x="843" y="315" lang="en" opacity="0">Vendor</text>
+        <text x="843" y="343" lang="de">Rohdaten</text><text x="843" y="343" lang="en" opacity="0">Raw data</text>
+        <text x="1037" y="343" lang="de">Datei</text><text x="1037" y="343" lang="en" opacity="0">File</text>
+      </g>
+      <g fill="#f3f9ff" font-size="22" font-weight="700">
+        <text x="948" y="289">LC–HRMS</text>
+        <text x="948" y="315">Thermo Scientific</text>
+      </g>
+      <text x="948" y="343" fill="#ffbf75" font-family="monospace" font-size="20" font-weight="700">.raw</text>
+      </g>
+    </g>
+    <g>
+      <title>0023 GC–MS</title>
+      <g data-portrait-transform="translate(5 7) scale(0.5)">
+        <rect x="437" y="406" width="207" height="110" rx="5" fill="#c6a9ff" fill-opacity=".08"/>
+        <path d="M459 406h-22v21m185-21h22v21M459 516h-22v-21m185 21h22v-21" fill="none" stroke="#c6a9ff" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="650" cy="463" r="4" fill="#c6a9ff"/>
+        <g opacity="0">
+          <title>Scan sweep</title>
+          <path d="M440 418h200" fill="none" stroke="#c6a9ff" stroke-width="2"/>
+        </g>
+      </g>
+      <path d="M650 463H774l29-21h22" fill="none" stroke="#c6a9ff" stroke-width="2" stroke-linejoin="round" data-portrait-transform="translate(0 0) scale(0)"/>
+      <g data-portrait-transform="translate(-680 250) scale(0.875)">
+      <rect x="825" y="390" width="325" height="143" rx="12" fill="#18354b" stroke="#c6a9ff" stroke-width="2"/>
+      <rect x="843" y="402" width="91" height="26" rx="6" fill="#c6a9ff"/>
+      <text x="855" y="421" fill="#081728" font-family="monospace" font-size="16" font-weight="700">ID:0023</text>
+      <g fill="#a9c5d6" font-size="17">
+        <text x="843" y="455" lang="de">Typ</text><text x="843" y="455" lang="en" opacity="0">Type</text>
+        <text x="843" y="481" lang="de">Hersteller</text><text x="843" y="481" lang="en" opacity="0">Vendor</text>
+        <text x="843" y="509" lang="de">Rohdaten</text><text x="843" y="509" lang="en" opacity="0">Raw data</text>
+        <text x="1037" y="509" lang="de">Ordner</text><text x="1037" y="509" lang="en" opacity="0">Folder</text>
+      </g>
+      <g fill="#f3f9ff" font-size="22" font-weight="700">
+        <text x="948" y="455">GC–MS</text>
+        <text x="948" y="481">Agilent</text>
+      </g>
+      <text x="948" y="509" fill="#c6a9ff" font-family="monospace" font-size="20" font-weight="700">.D</text>
+      </g>
+    </g>
+  </g>
+  <g fill="#8faec5" font-size="16" data-portrait-transform="translate(-659 264) scale(0.85)">
+    <text x="825" y="550" lang="de">Beispiele für proprietäre Herstellerformate</text><text x="825" y="550" lang="en" opacity="0">Examples of proprietary vendor formats</text>
+  </g>
+</svg>

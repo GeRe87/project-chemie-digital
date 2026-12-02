@@ -68,10 +68,13 @@
   ex:path-talk-cogniflow-workshop-2026 a cd:LearningPath ;
     skos:prefLabel "CogniFlow: Einführung und Vision"@de, "CogniFlow: Introduction and Vision"@en ;
     cd:forTopic ex:cogniflow-wastewater-monitoring ;
-    cd:hasStep ex:step-cogniflow-workshop-title ; cd:authoredResource true .
+    cd:hasStep ex:step-cogniflow-workshop-title, ex:step-cogniflow-workshop-lab ; cd:authoredResource true .
   ex:step-cogniflow-workshop-title a cd:PathStep ; cd:position 1 ;
     cd:usesResource ex:talk-cogniflow-workshop-2026 ;
     cd:usesScene ex:scene-cogniflow-workshop-title ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-lab a cd:PathStep ; cd:position 2 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-lab ; cd:authoredResource true .
 }
 
 <https://w3id.org/project-chemie-digital/graph/scenes/talk-cogniflow-workshop-2026> {
@@ -82,4 +85,40 @@
   ex:item-cogniflow-workshop-title a cd:SceneItem ; cd:position 1 ;
     cd:selectsResource ex:talk-cogniflow-workshop-2026 ; cd:communicativeRole cd:HeadingRole ;
     cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-lab a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-lab-heading, ex:item-cogniflow-workshop-lab-plan ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-lab-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-lab-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-lab-plan a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-lab-plan ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/knowledge/cogniflow-workshop-lab> {
+  ex:cogniflow-workshop-lab-heading a cd:Interpretation ;
+    skos:prefLabel "Ein Labor, viele Datenformate"@de, "One lab, many data formats"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-lab-plan a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-lab.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Schematischer Laborgrundriss mit Beispielgeräten. ID 0021: HPLC–MS/MS, Massenspektrometer von SCIEX, .wiff-Datei. ID 0022: LC–HRMS von Thermo Scientific, .raw-Datei. ID 0023: GC–MS von Agilent, .D-Ordner. Die drei Systeme speichern Rohdaten in unterschiedlichen proprietären Formaten."@de,
+      "Schematic floor plan with example instruments. ID 0021: HPLC–MS/MS, mass spectrometer by SCIEX, .wiff file. ID 0022: LC–HRMS by Thermo Scientific, .raw file. ID 0023: GC–MS by Agilent, .D folder. The three systems record raw data in different proprietary formats."@en ;
+    cd:hasSource ex:cogniflow-workshop-source-sciex, ex:cogniflow-workshop-source-thermo, ex:cogniflow-workshop-source-agilent ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-source-sciex a cd:Source ;
+    dct:title "MS-DIAL data processing for untargeted metabolomics"@en ;
+    dct:source <https://sciex.com/tech-notes/life-science-research/metabolomics/ms-dial-data-processing-for-untargeted-metabolomics> ;
+    cd:supportsResource ex:cogniflow-workshop-lab-plan ; cd:authoredResource true .
+  ex:cogniflow-workshop-source-thermo a cd:Source ;
+    dct:title "Orbitrap Exploris Series 4.4 Instrument Control Software Release Notes"@en ;
+    dct:source <https://docs.thermofisher.com/r/Orbitrap-Exploris-Series-4.4-Instrument-Control-Software-Release-Notes/2394719499v1en-US> ;
+    cd:supportsResource ex:cogniflow-workshop-lab-plan ; cd:authoredResource true .
+  ex:cogniflow-workshop-source-agilent a cd:Source ;
+    dct:title "GC/MS Translator for the MS WorkStation Quick Start"@en ;
+    dct:source <https://www.agilent.com/cs/library/usermanuals/Public/G3335-90111.PDF> ;
+    cd:supportsResource ex:cogniflow-workshop-lab-plan ; cd:authoredResource true .
 }
