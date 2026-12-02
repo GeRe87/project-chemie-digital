@@ -9,6 +9,7 @@
   ex:talks schema:hasPart ex:talk-cogniflow-workshop-2026 .
   ex:talk-cogniflow-workshop-2026 a cd:ScientificTalk ;
     skos:prefLabel "CogniFlow: Einführung und Vision"@de, "CogniFlow: Introduction and Vision"@en ;
+    schema:alternateName "CogniFlow" ;
     cd:presentationPath ex:path-talk-cogniflow-workshop-2026 ;
     schema:about ex:cogniflow-wastewater-monitoring ;
     schema:author ex:cogniflow-workshop-author-1, ex:cogniflow-workshop-author-2 ;

@@ -14,6 +14,10 @@ export function renderScientificTitle(
   const event = metadata.event;
   const german = language === "de" ? metadata.german : undefined;
   const localized = german ?? metadata;
+  const shortTitle = metadata.shortTitle;
+  const heading = shortTitle && localized.title.startsWith(shortTitle + ":")
+    ? `<span class="scientific-title-wordmark">${Array.from(shortTitle, letter => `<span>${escape(letter)}</span>`).join("")}</span>${escape(localized.title.slice(shortTitle.length))}`
+    : escape(localized.title);
   const date = event?.date && metadata.german
     ? new Intl.DateTimeFormat(language === "de" ? "de-DE" : "en-GB", { dateStyle: "long", timeZone: "UTC" })
       .format(new Date(event.date))
@@ -25,7 +29,7 @@ export function renderScientificTitle(
       : `<span class="scientific-title-logo-placeholder">${escape(logo.label)}</span>`;
   return `<div class="scientific-title" data-presentation-id="${escape(metadata.id)}"${metadata.german ? ` lang="${language}"` : ""}>
     ${event ? `<p class="scientific-title-event">${escape(german?.eventName ?? event.name)}</p>` : ""}
-    <h1>${escape(localized.title)}</h1>
+    <h1>${heading}</h1>
     ${localized.subtitle ? `<p class="scientific-title-subtitle">${escape(localized.subtitle)}</p>` : ""}
     ${date || event?.location ? `<p>${escape([date, event?.location].filter(Boolean).join(" · "))}</p>` : ""}
     <ol class="scientific-title-authors" aria-label="${german ? "Vortragende" : "Authors"}">${metadata.authors.map(author => `<li data-author-id="${escape(author.id)}"><strong>${escape(author.name)}</strong>${author.affiliations.map(a => `<span class="scientific-title-affiliation" data-affiliation-id="${escape(a.id)}">${(german && a.germanLines ? a.germanLines : a.lines).map(escape).join("<br>")}</span>`).join("")}</li>`).join("")}</ol>

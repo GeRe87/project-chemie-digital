@@ -18,13 +18,14 @@ const FORBIDDEN_BRAND = /cogniflow/i;
 const WORKSHOP_ID = "https://w3id.org/project-chemie-digital/resource/talk-cogniflow-workshop-2026";
 const WORKSHOP_DOCUMENT_ID = "ex:path-talk-cogniflow-workshop-2026--scene-document";
 const WORKSHOP_TITLES = new Set([
+  "CogniFlow",
   "CogniFlow: Einführung und Vision",
   "CogniFlow: Introduction and Vision",
   "Erster CogniFlow Workshop",
   "First CogniFlow Workshop",
 ]);
 const VISIBLE_TEXT_FIELDS = new Set([
-  "title", "subtitle", "name", "eventName", "label", "description", "text", "term",
+  "title", "shortTitle", "subtitle", "name", "eventName", "label", "description", "text", "term",
   "narration", "prompt", "alternativeText", "body",
 ]);
 function assertPublicPresentationPolicy(value: unknown): void {

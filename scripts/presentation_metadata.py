@@ -37,6 +37,9 @@ def project_title(dataset, work):
         raise ValueError("Scientific presentation requires an authored title")
     result = {"version": "1.0", "id": str(work), "title": title,
               "source": [R.source_reference(dataset, work)], "authors": [], "logos": []}
+    short_title = value(work, "alternateName")
+    if short_title:
+        result["shortTitle"] = short_title
     subtitle = R.deterministic_authored_literal(dataset, work, DCTERMS.alternative, "en")
     if subtitle:
         result["subtitle"] = subtitle

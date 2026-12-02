@@ -3,6 +3,7 @@ export interface PresentationTitleMetadata {
   readonly version: "1.0";
   readonly id: string;
   readonly title: string;
+  readonly shortTitle?: string;
   readonly subtitle?: string;
   readonly german?: { readonly title: string; readonly subtitle?: string; readonly eventName?: string };
   readonly event?: { readonly id: string; readonly name: string; readonly date?: string; readonly location?: string };
@@ -23,6 +24,7 @@ export function validatePresentationTitle(value: PresentationTitleMetadata): voi
     || !Array.isArray(value.authors) || !value.authors.length || !Array.isArray(value.logos)
     || !Array.isArray(value.source) || !value.source.length) throw new Error("Invalid scientific title metadata");
   if (value.subtitle !== undefined && !text(value.subtitle)) throw new Error("Invalid subtitle");
+  if (value.shortTitle !== undefined && !text(value.shortTitle)) throw new Error("Invalid short title");
   if (value.german !== undefined && (!value.german || !text(value.german.title)
     || (value.german.subtitle !== undefined && !text(value.german.subtitle))
     || (value.german.eventName !== undefined && (!value.event || !text(value.german.eventName))))) {

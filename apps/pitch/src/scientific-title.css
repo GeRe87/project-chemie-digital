@@ -1,5 +1,15 @@
 .reveal .scientific-title { text-align:left; padding:clamp(20px,4vw,64px); display:flex; flex-direction:column; justify-content:center; min-height:70vh; gap:22px; }
 .reveal .scientific-title h1 { font-size:clamp(32px,4.3vw,66px); line-height:1.12; text-transform:none; margin:0; overflow-wrap:break-word; }
+.scientific-title-wordmark { white-space:nowrap; }
+.scientific-title-wordmark > :nth-child(9n+1) { color:light-dark(#a02a53,#ff719b); }
+.scientific-title-wordmark > :nth-child(9n+2) { color:light-dark(#a44513,#ff9e59); }
+.scientific-title-wordmark > :nth-child(9n+3) { color:light-dark(#856000,#ffd463); }
+.scientific-title-wordmark > :nth-child(9n+4) { color:light-dark(#326b23,#a6e477); }
+.scientific-title-wordmark > :nth-child(9n+5) { color:light-dark(#006c52,#56e4b7); }
+.scientific-title-wordmark > :nth-child(9n+6) { color:light-dark(#00627c,#54d8f8); }
+.scientific-title-wordmark > :nth-child(9n+7) { color:light-dark(#3158a7,#8daeff); }
+.scientific-title-wordmark > :nth-child(9n+8) { color:light-dark(#6544a2,#bca2ff); }
+.scientific-title-wordmark > :nth-child(9n+9) { color:light-dark(#882c87,#ed90f4); }
 .reveal .scientific-title p { margin:0; }
 .reveal .scientific-title-event { color:var(--pcd-accent); font-size:25px; font-weight:700; }
 .reveal .scientific-title-authors { list-style:none; display:flex; flex-wrap:wrap; gap:24px 48px; margin:12px 0; padding:0; font-size:25px; }
