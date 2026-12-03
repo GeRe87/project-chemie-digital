@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title desc">
+<title id="title">Was fällt im Zulauf auf?</title>
+<desc id="desc">Sieben Tagesprofile nach Abb. 4 D und F, jeweils auf das eigene Maximum skaliert. E11-10 wurde über den Betriebsfingerabdruck E11 zugeordnet. Un-47 hat keinen solchen Treffer.</desc>
+<style><![CDATA[
+  :root {
+    --ink:#142338; --muted:#465a71; --grid:#bac8d7; --blue:#004c93; --blue-panel:#e3eef9;
+    --green:#1d6d56; --green-panel:#dff2eb; --violet:#702c84; --violet-panel:#f0e6f6;
+    --gold:#805000; --gold-panel:#fff1d3; --paper:#f7f9fd;
+  }
+  @media (prefers-color-scheme:dark) {
+    :root {
+      --ink:#f3f7fd; --muted:#c2cfe4; --grid:#6a7e98; --blue:#8bc6f3; --blue-panel:#1b3658;
+      --green:#8fd2bb; --green-panel:#204039; --violet:#d9b8ee; --violet-panel:#38294c;
+      --gold:#ffd284; --gold-panel:#473722; --paper:#182a43;
+    }
+  }
+  text { font-family:Aptos,"Segoe UI",Arial,sans-serif; fill:var(--ink); }
+  .title { font-size:30px; font-weight:750; }
+  .head { font-size:25px; font-weight:750; }
+  .label { font-size:21px; font-weight:730; }
+  .caption { font-size:20px; }
+  .small { font-size:17px; fill:var(--muted); }
+  .footnote { font-size:17px; fill:var(--muted); }
+  .blue { fill:var(--blue); } .green { fill:var(--green); } .violet { fill:var(--violet); } .gold { fill:var(--gold); }
+  .blue-panel { fill:var(--blue-panel); } .green-panel { fill:var(--green-panel); }
+  .violet-panel { fill:var(--violet-panel); } .gold-panel { fill:var(--gold-panel); } .paper { fill:var(--paper); }
+  .pipe,.stream,.blue-line,.green-line,.gold-line,.violet-line,.axis,.icon,.unknown-edge { fill:none; stroke-linecap:round; stroke-linejoin:round; }
+  .pipe { stroke:var(--blue); stroke-width:9; opacity:.28; }
+  .stream { stroke:var(--blue); stroke-width:3.2; stroke-dasharray:4 34; animation:flow 1.8s linear infinite; }
+  .blue-line { stroke:var(--blue); stroke-width:3.5; }
+  .green-line { stroke:var(--green); stroke-width:3.5; }
+  .gold-line,.unknown-edge { stroke:var(--gold); stroke-width:3.5; }
+  .violet-line { stroke:var(--violet); stroke-width:3.5; }
+  .unknown-edge { stroke-dasharray:7 6; }
+  .axis { stroke:var(--grid); stroke-width:1.5; }
+  .icon { stroke:var(--blue); stroke-width:3; }
+  .sample-site { fill:var(--paper); stroke-width:3; }
+  .sample-direct { stroke:var(--green); } .sample-in { stroke:var(--gold); }
+  .draw { stroke-dasharray:1; animation:draw .85s ease both; }
+  .show { animation:show .48s ease both; }
+  .node-text { fill:var(--paper); font-size:17px; font-weight:760; }
+  @keyframes flow { to { stroke-dashoffset:-38; } }
+  @keyframes draw { from { stroke-dashoffset:1; } }
+  @keyframes show { from { opacity:0; } }
+  @media (prefers-reduced-motion:reduce) {
+    .stream,.draw,.show { animation:none; }
+  }
+]]></style>
+<view id="stage-1" viewBox="0 522 1128 522"/>
+<text x="0" y="45" class="title blue" text-anchor="start">Intensitätsprofile aus sieben Zulaufproben</text>
+<rect x="0" y="76" width="716" height="368" rx="16" class="paper"/>
+<text x="24" y="111" class="small" text-anchor="start">Intensität (% des jeweiligen Maximums)</text>
+<path d="M83 132v231h582M83 138H665M83 250.5H665" class="axis"/>
+<text x="70" y="144" class="small" text-anchor="end">100</text>
+<text x="70" y="256" class="small" text-anchor="end">50</text>
+<text x="70" y="369" class="small" text-anchor="end">0</text>
+<text x="83" y="391" class="small" text-anchor="middle">1</text>
+<text x="179" y="391" class="small" text-anchor="middle">2</text>
+<text x="275" y="391" class="small" text-anchor="middle">3</text>
+<text x="371" y="391" class="small" text-anchor="middle">4</text>
+<text x="467" y="391" class="small" text-anchor="middle">5</text>
+<text x="563" y="391" class="small" text-anchor="middle">6</text>
+<text x="659" y="391" class="small" text-anchor="middle">7</text>
+<text x="375" y="420" class="caption" text-anchor="middle">Tag der Probenahme</text>
+<path d="M83 231.93L179 242.85L275 177.32L371 159.84L467 165.31L563 201.35L659 138.00" class="blue-line draw" pathLength="1"/>
+<circle cx="83" cy="231.932" r="5.6" class="blue"/>
+<circle cx="179" cy="242.854" r="5.6" class="blue"/>
+<circle cx="275" cy="177.32" r="5.6" class="blue"/>
+<circle cx="371" cy="159.845" r="5.6" class="blue"/>
+<circle cx="467" cy="165.306" r="5.6" class="blue"/>
+<circle cx="563" cy="201.35" r="5.6" class="blue"/>
+<circle cx="659" cy="138" r="5.6" class="blue"/>
+<rect x="742" y="76" width="386" height="108" rx="16" class="blue-panel"/>
+<text x="765" y="111" class="label blue" text-anchor="start">E11-10 · Betriebsfingerabdruck</text>
+<text x="765" y="141" class="small" text-anchor="start">Treffer über m/z und Retentionszeit</text>
+<text x="765" y="164" class="small" text-anchor="start">Zuordnung zu Betrieb E11</text>
+<text x="0" y="510" class="footnote" text-anchor="start">Profile nach Abb. 4 D/F · näherungsweise abgelesen · Armin et al. (2025) · DOI 10.1016/j.jenvman.2025.125587</text>
+<g data-stage="1" class="show" transform="translate(0 522)">
+  <path d="M83 197.81L179 234.84L275 172.18L371 146.54L467 155.09L563 203.51L659 138.00" class="gold-line draw" pathLength="1"/>
+  <circle cx="83" cy="197.81" r="5.6" class="gold"/>
+  <circle cx="179" cy="234.835" r="5.6" class="gold"/>
+  <circle cx="275" cy="172.177" r="5.6" class="gold"/>
+  <circle cx="371" cy="146.544" r="5.6" class="gold"/>
+  <circle cx="467" cy="155.089" r="5.6" class="gold"/>
+  <circle cx="563" cy="203.506" r="5.6" class="gold"/>
+  <circle cx="659" cy="138" r="5.6" class="gold"/>
+  <rect x="742" y="197" width="386" height="94" rx="16" class="gold-panel"/>
+  <text x="765" y="233" class="label gold" text-anchor="start">Un-47 · nur im Zulauf gefunden</text>
+  <text x="765" y="265" class="small" text-anchor="start">Kein Treffer im Betriebsfingerabdruck</text>
+</g>
+</svg>

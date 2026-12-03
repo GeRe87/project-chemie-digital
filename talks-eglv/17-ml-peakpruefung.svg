@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title description">
+  <title id="title">Ist das ein plausibler Peak?</title>
+  <desc id="description">Fachleute begutachten die Form chromatographischer Profile. Klick 1 zeigt die Entscheidungen für zwei Beispielprofile und den Zeitaufwand der Einzelprüfung. Klick 2 zeigt, wie fachlich bewertete Beispiele einen Random Forest trainieren. Klick 3 zeigt, wie das Modell neue Profile einstuft und unsichere Fälle für die fachliche Nachprüfung markiert.</desc>
+  <style><![CDATA[
+    :root {
+      --ink:#142338; --muted:#465a71; --grid:#bac8d7; --paper:#f5f8fc; --canvas:#fff;
+      --blue:#004c93; --blue-panel:#e3eef9; --green:#1d6d56; --green-panel:#dff2eb;
+      --violet:#702c84; --violet-panel:#f0e6f6; --gold:#805000; --gold-panel:#fff1d3;
+    }
+    @media (prefers-color-scheme:dark) {
+      :root {
+        --ink:#f3f7fd; --muted:#c2cfe4; --grid:#6a7e98; --paper:#182a43; --canvas:#0c1728;
+        --blue:#8bc6f3; --blue-panel:#1b3658; --green:#8fd2bb; --green-panel:#204039;
+        --violet:#d9b8ee; --violet-panel:#38294c; --gold:#ffd284; --gold-panel:#473722;
+      }
+    }
+    text { font-family:Aptos,"Segoe UI",Arial,sans-serif; fill:var(--ink); }
+    .head { font-size:29px; font-weight:750; }
+    .label { font-size:23px; font-weight:730; }
+    .body { font-size:20px; }
+    .small { font-size:17px; }
+    .foot { font-size:16px; }
+    .strong { font-weight:700; }
+    .muted { fill:var(--muted); }
+    .paper { fill:var(--paper); }
+    .canvas { fill:var(--canvas); }
+    .blue { --accent:var(--blue); --tint:var(--blue-panel); }
+    .green { --accent:var(--green); --tint:var(--green-panel); }
+    .violet { --accent:var(--violet); --tint:var(--violet-panel); }
+    .gold { --accent:var(--gold); --tint:var(--gold-panel); }
+    .paint { fill:var(--accent); }
+    .tint { fill:var(--tint); }
+    .axis,.line,.flow { fill:none; stroke-linecap:round; stroke-linejoin:round; }
+    .axis { stroke:var(--grid); stroke-width:1.75; }
+    .line { stroke:var(--accent); stroke-width:3.1; }
+    .flow { stroke:var(--blue); stroke-width:2.6; stroke-dasharray:1; animation:draw .65s ease both; }
+    .reveal { animation:appear .43s var(--delay,0s) ease-out both; }
+    .window { fill:var(--tint); fill-opacity:.35; stroke:var(--accent); stroke-width:2; stroke-dasharray:5 4; }
+    .portrait-ring { fill:var(--canvas);stroke:var(--grid);stroke-width:1.5; }
+    .status-line { opacity:.62; }
+    @keyframes draw { from { stroke-dashoffset:1; } }
+    @keyframes appear { from { opacity:0; } }
+    @media (prefers-reduced-motion:reduce) {
+      .reveal,.flow { animation:none; }
+      .moving { display:none; }
+    }
+  ]]></style>
+  <view id="stage-1" viewBox="0 522 1128 522"/>
+  <view id="stage-2" viewBox="0 1044 1128 522"/>
+  <view id="stage-3" viewBox="0 1566 1128 522"/>
+
+  <text x="0" y="46" class="head paint blue">Fachleute prüfen die Peakform</text>
+  <text x="1061" y="43" text-anchor="end" class="small strong muted">Vahideh Mahram</text>
+  <defs><clipPath id="author-portrait"><circle cx="1101" cy="37" r="24"/></clipPath></defs>
+  <circle cx="1101" cy="37" r="26" class="portrait-ring"/>
+  <image x="1077" y="13" width="48" height="48" preserveAspectRatio="xMidYMin slice" clip-path="url(#author-portrait)" href="data:image/jpeg;base64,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"/>
+
+  <rect x="0" y="80" width="1128" height="183" rx="16" class="paper"/>
+  <text x="18" y="113" class="small strong muted">Profil F-0147</text>
+  <text x="373" y="113" class="small strong muted">Profil F-0148</text>
+  <rect x="18" y="123" width="320" height="96" rx="10" class="canvas"/>
+  <rect x="373" y="123" width="320" height="96" rx="10" class="canvas"/>
+  <path d="M31 135v73h293M386 135v73h293" class="axis"/>
+  <path d="M0 64l18 -2 17 2 17 -4 17 3 17 -5 16 1 17 -5 c25 -10 36 -46 65 -48 32 -2 42 39 75 49l16 5 17 3 17 -3 19 3 16 -2 20 2 18 -3 15 1 18 2 16 -1" transform="translate(39 138) scale(.645 1)" class="line blue" vector-effect="non-scaling-stroke"/>
+  <path d="M0 60l17 5 18 -10 17 5 17 4 17 -8 16 2 19 5 15 -7 18 -13 14 6 13 -27 13 14 13 -6 15 19 16 7 15 -3 18 11 17 -7 18 3 16 -5 18 11 18 -8 16 2 17 -6 19 7 16 1 12 -5" transform="translate(394 138) scale(.645 1)" class="line blue" vector-effect="non-scaling-stroke"/>
+  <path d="M720 105v135" class="axis"/>
+  <text x="746" y="117" class="label">Einzeln entscheiden</text>
+  <text x="746" y="147" class="body">Behalten, nachprüfen oder aussortieren</text>
+
+  <g class="reveal" transform="translate(0 522)" data-stage="1">
+    <g class="green">
+      <rect x="18" y="224" width="121" height="29" rx="8" class="tint"/>
+      <text x="28" y="245" class="small strong paint">Behalten</text>
+    </g>
+    <g class="gold">
+      <rect x="373" y="224" width="140" height="29" rx="8" class="tint"/>
+      <text x="383" y="245" class="small strong paint">Aussortieren</text>
+      <rect x="745" y="172" width="360" height="67" rx="10" class="tint"/>
+      <text x="758" y="199" class="body strong paint">Zehntausende Einträge</text>
+      <text x="758" y="224" class="small">Einzelprüfung kostet zu viel Zeit.</text>
+    </g>
+  </g>
+
+  <g class="reveal" transform="translate(0 1044)" data-stage="2">
+    <g class="blue">
+      <rect x="0" y="290" width="344" height="177" rx="15" class="tint"/>
+      <text x="18" y="327" class="label paint">Expertenwissen nutzen</text>
+      <text x="18" y="357" class="small">Fachlich bewertete Peakprofile</text>
+      <rect x="18" y="381" width="143" height="45" rx="8" class="canvas"/>
+      <rect x="171" y="381" width="154" height="45" rx="8" class="canvas"/>
+      <text x="89" y="410" text-anchor="middle" class="small strong paint green">Plausibler Peak</text>
+      <text x="248" y="410" text-anchor="middle" class="small strong paint gold">Artefakt</text>
+      <path d="M350 385h24m-8 -7 8 7 -8 7m371 -7h24m-8 -7 8 7 -8 7" class="line"/>
+    </g>
+    <g class="violet">
+      <rect x="382" y="290" width="345" height="177" rx="15" class="tint"/>
+      <text x="400" y="327" class="label paint">Modell trainieren</text>
+      <text x="400" y="357" class="small">Random Forest lernt aus den Beispielen.</text>
+      <path d="M447 385v15m-18 17 18 -17 18 17m65 -32v15m-18 17 18 -17 18 17m65 -32v15m-18 17 18 -17 18 17" class="line"/>
+      <circle cx="447" cy="384" r="5" class="paint"/>
+      <circle cx="530" cy="384" r="5" class="paint"/>
+      <circle cx="613" cy="384" r="5" class="paint"/>
+    </g>
+    <g class="green">
+      <rect x="768" y="290" width="360" height="177" rx="15" class="tint"/>
+      <text x="786" y="327" class="label paint">Neue Profile bewerten</text>
+      <text x="786" y="357" class="small">Neue Featureliste als Eingabe</text>
+      <path d="M791 385h312m-312 25h312m-312 25h312" class="axis status-line"/>
+    </g>
+  </g>
+
+  <g class="reveal" transform="translate(0 1566)" data-stage="3">
+    <g class="green">
+      <rect x="784" y="366" width="325" height="89" rx="10" class="tint"/>
+      <g class="reveal">
+        <circle cx="794" cy="383" r="5" class="paint"/>
+        <text x="807" y="389" class="small strong paint">Plausibler Peak · behalten</text>
+      </g>
+      <g class="gold reveal" style="--delay:.2s">
+        <circle cx="794" cy="410" r="5" class="paint"/>
+        <text x="807" y="416" class="small strong paint">Artefakt · aussortieren</text>
+      </g>
+      <g class="violet reveal" style="--delay:.4s">
+        <circle cx="794" cy="437" r="5" class="paint"/>
+        <text x="807" y="443" class="small strong paint">Unsicher · fachlich nachprüfen</text>
+      </g>
+    </g>
+    <g class="blue reveal" style="--delay:.55s">
+      <rect x="0" y="477" width="1128" height="39" rx="10" class="tint"/>
+      <text x="18" y="503" class="small strong paint">Wie bereiten wir Profile für das Modell vor?</text>
+    </g>
+  </g>
+</svg>

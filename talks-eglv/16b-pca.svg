@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title desc">
+<title id="title">Wie gruppieren sich die Proben?</title>
+<desc id="desc">Eine schematische Matrix zeigt viele Feature-Peakflächen pro Probe. Klick 1 projiziert jede Probe als Punkt in einen PCA-Plot. Klick 2 umrandet die Vorher- und Nachhergruppen.</desc>
+<style><![CDATA[
+  :root {
+    --ink:#142338;--muted:#465a71;--grid:#b9c8da;--paper:#f5f8fc;--canvas:#fff;
+    --blue:#004c93;--blue-bg:#e3eef9;--gold:#805000;--gold-bg:#fff1d3;
+    --violet:#702c84;--violet-bg:#f0e6f6;--green:#1d6d56;--green-bg:#dff2eb;
+    --red:#9b365e;--red-bg:#fae5ef;
+  }
+  @media(prefers-color-scheme:dark) {
+    :root {
+      --ink:#f3f7fd;--muted:#c2cfe4;--grid:#6a7e98;--paper:#182a43;--canvas:#0c1728;
+      --blue:#8bc6f3;--blue-bg:#1b3658;--gold:#ffd284;--gold-bg:#473722;
+      --violet:#d9b8ee;--violet-bg:#38294c;--green:#8fd2bb;--green-bg:#204039;
+      --red:#f3a4c3;--red-bg:#48263d;
+    }
+  }
+  text { font-family:Aptos,"Segoe UI",Arial,sans-serif;fill:var(--ink); }
+  .head { font-size:27px;font-weight:760; }
+  .label { font-size:22px;font-weight:730; }
+  .body { font-size:21px; }
+  .small { font-size:17px; }
+  .foot { font-size:16px;fill:var(--muted); }
+  .number { font-size:40px;font-weight:760; }
+  .blue { --accent:var(--blue);--tint:var(--blue-bg); }
+  .gold { --accent:var(--gold);--tint:var(--gold-bg); }
+  .violet { --accent:var(--violet);--tint:var(--violet-bg); }
+  .green { --accent:var(--green);--tint:var(--green-bg); }
+  .red { --accent:var(--red);--tint:var(--red-bg); }
+  .paint,.dot { fill:var(--accent); }
+  .tint { fill:var(--tint); }
+  .paper { fill:var(--paper); }
+  .canvas { fill:var(--canvas); }
+  .axis,.grid,.stroke,.flow,.threshold { fill:none;stroke-linecap:round;stroke-linejoin:round; }
+  .axis,.grid,.threshold { stroke:var(--grid);stroke-width:1.6; }
+  .threshold { stroke:var(--muted);stroke-dasharray:7 6; }
+  .stroke,.flow { stroke:var(--accent);stroke-width:3.4; }
+  .flow { stroke-dasharray:4 24;animation:flow 1.6s linear infinite; }
+  .show { animation:show .52s var(--delay,0s) ease both; }
+  .draw { stroke-dasharray:1;animation:draw .72s ease both; }
+  @keyframes show { from { opacity:0; } }
+  @keyframes draw { from { stroke-dashoffset:1; } }
+  @keyframes flow { to { stroke-dashoffset:-28; } }
+  @media(prefers-reduced-motion:reduce) { .show,.draw,.flow { animation:none; } }
+
+  .pipe { fill:none;stroke:var(--grid);stroke-width:11;stroke-linecap:round; }
+  .water { fill:var(--violet);opacity:.28; }
+  .bubble { fill:var(--violet);opacity:.58;animation:bubble 2.8s ease-out infinite; }
+  .bubble:nth-of-type(2n) { animation-delay:-1.3s; }
+  @keyframes bubble { 0% { transform:translateY(7px);opacity:0; } 30% { opacity:.62; } 100% { transform:translateY(-25px);opacity:0; } }
+  .sample-bottle { fill:var(--canvas);stroke:var(--accent);stroke-width:3;stroke-linejoin:round; }
+  .fine { font-size:15px; }
+  .cloud { fill:var(--muted);opacity:.53; }
+  .point-halo { fill:var(--tint);stroke:var(--accent);stroke-width:1.2; }
+  .cluster { fill:none;stroke:var(--accent);stroke-width:2.4;stroke-dasharray:6 5; }
+  @media(prefers-reduced-motion:reduce) { .bubble { animation:none; } }
+]]></style>
+<view id="stage-1" viewBox="0 522 1128 522"/>
+<view id="stage-2" viewBox="0 1044 1128 522"/>
+<text x="0" y="42" text-anchor="start" class="head paint blue">Vom chemischen Fingerabdruck zur Probengruppe</text>
+<rect x="0" y="74" width="388" height="390" rx="16" class="paper"/>
+<text x="24" y="115" text-anchor="start" class="label">Viele Features pro Probe</text>
+<text x="126" y="149" text-anchor="start" class="small">Peakflächen</text>
+<circle cx="35" cy="175" r="5" class="dot blue"/>
+<text x="49" y="181" text-anchor="start" class="small">V1</text>
+<g opacity="0.94"><rect x="109" y="165" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.79"><rect x="150" y="165" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.35"><rect x="191" y="165" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.49"><rect x="232" y="165" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.94"><rect x="273" y="165" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.35"><rect x="314" y="165" width="33" height="22" rx="4" class="paint blue"/></g>
+<circle cx="35" cy="205" r="5" class="dot blue"/>
+<text x="49" y="211" text-anchor="start" class="small">V2</text>
+<g opacity="0.94"><rect x="109" y="195" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.64"><rect x="150" y="195" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.49"><rect x="191" y="195" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.49"><rect x="232" y="195" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.79"><rect x="273" y="195" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.35"><rect x="314" y="195" width="33" height="22" rx="4" class="paint blue"/></g>
+<circle cx="35" cy="235" r="5" class="dot blue"/>
+<text x="49" y="241" text-anchor="start" class="small">V3</text>
+<g opacity="0.79"><rect x="109" y="225" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.94"><rect x="150" y="225" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.49"><rect x="191" y="225" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.35"><rect x="232" y="225" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.79"><rect x="273" y="225" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.35"><rect x="314" y="225" width="33" height="22" rx="4" class="paint blue"/></g>
+<circle cx="35" cy="265" r="5" class="dot blue"/>
+<text x="49" y="271" text-anchor="start" class="small">V4</text>
+<g opacity="0.79"><rect x="109" y="255" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.79"><rect x="150" y="255" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.35"><rect x="191" y="255" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.64"><rect x="232" y="255" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.94"><rect x="273" y="255" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.49"><rect x="314" y="255" width="33" height="22" rx="4" class="paint blue"/></g>
+<path d="M35 290l5 5-5 5-5-5z" class="dot violet" />
+<text x="49" y="301" text-anchor="start" class="small">N1</text>
+<g opacity="0.35"><rect x="109" y="285" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.64"><rect x="150" y="285" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.94"><rect x="191" y="285" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.79"><rect x="232" y="285" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.49"><rect x="273" y="285" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.79"><rect x="314" y="285" width="33" height="22" rx="4" class="paint blue"/></g>
+<path d="M35 320l5 5-5 5-5-5z" class="dot violet" />
+<text x="49" y="331" text-anchor="start" class="small">N2</text>
+<g opacity="0.49"><rect x="109" y="315" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.49"><rect x="150" y="315" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.79"><rect x="191" y="315" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.94"><rect x="232" y="315" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.35"><rect x="273" y="315" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.94"><rect x="314" y="315" width="33" height="22" rx="4" class="paint blue"/></g>
+<path d="M35 350l5 5-5 5-5-5z" class="dot violet" />
+<text x="49" y="361" text-anchor="start" class="small">N3</text>
+<g opacity="0.64"><rect x="109" y="345" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.64"><rect x="150" y="345" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.94"><rect x="191" y="345" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.94"><rect x="232" y="345" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.49"><rect x="273" y="345" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.94"><rect x="314" y="345" width="33" height="22" rx="4" class="paint blue"/></g>
+<path d="M35 380l5 5-5 5-5-5z" class="dot violet" />
+<text x="49" y="391" text-anchor="start" class="small">N4</text>
+<g opacity="0.49"><rect x="109" y="375" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.49"><rect x="150" y="375" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.94"><rect x="191" y="375" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.64"><rect x="232" y="375" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.49"><rect x="273" y="375" width="33" height="22" rx="4" class="paint blue"/></g>
+<g opacity="0.79"><rect x="314" y="375" width="33" height="22" rx="4" class="paint blue"/></g>
+<circle cx="30" cy="429" r="6" class="dot blue"/>
+<text x="45" y="435" text-anchor="start" class="small">Vorher</text>
+<path d="M192 422l7 7-7 7-7-7z" class="dot violet" />
+<text x="210" y="435" text-anchor="start" class="small">Nachher</text>
+<text x="0" y="505" text-anchor="start" class="foot">Gruppierung schematisch nach Abb. 5 · Drees et al. (2026) · DOI 10.1007/s00216-026-06691-z</text>
+<g class="show" transform="translate(0 522)" data-stage="1">
+<path d="M409 260h67m-13-10 13 10-13 10" class="stroke draw blue" pathLength="1"/>
+<rect x="497" y="74" width="631" height="390" rx="16" class="paper"/>
+<text x="520" y="115" text-anchor="start" class="label paint blue">Hauptkomponentenanalyse (PCA)</text>
+<text x="520" y="149" text-anchor="start" class="small">Eine Probe wird zu einem Punkt.</text>
+<path d="M552 168v221h537 M776 168v221 M552 288h537" class="axis" />
+<text x="1081" y="414" text-anchor="end" class="small">PCA-Achse</text>
+<text x="520" y="187" text-anchor="start" class="fine">PCA-</text>
+<text x="514" y="204" text-anchor="start" class="fine">Achse</text>
+<g class="show" style="--delay:0.000s">
+<circle cx="648" cy="332" r="8.5" class="dot blue"/>
+</g>
+<g class="show" style="--delay:0.075s">
+<circle cx="679" cy="294" r="8.5" class="dot blue"/>
+</g>
+<g class="show" style="--delay:0.150s">
+<circle cx="692" cy="344" r="8.5" class="dot blue"/>
+</g>
+<g class="show" style="--delay:0.225s">
+<circle cx="732" cy="311" r="8.5" class="dot blue"/>
+</g>
+<g class="show" style="--delay:0.300s">
+<path d="M837 223.5l8.5 8.5-8.5 8.5-8.5-8.5z" class="dot violet" />
+</g>
+<g class="show" style="--delay:0.375s">
+<path d="M878 245.5l8.5 8.5-8.5 8.5-8.5-8.5z" class="dot violet" />
+</g>
+<g class="show" style="--delay:0.450s">
+<path d="M901 193.5l8.5 8.5-8.5 8.5-8.5-8.5z" class="dot violet" />
+</g>
+<g class="show" style="--delay:0.525s">
+<path d="M931 229.5l8.5 8.5-8.5 8.5-8.5-8.5z" class="dot violet" />
+</g>
+</g>
+<g class="show" transform="translate(0 1044)" data-stage="2">
+<ellipse cx="687" cy="320" rx="76" ry="43" class="cluster blue"/>
+<ellipse cx="887" cy="227" rx="77" ry="44" class="cluster violet"/>
+<text x="686" y="259" text-anchor="middle" class="small paint blue">Vor Behandlung</text>
+<text x="886" y="167" text-anchor="middle" class="small paint violet">Nach Behandlung</text>
+<text x="521" y="447" text-anchor="start" class="small">Gruppen zeigen ähnliche Muster über viele Features.</text>
+</g>
+</svg>

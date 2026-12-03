@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title description">
+  <title id="title">Wie entstehen Zufallstreffer?</title>
+  <desc id="description">Zwei schematische Messprofile zeigen einen chromatographischen Peak und eine zufällige Schwankung. Klick 1 markiert beide als Kandidaten der Peakerkennung und überträgt sie als Einträge mit m/z und Retentionszeit in dieselbe Featureliste. Klick 2 zeigt, dass eine solche Liste Zehntausende Einträge enthalten kann. Die Frage ist, welche davon chromatographische Peaks sind.</desc>
+  <style><![CDATA[
+    :root {
+      --ink:#142338; --muted:#465a71; --grid:#bac8d7; --paper:#f5f8fc; --canvas:#fff;
+      --blue:#004c93; --blue-panel:#e3eef9; --green:#1d6d56; --green-panel:#dff2eb;
+      --violet:#702c84; --violet-panel:#f0e6f6; --gold:#805000; --gold-panel:#fff1d3;
+    }
+    @media (prefers-color-scheme:dark) {
+      :root {
+        --ink:#f3f7fd; --muted:#c2cfe4; --grid:#6a7e98; --paper:#182a43; --canvas:#0c1728;
+        --blue:#8bc6f3; --blue-panel:#1b3658; --green:#8fd2bb; --green-panel:#204039;
+        --violet:#d9b8ee; --violet-panel:#38294c; --gold:#ffd284; --gold-panel:#473722;
+      }
+    }
+    text { font-family:Aptos,"Segoe UI",Arial,sans-serif; fill:var(--ink); }
+    .head { font-size:29px; font-weight:750; }
+    .label { font-size:23px; font-weight:730; }
+    .body { font-size:20px; }
+    .small { font-size:17px; }
+    .foot { font-size:16px; }
+    .strong { font-weight:700; }
+    .muted { fill:var(--muted); }
+    .paper { fill:var(--paper); }
+    .canvas { fill:var(--canvas); }
+    .blue { --accent:var(--blue); --tint:var(--blue-panel); }
+    .green { --accent:var(--green); --tint:var(--green-panel); }
+    .violet { --accent:var(--violet); --tint:var(--violet-panel); }
+    .gold { --accent:var(--gold); --tint:var(--gold-panel); }
+    .paint { fill:var(--accent); }
+    .tint { fill:var(--tint); }
+    .axis,.line,.flow { fill:none; stroke-linecap:round; stroke-linejoin:round; }
+    .axis { stroke:var(--grid); stroke-width:1.75; }
+    .line { stroke:var(--accent); stroke-width:3.1; }
+    .flow { stroke:var(--blue); stroke-width:2.6; stroke-dasharray:1; animation:draw .65s ease both; }
+    .reveal { animation:appear .43s var(--delay,0s) ease-out both; }
+    .window { fill:var(--tint); fill-opacity:.35; stroke:var(--accent); stroke-width:2; stroke-dasharray:5 4; }
+    .portrait-ring { fill:var(--canvas);stroke:var(--grid);stroke-width:1.5; }
+    .status-line { opacity:.62; }
+    @keyframes draw { from { stroke-dashoffset:1; } }
+    @keyframes appear { from { opacity:0; } }
+    @media (prefers-reduced-motion:reduce) {
+      .reveal,.flow { animation:none; }
+      .moving { display:none; }
+    }
+  ]]></style>
+  <view id="stage-1" viewBox="0 522 1128 522"/>
+  <view id="stage-2" viewBox="0 1044 1128 522"/>
+
+  <text x="0" y="46" class="head paint blue">Ein Peakalgorithmus liefert Kandidaten</text>
+  <rect x="0" y="78" width="528" height="355" rx="16" class="paper"/>
+  <rect x="662" y="78" width="466" height="355" rx="16" class="paper"/>
+  <text x="22" y="119" class="label">Chromatographischer Peak</text>
+  <text x="22" y="266" class="label">Zufällige Schwankungen</text>
+  <rect x="22" y="132" width="484" height="104" rx="10" class="canvas"/>
+  <rect x="22" y="279" width="484" height="104" rx="10" class="canvas"/>
+  <path d="M39 145v75h447M39 292v75h447" class="axis"/>
+  <path d="M0 64l18 -2 17 2 17 -4 17 3 17 -5 16 1 17 -5 c25 -10 36 -46 65 -48 32 -2 42 39 75 49l16 5 17 3 17 -3 19 3 16 -2 20 2 18 -3 15 1 18 2 16 -1" transform="translate(49 148)" class="line blue"/>
+  <path d="M0 60l17 5 18 -10 17 5 17 4 17 -8 16 2 19 5 15 -7 18 -13 14 6 13 -27 13 14 13 -6 15 19 16 7 15 -3 18 11 17 -7 18 3 16 -5 18 11 18 -8 16 2 17 -6 19 7 16 1 12 -5" transform="translate(49 295)" class="line blue"/>
+  <text x="505" y="410" text-anchor="end" class="foot muted">Retentionszeit</text>
+  <text x="685" y="118" class="label paint blue">Featureliste</text>
+  <text x="699" y="151" class="small strong muted">Feature</text>
+  <text x="829" y="151" class="small strong muted">m/z</text>
+  <text x="980" y="151" class="small strong muted">RT (min)</text>
+  <path d="M685 160h418" class="axis"/>
+  <text x="0" y="514" class="foot muted">Schematische Profile und Beispielwerte</text>
+
+  <g transform="translate(0 522)" data-stage="1">
+    <g class="reveal gold">
+      <rect x="189" y="147" width="140" height="72" rx="10" class="window"/>
+      <rect x="189" y="294" width="140" height="72" rx="10" class="window"/>
+      <text x="349" y="154" class="foot strong paint">Kandidat</text>
+      <text x="349" y="301" class="foot strong paint">Kandidat</text>
+    </g>
+    <g class="blue">
+      <path d="M525 192H679" class="flow" pathLength="1"/>
+      <path d="M525 339h42c61 0 43 -85 112 -85" class="flow" pathLength="1"/>
+      <path d="m668 186 7 6 -7 6m0 50 7 6 -7 6" class="line reveal" style="--delay:.48s"/>
+      <circle r="5" class="moving paint" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" begin=".15s" dur=".55s"/>
+        <animateMotion path="M529 192H684" begin=".15s" dur=".55s"/>
+      </circle>
+      <circle r="5" class="moving paint" opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" begin=".3s" dur=".65s"/>
+        <animateMotion path="M529 339h38c61 0 43 -85 117 -85" begin=".3s" dur=".65s"/>
+      </circle>
+      <g class="reveal" style="--delay:.55s">
+        <rect x="684" y="171" width="421" height="43" rx="8" class="tint"/>
+        <text x="699" y="199" class="body strong paint">F-0147</text>
+        <text x="829" y="199" class="body">204,087</text>
+        <text x="980" y="199" class="body">6,42</text>
+      </g>
+      <g class="reveal" style="--delay:.8s">
+        <rect x="684" y="233" width="421" height="43" rx="8" class="tint"/>
+        <text x="699" y="261" class="body strong paint">F-0148</text>
+        <text x="829" y="261" class="body">315,191</text>
+        <text x="980" y="261" class="body">8,16</text>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(0 1044)" data-stage="2">
+    <g class="reveal status-line" style="--delay:0.00s">
+      <path d="M699 307h66m63 0h82m76 0h64" class="axis"/>
+    </g>
+    <g class="reveal status-line" style="--delay:0.07s">
+      <path d="M699 320h66m63 0h82m76 0h64" class="axis"/>
+    </g>
+    <g class="reveal status-line" style="--delay:0.14s">
+      <path d="M699 333h66m63 0h82m76 0h64" class="axis"/>
+    </g>
+    <g class="reveal status-line" style="--delay:0.21s">
+      <path d="M699 346h66m63 0h82m76 0h64" class="axis"/>
+    </g>
+    <g class="reveal status-line" style="--delay:0.28s">
+      <path d="M699 359h66m63 0h82m76 0h64" class="axis"/>
+    </g>
+    <text x="699" y="406" class="label paint blue reveal" style="--delay:.3s">Zehntausende Einträge</text>
+    <g class="blue reveal" style="--delay:.45s">
+      <rect x="0" y="451" width="1128" height="44" rx="11" class="tint"/>
+      <text x="20" y="481" class="label paint">Welche dieser Features sind chromatographische Peaks?</text>
+    </g>
+  </g>
+</svg>

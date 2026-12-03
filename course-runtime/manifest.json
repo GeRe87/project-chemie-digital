@@ -1,6 +1,11 @@
 {
   "bindings": [
     {
+      "pathGraphId": "https://w3id.org/project-chemie-digital/graph/paths/talk-eglv-forum-wissen-2026",
+      "pathId": "https://w3id.org/project-chemie-digital/resource/path-talk-eglv-forum-wissen-2026",
+      "sceneDocumentId": "ex:path-talk-eglv-forum-wissen-2026--scene-document"
+    },
+    {
       "pathGraphId": "https://w3id.org/project-chemie-digital/graph/paths/talk-environmental-health-2026",
       "pathId": "https://w3id.org/project-chemie-digital/resource/path-talk-environmental-health-2026",
       "sceneDocumentId": "ex:path-talk-environmental-health-2026--scene-document"
@@ -15,6 +20,17 @@
     "graphId": "https://w3id.org/project-chemie-digital/graph/presentations/talks",
     "id": "https://w3id.org/project-chemie-digital/resource/talks",
     "talks": [
+      {
+        "event": {
+          "date": "2026-11-27",
+          "id": "https://w3id.org/project-chemie-digital/resource/event-eglv-forum-wissen-2026",
+          "name": "EGLV Forum Wissen"
+        },
+        "id": "https://w3id.org/project-chemie-digital/resource/talk-eglv-forum-wissen-2026",
+        "pathGraphId": "https://w3id.org/project-chemie-digital/graph/paths/talk-eglv-forum-wissen-2026",
+        "pathId": "https://w3id.org/project-chemie-digital/resource/path-talk-eglv-forum-wissen-2026",
+        "title": "Was verändert sich im Abwasser?"
+      },
       {
         "event": {
           "date": "2026-12-15",
@@ -41,6 +57,45 @@
     "version": "1.0"
   },
   "documents": [
+    {
+      "id": "ex:path-talk-eglv-forum-wissen-2026--scene-document",
+      "pathId": "ex:path-talk-eglv-forum-wissen-2026",
+      "runtime": "course-runtime/8bc4eb6d3ad4abf7.json",
+      "sceneIds": [
+        "ex:eglv-01-titel-scene--scene",
+        "ex:eglv-02-gerrit-iac-scene--scene",
+        "ex:eglv-03-messkette-scene--scene",
+        "ex:eglv-04-auswertungswege-scene--scene",
+        "ex:eglv-04a-nts-datenprozessierung-scene--scene",
+        "ex:eglv-09-softwarevergleich-scene--scene",
+        "ex:eglv-09a-mz-unsicherheit-scene--scene",
+        "ex:eglv-10-qalgorithms-scene--scene",
+        "ex:eglv-10a-qalgorithms-methoden-scene--scene",
+        "ex:eglv-11-peakqualitaet-scene--scene",
+        "ex:eglv-11a-featureliste-scene--scene",
+        "ex:eglv-12-qalgorithms-ausblick-scene--scene",
+        "ex:eglv-07-nts-anwendungen-scene--scene",
+        "ex:eglv-05-zulauf-scene--scene",
+        "ex:eglv-06-messwerte-scene--scene",
+        "ex:eglv-06a-profilvergleich-scene--scene",
+        "ex:eglv-15-zeitreihe-scene--scene",
+        "ex:eglv-15a-netzwerk-trends-scene--scene",
+        "ex:eglv-16-oxidation-scene--scene",
+        "ex:eglv-16a-volcano-scene--scene",
+        "ex:eglv-16b-pca-scene--scene",
+        "ex:eglv-16c-ergebnisse-scene--scene",
+        "ex:eglv-16d-ml-einstieg-scene--scene",
+        "ex:eglv-16e-ml-zufallstreffer-scene--scene",
+        "ex:eglv-17-ml-peakpruefung-scene--scene",
+        "ex:eglv-17a-ml-profile-scene--scene",
+        "ex:eglv-17a2-ml-random-forest-scene--scene",
+        "ex:eglv-17b-ml-grenzen-scene--scene",
+        "ex:eglv-28-kernaussagen-scene--scene",
+        "ex:eglv-22-quellen-scene--scene",
+        "ex:eglv-18a-nts-leitfaden-scene--scene",
+        "ex:eglv-29-dank-scene--scene"
+      ]
+    },
     {
       "id": "ex:path-talk-environmental-health-2026--scene-document",
       "pathId": "ex:path-talk-environmental-health-2026",

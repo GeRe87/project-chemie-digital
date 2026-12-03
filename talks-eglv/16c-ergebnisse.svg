@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title desc">
+<title id="title">Vom Signal zur Nachprobe</title>
+<desc id="desc">Drei schematische Features A, B und C vor der Oxidation, nach Oxidation und nach der biologischen Stufe. A wird schwächer, B bleibt ähnlich und C steigt nach Oxidation an und bleibt im Ablauf sichtbar.</desc>
+<style><![CDATA[
+  :root {
+    --ink:#142338;--muted:#465a71;--grid:#b9c8da;--paper:#f5f8fc;--canvas:#fff;
+    --blue:#004c93;--blue-bg:#e3eef9;--gold:#805000;--gold-bg:#fff1d3;
+    --violet:#702c84;--violet-bg:#f0e6f6;--green:#1d6d56;--green-bg:#dff2eb;
+    --red:#9b365e;--red-bg:#fae5ef;
+  }
+  @media(prefers-color-scheme:dark) {
+    :root {
+      --ink:#f3f7fd;--muted:#c2cfe4;--grid:#6a7e98;--paper:#182a43;--canvas:#0c1728;
+      --blue:#8bc6f3;--blue-bg:#1b3658;--gold:#ffd284;--gold-bg:#473722;
+      --violet:#d9b8ee;--violet-bg:#38294c;--green:#8fd2bb;--green-bg:#204039;
+      --red:#f3a4c3;--red-bg:#48263d;
+    }
+  }
+  text { font-family:Aptos,"Segoe UI",Arial,sans-serif;fill:var(--ink); }
+  .head { font-size:27px;font-weight:760; }
+  .label { font-size:22px;font-weight:730; }
+  .body { font-size:21px; }
+  .small { font-size:17px; }
+  .foot { font-size:16px;fill:var(--muted); }
+  .number { font-size:40px;font-weight:760; }
+  .blue { --accent:var(--blue);--tint:var(--blue-bg); }
+  .gold { --accent:var(--gold);--tint:var(--gold-bg); }
+  .violet { --accent:var(--violet);--tint:var(--violet-bg); }
+  .green { --accent:var(--green);--tint:var(--green-bg); }
+  .red { --accent:var(--red);--tint:var(--red-bg); }
+  .paint,.dot { fill:var(--accent); }
+  .tint { fill:var(--tint); }
+  .paper { fill:var(--paper); }
+  .canvas { fill:var(--canvas); }
+  .axis,.grid,.stroke,.flow,.threshold { fill:none;stroke-linecap:round;stroke-linejoin:round; }
+  .axis,.grid,.threshold { stroke:var(--grid);stroke-width:1.6; }
+  .threshold { stroke:var(--muted);stroke-dasharray:7 6; }
+  .stroke,.flow { stroke:var(--accent);stroke-width:3.4; }
+  .flow { stroke-dasharray:4 24;animation:flow 1.6s linear infinite; }
+  .show { animation:show .52s var(--delay,0s) ease both; }
+  .draw { stroke-dasharray:1;animation:draw .72s ease both; }
+  @keyframes show { from { opacity:0; } }
+  @keyframes draw { from { stroke-dashoffset:1; } }
+  @keyframes flow { to { stroke-dashoffset:-28; } }
+  @media(prefers-reduced-motion:reduce) { .show,.draw,.flow { animation:none; } }
+
+  .pipe { fill:none;stroke:var(--grid);stroke-width:11;stroke-linecap:round; }
+  .water { fill:var(--violet);opacity:.28; }
+  .bubble { fill:var(--violet);opacity:.58;animation:bubble 2.8s ease-out infinite; }
+  .bubble:nth-of-type(2n) { animation-delay:-1.3s; }
+  @keyframes bubble { 0% { transform:translateY(7px);opacity:0; } 30% { opacity:.62; } 100% { transform:translateY(-25px);opacity:0; } }
+  .sample-bottle { fill:var(--canvas);stroke:var(--accent);stroke-width:3;stroke-linejoin:round; }
+  .fine { font-size:15px; }
+  .cloud { fill:var(--muted);opacity:.53; }
+  .point-halo { fill:var(--tint);stroke:var(--accent);stroke-width:1.2; }
+  .cluster { fill:none;stroke:var(--accent);stroke-width:2.4;stroke-dasharray:6 5; }
+  @media(prefers-reduced-motion:reduce) { .bubble { animation:none; } }
+]]></style>
+<view id="stage-1" viewBox="0 522 1128 522"/>
+<view id="stage-2" viewBox="0 1044 1128 522"/>
+<text x="0" y="42" text-anchor="start" class="head paint blue">Von der Oxidation bis zum Ablauf</text>
+<rect x="0" y="76" width="764" height="390" rx="16" class="paper"/>
+<rect x="790" y="76" width="338" height="390" rx="16" class="paper"/>
+<text x="812" y="120" text-anchor="start" class="label paint blue">Aus der Studie</text>
+<text x="812" y="151" text-anchor="start" class="small">Viele Signale wurden im Ablauf</text>
+<text x="812" y="174" text-anchor="start" class="small">schwächer oder verschwanden.</text>
+<text x="0" y="505" text-anchor="start" class="foot">Feature-Verläufe schematisch nach Abb. 6 · Drees et al. (2026) · DOI 10.1007/s00216-026-06691-z</text>
+<text x="125" y="118" text-anchor="middle" class="label">Vor Oxidation</text>
+<path d="M65 210h120" class="axis" />
+<text x="20" y="196" text-anchor="start" class="label paint green">A</text>
+<g class="green" >
+<path d="M95.00 203.50L97.00 201.59L99.00 199.31L101.00 196.65L103.00 193.63L105.00 190.27L107.00 186.64L109.00 182.82L111.00 178.95L113.00 175.14L115.00 171.56L117.00 168.36L119.00 165.69L121.00 163.68L123.00 162.42L125.00 162.00L127.00 162.42L129.00 163.68L131.00 165.69L133.00 168.36L135.00 171.56L137.00 175.14L139.00 178.95L141.00 182.82L143.00 186.64L145.00 190.27L147.00 193.63L149.00 196.65L151.00 199.31L153.00 201.59L155.00 203.50" class="stroke draw" pathLength="1"/>
+</g>
+<path d="M65 305h120" class="axis" />
+<text x="20" y="291" text-anchor="start" class="label paint blue">B</text>
+<g class="blue" >
+<path d="M95.00 300.13L97.00 298.70L99.00 296.99L101.00 294.99L103.00 292.72L105.00 290.20L107.00 287.48L109.00 284.62L111.00 281.71L113.00 278.86L115.00 276.17L117.00 273.77L119.00 271.77L121.00 270.26L123.00 269.32L125.00 269.00L127.00 269.32L129.00 270.26L131.00 271.77L133.00 273.77L135.00 276.17L137.00 278.86L139.00 281.71L141.00 284.62L143.00 287.48L145.00 290.20L147.00 292.72L149.00 294.99L151.00 296.99L153.00 298.70L155.00 300.13" class="stroke draw" pathLength="1"/>
+</g>
+<path d="M65 400h120" class="axis" />
+<text x="20" y="386" text-anchor="start" class="label paint red">C</text>
+<g class="red" >
+<path d="M95.00 398.38L97.00 397.90L99.00 397.33L101.00 396.66L103.00 395.91L105.00 395.07L107.00 394.16L109.00 393.21L111.00 392.24L113.00 391.29L115.00 390.39L117.00 389.59L119.00 388.92L121.00 388.42L123.00 388.11L125.00 388.00L127.00 388.11L129.00 388.42L131.00 388.92L133.00 389.59L135.00 390.39L137.00 391.29L139.00 392.24L141.00 393.21L143.00 394.16L145.00 395.07L147.00 395.91L149.00 396.66L151.00 397.33L153.00 397.90L155.00 398.38" class="stroke draw" pathLength="1"/>
+</g>
+<g class="show" transform="translate(0 522)" data-stage="1">
+<text x="378" y="118" text-anchor="middle" class="label">Nach Oxidation</text>
+<path d="M206 274h64m-10-8 10 8-10 8" class="stroke draw blue" pathLength="1"/>
+<path d="M318 210h120" class="axis" />
+<g class="green" >
+<path d="M348.00 207.56L350.00 206.85L352.00 205.99L354.00 205.00L356.00 203.86L358.00 202.60L360.00 201.24L362.00 199.81L364.00 198.36L366.00 196.93L368.00 195.59L370.00 194.39L372.00 193.38L374.00 192.63L376.00 192.16L378.00 192.00L380.00 192.16L382.00 192.63L384.00 193.38L386.00 194.39L388.00 195.59L390.00 196.93L392.00 198.36L394.00 199.81L396.00 201.24L398.00 202.60L400.00 203.86L402.00 205.00L404.00 205.99L406.00 206.85L408.00 207.56" class="stroke draw" pathLength="1"/>
+</g>
+<path d="M318 305h120" class="axis" />
+<g class="blue" >
+<path d="M348.00 300.13L350.00 298.70L352.00 296.99L354.00 294.99L356.00 292.72L358.00 290.20L360.00 287.48L362.00 284.62L364.00 281.71L366.00 278.86L368.00 276.17L370.00 273.77L372.00 271.77L374.00 270.26L376.00 269.32L378.00 269.00L380.00 269.32L382.00 270.26L384.00 271.77L386.00 273.77L388.00 276.17L390.00 278.86L392.00 281.71L394.00 284.62L396.00 287.48L398.00 290.20L400.00 292.72L402.00 294.99L404.00 296.99L406.00 298.70L408.00 300.13" class="stroke draw" pathLength="1"/>
+</g>
+<path d="M318 400h120" class="axis" />
+<g class="red" >
+<path d="M348.00 393.10L350.00 391.07L352.00 388.65L354.00 385.82L356.00 382.60L358.00 379.03L360.00 375.18L362.00 371.13L364.00 367.01L366.00 362.97L368.00 359.16L370.00 355.76L372.00 352.92L374.00 350.78L376.00 349.45L378.00 349.00L380.00 349.45L382.00 350.78L384.00 352.92L386.00 355.76L388.00 359.16L390.00 362.97L392.00 367.01L394.00 371.13L396.00 375.18L398.00 379.03L400.00 382.60L402.00 385.82L404.00 388.65L406.00 391.07L408.00 393.10" class="stroke draw" pathLength="1"/>
+</g>
+<path d="M812 201h292" class="axis" />
+<text x="812" y="232" text-anchor="start" class="small paint red">Im Schema steigt C nach Oxidation.</text>
+<text x="812" y="256" text-anchor="start" class="small">Es ist ein Kandidat für ein</text>
+<text x="812" y="279" text-anchor="start" class="small">Transformationsprodukt.</text>
+</g>
+<g class="show" transform="translate(0 1044)" data-stage="2">
+<text x="626" y="118" text-anchor="middle" class="label">Nach Biologie</text>
+<path d="M454 274h64m-10-8 10 8-10 8" class="stroke draw blue" pathLength="1"/>
+<path d="M566 210h120" class="axis" />
+<text x="626" y="194" text-anchor="middle" class="small">kein Signal</text>
+<path d="M566 305h120" class="axis" />
+<g class="blue" >
+<path d="M596.00 301.08L598.00 299.92L600.00 298.54L602.00 296.94L604.00 295.11L606.00 293.08L608.00 290.88L610.00 288.58L612.00 286.24L614.00 283.94L616.00 281.78L618.00 279.84L620.00 278.23L622.00 277.01L624.00 276.26L626.00 276.00L628.00 276.26L630.00 277.01L632.00 278.23L634.00 279.84L636.00 281.78L638.00 283.94L640.00 286.24L642.00 288.58L644.00 290.88L646.00 293.08L648.00 295.11L650.00 296.94L652.00 298.54L654.00 299.92L656.00 301.08" class="stroke draw" pathLength="1"/>
+</g>
+<path d="M566 400h120" class="axis" />
+<g class="red" >
+<path d="M596.00 395.53L598.00 394.22L600.00 392.65L602.00 390.82L604.00 388.74L606.00 386.43L608.00 383.94L610.00 381.32L612.00 378.65L614.00 376.04L616.00 373.58L618.00 371.37L620.00 369.54L622.00 368.15L624.00 367.29L626.00 367.00L628.00 367.29L630.00 368.15L632.00 369.54L634.00 371.37L636.00 373.58L638.00 376.04L640.00 378.65L642.00 381.32L644.00 383.94L646.00 386.43L648.00 388.74L650.00 390.82L652.00 392.65L654.00 394.22L656.00 395.53" class="stroke draw" pathLength="1"/>
+</g>
+<rect x="808" y="311" width="300" height="137" rx="12" class="tint red"/>
+<text x="825" y="348" text-anchor="start" class="label paint red">Gezielt nachuntersuchen</text>
+<text x="825" y="382" text-anchor="start" class="small">Einige Kandidaten waren auch</text>
+<text x="825" y="406" text-anchor="start" class="small">nach der Biologie messbar.</text>
+<text x="825" y="430" text-anchor="start" class="small">Hier lohnt sich die Identifizierung.</text>
+</g>
+</svg>

@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title desc">
+<title id="title">Wie wurde im Industriepark beprobt?</title>
+<desc id="desc">Schematisches Kanalnetz nach Abb. 1. Betriebe leiten über die Knoten A bis E zum Zulaufknoten IN vor der Kläranlage ein. Einzelne Betriebe und der Zulauf wurden separat beprobt. Kanalreaktionen können zusätzliche Features erzeugen.</desc>
+<style><![CDATA[
+  :root {
+    --ink:#142338; --muted:#465a71; --grid:#bac8d7; --blue:#004c93; --blue-panel:#e3eef9;
+    --green:#1d6d56; --green-panel:#dff2eb; --violet:#702c84; --violet-panel:#f0e6f6;
+    --gold:#805000; --gold-panel:#fff1d3; --paper:#f7f9fd;
+  }
+  @media (prefers-color-scheme:dark) {
+    :root {
+      --ink:#f3f7fd; --muted:#c2cfe4; --grid:#6a7e98; --blue:#8bc6f3; --blue-panel:#1b3658;
+      --green:#8fd2bb; --green-panel:#204039; --violet:#d9b8ee; --violet-panel:#38294c;
+      --gold:#ffd284; --gold-panel:#473722; --paper:#182a43;
+    }
+  }
+  text { font-family:Aptos,"Segoe UI",Arial,sans-serif; fill:var(--ink); }
+  .title { font-size:30px; font-weight:750; }
+  .head { font-size:25px; font-weight:750; }
+  .label { font-size:21px; font-weight:730; }
+  .caption { font-size:20px; }
+  .small { font-size:17px; fill:var(--muted); }
+  .footnote { font-size:17px; fill:var(--muted); }
+  .blue { fill:var(--blue); } .green { fill:var(--green); } .violet { fill:var(--violet); } .gold { fill:var(--gold); }
+  .blue-panel { fill:var(--blue-panel); } .green-panel { fill:var(--green-panel); }
+  .violet-panel { fill:var(--violet-panel); } .gold-panel { fill:var(--gold-panel); } .paper { fill:var(--paper); }
+  .pipe,.stream,.blue-line,.green-line,.gold-line,.violet-line,.axis,.icon,.unknown-edge { fill:none; stroke-linecap:round; stroke-linejoin:round; }
+  .pipe { stroke:var(--blue); stroke-width:9; opacity:.28; }
+  .stream { stroke:var(--blue); stroke-width:3.2; stroke-dasharray:4 34; animation:flow 1.8s linear infinite; }
+  .blue-line { stroke:var(--blue); stroke-width:3.5; }
+  .green-line { stroke:var(--green); stroke-width:3.5; }
+  .gold-line,.unknown-edge { stroke:var(--gold); stroke-width:3.5; }
+  .violet-line { stroke:var(--violet); stroke-width:3.5; }
+  .unknown-edge { stroke-dasharray:7 6; }
+  .axis { stroke:var(--grid); stroke-width:1.5; }
+  .icon { stroke:var(--blue); stroke-width:3; }
+  .sample-site { fill:var(--paper); stroke-width:3; }
+  .sample-direct { stroke:var(--green); } .sample-in { stroke:var(--gold); }
+  .draw { stroke-dasharray:1; animation:draw .85s ease both; }
+  .show { animation:show .48s ease both; }
+  .node-text { fill:var(--paper); font-size:17px; font-weight:760; }
+  @keyframes flow { to { stroke-dashoffset:-38; } }
+  @keyframes draw { from { stroke-dashoffset:1; } }
+  @keyframes show { from { opacity:0; } }
+  @media (prefers-reduced-motion:reduce) {
+    .stream,.draw,.show { animation:none; }
+  }
+]]></style>
+<view id="stage-1" viewBox="0 522 1128 522"/>
+<view id="stage-2" viewBox="0 1044 1128 522"/>
+<text x="0" y="47" class="title blue" text-anchor="start">Probenahme im Industriepark</text>
+<defs><clipPath id="armin-portrait"><circle cx="911" cy="39" r="21"/></clipPath></defs>
+<image x="890" y="18" width="42" height="42" href="data:image/jpeg;base64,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" clip-path="url(#armin-portrait)" preserveAspectRatio="xMidYMid slice"/>
+<text x="945" y="45" class="label" text-anchor="start">Reyhaneh Armin</text>
+<text x="32" y="88" class="label" text-anchor="start">Betriebe</text>
+<text x="379" y="88" class="label" text-anchor="start">Knoten im Kanalnetz</text>
+<text x="810" y="88" class="label" text-anchor="start">Vor der Kläranlage</text>
+<rect x="32" y="97" width="180" height="41" rx="16" class="blue-panel"/>
+<path d="M43 137v-19l13 -8v8l15 -8v8l12 -7V137zM73 113V102h7v9M51 128h5m7 0h5m7 0h5" class="icon"/>
+<text x="100" y="124" class="label" text-anchor="start">Betriebe E</text>
+<rect x="32" y="152" width="180" height="41" rx="16" class="blue-panel"/>
+<path d="M43 192v-19l13 -8v8l15 -8v8l12 -7V192zM73 168V157h7v9M51 183h5m7 0h5m7 0h5" class="icon"/>
+<text x="100" y="179" class="label" text-anchor="start">Betriebe C</text>
+<rect x="32" y="207" width="180" height="41" rx="16" class="blue-panel"/>
+<path d="M43 247v-19l13 -8v8l15 -8v8l12 -7V247zM73 223V212h7v9M51 238h5m7 0h5m7 0h5" class="icon"/>
+<text x="100" y="234" class="label" text-anchor="start">Betriebe A</text>
+<rect x="32" y="268" width="180" height="41" rx="16" class="blue-panel"/>
+<path d="M43 308v-19l13 -8v8l15 -8v8l12 -7V308zM73 284V273h7v9M51 299h5m7 0h5m7 0h5" class="icon"/>
+<text x="100" y="295" class="label" text-anchor="start">Betriebe D</text>
+<rect x="32" y="323" width="180" height="41" rx="16" class="blue-panel"/>
+<path d="M43 363v-19l13 -8v8l15 -8v8l12 -7V363zM73 339V328h7v9M51 354h5m7 0h5m7 0h5" class="icon"/>
+<text x="100" y="350" class="label" text-anchor="start">Betriebe B</text>
+<path d="M212 119H326Q350 119 373 160H487" class="pipe"/>
+<path d="M212 174H370Q397 174 411 160H487" class="pipe"/>
+<path d="M487 160H556Q583 160 600 185H651" class="pipe"/>
+<path d="M212 229H499Q535 229 569 185H651" class="pipe"/>
+<path d="M212 290H487" class="pipe"/>
+<path d="M487 290H552Q571 290 600 306H651" class="pipe"/>
+<path d="M212 345H515Q553 345 599 306H651" class="pipe"/>
+<path d="M651 185H703Q734 185 766 228H926" class="pipe"/>
+<path d="M651 306H707Q735 306 766 228" class="pipe"/>
+<path d="M212 119H326Q350 119 373 160H487" class="stream"/>
+<path d="M212 174H370Q397 174 411 160H487" class="stream"/>
+<path d="M487 160H556Q583 160 600 185H651" class="stream"/>
+<path d="M212 229H499Q535 229 569 185H651" class="stream"/>
+<path d="M212 290H487" class="stream"/>
+<path d="M487 290H552Q571 290 600 306H651" class="stream"/>
+<path d="M212 345H515Q553 345 599 306H651" class="stream"/>
+<path d="M651 185H703Q734 185 766 228H926" class="stream"/>
+<path d="M651 306H707Q735 306 766 228" class="stream"/>
+<circle cx="373" cy="160" r="22" class="blue"/>
+<text x="373" y="166" class="node-text" text-anchor="middle">E</text>
+<circle cx="487" cy="160" r="22" class="blue"/>
+<text x="487" y="166" class="node-text" text-anchor="middle">C</text>
+<circle cx="651" cy="185" r="22" class="blue"/>
+<text x="651" y="191" class="node-text" text-anchor="middle">A</text>
+<circle cx="487" cy="290" r="22" class="blue"/>
+<text x="487" y="296" class="node-text" text-anchor="middle">D</text>
+<circle cx="651" cy="306" r="22" class="blue"/>
+<text x="651" y="312" class="node-text" text-anchor="middle">B</text>
+<path d="M898 221l8 7 -8 7" class="blue-line"/>
+<circle cx="810" cy="228" r="22" class="blue"/>
+<text x="810" y="234" class="node-text" text-anchor="middle">IN</text>
+<rect x="924" y="179" width="204" height="100" rx="16" class="blue-panel"/>
+<path d="M996 229v-19l13 -8v8l15 -8v8l12 -7V229zM1026 205V194h7v9M1004 220h5m7 0h5m7 0h5" class="icon"/>
+<text x="1026" y="260" class="label" text-anchor="middle">Kläranlage</text>
+<text x="0" y="510" class="footnote" text-anchor="start">Schema nach Abb. 1 · Armin et al. (2025) · DOI 10.1016/j.jenvman.2025.125587</text>
+<g data-stage="1" class="show" transform="translate(0 522)">
+  <circle cx="248" cy="119" r="13" class="sample-site sample-direct"/>
+  <path d="M244 113h8m-6 0v10h4V113" class="axis"/>
+  <circle cx="248" cy="174" r="13" class="sample-site sample-direct"/>
+  <path d="M244 168h8m-6 0v10h4V168" class="axis"/>
+  <circle cx="248" cy="229" r="13" class="sample-site sample-direct"/>
+  <path d="M244 223h8m-6 0v10h4V223" class="axis"/>
+  <circle cx="248" cy="290" r="13" class="sample-site sample-direct"/>
+  <path d="M244 284h8m-6 0v10h4V284" class="axis"/>
+  <circle cx="248" cy="345" r="13" class="sample-site sample-direct"/>
+  <path d="M244 339h8m-6 0v10h4V339" class="axis"/>
+  <path d="M487 312v6" class="green-line"/>
+  <circle cx="487" cy="326" r="13" class="sample-site sample-direct"/>
+  <text x="464" y="331" class="small" text-anchor="end">Zusatzprobe D</text>
+  <path d="M483 320h8m-6 0v10h4V320" class="axis"/>
+  <circle cx="862" cy="228" r="13" class="sample-site sample-in"/>
+  <path d="M858 222h8m-6 0v10h4V222" class="axis"/>
+  <rect x="32" y="378" width="512" height="58" rx="16" class="green-panel"/>
+  <text x="53" y="414" class="label green" text-anchor="start">Direkt am Betrieb · je drei 24-h-Mischproben</text>
+  <rect x="582" y="378" width="546" height="58" rx="16" class="gold-panel"/>
+  <text x="605" y="414" class="label gold" text-anchor="start">Am Zulauf · sieben 24-h-Mischproben</text>
+</g>
+<g data-stage="2" class="show" transform="translate(0 1044)">
+  <rect x="0" y="448" width="1128" height="44" rx="16" class="violet-panel"/>
+  <text x="20" y="476" class="label violet" text-anchor="start">Kanalchemie</text>
+  <text x="188" y="476" class="caption" text-anchor="start">Abwässer können weiterreagieren. Im Zulauf können dadurch neue Features auftreten.</text>
+</g>
+</svg>

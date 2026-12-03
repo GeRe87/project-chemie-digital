@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title description">
+<title id="title">Was steht in der Featureliste?</title>
+<desc id="description">Schematische Featureliste mit drei fiktiven Einträgen. Jede Zeile enthält Retentionszeit, m/z und Peakfläche. Beim Klick erscheinen vier Fitkoeffizienten und die zugehörigen Schätzunsicherheiten für Retentionszeit, m/z und Fläche in farblich hervorgehobenen Spaltengruppen.</desc>
+<style><![CDATA[
+  :root { --ink:#142338; --muted:#43556c; --line:#b9c6d8; --paper:#f6f9fd; --row:#edf2f8; --blue:#004c93; --blue-bg:#e3eef9; --violet:#782f88; --violet-bg:#f1e8f6; --gold:#784b00; --gold-bg:#fff0d4; }
+  @media (prefers-color-scheme:dark) {
+    :root { --ink:#f4f8ff; --muted:#c2d0e6; --line:#637994; --paper:#192b43; --row:#20334f; --blue:#87c4f0; --blue-bg:#1c395d; --violet:#d5b9ea; --violet-bg:#362648; --gold:#ffd483; --gold-bg:#453522; }
+  }
+  text { font-family:Aptos,"Segoe UI",Arial,sans-serif; fill:var(--ink); }
+  .body { font-size:22px; font-variant-numeric:tabular-nums; }
+  .title { font-size:26px; font-weight:750; fill:var(--blue); }
+  .column { font-size:20px; font-weight:750; }
+  .caption { font-size:18px; fill:var(--muted); }
+  .paper { fill:var(--paper); }
+  .row { fill:var(--row); }
+  .rule { fill:none; stroke:var(--line); stroke-width:1.25; opacity:.55; }
+  .violet { fill:var(--violet); }
+  .gold { fill:var(--gold); }
+  .violet-panel { fill:var(--violet-bg); }
+  .gold-panel { fill:var(--gold-bg); }
+  .reveal-group { animation:reveal-feature .58s ease both; }
+  @keyframes reveal-feature { from { opacity:0; } }
+  @media (prefers-reduced-motion:reduce) { .reveal-group { animation:none; } }
+]]></style>
+<view id="stage-1" viewBox="0 522 1128 522"/>
+<text x="0" y="43" class="title" text-anchor="start">Ein Feature pro Zeile</text>
+<rect x="0" y="79" width="1128" height="324" rx="12" class="paper"/>
+<text x="172" y="116" class="column" text-anchor="middle">Signalmerkmale</text>
+<text x="532" y="116" class="column" text-anchor="middle">Fitkoeffizienten</text>
+<text x="907" y="116" class="column" text-anchor="middle">Unsicherheiten</text>
+<text x="61" y="158" class="column" text-anchor="middle">RT (min)</text>
+<text x="174" y="158" class="column" text-anchor="middle">m/z</text>
+<text x="294" y="158" class="column" text-anchor="middle">Fläche (rel.)</text>
+<text x="397" y="158" class="column" text-anchor="middle">b₀</text>
+<text x="487" y="158" class="column" text-anchor="middle">b₁</text>
+<text x="577" y="158" class="column" text-anchor="middle">b₂</text>
+<text x="667" y="158" class="column" text-anchor="middle">b₃</text>
+<text x="775" y="158" class="column" text-anchor="middle">RT (s)</text>
+<text x="907" y="158" class="column" text-anchor="middle">m/z</text>
+<text x="1043" y="158" class="column" text-anchor="middle">Fläche (%)</text>
+<rect x="0" y="178" width="1128" height="61" rx="7" class="row"/>
+<text x="61" y="216" class="body" text-anchor="middle">2,61</text>
+<text x="174" y="216" class="body" text-anchor="middle">173,0966</text>
+<text x="294" y="216" class="body" text-anchor="middle">62 100</text>
+<rect x="0" y="252" width="1128" height="61" rx="7" class="row"/>
+<text x="61" y="290" class="body" text-anchor="middle">4,58</text>
+<text x="174" y="290" class="body" text-anchor="middle">221,1172</text>
+<text x="294" y="290" class="body" text-anchor="middle">39 200</text>
+<rect x="0" y="326" width="1128" height="61" rx="7" class="row"/>
+<text x="61" y="364" class="body" text-anchor="middle">5,34</text>
+<text x="174" y="364" class="body" text-anchor="middle">311,2554</text>
+<text x="294" y="364" class="body" text-anchor="middle">18 300</text>
+<path d="M0 171H1128M359 89V396M710 89V396" class="rule"/>
+<text x="0" y="504" class="caption" text-anchor="start">Schematischer Auszug mit fiktiven Zahlen · Felder nach dem qAlgorithms-Export</text>
+<g data-stage="1" transform="translate(0 522)" class="reveal-group">
+  <rect x="353" y="79" width="354" height="324" rx="12" class="violet-panel"/>
+  <text x="530" y="116" class="violet column" text-anchor="middle">Fitkoeffizienten</text>
+  <text x="397" y="158" class="violet column" text-anchor="middle">b₀</text>
+  <text x="487" y="158" class="violet column" text-anchor="middle">b₁</text>
+  <text x="577" y="158" class="violet column" text-anchor="middle">b₂</text>
+  <text x="667" y="158" class="violet column" text-anchor="middle">b₃</text>
+  <path d="M365 171h330m-330 73h330m-330 74h330" class="rule"/>
+  <text x="397" y="216" class="body" text-anchor="middle">7,20</text>
+  <text x="487" y="216" class="body" text-anchor="middle">−0,06</text>
+  <text x="577" y="216" class="body" text-anchor="middle">−0,15</text>
+  <text x="667" y="216" class="body" text-anchor="middle">−0,09</text>
+  <text x="397" y="290" class="body" text-anchor="middle">6,88</text>
+  <text x="487" y="290" class="body" text-anchor="middle">0,04</text>
+  <text x="577" y="290" class="body" text-anchor="middle">−0,11</text>
+  <text x="667" y="290" class="body" text-anchor="middle">−0,07</text>
+  <text x="397" y="364" class="body" text-anchor="middle">6,31</text>
+  <text x="487" y="364" class="body" text-anchor="middle">−0,09</text>
+  <text x="577" y="364" class="body" text-anchor="middle">−0,17</text>
+  <text x="667" y="364" class="body" text-anchor="middle">−0,12</text>
+  <text x="530" y="447" class="violet column" text-anchor="middle">Beschreiben das Peakmodell</text>
+  <rect x="714" y="79" width="414" height="324" rx="12" class="gold-panel"/>
+  <text x="921" y="116" class="gold column" text-anchor="middle">Unsicherheiten</text>
+  <text x="775" y="158" class="gold column" text-anchor="middle">RT (s)</text>
+  <text x="907" y="158" class="gold column" text-anchor="middle">m/z</text>
+  <text x="1043" y="158" class="gold column" text-anchor="middle">Fläche (%)</text>
+  <path d="M726 171h390m-390 73h390m-390 74h390" class="rule"/>
+  <text x="775" y="216" class="body" text-anchor="middle">0,3</text>
+  <text x="907" y="216" class="body" text-anchor="middle">0,00003</text>
+  <text x="1043" y="216" class="body" text-anchor="middle">6,2</text>
+  <text x="775" y="290" class="body" text-anchor="middle">0,5</text>
+  <text x="907" y="290" class="body" text-anchor="middle">0,00005</text>
+  <text x="1043" y="290" class="body" text-anchor="middle">8,4</text>
+  <text x="775" y="364" class="body" text-anchor="middle">0,8</text>
+  <text x="907" y="364" class="body" text-anchor="middle">0,00009</text>
+  <text x="1043" y="364" class="body" text-anchor="middle">12,3</text>
+  <text x="921" y="447" class="gold column" text-anchor="middle">Zeigen die Präzision der Schätzung</text>
+</g>
+</svg>
