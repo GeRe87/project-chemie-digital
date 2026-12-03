@@ -244,7 +244,7 @@
     ex:l10-step-build-four-factor-table a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 10 ;
-        cd:usesResource ex:l10-heading-build-four-factor-table, ex:l10-media-build-four-factor-table, ex:l10-reference-3 ;
+        cd:usesResource ex:l10-heading-build-four-factor-table, ex:l10-media-build-four-factor-table, ex:l10-reference-3, ex:l10-reference-11, ex:l10-reference-24 ;
         cd:usesScene ex:l10-scene-build-four-factor-table .
 
     ex:l10-path a cd:LearningPath ;

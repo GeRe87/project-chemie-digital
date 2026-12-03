@@ -493,10 +493,25 @@
 
     ex:l10-media-build-four-factor-table a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Build the four factor columns in standard order with alternating minus and plus blocks of length one, two, four and eight. Enter each measured response in the corresponding row of Y and add a column of ones to X for the regression intercept."@en ;
+        cd:alternativeText "Build the four factor columns, record the responses and add the intercept column. Fit an additive regression, use it for an interior prediction, compare the coded effects and inspect the assumptions behind the nominal t tests. With one run per corner the data provide no separate estimate of pure error."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/build-four-factor-table.svg"^^xsd:anyURI .
+
+    ex:l10-reference-24 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Main effects and regression coefficients"@en ;
+        cd:hasSource ex:l10-source-24 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section6/pri615.htm"^^xsd:anyURI .
+
+    ex:l10-source-24 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-24" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section6/pri615.htm> ;
+        dct:title "Main effects and regression coefficients"@en ;
+        cd:supportsResource ex:l10-reference-24, ex:l10-scene-build-four-factor-table .
 
     ex:l10-reference-22 a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -661,7 +676,7 @@
         dct:identifier "l10-reference-11" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd446.htm> ;
         dct:title "Testing adequacy of the model"@en ;
-        cd:supportsResource ex:l10-reference-11, ex:l10-scene-residuals, ex:l10-scene-diagnostics .
+        cd:supportsResource ex:l10-reference-11, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-build-four-factor-table .
 
     ex:l10-reference-12 a cd:MediaAsset ;
         cd:authoredResource true ;

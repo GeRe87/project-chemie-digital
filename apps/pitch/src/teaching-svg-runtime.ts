@@ -22,10 +22,10 @@ export function safeSvgAttribute(name: string, value: string): boolean {
   }
   if (name === "data-fluid-y") return /^\d{1,4} \d{1,4}$/u.test(value);
   if (name === "data-fluid-row") return /^\d{1,4}$/u.test(value);
-  if (name === "data-teaching-stage-count") return /^[1-5]$/u.test(value);
+  if (name === "data-teaching-stage-count") return /^(?:[1-9]|10)$/u.test(value);
   if (name === "data-teaching-stage-group") return /^[a-z][a-z\d-]{0,47}$/u.test(value);
   if (name === "data-teaching-stage-mode") return value === "exclusive" || value === "cumulative";
-  if (name === "data-svg-stage") return /^[0-5]$/u.test(value);
+  if (name === "data-svg-stage") return /^(?:[0-9]|10)$/u.test(value);
   if (name === "data-stage-note") return value === "true";
   if (name === "data-stage-motion") return /^(stir|warm|clock|deplete|sample|spray|evaporate|transfer|esi-drop|esi-vapor|esi-ion|liquid|particle|feed|measure-focus|measure-trace|slice-sweep|slice-low|slice-high|factor-column|stage-note)$/u.test(value);
   if (name === "data-pair-reveal") return value === "true";

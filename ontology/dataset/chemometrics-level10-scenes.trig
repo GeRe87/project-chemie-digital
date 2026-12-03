@@ -1407,11 +1407,27 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-3 .
 
+    ex:l10-item-build-four-factor-table-reference-11 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-11 .
+
+    ex:l10-item-build-four-factor-table-reference-24 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 5 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-24 .
+
     ex:l10-scene-build-four-factor-table a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-build-four-factor-table-heading, ex:l10-item-build-four-factor-table-media, ex:l10-item-build-four-factor-table-reference-3 ;
-        cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
-        cd:narration "Fill the four factor columns in standard order with alternating blocks of minus one and plus one of length one, two, four and eight. For factor j, the block length is two to the power j minus one. Adding a factor pairs every earlier row with both settings of the new factor. Record each measured reduction in the matching row of Y. Use linear regression to estimate the coefficients and prepend a column of ones to X. Its coefficient, the intercept b zero, contributes the same offset to every fitted response."@en ;
+        cd:hasSceneItem ex:l10-item-build-four-factor-table-heading, ex:l10-item-build-four-factor-table-media, ex:l10-item-build-four-factor-table-reference-3, ex:l10-item-build-four-factor-table-reference-11, ex:l10-item-build-four-factor-table-reference-24 ;
+        cd:hasSource ex:l10-source-3, ex:l10-source-11, ex:l10-source-24, ex:l10-source-teaching ;
+        cd:narration "Fill the four factor columns in standard order with alternating blocks of minus one and plus one of length one, two, four and eight. For factor j, the block length is two to the power j minus one. Adding a factor pairs every earlier row with both settings of the new factor. Record each measured reduction in the matching row of Y. Use linear regression to estimate the coefficients and prepend a column of ones to X. Its coefficient, the intercept b zero, contributes the same offset to every fitted response. The illustrative least-squares model predicts about 62.00 percent at coded settings 0.2454, minus 0.251, 0.4 and minus 0.5. Coefficient magnitude describes the size of change per coded unit; a full low-to-high change is twice the coefficient. The nominal t tests assume the additive model is adequate. One run per setting gives eleven residual degrees of freedom for the reduced model and zero pure-error degrees of freedom. Omitted interactions can contribute to the residuals."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 }

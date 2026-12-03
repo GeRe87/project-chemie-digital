@@ -4,10 +4,12 @@ import {svgStageContract} from '../src/authored-svg-stages.ts';
 import {safeSvgAttribute} from '../src/teaching-svg-runtime.ts';
 test('authored stages accept only a bounded inert drawing contract',()=>{
  assert.deepEqual(svgStageContract('3','cumulative'),{count:3,mode:'cumulative'});
- for(const count of [null,'','0','6','Infinity','2.5'])assert.equal(svgStageContract(count,'exclusive'),undefined);
+ for(const count of [null,'','0','11','Infinity','2.5'])assert.equal(svgStageContract(count,'exclusive'),undefined);
  assert.equal(svgStageContract('2','arbitrary'),undefined);
  assert.deepEqual(svgStageContract('5','exclusive'),{count:5,mode:'exclusive'});
- assert.equal(safeSvgAttribute('data-svg-stage','5'),true);
+ assert.deepEqual(svgStageContract('10','exclusive'),{count:10,mode:'exclusive'});
+ assert.equal(safeSvgAttribute('data-svg-stage','10'),true);
+ assert.equal(safeSvgAttribute('data-svg-stage','11'),false);
  assert.equal(safeSvgAttribute('data-teaching-stage-count','5'),true);
  assert.equal(safeSvgAttribute('data-teaching-tilt','319,230'),true);
  assert.equal(safeSvgAttribute('data-teaching-tilt','url(test)'),false);
