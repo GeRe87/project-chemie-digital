@@ -28,6 +28,11 @@
       stroke-dasharray: 550;
     }
 
+    [data-stage-motion="factor-column"] {
+      transform-box: fill-box;
+      animation: pcd-factor-column 760ms steps(16, end) both;
+    }
+
     [data-stage-motion="slice-sweep"] {
       transform-box: fill-box;
       animation: pcd-slice-sweep 8s ease-in-out -2s infinite;
@@ -175,4 +180,9 @@
 @keyframes pcd-slice-high {
   0%, 100% { opacity: 1; }
   25%, 50%, 75% { opacity: 0; }
+}
+
+@keyframes pcd-factor-column {
+  from { clip-path: inset(0 0 100%); }
+  to { clip-path: inset(0); }
 }

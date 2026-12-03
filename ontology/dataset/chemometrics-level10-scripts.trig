@@ -389,32 +389,44 @@
         cd:position 2 ;
         cd:scriptResource ex:l10-media-factorial-space .
 
+    ex:l10-material-9-figure-build-four-factor-table a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "In standard order, fill the four columns in turn with alternating minus and plus blocks of length one, two, four and eight. The rule for factor column j is blocks of length 2 to the power j minus one."@en ;
+        cd:position 3 ;
+        cd:scriptResource ex:l10-media-build-four-factor-table .
+
+    ex:l10-material-9-figure-design-to-regression a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Measure one response per design row and collect the values in Y. Estimate coefficients by linear regression. Prepend a column of ones to the four factor columns so the intercept b zero supplies a common offset."@en ;
+        cd:position 4 ;
+        cd:scriptResource ex:l10-media-design-to-regression .
+
     ex:l10-material-9-reference-3 a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Two-level full factorial designs"@en ;
-        cd:position 3 ;
+        cd:position 5 ;
         cd:scriptResource ex:l10-reference-3 .
 
     ex:l10-material-9-reference-22 a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Full factorial designs"@en ;
-        cd:position 4 ;
+        cd:position 6 ;
         cd:scriptResource ex:l10-reference-22 .
 
     ex:l10-material-9-reference-23 a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Number of levels per factor"@en ;
-        cd:position 5 ;
+        cd:position 7 ;
         cd:scriptResource ex:l10-reference-23 .
 
     ex:l10-section-9 a cd:ScriptSection ;
         cd:authoredResource true ;
-        dct:references ex:l10-material-9-figure-design-boundary, ex:l10-material-9-figure-factorial-space, ex:l10-material-9-reference-3, ex:l10-material-9-reference-22, ex:l10-material-9-reference-23 ;
+        dct:references ex:l10-material-9-figure-design-boundary, ex:l10-material-9-figure-factorial-space, ex:l10-material-9-figure-build-four-factor-table, ex:l10-material-9-figure-design-to-regression, ex:l10-material-9-reference-3, ex:l10-material-9-reference-22, ex:l10-material-9-reference-23 ;
         dct:title "Plan the experimental design space"@en ;
-        cd:body "The OFAT example showed that a path through a few settings can miss an interaction. In [[ref:ex:l10-material-9-figure-design-boundary]], we first choose the feasible operating ranges of the factors. Take the low and high setting of each factor and cross them to cover the corners of a box-shaped design space. A fitted model predicts the response at combinations inside those ranges. The prediction relies on the model form. The orange diamond marks an unmeasured setting inside the box.\n\n[[ref:ex:l10-material-9-figure-factorial-space]] starts with two temperatures. The endpoint responses define a straight interpolation when time and pH are fixed. Crossing temperature with two times produces four corners. A model with the temperature-time interaction gives a surface over the rectangle, with reduction plotted as height. Adding low and high pH gives eight corners in a three-dimensional volume of settings. The response is still a single value at each setting, so use colour or slices to display it.\n\nNIST standard order labels the factor columns X₁ to Xₖ and codes low as −1 and high as +1. One factor gives a 2 × 1 design table, two give 4 × 2, three give 8 × 3, and four give 16 × 4. The rows list combinations and the columns list factors. The order describes the table, independent of the order in which the runs are carried out.\n\nWrite k for the number of factors and ℓ for their common number of levels. The full factorial design table has ℓᵏ rows and k columns. If the level counts are different, multiply the individual counts ℓ₁ through ℓₖ. In particular two levels give 2ᵏ combinations. This is also the number of runs when each combination is used once. Replication increases the run count.\n\n**References**\n\n- [[ref:ex:l10-material-9-reference-3]]\n- [[ref:ex:l10-material-9-reference-22]]\n- [[ref:ex:l10-material-9-reference-23]]"@en ;
-        cd:hasScriptMaterial ex:l10-material-9-figure-design-boundary, ex:l10-material-9-figure-factorial-space, ex:l10-material-9-reference-3, ex:l10-material-9-reference-22, ex:l10-material-9-reference-23 ;
+        cd:body "The OFAT example showed that a path through a few settings can miss an interaction. In [[ref:ex:l10-material-9-figure-design-boundary]], we first choose the feasible operating ranges of the factors. Take the low and high setting of each factor and cross them to cover the corners of a box-shaped design space. A fitted model predicts the response at combinations inside those ranges. The prediction relies on the model form. The orange diamond marks an unmeasured setting inside the box.\n\n[[ref:ex:l10-material-9-figure-factorial-space]] starts with two temperatures. The endpoint responses define a straight interpolation when time and pH are fixed. Crossing temperature with two times produces four corners. A model with the temperature-time interaction gives a surface over the rectangle, with reduction plotted as height. Adding low and high pH gives eight corners in a three-dimensional volume of settings. The response is still a single value at each setting, so use colour or slices to display it.\n\nNIST standard order labels the factor columns X₁ to Xₖ and codes low as −1 and high as +1. One factor gives a 2 × 1 design table, two give 4 × 2, three give 8 × 3, and four give 16 × 4. The rows list combinations and the columns list factors. The order describes the table, independent of the order in which the runs are carried out.\n\nWrite k for the number of factors and ℓ for their common number of levels. The full factorial design table has ℓᵏ rows and k columns. If the level counts are different, multiply the individual counts ℓ₁ through ℓₖ. In particular two levels give 2ᵏ combinations. This is also the number of runs when each combination is used once. Replication increases the run count.\n\nIn [[ref:ex:l10-material-9-figure-build-four-factor-table]], fill the first column by alternating −1 and +1 in every row. Each next column doubles the block length. In column j, write 2 raised to the power j−1 copies of −1, then the same number of +1, and repeat until the column is full. For four factors the block lengths are 1, 2, 4 and 8. Adding a new column pairs every earlier combination with both levels of the new factor. After four columns, X contains every one of the 16 combinations exactly once.\n\n[[ref:ex:l10-material-9-figure-design-to-regression]] shows how to enter one observed concentration reduction per row of Y. The numbers are illustrative. The entries of Y follow the design-table row IDs. Linear regression estimates coefficients from these paired inputs and responses. Add a column of ones to the left of the four factor columns to include the intercept b₀, which gives the same offset to every fitted response. The expanded design matrix has 16 rows and 5 columns. Multiplying X by the column of coefficients b gives the fitted response vector. This first model uses the intercept and the four main effects.\n\n**References**\n\n- [[ref:ex:l10-material-9-reference-3]]\n- [[ref:ex:l10-material-9-reference-22]]\n- [[ref:ex:l10-material-9-reference-23]]"@en ;
+        cd:hasScriptMaterial ex:l10-material-9-figure-design-boundary, ex:l10-material-9-figure-factorial-space, ex:l10-material-9-figure-build-four-factor-table, ex:l10-material-9-figure-design-to-regression, ex:l10-material-9-reference-3, ex:l10-material-9-reference-22, ex:l10-material-9-reference-23 ;
         cd:position 2 ;
-        cd:relatedScene ex:l10-scene-design-boundary, ex:l10-scene-factorial-space .
+        cd:relatedScene ex:l10-scene-design-boundary, ex:l10-scene-factorial-space, ex:l10-scene-build-four-factor-table, ex:l10-scene-design-to-regression .
 
     ex:l10-script a cd:ThematicScript ;
         cd:authoredResource true ;

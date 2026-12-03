@@ -1382,4 +1382,60 @@
         cd:hasSource ex:l10-source-3, ex:l10-source-23, ex:l10-source-teaching ;
         cd:narration "At one factor, low and high give two rows and support a straight-line interpolation. At two factors, four corners support a response surface over temperature and time. At three factors, eight corners span a design volume; response remains one scalar and is shown by colour on a moving pH slice. At four factors, list sixteen rows and four factor columns in NIST standard order. In general, k factors at l common levels give l to the power k combinations and k factor columns. Replication adds runs."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-build-four-factor-table-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-build-four-factor-table .
+
+    ex:l10-item-build-four-factor-table-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-build-four-factor-table .
+
+    ex:l10-item-build-four-factor-table-reference-3 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-3 .
+
+    ex:l10-scene-build-four-factor-table a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-build-four-factor-table-heading, ex:l10-item-build-four-factor-table-media, ex:l10-item-build-four-factor-table-reference-3 ;
+        cd:hasSource ex:l10-source-3, ex:l10-source-teaching ;
+        cd:narration "Number the combinations in standard order. In column X one alternate minus one and plus one individually. In X two use runs of two identical signs, in X three use four, and in X four use eight. For factor j, the block length is two to the power j minus one. Adding a factor pairs every earlier row with both settings of the new factor. The four coded factor columns form the 16 by 4 design table X."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-design-to-regression-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-design-to-regression .
+
+    ex:l10-item-design-to-regression-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-design-to-regression .
+
+    ex:l10-scene-design-to-regression a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-design-to-regression-heading, ex:l10-item-design-to-regression-media ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:narration "Run each planned condition and enter the measured reduction in the matching row of Y. Use linear regression to estimate the coefficients. To allow a common offset, prepend a column of ones to X. The coefficient on that column is the intercept b zero. It contributes the same amount to every fitted response. The main-effects model has five columns and five coefficients."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
 }
