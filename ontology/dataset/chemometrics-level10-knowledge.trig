@@ -17,10 +17,15 @@
         cd:body "Plan and analyse a full factorial experiment with independent replication."@en ;
         cd:hasDefinition ex:l10-definition .
 
-    ex:l10-heading-title a cd:Interpretation ;
+    ex:l10-heading-opening a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Design of Experiments I"@en ;
         cd:body "Design of Experiments I"@en .
+
+    ex:l10-heading-title a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "How much analyte does the reactor remove?"@en ;
+        cd:body "How much analyte does the reactor remove?"@en .
 
     ex:l10-media-title a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -712,5 +717,5 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l10-synthetic-reactor-v1" ;
         dct:title "Original synthetic reactor illustrations and measurements"@en ;
-        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-strategies, ex:l10-media-ofat-path, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-design-terms, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-cross, ex:l10-media-corner-models, ex:l10-media-centre-plan, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-strategies, ex:l10-scene-ofat-path, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-design-terms, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit .
+        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-strategies, ex:l10-media-ofat-path, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-design-terms, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-cross, ex:l10-media-corner-models, ex:l10-media-centre-plan, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-scene-opening, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-strategies, ex:l10-scene-ofat-path, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-design-terms, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit .
 }

@@ -5,6 +5,22 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://w3id.org/project-chemie-digital/graph/scenes/level10-doe-i> {
+    ex:l10-item-opening-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-opening .
+
+    ex:l10-scene-opening a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-opening-heading ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:narration "Plan a factorial experiment to find out how several settings affect a measured response."@en ;
+        cd:teachingSceneType cd:TitleSlide .
+
     ex:l10-item-title-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
@@ -21,31 +37,21 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-media-title .
 
-    ex:l10-item-title-formula a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:FormulaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:latex" ;
-        cd:selectsResource ex:l10-formula-title ;
-        cd:revealAtStage 3 ;
-        cd:revealOn ex:l10-media-title .
-
     ex:l10-item-title-reference-1 a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
-        cd:position 4 ;
+        cd:position 3 ;
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-1 .
 
     ex:l10-scene-title a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-title-heading, ex:l10-item-title-media, ex:l10-item-title-formula, ex:l10-item-title-reference-1 ;
+        cd:hasSceneItem ex:l10-item-title-heading, ex:l10-item-title-media, ex:l10-item-title-reference-1 ;
         cd:hasSource ex:l10-source-1, ex:l10-source-teaching ;
         cd:narration "Choose temperature, reaction time and pH before the run. The illustrated start and end samples contain 100 and 40 µmol/L of the target analyte. At consistent volume this gives a 60% concentration reduction. Use separate preparations to compare different end times."@en ;
-        cd:teachingSceneType cd:TitleSlide .
+        cd:teachingSceneType cd:UseCaseSlide .
 
     ex:l10-item-esi-heading a cd:SceneItem ;
         cd:authoredResource true ;

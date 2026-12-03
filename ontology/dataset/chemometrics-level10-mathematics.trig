@@ -5,57 +5,6 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://w3id.org/project-chemie-digital/graph/mathematics/level10-doe-i> {
-    ex:l10-formula-title a cd:MathExpression ;
-        cd:authoredResource true ;
-        cd:body "Divide the final concentration by the initial concentration, subtract from one and multiply by one hundred."@en ;
-        dct:hasPart ex:l10-legend-title ;
-        cd:formulaLabel "Measured concentration reduction"@en ;
-        cd:hasSymbol ex:l10-symbol-title-1, ex:l10-symbol-title-2, ex:l10-symbol-title-3 ;
-        cd:latex "R=100\\left(1-\\frac{c}{c_0}\\right)" .
-
-    ex:l10-legend-title a cd:DefinitionList ;
-        cd:authoredResource true ;
-        cd:hasDefinitionListEntry ex:l10-entry-title-1, ex:l10-entry-title-2, ex:l10-entry-title-3 .
-
-    ex:l10-symbol-title-1 a cd:MathSymbol ;
-        cd:authoredResource true ;
-        cd:body "Target-analyte concentration reduction in percent at consistent volume and reference conditions."@en ;
-        cd:mathNotation "R" ;
-        cd:symbol "R" .
-
-    ex:l10-entry-title-1 a cd:DefinitionListEntry ;
-        cd:authoredResource true ;
-        dct:references ex:l10-symbol-title-1 ;
-        skos:prefLabel "R"@en ;
-        cd:body "Target-analyte concentration reduction in percent at consistent volume and reference conditions."@en ;
-        cd:position 1 .
-
-    ex:l10-symbol-title-2 a cd:MathSymbol ;
-        cd:authoredResource true ;
-        cd:body "Final and initial concentrations of the same target analyte in micromoles per litre."@en ;
-        cd:mathNotation "c,c_0" ;
-        cd:symbol "c,c_0" .
-
-    ex:l10-entry-title-2 a cd:DefinitionListEntry ;
-        cd:authoredResource true ;
-        dct:references ex:l10-symbol-title-2 ;
-        skos:prefLabel "c,c_0"@en ;
-        cd:body "Final and initial concentrations of the same target analyte in micromoles per litre."@en ;
-        cd:position 2 .
-
-    ex:l10-symbol-title-3 a cd:MathSymbol ;
-        cd:authoredResource true ;
-        cd:body "Conversion from a dimensionless fraction to percent."@en ;
-        cd:mathNotation "100" ;
-        cd:symbol "100" .
-
-    ex:l10-entry-title-3 a cd:DefinitionListEntry ;
-        cd:authoredResource true ;
-        dct:references ex:l10-symbol-title-3 ;
-        skos:prefLabel "100"@en ;
-        cd:body "Conversion from a dimensionless fraction to percent."@en ;
-        cd:position 3 .
-
     ex:l10-formula-line a cd:MathExpression ;
         cd:authoredResource true ;
         cd:body "The fitted line starts at sixty percent at thirty degrees and changes by eight tenths of a point per kelvin."@en ;
