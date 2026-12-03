@@ -133,6 +133,8 @@ function mountSvgSteps(figure: HTMLElement, svg: SVGSVGElement): () => void {
   }
 
   const popupSteps = build ? regions.filter(region => region.classList.contains("teaching-svg-popup-step")) : [];
+  // Keep the captured step order and paint the popups above subsequent steps.
+  layer.append(...popupSteps);
   let previousStep = 1;
   const update = (event: Event) => {
     const step = (event as CustomEvent<{step: number}>).detail.step;

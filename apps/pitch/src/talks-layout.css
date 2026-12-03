@@ -252,7 +252,6 @@ section[data-source-path-id="ex:path-talk-environmental-health-2026"]:has(> .d3-
   .teaching-svg-build > .teaching-svg-popup-step.is-closing {
     animation: teaching-svg-popup-exit .73s both;
   }
-  .teaching-svg-popup-step.is-closing + .is-focused { animation-delay: .64s; }
   .teaching-svg-popup-step.is-opening .teaching-svg-popup-surface {
     animation: teaching-svg-popup-enter .24s .46s ease-out both;
   }
