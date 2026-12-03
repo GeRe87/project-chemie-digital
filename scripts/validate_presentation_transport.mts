@@ -25,6 +25,8 @@ const WORKSHOP_TITLES = new Set([
   "CogniFlow: Introduction and Vision",
   "Erster CogniFlow Workshop",
   "First CogniFlow Workshop",
+  "Cogniflow [Stonecastle] - Modulkarte",
+  "Cogniflow [Stonecastle] - Module Map",
 ]);
 const VISIBLE_TEXT_FIELDS = new Set([
   "title", "shortTitle", "subtitle", "name", "eventName", "label", "description", "text", "term",

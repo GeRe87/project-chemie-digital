@@ -19,7 +19,7 @@
 
 <https://w3id.org/project-chemie-digital/graph/knowledge/cogniflow-workshop-module-map> {
   ex:cogniflow-workshop-map-overview-heading a cd:Interpretation ;
-    skos:prefLabel "Die Stonecastle-Modulkarte"@de, "The Stonecastle module map"@en ;
+    skos:prefLabel "Cogniflow [Stonecastle] - Modulkarte"@de, "Cogniflow [Stonecastle] - Module Map"@en ;
     cd:authoredResource true .
   ex:cogniflow-workshop-map-overview-media a cd:MediaAsset ;
     cd:uri "/talks-media/cogniflow-workshop-map-overview.svg?stages=build"^^xsd:anyURI ;
