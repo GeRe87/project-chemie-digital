@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title description">
+  <title id="title">Machine Learning im Non-Target-Screening</title>
+  <desc id="description">Drei mögliche Einsatzstellen für Machine Learning im Non-Target-Screening. Ein Chromatogramm steht für die Prüfung der Peakqualität. Punktgruppen stehen für Muster zwischen Proben. Eine Liste mit einem hervorgehobenen Signal steht für die Auswahl auffälliger Features zur Nachmessung. Als Nächstes geht es um Zufallstreffer in Featurelisten.</desc>
+  <style><![CDATA[
+    :root {
+      --ink:#142338; --grid:#bac8d7; --paper:#f7f9fd;
+      --blue:#004c93; --blue-panel:#e3eef9; --green:#1d6d56; --green-panel:#dff2eb;
+      --violet:#702c84; --violet-panel:#f0e6f6; --gold:#805000; --gold-panel:#fff1d3;
+    }
+    @media (prefers-color-scheme:dark) {
+      :root {
+        --ink:#f3f7fd; --grid:#6a7e98; --paper:#182a43;
+        --blue:#8bc6f3; --blue-panel:#1b3658; --green:#8fd2bb; --green-panel:#204039;
+        --violet:#d9b8ee; --violet-panel:#38294c; --gold:#ffd284; --gold-panel:#473722;
+      }
+    }
+    text { font-family:Aptos,"Segoe UI",Arial,sans-serif; fill:var(--ink); }
+    .intro { font-size:29px; font-weight:750; }
+    .heading { font-size:25px; font-weight:750; fill:var(--accent); }
+    .caption { font-size:20px; }
+    .next { font-size:22px; font-weight:650; fill:var(--blue); }
+    .peak { --accent:var(--blue); --tint:var(--blue-panel); }
+    .samples { --accent:var(--violet); --tint:var(--violet-panel); }
+    .priority { --accent:var(--green); --tint:var(--green-panel); }
+    .card { fill:var(--tint); }
+    .soft { fill:var(--paper); }
+    .axis,.line,.mark-line { fill:none; stroke-linecap:round; stroke-linejoin:round; }
+    .axis { stroke:var(--grid); stroke-width:2; }
+    .line { stroke:var(--accent); stroke-width:3.5; }
+    .ink { fill:var(--accent); }
+    .distinct { fill:var(--gold); }
+    .distinct-ring { fill:var(--gold-panel); stroke:var(--gold); stroke-width:2; }
+    .mark-line { stroke:var(--blue); stroke-width:3.2; }
+    .trace { stroke-dasharray:1; animation:draw .95s ease both; }
+    .appear { animation:appear .5s var(--delay,0s) ease-out both; }
+    @keyframes draw { from { stroke-dashoffset:.86; } }
+    @keyframes appear { from { opacity:.35; transform:translateY(4px); } }
+    @media (prefers-reduced-motion:reduce) { .trace,.appear { animation:none; } }
+  ]]></style>
+
+  <text x="0" y="52" class="intro">Wo können lernende Modelle helfen?</text>
+
+  <g class="peak">
+    <rect x="0" y="89" width="360" height="314" rx="17" class="card"/>
+    <text x="25" y="136" class="heading">Peakqualität prüfen</text>
+    <rect x="25" y="164" width="310" height="142" rx="14" class="soft"/>
+    <path d="M47 181v102h268" class="axis"/>
+    <path d="M55 271l18 -3 11 2 12 -5 12 3 12 -5 10 2 14 -6c22 -11 29 -65 53 -66s23 48 45 64l14 7 11 4 14 -3 13 3 13 -2" pathLength="1" class="line trace"/>
+    <g class="appear" style="--delay:.55s">
+      <circle cx="286" cy="204" r="15" class="distinct-ring"/>
+      <path d="m279 204 5 5 9 -10" class="mark-line"/>
+    </g>
+    <text x="25" y="351" class="caption">Plausible Peaks und Artefakte</text>
+    <text x="25" y="377" class="caption">unterscheiden</text>
+  </g>
+
+  <g class="samples" transform="translate(384 0)">
+    <rect x="0" y="89" width="360" height="314" rx="17" class="card"/>
+    <text x="25" y="136" class="heading">Probenmuster erkennen</text>
+    <rect x="25" y="164" width="310" height="142" rx="14" class="soft"/>
+    <path d="M47 181v102h268" class="axis"/>
+    <g class="appear" style="--delay:.3s">
+      <ellipse cx="113" cy="251" rx="47" ry="25" class="card"/>
+      <circle cx="91" cy="243" r="5" class="ink"/>
+      <circle cx="110" cy="251" r="5" class="ink"/>
+      <circle cx="128" cy="238" r="5" class="ink"/>
+      <circle cx="96" cy="265" r="5" class="ink"/>
+      <circle cx="139" cy="255" r="5" class="ink"/>
+    </g>
+    <g class="appear" style="--delay:.55s">
+      <ellipse cx="252" cy="218" rx="46" ry="28" class="distinct-ring"/>
+      <circle cx="225" cy="219" r="5" class="distinct"/>
+      <circle cx="244" cy="204" r="5" class="distinct"/>
+      <circle cx="252" cy="231" r="5" class="distinct"/>
+      <circle cx="269" cy="214" r="5" class="distinct"/>
+      <circle cx="280" cy="224" r="5" class="distinct"/>
+    </g>
+    <text x="25" y="351" class="caption">Proben mit ähnlichen chemischen</text>
+    <text x="25" y="377" class="caption">Fingerabdrücken gruppieren</text>
+  </g>
+
+  <g class="priority" transform="translate(768 0)">
+    <rect x="0" y="89" width="360" height="314" rx="17" class="card"/>
+    <text x="25" y="136" class="heading">Signale priorisieren</text>
+    <rect x="25" y="164" width="310" height="142" rx="14" class="soft"/>
+    <rect x="49" y="180" width="254" height="30" rx="7" class="card"/>
+    <rect x="49" y="220" width="254" height="30" rx="7" class="card"/>
+    <rect x="49" y="260" width="254" height="30" rx="7" class="card"/>
+    <path d="M84 195h94m-94 40h132m-132 40h73" class="line" opacity=".65"/>
+    <circle cx="68" cy="195" r="4" class="ink"/>
+    <circle cx="68" cy="235" r="4" class="ink"/>
+    <circle cx="68" cy="275" r="4" class="ink"/>
+    <g class="appear" style="--delay:.7s">
+      <rect x="49" y="220" width="254" height="30" rx="7" class="distinct-ring"/>
+      <path d="M84 235h132" class="line"/>
+      <circle cx="68" cy="235" r="5" class="ink"/>
+      <path d="M280 227v9m0 7h.01" class="line"/>
+    </g>
+    <text x="25" y="351" class="caption">Auffällige Features für eine</text>
+    <text x="25" y="377" class="caption">Nachmessung auswählen</text>
+  </g>
+
+  <g class="peak">
+    <rect x="0" y="434" width="1128" height="68" rx="14" class="card"/>
+    <path d="M26 468h18m-7 -7 7 7 -7 7" class="mark-line"/>
+    <text x="62" y="475" class="next">Am Beispiel der Peakqualität sehen wir, wo der Prüfaufwand entsteht.</text>
+  </g>
+</svg>

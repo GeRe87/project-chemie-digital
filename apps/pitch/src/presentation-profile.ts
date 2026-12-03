@@ -50,6 +50,7 @@ export interface ResolvedPresentationAppearance {
 }
 
 export const CHEMOMETRICS_SOURCE_PATH_ID = "ex:path-chemometrics-mean-values-lecture";
+const EGLV_TALK_SOURCE_PATH_ID = "ex:path-talk-eglv-forum-wissen-2026";
 export const COGNIFLOW_SOURCE_PATH_ID = "ex:path-cogniflow-standardized-data-processing";
 
 const chemometricsCityDarkPack: BackgroundPack = Object.freeze({
@@ -119,6 +120,13 @@ export const talksPresentationProfile: PresentationProfile = {
   presenterCapabilities: { clock: true, laserPointer: true },
 };
 
+const eglvPresentationProfile: PresentationProfile = {
+  ...talksPresentationProfile,
+  id: "eglv-forum-wissen",
+  label: "EGLV Forum Wissen",
+  defaultBackgroundFamilyId: undefined,
+};
+
 export const backgroundFamilyRegistry: readonly ThemedBackgroundPackFamily[] = Object.freeze([chemometricsCityFamily]);
 const allBackgroundFamilies = [...backgroundFamilyRegistry, talksLaboratoryFamily];
 export const backgroundPackRegistry: readonly BackgroundPack[] = flattenThemedBackgroundPacks(allBackgroundFamilies);
@@ -186,7 +194,9 @@ function resolveProfile(sourcePathId?: string): PresentationProfile {
 export function resolvePresentationAppearance(search: string, sourcePathId?: string, configuredProfile?: PresentationProfile): ResolvedPresentationAppearance {
   const params = new URLSearchParams(search);
   const diagnostics: string[] = [];
-  const profile = configuredProfile ?? resolveProfile(sourcePathId);
+  const profile = sourcePathId === EGLV_TALK_SOURCE_PATH_ID
+    ? eglvPresentationProfile
+    : configuredProfile ?? resolveProfile(sourcePathId);
 
   const requestedView = params.get("view");
   const candidateView: PresentationView = requestedView === "deck" || requestedView === "scroll" ? requestedView : profile.defaultView;

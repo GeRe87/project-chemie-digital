@@ -29,7 +29,7 @@ class PresentationCollectionTest(unittest.TestCase):
         with patch.object(R, "assemble_dataset", return_value=self.dataset):
             return P.build_collection_artifact(EX + "talks")
 
-    def test_published_collection_keeps_ted_and_environmental_health(self):
+    def test_published_collection_contains_all_three_talks(self):
         artifact = P.build_collection_artifact(EX + "talks")
         documents = {
             document["sourcePathId"]: len(document["scenes"])
@@ -38,6 +38,7 @@ class PresentationCollectionTest(unittest.TestCase):
         self.assertEqual({
             "ex:path-talk-microplastics-ted-gc-ms": 29,
             "ex:path-talk-environmental-health-2026": 15,
+            "ex:path-talk-eglv-forum-wissen-2026": 32,
         }, documents)
 
     def test_exact_bindings_and_title_are_semantic(self):

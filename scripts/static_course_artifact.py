@@ -154,7 +154,9 @@ def public_files(public: Path, artifact: dict):
     for document in artifact["sceneDocuments"]:
         for scene in document["scenes"]:
             for uri in media_uris(scene["blocks"]):
-                paths.append(public / uri.lstrip("/"))
+                path = asset_path(public, uri, public / "index.html")
+                if path is not None:
+                    paths.append(path)
             for logo in scene.get("presentationTitle", {}).get("logos", []):
                 for key in ("uri", "darkUri"):
                     if logo.get(key):

@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title description">
+  <title id="title">Wie werden Peakprofile vergleichbar?</title>
+  <desc id="description">Zwei schematische Intensitätsprofile haben unterschiedlich viele Messpunkte und verschiedene Schwerpunkte. Klick 1 verschiebt die Profile so, dass ihre intensitätsgewichteten Schwerpunkte auf derselben Position liegen. Klick 2 zeigt eine einheitliche Zahl von Eingabewerten und die drei im Projekt verglichenen Darstellungen, direkte Profilwerte, Wavelet-Merkmale und Fourier-Merkmale.</desc>
+  <style><![CDATA[
+    :root {
+      --ink:#142338; --muted:#465a71; --grid:#bac8d7; --paper:#f5f8fc; --canvas:#fff;
+      --blue:#004c93; --blue-panel:#e3eef9; --green:#1d6d56; --green-panel:#dff2eb;
+      --violet:#702c84; --violet-panel:#f0e6f6; --gold:#805000; --gold-panel:#fff1d3;
+    }
+    @media (prefers-color-scheme:dark) {
+      :root {
+        --ink:#f3f7fd; --muted:#c2cfe4; --grid:#6a7e98; --paper:#182a43; --canvas:#0c1728;
+        --blue:#8bc6f3; --blue-panel:#1b3658; --green:#8fd2bb; --green-panel:#204039;
+        --violet:#d9b8ee; --violet-panel:#38294c; --gold:#ffd284; --gold-panel:#473722;
+      }
+    }
+    text { font-family:Aptos,"Segoe UI",Arial,sans-serif; fill:var(--ink); }
+    .head { font-size:29px;font-weight:750; }
+    .label { font-size:23px;font-weight:730; }
+    .body { font-size:20px; }
+    .small { font-size:17px; }
+    .foot { font-size:16px; }
+    .number { font-size:38px;font-weight:750; }
+    .muted { fill:var(--muted); }
+    .paper { fill:var(--paper); }
+    .canvas { fill:var(--canvas); }
+    .blue { --accent:var(--blue); --tint:var(--blue-panel); }
+    .green { --accent:var(--green); --tint:var(--green-panel); }
+    .violet { --accent:var(--violet); --tint:var(--violet-panel); }
+    .gold { --accent:var(--gold); --tint:var(--gold-panel); }
+    .paint { fill:var(--accent); }
+    .tint { fill:var(--tint); }
+    .axis,.line,.guide { fill:none;stroke-linecap:round;stroke-linejoin:round; }
+    .axis { stroke:var(--grid);stroke-width:1.75; }
+    .line { stroke:var(--accent);stroke-width:3.1; }
+    .guide { stroke:var(--muted);stroke-width:1.6;stroke-dasharray:5 5; }
+    .dot { fill:var(--grid); }
+    .reveal { animation:appear .43s var(--delay,0s) ease both; }
+    .align { animation:align .96s .17s ease-in-out both; }
+    .draw { stroke-dasharray:1;animation:draw .88s ease both; }
+    @keyframes appear { from { opacity:0; } }
+    @keyframes align { from { transform:translateX(var(--shift)); } }
+    @keyframes draw { from { stroke-dashoffset:1; } }
+    @media(prefers-reduced-motion:reduce) { .reveal,.align,.draw { animation:none; } }
+  ]]></style>
+  <view id="stage-1" viewBox="0 522 1128 522"/>
+  <view id="stage-2" viewBox="0 1044 1128 522"/>
+
+  <text x="0" y="46" class="head paint blue">Zwei Profile mit verschieden vielen Messpunkten</text>
+  <rect x="0" y="79" width="532" height="383" rx="16" class="paper"/>
+  <text x="20" y="116" class="label paint blue">Weniger Punkte</text>
+  <text x="20" y="282" class="label paint violet">Mehr Punkte</text>
+  <rect x="20" y="129" width="492" height="127" rx="10" class="canvas"/>
+  <rect x="20" y="295" width="492" height="127" rx="10" class="canvas"/>
+  <path d="M42 146v96h451M42 312v96h451" class="axis"/>
+    <g class="blue">
+      <g>
+        <polyline points="73.0,234.4 111.0,229.3 148.0,206.9 187.0,162.2 223.0,200.9 264.0,225.0 307.0,232.7" class="line"/>
+      <circle cx="73.0" cy="234.4" r="4" class="paint"/>
+      <circle cx="111.0" cy="229.3" r="4" class="paint"/>
+      <circle cx="148.0" cy="206.9" r="4" class="paint"/>
+      <circle cx="187.0" cy="162.2" r="4" class="paint"/>
+      <circle cx="223.0" cy="200.9" r="4" class="paint"/>
+      <circle cx="264.0" cy="225.0" r="4" class="paint"/>
+      <circle cx="307.0" cy="232.7" r="4" class="paint"/>
+      </g>
+    </g>
+    <g class="violet">
+      <g>
+        <polyline points="176.0,399.3 201.0,397.6 228.0,392.4 253.0,378.6 280.0,358.9 308.0,337.4 337.0,343.4 367.0,358.9 397.0,376.1 423.0,389.0 447.0,395.0 474.0,397.6" class="line"/>
+      <circle cx="176.0" cy="399.3" r="4" class="paint"/>
+      <circle cx="201.0" cy="397.6" r="4" class="paint"/>
+      <circle cx="228.0" cy="392.4" r="4" class="paint"/>
+      <circle cx="253.0" cy="378.6" r="4" class="paint"/>
+      <circle cx="280.0" cy="358.9" r="4" class="paint"/>
+      <circle cx="308.0" cy="337.4" r="4" class="paint"/>
+      <circle cx="337.0" cy="343.4" r="4" class="paint"/>
+      <circle cx="367.0" cy="358.9" r="4" class="paint"/>
+      <circle cx="397.0" cy="376.1" r="4" class="paint"/>
+      <circle cx="423.0" cy="389.0" r="4" class="paint"/>
+      <circle cx="447.0" cy="395.0" r="4" class="paint"/>
+      <circle cx="474.0" cy="397.6" r="4" class="paint"/>
+      </g>
+    </g>
+  <text x="20" y="443" class="foot muted">Retentionszeit</text>
+  <text x="0" y="508" class="foot muted">Schematische Profile und Darstellungen</text>
+
+  <g transform="translate(0 522)" data-stage="1">
+    <rect x="20" y="129" width="492" height="127" rx="10" class="canvas"/>
+    <rect x="20" y="295" width="492" height="127" rx="10" class="canvas"/>
+    <path d="M42 146v96h451M42 312v96h451" class="axis"/>
+    <path d="M265 151v91m0 70v96" class="guide"/>
+    <g class="blue">
+      <g class="align" style="--shift:-73.9px">
+        <polyline points="146.9,234.4 184.9,229.3 221.9,206.9 260.9,162.2 296.9,200.9 337.9,225.0 380.9,232.7" class="line"/>
+      <circle cx="146.9" cy="234.4" r="4" class="paint"/>
+      <circle cx="184.9" cy="229.3" r="4" class="paint"/>
+      <circle cx="221.9" cy="206.9" r="4" class="paint"/>
+      <circle cx="260.9" cy="162.2" r="4" class="paint"/>
+      <circle cx="296.9" cy="200.9" r="4" class="paint"/>
+      <circle cx="337.9" cy="225.0" r="4" class="paint"/>
+      <circle cx="380.9" cy="232.7" r="4" class="paint"/>
+      </g>
+    </g>
+    <g class="violet">
+      <g class="align" style="--shift:62.0px">
+        <polyline points="114.0,399.3 139.0,397.6 166.0,392.4 191.0,378.6 218.0,358.9 246.0,337.4 275.0,343.4 305.0,358.9 335.0,376.1 361.0,389.0 385.0,395.0 412.0,397.6" class="line"/>
+      <circle cx="114.0" cy="399.3" r="4" class="paint"/>
+      <circle cx="139.0" cy="397.6" r="4" class="paint"/>
+      <circle cx="166.0" cy="392.4" r="4" class="paint"/>
+      <circle cx="191.0" cy="378.6" r="4" class="paint"/>
+      <circle cx="218.0" cy="358.9" r="4" class="paint"/>
+      <circle cx="246.0" cy="337.4" r="4" class="paint"/>
+      <circle cx="275.0" cy="343.4" r="4" class="paint"/>
+      <circle cx="305.0" cy="358.9" r="4" class="paint"/>
+      <circle cx="335.0" cy="376.1" r="4" class="paint"/>
+      <circle cx="361.0" cy="389.0" r="4" class="paint"/>
+      <circle cx="385.0" cy="395.0" r="4" class="paint"/>
+      <circle cx="412.0" cy="397.6" r="4" class="paint"/>
+      </g>
+    </g>
+    <rect x="14" y="425" width="497" height="31" rx="6" class="paper"/>
+    <text x="20" y="446" class="foot muted">Relative Retentionszeit</text>
+    <text x="265" y="446" text-anchor="middle" class="foot paint blue">0</text>
+    <g class="blue reveal">
+      <path d="M536 267h23m-8 -7 8 7 -8 7" class="line"/>
+      <text x="590" y="117" class="label paint">Intensitätsschwerpunkte ausrichten</text>
+    </g>
+  </g>
+
+  <g transform="translate(0 1044)" data-stage="2" class="reveal">
+    <rect x="572" y="128" width="556" height="334" rx="16" class="paper"/>
+    <text x="592" y="162" class="label paint blue">Gleiche Anzahl an Eingabewerten</text>
+<path d="M610 180v83" class="axis"/><path d="M656 180v83" class="axis"/><path d="M702 180v83" class="axis"/><path d="M748 180v83" class="axis"/><path d="M794 180v83" class="axis"/><path d="M840 180v83" class="axis"/><path d="M886 180v83" class="axis"/><path d="M932 180v83" class="axis"/><path d="M978 180v83" class="axis"/><path d="M1024 180v83" class="axis"/><path d="M1070 180v83" class="axis"/>
+    <path d="M610 247l46 -2 46 -8 46 -27 46 -24 46 5 46 29 46 18 46 6 46 2 46 1" class="line blue draw" pathLength="1"/>
+    <path d="M610 250l46 -1 46 -5 46 -19 46 -21 46 1 46 16 46 15 46 9 46 3 46 1" class="line violet draw" pathLength="1"/>
+    <text x="592" y="291" class="small muted">Drei Varianten als Eingabe für den Random Forest</text>
+    <g class="blue">
+      <rect x="591" y="308" width="165" height="130" rx="10" class="tint"/>
+      <path d="M609 384h24c24 0 23 -47 41 -47s20 47 44 47h20" class="line"/>
+      <text x="673" y="416" text-anchor="middle" class="small paint">Profilwerte</text>
+    </g>
+    <g class="violet">
+      <rect x="766" y="308" width="165" height="130" rx="10" class="tint"/>
+      <path d="M789 364q10 -20 20 0t20 0t20 0t20 0t20 0t20 0" class="line"/>
+      <path d="M789 379q15 -12 30 0t30 0t30 0t30 0" class="line" opacity=".55"/>
+      <text x="848" y="416" text-anchor="middle" class="small paint">Wavelet-Merkmale</text>
+    </g>
+    <g class="gold">
+      <rect x="941" y="308" width="168" height="130" rx="10" class="tint"/>
+      <path d="M962 384v-40m15 40v-31m15 31v-22m15 22v-13m15 13v-17m15 17v-8m15 8v-11m15 11v-6m15 6v-8" class="line"/>
+      <text x="1025" y="416" text-anchor="middle" class="small paint">Fourier-Merkmale</text>
+    </g>
+  </g>
+</svg>

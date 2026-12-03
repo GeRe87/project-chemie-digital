@@ -1,0 +1,692 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/presentations/talks> {
+  ex:talks schema:hasPart ex:talk-eglv-forum-wissen-2026 .
+  ex:talk-eglv-forum-wissen-2026 a cd:ScientificTalk ;
+    skos:prefLabel "Was verändert sich im Abwasser?"@de ; dct:description "Non-Target-Screening vom Messsignal zur nächsten Untersuchung"@de ;
+    cd:presentationPath ex:path-talk-eglv-forum-wissen-2026 ; schema:about ex:eglv-nts ;
+    schema:author ex:eglv-author ; schema:recordedAt ex:event-eglv-forum-wissen-2026 ; cd:authoredResource true .
+  ex:eglv-author a schema:Role ; schema:position 1 ; schema:author ex:gerrit-renner .
+  ex:event-eglv-forum-wissen-2026 a schema:Event ; schema:name "EGLV Forum Wissen" ; schema:startDate "2026-11-27"^^xsd:date .
+}
+
+<https://w3id.org/project-chemie-digital/graph/knowledge/eglv-forum-wissen-2026> {
+  ex:eglv-nts a cd:Concept ; skos:prefLabel "Non-Target-Screening im Abwasser"@de ;
+    cd:hasDefinition ex:eglv-nts-definition ; cd:authoredResource true .
+  ex:eglv-nts-definition a cd:Definition ; cd:body "Breite Untersuchung von Messsignalen in Abwasserproben, bei der Stoffkandidaten nicht im Voraus festgelegt werden müssen."@de ; cd:authoredResource true .
+  ex:eglv-title-caption a cd:Interpretation ; cd:body "Non-Target-Screening vom Messsignal zur nächsten Untersuchung"@de ; cd:authoredResource true .
+  ex:eglv-02-gerrit-iac-heading a cd:Interpretation ; skos:prefLabel "Dr. Gerrit Renner"@de ; cd:authoredResource true .
+  ex:eglv-02-gerrit-iac-visual a cd:MediaAsset ; cd:uri "/talks-eglv/02-gerrit-iac.svg"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Dr. Gerrit Renner leitet die Forschungsgruppe Analytical Data Science an der Universität Duisburg-Essen (UDE), Fakultät für Chemie, Abteilung Instrumentelle Analytische Chemie (IAC). Ausbildung zum Chemikanten, M. Sc. Angewandte Chemie, Promotion in instrumenteller analytischer Chemie. Die IAC entwickelt Mess- und Auswertemethoden für Wasser und Umwelt. Analytical Data Science befasst sich mit der automatisierten und standardisierten Prozessierung und Auswertung analytischer Messdaten. Porträt, Campus Essen und Logos der UDE und der IAC."@de ;
+    cd:hasSource ex:eglv-02-gerrit-iac-source-1, ex:eglv-02-gerrit-iac-source-2, ex:eglv-02-gerrit-iac-source-3, ex:eglv-02-gerrit-iac-source-4 ;
+    cd:authoredResource true .
+  ex:eglv-02-gerrit-iac-source-1 a cd:Source ; dct:title "Instrumentelle Analytische Chemie"@de ; dct:source <https://www.uni-due.de/iac/> ; cd:supportsResource ex:eglv-02-gerrit-iac-visual ; cd:authoredResource true .
+  ex:eglv-02-gerrit-iac-source-2 a cd:Source ; dct:title "Analytical Data Science"@de ; dct:source <https://www.uni-due.de/iac/research_analytical_data_science.php> ; cd:supportsResource ex:eglv-02-gerrit-iac-visual ; cd:authoredResource true .
+  ex:eglv-02-gerrit-iac-source-3 a cd:Source ; dct:title "Campus Essen, Foto UDE / Klaus Lemke (PresseUDE), Ausschnitt"@de ; dct:source <https://commons.wikimedia.org/wiki/File:Campus_Essen_bunte_T%C3%BCrme-1920-1080-c-Arne-Rensing.jpg> ; cd:supportsResource ex:eglv-02-gerrit-iac-visual ; cd:authoredResource true .
+  ex:eglv-02-gerrit-iac-source-4 a cd:Source ; dct:title "Campusfoto, Lizenz CC BY-SA 4.0"@de ; dct:source <https://creativecommons.org/licenses/by-sa/4.0/> ; cd:supportsResource ex:eglv-02-gerrit-iac-visual ; cd:authoredResource true .
+  ex:eglv-03-messkette-heading a cd:Interpretation ; skos:prefLabel "Ein Fließgewässer soll überwacht werden"@de ; cd:authoredResource true .
+  ex:eglv-03-messkette-visual a cd:MediaAsset ; cd:uri "/talks-eglv/03-messkette.svg?stages=4&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Der analytische Prozess Regelmäßige Probenahme an einem Fließgewässer, Aufbereitung im Labor, LC-HRMS-Messung und digitaler Datensatz Was suchen wir in den Messdaten?"@de ;
+    cd:authoredResource true .
+  ex:eglv-04-auswertungswege-heading a cd:Interpretation ; skos:prefLabel "Drei Fragen an dieselben Messdaten"@de ; cd:authoredResource true .
+  ex:eglv-04-auswertungswege-visual a cd:MediaAsset ; cd:uri "/talks-eglv/04-auswertungswege.svg?stages=2"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Vom LC-HRMS-Datensatz zur Auswertung Drei Auswertungswege: Target mit Referenzstandards, Suspect mit Kandidatenliste und Non-Target mit chemischen Fingerabdrücken oder Datenbanksuche. Bei der Target-Analyse zeigt die Skizze zwei überlagerte Chromatogramme. Nach Aufstockung mit Referenzstandard ist derselbe Zielpeak höher."@de ;
+    cd:hasSource ex:eglv-04-auswertungswege-source-1, ex:eglv-04-auswertungswege-source-2 ;
+    cd:authoredResource true .
+  ex:eglv-04-auswertungswege-source-1 a cd:Source ; dct:title "Renner & Reuschenbach, 2023"@de ; dct:source <https://doi.org/10.1007/s00216-023-04776-7> ; cd:supportsResource ex:eglv-04-auswertungswege-visual ; cd:authoredResource true .
+  ex:eglv-04-auswertungswege-source-2 a cd:Source ; dct:title "Armin et al., 2025"@de ; dct:source <https://doi.org/10.1016/j.jenvman.2025.125587> ; cd:supportsResource ex:eglv-04-auswertungswege-visual ; cd:authoredResource true .
+  ex:eglv-04a-nts-datenprozessierung-heading a cd:Interpretation ; skos:prefLabel "NTS beginnt mit der Datenprozessierung"@de ; cd:authoredResource true .
+  ex:eglv-04a-nts-datenprozessierung-visual a cd:MediaAsset ; cd:uri "/talks-eglv/04a-nts-datenprozessierung.svg?stages=8&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Workflow für Non-Target-Screening mit einer Messdatei aus der Warburg-Studie von Lotta Hohrenk-Danzouma. Die Folie nennt Max Reuschenbach und Daniel Höhn für ihre Beiträge zu qAlgorithms. Die mzML-Datei enthält in diesem Beispiel 51 058 776 MS1-Profilpunkte aus 2 533 Spektren, jeweils mit m/z, Retentionszeit und Intensität. Centroiding überführt HRMS-Profile in 2 939 577 Centroiden. Binning bildet 34 346 Ionenspuren mit 1 375 791 zugeordneten Centroiden. Die Feature Extraction verdichtet chromatographische Peakprofile zu 59 268 Feature-Einträgen, die als CSV exportiert werden. Anschließend zeigen zwei m/z-RT-Diagramme links die dichten Rohdaten und rechts nacheinander die Centroiden, die Centroiden in Ionenspuren und die Feature-Liste. Alle Ansichten verwenden denselben Achsenausschnitt und dieselbe Dichteskala. Im letzten Schritt hebt ein Rahmen das beispielhafte NTS-Auswertefenster zwischen etwa 10 und 27 Minuten im rechten Plot hervor."@de ; cd:hasSource ex:eglv-04a-nts-datenprozessierung-source-1, ex:eglv-04a-nts-datenprozessierung-source-2, ex:eglv-04a-nts-datenprozessierung-source-3 ; cd:authoredResource true .
+  ex:eglv-04a-nts-datenprozessierung-source-1 a cd:Source ; dct:title "qAlgorithms, verwendeter Entwicklungsstand 9c88a8d"@de ; dct:source <https://github.com/GeRe87/qAlgorithms/tree/9c88a8deba35aede0f4c26f80533295118af201b> ; cd:supportsResource ex:eglv-04a-nts-datenprozessierung-visual ; cd:authoredResource true .
+  ex:eglv-04a-nts-datenprozessierung-source-2 a cd:Source ; dct:title "qBinning"@de ; dct:source <https://doi.org/10.1021/acs.analchem.3c01079> ; cd:supportsResource ex:eglv-04a-nts-datenprozessierung-visual ; cd:authoredResource true .
+  ex:eglv-04a-nts-datenprozessierung-source-3 a cd:Source ; dct:title "qPeaks"@de ; dct:source <https://doi.org/10.1021/acs.analchem.4c00494> ; cd:supportsResource ex:eglv-04a-nts-datenprozessierung-visual ; cd:authoredResource true .
+  ex:eglv-05-zulauf-heading a cd:Interpretation ; skos:prefLabel "Wie wurde im Industriepark beprobt?"@de ; cd:authoredResource true .
+  ex:eglv-05-zulauf-visual a cd:MediaAsset ; cd:uri "/talks-eglv/05-zulauf.svg?stages=2&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Schematisches Kanalnetz nach Abb. 1. Betriebe leiten über die Knoten A bis E zum Zulaufknoten IN vor der Kläranlage ein. Einzelne Betriebe und der Zulauf wurden separat beprobt. Kanalreaktionen können zusätzliche Features erzeugen."@de ;
+    cd:hasSource ex:eglv-05-zulauf-source-1 ;
+    cd:authoredResource true .
+  ex:eglv-05-zulauf-source-1 a cd:Source ; dct:title "Armin, Abb. 5-4E"@de ; dct:source <https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00084195/Diss_Armin.pdf#page=139> ; cd:supportsResource ex:eglv-05-zulauf-visual ; cd:authoredResource true .
+  ex:eglv-06-messwerte-heading a cd:Interpretation ; skos:prefLabel "Was fällt im Zulauf auf?"@de ; cd:authoredResource true .
+  ex:eglv-06-messwerte-visual a cd:MediaAsset ; cd:uri "/talks-eglv/06-messwerte.svg?stages=1&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Zwei auf das eigene Maximum skalierte Sieben-Tage-Intensitätsprofile nach Abb. 4 D und F. E11-10 wurde über den Betriebsfingerabdruck E11 zugeordnet. Un-47 hat keinen solchen Treffer und wird beim Klick als zweite Kurve eingeblendet."@de ;
+    cd:hasSource ex:eglv-06-messwerte-source-1, ex:eglv-06-messwerte-source-2 ;
+    cd:authoredResource true .
+  ex:eglv-06-messwerte-source-1 a cd:Source ; dct:title "Tabelle S5-3"@de ; dct:source <https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00084195/Diss_Armin.pdf#page=167> ; cd:supportsResource ex:eglv-06-messwerte-visual ; cd:authoredResource true .
+  ex:eglv-06-messwerte-source-2 a cd:Source ; dct:title "Abb. 5-4E"@de ; dct:source <https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00084195/Diss_Armin.pdf#page=139> ; cd:supportsResource ex:eglv-06-messwerte-visual ; cd:authoredResource true .
+  ex:eglv-06a-profilvergleich-heading a cd:Interpretation ; skos:prefLabel "Wie ähnlich sind die Zeitprofile?"@de ; cd:authoredResource true .
+  ex:eglv-06a-profilvergleich-visual a cd:MediaAsset ; cd:uri "/talks-eglv/06a-profilvergleich.svg?stages=2&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Zwei aus der Studie abgelesene Intensitätsprofile über sieben Tage. Klick 1 ersetzt die Intensitäten pro Profil durch Ränge und zeigt die Spearman-Korrelation von rund 0,96. Klick 2 zeigt die sechs Änderungen von Tag zu Tag und ihre Pearson-Korrelation. Die Studie setzte im Netz eine Schwelle von 0,7 für Kanten zwischen Profilen."@de ; cd:hasSource ex:eglv-06a-profilvergleich-source-1 ; cd:authoredResource true .
+  ex:eglv-06a-profilvergleich-source-1 a cd:Source ; dct:title "Armin et al. (2025), Abb. 4 und 5"@de ; dct:source <https://doi.org/10.1016/j.jenvman.2025.125587> ; cd:supportsResource ex:eglv-06a-profilvergleich-visual ; cd:authoredResource true .
+  ex:eglv-07-nts-anwendungen-heading a cd:Interpretation ; skos:prefLabel "Anwendungen"@de ; cd:authoredResource true .
+  ex:eglv-07-nts-anwendungen-visual a cd:MediaAsset ; cd:uri "/talks-eglv/07-nts-anwendungen.svg"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Kapitelauftakt zu zwei NTS-Anwendungen: Herkunft auffälliger Signale im Kanalnetz und Vergleich von Abwasser vor und nach Behandlung."@de ;
+    cd:hasSource ex:eglv-07-nts-anwendungen-source-1, ex:eglv-07-nts-anwendungen-source-2 ;
+    cd:authoredResource true .
+  ex:eglv-07-nts-anwendungen-source-1 a cd:Source ; dct:title "Armin et al., 2025"@de ; dct:source <https://doi.org/10.1016/j.jenvman.2025.125587> ; cd:supportsResource ex:eglv-07-nts-anwendungen-visual ; cd:authoredResource true .
+  ex:eglv-07-nts-anwendungen-source-2 a cd:Source ; dct:title "Drees et al., 2026"@de ; dct:source <https://doi.org/10.1007/s00216-026-06691-z> ; cd:supportsResource ex:eglv-07-nts-anwendungen-visual ; cd:authoredResource true .
+  ex:eglv-09-softwarevergleich-heading a cd:Interpretation ; skos:prefLabel "Gleiche Rohdaten, andere Feature-Listen"@de ; cd:authoredResource true .
+  ex:eglv-09-softwarevergleich-visual a cd:MediaAsset ; cd:uri "/talks-eglv/09-softwarevergleich.svg?stages=3"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Softwarevergleich aus Hohrenk et al. (2020) mit Lotta Hohrenk-Danzouma. Dieselben LC-HRMS-Rohdaten werden mit enviMass, Compound Discoverer, MZmine2 und XCMS online verarbeitet. Die Tabellen sind an Abbildung 3C und 4C angelehnt und zeigen den Anteil der Features, die nur das jeweilige Programm oder alle vier Programme finden. In den vollständigen Listen von sechs Fließgewässerproben finden alle vier 8, 8, 9 und 12 Prozent der jeweiligen Liste. In den Listen der 100 intensivsten Features aus neun Wasserproben sind es jeweils 10 Prozent."@de ;
+    cd:hasSource ex:eglv-09-softwarevergleich-source-1 ;
+    cd:authoredResource true .
+  ex:eglv-09-softwarevergleich-source-1 a cd:Source ; dct:title "Hohrenk et al. (2020), Softwarevergleich, Abb. 3C und 4C"@de ; dct:source <https://doi.org/10.1021/acs.analchem.9b04095> ; cd:supportsResource ex:eglv-09-softwarevergleich-visual ; cd:authoredResource true .
+  ex:eglv-09a-mz-unsicherheit-heading a cd:Interpretation ; skos:prefLabel "Wie ähnlich muss m/z sein?"@de ; cd:authoredResource true .
+  ex:eglv-09a-mz-unsicherheit-visual a cd:MediaAsset ; cd:uri "/talks-eglv/09a-mz-unsicherheit.svg?stages=1"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Dieselben zwei m/z-Schätzwerte stehen einander bei kleiner und großer Unsicherheit gegenüber. Bei kleiner Unsicherheit liegen die Bereiche auseinander, bei großer überlappen sie. Beim Weiterklicken verschwinden die Balken und die beiden Bewertungen. Die Schätzwerte bleiben stehen. Ein Hinweis erklärt, dass Feature-Listen die Unsicherheit häufig nicht angeben."@de ; cd:authoredResource true .
+  ex:eglv-10-qalgorithms-heading a cd:Interpretation ; skos:prefLabel "qAlgorithms denkt die Schätzkette neu"@de ; cd:authoredResource true .
+  ex:eglv-10-qalgorithms-visual a cd:MediaAsset ; cd:uri "/talks-eglv/10-qalgorithms.svg?stages=2&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Vier Stufen von gemessenen LC-HRMS-Profilpunkten über geschätzte Zentroiden und zugeordnete Ionenspuren bis zum chromatographischen Feature mit geschätzter Lage und Fläche. Das Projekt führt Qualitätsinformationen entlang der Schätzkette mit. Ziel sind statistische Entscheidungen ohne manuell einzustellende Verarbeitungsparameter. Mitwirkende: Max Reuschenbach und Daniel Höhn."@de ;
+    cd:hasSource ex:eglv-10-qalgorithms-source-1, ex:eglv-10-qalgorithms-source-2, ex:eglv-10-qalgorithms-source-3, ex:eglv-10-qalgorithms-source-4, ex:eglv-10-qalgorithms-source-5 ;
+    cd:authoredResource true .
+  ex:eglv-10-qalgorithms-source-1 a cd:Source ; dct:title "qAlgorithms"@de ; dct:source <https://github.com/odea-project/qAlgorithms> ; cd:supportsResource ex:eglv-10-qalgorithms-visual ; cd:authoredResource true .
+  ex:eglv-10-qalgorithms-source-2 a cd:Source ; dct:title "qBinning"@de ; dct:source <https://doi.org/10.1021/acs.analchem.3c01079> ; cd:supportsResource ex:eglv-10-qalgorithms-visual ; cd:authoredResource true .
+  ex:eglv-10-qalgorithms-source-3 a cd:Source ; dct:title "qPeaks"@de ; dct:source <https://doi.org/10.1021/acs.analchem.4c00494> ; cd:supportsResource ex:eglv-10-qalgorithms-visual ; cd:authoredResource true .
+  ex:eglv-10-qalgorithms-source-4 a cd:Source ; dct:title "qCentroids"@de ; dct:source <https://doi.org/10.1007/s00216-022-04224-y> ; cd:supportsResource ex:eglv-10-qalgorithms-visual ; cd:authoredResource true .
+  ex:eglv-10-qalgorithms-source-5 a cd:Source ; dct:title "MZmine-Batch-Beispiel mit 272 XML-Parametereinträgen"@de ; dct:source <https://github.com/mzmine/mzwizard_presets/blob/cf424f262e072f9c52625e97378a218743025f2e/batch_files/robinschmid/smallest_test.xml> ; cd:supportsResource ex:eglv-10-qalgorithms-visual ; cd:authoredResource true .
+  ex:eglv-10a-qalgorithms-methoden-heading a cd:Interpretation ; skos:prefLabel "Wie qAlgorithms Fits und Bins bestimmt"@de ; cd:authoredResource true .
+  ex:eglv-10a-qalgorithms-methoden-visual a cd:MediaAsset ; cd:uri "/talks-eglv/10a-qalgorithms-methoden.svg?stages=8&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Running Regression zeigt eine Ionenspur mit zwei Peaks aus dem Environmental-Health-Talk. Ein Fitfenster gleitet kontinuierlich über die Messpunkte, während sich der lokale Fit laufend anpasst. Danach werden die zwei ausgewählten Peakfits hervorgehoben. Annotationen zeigen die geschätzte Position, Form und Fläche sowie die Unsicherheiten dieser Schätzungen. qBinning zeigt daneben zum Beispieldatensatz normalverteilte simulierte Stichproben. Die Verteilung der größten Nachbarlücken aus 10 000 Wiederholungen liefert im Lehrbeispiel die Grenze am 95. Perzentil. Der verwendete qAlgorithms-Stand ist am 99. Perzentil kalibriert. Die größte Lücke oberhalb der Grenze führt zu einem Schnitt. Erneute Tests der Teilgruppen ergeben drei Gruppen ohne weitere Schnitte. Mitwirkende: Max Reuschenbach und Felix Drees."@de ;
+    cd:hasSource ex:eglv-10a-qalgorithms-methoden-source-1, ex:eglv-10a-qalgorithms-methoden-source-2, ex:eglv-10a-qalgorithms-methoden-source-3, ex:eglv-10a-qalgorithms-methoden-source-4 ;
+    cd:authoredResource true .
+  ex:eglv-10a-qalgorithms-methoden-source-1 a cd:Source ; dct:title "qCentroids"@de ; dct:source <https://doi.org/10.1007/s00216-022-04224-y> ; cd:supportsResource ex:eglv-10a-qalgorithms-methoden-visual ; cd:authoredResource true .
+  ex:eglv-10a-qalgorithms-methoden-source-2 a cd:Source ; dct:title "qBinning"@de ; dct:source <https://doi.org/10.1021/acs.analchem.3c01079> ; cd:supportsResource ex:eglv-10a-qalgorithms-methoden-visual ; cd:authoredResource true .
+  ex:eglv-10a-qalgorithms-methoden-source-3 a cd:Source ; dct:title "qPeaks"@de ; dct:source <https://doi.org/10.1021/acs.analchem.4c00494> ; cd:supportsResource ex:eglv-10a-qalgorithms-methoden-visual ; cd:authoredResource true .
+  ex:eglv-10a-qalgorithms-methoden-source-4 a cd:Source ; dct:title "Kalibrierung der kritischen Lücke in qBinning"@de ; dct:source <https://github.com/GeRe87/OS_critVal> ; cd:supportsResource ex:eglv-10a-qalgorithms-methoden-visual ; cd:authoredResource true .
+  ex:eglv-11-peakqualitaet-heading a cd:Interpretation ; skos:prefLabel "Wie gut lässt sich die Peakfläche schätzen?"@de ; cd:authoredResource true .
+  ex:eglv-11-peakqualitaet-visual a cd:MediaAsset ; cd:uri "/talks-eglv/11-peakqualitaet.svg?stages=3"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "qAlgorithms Klar ausgeprägter Peak Peak mit eng am Modell liegenden Messpunkten Geringere Unsicherheit der Peakfläche Stärker streuende Messpunkte Peak mit stark streuenden Messpunkten Größere Unsicherheit der Peakfläche Der Qualitätswert hilft, Signale für eine nähere Prüfung auszuwählen."@de ;
+    cd:hasSource ex:eglv-11-peakqualitaet-source-1 ;
+    cd:authoredResource true .
+  ex:eglv-11-peakqualitaet-source-1 a cd:Source ; dct:title "Reuschenbach et al., 2024"@de ; dct:source <https://doi.org/10.1021/acs.analchem.4c00494> ; cd:supportsResource ex:eglv-11-peakqualitaet-visual ; cd:authoredResource true .
+  ex:eglv-11a-featureliste-heading a cd:Interpretation ; skos:prefLabel "Was steht in der Featureliste?"@de ; cd:authoredResource true .
+  ex:eglv-11a-featureliste-visual a cd:MediaAsset ; cd:uri "/talks-eglv/11a-featureliste.svg?stages=1&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Schematische Featureliste mit drei fiktiven Einträgen. Jede Zeile enthält Retentionszeit, m/z und Peakfläche. Beim Klick erscheinen vier Fitkoeffizienten und die zugehörigen Schätzunsicherheiten für Retentionszeit, m/z und Fläche in farblich hervorgehobenen Spaltengruppen."@de ;
+    cd:hasSource ex:eglv-11a-featureliste-source-1, ex:eglv-11a-featureliste-source-2 ;
+    cd:authoredResource true .
+  ex:eglv-11a-featureliste-source-1 a cd:Source ; dct:title "qPeaks – Parameterschätzung und Unsicherheit"@de ; dct:source <https://doi.org/10.1021/acs.analchem.4c00494> ;
+    cd:supportsResource ex:eglv-11a-featureliste-visual ; cd:authoredResource true .
+  ex:eglv-11a-featureliste-source-2 a cd:Source ; dct:title "qAlgorithms – Feature-Export"@de ; dct:source <https://github.com/GeRe87/qAlgorithms/blob/9c88a8deba35aede0f4c26f80533295118af201b/src/qalgorithms_input_output.cpp> ;
+    cd:supportsResource ex:eglv-11a-featureliste-visual ; cd:authoredResource true .
+  ex:eglv-12-qalgorithms-ausblick-heading a cd:Interpretation ; skos:prefLabel "Woran wir bei qAlgorithms arbeiten"@de ; cd:authoredResource true .
+  ex:eglv-12-qalgorithms-ausblick-visual a cd:MediaAsset ; cd:uri "/talks-eglv/12-qalgorithms-ausblick.svg?stages=2&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Drei Animationen zeigen die laufende Entwicklung. Das hyperbolische Modell wechselt zwischen einer breiteren linken und einer breiteren rechten Peakflanke. Beim ersten Klick wandert ein gemeinsames Regressionsfenster über fünf gleich geformte, übereinanderliegende Spuren unterschiedlicher Höhe. Die Fits sind in fünf Farben dargestellt. Beim zweiten Klick werden synthetische Peaks mit einer Ground-Truth-Featureliste für Vergleichsstudien verknüpft. Mitwirkende sind Daniel Höhn und Max Reuschenbach."@de ;
+    cd:hasSource ex:eglv-12-qalgorithms-ausblick-source-1, ex:eglv-12-qalgorithms-ausblick-source-2 ;
+    cd:authoredResource true .
+  ex:eglv-12-qalgorithms-ausblick-source-1 a cd:Source ; dct:title "Höhn et al., Poster 2026"@de ; dct:source <https://zenodo.org/records/19511534> ; cd:supportsResource ex:eglv-12-qalgorithms-ausblick-visual ; cd:authoredResource true .
+  ex:eglv-12-qalgorithms-ausblick-source-2 a cd:Source ; dct:title "qPattern"@de ; dct:source <https://www.uni-due.de/iac/hoehn.php> ; cd:supportsResource ex:eglv-12-qalgorithms-ausblick-visual ; cd:authoredResource true .
+  ex:eglv-15-zeitreihe-heading a cd:Interpretation ; skos:prefLabel "Unbekannte Signale im Netz"@de ; cd:authoredResource true .
+  ex:eglv-15-zeitreihe-visual a cd:MediaAsset ; cd:uri "/talks-eglv/15-zeitreihe.svg?stages=4&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Drei schematische Sieben-Tage-Profile von E11. Klick 1 vergleicht nacheinander je zwei Kurven und schreibt ihren Korrelationsabstand in eine Tabelle. Danach werden die drei Tabellenzeilen einzeln hervorgehoben, und jede Zeile erzeugt eine Kante zwischen den entsprechenden Markern. Klick 2 ergänzt Un-47, Klick 3 ergänzt das isolierte Signal Un-69, Klick 4 öffnet einen schematischen Ausschnitt des größeren Studiennetzes."@de ;
+    cd:hasSource ex:eglv-15-zeitreihe-source-1 ;
+    cd:authoredResource true .
+  ex:eglv-15-zeitreihe-source-1 a cd:Source ; dct:title "Armin et al., 2025"@de ; dct:source <https://doi.org/10.1016/j.jenvman.2025.125587> ; cd:supportsResource ex:eglv-15-zeitreihe-visual ; cd:authoredResource true .
+  ex:eglv-15a-netzwerk-trends-heading a cd:Interpretation ; skos:prefLabel "Welche Signale nehmen gerade zu?"@de ; cd:authoredResource true .
+  ex:eglv-15a-netzwerk-trends-visual a cd:MediaAsset ; cd:uri "/talks-eglv/15a-netzwerk-trends.svg?stages=2&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Konzeptskizze auf Basis des vorherigen Korrelationsnetzes. Vier Beispielprofile sind flach, ansteigend, abfallend oder zeigen eine Spitze beziehungsweise unruhige Schwankungen. Klick 1 färbt die Netzwerkknoten entsprechend ihren fiktiven Trendklassen. Klick 2 hebt E11 mit drei ansteigenden zugeordneten Markern und dem ansteigenden Signal Un-47 als Beispiel für eine Prüfpriorität hervor. Porträts von Maryam Vosough, Kirsten Purschke und Reyhaneh Armin."@de ; cd:hasSource ex:eglv-15a-netzwerk-trends-source-1, ex:eglv-15a-netzwerk-trends-source-2, ex:eglv-15a-netzwerk-trends-source-3 ; cd:authoredResource true .
+  ex:eglv-15a-netzwerk-trends-source-1 a cd:Source ; dct:title "Purschke, Vosough et al. (2020), Priorisierung zeitlicher Trends"@de ; dct:source <https://doi.org/10.1021/acs.analchem.0c01897> ; cd:supportsResource ex:eglv-15a-netzwerk-trends-visual ; cd:authoredResource true .
+  ex:eglv-15a-netzwerk-trends-source-2 a cd:Source ; dct:title "Armin, Vosough und Schmidt (2026), episodische und kurzzeitige Referenzprofile"@de ; dct:source <https://link.springer.com/article/10.1007/s00216-025-06225-z#Fig2> ; cd:supportsResource ex:eglv-15a-netzwerk-trends-visual ; cd:authoredResource true .
+  ex:eglv-15a-netzwerk-trends-source-3 a cd:Source ; dct:title "Armin et al. (2025), Korrelationsnetz"@de ; dct:source <https://doi.org/10.1016/j.jenvman.2025.125587> ; cd:supportsResource ex:eglv-15a-netzwerk-trends-visual ; cd:authoredResource true .
+  ex:eglv-16-oxidation-heading a cd:Interpretation ; skos:prefLabel "Was verändert sich bei der Behandlung?"@de ; cd:authoredResource true .
+  ex:eglv-16-oxidation-visual a cd:MediaAsset ; cd:uri "/talks-eglv/16-oxidation.svg?stages=2&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Ein animiertes Fließschema zeigt die Oxidation zwischen Vorher- und Nachherproben. Klick 1 markiert beide Probenahmestellen. Klick 2 zeigt drei schematische LC-HRMS-Peaks vor und nach derselben Behandlung."@de ;
+    cd:hasSource ex:eglv-16-oxidation-source-1 ;
+    cd:authoredResource true .
+  ex:eglv-16-oxidation-source-1 a cd:Source ; dct:title "Drees et al. (2026), Probenahme, Abb. 1"@de ; dct:source <https://link.springer.com/article/10.1007/s00216-026-06691-z#Fig1> ; cd:supportsResource ex:eglv-16-oxidation-visual ; cd:authoredResource true .
+  ex:eglv-16a-volcano-heading a cd:Interpretation ; skos:prefLabel "Was zeigt der Volcano-Plot?"@de ; cd:authoredResource true .
+  ex:eglv-16a-volcano-visual a cd:MediaAsset ; cd:uri "/talks-eglv/16a-volcano.svg?stages=4&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Im schematischen Volcano-Plot steht jeder Punkt für ein Feature. Klick 1 blendet die Schwellen für Änderung und statistische Evidenz ein. Klick 2 markiert den Bereich der zunehmenden Signale oben rechts mit Beispiel C. Klick 3 ergänzt den Bereich der abnehmenden Signale oben links mit Beispiel A. Klick 4 markiert die übrige Fläche für Signale ohne klare Änderung mit Beispiel B."@de ; cd:hasSource ex:eglv-16a-volcano-source-1 ; cd:authoredResource true .
+  ex:eglv-16a-volcano-source-1 a cd:Source ; dct:title "Drees et al. (2026), Abb. 6a und Methoden"@de ; dct:source <https://link.springer.com/article/10.1007/s00216-026-06691-z#Fig6> ; cd:supportsResource ex:eglv-16a-volcano-visual ; cd:authoredResource true .
+  ex:eglv-16b-pca-heading a cd:Interpretation ; skos:prefLabel "Wie gruppieren sich die Proben?"@de ; cd:authoredResource true .
+  ex:eglv-16b-pca-visual a cd:MediaAsset ; cd:uri "/talks-eglv/16b-pca.svg?stages=2&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Eine schematische Matrix zeigt viele Feature-Peakflächen pro Probe. Klick 1 projiziert jede Probe als Punkt in einen PCA-Plot. Klick 2 umrandet die Vorher- und Nachhergruppen."@de ; cd:hasSource ex:eglv-16b-pca-source-1 ; cd:authoredResource true .
+  ex:eglv-16b-pca-source-1 a cd:Source ; dct:title "Drees et al. (2026), PCA, Abb. 5"@de ; dct:source <https://link.springer.com/article/10.1007/s00216-026-06691-z#Fig5> ; cd:supportsResource ex:eglv-16b-pca-visual ; cd:authoredResource true .
+  ex:eglv-16c-ergebnisse-heading a cd:Interpretation ; skos:prefLabel "Vom Signal zur Nachprobe"@de ; cd:authoredResource true .
+  ex:eglv-16c-ergebnisse-visual a cd:MediaAsset ; cd:uri "/talks-eglv/16c-ergebnisse.svg?stages=2&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Drei schematische Features A, B und C vor der Oxidation, nach Oxidation und nach der biologischen Stufe. A wird schwächer, B bleibt ähnlich und C steigt nach Oxidation an und bleibt im Ablauf sichtbar."@de ; cd:hasSource ex:eglv-16c-ergebnisse-source-1 ; cd:authoredResource true .
+  ex:eglv-16c-ergebnisse-source-1 a cd:Source ; dct:title "Drees et al. (2026), Abb. 6 und Ergebnisse"@de ; dct:source <https://link.springer.com/article/10.1007/s00216-026-06691-z#Fig6> ; cd:supportsResource ex:eglv-16c-ergebnisse-visual ; cd:authoredResource true .
+  ex:eglv-16d-ml-einstieg-heading a cd:Interpretation ; skos:prefLabel "Machine Learning im Non-Target-Screening"@de ; cd:authoredResource true .
+  ex:eglv-16d-ml-einstieg-visual a cd:MediaAsset ; cd:uri "/talks-eglv/16d-ml-einstieg.svg"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Drei mögliche Einsatzstellen für Machine Learning im Non-Target-Screening. Ein Chromatogramm steht für die Prüfung der Peakqualität. Punktgruppen stehen für Muster zwischen Proben. Eine Liste mit einem hervorgehobenen Signal steht für die Auswahl auffälliger Features zur Nachmessung. Als Nächstes geht es um Zufallstreffer in Featurelisten."@de ; cd:authoredResource true .
+  ex:eglv-16e-ml-zufallstreffer-heading a cd:Interpretation ; skos:prefLabel "Wie entstehen Zufallstreffer?"@de ; cd:authoredResource true .
+  ex:eglv-16e-ml-zufallstreffer-visual a cd:MediaAsset ; cd:uri "/talks-eglv/16e-ml-zufallstreffer.svg?stages=2&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Zwei schematische Messprofile zeigen einen chromatographischen Peak und eine zufällige Schwankung. Klick 1 markiert beide als Kandidaten der Peakerkennung und überträgt sie als Einträge mit m/z und Retentionszeit in dieselbe Featureliste. Klick 2 zeigt, dass eine solche Liste Zehntausende Einträge enthalten kann. Die Frage ist, welche davon chromatographische Peaks sind."@de ; cd:authoredResource true .
+  ex:eglv-17-ml-peakpruefung-heading a cd:Interpretation ; skos:prefLabel "Ist das ein plausibler Peak?"@de ; cd:authoredResource true .
+  ex:eglv-17-ml-peakpruefung-visual a cd:MediaAsset ; cd:uri "/talks-eglv/17-ml-peakpruefung.svg?stages=3&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Fachleute begutachten die Form chromatographischer Profile. Klick 1 zeigt die Entscheidungen für zwei Beispielprofile und den Zeitaufwand der Einzelprüfung. Klick 2 zeigt, wie fachlich bewertete Beispiele einen Random Forest trainieren. Klick 3 zeigt, wie das Modell neue Profile einstuft und unsichere Fälle für die fachliche Nachprüfung markiert."@de ;
+    cd:hasSource ex:eglv-17-ml-peakpruefung-source-1 ;
+    cd:authoredResource true .
+  ex:eglv-17-ml-peakpruefung-source-1 a cd:Source ; dct:title "Vahideh Mahram"@de ; dct:source <https://www.uni-due.de/iac/vahideh_mahram.php> ; cd:supportsResource ex:eglv-17-ml-peakpruefung-visual ; cd:authoredResource true .
+  ex:eglv-17a-ml-profile-heading a cd:Interpretation ; skos:prefLabel "Wie werden Peakprofile vergleichbar?"@de ; cd:authoredResource true .
+  ex:eglv-17a-ml-profile-visual a cd:MediaAsset ; cd:uri "/talks-eglv/17a-ml-profile.svg?stages=2&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Zwei schematische Intensitätsprofile haben unterschiedlich viele Messpunkte und verschiedene Schwerpunkte. Klick 1 verschiebt die Profile so, dass ihre intensitätsgewichteten Schwerpunkte auf derselben Position liegen. Klick 2 zeigt eine einheitliche Zahl von Eingabewerten und die drei im Projekt verglichenen Darstellungen, direkte Profilwerte, Wavelet-Merkmale und Fourier-Merkmale."@de ; cd:authoredResource true .
+  ex:eglv-17a2-ml-random-forest-heading a cd:Interpretation ; skos:prefLabel "Wie entscheidet ein Random Forest?"@de ; cd:authoredResource true .
+  ex:eglv-17a2-ml-random-forest-visual a cd:MediaAsset ; cd:uri "/talks-eglv/17a2-ml-random-forest.svg?stages=4&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Nahansicht eines Entscheidungsbaums mit fachlich bewerteten Peak- und Artefaktprofilen. Klick 1 führt eine Schwelle für die relative Intensität in der Profilmitte ein. Klick 2 ergänzt zwei Verzweigungen und zeigt, wie die Gruppen homogener werden. Klick 3 zoomt auf 100 stilisierte Bäume hinaus. Die binären Bäume zeigen ihre Verzweigungen in einer komprimierten Ansicht. Am Beispielbaum reicht die Skala von Ebene 1 bis Ebene 100. Die hervorgehobenen Pfade verfolgen dasselbe neue Profil je nach Baum bis zu unterschiedlichen Endknoten. Klick 4 färbt jeden Baum nach seiner Stimme ein. Die durchlaufenen Pfade sind kräftig, die übrigen Äste dezent getönt. Petrolblau bedeutet Peak, Orange bedeutet kein Peak. Der Balken fasst die Stimmen zusammen. Im Beispiel stimmt die Mehrheit für Peak."@de ; cd:authoredResource true .
+  ex:eglv-17b-ml-grenzen-heading a cd:Interpretation ; skos:prefLabel "Welche Fehler macht das Modell?"@de ; cd:authoredResource true .
+  ex:eglv-17b-ml-grenzen-visual a cd:MediaAsset ; cd:uri "/talks-eglv/17b-ml-grenzen.svg?stages=2&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Vorläufiger Vergleich des Random Forest mit Fachurteilen anhand direkter, vorbereiteter Profilwerte. Zwei gleich lange Balken zeigen die Modellurteile als Anteile der jeweiligen Gruppe. Petrol markiert korrekte Einstufungen, Orange markiert Fehler. Klick 1: Von 287 fachlich bestätigten Peaks erkannte das Modell 197. Es übersah 90, also 31,4 Prozent. Klick 2: Von 1.232 fachlich als Artefakt bewerteten Profilen erkannte das Modell 1.180 korrekt als kein Peak. 52 hielt es für Peaks, also 4,2 Prozent. Weitere Messserien sollen zeigen, wie stabil beide Fehlerraten sind."@de ; cd:authoredResource true .
+  ex:eglv-18a-nts-leitfaden-heading a cd:Interpretation ; skos:prefLabel "Der NTS-Leitfaden für die Wasseranalytik"@de ; cd:authoredResource true .
+  ex:eglv-18a-nts-leitfaden-visual a cd:MediaAsset ; cd:uri "/talks-eglv/18a-nts-leitfaden.svg"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Die Ausgabe 2.0 von 2025 des Leitfadens zur LC-ESI-HRMS stammt vom Fachausschuss Non-Target-Screening der Wasserchemischen Gesellschaft. Drei Ausschnitte betreffen Messung und Qualitätskontrolle, Prozessierung der Daten sowie Bewertung und Validierung. Ein QR-Code führt zum Original."@de ;
+    cd:hasSource ex:eglv-18a-nts-leitfaden-source-1 ;
+    cd:authoredResource true .
+  ex:eglv-18a-nts-leitfaden-source-1 a cd:Source ; dct:title "Wasserchemische Gesellschaft, NTS-Leitfaden, Ausgabe 2.0 (2025)"@de ; dct:source <https://archiv.gdch.de/fileadmin/downloads/Netzwerk_und_Strukturen/Fachgruppen/Wasserchemische_Gesellschaft/Publikationen/Leitfaden_NTS_DE_V2_final.pdf> ; cd:supportsResource ex:eglv-18a-nts-leitfaden-visual ; cd:authoredResource true .
+  ex:eglv-22-quellen-heading a cd:Interpretation ; skos:prefLabel "Publikationen und Software"@de ; cd:authoredResource true .
+  ex:eglv-22-quellen-visual a cd:MediaAsset ; cd:uri "/talks-eglv/22-quellen.svg"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Literatur zur NTS-Auswertung, zum Softwarevergleich, zu qAlgorithms, zu Zeitprofilen und zu beiden Abwasser-Fallstudien. Die Softwareübersicht nennt qAlgorithms, mzmine, xcms, enviMass und Compound Discoverer. Die Links finden sich auch in der Quellenübersicht des Offline-Pakets."@de ;
+    cd:hasSource ex:eglv-22-quellen-source-1, ex:eglv-22-quellen-source-2, ex:eglv-22-quellen-source-3, ex:eglv-22-quellen-source-4, ex:eglv-22-quellen-source-5, ex:eglv-22-quellen-source-6, ex:eglv-22-quellen-source-7, ex:eglv-22-quellen-source-8, ex:eglv-22-quellen-source-9, ex:eglv-22-quellen-source-10, ex:eglv-22-quellen-source-11, ex:eglv-22-quellen-source-12, ex:eglv-22-quellen-source-13, ex:eglv-22-quellen-source-14, ex:eglv-22-quellen-source-15 ;
+    cd:authoredResource true .
+  ex:eglv-22-quellen-source-1 a cd:Source ; dct:title "Renner & Reuschenbach (2023), Überblick zur NTS-Datenauswertung"@de ; dct:source <https://doi.org/10.1007/s00216-023-04776-7> ; cd:supportsResource ex:eglv-22-quellen-visual ; cd:authoredResource true .
+  ex:eglv-22-quellen-source-2 a cd:Source ; dct:title "Hohrenk et al. (2020), Softwarevergleich"@de ; dct:source <https://doi.org/10.1021/acs.analchem.9b04095> ; cd:supportsResource ex:eglv-22-quellen-visual ; cd:authoredResource true .
+  ex:eglv-22-quellen-source-3 a cd:Source ; dct:title "Reuschenbach et al. (2022), qCentroids"@de ; dct:source <https://doi.org/10.1007/s00216-022-04224-y> ; cd:supportsResource ex:eglv-22-quellen-visual ; cd:authoredResource true .
+  ex:eglv-22-quellen-source-4 a cd:Source ; dct:title "Reuschenbach et al. (2023), qBinning"@de ; dct:source <https://doi.org/10.1021/acs.analchem.3c01079> ; cd:supportsResource ex:eglv-22-quellen-visual ; cd:authoredResource true .
+  ex:eglv-22-quellen-source-5 a cd:Source ; dct:title "Reuschenbach et al. (2024), qPeaks"@de ; dct:source <https://doi.org/10.1021/acs.analchem.4c00494> ; cd:supportsResource ex:eglv-22-quellen-visual ; cd:authoredResource true .
+  ex:eglv-22-quellen-source-6 a cd:Source ; dct:title "Armin et al. (2025), Signalherkunft"@de ; dct:source <https://doi.org/10.1016/j.jenvman.2025.125587> ; cd:supportsResource ex:eglv-22-quellen-visual ; cd:authoredResource true .
+  ex:eglv-22-quellen-source-7 a cd:Source ; dct:title "Purschke, Vosough et al. (2020), Zeitprofile"@de ; dct:source <https://doi.org/10.1021/acs.analchem.0c01897> ; cd:supportsResource ex:eglv-22-quellen-visual ; cd:authoredResource true .
+  ex:eglv-22-quellen-source-8 a cd:Source ; dct:title "Armin, Vosough & Schmidt (2026), Trendanalyse"@de ; dct:source <https://link.springer.com/article/10.1007/s00216-025-06225-z> ; cd:supportsResource ex:eglv-22-quellen-visual ; cd:authoredResource true .
+  ex:eglv-22-quellen-source-9 a cd:Source ; dct:title "Drees et al. (2026), oxidative Abwasserbehandlung"@de ; dct:source <https://link.springer.com/article/10.1007/s00216-026-06691-z> ; cd:supportsResource ex:eglv-22-quellen-visual ; cd:authoredResource true .
+  ex:eglv-22-quellen-source-10 a cd:Source ; dct:title "Höhn et al. (2026), Poster zur Feature-Erkennung"@de ; dct:source <https://zenodo.org/records/19511534> ; cd:supportsResource ex:eglv-22-quellen-visual ; cd:authoredResource true .
+  ex:eglv-22-quellen-source-11 a cd:Source ; dct:title "qAlgorithms, Quellcode und Dokumentation"@de ; dct:source <https://github.com/odea-project/qAlgorithms> ; cd:supportsResource ex:eglv-22-quellen-visual ; cd:authoredResource true .
+  ex:eglv-22-quellen-source-12 a cd:Source ; dct:title "mzmine, Projekt und Releases"@de ; dct:source <https://github.com/mzmine/mzmine/releases/latest> ; cd:supportsResource ex:eglv-22-quellen-visual ; cd:authoredResource true .
+  ex:eglv-22-quellen-source-13 a cd:Source ; dct:title "xcms bei Bioconductor"@de ; dct:source <https://bioconductor.org/packages/release/bioc/html/xcms.html> ; cd:supportsResource ex:eglv-22-quellen-visual ; cd:authoredResource true .
+  ex:eglv-22-quellen-source-14 a cd:Source ; dct:title "enviMass, Produktübersicht"@de ; dct:source <https://www.envibee.ch/eng/enviMass/overview.htm> ; cd:supportsResource ex:eglv-22-quellen-visual ; cd:authoredResource true .
+  ex:eglv-22-quellen-source-15 a cd:Source ; dct:title "Compound Discoverer bei Thermo Fisher Scientific"@de ; dct:source <https://www.thermofisher.com/de/de/home/industrial/mass-spectrometry/liquid-chromatography-mass-spectrometry-lc-ms/lc-ms-software/multi-omics-data-analysis/compound-discoverer-software.html> ; cd:supportsResource ex:eglv-22-quellen-visual ; cd:authoredResource true .
+  ex:eglv-28-kernaussagen-heading a cd:Interpretation ; skos:prefLabel "Was nehmen wir mit?"@de ; cd:authoredResource true .
+  ex:eglv-28-kernaussagen-visual a cd:MediaAsset ; cd:uri "/talks-eglv/28-kernaussagen.svg?stages=2&mode=layers"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Drei Kernaussagen. Erstens zeigen chemische Fingerabdrücke Veränderungen im Zulauf und in der Behandlung. Klick 1 hebt hervor, dass die Prozessierung die Featureliste prägt. Unsicherheiten und dokumentierte Softwareeinstellungen helfen beim Vergleich. Klick 2 erläutert, dass maschinelles Lernen die Peakprüfung unterstützen kann und an weiteren Messserien validiert werden muss. Die Porträts zeigen Lotta Hohrenk-Danzouma, Reyhaneh Armin, Maryam Vosough, Kirsten Purschke, Felix Drees, Max Reuschenbach, Daniel Höhn und Vahideh Mahram."@de ;
+    cd:authoredResource true .
+  ex:eglv-29-dank-heading a cd:Interpretation ; skos:prefLabel "Vielen Dank"@de ; cd:authoredResource true .
+  ex:eglv-29-dank-visual a cd:MediaAsset ; cd:uri "/talks-eglv/29-dank.svg"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ; cd:alternativeText "Dank an EGLV und Felix Drees für die Einladung sowie an die beteiligten Forschenden. Vortrag von Dr. Gerrit Renner, Analytical Data Science, Instrumentelle Analytische Chemie, Universität Duisburg-Essen."@de ;
+    cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/paths/talk-eglv-forum-wissen-2026> {
+  ex:path-talk-eglv-forum-wissen-2026 a cd:LearningPath ; skos:prefLabel "Was verändert sich im Abwasser?"@de ;
+    cd:forTopic ex:eglv-nts ; cd:authoredResource true ;
+    cd:hasStep ex:eglv-step-01, ex:eglv-step-02, ex:eglv-step-03, ex:eglv-step-04, ex:eglv-step-04a, ex:eglv-step-09, ex:eglv-step-09a, ex:eglv-step-10, ex:eglv-step-10a, ex:eglv-step-11, ex:eglv-step-11a, ex:eglv-step-12, ex:eglv-step-07, ex:eglv-step-05, ex:eglv-step-06, ex:eglv-step-06a, ex:eglv-step-15, ex:eglv-step-15a, ex:eglv-step-16, ex:eglv-step-16a, ex:eglv-step-16b, ex:eglv-step-16c, ex:eglv-step-16d, ex:eglv-step-16e, ex:eglv-step-17, ex:eglv-step-17a, ex:eglv-step-17a2, ex:eglv-step-17b, ex:eglv-step-kernaussagen, ex:eglv-step-22, ex:eglv-step-leitfaden, ex:eglv-step-dank .
+  ex:eglv-step-01 a cd:PathStep ; cd:position 1 ; cd:usesScene ex:eglv-01-titel-scene ;
+    cd:usesResource ex:talk-eglv-forum-wissen-2026, ex:eglv-title-caption ; cd:authoredResource true .
+  ex:eglv-step-02 a cd:PathStep ; cd:position 2 ; cd:usesScene ex:eglv-02-gerrit-iac-scene ;
+    cd:usesResource ex:eglv-02-gerrit-iac-heading, ex:eglv-02-gerrit-iac-visual ; cd:authoredResource true .
+  ex:eglv-step-03 a cd:PathStep ; cd:position 3 ; cd:usesScene ex:eglv-03-messkette-scene ;
+    cd:usesResource ex:eglv-03-messkette-heading, ex:eglv-03-messkette-visual ; cd:authoredResource true .
+  ex:eglv-step-04 a cd:PathStep ; cd:position 4 ; cd:usesScene ex:eglv-04-auswertungswege-scene ;
+    cd:usesResource ex:eglv-04-auswertungswege-heading, ex:eglv-04-auswertungswege-visual ; cd:authoredResource true .
+  ex:eglv-step-04a a cd:PathStep ; cd:position 5 ; cd:usesScene ex:eglv-04a-nts-datenprozessierung-scene ;
+    cd:usesResource ex:eglv-04a-nts-datenprozessierung-heading, ex:eglv-04a-nts-datenprozessierung-visual ; cd:authoredResource true .
+  ex:eglv-step-05 a cd:PathStep ; cd:position 14 ; cd:usesScene ex:eglv-05-zulauf-scene ;
+    cd:usesResource ex:eglv-05-zulauf-heading, ex:eglv-05-zulauf-visual ; cd:authoredResource true .
+  ex:eglv-step-06 a cd:PathStep ; cd:position 15 ; cd:usesScene ex:eglv-06-messwerte-scene ;
+    cd:usesResource ex:eglv-06-messwerte-heading, ex:eglv-06-messwerte-visual ; cd:authoredResource true .
+  ex:eglv-step-06a a cd:PathStep ; cd:position 16 ; cd:usesScene ex:eglv-06a-profilvergleich-scene ;
+    cd:usesResource ex:eglv-06a-profilvergleich-heading, ex:eglv-06a-profilvergleich-visual ; cd:authoredResource true .
+  ex:eglv-step-07 a cd:PathStep ; cd:position 13 ; cd:usesScene ex:eglv-07-nts-anwendungen-scene ;
+    cd:usesResource ex:eglv-07-nts-anwendungen-heading, ex:eglv-07-nts-anwendungen-visual ; cd:authoredResource true .
+  ex:eglv-step-09 a cd:PathStep ; cd:position 6 ; cd:usesScene ex:eglv-09-softwarevergleich-scene ;
+    cd:usesResource ex:eglv-09-softwarevergleich-heading, ex:eglv-09-softwarevergleich-visual ; cd:authoredResource true .
+  ex:eglv-step-09a a cd:PathStep ; cd:position 7 ; cd:usesScene ex:eglv-09a-mz-unsicherheit-scene ;
+    cd:usesResource ex:eglv-09a-mz-unsicherheit-heading, ex:eglv-09a-mz-unsicherheit-visual ; cd:authoredResource true .
+  ex:eglv-step-10 a cd:PathStep ; cd:position 8 ; cd:usesScene ex:eglv-10-qalgorithms-scene ;
+    cd:usesResource ex:eglv-10-qalgorithms-heading, ex:eglv-10-qalgorithms-visual ; cd:authoredResource true .
+  ex:eglv-step-10a a cd:PathStep ; cd:position 9 ; cd:usesScene ex:eglv-10a-qalgorithms-methoden-scene ;
+    cd:usesResource ex:eglv-10a-qalgorithms-methoden-heading, ex:eglv-10a-qalgorithms-methoden-visual ; cd:authoredResource true .
+  ex:eglv-step-11 a cd:PathStep ; cd:position 10 ; cd:usesScene ex:eglv-11-peakqualitaet-scene ;
+    cd:usesResource ex:eglv-11-peakqualitaet-heading, ex:eglv-11-peakqualitaet-visual ; cd:authoredResource true .
+  ex:eglv-step-11a a cd:PathStep ; cd:position 11 ; cd:usesScene ex:eglv-11a-featureliste-scene ;
+    cd:usesResource ex:eglv-11a-featureliste-heading, ex:eglv-11a-featureliste-visual ; cd:authoredResource true .
+  ex:eglv-step-12 a cd:PathStep ; cd:position 12 ; cd:usesScene ex:eglv-12-qalgorithms-ausblick-scene ;
+    cd:usesResource ex:eglv-12-qalgorithms-ausblick-heading, ex:eglv-12-qalgorithms-ausblick-visual ; cd:authoredResource true .
+  ex:eglv-step-15 a cd:PathStep ; cd:position 17 ; cd:usesScene ex:eglv-15-zeitreihe-scene ;
+    cd:usesResource ex:eglv-15-zeitreihe-heading, ex:eglv-15-zeitreihe-visual ; cd:authoredResource true .
+  ex:eglv-step-15a a cd:PathStep ; cd:position 18 ; cd:usesScene ex:eglv-15a-netzwerk-trends-scene ;
+    cd:usesResource ex:eglv-15a-netzwerk-trends-heading, ex:eglv-15a-netzwerk-trends-visual ; cd:authoredResource true .
+  ex:eglv-step-16 a cd:PathStep ; cd:position 19 ; cd:usesScene ex:eglv-16-oxidation-scene ;
+    cd:usesResource ex:eglv-16-oxidation-heading, ex:eglv-16-oxidation-visual ; cd:authoredResource true .
+  ex:eglv-step-16a a cd:PathStep ; cd:position 20 ; cd:usesScene ex:eglv-16a-volcano-scene ;
+    cd:usesResource ex:eglv-16a-volcano-heading, ex:eglv-16a-volcano-visual ; cd:authoredResource true .
+  ex:eglv-step-16b a cd:PathStep ; cd:position 21 ; cd:usesScene ex:eglv-16b-pca-scene ;
+    cd:usesResource ex:eglv-16b-pca-heading, ex:eglv-16b-pca-visual ; cd:authoredResource true .
+  ex:eglv-step-16c a cd:PathStep ; cd:position 22 ; cd:usesScene ex:eglv-16c-ergebnisse-scene ;
+    cd:usesResource ex:eglv-16c-ergebnisse-heading, ex:eglv-16c-ergebnisse-visual ; cd:authoredResource true .
+  ex:eglv-step-16d a cd:PathStep ; cd:position 23 ; cd:usesScene ex:eglv-16d-ml-einstieg-scene ;
+    cd:usesResource ex:eglv-16d-ml-einstieg-heading, ex:eglv-16d-ml-einstieg-visual ; cd:authoredResource true .
+  ex:eglv-step-16e a cd:PathStep ; cd:position 24 ; cd:usesScene ex:eglv-16e-ml-zufallstreffer-scene ;
+    cd:usesResource ex:eglv-16e-ml-zufallstreffer-heading, ex:eglv-16e-ml-zufallstreffer-visual ; cd:authoredResource true .
+  ex:eglv-step-17 a cd:PathStep ; cd:position 25 ; cd:usesScene ex:eglv-17-ml-peakpruefung-scene ;
+    cd:usesResource ex:eglv-17-ml-peakpruefung-heading, ex:eglv-17-ml-peakpruefung-visual ; cd:authoredResource true .
+  ex:eglv-step-17a a cd:PathStep ; cd:position 26 ; cd:usesScene ex:eglv-17a-ml-profile-scene ;
+    cd:usesResource ex:eglv-17a-ml-profile-heading, ex:eglv-17a-ml-profile-visual ; cd:authoredResource true .
+  ex:eglv-step-17a2 a cd:PathStep ; cd:position 27 ; cd:usesScene ex:eglv-17a2-ml-random-forest-scene ;
+    cd:usesResource ex:eglv-17a2-ml-random-forest-heading, ex:eglv-17a2-ml-random-forest-visual ; cd:authoredResource true .
+  ex:eglv-step-17b a cd:PathStep ; cd:position 28 ; cd:usesScene ex:eglv-17b-ml-grenzen-scene ;
+    cd:usesResource ex:eglv-17b-ml-grenzen-heading, ex:eglv-17b-ml-grenzen-visual ; cd:authoredResource true .
+  ex:eglv-step-kernaussagen a cd:PathStep ; cd:position 29 ; cd:usesScene ex:eglv-28-kernaussagen-scene ;
+    cd:usesResource ex:eglv-28-kernaussagen-heading, ex:eglv-28-kernaussagen-visual ; cd:authoredResource true .
+  ex:eglv-step-22 a cd:PathStep ; cd:position 30 ; cd:usesScene ex:eglv-22-quellen-scene ;
+    cd:usesResource ex:eglv-22-quellen-heading, ex:eglv-22-quellen-visual ; cd:authoredResource true .
+  ex:eglv-step-leitfaden a cd:PathStep ; cd:position 31 ; cd:usesScene ex:eglv-18a-nts-leitfaden-scene ;
+    cd:usesResource ex:eglv-18a-nts-leitfaden-heading, ex:eglv-18a-nts-leitfaden-visual ; cd:authoredResource true .
+  ex:eglv-step-dank a cd:PathStep ; cd:position 32 ; cd:usesScene ex:eglv-29-dank-scene ;
+    cd:usesResource ex:eglv-29-dank-heading, ex:eglv-29-dank-visual ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-01-titel> {
+  ex:eglv-01-titel-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:presentationTitleOf ex:talk-eglv-forum-wissen-2026 ;
+    cd:hasSceneItem ex:eglv-01-titel-heading-item, ex:eglv-01-titel-caption-item ;
+    cd:narration "00:00–00:30\n\nGuten Morgen! Wie kommen wir bei der Überwachung eines Gewässers von einzelnen Messungen zu einer konkreten Frage für die nächste Untersuchung? Ich stelle mich kurz vor, dann steigen wir mit einer Probenahme am Fluss ein."@de ;
+    cd:authoredResource true .
+  ex:eglv-01-titel-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:talk-eglv-forum-wissen-2026 ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-01-titel-caption-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-title-caption ;
+    cd:communicativeRole cd:StatementRole ; cd:selectionPath "cd:body" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-02-gerrit-iac> {
+  ex:eglv-02-gerrit-iac-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-02-gerrit-iac-heading-item, ex:eglv-02-gerrit-iac-visual-item ;
+    cd:narration "00:30–01:30\n\nIch bin Gerrit Renner. Neben meinem Studium habe ich bei Currenta eine Ausbildung zum Chemikanten gemacht. Danach habe ich Angewandte Chemie mit Schwerpunkt Instrumentelle Analytik und Laboratoriumsmanagement studiert und 2020 in instrumenteller analytischer Chemie promoviert. An der Universität Duisburg-Essen leite ich die Forschungsgruppe Analytical Data Science. Die Gruppe gehört zur Abteilung Instrumentelle Analytische Chemie (IAC) an der Fakultät für Chemie. In der IAC entwickeln wir Methoden für die Wasser- und Umweltanalytik, etwa für Spurenstoffe und oxidative Behandlungsprozesse. In Analytical Data Science befassen wir uns speziell mit der automatisierten und standardisierten Prozessierung und Auswertung analytischer Messdaten. Jetzt stellen wir uns ein Fließgewässer vor, das regelmäßig überwacht werden soll."@de ;
+    cd:authoredResource true .
+  ex:eglv-02-gerrit-iac-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-02-gerrit-iac-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-02-gerrit-iac-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-02-gerrit-iac-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-03-messkette> {
+  ex:eglv-03-messkette-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-03-messkette-heading-item, ex:eglv-03-messkette-visual-item ;
+    cd:narration "01:30–03:00\n\nStellen wir uns vor, wir wollen wissen, wie sich ein Fließgewässer chemisch verändert. Klick 1: Wir nehmen in regelmäßigen Abständen Proben. Die Wochentage sind im Bild nur ein Beispiel. Probenahmestelle, Zeitpunkt und Probenart bestimmen, welche Veränderung wir überhaupt erfassen können. Klick 2: Die Proben kommen ins Labor und werden für die Fragestellung aufbereitet, etwa filtriert, wenn der gelöste Anteil untersucht werden soll. Klick 3: In der Flüssigchromatographie werden Bestandteile der Probe zeitlich getrennt. Das hochauflösende Massenspektrometer zeichnet Ionensignale auf. Klick 4: Jetzt haben wir einen digitalen Datensatz für jede Probe. Welche Aussage sich daraus gewinnen lässt, hängt davon ab, wonach und wie wir suchen."@de ;
+    cd:authoredResource true .
+  ex:eglv-03-messkette-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-03-messkette-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-03-messkette-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-03-messkette-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-04-auswertungswege> {
+  ex:eglv-04-auswertungswege-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-04-auswertungswege-heading-item, ex:eglv-04-auswertungswege-visual-item ;
+    cd:narration "03:00–05:15\n\nAlle drei Wege setzen voraus, dass das Messverfahren die betreffenden Signale erfassen kann. Bei der Target-Analyse sind die Analyten vorab definiert. Referenzstandards stützen den Nachweis. In der Skizze stocken wir die Probe mit dem Referenzstandard auf. Der Zielpeak wird bei derselben Retentionszeit höher. Eine geeignete Kalibrierung ermöglicht die Quantifizierung. Klick 1: Beim Suspect-Screening ist die Kandidatenliste vorab bekannt. Auch ohne passende Standards kann man zum Beispiel anhand exakter Masse und, sofern verfügbar, Fragmentinformationen nach plausiblen Treffern suchen. Die Zuordnung bleibt zunächst vorläufig. Eine verlässliche substanzspezifische Quantifizierung ist ohne geeignete Kalibrierung in diesem Beispiel nicht vorgesehen. Klick 2: Beim Non-Target-Screening kann man das Gesamtmuster der erfassten Signale als chemischen Fingerabdruck betrachten. Der Vergleich mehrerer Proben hilft, ähnliche Muster oder ungewöhnliche Veränderungen zu finden. Alternativ oder anschließend kann man auffällige Signale mit großen Stoff- und Spektrendatenbanken abgleichen. So erhält man Hinweise auf Kandidaten, die vorher nicht festgelegt waren. Eine Datenbankübereinstimmung ist eine mögliche Zuordnung. Für den nächsten Praxisfall reicht zunächst der Mustervergleich. Vorher schauen wir uns an, wie aus den vielen Rohpunkten eine Feature-Liste entsteht."@de ;
+    cd:authoredResource true .
+  ex:eglv-04-auswertungswege-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-04-auswertungswege-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-04-auswertungswege-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-04-auswertungswege-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-04a-nts-datenprozessierung> {
+  ex:eglv-04a-nts-datenprozessierung-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-04a-nts-datenprozessierung-heading-item, ex:eglv-04a-nts-datenprozessierung-visual-item ;
+    cd:narration "05:15–07:00\n\nWir beginnen mit der Datenprozessierung einer Orbitrap-Messung aus der Warburg-Studie von Lotta Hohrenk-Danzouma. Die mzML-Datei enthält rund 51 Millionen MS1-Profilpunkte mit m/z, Retentionszeit und Intensität. Klick 1: qAlgorithms mit Beiträgen von Max Reuschenbach und Daniel Höhn verdichtet HRMS-Profile zu 2,94 Millionen Centroiden. Klick 2: qBinning verbindet Centroiden mit ähnlichem m/z über mehrere Scans. In 34 346 Ionenspuren bleiben 1,38 Millionen Centroiden. Klick 3: qPeaks verdichtet chromatographische Peakprofile zu rund 59 000 Einträgen. Klick 4: Wir exportieren m/z, Retentionszeit und Fläche als Feature-Liste für den Probenvergleich. Klick 5: Links sehen wir die dicht belegten Rohdaten, rechts die Centroiden. Die Farbe zeigt, wie viele Punkte in eine Rasterzelle fallen. Klick 6: Rechts bleiben die Centroiden, die Ionenspuren zugeordnet sind. Klick 7: Jetzt sehen wir die Einträge der Feature-Liste. Die Rohdaten links und die Achsen bleiben zum Vergleich gleich. Klick 8: Für dieses Beispiel betrachten wir die Features im markierten Retentionszeitfenster von etwa 10 bis 27 Minuten. Die Auswahl hängt von der Messmethode und der Fragestellung ab. Wie vergleichbar sind solche Listen, wenn wir dieselben Rohdaten in verschiedenen Programmen auswerten?\n\nZum Lauf: Hyperbolisches Modell im Benchmark-Modus, 5 400 Einträge als nicht aufgelöste Signalbeschreibungen markiert."@de ; cd:authoredResource true .
+  ex:eglv-04a-nts-datenprozessierung-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-04a-nts-datenprozessierung-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:eglv-04a-nts-datenprozessierung-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-04a-nts-datenprozessierung-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-05-zulauf> {
+  ex:eglv-05-zulauf-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-05-zulauf-heading-item, ex:eglv-05-zulauf-visual-item ;
+    cd:narration "14:00–15:15\n\nReyhaneh Armin und das Team haben einen chemischen Industriepark untersucht. Die Abwässer der Betriebe laufen über mehrere Sammelknoten zum gemeinsamen Zulauf IN vor der Kläranlage. Hier sind die Stränge und Knoten aus der Studie schematisch skizziert. Klick 1: Für die Betriebsfingerabdrücke wurden je Betrieb drei aufeinanderfolgende 24-Stunden-Mischproben getrennt gesammelt. Am gemeinsamen Zulauf waren es sieben 24-Stunden-Mischproben. Eine zusätzliche Probe kam vom Knoten D. Klick 2: Die Featureliste im Zulauf muss nicht der Vereinigung der Betriebslisten entsprechen. Im Kanal können Abwässer weiterreagieren, und es können Transformationsprodukte entstehen. Verdünnung oder schwankende Einträge können ebenfalls Unterschiede verursachen. Deshalb suchen wir unter den Zulaufsignalen nach gemeinsamen zeitlichen Mustern."@de ;
+    cd:authoredResource true .
+  ex:eglv-05-zulauf-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-05-zulauf-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-05-zulauf-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-05-zulauf-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-06-messwerte> {
+  ex:eglv-06-messwerte-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-06-messwerte-heading-item, ex:eglv-06-messwerte-visual-item ;
+    cd:narration "15:15–16:15\n\nJeder Punkt steht für die Intensität eines Features in einer 24-Stunden-Mischprobe. E11-10 wurde über m/z und Retentionszeit im Fingerabdruck von Betrieb E11 gefunden. Die Kurven sind aus der Veröffentlichung näherungsweise abgelesen und jeweils auf ihr eigenes Maximum skaliert. Klick 1: Un-47 wurde am Zulauf gefunden, ließ sich aber keinem Betriebsfingerabdruck zuordnen. Beide Profile fallen an Tag sechs und steigen an Tag sieben. Auf der nächsten Folie schauen wir, wie sich der Gleichlauf in eine Zahl übersetzen lässt."@de ;
+    cd:authoredResource true .
+  ex:eglv-06-messwerte-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-06-messwerte-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-06-messwerte-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-06-messwerte-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-06a-profilvergleich> {
+  ex:eglv-06a-profilvergleich-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-06a-profilvergleich-heading-item, ex:eglv-06a-profilvergleich-visual-item ;
+    cd:narration "16:15–17:05\n\nWir vergleichen je zwei Tageswerte aus derselben Probe. Klick 1: Für Spearman bekommt der kleinste Tageswert jedes Profils Rang eins, der größte Rang sieben. Dann korrelieren wir die beiden Rangreihen. Bei diesem Beispiel tauschen nur die Tage eins und sechs die Plätze. Klick 2: Eine zweite Möglichkeit ist, die Änderung vom Vortag zu berechnen und die sechs Änderungen paarweise zu korrelieren. Hier zeigen beide Beispiele einen starken Gleichlauf. Die Zahlen sind Beispielrechnungen aus den abgelesenen Werten. Reys Studie beschreibt für das Netz Korrelationen der Intensitätsprofile und zeichnet Kanten oberhalb von 0,7."@de ;
+    cd:authoredResource true .
+  ex:eglv-06a-profilvergleich-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-06a-profilvergleich-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-06a-profilvergleich-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-06a-profilvergleich-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-07-nts-anwendungen> {
+  ex:eglv-07-nts-anwendungen-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-07-nts-anwendungen-heading-item, ex:eglv-07-nts-anwendungen-visual-item ;
+    cd:narration "13:45–14:00\n\nJetzt geht es darum, welche Entscheidungen man mit solchen Featurelisten unterstützen kann. Zuerst suchen wir die Herkunft eines auffälligen Signals im Kanalnetz. Danach vergleichen wir Signale vor und nach einer Behandlung."@de ;
+    cd:authoredResource true .
+  ex:eglv-07-nts-anwendungen-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-07-nts-anwendungen-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-07-nts-anwendungen-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-07-nts-anwendungen-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-09-softwarevergleich> {
+  ex:eglv-09-softwarevergleich-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-09-softwarevergleich-heading-item, ex:eglv-09-softwarevergleich-visual-item ;
+    cd:narration "07:00–08:00\n\nLotta Hohrenk-Danzouma und ihre Koautoren prozessierten dieselben Umweltproben in vier Programmen. Klick 1: Wir lesen jede Zeile relativ zur Liste dieses Programms. In den vollständigen Listen der sechs Fließgewässerproben waren 8 bis 12 % in allen vier Programmen vertreten. Klick 2: Bei den 100 intensivsten Features lag der Anteil ebenfalls bei 10 %. Hier kommen drei Kläranlagenablaufproben hinzu. Klick 3: Selbst für diese intensiven Signale ist die Übereinstimmung gering. Unterschiede bei Replikat- und Blindprobenfiltern waren eine beobachtete Ursache. Die Ergebnisse zeigen, warum dokumentierte und überprüfbare Auswerteschritte für vergleichbares NTS wichtig sind. Schauen wir uns eine Entscheidung an, die bei jedem Listenvergleich wiederkehrt. Wann passen zwei Features zusammen?"@de ;
+    cd:authoredResource true .
+  ex:eglv-09-softwarevergleich-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-09-softwarevergleich-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-09-softwarevergleich-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-09-softwarevergleich-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-09a-mz-unsicherheit> {
+  ex:eglv-09a-mz-unsicherheit-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-09a-mz-unsicherheit-heading-item, ex:eglv-09a-mz-unsicherheit-visual-item ;
+    cd:narration "08:00–08:30\n\nWir vergleichen je ein Feature aus zwei Programmen. Könnten beide vom gleichen Stoff stammen? Der Abstand der m/z-Schätzwerte ist links und rechts derselbe. Links ist er im Verhältnis zur Unsicherheit groß. Rechts sind die beiden Werte bei größerer Unsicherheit miteinander vereinbar. Für die Stoffidentität zählen weitere Hinweise wie Retentionszeit und MS/MS. Klick 1: In Feature-Listen fehlt oft die Unsicherheit der m/z-Schätzung. Blenden wir sie aus, sehen beide Fälle gleich aus. Genau dort setzt qAlgorithms an und schätzt Unsicherheiten bereits bei der Datenprozessierung."@de ;
+    cd:authoredResource true .
+  ex:eglv-09a-mz-unsicherheit-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-09a-mz-unsicherheit-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-09a-mz-unsicherheit-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-09a-mz-unsicherheit-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-10-qalgorithms> {
+  ex:eglv-10-qalgorithms-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-10-qalgorithms-heading-item, ex:eglv-10-qalgorithms-visual-item ;
+    cd:narration "08:30–09:40\n\nBei qAlgorithms denken wir die gesamte Datenprozessierung als Schätzkette. Gemessene Profilpunkte liefern geschätzte Zentroiden. Aus diesen bilden wir eine Ionenspur, also ein extrahiertes Ionenchromatogramm. Die Zuordnung ist bereits eine statistische Entscheidung. Erst darin schätzen wir den chromatographischen Peak und damit das Feature. Klick 1: Unser erstes Ziel ist, in jedem Schritt zu erfassen, wie gut das Ergebnis durch die Daten gestützt ist. Die Unsicherheit der m/z-Schätzung verwenden wir schon bei der Bildung der Ionenspur. Der Peakfit liefert eigene Unsicherheiten, etwa für Lage und Fläche. Klick 2: Viele Einstellungen können die Feature-Liste verändern, etwa Massentoleranzen, Intensitätsschwellen und Peakbreiten. Ein öffentliches MZmine-Batch-Beispiel enthält über die ganze Kette 272 Parametereinträge, einschließlich Vorgaben und Ausgabeeinstellungen. Das zweite Ziel sind Algorithmen ohne manuell einstellbare Verarbeitungsparameter. Die Entscheidungen sollen aus der Streuung und den geschätzten Unsicherheiten der Daten folgen."@de ;
+    cd:authoredResource true .
+  ex:eglv-10-qalgorithms-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-10-qalgorithms-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-10-qalgorithms-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-10-qalgorithms-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-10a-qalgorithms-methoden> {
+  ex:eglv-10a-qalgorithms-methoden-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-10a-qalgorithms-methoden-heading-item, ex:eglv-10a-qalgorithms-methoden-visual-item ;
+    cd:narration "09:40–11:30\n\nDie Ionenspur ist das Beispiel aus dem Environmental-Health-Talk. Klick 1: Das Fenster gleitet über die Messpunkte. Der lineare Rechenkern berechnet an jeder Fensterposition einen lokalen Peakfit. Klick 2: Die zwei ausgewählten Fits sind hervorgehoben, je einer pro Peak. Klick 3: Die Modelle liefern Position, Form und Fläche der Peaks. Aus der Streuung der Punkte um den Fit lassen sich die Unsicherheiten dieser Schätzungen ableiten. Gestrichelte Linien zeigen, wo der Fit außerhalb seines Fensters fortgeführt wird. Klick 4: Bei qBinning fragen wir, wie groß die größte Nachbarlücke wäre, wenn alle Zentroiden aus einer Normalverteilung stammen. Wir ziehen gleich viele Punkte, sortieren nach m/z und merken die größte Lücke. Klick 5: Nach 10 000 Wiederholungen sehen wir, wie häufig welche Maximallücken auftreten. Klick 6: Im Lehrbeispiel liegen 95 Prozent der Werte links der Grenze. Die Implementierung verwendet eine Kalibrierung am 99. Perzentil. Die beobachtete Maximallücke liegt über der Beispielgrenze. Klick 7: Wir trennen an der Lücke und testen beide Teilgruppen mit Grenzen für ihre jeweilige Punktzahl. Klick 8: Nach dem zweiten Schnitt bleibt in keiner Gruppe eine Lücke über der Grenze. Über die Retentionszeit geordnet ergeben die Gruppen Ionenspuren."@de ;
+    cd:authoredResource true .
+  ex:eglv-10a-qalgorithms-methoden-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-10a-qalgorithms-methoden-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-10a-qalgorithms-methoden-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-10a-qalgorithms-methoden-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-11-peakqualitaet> {
+  ex:eglv-11-peakqualitaet-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-11-peakqualitaet-heading-item, ex:eglv-11-peakqualitaet-visual-item ;
+    cd:narration "11:30–12:15\n\nLinks zuerst nur Messpunkte. Klick 1: Die zweite Reihe streut deutlich stärker. Klick 2: Modelle und farbige Flächen einblenden. Die Streuung um das Modell wirkt sich auf die Unsicherheit der geschätzten Fläche aus. Die Farben zeigen die geschätzte Fläche. Klick 3: Der Qualitätswert gibt für diesen Verarbeitungsschritt Auskunft über die analytische Verlässlichkeit. Die Unsicherheit der Peakfläche betrifft diesen letzten Fit. Unsicherheiten aus früheren Schritten bleiben für die gesamte Beurteilung relevant. Auf der nächsten Folie sehen wir, wie diese Informationen in der Featureliste stehen."@de ;
+    cd:authoredResource true .
+  ex:eglv-11-peakqualitaet-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-11-peakqualitaet-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-11-peakqualitaet-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-11-peakqualitaet-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-11a-featureliste> {
+  ex:eglv-11a-featureliste-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-11a-featureliste-heading-item, ex:eglv-11a-featureliste-visual-item ;
+    cd:narration "12:15–12:45\n\nJede Zeile steht für ein Feature. Retentionszeit, m/z und Fläche reichen für viele erste Vergleiche. Klick 1: qAlgorithms exportiert zusätzlich die Koeffizienten des Peakmodells und Unsicherheiten, hier für Retentionszeit, m/z und Fläche. So lassen sich Features anhand ihrer Schätzpräzision beurteilen. Die Zahlen sind fiktiv. Im nächsten Block geht es darum, wie wir solche Ergebnisse für den Routineeinsatz prüfen."@de ;
+    cd:authoredResource true .
+  ex:eglv-11a-featureliste-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-11a-featureliste-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-11a-featureliste-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-11a-featureliste-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-12-qalgorithms-ausblick> {
+  ex:eglv-12-qalgorithms-ausblick-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-12-qalgorithms-ausblick-heading-item, ex:eglv-12-qalgorithms-ausblick-visual-item ;
+    cd:narration "12:45–13:45\n\nDaniel und Max haben mit uns den automatisierten Workflow als Poster vorgestellt. Das hyperbolische Peakmodell ist eine alternative Form, die wir unter denselben Bedingungen wie das quadratische Modell prüfen. Die blaue Kurve zeigt, wie flexibel das hyperbolische Modell eine breitere linke oder rechte Peakflanke abbildet. Klick 1: Für qPattern interessiert uns, ob chromatographische Signale zeitlich dieselbe Form haben, auch wenn sie unterschiedlich intensiv sind. Hier liegen fünf Spuren auf derselben Basislinie und ihre Peaks zur selben Zeit. Im wandernden Fenster passen wir sie parallel an. Solche ähnlichen Profile können bei der Gruppierung helfen. Klick 2: Für Vergleichsstudien erzeugen wir einen synthetischen Datensatz, bei dem die eingebauten Features samt Position und Fläche bekannt sind. Diese Ground-Truth-Featureliste dient als Referenz, um verschiedene Arbeitsabläufe unter denselben Bedingungen zu vergleichen. Als Nächstes schauen wir, was man mit Feature-Listen praktisch untersuchen kann."@de ;
+    cd:authoredResource true .
+  ex:eglv-12-qalgorithms-ausblick-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-12-qalgorithms-ausblick-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-12-qalgorithms-ausblick-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-12-qalgorithms-ausblick-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-15-zeitreihe> {
+  ex:eglv-15-zeitreihe-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-15-zeitreihe-heading-item, ex:eglv-15-zeitreihe-visual-item ;
+    cd:narration "17:05–18:45\n\nWir beginnen mit drei schematischen Profilen, deren Marker über die Betriebsfingerabdrücke E11 zugeordnet sind. Klick 1: Wir legen die Kurven jeweils zu zweit übereinander. Die Tabelle bekommt für jedes Paar einen Abstand. Im Beispiel ist das eins minus Pearson-Korrelation. Kleine Werte stehen für ähnliche Profile. Wir lesen die Zeilen einzeln aus. Unter 0,30 bekommt das Paar eine Kante. Das entspricht einem Korrelationskoeffizienten über 0,7, der Schwelle im Studiennetz. Klick 2: Un-47 hat zunächst keine Herkunft im Betriebsabgleich. Seine Korrelation mit mehreren E11-Markern macht E11 zu einer plausiblen Spur. Klick 3: Bei Un-69 fehlen solche starken Verbindungen. Klick 4: Im größeren Ausschnitt stehen weitere Betriebsgruppen und Signale zunächst offener Herkunft. Die Studie betrachtete 75 priorisierte Features. Die Kanten helfen, die nächste Probe zu planen. Auf der nächsten Folie ergänzen wir die Art der zeitlichen Veränderung."@de ;
+    cd:authoredResource true .
+  ex:eglv-15-zeitreihe-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-15-zeitreihe-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-15-zeitreihe-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-15-zeitreihe-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-15a-netzwerk-trends> {
+  ex:eglv-15a-netzwerk-trends-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-15a-netzwerk-trends-heading-item, ex:eglv-15a-netzwerk-trends-visual-item ;
+    cd:narration "18:45–19:25\n\nPurschke und Vosough haben Zeittrends priorisiert. Die Arbeit von Armin und Vosough untersuchte auch kurze und episodische Profile. Daraus nehmen wir vier anschauliche Verlaufstypen für diese Konzeptskizze. Klick 1: Die Kanten bleiben ein Maß für Profilähnlichkeit. Die Knotenfarbe zeigt, wie das einzelne Signal im jüngsten Messfenster verläuft. Klick 2: Im fiktiven Beispiel steigen drei zugeordnete E11-Marker und Un-47 gleichzeitig an. Das ist eine Prüfpriorität für Betriebsdaten und Nachproben. Für Aussagen über eingeleitete Frachten braucht es Konzentrationen und Durchfluss. Jetzt wechseln wir zur Abwasserbehandlung."@de ;
+    cd:authoredResource true .
+  ex:eglv-15a-netzwerk-trends-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-15a-netzwerk-trends-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-15a-netzwerk-trends-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-15a-netzwerk-trends-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-16-oxidation> {
+  ex:eglv-16-oxidation-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-16-oxidation-heading-item, ex:eglv-16-oxidation-visual-item ;
+    cd:narration "19:25–20:10\n\nWir wollen wissen, welche Signale sich durch eine Behandlung verändern. Das Beispiel stammt aus einer neunwöchigen Studie von Felix Drees, Max Reuschenbach und dem Team. Klick 1: Aus demselben behandelten Teilstrom werden vor und nach der Oxidation Proben genommen. Man wiederholt den Vergleich über mehrere Chargen. Klick 2: LC-HRMS liefert viele Signale pro Probe. Nach dem Abgleich verfolgen wir dieselben Features vor und nach der Behandlung. In der Skizze sinkt A, B bleibt ähnlich und C steigt. Wie erkennen wir solche Änderungen bei vielen Features auf einmal?"@de ;
+    cd:authoredResource true .
+  ex:eglv-16-oxidation-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-16-oxidation-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-16-oxidation-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-16-oxidation-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-16a-volcano> {
+  ex:eglv-16a-volcano-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-16a-volcano-heading-item, ex:eglv-16a-volcano-visual-item ;
+    cd:narration "20:10–20:55\n\nFür jedes Feature vergleichen wir die mittleren Peakflächen der Vorher- und Nachherproben. Auf der waagerechten Achse steht das Verhältnis als Zweierlogarithmus. Links wird ein Signal schwächer, rechts stärker. Je höher, desto kleiner ist der für Mehrfachtests korrigierte p-Wert. Klick 1: In der Studie galten eine Änderung um mehr als Faktor zwei und ein korrigierter p-Wert unter 0,05 als auffällig. Klick 2: Oben rechts liegen zunehmende Signale. Beispiel C ist nach der Behandlung stärker. Klick 3: Oben links liegen abnehmende Signale. Beispiel A ist nach der Behandlung schwächer. Klick 4: Im mittleren und unteren Bereich erfüllen die Punkte mindestens eines der beiden Kriterien nicht. Beispiel B liegt nahe bei null. Diese übrigen Signale fassen wir als Signale ohne klare Änderung zusammen."@de ;
+    cd:authoredResource true .
+  ex:eglv-16a-volcano-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-16a-volcano-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-16a-volcano-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-16a-volcano-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-16b-pca> {
+  ex:eglv-16b-pca-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-16b-pca-heading-item, ex:eglv-16b-pca-visual-item ;
+    cd:narration "20:55–21:40\n\nJetzt drehen wir die Perspektive um. Jede Zeile ist eine Probe, jede Spalte ein Feature. Die Peakflächen ergeben zusammen den chemischen Fingerabdruck. Klick 1: Die Hauptkomponentenanalyse fasst diese vielen Werte auf wenigen Achsen zusammen. Jetzt steht jeder Punkt für eine Probe. Klick 2: Im Beispiel liegen Vorherproben beieinander und Nachherproben bilden eine eigene Gruppe. Drees und Kollegen sahen eine Trennung vor und nach der Oxidation. Die Lage der Gruppen zeigt, ob sich die Proben insgesamt unterscheiden. Welche Signale daran beteiligt sind, prüfen wir separat."@de ;
+    cd:authoredResource true .
+  ex:eglv-16b-pca-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-16b-pca-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-16b-pca-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-16b-pca-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-16c-ergebnisse> {
+  ex:eglv-16c-ergebnisse-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-16c-ergebnisse-heading-item, ex:eglv-16c-ergebnisse-visual-item ;
+    cd:narration "21:40–22:25\n\nVon vielen Features wurde das Signal im Ablauf schwächer oder war nicht mehr messbar. Unsere drei Beispielsignale zeigen, wie man den Verlauf durch die Behandlung verfolgt. Klick 1: C wird direkt nach der Oxidation stärker. So bekommen wir einen Kandidaten für ein Transformationsprodukt. Klick 2: Einige solche Kandidaten blieben in der Studie auch nach der Biologie messbar. Damit entsteht eine konkrete Frage für die Nachuntersuchung. Wir prüfen die Peaks, messen gezielt nach und versuchen, die Verbindung zu identifizieren. Bei Tausenden von Signalen stellt sich die Frage, wo sich solche Prüfungen durch maschinelles Lernen unterstützen lassen."@de ;
+    cd:authoredResource true .
+  ex:eglv-16c-ergebnisse-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-16c-ergebnisse-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-16c-ergebnisse-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-16c-ergebnisse-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-16d-ml-einstieg> {
+  ex:eglv-16d-ml-einstieg-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-16d-ml-einstieg-heading-item, ex:eglv-16d-ml-einstieg-visual-item ;
+    cd:narration "22:25–22:50\n\nWir haben gesehen, wie viele einzelne Signale im Non-Target-Screening zusammenkommen. Machine Learning kann zum Beispiel Probenmuster erkennen oder auffällige Signale für Nachmessungen priorisieren. Unser Beispiel setzt bei der Qualität der Featureliste an. Wie entstehen Einträge, die wir vor dem Probenvergleich noch prüfen müssen?"@de ;
+    cd:authoredResource true .
+  ex:eglv-16d-ml-einstieg-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-16d-ml-einstieg-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-16d-ml-einstieg-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-16d-ml-einstieg-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-16e-ml-zufallstreffer> {
+  ex:eglv-16e-ml-zufallstreffer-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-16e-ml-zufallstreffer-heading-item, ex:eglv-16e-ml-zufallstreffer-visual-item ;
+    cd:narration "22:50–23:30\n\nEine Featureliste enthält zunächst Kandidaten aus der Peakerkennung. Links ist oben ein idealisierter chromatographischer Peak zu sehen. Unten entsteht durch zufällige Schwankungen ein lokales Maximum. Klick 1: Ein Peakalgorithmus kann beide für einen Peak halten. Für beide stehen dann m/z und Retentionszeit in der Liste. Klick 2: Eine Featureliste kann Zehntausende solcher Einträge enthalten. Wie finden wir heraus, welche davon echte chromatographische Peaks sind? Eine plausible Peakform ist der erste Anhaltspunkt für die weitere Auswertung."@de ;
+    cd:authoredResource true .
+  ex:eglv-16e-ml-zufallstreffer-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-16e-ml-zufallstreffer-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-16e-ml-zufallstreffer-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-16e-ml-zufallstreffer-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-17-ml-peakpruefung> {
+  ex:eglv-17-ml-peakpruefung-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-17-ml-peakpruefung-heading-item, ex:eglv-17-ml-peakpruefung-visual-item ;
+    cd:narration "23:30–24:05\n\nVahideh Mahram untersucht diese Frage mit in MZmine erkannten Profilen. Fachleute prüfen die Peakform. Klick 1: Bei Zehntausenden Einträgen kostet eine Einzelprüfung zu viel Zeit. Klick 2: Fachlich bewertete Profile liefern Trainingsbeispiele für einen Random Forest, ein Ensemble von Entscheidungsbäumen. Klick 3: Das Modell kann neue Profile einstufen und unsichere Fälle für die Nachprüfung markieren. Für das Training brauchen wir vergleichbare Profile. Ein Sprachmodell wurde getrennt als verblindete Zweitbewertung mit anonymisierten Profilen erprobt."@de ;
+    cd:authoredResource true .
+  ex:eglv-17-ml-peakpruefung-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-17-ml-peakpruefung-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-17-ml-peakpruefung-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-17-ml-peakpruefung-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-17a-ml-profile> {
+  ex:eglv-17a-ml-profile-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-17a-ml-profile-heading-item, ex:eglv-17a-ml-profile-visual-item ;
+    cd:narration "24:05–24:35\n\nEin Random Forest braucht für jedes Profil dieselben Eingabespalten. Die ursprünglichen Profile unterscheiden sich aber in der Zahl der Messpunkte und in der Position ihres Intensitätsschwerpunkts. Klick 1: Die Kurven werden in der gezeigten Variante entlang der Zeitachse verschoben. Dazu liegt der intensitätsgewichtete Schwerpunkt anschließend auf null. Klick 2: Das Projekt bringt die Profile auf eine gemeinsame Länge und vergleicht direkte Profilwerte mit Merkmalen aus Wavelet- und Fourier-Transformationen. Jede Variante dient als Eingabe für einen Random Forest. Grundlage sind die Folien 7 bis 9 aus Vahideh Mahrams PhD-Seminar im November 2026."@de ;
+    cd:authoredResource true .
+  ex:eglv-17a-ml-profile-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-17a-ml-profile-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-17a-ml-profile-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-17a-ml-profile-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-17a2-ml-random-forest> {
+  ex:eglv-17a2-ml-random-forest-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-17a2-ml-random-forest-heading-item, ex:eglv-17a2-ml-random-forest-visual-item ;
+    cd:narration "24:35–25:15\n\nAus fachlich bewerteten Profilen lernt der Baum Regeln. Klick 1: Die erste Schwelle trennt die Klassen besser. Klick 2: Die nächsten Knoten suchen eigene Kriterien. So werden die Gruppen Schritt für Schritt homogener. Klick 3: Wir zoomen heraus. Die Übersicht zeigt 100 Bäume mit bis zu 100 Ebenen. Die Skala macht sichtbar, wie die vielen Verzweigungen in der Darstellung zusammengedrückt sind. Zufallsauswahlen beim Training führen zu unterschiedlichen Bäumen. Dasselbe Profil kann links oder rechts abbiegen und an verschieden tiefen Endknoten landen. Klick 4: Die Farbe zeigt die Stimme jedes Baums. Der durchlaufene Pfad ist kräftig, die übrigen Äste sind schwach getönt. Petrolblau steht für Peak, Orange für kein Peak. Im Beispiel ergibt die Mehrheit die Einstufung Peak. Wie gut das in der Praxis klappt, zeigt der nächste Test."@de ;
+    cd:authoredResource true .
+  ex:eglv-17a2-ml-random-forest-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-17a2-ml-random-forest-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-17a2-ml-random-forest-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-17a2-ml-random-forest-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-17b-ml-grenzen> {
+  ex:eglv-17b-ml-grenzen-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-17b-ml-grenzen-heading-item, ex:eglv-17b-ml-grenzen-visual-item ;
+    cd:narration "25:15–25:45\n\nIn Vahideh Mahrams vorläufigem Test mit vorbereiteten direkten Profilwerten gab es 1.519 eindeutige Fachurteile. Klick 1: Das Modell übersah 90 von 287 Peaks, also knapp ein Drittel. Klick 2: Es ließ 52 von 1.232 Artefakten als Peak durch, also gut vier Prozent dieser Gruppe. Beide Fehlerraten müssen sich in weiteren Messserien bewähren. Die Testzahlen stammen aus den Folien 9 und 10 ihres PhD-Seminars im November 2026."@de ;
+    cd:authoredResource true .
+  ex:eglv-17b-ml-grenzen-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-17b-ml-grenzen-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-17b-ml-grenzen-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-17b-ml-grenzen-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-18a-nts-leitfaden> {
+  ex:eglv-18a-nts-leitfaden-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-18a-nts-leitfaden-heading-item, ex:eglv-18a-nts-leitfaden-visual-item ;
+    cd:narration "27:30–28:45\n\nDie Ausgabe 2.0 des Fachausschusses von 2025 macht die Schritte aus dem Vortrag konkret. Für eine Monitoringfrage lässt sich damit festlegen, wie Proben und Kontrollmessungen zustande kommen, wie Daten prozessiert werden und welche Angaben in den Analysenbericht gehören. Die Abschnitte zu Peakfinding, Validierung und Qualitätssicherung helfen, den Übergang von einer auffälligen Featureliste zu einem prüfbaren Befund zu planen. Der QR-Code führt zum Original."@de ;
+    cd:authoredResource true .
+  ex:eglv-18a-nts-leitfaden-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-18a-nts-leitfaden-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-18a-nts-leitfaden-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-18a-nts-leitfaden-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-22-quellen> {
+  ex:eglv-22-quellen-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-22-quellen-heading-item, ex:eglv-22-quellen-visual-item ;
+    cd:narration "27:05–27:30\n\nDie Liste verknüpft die Studien und Methoden aus dem Vortrag mit den aktuellen Projektseiten der Programme. Historische Softwareversionen gehören zum jeweiligen Vergleich. Die direkten Quellenlinks stehen im Offline-Paket in Quellen.html."@de ;
+    cd:authoredResource true .
+  ex:eglv-22-quellen-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-22-quellen-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-22-quellen-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-22-quellen-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-28-kernaussagen> {
+  ex:eglv-28-kernaussagen-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-28-kernaussagen-heading-item, ex:eglv-28-kernaussagen-visual-item ;
+    cd:narration "25:45–27:05\n\nZuerst die beiden Fallbeispiele verbinden. Im Zulauf helfen Zeitprofile, auffällige Signale räumlich einzugrenzen. Beim Behandlungsvergleich zeigen chemische Fingerabdrücke, welche Signale sich verändern. Klick 1: Unterschiedliche Programme können aus derselben Messdatei verschiedene Featurelisten erzeugen. Daher müssen Software, Einstellungen, Kriterien und Unsicherheiten nachvollziehbar sein. Klick 2: ML kann die Sichtung vieler Profile unterstützen. Die beiden Fehlerraten zeigen, warum wir die Modelle mit unabhängigen Messserien prüfen."@de ;
+    cd:authoredResource true .
+  ex:eglv-28-kernaussagen-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-28-kernaussagen-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-28-kernaussagen-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-28-kernaussagen-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/scenes/eglv-29-dank> {
+  ex:eglv-29-dank-scene a cd:SceneDefinition ; cd:focusConcept ex:eglv-nts ;
+    cd:hasSceneItem ex:eglv-29-dank-heading-item, ex:eglv-29-dank-visual-item ;
+    cd:narration "28:45–30:00\n\nEGLV und Felix für die Einladung danken und die Mitwirkenden nennen. Den verbleibenden Slot für Fragen öffnen."@de ;
+    cd:authoredResource true .
+  ex:eglv-29-dank-heading-item a cd:SceneItem ; cd:position 1 ; cd:selectsResource ex:eglv-29-dank-heading ;
+    cd:communicativeRole cd:HeadingRole ; cd:selectionPath "skos:prefLabel@de" ;
+    cd:language "de" ; cd:authoredResource true .
+  ex:eglv-29-dank-visual-item a cd:SceneItem ; cd:position 2 ; cd:selectsResource ex:eglv-29-dank-visual ;
+    cd:communicativeRole cd:MediaRole ; cd:selectionPath "cd:uri" ;
+    cd:language "de" ; cd:authoredResource true .
+}

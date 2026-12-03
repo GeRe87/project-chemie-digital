@@ -106,6 +106,39 @@ body[data-presentation-view="deck"] .reveal .slides section { height: 100%; }
 body .reveal .progress { color: #25d9f2; height: 4px; }
 body .reveal .progress > span { background: #25d9f2; box-shadow: 0 0 7px #25d9f2, 0 0 14px #25d9f288; }
 
+/* UDE-Markenhandbuch, p. 9. Scope the palette to the EGLV teaching path. */
+:root:has(body[data-presentation-theme="dark"] .reveal [data-source-path-id="ex:path-talk-eglv-forum-wissen-2026"]) {
+  color-scheme: dark;
+}
+
+:root:has(.reveal [data-source-path-id="ex:path-talk-eglv-forum-wissen-2026"]),
+body:has(.reveal [data-source-path-id="ex:path-talk-eglv-forum-wissen-2026"]) {
+  --pcd-page-bg: light-dark(#ffffff, #0c1728);
+  --pcd-surface: light-dark(#f3f5fb, #192b43);
+  --pcd-surface-strong: light-dark(#ffffff, #203149);
+  --pcd-foreground: light-dark(#142338, #f4f7fd);
+  --pcd-muted: light-dark(#42536c, #c2d0e6);
+  --pcd-border: light-dark(#b9c6d8, #637994);
+  --pcd-accent: light-dark(#004c93, #64a6d9);
+  --pcd-accent-foreground: light-dark(#ffffff, #0c1728);
+  --pcd-focus: light-dark(#782f88, #feca00);
+  --pcd-reveal-background: var(--pcd-page-bg);
+}
+
+body:has(.reveal [data-source-path-id="ex:path-talk-eglv-forum-wissen-2026"]) .reveal {
+  & .scientific-title h1 { color: var(--pcd-accent); }
+  & .scientific-title-logos { border-color: var(--pcd-border); }
+  & .controls, & .progress { color: var(--pcd-accent); }
+  & .progress > span { background: var(--pcd-accent); box-shadow: none; }
+}
+
+.media-reference[data-talk-svg-stages="layers"] { position: relative; }
+.media-reference[data-talk-svg-stages="layers"] > img[data-talk-svg-layer] {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
 /* Classic decks share the viewport with the presentation controls. Reveal's
    default 100vh canvas otherwise starts below the controls and loses its bottom
    edge. Flex sizing keeps the actual available height authoritative, including

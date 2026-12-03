@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title desc">
+<title id="title">Wie ähnlich sind die Zeitprofile?</title>
+<desc id="desc">Zwei aus der Studie abgelesene Intensitätsprofile über sieben Tage. Klick 1 ersetzt die Intensitäten pro Profil durch Ränge und zeigt die Spearman-Korrelation von rund 0,96. Klick 2 zeigt die sechs Änderungen von Tag zu Tag und ihre Pearson-Korrelation. Die Studie setzte im Netz eine Schwelle von 0,7 für Kanten zwischen Profilen.</desc>
+<style><![CDATA[
+  :root {
+    --ink:#142338;--muted:#465a71;--grid:#b9c8da;--paper:#f5f8fc;--canvas:#fff;
+    --blue:#004c93;--blue-bg:#e3eef9;--gold:#805000;--gold-bg:#fff1d3;
+    --violet:#702c84;--violet-bg:#f0e6f6;--green:#1d6d56;--green-bg:#dff2eb;
+    --red:#9b365e;--red-bg:#fae5ef;
+  }
+  @media(prefers-color-scheme:dark) {
+    :root {
+      --ink:#f3f7fd;--muted:#c2cfe4;--grid:#6a7e98;--paper:#182a43;--canvas:#0c1728;
+      --blue:#8bc6f3;--blue-bg:#1b3658;--gold:#ffd284;--gold-bg:#473722;
+      --violet:#d9b8ee;--violet-bg:#38294c;--green:#8fd2bb;--green-bg:#204039;
+      --red:#f3a4c3;--red-bg:#48263d;
+    }
+  }
+  text { font-family:Aptos,"Segoe UI",Arial,sans-serif;fill:var(--ink); }
+  .head { font-size:27px;font-weight:760; }
+  .label { font-size:22px;font-weight:730; }
+  .body { font-size:21px; }
+  .small { font-size:17px; }
+  .foot { font-size:16px;fill:var(--muted); }
+  .number { font-size:40px;font-weight:760; }
+  .blue { --accent:var(--blue);--tint:var(--blue-bg); }
+  .gold { --accent:var(--gold);--tint:var(--gold-bg); }
+  .violet { --accent:var(--violet);--tint:var(--violet-bg); }
+  .green { --accent:var(--green);--tint:var(--green-bg); }
+  .red { --accent:var(--red);--tint:var(--red-bg); }
+  .paint,.dot { fill:var(--accent); }
+  .tint { fill:var(--tint); }
+  .paper { fill:var(--paper); }
+  .canvas { fill:var(--canvas); }
+  .axis,.grid,.stroke,.flow,.threshold { fill:none;stroke-linecap:round;stroke-linejoin:round; }
+  .axis,.grid,.threshold { stroke:var(--grid);stroke-width:1.6; }
+  .threshold { stroke:var(--muted);stroke-dasharray:7 6; }
+  .stroke,.flow { stroke:var(--accent);stroke-width:3.4; }
+  .flow { stroke-dasharray:4 24;animation:flow 1.6s linear infinite; }
+  .show { animation:show .52s var(--delay,0s) ease both; }
+  .draw { stroke-dasharray:1;animation:draw .72s ease both; }
+  @keyframes show { from { opacity:0; } }
+  @keyframes draw { from { stroke-dashoffset:1; } }
+  @keyframes flow { to { stroke-dashoffset:-28; } }
+  @media(prefers-reduced-motion:reduce) { .show,.draw,.flow { animation:none; } }
+]]></style>
+<view id="stage-1" viewBox="0 522 1128 522"/>
+<view id="stage-2" viewBox="0 1044 1128 522"/>
+<text x="0" y="42" text-anchor="start" class="head paint blue">Zwei Rechenwege für dieselben sieben Zulauftage</text>
+<rect x="0" y="72" width="372" height="357" rx="16" class="paper"/>
+<text x="20" y="112" text-anchor="start" class="label">Zwei Zeitprofile</text>
+<text x="20" y="145" text-anchor="start" class="small">Intensität (% des Maximums)</text>
+<path d="M54 173v160h283 M54 253h283 M54 173h283" class="axis" />
+<text x="44" y="179" text-anchor="end" class="small">100</text>
+<text x="44" y="259" text-anchor="end" class="small">50</text>
+<text x="44" y="339" text-anchor="end" class="small">0</text>
+<path d="M63 239.8L108 247.6L153 201.0L198 188.5L243 192.4L288 218.0L333 173.0" class="stroke draw blue" pathLength="1"/>
+<circle cx="63" cy="239.795" r="4.7" class="dot blue"/>
+<circle cx="108" cy="247.56" r="4.7" class="dot blue"/>
+<circle cx="153" cy="200.961" r="4.7" class="dot blue"/>
+<circle cx="198" cy="188.531" r="4.7" class="dot blue"/>
+<circle cx="243" cy="192.42" r="4.7" class="dot blue"/>
+<circle cx="288" cy="218.049" r="4.7" class="dot blue"/>
+<circle cx="333" cy="173" r="4.7" class="dot blue"/>
+<circle cx="35" cy="394" r="6" class="dot blue"/>
+<text x="48" y="400" text-anchor="start" class="small paint blue">E11-10</text>
+<path d="M63 215.5L108 241.9L153 197.3L198 179.1L243 185.2L288 219.6L333 173.0" class="stroke draw gold" pathLength="1"/>
+<circle cx="63" cy="215.532" r="4.7" class="dot gold"/>
+<circle cx="108" cy="241.864" r="4.7" class="dot gold"/>
+<circle cx="153" cy="197.306" r="4.7" class="dot gold"/>
+<circle cx="198" cy="179.073" r="4.7" class="dot gold"/>
+<circle cx="243" cy="185.153" r="4.7" class="dot gold"/>
+<circle cx="288" cy="219.585" r="4.7" class="dot gold"/>
+<circle cx="333" cy="173" r="4.7" class="dot gold"/>
+<circle cx="170" cy="394" r="6" class="dot gold"/>
+<text x="183" y="400" text-anchor="start" class="small paint gold">Un-47</text>
+<text x="63" y="359" text-anchor="middle" class="small">1</text>
+<text x="108" y="359" text-anchor="middle" class="small">2</text>
+<text x="153" y="359" text-anchor="middle" class="small">3</text>
+<text x="198" y="359" text-anchor="middle" class="small">4</text>
+<text x="243" y="359" text-anchor="middle" class="small">5</text>
+<text x="288" y="359" text-anchor="middle" class="small">6</text>
+<text x="333" y="359" text-anchor="middle" class="small">7</text>
+<text x="0" y="505" text-anchor="start" class="foot">Beispielrechnungen mit abgelesenen Intensitäten nach Abb. 4 D/F · Armin et al. (2025)</text>
+<g class="show" transform="translate(0 522)" data-stage="1">
+<rect x="378" y="72" width="372" height="357" rx="16" class="paper"/>
+<text x="398" y="112" text-anchor="start" class="label">Spearman-Rangkorrelation</text>
+<text x="398" y="145" text-anchor="start" class="small">Je Profil sortieren und Ränge einsetzen.</text>
+<text x="398" y="172" text-anchor="start" class="small">Rang 1 = niedrigste Intensität</text>
+<text x="398" y="225" text-anchor="start" class="small">Tag</text>
+<text x="483" y="225" text-anchor="middle" class="small">1</text>
+<text x="522" y="225" text-anchor="middle" class="small">2</text>
+<text x="561" y="225" text-anchor="middle" class="small">3</text>
+<text x="600" y="225" text-anchor="middle" class="small">4</text>
+<text x="639" y="225" text-anchor="middle" class="small">5</text>
+<text x="678" y="225" text-anchor="middle" class="small">6</text>
+<text x="717" y="225" text-anchor="middle" class="small">7</text>
+<text x="398" y="266" text-anchor="start" class="small paint blue">E11-10</text>
+<g class="show blue" style="--delay:0.000s">
+<rect x="468" y="243" width="30" height="32" rx="6" class="tint"/>
+<text x="483" y="266" text-anchor="middle" class="label paint">2</text>
+</g>
+<g class="show blue" style="--delay:0.055s">
+<rect x="507" y="243" width="30" height="32" rx="6" class="tint"/>
+<text x="522" y="266" text-anchor="middle" class="label paint">1</text>
+</g>
+<g class="show blue" style="--delay:0.110s">
+<rect x="546" y="243" width="30" height="32" rx="6" class="tint"/>
+<text x="561" y="266" text-anchor="middle" class="label paint">4</text>
+</g>
+<g class="show blue" style="--delay:0.165s">
+<rect x="585" y="243" width="30" height="32" rx="6" class="tint"/>
+<text x="600" y="266" text-anchor="middle" class="label paint">6</text>
+</g>
+<g class="show blue" style="--delay:0.220s">
+<rect x="624" y="243" width="30" height="32" rx="6" class="tint"/>
+<text x="639" y="266" text-anchor="middle" class="label paint">5</text>
+</g>
+<g class="show blue" style="--delay:0.275s">
+<rect x="663" y="243" width="30" height="32" rx="6" class="tint"/>
+<text x="678" y="266" text-anchor="middle" class="label paint">3</text>
+</g>
+<g class="show blue" style="--delay:0.330s">
+<rect x="702" y="243" width="30" height="32" rx="6" class="tint"/>
+<text x="717" y="266" text-anchor="middle" class="label paint">7</text>
+</g>
+<text x="398" y="310" text-anchor="start" class="small paint gold">Un-47</text>
+<g class="show gold" style="--delay:0.000s">
+<rect x="468" y="287" width="30" height="32" rx="6" class="tint"/>
+<text x="483" y="310" text-anchor="middle" class="label paint">3</text>
+</g>
+<g class="show gold" style="--delay:0.055s">
+<rect x="507" y="287" width="30" height="32" rx="6" class="tint"/>
+<text x="522" y="310" text-anchor="middle" class="label paint">1</text>
+</g>
+<g class="show gold" style="--delay:0.110s">
+<rect x="546" y="287" width="30" height="32" rx="6" class="tint"/>
+<text x="561" y="310" text-anchor="middle" class="label paint">4</text>
+</g>
+<g class="show gold" style="--delay:0.165s">
+<rect x="585" y="287" width="30" height="32" rx="6" class="tint"/>
+<text x="600" y="310" text-anchor="middle" class="label paint">6</text>
+</g>
+<g class="show gold" style="--delay:0.220s">
+<rect x="624" y="287" width="30" height="32" rx="6" class="tint"/>
+<text x="639" y="310" text-anchor="middle" class="label paint">5</text>
+</g>
+<g class="show gold" style="--delay:0.275s">
+<rect x="663" y="287" width="30" height="32" rx="6" class="tint"/>
+<text x="678" y="310" text-anchor="middle" class="label paint">2</text>
+</g>
+<g class="show gold" style="--delay:0.330s">
+<rect x="702" y="287" width="30" height="32" rx="6" class="tint"/>
+<text x="717" y="310" text-anchor="middle" class="label paint">7</text>
+</g>
+<text x="398" y="369" text-anchor="start" class="number paint violet">≈ 0,96</text>
+<text x="527" y="365" text-anchor="start" class="small">Ähnliche Rangfolge</text>
+</g>
+<g class="show" transform="translate(0 1044)" data-stage="2">
+<rect x="756" y="72" width="372" height="357" rx="16" class="paper"/>
+<text x="776" y="112" text-anchor="start" class="label">Korrelation der Änderungen</text>
+<text x="776" y="145" text-anchor="start" class="small">Jeweils vom Vortag zum Folgetag</text>
+<text x="776" y="172" text-anchor="start" class="small">Änderung in Prozentpunkten</text>
+<path d="M806 183v144h296 M806 250h296" class="axis" />
+<text x="799" y="256" text-anchor="end" class="small">0</text>
+<text x="834" y="348" text-anchor="middle" class="small">1→2</text>
+<g class="show" style="--delay:0.000s">
+<rect x="824" y="250" width="8" height="9.94933" rx="2" class="paint blue"/>
+<rect x="836" y="250" width="8" height="33.7384" rx="2" class="paint gold"/>
+</g>
+<text x="880" y="348" text-anchor="middle" class="small">2→3</text>
+<g class="show" style="--delay:0.065s">
+<rect x="870" y="190.295" width="8" height="59.7051" rx="2" class="paint blue"/>
+<rect x="882" y="192.91" width="8" height="57.0902" rx="2" class="paint gold"/>
+</g>
+<text x="926" y="348" text-anchor="middle" class="small">3→4</text>
+<g class="show" style="--delay:0.130s">
+<rect x="916" y="234.074" width="8" height="15.9262" rx="2" class="paint blue"/>
+<rect x="928" y="226.639" width="8" height="23.3609" rx="2" class="paint gold"/>
+</g>
+<text x="972" y="348" text-anchor="middle" class="small">4→5</text>
+<g class="show" style="--delay:0.195s">
+<rect x="962" y="250" width="8" height="4.98378" rx="2" class="paint blue"/>
+<rect x="974" y="250" width="8" height="7.79" rx="2" class="paint gold"/>
+</g>
+<text x="1018" y="348" text-anchor="middle" class="small">5→6</text>
+<g class="show" style="--delay:0.260s">
+<rect x="1008" y="250" width="8" height="32.8364" rx="2" class="paint blue"/>
+<rect x="1020" y="250" width="8" height="44.116" rx="2" class="paint gold"/>
+</g>
+<text x="1064" y="348" text-anchor="middle" class="small">6→7</text>
+<g class="show" style="--delay:0.325s">
+<rect x="1054" y="192.281" width="8" height="57.7189" rx="2" class="paint blue"/>
+<rect x="1066" y="190.313" width="8" height="59.6869" rx="2" class="paint gold"/>
+</g>
+<text x="776" y="402" text-anchor="start" class="number paint green">≈ 0,98</text>
+<text x="903" y="398" text-anchor="start" class="small">Pearson-Korrelation</text>
+<rect x="0" y="440" width="1128" height="43" rx="12" class="tint violet"/>
+<text x="19" y="468" text-anchor="start" class="small paint violet">Im Studiennetz verbindet eine Kante Profile mit einem Korrelationskoeffizienten über 0,7.</text>
+</g>
+</svg>

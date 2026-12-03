@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title desc">
+<title id="title">Was zeigt der Volcano-Plot?</title>
+<desc id="desc">Im schematischen Volcano-Plot steht jeder Punkt für ein Feature. Klick 1 blendet die Schwellen für Änderung und statistische Evidenz ein. Klick 2 markiert den Bereich der zunehmenden Signale oben rechts mit Beispiel C. Klick 3 ergänzt den Bereich der abnehmenden Signale oben links mit Beispiel A. Klick 4 markiert die übrige Fläche für Signale ohne klare Änderung mit Beispiel B.</desc>
+<style><![CDATA[
+  :root {
+    --ink:#142338;--muted:#465a71;--grid:#b9c8da;--paper:#f5f8fc;--canvas:#fff;
+    --blue:#004c93;--blue-bg:#e3eef9;--gold:#805000;--gold-bg:#fff1d3;
+    --violet:#702c84;--violet-bg:#f0e6f6;--green:#1d6d56;--green-bg:#dff2eb;
+    --red:#9b365e;--red-bg:#fae5ef;
+  }
+  @media(prefers-color-scheme:dark) {
+    :root {
+      --ink:#f3f7fd;--muted:#c2cfe4;--grid:#6a7e98;--paper:#182a43;--canvas:#0c1728;
+      --blue:#8bc6f3;--blue-bg:#1b3658;--gold:#ffd284;--gold-bg:#473722;
+      --violet:#d9b8ee;--violet-bg:#38294c;--green:#8fd2bb;--green-bg:#204039;
+      --red:#f3a4c3;--red-bg:#48263d;
+    }
+  }
+  text { font-family:Aptos,"Segoe UI",Arial,sans-serif;fill:var(--ink); }
+  .head { font-size:27px;font-weight:760; }
+  .label { font-size:22px;font-weight:730; }
+  .body { font-size:21px; }
+  .small { font-size:17px; }
+  .foot { font-size:16px;fill:var(--muted); }
+  .number { font-size:40px;font-weight:760; }
+  .blue { --accent:var(--blue);--tint:var(--blue-bg); }
+  .gold { --accent:var(--gold);--tint:var(--gold-bg); }
+  .violet { --accent:var(--violet);--tint:var(--violet-bg); }
+  .green { --accent:var(--green);--tint:var(--green-bg); }
+  .red { --accent:var(--red);--tint:var(--red-bg); }
+  .paint,.dot { fill:var(--accent); }
+  .tint { fill:var(--tint); }
+  .paper { fill:var(--paper); }
+  .canvas { fill:var(--canvas); }
+  .axis,.grid,.stroke,.flow,.threshold { fill:none;stroke-linecap:round;stroke-linejoin:round; }
+  .axis,.grid,.threshold { stroke:var(--grid);stroke-width:1.6; }
+  .threshold { stroke:var(--muted);stroke-dasharray:7 6; }
+  .stroke,.flow { stroke:var(--accent);stroke-width:3.4; }
+  .flow { stroke-dasharray:4 24;animation:flow 1.6s linear infinite; }
+  .show { animation:show .52s var(--delay,0s) ease both; }
+  .draw { stroke-dasharray:1;animation:draw .72s ease both; }
+  @keyframes show { from { opacity:0; } }
+  @keyframes draw { from { stroke-dashoffset:1; } }
+  @keyframes flow { to { stroke-dashoffset:-28; } }
+  @media(prefers-reduced-motion:reduce) { .show,.draw,.flow { animation:none; } }
+
+  .pipe { fill:none;stroke:var(--grid);stroke-width:11;stroke-linecap:round; }
+  .water { fill:var(--violet);opacity:.28; }
+  .bubble { fill:var(--violet);opacity:.58;animation:bubble 2.8s ease-out infinite; }
+  .bubble:nth-of-type(2n) { animation-delay:-1.3s; }
+  @keyframes bubble { 0% { transform:translateY(7px);opacity:0; } 30% { opacity:.62; } 100% { transform:translateY(-25px);opacity:0; } }
+  .sample-bottle { fill:var(--canvas);stroke:var(--accent);stroke-width:3;stroke-linejoin:round; }
+  .fine { font-size:15px; }
+  .cloud { fill:var(--muted);opacity:.53; }
+  .point-halo { fill:var(--tint);stroke:var(--accent);stroke-width:1.2; }
+  .cluster { fill:none;stroke:var(--accent);stroke-width:2.4;stroke-dasharray:6 5; }
+  @media(prefers-reduced-motion:reduce) { .bubble { animation:none; } }
+  .zone-fill { fill:var(--accent);opacity:.19; }
+  .zone-outline { fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round;opacity:.72; }
+]]></style>
+<view id="stage-1" viewBox="0 522 1128 522"/>
+<view id="stage-2" viewBox="0 1044 1128 522"/>
+<view id="stage-3" viewBox="0 1566 1128 522"/>
+<view id="stage-4" viewBox="0 2088 1128 522"/>
+<text x="0" y="42" text-anchor="start" class="head paint blue">Ein Punkt steht für ein Feature</text>
+<rect x="0" y="74" width="740" height="392" rx="16" class="paper"/>
+<rect x="764" y="74" width="364" height="392" rx="16" class="paper"/>
+<path d="M78 132v263h612" class="axis" />
+<circle cx="183.345" cy="381.791" r="3.25" class="cloud"/>
+<circle cx="580.105" cy="339.147" r="3.25" class="cloud"/>
+<circle cx="260.565" cy="375.142" r="3.25" class="cloud"/>
+<circle cx="410.789" cy="384.364" r="3.25" class="cloud"/>
+<circle cx="506.147" cy="386.609" r="3.25" class="cloud"/>
+<circle cx="307.972" cy="382.241" r="3.25" class="cloud"/>
+<circle cx="531.88" cy="298.776" r="3.25" class="cloud"/>
+<circle cx="393.999" cy="370.101" r="3.25" class="cloud"/>
+<circle cx="139.63" cy="294.324" r="3.25" class="cloud"/>
+<circle cx="243.129" cy="383.634" r="3.25" class="cloud"/>
+<circle cx="418.266" cy="388.09" r="3.25" class="cloud"/>
+<circle cx="116.073" cy="370.11" r="3.25" class="cloud"/>
+<circle cx="440.666" cy="363.036" r="3.25" class="cloud"/>
+<circle cx="564.85" cy="371.489" r="3.25" class="cloud"/>
+<circle cx="473.427" cy="309.424" r="3.25" class="cloud"/>
+<circle cx="646.143" cy="378.526" r="3.25" class="cloud"/>
+<circle cx="298.484" cy="384.97" r="3.25" class="cloud"/>
+<circle cx="440.636" cy="374.516" r="3.25" class="cloud"/>
+<circle cx="429.781" cy="383.783" r="3.25" class="cloud"/>
+<circle cx="631.233" cy="385.907" r="3.25" class="cloud"/>
+<circle cx="667.094" cy="227.673" r="3.25" class="cloud"/>
+<circle cx="531.026" cy="337.254" r="3.25" class="cloud"/>
+<circle cx="649.486" cy="338.213" r="3.25" class="cloud"/>
+<circle cx="646.501" cy="197.257" r="3.25" class="cloud"/>
+<circle cx="134.494" cy="327.668" r="3.25" class="cloud"/>
+<circle cx="166.175" cy="293.863" r="3.25" class="cloud"/>
+<circle cx="134.695" cy="204.761" r="3.25" class="cloud"/>
+<circle cx="213.925" cy="360.163" r="3.25" class="cloud"/>
+<circle cx="110.132" cy="317.201" r="3.25" class="cloud"/>
+<circle cx="541.025" cy="279.37" r="3.25" class="cloud"/>
+<circle cx="172.898" cy="372.827" r="3.25" class="cloud"/>
+<circle cx="322.885" cy="384.602" r="3.25" class="cloud"/>
+<circle cx="231.746" cy="371.299" r="3.25" class="cloud"/>
+<circle cx="474.183" cy="385.035" r="3.25" class="cloud"/>
+<circle cx="658.603" cy="387.926" r="3.25" class="cloud"/>
+<circle cx="268.244" cy="338.137" r="3.25" class="cloud"/>
+<circle cx="224.805" cy="346.546" r="3.25" class="cloud"/>
+<circle cx="343.314" cy="383.566" r="3.25" class="cloud"/>
+<circle cx="336.726" cy="384.795" r="3.25" class="cloud"/>
+<circle cx="448.889" cy="381.052" r="3.25" class="cloud"/>
+<circle cx="121.583" cy="259.895" r="3.25" class="cloud"/>
+<circle cx="219.311" cy="369.83" r="3.25" class="cloud"/>
+<circle cx="116.972" cy="307.558" r="3.25" class="cloud"/>
+<circle cx="107.347" cy="324.815" r="3.25" class="cloud"/>
+<circle cx="613.815" cy="388.09" r="3.25" class="cloud"/>
+<circle cx="217.775" cy="297.486" r="3.25" class="cloud"/>
+<circle cx="227.619" cy="271.883" r="3.25" class="cloud"/>
+<circle cx="429.844" cy="381.105" r="3.25" class="cloud"/>
+<circle cx="289.029" cy="384.981" r="3.25" class="cloud"/>
+<circle cx="569.861" cy="371.054" r="3.25" class="cloud"/>
+<circle cx="195.887" cy="381.656" r="3.25" class="cloud"/>
+<circle cx="342.16" cy="383.682" r="3.25" class="cloud"/>
+<circle cx="300.355" cy="340.174" r="3.25" class="cloud"/>
+<circle cx="370.447" cy="372.189" r="3.25" class="cloud"/>
+<circle cx="265.182" cy="307.99" r="3.25" class="cloud"/>
+<circle cx="484.112" cy="355.793" r="3.25" class="cloud"/>
+<circle cx="383.178" cy="377.713" r="3.25" class="cloud"/>
+<circle cx="200.764" cy="375.303" r="3.25" class="cloud"/>
+<circle cx="418.023" cy="388.213" r="3.25" class="cloud"/>
+<circle cx="432.401" cy="378.371" r="3.25" class="cloud"/>
+<circle cx="158.265" cy="372.856" r="3.25" class="cloud"/>
+<circle cx="147.028" cy="386.664" r="3.25" class="cloud"/>
+<circle cx="513.914" cy="377.717" r="3.25" class="cloud"/>
+<circle cx="106.125" cy="384.818" r="3.25" class="cloud"/>
+<circle cx="238.906" cy="280.413" r="3.25" class="cloud"/>
+<circle cx="647.475" cy="386.134" r="3.25" class="cloud"/>
+<circle cx="488.412" cy="308.191" r="3.25" class="cloud"/>
+<circle cx="109.849" cy="367.289" r="3.25" class="cloud"/>
+<circle cx="206.406" cy="327.166" r="3.25" class="cloud"/>
+<circle cx="470.181" cy="372.616" r="3.25" class="cloud"/>
+<circle cx="418.532" cy="383.086" r="3.25" class="cloud"/>
+<circle cx="589.113" cy="306.666" r="3.25" class="cloud"/>
+<circle cx="492.891" cy="370.735" r="3.25" class="cloud"/>
+<circle cx="545.75" cy="308.174" r="3.25" class="cloud"/>
+<circle cx="411.456" cy="352.971" r="3.25" class="cloud"/>
+<circle cx="112.155" cy="372.584" r="3.25" class="cloud"/>
+<circle cx="203.885" cy="388.147" r="3.25" class="cloud"/>
+<circle cx="478.842" cy="382.743" r="3.25" class="cloud"/>
+<circle cx="165.411" cy="381.472" r="3.25" class="cloud"/>
+<circle cx="336.786" cy="365.225" r="3.25" class="cloud"/>
+<circle cx="556.085" cy="381.456" r="3.25" class="cloud"/>
+<circle cx="540.698" cy="310.031" r="3.25" class="cloud"/>
+<circle cx="285.881" cy="359.546" r="3.25" class="cloud"/>
+<circle cx="226.306" cy="378.364" r="3.25" class="cloud"/>
+<circle cx="108.551" cy="335.211" r="3.25" class="cloud"/>
+<circle cx="520.975" cy="383.697" r="3.25" class="cloud"/>
+<circle cx="405.263" cy="371.796" r="3.25" class="cloud"/>
+<circle cx="355.724" cy="352.635" r="3.25" class="cloud"/>
+<circle cx="464.037" cy="318.205" r="3.25" class="cloud"/>
+<circle cx="349.036" cy="378.383" r="3.25" class="cloud"/>
+<circle cx="617.925" cy="385.343" r="3.25" class="cloud"/>
+<circle cx="243.14" cy="289.493" r="3.25" class="cloud"/>
+<circle cx="322.566" cy="377.618" r="3.25" class="cloud"/>
+<circle cx="218.355" cy="347.166" r="3.25" class="cloud"/>
+<circle cx="114.927" cy="251.642" r="3.25" class="cloud"/>
+<circle cx="534.493" cy="262.772" r="3.25" class="cloud"/>
+<circle cx="466.526" cy="312.913" r="3.25" class="cloud"/>
+<circle cx="103.042" cy="370.476" r="3.25" class="cloud"/>
+<circle cx="643.882" cy="367.26" r="3.25" class="cloud"/>
+<circle cx="510.329" cy="355.998" r="3.25" class="cloud"/>
+<circle cx="185.637" cy="368.099" r="3.25" class="cloud"/>
+<circle cx="196.183" cy="386.454" r="3.25" class="cloud"/>
+<circle cx="113.462" cy="368.498" r="3.25" class="cloud"/>
+<circle cx="541.402" cy="332.003" r="3.25" class="cloud"/>
+<circle cx="194.363" cy="382.626" r="3.25" class="cloud"/>
+<circle cx="667.416" cy="378.614" r="3.25" class="cloud"/>
+<circle cx="420.111" cy="387.951" r="3.25" class="cloud"/>
+<circle cx="454.341" cy="375.713" r="3.25" class="cloud"/>
+<circle cx="662.297" cy="294.799" r="3.25" class="cloud"/>
+<circle cx="383.514" cy="383.96" r="3.25" class="cloud"/>
+<text x="24" y="108" text-anchor="start" class="small">Oben ist die Änderung statistisch stärker belegt.</text>
+<text x="385" y="454" text-anchor="middle" class="body">Intensität nachher / vorher (log₂)</text>
+<text x="788" y="117" text-anchor="start" class="label paint blue">Waagerecht</text>
+<text x="788" y="148" text-anchor="start" class="small">Wie stark ändert sich die Peakfläche?</text>
+<text x="788" y="195" text-anchor="start" class="label paint violet">Senkrecht</text>
+<text x="788" y="226" text-anchor="start" class="small">Wie gut ist die Änderung belegt?</text>
+<text x="0" y="505" text-anchor="start" class="foot">Schematischer Volcano-Plot · Schwellen nach Abb. 6 und Methoden · Drees et al. (2026) · DOI 10.1007/s00216-026-06691-z</text>
+<g class="show" transform="translate(0 522)" data-stage="1">
+<path d="M332 132v263 M440 132v263 M78 316.9h612" class="threshold" />
+<text x="332" y="411" text-anchor="middle" class="fine">−1</text>
+<text x="440" y="411" text-anchor="middle" class="fine">+1</text>
+<text x="112" y="427" text-anchor="start" class="small paint green">← schwächer</text>
+<text x="653" y="427" text-anchor="end" class="small paint red">stärker →</text>
+<text x="386" y="427" text-anchor="middle" class="small">0 = unverändert</text>
+<rect x="785" y="249" width="320" height="66" rx="10" class="tint violet"/>
+<text x="798" y="274" text-anchor="start" class="small paint violet">Beide Kriterien müssen gelten</text>
+<text x="798" y="298" text-anchor="start" class="fine">Mehr als Faktor 2 und korrigiertes p &lt; 0,05</text>
+</g>
+<g class="show red" transform="translate(0 1044)" data-stage="2">
+  <path d="M440 132H690V316.9H440Z" class="zone-fill"/>
+  <path d="M440 132H690V316.9H440Z" pathLength="1" class="zone-outline draw"/>
+  <g class="show" style="--delay:.28s">
+    <circle cx="498.723" cy="191" r="14" class="point-halo"/>
+    <circle cx="498.723" cy="191" r="7" class="dot"/>
+    <text x="515.723" y="180" class="label paint">C</text>
+    <circle cx="796" cy="345" r="7" class="dot"/>
+    <text x="812" y="352" class="body paint">C · Zunehmende Signale</text>
+  </g>
+</g>
+<g class="show green" transform="translate(0 1566)" data-stage="3">
+  <path d="M78 132H332V316.9H78Z" class="zone-fill"/>
+  <path d="M78 132H332V316.9H78Z" pathLength="1" class="zone-outline draw"/>
+  <g class="show" style="--delay:.28s">
+    <circle cx="309.588" cy="206" r="14" class="point-halo"/>
+    <circle cx="309.588" cy="206" r="7" class="dot"/>
+    <text x="285.588" y="195" class="label paint">A</text>
+    <circle cx="796" cy="382" r="7" class="dot"/>
+    <text x="812" y="389" class="body paint">A · Abnehmende Signale</text>
+  </g>
+</g>
+<g class="show blue" transform="translate(0 2088)" data-stage="4">
+  <path d="M332 132H440V316.9H690V395H78V316.9H332Z" class="zone-fill"/>
+  <path d="M332 132H440V316.9H690V395H78V316.9H332Z" pathLength="1" class="zone-outline draw"/>
+  <g class="show" style="--delay:.28s">
+    <circle cx="386" cy="371" r="14" class="point-halo"/>
+    <circle cx="386" cy="371" r="7" class="dot"/>
+    <text x="403" y="360" class="label paint">B</text>
+    <circle cx="796" cy="419" r="7" class="dot"/>
+    <text x="812" y="426" class="body paint">B · Ohne klare Änderung</text>
+  </g>
+</g>
+</svg>

@@ -93,7 +93,8 @@ export async function mountTeachingSvgMedia(
   { stagedTalkSections }: { stagedTalkSections?: ReadonlySet<Element> } = {},
 ): Promise<() => void> {
   const cleanup: Array<() => void> = [];
-  for (const figure of root.querySelectorAll<HTMLElement>('figure[data-media-type="image/svg+xml"]')) {
+  // Authored SVG stages use isolated images for their named views and animations.
+  for (const figure of root.querySelectorAll<HTMLElement>('figure[data-media-type="image/svg+xml"]:not([data-talk-svg-stages])')) {
     const image = figure.querySelector<HTMLImageElement>("img");
     const uri = figure.dataset.mediaUri;
     if (!uri || !image) continue;
