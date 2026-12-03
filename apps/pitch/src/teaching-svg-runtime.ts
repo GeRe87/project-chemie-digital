@@ -164,7 +164,7 @@ export async function mountTeachingSvgMedia(
       const response = await fetch(url.href, { credentials: "omit", redirect: "error" });
       if (!response.ok) throw new Error("Local SVG unavailable");
       const text = await response.text();
-      const drawingBudget = hasAuthoredSvgBuild(uri) ? 360_000 : 200_000;
+      const drawingBudget = hasAuthoredSvgBuild(uri) ? 500_000 : 200_000;
       if (text.length > drawingBudget) throw new Error("SVG exceeds drawing budget");
       const svg = sanitizeTeachingSvg(text, figure.ownerDocument);
       svg.classList.add("teaching-svg");
