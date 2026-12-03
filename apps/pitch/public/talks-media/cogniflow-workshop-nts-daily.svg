@@ -158,12 +158,6 @@
           <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="29" lang="en" opacity="0" font-weight="750">Pipeline editor · Daily NTS pipeline</text>
         </g>
         <g data-portrait-transform="translate(0 0) scale(0)">
-          <path d="M130 243v-62q0-9 10-9h619q10 0 10 9v62m-213-71v71" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="3"/>
-          <path d="M186 243v-41q0-9 10-9h351m18 0h195m18 0h37q10 0 10 10v40m-213-50v50" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="3"/>
-          <g transform="translate(328 182)">
-            <path d="M-4-10q4-2 8 0v19q-4 2-8 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1.3"/>
-            <path d="M2-8l9-5" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1.4"/>
-          </g>
           <path d="M236 347 C250 347 252 352 262 352 S282 347 295 347" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="3"/>
           <path d="M449 347 C463 347 465 352 475 352 S495 347 508 347" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="3"/>
           <path d="M449 371 C463 371 465 366 475 366 S495 371 508 371" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="3"/>
@@ -180,12 +174,6 @@
           </g>
         </g>
         <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
-          <path d="M70 188H56q-9 0-9 9v207q0 10 10 10h13m-23-10v113q0 10 10 10h13" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.35"/>
-          <path d="M70 201h-9q-5 0-5 8v204m0 7v5q0 2 5 2h9m-14-2v101m0 7v5q0 2 5 2h9" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.35"/>
-          <g transform="translate(52 284) rotate(90)">
-            <path d="M-4-10q4-2 8 0v19q-4 2-8 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1.3"/>
-            <path d="M2-8l9-5" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1.4"/>
-          </g>
           <path d="M242 213 C242 223 242 221 242 229 S242 236 242 244" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.4"/>
           <path d="M242 326 C242 336 253 334 253 342 S242 349 242 357" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.4"/>
           <path d="M286 326 C286 336 275 334 275 342 S286 349 286 357" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.4"/>
@@ -213,8 +201,6 @@
             <text x="77" y="132" fill="light-dark(#302445, #f0e2ff)" font-size="15" lang="de" text-anchor="middle">LC-HRMS-Datei</text>
             <text x="77" y="132" fill="light-dark(#302445, #f0e2ff)" font-size="15" lang="en" opacity="0" text-anchor="middle">LC–HRMS file</text>
             <circle cx="154" cy="104" r="6.1" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
-            <circle cx="48" cy="0" r="5.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
-            <circle cx="104" cy="0" r="5.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
           </g>
         </g>
         <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
@@ -229,8 +215,6 @@
             <text x="92" y="57" fill="light-dark(#302445, #f0e2ff)" font-size="15" lang="de">LC-HRMS-Datei</text>
             <text x="92" y="57" fill="light-dark(#302445, #f0e2ff)" font-size="15" lang="en" opacity="0">LC–HRMS file</text>
             <circle cx="172" cy="82" r="5.1" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
-            <circle cx="0" cy="57" r="4.7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
-            <circle cx="0" cy="70" r="4.7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
           </g>
         </g>
         <g data-portrait-transform="translate(0 0) scale(0)">
@@ -276,8 +260,16 @@
             <circle cx="0" cy="104" r="6.1" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
             <circle cx="0" cy="128" r="6.1" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
             <circle cx="154" cy="104" r="6.1" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
-            <circle cx="48" cy="0" r="5.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
-            <circle cx="104" cy="0" r="5.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+            <path d="M-48 28q19-3 39 0l-1 20q-19 2-38 0Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.9"/>
+            <text x="-40" y="42" fill="light-dark(#a94b18, #ffb479)" font-size="12" font-family="monospace" font-weight="650">RT</text>
+            <path d="M-9 38h9" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <circle cx="-7" cy="38" r="2.7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <circle cx="0" cy="38" r="4.4" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <path d="M-48 58q19-3 39 0l-1 20q-19 2-38 0Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.9"/>
+            <text x="-40" y="72" fill="light-dark(#a94b18, #ffb479)" font-size="12" font-family="monospace" font-weight="650">I</text>
+            <path d="M-9 68h9" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <circle cx="-7" cy="68" r="2.7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <circle cx="0" cy="68" r="4.4" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
           </g>
         </g>
         <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
@@ -293,8 +285,16 @@
             <circle cx="172" cy="0" r="5.1" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
             <circle cx="216" cy="0" r="5.1" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
             <circle cx="172" cy="82" r="5.1" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
-            <circle cx="0" cy="57" r="4.7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
-            <circle cx="0" cy="70" r="4.7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+            <path d="M-41 37q16-3 32 0l-1 14q-16 2-31 0Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.9"/>
+            <text x="-33" y="48" fill="light-dark(#a94b18, #ffb479)" font-size="12" font-family="monospace" font-weight="650">RT</text>
+            <path d="M-9 44h9" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <circle cx="-7" cy="44" r="2.7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <circle cx="0" cy="44" r="4.4" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <path d="M-41 58q16-3 32 0l-1 14q-16 2-31 0Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.9"/>
+            <text x="-33" y="69" fill="light-dark(#a94b18, #ffb479)" font-size="12" font-family="monospace" font-weight="650">I</text>
+            <path d="M-9 65h9" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <circle cx="-7" cy="65" r="2.7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <circle cx="0" cy="65" r="4.4" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
           </g>
         </g>
         <g data-portrait-transform="translate(0 0) scale(0)">
@@ -311,8 +311,16 @@
             <circle cx="0" cy="104" r="6.1" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
             <circle cx="154" cy="104" r="6.1" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
             <circle cx="154" cy="128" r="6.1" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
-            <circle cx="48" cy="0" r="5.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
-            <circle cx="104" cy="0" r="5.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+            <path d="M-48 28q19-3 39 0l-1 20q-19 2-38 0Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.9"/>
+            <text x="-40" y="42" fill="light-dark(#a94b18, #ffb479)" font-size="12" font-family="monospace" font-weight="650">RT</text>
+            <path d="M-9 38h9" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <circle cx="-7" cy="38" r="2.7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <circle cx="0" cy="38" r="4.4" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <path d="M-48 58q19-3 39 0l-1 20q-19 2-38 0Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.9"/>
+            <text x="-40" y="72" fill="light-dark(#a94b18, #ffb479)" font-size="12" font-family="monospace" font-weight="650">I</text>
+            <path d="M-9 68h9" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <circle cx="-7" cy="68" r="2.7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <circle cx="0" cy="68" r="4.4" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
           </g>
         </g>
         <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
@@ -329,8 +337,16 @@
             <circle cx="172" cy="0" r="5.1" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
             <circle cx="172" cy="82" r="5.1" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
             <circle cx="216" cy="82" r="5.1" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
-            <circle cx="0" cy="57" r="4.7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
-            <circle cx="0" cy="70" r="4.7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+            <path d="M-41 37q16-3 32 0l-1 14q-16 2-31 0Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.9"/>
+            <text x="-33" y="48" fill="light-dark(#a94b18, #ffb479)" font-size="12" font-family="monospace" font-weight="650">RT</text>
+            <path d="M-9 44h9" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <circle cx="-7" cy="44" r="2.7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <circle cx="0" cy="44" r="4.4" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <path d="M-41 58q16-3 32 0l-1 14q-16 2-31 0Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.9"/>
+            <text x="-33" y="69" fill="light-dark(#a94b18, #ffb479)" font-size="12" font-family="monospace" font-weight="650">I</text>
+            <path d="M-9 65h9" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <circle cx="-7" cy="65" r="2.7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <circle cx="0" cy="65" r="4.4" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
           </g>
         </g>
         <g data-portrait-transform="translate(0 0) scale(0)">
@@ -362,18 +378,6 @@
             <circle cx="172" cy="0" r="5.1" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
             <circle cx="216" cy="0" r="5.1" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
           </g>
-        </g>
-        <g data-portrait-transform="translate(0 0) scale(0)">
-          <text x="266" y="485" fill="light-dark(#006e83, #61e3ed)" font-size="21" lang="de" font-weight="750">X · Retentionszeit</text>
-          <text x="266" y="485" fill="light-dark(#006e83, #61e3ed)" font-size="21" lang="en" opacity="0" font-weight="750">X · Retention time</text>
-          <text x="525" y="485" fill="light-dark(#a33072, #ff9ed2)" font-size="21" lang="de" font-weight="750">Y · Intensität</text>
-          <text x="525" y="485" fill="light-dark(#a33072, #ff9ed2)" font-size="21" lang="en" opacity="0" font-weight="750">Y · Intensity</text>
-        </g>
-        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
-          <text x="70" y="684" fill="light-dark(#006e83, #61e3ed)" font-size="14" lang="de" font-weight="750">X · Retentionszeit</text>
-          <text x="70" y="684" fill="light-dark(#006e83, #61e3ed)" font-size="14" lang="en" opacity="0" font-weight="750">X · Retention time</text>
-          <text x="205" y="684" fill="light-dark(#a33072, #ff9ed2)" font-size="14" lang="de" font-weight="750">Y · Intensität</text>
-          <text x="205" y="684" fill="light-dark(#a33072, #ff9ed2)" font-size="14" lang="en" opacity="0" font-weight="750">Y · Intensity</text>
         </g>
       </g>
     </g>
