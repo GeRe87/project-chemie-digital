@@ -39,8 +39,30 @@ html:not(.print-pdf) body .reveal .slides section[data-composition]:has(> .scene
   min-width: 0;
   gap: .65rem;
 }
-.pcd-slide-footer > .scene-references {
+.pcd-slide-footer > .scene-references,
+[data-composition-region-container="footer"] > .scene-references {
   position: static;
+}
+html:not(.print-pdf) body .reveal .slides
+  section[data-composition="visual-stage"]:is(.present, .scroll-page section):has(> [data-question-footer]) {
+  display: grid !important;
+  grid-template-rows: auto minmax(0, 1fr) auto !important;
+  padding-block-end: 1.75rem !important;
+}
+html:not(.print-pdf) .reveal .slides section:has(> [data-question-footer])
+  > [data-composition-region-container="main"] {
+  min-height: 0;
+  overflow: auto;
+}
+.reveal .slides section[data-composition] > [data-question-footer] {
+  display: grid;
+  gap: .4rem;
+  max-width: none;
+  align-self: end;
+}
+html:not(.print-pdf) [data-question-footer]
+  > [data-teaching-content-role="cd:answerResource"][aria-hidden="true"] {
+  display: none !important;
 }
 .reveal .slides section[data-composition] .pcd-slide-footer > .pcd-footer-observation {
   box-sizing: border-box;
