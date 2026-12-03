@@ -68,8 +68,8 @@
   ex:cogniflow-workshop-arch-domains-media a cd:MediaAsset ;
     cd:uri "/talks-media/cogniflow-workshop-arch-domains.svg?stages=build"^^xsd:anyURI ;
     cd:mediaType "image/svg+xml" ;
-    cd:alternativeText "Der Kern gibt vor, wie eine Domain beschrieben wird. Welche Funktionen als neue Domain beschrieben werden können, bleibt offen. Installation beschreibt Profile und Pläne, Pakete beschreibt Module, Vorlagen und Beiträge, Verarbeitung beschreibt Schritte, Pipelines und Anschlüsse, und Workspace beschreibt Arbeitsbereiche. Pipeline-Editor und Web-UI nutzen mehrere Domains. Die ausführbaren Bausteine setzen die Regeln praktisch um."@de,
-      "The core sets the form of a domain description. New domains can cover new kinds of functionality. Installation describes profiles and plans, packages describe modules, templates and contributions, processing describes steps, pipelines and ports, and workspace describes workspaces. The pipeline editor and web UI draw on several domains. Executable components implement the rules in practice."@en ;
+    cd:alternativeText "Der Kern gibt vor, wie eine Domain beschrieben wird. Installation beschreibt Profile und Pläne, Pakete beschreibt Module, Vorlagen und Beiträge, Verarbeitung beschreibt Schritte, Pipelines und Anschlüsse, und Workspace beschreibt Arbeitsbereiche. Ein fünfter, offener Platz mit Pluszeichen zeigt, dass sich weitere Concept Domains ergänzen lassen. Pipeline-Editor und Web-UI nutzen mehrere Domains. Die ausführbaren Bausteine setzen die Regeln praktisch um."@de,
+      "The core sets the form of a domain description. Installation describes profiles and plans, packages describe modules, templates and contributions, processing describes steps, pipelines and ports, and workspace describes workspaces. A fifth slot with a plus sign shows where more concept domains can be added. The pipeline editor and web UI draw on several domains. Executable components implement the rules in practice."@en ;
     cd:hasSource ex:cogniflow-workshop-stonecastle-reference ;
     cd:authoredResource true .
 

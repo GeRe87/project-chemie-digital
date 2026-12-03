@@ -9,8 +9,12 @@
       <g transform="translate(1000 30) scale(0.86)" data-portrait-transform="translate(290 70) scale(0.64)">
         <g data-svg-continuity-slot="arch-connection"/>
         <g data-svg-continuity-fallback="">
-          <path d="M2 14l55-1v22q15-9 19 5 1 11-19 10v22l-55 1Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="3"/>
-          <path d="M59 13l61 1 1 58-62-1V51q17 1 18-10-3-15-18-6Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3"/>
+          <g transform="translate(1 1) scale(.33 .66)">
+            <path d="M0 16q92-2 180 0V43C189 43 189 34 200 34C223 34 223 73 200 73C189 73 189 64 180 64V90H0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.7"/>
+            <g transform="translate(180 0)">
+              <path d="M0 16q90-2 180 0V90H0V64C9 64 9 73 20 73C43 73 43 34 20 34C9 34 9 43 0 43Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.7"/>
+            </g>
+          </g>
         </g>
       </g>
     </g>
@@ -19,8 +23,12 @@
         <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="34" lang="de" font-weight="750">Erweitern</text>
         <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="34" lang="en" opacity="0" font-weight="750">Extend</text>
         <g transform="translate(4 34) scale(1.34)">
-          <path d="M2 14l55-1v22q15-9 19 5 1 11-19 10v22l-55 1Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="3"/>
-          <path d="M59 13l61 1 1 58-62-1V51q17 1 18-10-3-15-18-6Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3"/>
+          <g transform="translate(1 1) scale(.33 .66)">
+            <path d="M0 16q92-2 180 0V43C189 43 189 34 200 34C223 34 223 73 200 73C189 73 189 64 180 64V90H0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.7"/>
+            <g transform="translate(180 0)">
+              <path d="M0 16q90-2 180 0V90H0V64C9 64 9 73 20 73C43 73 43 34 20 34C9 34 9 43 0 43Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.7"/>
+            </g>
+          </g>
         </g>
         <text x="0" y="184" fill="light-dark(#00704b, #7bf0ab)" font-size="25" lang="de" font-weight="750">Neue Module ergänzen</text>
         <text x="0" y="184" fill="light-dark(#00704b, #7bf0ab)" font-size="25" lang="en" opacity="0" font-weight="750">Add new modules</text>
@@ -67,8 +75,6 @@
         <text x="0" y="215" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">und Datenherkunft bleiben sichtbar.</text>
         <text x="0" y="215" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">and data provenance stay visible.</text>
       </g>
-    </g>
-    <g>
       <g data-portrait-transform="translate(0 0) scale(0)">
         <path d="M55 491q524-4 1068 0" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.3"/>
       </g>

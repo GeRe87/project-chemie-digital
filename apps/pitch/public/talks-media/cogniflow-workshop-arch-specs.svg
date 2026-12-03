@@ -55,20 +55,19 @@
       <g transform="translate(102 369) scale(1)" data-portrait-transform="translate(27 368) scale(0.66)">
         <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="26" font-family="monospace" font-weight="650">traceFind</text>
         <g transform="translate(0 21)">
-          <path d="M6 17q81-3 175 0l-1 72-175 2Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
-          <path d="M180 64l20 0q1-13 12-13 11 1 11 12l18 1-1 15-17-1q-2 12-12 12-10-1-11-12l-20 1" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.9"/>
+          <path d="M0 16q92-2 180 0V43C189 43 189 34 200 34C223 34 223 73 200 73C189 73 189 64 180 64V90H0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.7"/>
           <text x="18" y="44" fill="light-dark(#006e83, #61e3ed)" font-size="20" lang="de" font-weight="750">Ausgang</text>
           <text x="18" y="44" fill="light-dark(#006e83, #61e3ed)" font-size="20" lang="en" opacity="0" font-weight="750">Output</text>
           <text x="20" y="73" fill="light-dark(#006e83, #61e3ed)" font-size="20" font-family="monospace" font-weight="650">EIC</text>
         </g>
       </g>
-      <g transform="translate(733 369) scale(1)" data-portrait-transform="translate(187 492) scale(0.7)">
-        <text x="48" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="24" font-family="monospace" font-weight="650">Peak Detector</text>
+      <g transform="translate(733 369) scale(1)" data-portrait-transform="translate(187 492) scale(0.66)">
+        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="24" font-family="monospace" font-weight="650">Peak Detector</text>
         <g transform="translate(0 21)">
-          <path d="M34 18q88-3 186 0l-1 72-185 1v-17q18 5 23-8 0-14-23-9Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.7"/>
-          <text x="62" y="44" fill="light-dark(#00704b, #7bf0ab)" font-size="20" lang="de" font-weight="750">Eingang</text>
-          <text x="62" y="44" fill="light-dark(#00704b, #7bf0ab)" font-size="20" lang="en" opacity="0" font-weight="750">Input</text>
-          <text x="64" y="73" fill="light-dark(#00704b, #7bf0ab)" font-size="20" font-family="monospace" font-weight="650">EIC</text>
+          <path d="M0 16q90-2 180 0V90H0V64C9 64 9 73 20 73C43 73 43 34 20 34C9 34 9 43 0 43Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.7"/>
+          <text x="54" y="44" fill="light-dark(#00704b, #7bf0ab)" font-size="20" lang="de" font-weight="750">Eingang</text>
+          <text x="54" y="44" fill="light-dark(#00704b, #7bf0ab)" font-size="20" lang="en" opacity="0" font-weight="750">Input</text>
+          <text x="56" y="73" fill="light-dark(#00704b, #7bf0ab)" font-size="20" font-family="monospace" font-weight="650">EIC</text>
         </g>
       </g>
     </g>
@@ -91,8 +90,12 @@
       </g>
       <g transform="translate(1008 499) scale(0.86)" data-portrait-transform="translate(291 680) scale(0.54)">
         <g data-svg-continuity-source="arch-connection">
-          <path d="M2 14l55-1v22q15-9 19 5 1 11-19 10v22l-55 1Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="3"/>
-          <path d="M59 13l61 1 1 58-62-1V51q17 1 18-10-3-15-18-6Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3"/>
+          <g transform="translate(1 1) scale(.33 .66)">
+            <path d="M0 16q92-2 180 0V43C189 43 189 34 200 34C223 34 223 73 200 73C189 73 189 64 180 64V90H0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.7"/>
+            <g transform="translate(180 0)">
+              <path d="M0 16q90-2 180 0V90H0V64C9 64 9 73 20 73C43 73 43 34 20 34C9 34 9 43 0 43Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.7"/>
+            </g>
+          </g>
         </g>
       </g>
     </g>
