@@ -126,5 +126,288 @@
         <text x="0" y="32" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Triggers the 7-day pipeline immediately</text>
       </g>
     </g>
+    <g data-svg-build-temporary="" opacity="0">
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <rect x="0" y="0" width="1180" height="611" fill="light-dark(#302445, #f0e2ff)" fill-opacity="0.43"/>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <rect x="0" y="0" width="385" height="724" fill="light-dark(#302445, #f0e2ff)" fill-opacity="0.43"/>
+      </g>
+      <g>
+        <title>Editor dialog</title>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <path d="M49 81q547-3 1094 0l-1 470q-547 2-1093 0Z" fill="light-dark(#302445, #f0e2ff)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1"/>
+          <path d="M42 73q547-3 1094 0l-1 470q-547 2-1093 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="3"/>
+          <path d="M43 74q546-3 1093 0l-1 56q-546 2-1092 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+          <circle cx="67" cy="102" r="4.5" fill="light-dark(#a33072, #ff9ed2)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+          <circle cx="84" cy="102" r="4.5" fill="light-dark(#a94b18, #ffb479)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+          <circle cx="101" cy="102" r="4.5" fill="light-dark(#00704b, #7bf0ab)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+          <path d="M1099 96l13 13m0-13-13 13" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.6"/>
+        </g>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <path d="M24 79q173-3 346 0l-1 627q-173 2-345 0Z" fill="light-dark(#302445, #f0e2ff)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1"/>
+          <path d="M19 74q173-3 346 0l-1 627q-173 2-345 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+          <path d="M20 75q172-3 345 0l-1 40q-172 2-344 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.8"/>
+          <circle cx="33" cy="95" r="3" fill="light-dark(#a33072, #ff9ed2)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+          <circle cx="43" cy="95" r="3" fill="light-dark(#a94b18, #ffb479)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+          <circle cx="53" cy="95" r="3" fill="light-dark(#00704b, #7bf0ab)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+          <path d="M343 90l9 9m0-9-9 9" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+        </g>
+        <g transform="translate(124 111) scale(1)" data-portrait-transform="translate(65 101) scale(0.66)">
+          <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="29" lang="de" font-weight="750">Pipeline-Editor · NTS-Tagespipeline</text>
+          <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="29" lang="en" opacity="0" font-weight="750">Pipeline editor · Daily NTS pipeline</text>
+        </g>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <path d="M130 243v-62q0-9 10-9h619q10 0 10 9v62m-213-71v71" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="3"/>
+          <path d="M186 243v-41q0-9 10-9h351m18 0h195m18 0h37q10 0 10 10v40m-213-50v50" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="3"/>
+          <g transform="translate(328 182)">
+            <path d="M-4-10q4-2 8 0v19q-4 2-8 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1.3"/>
+            <path d="M2-8l9-5" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1.4"/>
+          </g>
+          <path d="M236 347 C250 347 252 352 262 352 S282 347 295 347" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="3"/>
+          <path d="M449 347 C463 347 465 352 475 352 S495 347 508 347" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="3"/>
+          <path d="M449 371 C463 371 465 366 475 366 S495 371 508 371" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="3"/>
+          <g transform="translate(476 359)">
+            <path d="M-4-10q4-2 8 0v19q-4 2-8 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1.3"/>
+            <path d="M2-8l9-5" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1.4"/>
+          </g>
+          <path d="M662 347 C676 347 678 352 688 352 S708 347 721 347" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="3"/>
+          <path d="M875 347 C889 347 891 352 901 352 S921 347 934 347" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="3"/>
+          <path d="M875 371 C889 371 891 366 901 366 S921 371 934 371" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3"/>
+          <g transform="translate(902 359)">
+            <path d="M-4-10q4-2 8 0v19q-4 2-8 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1.3"/>
+            <path d="M2-8l9-5" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1.4"/>
+          </g>
+        </g>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <path d="M70 188H56q-9 0-9 9v207q0 10 10 10h13m-23-10v113q0 10 10 10h13" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.35"/>
+          <path d="M70 201h-9q-5 0-5 8v204m0 7v5q0 2 5 2h9m-14-2v101m0 7v5q0 2 5 2h9" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.35"/>
+          <g transform="translate(52 284) rotate(90)">
+            <path d="M-4-10q4-2 8 0v19q-4 2-8 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1.3"/>
+            <path d="M2-8l9-5" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1.4"/>
+          </g>
+          <path d="M242 213 C242 223 242 221 242 229 S242 236 242 244" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.4"/>
+          <path d="M242 326 C242 336 253 334 253 342 S242 349 242 357" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.4"/>
+          <path d="M286 326 C286 336 275 334 275 342 S286 349 286 357" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.4"/>
+          <g transform="translate(264 341) rotate(90)">
+            <path d="M-4-10q4-2 8 0v19q-4 2-8 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1.3"/>
+            <path d="M2-8l9-5" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1.4"/>
+          </g>
+          <path d="M242 439 C242 449 242 447 242 455 S242 462 242 470" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.4"/>
+          <path d="M242 552 C242 562 253 560 253 568 S242 575 242 583" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.4"/>
+          <path d="M286 552 C286 562 275 560 275 568 S286 575 286 583" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.4"/>
+          <g transform="translate(264 567) rotate(90)">
+            <path d="M-4-10q4-2 8 0v19q-4 2-8 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1.3"/>
+            <path d="M2-8l9-5" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="1.4"/>
+          </g>
+        </g>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <g transform="translate(82 243)">
+            <path d="M0 0q77-3 155 0l-1 151q-77 2-154 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+            <text x="12" y="42" fill="light-dark(#673c9f, #d6b1ff)" font-size="21" lang="de" font-weight="750">Reader</text>
+            <text x="12" y="42" fill="light-dark(#673c9f, #d6b1ff)" font-size="21" lang="en" opacity="0" font-weight="750">Reader</text>
+            <text x="12" y="67" fill="light-dark(#525267, #d9cce9)" font-size="15" lang="de">LC-HRMS-Datei</text>
+            <text x="12" y="67" fill="light-dark(#525267, #d9cce9)" font-size="15" lang="en" opacity="0">LC–HRMS file</text>
+            <path d="M11 80q65-2 131 0" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.35"/>
+            <circle cx="154" cy="104" r="4.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+            <text x="143" y="109" fill="light-dark(#1f59bf, #91baff)" font-size="15" lang="de" text-anchor="end" font-weight="750">HRMS</text>
+            <text x="143" y="109" fill="light-dark(#1f59bf, #91baff)" font-size="15" lang="en" opacity="0" text-anchor="end" font-weight="750">HRMS</text>
+            <circle cx="48" cy="0" r="4.3" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+            <circle cx="104" cy="0" r="4.3" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+            <text x="42" y="19" fill="light-dark(#006e83, #61e3ed)" font-size="14">X</text>
+            <text x="98" y="19" fill="light-dark(#a33072, #ff9ed2)" font-size="14">Y</text>
+          </g>
+        </g>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <g transform="translate(70 131)">
+            <path d="M0 0q118-3 237 0l-1 82q-118 2-236 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+            <text x="16" y="35" fill="light-dark(#673c9f, #d6b1ff)" font-size="20" lang="de" font-weight="750">Reader</text>
+            <text x="16" y="35" fill="light-dark(#673c9f, #d6b1ff)" font-size="20" lang="en" opacity="0" font-weight="750">Reader</text>
+            <text x="16" y="54" fill="light-dark(#525267, #d9cce9)" font-size="14" lang="de">LC-HRMS-Datei</text>
+            <text x="16" y="54" fill="light-dark(#525267, #d9cce9)" font-size="14" lang="en" opacity="0">LC–HRMS file</text>
+            <circle cx="172" cy="82" r="3.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+            <text x="172" y="73" fill="light-dark(#1f59bf, #91baff)" font-size="11" lang="de" text-anchor="middle" font-weight="750">HRMS</text>
+            <text x="172" y="73" fill="light-dark(#1f59bf, #91baff)" font-size="11" lang="en" opacity="0" text-anchor="middle" font-weight="750">HRMS</text>
+            <circle cx="0" cy="57" r="3.5" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+            <circle cx="0" cy="70" r="3.5" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+            <text x="12" y="75" fill="light-dark(#006e83, #61e3ed)" font-size="11">X</text>
+            <text x="23" y="75" fill="light-dark(#a33072, #ff9ed2)" font-size="11">Y</text>
+          </g>
+        </g>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <g transform="translate(295 243)">
+            <path d="M0 0q77-3 155 0l-1 151q-77 2-154 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.5"/>
+            <text x="12" y="42" fill="light-dark(#1f59bf, #91baff)" font-size="21" lang="de" font-weight="750">Peak Detector</text>
+            <text x="12" y="42" fill="light-dark(#1f59bf, #91baff)" font-size="21" lang="en" opacity="0" font-weight="750">Peak Detector</text>
+            <text x="12" y="67" fill="light-dark(#525267, #d9cce9)" font-size="15" lang="de">Massensignale</text>
+            <text x="12" y="67" fill="light-dark(#525267, #d9cce9)" font-size="15" lang="en" opacity="0">Mass peaks</text>
+            <path d="M11 80q65-2 131 0" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.35"/>
+            <circle cx="0" cy="104" r="4.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+            <text x="11" y="109" fill="light-dark(#1f59bf, #91baff)" font-size="15" lang="de" text-anchor="start" font-weight="750">HRMS</text>
+            <text x="11" y="109" fill="light-dark(#1f59bf, #91baff)" font-size="15" lang="en" opacity="0" text-anchor="start" font-weight="750">HRMS</text>
+            <circle cx="154" cy="104" r="4.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+            <text x="143" y="109" fill="light-dark(#1f59bf, #91baff)" font-size="15" lang="de" text-anchor="end" font-weight="750">m/z</text>
+            <text x="143" y="109" fill="light-dark(#1f59bf, #91baff)" font-size="15" lang="en" opacity="0" text-anchor="end" font-weight="750">m/z</text>
+            <circle cx="154" cy="128" r="4.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+            <text x="143" y="133" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" lang="de" text-anchor="end" font-weight="750">Scan</text>
+            <text x="143" y="133" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" lang="en" opacity="0" text-anchor="end" font-weight="750">Scan</text>
+          </g>
+        </g>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <g transform="translate(70 244)">
+            <path d="M0 0q118-3 237 0l-1 82q-118 2-236 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+            <text x="16" y="35" fill="light-dark(#1f59bf, #91baff)" font-size="20" lang="de" font-weight="750">Peak Detector</text>
+            <text x="16" y="35" fill="light-dark(#1f59bf, #91baff)" font-size="20" lang="en" opacity="0" font-weight="750">Peak Detector</text>
+            <text x="16" y="54" fill="light-dark(#525267, #d9cce9)" font-size="14" lang="de">Massensignale</text>
+            <text x="16" y="54" fill="light-dark(#525267, #d9cce9)" font-size="14" lang="en" opacity="0">Mass peaks</text>
+            <circle cx="172" cy="0" r="3.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+            <text x="172" y="14" fill="light-dark(#1f59bf, #91baff)" font-size="11" lang="de" text-anchor="middle" font-weight="750">HRMS</text>
+            <text x="172" y="14" fill="light-dark(#1f59bf, #91baff)" font-size="11" lang="en" opacity="0" text-anchor="middle" font-weight="750">HRMS</text>
+            <circle cx="172" cy="82" r="3.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+            <text x="172" y="73" fill="light-dark(#1f59bf, #91baff)" font-size="11" lang="de" text-anchor="middle" font-weight="750">m/z</text>
+            <text x="172" y="73" fill="light-dark(#1f59bf, #91baff)" font-size="11" lang="en" opacity="0" text-anchor="middle" font-weight="750">m/z</text>
+            <circle cx="216" cy="82" r="3.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+            <text x="216" y="73" fill="light-dark(#673c9f, #d6b1ff)" font-size="11" lang="de" text-anchor="middle" font-weight="750">Scan</text>
+            <text x="216" y="73" fill="light-dark(#673c9f, #d6b1ff)" font-size="11" lang="en" opacity="0" text-anchor="middle" font-weight="750">Scan</text>
+          </g>
+        </g>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <g transform="translate(508 243)">
+            <path d="M0 0q77-3 155 0l-1 151q-77 2-154 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
+            <text x="12" y="42" fill="light-dark(#006e83, #61e3ed)" font-size="21" lang="de" font-weight="750">traceFind</text>
+            <text x="12" y="42" fill="light-dark(#006e83, #61e3ed)" font-size="21" lang="en" opacity="0" font-weight="750">traceFind</text>
+            <text x="12" y="67" fill="light-dark(#525267, #d9cce9)" font-size="15" lang="de">EICs extrahieren</text>
+            <text x="12" y="67" fill="light-dark(#525267, #d9cce9)" font-size="15" lang="en" opacity="0">Extract EICs</text>
+            <path d="M11 80q65-2 131 0" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.35"/>
+            <circle cx="0" cy="104" r="4.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+            <text x="11" y="109" fill="light-dark(#1f59bf, #91baff)" font-size="15" lang="de" text-anchor="start" font-weight="750">m/z</text>
+            <text x="11" y="109" fill="light-dark(#1f59bf, #91baff)" font-size="15" lang="en" opacity="0" text-anchor="start" font-weight="750">m/z</text>
+            <circle cx="0" cy="128" r="4.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+            <text x="11" y="133" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" lang="de" text-anchor="start" font-weight="750">Scan</text>
+            <text x="11" y="133" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" lang="en" opacity="0" text-anchor="start" font-weight="750">Scan</text>
+            <circle cx="154" cy="104" r="4.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <text x="143" y="109" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="de" text-anchor="end" font-weight="750">Gruppen</text>
+            <text x="143" y="109" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="en" opacity="0" text-anchor="end" font-weight="750">Groups</text>
+            <circle cx="48" cy="0" r="4.3" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+            <circle cx="104" cy="0" r="4.3" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+            <text x="42" y="19" fill="light-dark(#006e83, #61e3ed)" font-size="14">X</text>
+            <text x="98" y="19" fill="light-dark(#a33072, #ff9ed2)" font-size="14">Y</text>
+          </g>
+        </g>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <g transform="translate(70 357)">
+            <path d="M0 0q118-3 237 0l-1 82q-118 2-236 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+            <text x="16" y="35" fill="light-dark(#006e83, #61e3ed)" font-size="20" lang="de" font-weight="750">traceFind</text>
+            <text x="16" y="35" fill="light-dark(#006e83, #61e3ed)" font-size="20" lang="en" opacity="0" font-weight="750">traceFind</text>
+            <text x="16" y="54" fill="light-dark(#525267, #d9cce9)" font-size="14" lang="de">EICs extrahieren</text>
+            <text x="16" y="54" fill="light-dark(#525267, #d9cce9)" font-size="14" lang="en" opacity="0">Extract EICs</text>
+            <circle cx="172" cy="0" r="3.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+            <text x="172" y="14" fill="light-dark(#1f59bf, #91baff)" font-size="11" lang="de" text-anchor="middle" font-weight="750">m/z</text>
+            <text x="172" y="14" fill="light-dark(#1f59bf, #91baff)" font-size="11" lang="en" opacity="0" text-anchor="middle" font-weight="750">m/z</text>
+            <circle cx="216" cy="0" r="3.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+            <text x="216" y="14" fill="light-dark(#673c9f, #d6b1ff)" font-size="11" lang="de" text-anchor="middle" font-weight="750">Scan</text>
+            <text x="216" y="14" fill="light-dark(#673c9f, #d6b1ff)" font-size="11" lang="en" opacity="0" text-anchor="middle" font-weight="750">Scan</text>
+            <circle cx="172" cy="82" r="3.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <text x="172" y="73" fill="light-dark(#a94b18, #ffb479)" font-size="11" lang="de" text-anchor="middle" font-weight="750">Gruppen</text>
+            <text x="172" y="73" fill="light-dark(#a94b18, #ffb479)" font-size="11" lang="en" opacity="0" text-anchor="middle" font-weight="750">Groups</text>
+            <circle cx="0" cy="57" r="3.5" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+            <circle cx="0" cy="70" r="3.5" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+            <text x="12" y="75" fill="light-dark(#006e83, #61e3ed)" font-size="11">X</text>
+            <text x="23" y="75" fill="light-dark(#a33072, #ff9ed2)" font-size="11">Y</text>
+          </g>
+        </g>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <g transform="translate(721 243)">
+            <path d="M0 0q77-3 155 0l-1 151q-77 2-154 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.5"/>
+            <text x="12" y="42" fill="light-dark(#00704b, #7bf0ab)" font-size="21" lang="de" font-weight="750">Peak Detector</text>
+            <text x="12" y="42" fill="light-dark(#00704b, #7bf0ab)" font-size="21" lang="en" opacity="0" font-weight="750">Peak Detector</text>
+            <text x="12" y="67" fill="light-dark(#525267, #d9cce9)" font-size="15" lang="de">LC-Peaks integrieren</text>
+            <text x="12" y="67" fill="light-dark(#525267, #d9cce9)" font-size="15" lang="en" opacity="0">Integrate LC peaks</text>
+            <path d="M11 80q65-2 131 0" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.35"/>
+            <circle cx="0" cy="104" r="4.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <text x="11" y="109" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="de" text-anchor="start" font-weight="750">Gruppen</text>
+            <text x="11" y="109" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="en" opacity="0" text-anchor="start" font-weight="750">Groups</text>
+            <circle cx="154" cy="104" r="4.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+            <text x="143" y="109" fill="light-dark(#006e83, #61e3ed)" font-size="15" lang="de" text-anchor="end" font-weight="750">RT</text>
+            <text x="143" y="109" fill="light-dark(#006e83, #61e3ed)" font-size="15" lang="en" opacity="0" text-anchor="end" font-weight="750">RT</text>
+            <circle cx="154" cy="128" r="4.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+            <text x="143" y="133" fill="light-dark(#00704b, #7bf0ab)" font-size="15" lang="de" text-anchor="end" font-weight="750">Fläche</text>
+            <text x="143" y="133" fill="light-dark(#00704b, #7bf0ab)" font-size="15" lang="en" opacity="0" text-anchor="end" font-weight="750">Area</text>
+            <circle cx="48" cy="0" r="4.3" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+            <circle cx="104" cy="0" r="4.3" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+            <text x="42" y="19" fill="light-dark(#006e83, #61e3ed)" font-size="14">X</text>
+            <text x="98" y="19" fill="light-dark(#a33072, #ff9ed2)" font-size="14">Y</text>
+          </g>
+        </g>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <g transform="translate(70 470)">
+            <path d="M0 0q118-3 237 0l-1 82q-118 2-236 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+            <text x="16" y="35" fill="light-dark(#00704b, #7bf0ab)" font-size="20" lang="de" font-weight="750">Peak Detector</text>
+            <text x="16" y="35" fill="light-dark(#00704b, #7bf0ab)" font-size="20" lang="en" opacity="0" font-weight="750">Peak Detector</text>
+            <text x="16" y="54" fill="light-dark(#525267, #d9cce9)" font-size="14" lang="de">LC-Peaks integrieren</text>
+            <text x="16" y="54" fill="light-dark(#525267, #d9cce9)" font-size="14" lang="en" opacity="0">Integrate LC peaks</text>
+            <circle cx="172" cy="0" r="3.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <text x="172" y="14" fill="light-dark(#a94b18, #ffb479)" font-size="11" lang="de" text-anchor="middle" font-weight="750">Gruppen</text>
+            <text x="172" y="14" fill="light-dark(#a94b18, #ffb479)" font-size="11" lang="en" opacity="0" text-anchor="middle" font-weight="750">Groups</text>
+            <circle cx="172" cy="82" r="3.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+            <text x="172" y="73" fill="light-dark(#006e83, #61e3ed)" font-size="11" lang="de" text-anchor="middle" font-weight="750">RT</text>
+            <text x="172" y="73" fill="light-dark(#006e83, #61e3ed)" font-size="11" lang="en" opacity="0" text-anchor="middle" font-weight="750">RT</text>
+            <circle cx="216" cy="82" r="3.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+            <text x="216" y="73" fill="light-dark(#00704b, #7bf0ab)" font-size="11" lang="de" text-anchor="middle" font-weight="750">Fläche</text>
+            <text x="216" y="73" fill="light-dark(#00704b, #7bf0ab)" font-size="11" lang="en" opacity="0" text-anchor="middle" font-weight="750">Area</text>
+            <circle cx="0" cy="57" r="3.5" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+            <circle cx="0" cy="70" r="3.5" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+            <text x="12" y="75" fill="light-dark(#006e83, #61e3ed)" font-size="11">X</text>
+            <text x="23" y="75" fill="light-dark(#a33072, #ff9ed2)" font-size="11">Y</text>
+          </g>
+        </g>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <g transform="translate(934 243)">
+            <path d="M0 0q77-3 155 0l-1 151q-77 2-154 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.5"/>
+            <text x="12" y="42" fill="light-dark(#a33072, #ff9ed2)" font-size="21" lang="de" font-weight="750">Featuretabelle</text>
+            <text x="12" y="42" fill="light-dark(#a33072, #ff9ed2)" font-size="21" lang="en" opacity="0" font-weight="750">Feature table</text>
+            <text x="12" y="67" fill="light-dark(#525267, #d9cce9)" font-size="15" lang="de">Tagesergebnis</text>
+            <text x="12" y="67" fill="light-dark(#525267, #d9cce9)" font-size="15" lang="en" opacity="0">Daily output</text>
+            <path d="M11 80q65-2 131 0" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.35"/>
+            <circle cx="0" cy="104" r="4.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+            <text x="11" y="109" fill="light-dark(#006e83, #61e3ed)" font-size="15" lang="de" text-anchor="start" font-weight="750">RT</text>
+            <text x="11" y="109" fill="light-dark(#006e83, #61e3ed)" font-size="15" lang="en" opacity="0" text-anchor="start" font-weight="750">RT</text>
+            <circle cx="0" cy="128" r="4.6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+            <text x="11" y="133" fill="light-dark(#00704b, #7bf0ab)" font-size="15" lang="de" text-anchor="start" font-weight="750">Fläche</text>
+            <text x="11" y="133" fill="light-dark(#00704b, #7bf0ab)" font-size="15" lang="en" opacity="0" text-anchor="start" font-weight="750">Area</text>
+          </g>
+        </g>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <g transform="translate(70 583)">
+            <path d="M0 0q118-3 237 0l-1 82q-118 2-236 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+            <text x="16" y="35" fill="light-dark(#a33072, #ff9ed2)" font-size="20" lang="de" font-weight="750">Featuretabelle</text>
+            <text x="16" y="35" fill="light-dark(#a33072, #ff9ed2)" font-size="20" lang="en" opacity="0" font-weight="750">Feature table</text>
+            <text x="16" y="54" fill="light-dark(#525267, #d9cce9)" font-size="14" lang="de">Tagesergebnis</text>
+            <text x="16" y="54" fill="light-dark(#525267, #d9cce9)" font-size="14" lang="en" opacity="0">Daily output</text>
+            <circle cx="172" cy="0" r="3.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+            <text x="172" y="14" fill="light-dark(#006e83, #61e3ed)" font-size="11" lang="de" text-anchor="middle" font-weight="750">RT</text>
+            <text x="172" y="14" fill="light-dark(#006e83, #61e3ed)" font-size="11" lang="en" opacity="0" text-anchor="middle" font-weight="750">RT</text>
+            <circle cx="216" cy="0" r="3.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+            <text x="216" y="14" fill="light-dark(#00704b, #7bf0ab)" font-size="11" lang="de" text-anchor="middle" font-weight="750">Fläche</text>
+            <text x="216" y="14" fill="light-dark(#00704b, #7bf0ab)" font-size="11" lang="en" opacity="0" text-anchor="middle" font-weight="750">Area</text>
+          </g>
+        </g>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <text x="266" y="485" fill="light-dark(#006e83, #61e3ed)" font-size="21" lang="de" font-weight="750">X · Retentionszeit</text>
+          <text x="266" y="485" fill="light-dark(#006e83, #61e3ed)" font-size="21" lang="en" opacity="0" font-weight="750">X · Retention time</text>
+          <text x="525" y="485" fill="light-dark(#a33072, #ff9ed2)" font-size="21" lang="de" font-weight="750">Y · Intensität</text>
+          <text x="525" y="485" fill="light-dark(#a33072, #ff9ed2)" font-size="21" lang="en" opacity="0" font-weight="750">Y · Intensity</text>
+          <path d="M931 461q-20-35-27-91m-4 11 4-11 9 8" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+          <text x="907" y="485" fill="light-dark(#673c9f, #d6b1ff)" font-size="21" lang="de" font-weight="750">Kabelbinder</text>
+          <text x="907" y="485" fill="light-dark(#673c9f, #d6b1ff)" font-size="21" lang="en" opacity="0" font-weight="750">Cable tie</text>
+        </g>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <text x="70" y="684" fill="light-dark(#006e83, #61e3ed)" font-size="14" lang="de" font-weight="750">X · Retentionszeit</text>
+          <text x="70" y="684" fill="light-dark(#006e83, #61e3ed)" font-size="14" lang="en" opacity="0" font-weight="750">X · Retention time</text>
+          <text x="205" y="684" fill="light-dark(#a33072, #ff9ed2)" font-size="14" lang="de" font-weight="750">Y · Intensität</text>
+          <text x="205" y="684" fill="light-dark(#a33072, #ff9ed2)" font-size="14" lang="en" opacity="0" font-weight="750">Y · Intensity</text>
+        </g>
+      </g>
+    </g>
   </g>
 </svg>

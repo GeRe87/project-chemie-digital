@@ -256,7 +256,10 @@ section[data-source-path-id="ex:path-talk-environmental-health-2026"]:has(> .d3-
   .teaching-svg-popup-step.is-opening .teaching-svg-popup-surface {
     animation: teaching-svg-popup-enter .24s .46s ease-out both;
   }
-  .teaching-svg-popup-surface { transform-box: fill-box; transform-origin: center; }
+  :is(.teaching-svg-popup-surface, .teaching-svg-editor-dialog) { transform-box: fill-box; transform-origin: center; }
+  .teaching-svg-build > .is-focused .teaching-svg-editor-dialog {
+    animation: teaching-svg-popup-enter .32s ease-out both;
+  }
   .teaching-svg-popup-step.is-opening .teaching-svg-popup-open-cursor,
   .teaching-svg-popup-step.is-closing .teaching-svg-popup-close-cursor {
     animation: teaching-svg-popup-click .68s both;

@@ -107,6 +107,7 @@ function mountSvgSteps(figure: HTMLElement, svg: SVGSVGElement): () => void {
       ["Snap module", "teaching-svg-snap-module"],
       ["Click popup", "teaching-svg-popup-step"],
       ["Popup surface", "teaching-svg-popup-surface"],
+      ["Editor dialog", "teaching-svg-editor-dialog"],
       ["Open cursor", "teaching-svg-popup-open-cursor"],
       ["Close cursor", "teaching-svg-popup-close-cursor"],
       ["Click ring", "teaching-svg-click-ring"],
