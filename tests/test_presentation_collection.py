@@ -36,7 +36,7 @@ class PresentationCollectionTest(unittest.TestCase):
             for document in artifact["sceneDocuments"]
         }
         self.assertEqual({
-            "ex:path-talk-cogniflow-workshop-2026": 23,
+            "ex:path-talk-cogniflow-workshop-2026": 19,
             "ex:path-talk-microplastics-ted-gc-ms": 29,
             "ex:path-talk-environmental-health-2026": 15,
         }, documents)
@@ -97,19 +97,12 @@ class PresentationCollectionTest(unittest.TestCase):
                                                     "same data contract", "foundation for FAIR"]):
             self.assertTrue(media["uri"].endswith("?stages=build"))
             self.assertIn(detail, media["translations"]["en"])
-        module_map = [scene["blocks"] for scene in workshop["scenes"][18:]]
-        self.assertEqual([heading["translations"]["de"] for heading, _ in module_map], [
-            "Die Stonecastle-Modulkarte",
-            "Wie eine Instanz entsteht",
-            "Pakete und Dienste",
-            "Daten, Verarbeitung und Tests",
-            "Pipeline-Engine und Web-UI",
-        ])
-        for (_, media), detail in zip(module_map, ["cf-ontology 0.1.0", "cf-runtime 0.1.17",
-                                                  "cf_service_mcp_server 0.1.15", "cf-workspace-store 0.2.0.dev1",
-                                                  "unversioned sketch"]):
-            self.assertTrue(media["uri"].endswith("?stages=build"))
-            self.assertIn(detail, media["translations"]["en"])
+        module_map_heading, module_map = workshop["scenes"][18]["blocks"]
+        self.assertEqual(module_map_heading["translations"]["de"], "Die Stonecastle-Modulkarte")
+        self.assertTrue(module_map["uri"].endswith("cogniflow-workshop-map-overview.svg?stages=build"))
+        for detail in ("cf-ontology 0.1.0", "cf-runtime 0.1.17", "cf_service_mcp_server 0.1.15",
+                       "cf-workspace-store 0.2.0.dev1", "Pipeline execution is in development", "is planned"):
+            self.assertIn(detail, module_map["translations"]["en"])
         self.assertEqual([logo["label"] for logo in title["logos"] if logo.get("funder")],
                          ["Ministerium für Umwelt, Naturschutz und Verkehr des Landes Nordrhein-Westfalen"])
 

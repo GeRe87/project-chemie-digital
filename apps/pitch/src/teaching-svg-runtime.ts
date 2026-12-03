@@ -25,7 +25,7 @@ export function safeSvgAttribute(name: string, value: string): boolean {
     return /^[a-z][a-z0-9-]{0,40}$/u.test(value);
   }
   if (name === "data-svg-continuity-fallback" || name === "data-svg-continuity-replacement"
-    || name === "data-svg-build-temporary") return value === "";
+    || name === "data-svg-build-temporary" || name === "data-svg-portrait-focus") return value === "";
   if (name === "data-portrait-transform") {
     return /^translate\(-?\d{1,4} -?\d{1,4}\) scale\(\d(?:\.\d{1,6})?(?: \d(?:\.\d{1,6})?)?\)$/u.test(value);
   }
@@ -118,7 +118,7 @@ function mountSvgSteps(figure: HTMLElement, svg: SVGSVGElement): () => void {
     }
     for (const group of layer.querySelectorAll("g")) {
       const dropOrder = group.getAttribute("data-svg-drop-order");
-      if (dropOrder !== null) group.style.setProperty("--pcd-brick-delay", `${Number(dropOrder) * 85}ms`);
+      if (dropOrder !== null) group.style.setProperty("--pcd-brick-delay", `${Number(dropOrder) * 27}ms`);
       if (group.firstElementChild?.localName !== "title") continue;
       const motionClass = motionClasses.get(group.firstElementChild.textContent ?? "");
       if (motionClass) group.classList.add(motionClass);

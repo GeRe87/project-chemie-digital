@@ -75,8 +75,7 @@
       ex:step-cogniflow-workshop-nts-align, ex:step-cogniflow-workshop-nts-trend, ex:step-cogniflow-workshop-nts-network,
       ex:step-cogniflow-workshop-arch-core, ex:step-cogniflow-workshop-arch-domains,
       ex:step-cogniflow-workshop-arch-specs, ex:step-cogniflow-workshop-arch-benefits,
-      ex:step-cogniflow-workshop-map-overview, ex:step-cogniflow-workshop-map-install, ex:step-cogniflow-workshop-map-services,
-      ex:step-cogniflow-workshop-map-data, ex:step-cogniflow-workshop-map-roadmap ;
+      ex:step-cogniflow-workshop-map-overview ;
     cd:authoredResource true .
   ex:step-cogniflow-workshop-title a cd:PathStep ; cd:position 1 ;
     cd:usesResource ex:talk-cogniflow-workshop-2026 ;
@@ -135,18 +134,6 @@
   ex:step-cogniflow-workshop-map-overview a cd:PathStep ; cd:position 19 ;
     cd:usesResource ex:cogniflow-wastewater-monitoring ;
     cd:usesScene ex:scene-cogniflow-workshop-map-overview ; cd:authoredResource true .
-  ex:step-cogniflow-workshop-map-install a cd:PathStep ; cd:position 20 ;
-    cd:usesResource ex:cogniflow-wastewater-monitoring ;
-    cd:usesScene ex:scene-cogniflow-workshop-map-install ; cd:authoredResource true .
-  ex:step-cogniflow-workshop-map-services a cd:PathStep ; cd:position 21 ;
-    cd:usesResource ex:cogniflow-wastewater-monitoring ;
-    cd:usesScene ex:scene-cogniflow-workshop-map-services ; cd:authoredResource true .
-  ex:step-cogniflow-workshop-map-data a cd:PathStep ; cd:position 22 ;
-    cd:usesResource ex:cogniflow-wastewater-monitoring ;
-    cd:usesScene ex:scene-cogniflow-workshop-map-data ; cd:authoredResource true .
-  ex:step-cogniflow-workshop-map-roadmap a cd:PathStep ; cd:position 23 ;
-    cd:usesResource ex:cogniflow-wastewater-monitoring ;
-    cd:usesScene ex:scene-cogniflow-workshop-map-roadmap ; cd:authoredResource true .
 }
 
 <https://w3id.org/project-chemie-digital/graph/scenes/talk-cogniflow-workshop-2026> {
