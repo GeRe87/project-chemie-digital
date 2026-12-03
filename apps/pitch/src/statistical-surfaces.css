@@ -73,19 +73,16 @@ html:not(.print-pdf) .reveal .slides section[data-composition]
   width: auto;
   max-width: none;
   margin-inline: 0;
+  padding-inline: var(--pcd-question-footer-inset);
   align-self: end;
   justify-self: stretch;
   grid-column: 1 / -1;
-}
-html:not(.print-pdf) [data-question-footer] > .scene-references {
-  margin-inline: var(--pcd-question-footer-inset);
 }
 html:not(.print-pdf) .reveal .slides section[data-composition] > [data-question-footer] > [data-teaching-content-role] {
   box-sizing: border-box;
   width: 100%;
   max-width: none;
   margin-inline: 0;
-  border-radius: 0;
 }
 html:not(.print-pdf) [data-question-footer]
   > [data-teaching-content-role="cd:answerResource"][aria-hidden="true"] {
