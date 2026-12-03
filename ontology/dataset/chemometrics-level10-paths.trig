@@ -14,8 +14,12 @@
     ex:l10-step-title a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 2 ;
-        cd:usesResource ex:l10-heading-title, ex:l10-media-title, ex:l10-reference-1 ;
-        cd:usesScene ex:l10-scene-title .
+        cd:usesResource ex:l10-heading-title, ex:l10-media-title, ex:l10-reference-1, ex:l10-question-title, ex:l10-answer-title ;
+        cd:usesScene ex:l10-scene-title ;
+        cd:guidingQuestion ex:l10-question-title ;
+        cd:guidingQuestionAnswerStep ex:l10-step-title ;
+        cd:answersGuidingQuestion ex:l10-question-title ;
+        cd:answerResource ex:l10-answer-title .
 
     ex:l10-step-esi a cd:PathStep ;
         cd:authoredResource true ;

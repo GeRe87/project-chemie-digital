@@ -329,6 +329,5 @@
 <circle cx="907" cy="170" r="7" fill="#5c3a98" />
 <text x="818" y="117" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">End sample</text>
 <text x="818" y="263" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="700">40 µmol/L</text>
-<text x="637" y="355" font-size="38" text-anchor="start" fill="#a14518" font-weight="700">60% reduction</text>
 </g>
 </svg>

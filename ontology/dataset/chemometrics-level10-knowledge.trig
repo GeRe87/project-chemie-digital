@@ -24,8 +24,8 @@
 
     ex:l10-heading-title a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "How much analyte does the reactor remove?"@en ;
-        cd:body "How much analyte does the reactor remove?"@en .
+        skos:prefLabel "Degradation of micropollutants"@en ;
+        cd:body "Degradation of micropollutants"@en .
 
     ex:l10-media-title a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -33,6 +33,16 @@
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/title.svg"^^xsd:anyURI .
+
+    ex:l10-question-title a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Guiding question"@en ;
+        cd:body "How much analyte does the reactor remove?"@en .
+
+    ex:l10-answer-title a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Answer"@en ;
+        cd:body "In this run, the target-analyte concentration fell by 60%."@en .
 
     ex:l10-heading-esi a cd:Interpretation ;
         cd:authoredResource true ;

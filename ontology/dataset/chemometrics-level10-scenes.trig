@@ -45,10 +45,28 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-1 .
 
+    ex:l10-item-title-question a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l10-question-title .
+
+    ex:l10-item-title-answer a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 5 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l10-answer-title ;
+        cd:revealAtStage 3 ;
+        cd:revealOn ex:l10-media-title .
+
     ex:l10-scene-title a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-title-heading, ex:l10-item-title-media, ex:l10-item-title-reference-1 ;
+        cd:hasSceneItem ex:l10-item-title-heading, ex:l10-item-title-media, ex:l10-item-title-reference-1, ex:l10-item-title-question, ex:l10-item-title-answer ;
         cd:hasSource ex:l10-source-1, ex:l10-source-teaching ;
         cd:narration "Choose temperature, reaction time and pH before the run. The illustrated start and end samples contain 100 and 40 µmol/L of the target analyte. At consistent volume this gives a 60% concentration reduction. Use separate preparations to compare different end times."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
