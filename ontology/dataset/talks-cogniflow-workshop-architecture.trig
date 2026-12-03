@@ -16,6 +16,17 @@
     cd:selectsResource ex:cogniflow-workshop-arch-core-media ; cd:communicativeRole cd:MediaRole ;
     cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
 
+  ex:scene-cogniflow-workshop-arch-semantics a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-arch-semantics-heading, ex:item-cogniflow-workshop-arch-semantics-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-arch-semantics-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-arch-semantics-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-arch-semantics-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-arch-semantics-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
   ex:scene-cogniflow-workshop-arch-domains a cd:SceneDefinition ;
     cd:focusConcept ex:cogniflow-wastewater-monitoring ;
     cd:hasSceneItem ex:item-cogniflow-workshop-arch-domains-heading, ex:item-cogniflow-workshop-arch-domains-media ;
@@ -57,9 +68,19 @@
   ex:cogniflow-workshop-arch-core-media a cd:MediaAsset ;
     cd:uri "/talks-media/cogniflow-workshop-arch-core.svg?stages=build"^^xsd:anyURI ;
     cd:mediaType "image/svg+xml" ;
-    cd:alternativeText "Die Architektur erklärt am Ende des NTS-Beispiels die hierarchische Modularität. Der Kern definiert ausschließlich gemeinsame Regeln für Erweiterungen. Darauf folgen zwei Erweiterungsebenen. Concept Domains definieren die Begriffe und Regeln für eine Art von Funktion. Spezifikationen beschreiben konkrete Bausteine nach den Regeln ihrer Domain."@de,
-      "The architecture explains hierarchical modularity after the NTS example. The core defines common extension rules. Two extension layers build on it. Concept domains define the vocabulary and rules for a kind of functionality. Specifications describe concrete components according to their domain rules."@en ;
+    cd:alternativeText "Die Architektur erklärt am Ende des NTS-Beispiels die hierarchische Modularität. Der Kern definiert ausschließlich gemeinsame Regeln für Erweiterungen. Darauf folgen zwei Erweiterungsebenen. Concept Domains definieren die Begriffe und Regeln für eine Art von Funktion. Spezifikationen beschreiben konkrete Bausteine nach den Regeln ihrer Domain. Semantics First bedeutet, dass Regeln, Konzepte und Spezifikationen plattformneutral beschrieben sind. Menschen und Maschinen können sie lesen und zu Wissensnetzen verknüpfen."@de,
+      "The architecture explains hierarchical modularity after the NTS example. The core defines common extension rules. Two extension layers build on it. Concept domains define the vocabulary and rules for a kind of functionality. Specifications describe concrete components according to their domain rules. Semantics First means describing rules, concepts and specifications in a platform-neutral form that people and machines can read and link into knowledge networks."@en ;
     cd:hasSource ex:cogniflow-workshop-stonecastle-reference ;
+    cd:authoredResource true .
+
+  ex:cogniflow-workshop-arch-semantics-heading a cd:Interpretation ;
+    skos:prefLabel "Wie aus Begriffen Wissen wird"@de, "How concepts become knowledge"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-arch-semantics-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-arch-semantics.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Ein animierter Strichmännchen-Comic zeigt ein Alltagsbeispiel. Daneben entsteht in vier Aufbaustufen derselbe Zusammenhang als Wissensgraph. Im vereinfachten Beispiel hat ein Mensch zwei Hände. Eine Hand hat fünf Finger und der Ringfinger ist eine Art Finger. Gerrit ist ein konkreter Mensch. Sein Ringfinger ist eine konkrete Instanz des Konzepts Ringfinger und trägt einen Ehering. Dieser Ring steht für die Ehe, die Gerrit und Elisabeth verbindet. Die benannten Beziehungen verknüpfen allgemeine Konzepte mit konkreten Personen und Dingen."@de,
+      "An animated stick-figure comic shows an everyday example. A knowledge graph builds alongside it in four stages. In this simplified example, a person has two hands. A hand has five fingers, and a ring finger is a kind of finger. Gerrit is a particular person. His ring finger is a particular instance of a ring finger and wears a wedding ring. The ring stands for the marriage that connects Gerrit and Elisabeth. Named relationships link general concepts with particular people and things."@en ;
     cd:authoredResource true .
 
   ex:cogniflow-workshop-arch-domains-heading a cd:Interpretation ;

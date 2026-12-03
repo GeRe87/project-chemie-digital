@@ -265,6 +265,14 @@ section[data-source-path-id="ex:path-talk-environmental-health-2026"]:has(> .d3-
   .teaching-svg-build .is-focused .teaching-svg-inherited-ports {
     animation: teaching-svg-appear .16s .31s ease-out both;
   }
+  .teaching-svg-build .is-focused .teaching-svg-comic-motion {
+    animation: teaching-svg-comic-motion .55s ease-out both;
+  }
+  .teaching-svg-build .is-focused .teaching-svg-comic-emphasis {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: teaching-svg-comic-emphasis .66s .14s ease-out both;
+  }
   .teaching-svg-build .is-focused [data-svg-drop-order] {
     animation: teaching-svg-brick-drop .26s var(--pcd-brick-delay, 0ms) cubic-bezier(.44,.03,.69,.79) both;
   }
@@ -336,6 +344,16 @@ section[data-source-path-id="ex:path-talk-environmental-health-2026"]:has(> .d3-
 @keyframes teaching-svg-appear {
   from { opacity: 0; }
   to { opacity: 1; }
+}
+@keyframes teaching-svg-comic-motion {
+  0% { opacity: .25; transform: translateY(14px); }
+  72% { transform: translateY(-3px); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes teaching-svg-comic-emphasis {
+  0% { opacity: 0; transform: scale(.7); }
+  48% { opacity: 1; transform: scale(1.13); }
+  100% { opacity: 1; transform: none; }
 }
 @keyframes teaching-svg-brick-drop {
   0% { opacity: 0; transform: translateY(-47px); }

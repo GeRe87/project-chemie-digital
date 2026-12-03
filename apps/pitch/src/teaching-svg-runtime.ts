@@ -112,6 +112,8 @@ function mountSvgSteps(figure: HTMLElement, svg: SVGSVGElement): () => void {
       ["Dock data adapter", "teaching-svg-adapter-dock"],
       ["Inherited port names", "teaching-svg-inherited-ports"],
       ["Current stage only", "teaching-svg-stage-local"],
+      ["Comic motion", "teaching-svg-comic-motion"],
+      ["Comic emphasis", "teaching-svg-comic-emphasis"],
       ["Open cursor", "teaching-svg-popup-open-cursor"],
       ["Close cursor", "teaching-svg-popup-close-cursor"],
       ["Click ring", "teaching-svg-click-ring"],

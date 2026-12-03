@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 559" data-portrait-viewbox="0 0 385 641" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 670" data-portrait-viewbox="0 0 385 804" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
   <g>
     <title>Presentation build steps</title>
     <g>
@@ -86,6 +86,40 @@
       </g>
       <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
         <path d="M70 316q-4-23 0-60m-7 8 7-8 7 8" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.4"/>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M57 553q519-4 1065 0" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.4"/>
+      </g>
+      <g transform="translate(60 589) scale(1)" data-portrait-transform="translate(25 648) scale(0.68)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="34" lang="de" font-weight="750">Semantics First</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="34" lang="en" opacity="0" font-weight="750">Semantics First</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <text x="60" y="622" fill="light-dark(#302445, #f0e2ff)" font-size="22" lang="de">Regeln, Konzepte und Spezifikationen beschreiben wir plattformneutral.</text>
+        <text x="60" y="622" fill="light-dark(#302445, #f0e2ff)" font-size="22" lang="en" opacity="0">Rules, concepts and specifications are described in a platform-neutral form.</text>
+        <text x="60" y="651" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Menschen und Maschinen können sie lesen und zu Wissensnetzen verknüpfen.</text>
+        <text x="60" y="651" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">People and machines can read them and link them into knowledge networks.</text>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <text x="25" y="677" fill="light-dark(#302445, #f0e2ff)" font-size="16" lang="de">Regeln, Konzepte und Spezifikationen</text>
+        <text x="25" y="677" fill="light-dark(#302445, #f0e2ff)" font-size="16" lang="en" opacity="0">Rules, concepts and specifications</text>
+        <text x="25" y="699" fill="light-dark(#302445, #f0e2ff)" font-size="16" lang="de">sind plattformneutral beschrieben.</text>
+        <text x="25" y="699" fill="light-dark(#302445, #f0e2ff)" font-size="16" lang="en" opacity="0">use a platform-neutral form.</text>
+        <text x="25" y="731" fill="light-dark(#525267, #d9cce9)" font-size="16" lang="de">Für Menschen und Maschinen lesbar.</text>
+        <text x="25" y="731" fill="light-dark(#525267, #d9cce9)" font-size="16" lang="en" opacity="0">Readable by people and machines.</text>
+        <text x="25" y="753" fill="light-dark(#525267, #d9cce9)" font-size="16" lang="de">So lassen sich Wissensnetze aufbauen.</text>
+        <text x="25" y="753" fill="light-dark(#525267, #d9cce9)" font-size="16" lang="en" opacity="0">This lets us build knowledge networks.</text>
+      </g>
+      <g transform="translate(1011 568) scale(0.79)" data-portrait-transform="translate(294 748) scale(0.57)">
+        <g data-svg-continuity-source="semantics-network">
+          <path d="M17 29l46-16 35 33-37 23-44-40 44 40 2-56" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.4"/>
+          <circle cx="17" cy="29" r="8" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+          <circle cx="63" cy="13" r="7" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+          <circle cx="61" cy="69" r="8" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+          <circle cx="98" cy="46" r="7" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+        </g>
       </g>
     </g>
   </g>
