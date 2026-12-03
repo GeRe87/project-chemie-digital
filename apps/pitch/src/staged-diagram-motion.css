@@ -28,6 +28,19 @@
       stroke-dasharray: 550;
     }
 
+    [data-stage-motion="slice-sweep"] {
+      transform-box: fill-box;
+      animation: pcd-slice-sweep 8s ease-in-out -2s infinite;
+    }
+
+    [data-stage-motion="slice-low"] {
+      animation: pcd-slice-low 8s ease-in-out -2s infinite;
+    }
+
+    [data-stage-motion="slice-high"] {
+      animation: pcd-slice-high 8s ease-in-out -2s infinite;
+    }
+
     [data-stage-motion="warm"] { animation: pcd-warm 1.4s ease-out infinite; }
 
     [data-stage-motion="clock"] {
@@ -146,4 +159,20 @@
 @keyframes pcd-measure-trace {
   from { stroke-dashoffset: 550; }
   to { stroke-dashoffset: 0; }
+}
+
+
+@keyframes pcd-slice-sweep {
+  0%, 100% { transform: translateY(-88%); }
+  50% { transform: translateY(88%); }
+}
+
+@keyframes pcd-slice-low {
+  0%, 25%, 75%, 100% { opacity: 0; }
+  50% { opacity: 1; }
+}
+
+@keyframes pcd-slice-high {
+  0%, 100% { opacity: 1; }
+  25%, 50%, 75% { opacity: 0; }
 }

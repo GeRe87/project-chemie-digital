@@ -469,7 +469,7 @@
 
     ex:l10-media-design-boundary a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Choose feasible low and high temperature and time settings, cross the extremes, and use the measured corner responses to predict inside the design space."@en ;
+        cd:alternativeText "Choose feasible low and high temperature and time settings, cross the extremes, and predict at an off-centre setting inside the design space. A separate experimental run at the centre checks the model."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/design-boundary.svg"^^xsd:anyURI .
@@ -481,7 +481,7 @@
 
     ex:l10-media-factorial-space a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "A two-level design grows from a line with two endpoints to a rectangle with four corners and a volume with eight corners. The corresponding coded factor tables are two by one, four by two, eight by three and sixteen by four. With k factors at l common levels, the design table has l to the power k rows and k columns."@en ;
+        cd:alternativeText "A two-level design grows from a line with two endpoints to a rectangle with four corners and a volume with eight corners. A moving pH slice shows how the response changes inside that volume. The corresponding coded factor tables are two by one, four by two, eight by three and sixteen by four. With k factors at l common levels, the design table has l to the power k rows and k columns."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/factorial-space.svg"^^xsd:anyURI .

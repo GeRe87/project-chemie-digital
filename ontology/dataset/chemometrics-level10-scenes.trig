@@ -1340,7 +1340,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-design-boundary-heading, ex:l10-item-design-boundary-media, ex:l10-item-design-boundary-reference-22 ;
         cd:hasSource ex:l10-source-22, ex:l10-source-teaching ;
-        cd:narration "Choose feasible low and high settings before running the experiment. Their combinations mark the corners of a box-shaped design space. Measure at those corners, then use a model to interpolate responses for settings inside the box. An interior measurement can check the model."@en ;
+        cd:narration "Choose feasible low and high settings before running the experiment. Their combinations mark the corners of a box-shaped design space. Measure at those corners, then use a model to interpolate responses for settings inside the box. Show an off-centre prediction. Add a separate experimental run at the centre, with every factor at its midlevel, to check the model."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-factorial-space-heading a cd:SceneItem ;
@@ -1380,6 +1380,6 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-factorial-space-heading, ex:l10-item-factorial-space-media, ex:l10-item-factorial-space-reference-3, ex:l10-item-factorial-space-reference-23 ;
         cd:hasSource ex:l10-source-3, ex:l10-source-23, ex:l10-source-teaching ;
-        cd:narration "At one factor, low and high give two rows and support a straight-line interpolation. At two factors, four corners support a response surface over temperature and time. At three factors, eight corners span a design volume; response remains one scalar and can be shown by colour or slices. At four factors, list sixteen rows and four factor columns in NIST standard order. In general, k factors at l common levels give l to the power k combinations and k factor columns. Replication adds runs."@en ;
+        cd:narration "At one factor, low and high give two rows and support a straight-line interpolation. At two factors, four corners support a response surface over temperature and time. At three factors, eight corners span a design volume; response remains one scalar and is shown by colour on a moving pH slice. At four factors, list sixteen rows and four factor columns in NIST standard order. In general, k factors at l common levels give l to the power k combinations and k factor columns. Replication adds runs."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 }
