@@ -5,6 +5,17 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://w3id.org/project-chemie-digital/graph/scenes/cogniflow-workshop-module-map> {
+  ex:scene-cogniflow-workshop-roadmap a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-roadmap-heading, ex:item-cogniflow-workshop-roadmap-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-roadmap-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-roadmap-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-roadmap-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-roadmap-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
   ex:scene-cogniflow-workshop-map-overview a cd:SceneDefinition ;
     cd:focusConcept ex:cogniflow-wastewater-monitoring ;
     cd:hasSceneItem ex:item-cogniflow-workshop-map-overview-heading, ex:item-cogniflow-workshop-map-overview-media ;
@@ -18,6 +29,16 @@
 }
 
 <https://w3id.org/project-chemie-digital/graph/knowledge/cogniflow-workshop-module-map> {
+  ex:cogniflow-workshop-roadmap-heading a cd:Interpretation ;
+    skos:prefLabel "Von Sandcastle zu Stonecastle"@de, "From Sandcastle to Stonecastle"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-roadmap-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-roadmap.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Vor rund einem Jahr begann Sandcastle als erster Prototyp. Die gezeichnete Sandburg wächst mit den Versuchen, bis die zunehmende Komplexität zu Rissen führt und Teile bröckeln. Die Erfahrungen aus Sandcastle fließen mit Erkenntnissen aus den Datenpipelines von streamfind zusammen, dargestellt als Baumhaus namens Treehouse. Daraus entsteht Stonecastle. Die Burg setzt sich Stein für Stein auf einer gemeinsamen Grundplatte zusammen. Sie steht für einen von Anfang an mitgedachten gemeinsamen Kern und klare Modulgrenzen. Auf der folgenden Folie zeigt die Modulkarte den Entwicklungsstand."@de,
+      "About a year ago, Sandcastle began as a first prototype. The drawn sandcastle grows as the team tries out ideas, until mounting complexity makes it crack and crumble. The lessons from Sandcastle meet insights from streamfind’s data pipelines, represented by a treehouse called Treehouse. Together they inform Stonecastle. The castle builds up brick by brick on a shared baseplate, representing a common core and clear module boundaries designed in from the start. The next slide shows the current state on the module map."@en ;
+    cd:authoredResource true .
+
   ex:cogniflow-workshop-map-overview-heading a cd:Interpretation ;
     skos:prefLabel "Cogniflow [Stonecastle] - Modulkarte"@de, "Cogniflow [Stonecastle] - Module Map"@en ;
     cd:authoredResource true .

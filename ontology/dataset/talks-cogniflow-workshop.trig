@@ -75,7 +75,7 @@
       ex:step-cogniflow-workshop-nts-align, ex:step-cogniflow-workshop-nts-trend, ex:step-cogniflow-workshop-nts-network,
       ex:step-cogniflow-workshop-arch-core, ex:step-cogniflow-workshop-arch-domains,
       ex:step-cogniflow-workshop-arch-specs, ex:step-cogniflow-workshop-arch-benefits,
-      ex:step-cogniflow-workshop-map-overview ;
+      ex:step-cogniflow-workshop-roadmap, ex:step-cogniflow-workshop-map-overview ;
     cd:authoredResource true .
   ex:step-cogniflow-workshop-title a cd:PathStep ; cd:position 1 ;
     cd:usesResource ex:talk-cogniflow-workshop-2026 ;
@@ -131,7 +131,10 @@
   ex:step-cogniflow-workshop-arch-benefits a cd:PathStep ; cd:position 18 ;
     cd:usesResource ex:cogniflow-wastewater-monitoring ;
     cd:usesScene ex:scene-cogniflow-workshop-arch-benefits ; cd:authoredResource true .
-  ex:step-cogniflow-workshop-map-overview a cd:PathStep ; cd:position 19 ;
+  ex:step-cogniflow-workshop-roadmap a cd:PathStep ; cd:position 19 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-roadmap ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-map-overview a cd:PathStep ; cd:position 20 ;
     cd:usesResource ex:cogniflow-wastewater-monitoring ;
     cd:usesScene ex:scene-cogniflow-workshop-map-overview ; cd:authoredResource true .
 }

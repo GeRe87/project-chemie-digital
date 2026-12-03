@@ -36,7 +36,7 @@ class PresentationCollectionTest(unittest.TestCase):
             for document in artifact["sceneDocuments"]
         }
         self.assertEqual({
-            "ex:path-talk-cogniflow-workshop-2026": 19,
+            "ex:path-talk-cogniflow-workshop-2026": 20,
             "ex:path-talk-microplastics-ted-gc-ms": 29,
             "ex:path-talk-environmental-health-2026": 15,
         }, documents)
@@ -94,11 +94,18 @@ class PresentationCollectionTest(unittest.TestCase):
             "Was Partner davon haben",
         ])
         for (_, media), detail in zip(architecture, ["Two extension layers", "several domains",
-                                                    "same data contract", "foundation for FAIR"]):
+                                                    "data adapters", "foundation for FAIR"]):
             self.assertTrue(media["uri"].endswith("?stages=build"))
             self.assertIn(detail, media["translations"]["en"])
-        module_map_heading, module_map = workshop["scenes"][18]["blocks"]
-        self.assertEqual(module_map_heading["translations"]["de"], "Die Stonecastle-Modulkarte")
+        roadmap_heading, roadmap = workshop["scenes"][18]["blocks"]
+        self.assertEqual(roadmap_heading["translations"], {
+            "de": "Von Sandcastle zu Stonecastle", "en": "From Sandcastle to Stonecastle",
+        })
+        self.assertTrue(roadmap["uri"].endswith("cogniflow-workshop-roadmap.svg?stages=build"))
+        for project in ("Sandcastle", "Treehouse", "Stonecastle"):
+            self.assertIn(project, roadmap["translations"]["en"])
+        module_map_heading, module_map = workshop["scenes"][19]["blocks"]
+        self.assertEqual(module_map_heading["translations"]["de"], "Cogniflow [Stonecastle] - Modulkarte")
         self.assertTrue(module_map["uri"].endswith("cogniflow-workshop-map-overview.svg?stages=build"))
         for detail in ("cf-ontology 0.1.0", "cf-runtime 0.1.17", "cf_service_mcp_server 0.1.15",
                        "cf-workspace-store 0.2.0.dev1", "Pipeline execution is in development", "is planned"):
