@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-group="design-boundary" data-teaching-stage-mode="exclusive">
+<title>Choose feasible low and high temperature and time settings, cross the extremes, and use the measured corner responses to predict inside the design space.</title>
+<g data-svg-stage="0" display="none">
+<line x1="96" y1="385" x2="528" y2="385" stroke="#13677e" stroke-width="3" />
+<polygon points="528.0,385.0 516.0,380.0 516.0,390.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<line x1="96" y1="385" x2="96" y2="60" stroke="#5c3a98" stroke-width="3" />
+<polygon points="96.0,60.0 91.0,72.0 101.0,72.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="109" y="55" font-size="21" text-anchor="start" fill="#5c3a98" font-weight="700">Reaction time</text>
+<text x="356" y="447" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">Temperature</text>
+<text x="132" y="420" font-size="19" text-anchor="middle" fill="#13677e" font-weight="400">20 °C</text>
+<line x1="132" y1="372" x2="132" y2="390" stroke="#13677e" stroke-width="2" />
+<text x="477" y="420" font-size="19" text-anchor="middle" fill="#13677e" font-weight="400">40 °C</text>
+<line x1="477" y1="372" x2="477" y2="390" stroke="#13677e" stroke-width="2" />
+<text x="80" y="358" font-size="18" text-anchor="end" fill="#5c3a98" font-weight="400">10 min</text>
+<line x1="92" y1="352" x2="102" y2="352" stroke="#5c3a98" stroke-width="2" />
+<text x="80" y="114" font-size="18" text-anchor="end" fill="#5c3a98" font-weight="400">30 min</text>
+<line x1="92" y1="108" x2="102" y2="108" stroke="#5c3a98" stroke-width="2" />
+<polygon points="132.0,352.0 477.0,352.0 477.0,108.0 132.0,108.0" fill="#13677e" stroke="#13677e" fill-opacity="0.14" stroke-opacity=".75" stroke-width="2"/>
+<text x="570" y="136" font-size="28" text-anchor="start" fill="#5c3a98" font-weight="700">Choose feasible ranges</text>
+<text x="570" y="201" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Set a low and high for each factor.</text>
+<text x="570" y="239" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Together they bound the design space.</text>
+</g>
+<g data-svg-stage="1" display="none">
+<line x1="96" y1="385" x2="528" y2="385" stroke="#13677e" stroke-width="3" />
+<polygon points="528.0,385.0 516.0,380.0 516.0,390.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<line x1="96" y1="385" x2="96" y2="60" stroke="#5c3a98" stroke-width="3" />
+<polygon points="96.0,60.0 91.0,72.0 101.0,72.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="109" y="55" font-size="21" text-anchor="start" fill="#5c3a98" font-weight="700">Reaction time</text>
+<text x="356" y="447" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">Temperature</text>
+<text x="132" y="420" font-size="19" text-anchor="middle" fill="#13677e" font-weight="400">20 °C</text>
+<line x1="132" y1="372" x2="132" y2="390" stroke="#13677e" stroke-width="2" />
+<text x="477" y="420" font-size="19" text-anchor="middle" fill="#13677e" font-weight="400">40 °C</text>
+<line x1="477" y1="372" x2="477" y2="390" stroke="#13677e" stroke-width="2" />
+<text x="80" y="358" font-size="18" text-anchor="end" fill="#5c3a98" font-weight="400">10 min</text>
+<line x1="92" y1="352" x2="102" y2="352" stroke="#5c3a98" stroke-width="2" />
+<text x="80" y="114" font-size="18" text-anchor="end" fill="#5c3a98" font-weight="400">30 min</text>
+<line x1="92" y1="108" x2="102" y2="108" stroke="#5c3a98" stroke-width="2" />
+<polygon points="132.0,352.0 477.0,352.0 477.0,108.0 132.0,108.0" fill="#13677e" stroke="#13677e" fill-opacity="0.14" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="132" cy="108" r="10" fill="#13677e" />
+<g data-stage-motion="measure-focus">
+<circle cx="132" cy="108" r="14" fill="none" stroke="#13677e" stroke-width="3"/>
+</g>
+<circle cx="132" cy="352" r="10" fill="#13677e" />
+<g data-stage-motion="measure-focus">
+<circle cx="132" cy="352" r="14" fill="none" stroke="#13677e" stroke-width="3"/>
+</g>
+<circle cx="477" cy="108" r="10" fill="#13677e" />
+<g data-stage-motion="measure-focus">
+<circle cx="477" cy="108" r="14" fill="none" stroke="#13677e" stroke-width="3"/>
+</g>
+<circle cx="477" cy="352" r="10" fill="#13677e" />
+<g data-stage-motion="measure-focus">
+<circle cx="477" cy="352" r="14" fill="none" stroke="#13677e" stroke-width="3"/>
+</g>
+<text x="570" y="136" font-size="28" text-anchor="start" fill="#5c3a98" font-weight="700">Measure the corners</text>
+<text x="570" y="201" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Combine the low and high settings.</text>
+<text x="570" y="239" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Each dot is a planned condition.</text>
+</g>
+<g data-svg-stage="2">
+<line x1="96" y1="385" x2="528" y2="385" stroke="#13677e" stroke-width="3" />
+<polygon points="528.0,385.0 516.0,380.0 516.0,390.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<line x1="96" y1="385" x2="96" y2="60" stroke="#5c3a98" stroke-width="3" />
+<polygon points="96.0,60.0 91.0,72.0 101.0,72.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="109" y="55" font-size="21" text-anchor="start" fill="#5c3a98" font-weight="700">Reaction time</text>
+<text x="356" y="447" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">Temperature</text>
+<text x="132" y="420" font-size="19" text-anchor="middle" fill="#13677e" font-weight="400">20 °C</text>
+<line x1="132" y1="372" x2="132" y2="390" stroke="#13677e" stroke-width="2" />
+<text x="477" y="420" font-size="19" text-anchor="middle" fill="#13677e" font-weight="400">40 °C</text>
+<line x1="477" y1="372" x2="477" y2="390" stroke="#13677e" stroke-width="2" />
+<text x="80" y="358" font-size="18" text-anchor="end" fill="#5c3a98" font-weight="400">10 min</text>
+<line x1="92" y1="352" x2="102" y2="352" stroke="#5c3a98" stroke-width="2" />
+<text x="80" y="114" font-size="18" text-anchor="end" fill="#5c3a98" font-weight="400">30 min</text>
+<line x1="92" y1="108" x2="102" y2="108" stroke="#5c3a98" stroke-width="2" />
+<polygon points="132.0,352.0 477.0,352.0 477.0,108.0 132.0,108.0" fill="#13677e" stroke="#13677e" fill-opacity="0.14" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="132" cy="108" r="10" fill="#13677e" />
+<circle cx="132" cy="352" r="10" fill="#13677e" />
+<circle cx="477" cy="108" r="10" fill="#13677e" />
+<circle cx="477" cy="352" r="10" fill="#13677e" />
+<line x1="132" y1="230.0" x2="477" y2="230.0" stroke="#5c3a98" stroke-width="2" />
+<line x1="304.5" y1="108" x2="304.5" y2="352" stroke="#5c3a98" stroke-width="2" />
+<polygon points="294.5,230.0 304.5,220.0 314.5,230.0 304.5,240.0" fill="#a14518" stroke="#a14518" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<g data-stage-motion="measure-focus">
+<circle cx="304.5" cy="230.0" r="15" fill="none" stroke="#a14518" stroke-width="3"/>
+</g>
+<text x="328.5" y="215.0" font-size="21" text-anchor="start" fill="#a14518" font-weight="700">Predicted</text>
+<text x="570" y="136" font-size="28" text-anchor="start" fill="#5c3a98" font-weight="700">Interpolate within the design</text>
+<text x="570" y="201" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Use a model to predict inside the box.</text>
+<text x="570" y="239" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">An interior run can check the prediction.</text>
+</g>
+</svg>

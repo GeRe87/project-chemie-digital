@@ -462,6 +462,60 @@
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/exit.svg"^^xsd:anyURI .
 
+    ex:l10-heading-design-boundary a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "How do we map the experimental design space?"@en ;
+        cd:body "How do we map the experimental design space?"@en .
+
+    ex:l10-media-design-boundary a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Choose feasible low and high temperature and time settings, cross the extremes, and use the measured corner responses to predict inside the design space."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/design-boundary.svg"^^xsd:anyURI .
+
+    ex:l10-heading-factorial-space a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "From corners to a factorial design table"@en ;
+        cd:body "From corners to a factorial design table"@en .
+
+    ex:l10-media-factorial-space a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "A two-level design grows from a line with two endpoints to a rectangle with four corners and a volume with eight corners. The corresponding coded factor tables are two by one, four by two, eight by three and sixteen by four. With k factors at l common levels, the design table has l to the power k rows and k columns."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/factorial-space.svg"^^xsd:anyURI .
+
+    ex:l10-reference-22 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Full factorial designs"@en ;
+        cd:hasSource ex:l10-source-22 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section3/pri333.htm"^^xsd:anyURI .
+
+    ex:l10-source-22 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-22" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri333.htm> ;
+        dct:title "Full factorial designs"@en ;
+        cd:supportsResource ex:l10-reference-22, ex:l10-scene-design-boundary .
+
+    ex:l10-reference-23 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Number of levels per factor"@en ;
+        cd:hasSource ex:l10-source-23 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/software/dataplot/designs.htm"^^xsd:anyURI .
+
+    ex:l10-source-23 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-23" ;
+        dct:source <https://www.itl.nist.gov/div898/software/dataplot/designs.htm> ;
+        dct:title "Number of levels per factor"@en ;
+        cd:supportsResource ex:l10-reference-23, ex:l10-scene-factorial-space .
+
     ex:l10-reference-1 a cd:MediaAsset ;
         cd:authoredResource true ;
         cd:alternativeText "NIST/SEMATECH: Introduction to experimental design"@en ;
@@ -505,7 +559,7 @@
         dct:identifier "l10-reference-3" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri3331.htm> ;
         dct:title "Two-level full factorial designs"@en ;
-        cd:supportsResource ex:l10-reference-3, ex:l10-scene-count, ex:l10-scene-cross, ex:l10-scene-corners, ex:l10-scene-matrix, ex:l10-scene-fit .
+        cd:supportsResource ex:l10-reference-3, ex:l10-scene-count, ex:l10-scene-cross, ex:l10-scene-corners, ex:l10-scene-matrix, ex:l10-scene-fit, ex:l10-scene-factorial-space .
 
     ex:l10-reference-4 a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -737,5 +791,5 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l10-synthetic-reactor-v1" ;
         dct:title "Original synthetic reactor illustrations and measurements"@en ;
-        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-strategies, ex:l10-media-ofat-path, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-design-terms, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-cross, ex:l10-media-corner-models, ex:l10-media-centre-plan, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-scene-opening, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-strategies, ex:l10-scene-ofat-path, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-design-terms, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit .
+        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-strategies, ex:l10-media-ofat-path, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-design-terms, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-cross, ex:l10-media-corner-models, ex:l10-media-centre-plan, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-media-design-boundary, ex:l10-media-factorial-space, ex:l10-scene-opening, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-strategies, ex:l10-scene-ofat-path, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-design-terms, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit, ex:l10-scene-design-boundary, ex:l10-scene-factorial-space .
 }

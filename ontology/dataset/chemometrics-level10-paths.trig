@@ -229,13 +229,25 @@
         cd:usesResource ex:l10-heading-exit, ex:l10-media-exit, ex:l10-reference-1 ;
         cd:usesScene ex:l10-scene-exit .
 
+    ex:l10-step-design-boundary a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 8 ;
+        cd:usesResource ex:l10-heading-design-boundary, ex:l10-media-design-boundary, ex:l10-reference-22 ;
+        cd:usesScene ex:l10-scene-design-boundary .
+
+    ex:l10-step-factorial-space a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 9 ;
+        cd:usesResource ex:l10-heading-factorial-space, ex:l10-media-factorial-space, ex:l10-reference-3, ex:l10-reference-23 ;
+        cd:usesScene ex:l10-scene-factorial-space .
+
     ex:l10-path a cd:LearningPath ;
         cd:authoredResource true ;
         dct:language "en" ;
         skos:prefLabel "Design of Experiments I"@en ;
         cd:forLearningUnit ex:l10-unit ;
         cd:forTopic ex:l10-topic ;
-        cd:hasStep ex:l10-step-opening, ex:l10-step-title, ex:l10-step-esi, ex:l10-step-process, ex:l10-step-questions, ex:l10-step-strategies, ex:l10-step-ofat-path, ex:l10-step-line, ex:l10-step-interaction, ex:l10-step-cube, ex:l10-step-design-terms, ex:l10-step-count, ex:l10-step-budget, ex:l10-step-cross, ex:l10-step-corner-models, ex:l10-step-centre-plan, ex:l10-step-coding, ex:l10-step-corners, ex:l10-step-intercept, ex:l10-step-matrix, ex:l10-step-order, ex:l10-step-observations, ex:l10-step-fit, ex:l10-step-prediction, ex:l10-step-residuals, ex:l10-step-diagnostics, ex:l10-step-intervals, ex:l10-step-nested, ex:l10-step-hierarchy, ex:l10-step-units, ex:l10-step-delta, ex:l10-step-conditional, ex:l10-step-shape, ex:l10-step-center, ex:l10-step-three, ex:l10-step-exit .
+        cd:hasStep ex:l10-step-opening, ex:l10-step-title, ex:l10-step-esi, ex:l10-step-process, ex:l10-step-questions, ex:l10-step-strategies, ex:l10-step-ofat-path, ex:l10-step-design-boundary, ex:l10-step-factorial-space .
 }
 
 <https://w3id.org/project-chemie-digital/graph/specifications/course-scale> {

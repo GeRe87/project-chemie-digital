@@ -377,10 +377,49 @@
         cd:position 8 ;
         cd:relatedScene ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit .
 
+    ex:l10-material-9-figure-design-boundary a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Choose feasible low and high temperature and time settings, cross the extremes, and use the measured corner responses to predict inside the design space."@en ;
+        cd:position 1 ;
+        cd:scriptResource ex:l10-media-design-boundary .
+
+    ex:l10-material-9-figure-factorial-space a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "A two-level design grows from a line with two endpoints to a rectangle with four corners and a volume with eight corners. The corresponding coded factor tables are two by one, four by two, eight by three and sixteen by four. With k factors at l common levels, the design table has l to the power k rows and k columns."@en ;
+        cd:position 2 ;
+        cd:scriptResource ex:l10-media-factorial-space .
+
+    ex:l10-material-9-reference-3 a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Two-level full factorial designs"@en ;
+        cd:position 3 ;
+        cd:scriptResource ex:l10-reference-3 .
+
+    ex:l10-material-9-reference-22 a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Full factorial designs"@en ;
+        cd:position 4 ;
+        cd:scriptResource ex:l10-reference-22 .
+
+    ex:l10-material-9-reference-23 a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Number of levels per factor"@en ;
+        cd:position 5 ;
+        cd:scriptResource ex:l10-reference-23 .
+
+    ex:l10-section-9 a cd:ScriptSection ;
+        cd:authoredResource true ;
+        dct:references ex:l10-material-9-figure-design-boundary, ex:l10-material-9-figure-factorial-space, ex:l10-material-9-reference-3, ex:l10-material-9-reference-22, ex:l10-material-9-reference-23 ;
+        dct:title "Plan the experimental design space"@en ;
+        cd:body "The OFAT example showed that a path through a few settings can miss an interaction. In [[ref:ex:l10-material-9-figure-design-boundary]], we first choose the feasible operating ranges of the factors. Take the low and high setting of each factor and cross them to cover the corners of a box-shaped design space. A fitted model predicts the response at combinations inside those ranges. The prediction relies on the model form. Extra measurements inside the box can check it, especially if curvature is plausible.\n\n[[ref:ex:l10-material-9-figure-factorial-space]] starts with two temperatures. The endpoint responses define a straight interpolation when time and pH are fixed. Crossing temperature with two times produces four corners. A model with the temperature-time interaction gives a surface over the rectangle, with reduction plotted as height. Adding low and high pH gives eight corners in a three-dimensional volume of settings. The response is still a single value at each setting, so use colour or slices to display it.\n\nNIST standard order labels the factor columns X₁ to Xₖ and codes low as −1 and high as +1. One factor gives a 2 × 1 design table, two give 4 × 2, three give 8 × 3, and four give 16 × 4. The rows list combinations and the columns list factors. The order describes the table, independent of the order in which the runs are carried out.\n\nWrite k for the number of factors and ℓ for their common number of levels. The full factorial design table has ℓᵏ rows and k columns. If the level counts are different, multiply the individual counts ℓ₁ through ℓₖ. In particular two levels give 2ᵏ combinations. This is also the number of runs when each combination is used once. Replicate runs and centre points increase the run count.\n\n**References**\n\n- [[ref:ex:l10-material-9-reference-3]]\n- [[ref:ex:l10-material-9-reference-22]]\n- [[ref:ex:l10-material-9-reference-23]]"@en ;
+        cd:hasScriptMaterial ex:l10-material-9-figure-design-boundary, ex:l10-material-9-figure-factorial-space, ex:l10-material-9-reference-3, ex:l10-material-9-reference-22, ex:l10-material-9-reference-23 ;
+        cd:position 2 ;
+        cd:relatedScene ex:l10-scene-design-boundary, ex:l10-scene-factorial-space .
+
     ex:l10-script a cd:ThematicScript ;
         cd:authoredResource true ;
         dct:title "Design of Experiments I · Full factorial designs"@en ;
-        cd:hasScriptSection ex:l10-section-1, ex:l10-section-2, ex:l10-section-3, ex:l10-section-4, ex:l10-section-5, ex:l10-section-6, ex:l10-section-7, ex:l10-section-8 ;
+        cd:hasScriptSection ex:l10-section-1, ex:l10-section-9 ;
         cd:scriptForPath ex:l10-path ;
         cd:scriptPathGraph <https://w3id.org/project-chemie-digital/graph/paths/level10-doe-i> .
 }
