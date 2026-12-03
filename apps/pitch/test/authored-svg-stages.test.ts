@@ -22,7 +22,7 @@ test('authored stages accept only a bounded inert drawing contract',()=>{
 });
 
 test('authored stage motion accepts only built-in presets', () => {
-  for (const preset of ['stir', 'warm', 'clock', 'deplete', 'sample', 'spray', 'evaporate', 'transfer', 'esi-drop', 'esi-vapor', 'esi-ion', 'liquid', 'particle', 'feed', 'measure-focus', 'measure-trace', 'slice-sweep', 'slice-low', 'slice-high', 'factor-column']) {
+  for (const preset of ['stir', 'warm', 'clock', 'deplete', 'sample', 'spray', 'evaporate', 'transfer', 'esi-drop', 'esi-vapor', 'esi-ion', 'liquid', 'particle', 'feed', 'measure-focus', 'measure-trace', 'slice-sweep', 'slice-low', 'slice-high', 'factor-column', 'stage-note']) {
     assert.equal(safeSvgAttribute('data-stage-motion', preset), true);
   }
   for (const value of ['spin', 'stir warm', 'stir; color:red', 'url(https://example.invalid)']) {

@@ -30,8 +30,10 @@
 
     [data-stage-motion="factor-column"] {
       transform-box: fill-box;
-      animation: pcd-factor-column 760ms steps(16, end) both;
+      animation: pcd-factor-column 760ms ease-in-out both;
     }
+
+    [data-stage-motion="stage-note"] { animation: pcd-stage-note 460ms ease-out both; }
 
     [data-stage-motion="slice-sweep"] {
       transform-box: fill-box;
@@ -185,4 +187,9 @@
 @keyframes pcd-factor-column {
   from { clip-path: inset(0 0 100%); }
   to { clip-path: inset(0); }
+}
+
+@keyframes pcd-stage-note {
+  0%, 24% { opacity: 0; transform: translateY(7px); }
+  to { opacity: 1; transform: translateY(0); }
 }

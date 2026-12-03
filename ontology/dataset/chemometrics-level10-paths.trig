@@ -247,19 +247,13 @@
         cd:usesResource ex:l10-heading-build-four-factor-table, ex:l10-media-build-four-factor-table, ex:l10-reference-3 ;
         cd:usesScene ex:l10-scene-build-four-factor-table .
 
-    ex:l10-step-design-to-regression a cd:PathStep ;
-        cd:authoredResource true ;
-        cd:position 11 ;
-        cd:usesResource ex:l10-heading-design-to-regression, ex:l10-media-design-to-regression ;
-        cd:usesScene ex:l10-scene-design-to-regression .
-
     ex:l10-path a cd:LearningPath ;
         cd:authoredResource true ;
         dct:language "en" ;
         skos:prefLabel "Design of Experiments I"@en ;
         cd:forLearningUnit ex:l10-unit ;
         cd:forTopic ex:l10-topic ;
-        cd:hasStep ex:l10-step-opening, ex:l10-step-title, ex:l10-step-esi, ex:l10-step-process, ex:l10-step-questions, ex:l10-step-strategies, ex:l10-step-ofat-path, ex:l10-step-design-boundary, ex:l10-step-factorial-space, ex:l10-step-build-four-factor-table, ex:l10-step-design-to-regression .
+        cd:hasStep ex:l10-step-opening, ex:l10-step-title, ex:l10-step-esi, ex:l10-step-process, ex:l10-step-questions, ex:l10-step-strategies, ex:l10-step-ofat-path, ex:l10-step-design-boundary, ex:l10-step-factorial-space, ex:l10-step-build-four-factor-table .
 }
 
 <https://w3id.org/project-chemie-digital/graph/specifications/course-scale> {

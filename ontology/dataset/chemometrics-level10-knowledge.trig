@@ -488,27 +488,15 @@
 
     ex:l10-heading-build-four-factor-table a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "How do we fill all 16 rows?"@en ;
-        cd:body "How do we fill all 16 rows?"@en .
+        skos:prefLabel "From design table to regression"@en ;
+        cd:body "From design table to regression"@en .
 
     ex:l10-media-build-four-factor-table a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "In standard order, fill the four columns in turn with alternating minus and plus blocks of length one, two, four and eight. The rule for factor column j is blocks of length 2 to the power j minus one."@en ;
+        cd:alternativeText "Build the four factor columns in standard order with alternating minus and plus blocks of length one, two, four and eight. Enter each measured response in the corresponding row of Y and add a column of ones to X for the regression intercept."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/build-four-factor-table.svg"^^xsd:anyURI .
-
-    ex:l10-heading-design-to-regression a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "How do X and Y become a regression model?"@en ;
-        cd:body "How do X and Y become a regression model?"@en .
-
-    ex:l10-media-design-to-regression a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "Measure one response per design row and collect the values in Y. Estimate coefficients by linear regression. Prepend a column of ones to the four factor columns so the intercept b zero supplies a common offset."@en ;
-        cd:hasSource ex:l10-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level10/design-to-regression.svg"^^xsd:anyURI .
 
     ex:l10-reference-22 a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -815,5 +803,5 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l10-synthetic-reactor-v1" ;
         dct:title "Original synthetic reactor illustrations and measurements"@en ;
-        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-strategies, ex:l10-media-ofat-path, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-design-terms, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-cross, ex:l10-media-corner-models, ex:l10-media-centre-plan, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-media-design-boundary, ex:l10-media-factorial-space, ex:l10-media-build-four-factor-table, ex:l10-media-design-to-regression, ex:l10-scene-opening, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-strategies, ex:l10-scene-ofat-path, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-design-terms, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit, ex:l10-scene-design-boundary, ex:l10-scene-factorial-space, ex:l10-scene-build-four-factor-table, ex:l10-scene-design-to-regression .
+        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-strategies, ex:l10-media-ofat-path, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-design-terms, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-cross, ex:l10-media-corner-models, ex:l10-media-centre-plan, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-media-design-boundary, ex:l10-media-factorial-space, ex:l10-media-build-four-factor-table, ex:l10-scene-opening, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-strategies, ex:l10-scene-ofat-path, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-design-terms, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit, ex:l10-scene-design-boundary, ex:l10-scene-factorial-space, ex:l10-scene-build-four-factor-table .
 }
