@@ -17,8 +17,8 @@ test("collection renders exactly one bound talk without teaching levels", () => 
   const html = renderTalksWorld(collection, resolveTalks(collection,documents,bindings));
   assert.equal((html.match(/data-scene-document-id=/g)??[]).length,1);
   assert.match(html,/Scientific &lt;talk&gt;/);
-  assert.match(html,/Future Talks/);
   assert.doesNotMatch(html,/Level 0|Start level/);
+  assert.doesNotMatch(html,/<img/);
 });
 test("collection rejects duplicate identities, missing and wrong-graph bindings", () => {
   assert.throws(()=>resolveTalks({...collection,talks:[...collection.talks,...collection.talks]},documents,bindings));

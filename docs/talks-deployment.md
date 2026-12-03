@@ -15,6 +15,11 @@ metadata fields and optional values. There is no invented date, location or logo
 For local authoring, `npm run talks:dev` generates the same semantic manifest and
 starts the shared Pitch Vite app on port 5186; `npm run generate:talks` only generates.
 
+The Talks overview looks up graphical abstracts by the talk's canonical resource
+IRI in `apps/pitch/src/talks-world.ts`. Put the SVG in
+`apps/pitch/public/talks-assets/` and provide an alternative text describing the
+graphic. Talks without artwork use the same card with a title and an open button.
+
 ## Production build
 
 Required: Node.js **22.12+**, npm, Python **3.11+**. The lockfile currently selects

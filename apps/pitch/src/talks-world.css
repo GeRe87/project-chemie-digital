@@ -2,14 +2,45 @@ body.pcd-talks { margin:0; height:100dvh; overflow:hidden; }
 body.pcd-talks .pitch-course-world-shell { position:relative; z-index:2; height:100dvh; overflow:auto; display:grid; align-items:center; padding:85px 6vw 45px; box-sizing:border-box; background:transparent; }
 .talks-world { max-width:1100px; width:100%; box-sizing:border-box; margin:auto; padding:clamp(22px,4vw,48px); background:var(--pcd-world-panel-bg); border:1px solid var(--pcd-world-panel-border); border-radius:24px; color:var(--pcd-foreground); box-shadow:var(--pcd-world-panel-shadow); }
 .talks-world h1 { font-size:clamp(32px,5vw,64px); margin:10px 0; }
-.talks-world-grid { display:grid; grid-template-columns:1.3fr 1fr; list-style:none; gap:20px; padding:0; margin:28px 0; }
-.talks-world .pitch-world-card,.talks-future { box-sizing:border-box; height:100%; padding:25px; border:1px solid var(--pcd-world-panel-border); border-radius:17px; }
+.talks-world-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); list-style:none; gap:18px; padding:0; margin:24px 0; }
+.talks-world .pitch-world-card {
+  display:flex;
+  flex-direction:column;
+  box-sizing:border-box;
+  height:100%;
+  background:var(--pcd-surface-strong);
+  border:1px solid var(--pcd-world-panel-border);
+  border-radius:17px;
+}
 .talks-world .pitch-world-card::after { display:none; }
-.talks-world h2 { font-size:clamp(20px,2.3vw,28px); line-height:1.25; margin:12px 0; }
 .talks-world p { line-height:1.5; }
-.talks-future { opacity:.85; }
+.talks-card-abstract {
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:5 / 2;
+  flex:none;
+  border-radius:16px 16px 0 0;
+  object-fit:cover;
+}
+.talks-card-content { display:flex; flex:1; flex-direction:column; padding:16px; }
+.talks-card-event { color:var(--pcd-muted); font-size:.8rem; margin:0 0 7px; }
+.talks-card-content h2 { font-size:clamp(1.13rem,1.8vw,1.4rem); line-height:1.22; margin:0 0 18px; }
+.talks-card-actions { display:grid; gap:9px; margin-top:auto; font-size:.875rem; }
+.talks-card-actions .pitch-world-start {
+  background:var(--pcd-surface);
+  border:1px solid var(--pcd-border);
+  color:var(--pcd-foreground);
+  min-height:38px;
+}
+.talks-card-actions .pitch-world-start:hover {
+  background:color-mix(in srgb,var(--pcd-surface) 90%,var(--pcd-accent));
+  border-color:var(--pcd-accent);
+}
+.talks-card-actions .pitch-world-start:focus-visible { outline-color:var(--pcd-focus); }
 .talks-world a { color:var(--pcd-accent); }
 .talks-theme { position:fixed; top:20px; right:24px; z-index:50; padding:12px 18px; background:var(--pcd-world-panel-bg); color:var(--pcd-foreground); border:1px solid var(--pcd-world-panel-border); border-radius:10px; font:inherit; cursor:pointer; }
 .pcd-talks :focus-visible { outline:3px solid #e9b54c; outline-offset:4px; }
-@media(max-width:700px) { .talks-world-grid { grid-template-columns:1fr; } body.pcd-talks .pitch-course-world-shell { padding:75px 14px 24px; } .talks-world .pitch-world-card,.talks-future { padding:16px; } }
+@media(max-width:900px) { .talks-world-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:620px) { .talks-world-grid { grid-template-columns:1fr; } body.pcd-talks .pitch-course-world-shell { padding:75px 14px 24px; } }
 @media(prefers-reduced-motion:reduce) { .pcd-talks *, .pcd-talks *::before, .pcd-talks *::after { transition:none!important; animation:none!important; } }
