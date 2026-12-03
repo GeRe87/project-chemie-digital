@@ -1,256 +1,1018 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 595" data-portrait-viewbox="0 0 385 755" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 670" data-portrait-viewbox="0 0 385 718" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
   <g>
     <title>Presentation build steps</title>
     <g>
-      <g transform="translate(986 28) scale(0.68)" data-portrait-transform="translate(291 49) scale(0.38)">
-        <g data-svg-continuity-slot="map-core" data-svg-continuity-source="map-core"/>
-        <g data-svg-continuity-fallback="">
-          <path d="M0 16l16-12q95-3 174 0l-15 13Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          <path d="M175 17l15-13v62l-16 13Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          <path d="M0 16q95-2 175 1l-1 62-175-1Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
-          <g transform="translate(38 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          </g>
-          <g transform="translate(84 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          </g>
-          <text x="13" y="44" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="de" font-weight="750">cf-ontology</text>
-          <text x="13" y="44" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="en" opacity="0" font-weight="750">cf-ontology</text>
-          <text x="13" y="66" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" font-family="monospace" font-weight="650">0.1.0</text>
-        </g>
-      </g>
-      <g transform="translate(55 40) scale(1)" data-portrait-transform="translate(22 25) scale(0.64)">
+      <g transform="translate(55 43) scale(1)" data-portrait-transform="translate(22 25) scale(0.65)">
         <text x="0" y="0" fill="light-dark(#302445, #f0e2ff)" font-size="29" lang="de" font-weight="750">Von der Einrichtung zur laufenden Instanz</text>
         <text x="0" y="0" fill="light-dark(#302445, #f0e2ff)" font-size="29" lang="en" opacity="0" font-weight="750">From setup to a running instance</text>
-        <text x="0" y="31" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Installer, Paketquellen und Laufzeit greifen ineinander.</text>
-        <text x="0" y="31" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Installer, package sources and runtime work together.</text>
+        <text x="0" y="31" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Concept-Sockel Installation · 0.1.4</text>
+        <text x="0" y="31" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Installation foundation · 0.1.4</text>
+      </g>
+      <g transform="translate(-38 18) scale(0.74)" data-portrait-transform="translate(4 62) scale(0.333)">
+        <g data-svg-continuity-slot="map-core" data-svg-continuity-source="map-core"/>
+        <g data-svg-continuity-fallback="">
+          <polygon points="649 624.3 103 340.9 103 357.02 649 640.42" fill="light-dark(#dbb7fc, #553773)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="1090 395.4 649 624.3 649 640.42 1090 411.52" fill="light-dark(#b58bdc, #352748)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="544 112 1090 395.4 649 624.3 103 340.9" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <path d="M537.88 133.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="544" cy="133.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M579.88 155.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="586" cy="155.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M495.88 155.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="502" cy="155.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M621.88 177.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="628" cy="177.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M537.88 177.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="544" cy="177.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M453.88 177.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="460" cy="177.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M663.88 199.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="670" cy="199.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M579.88 199.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="586" cy="199.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M495.88 199.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="502" cy="199.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M411.88 199.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="418" cy="199.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M705.88 221v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="712" cy="221" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M621.88 221v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="628" cy="221" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M537.88 221v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="544" cy="221" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M453.88 221v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="460" cy="221" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M369.88 221v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="376" cy="221" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M747.88 242.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="754" cy="242.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M663.88 242.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="670" cy="242.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M579.88 242.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="586" cy="242.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M495.88 242.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="502" cy="242.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M411.88 242.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="418" cy="242.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M327.88 242.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="334" cy="242.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M789.88 264.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="796" cy="264.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M705.88 264.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="712" cy="264.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M621.88 264.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="628" cy="264.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M537.88 264.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="544" cy="264.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M453.88 264.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="460" cy="264.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M369.88 264.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="376" cy="264.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M285.88 264.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="292" cy="264.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M831.88 286.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="838" cy="286.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M747.88 286.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="754" cy="286.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M663.88 286.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="670" cy="286.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M579.88 286.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="586" cy="286.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M495.88 286.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="502" cy="286.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M411.88 286.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="418" cy="286.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M327.88 286.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="334" cy="286.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M243.88 286.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="250" cy="286.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M873.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="880" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M789.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="796" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M705.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="712" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M621.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="628" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M537.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="544" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M453.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="460" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M369.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="376" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M285.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="292" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M201.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="208" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M915.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="922" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M831.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="838" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M747.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="754" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M663.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="670" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M579.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="586" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M495.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="502" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M411.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="418" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M327.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="334" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M243.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="250" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M159.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="166" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M957.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="964" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M873.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="880" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M789.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="796" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M705.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="712" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M621.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="628" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M537.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="544" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M453.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="460" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M369.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="376" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M285.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="292" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M201.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="208" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M999.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="1006" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M915.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="922" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M831.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="838" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M747.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="754" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M663.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="670" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M579.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="586" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M495.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="502" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M411.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="418" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M327.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="334" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M243.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="250" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M1041.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="1048" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M957.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="964" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M873.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="880" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M789.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="796" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M705.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="712" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M621.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="628" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M537.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="544" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M453.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="460" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M369.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="376" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M285.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="292" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M999.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="1006" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M915.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="922" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M831.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="838" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M747.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="754" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M663.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="670" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M579.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="586" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M495.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="502" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M411.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="418" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M327.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="334" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M957.88 439v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="964" cy="439" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M873.88 439v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="880" cy="439" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M789.88 439v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="796" cy="439" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M705.88 439v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="712" cy="439" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M621.88 439v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="628" cy="439" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M537.88 439v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="544" cy="439" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M453.88 439v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="460" cy="439" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M369.88 439v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="376" cy="439" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M915.88 460.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="922" cy="460.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M831.88 460.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="838" cy="460.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M747.88 460.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="754" cy="460.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M663.88 460.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="670" cy="460.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M579.88 460.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="586" cy="460.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M495.88 460.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="502" cy="460.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M411.88 460.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="418" cy="460.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M873.88 482.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="880" cy="482.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M789.88 482.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="796" cy="482.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M705.88 482.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="712" cy="482.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M621.88 482.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="628" cy="482.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M537.88 482.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="544" cy="482.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M453.88 482.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="460" cy="482.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M831.88 504.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="838" cy="504.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M747.88 504.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="754" cy="504.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M663.88 504.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="670" cy="504.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M579.88 504.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="586" cy="504.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M495.88 504.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="502" cy="504.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M789.88 526.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="796" cy="526.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M705.88 526.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="712" cy="526.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M621.88 526.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="628" cy="526.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M537.88 526.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="544" cy="526.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M747.88 548v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="754" cy="548" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M663.88 548v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="670" cy="548" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M579.88 548v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="586" cy="548" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M705.88 569.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="712" cy="569.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M621.88 569.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="628" cy="569.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M663.88 591.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="670" cy="591.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <g transform="matrix(1 .519 0 .76 212.2 411.1)">
+            <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="14" font-family="monospace" font-weight="650">cf-ontology 0.1.0</text>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(-38 18) scale(0.74)" data-portrait-transform="translate(4 62) scale(0.333)">
+        <g data-svg-drop-order="0">
+          <polygon points="644.8 596.72 136.6 332.94 136.6 343.08 644.8 606.86" fill="light-dark(#f7b984, #874823)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="1054.3 384.17 644.8 596.72 644.8 606.86 1054.3 394.31" fill="light-dark(#d98d58, #5a3023)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="546.1 120.39 1054.3 384.17 644.8 596.72 136.6 332.94" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M572.3 239.98v3.42a7.65 3.69 0 0 0 15.3 0v-3.42" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="579.95" cy="239.98" rx="7.65" ry="3.69" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M780.66 348.13v3.42a7.65 3.69 0 0 0 15.3 0v-3.42" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="788.31" cy="348.13" rx="7.65" ry="3.69" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M404.26 348.31v3.42a7.65 3.69 0 0 0 15.3 0v-3.42" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="411.91" cy="348.31" rx="7.65" ry="3.69" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M602.9 387.65v3.42a7.65 3.69 0 0 0 15.3 0v-3.42" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="610.55" cy="387.65" rx="7.65" ry="3.69" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+        </g>
+        <g data-svg-drop-order="2">
+          <polygon points="644.8 587.62 136.6 323.84 136.6 332.94 644.8 596.72" fill="light-dark(#f7b984, #874823)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="1054.3 375.07 644.8 587.62 644.8 596.72 1054.3 384.17" fill="light-dark(#d98d58, #5a3023)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="546.1 111.29 1054.3 375.07 644.8 587.62 136.6 323.84" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M572.215 230.88v3.458a7.735 3.731 0 0 0 15.47 0v-3.458" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="579.95" cy="230.88" rx="7.735" ry="3.731" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M780.575 339.03v3.458a7.735 3.731 0 0 0 15.47 0v-3.458" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="788.31" cy="339.03" rx="7.735" ry="3.731" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M404.175 339.21v3.458a7.735 3.731 0 0 0 15.47 0v-3.458" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="411.91" cy="339.21" rx="7.735" ry="3.731" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M602.815 378.55v3.458a7.735 3.731 0 0 0 15.47 0v-3.458" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="610.55" cy="378.55" rx="7.735" ry="3.731" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(-38 18) scale(0.74)" data-portrait-transform="translate(4 62) scale(0.333)">
+        <g data-svg-drop-order="0">
+          <polygon points="592.51 164.94 545.13 189.53 545.13 201.23 592.51 176.64" fill="light-dark(#d98d58, #5a3023)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="545.13 189.53 506.85 169.67 506.85 181.37 545.13 201.23" fill="light-dark(#f7b984, #874823)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="554.23 145.08 592.51 164.94 545.13 189.53 506.85 169.67" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M545.86 157.28v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="552.15" cy="157.28" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M562.71 166.02v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="569" cy="166.02" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M524.07 168.59v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="530.36" cy="168.59" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M540.91 177.33v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="547.2" cy="177.33" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M512.98 182.21 522.55 187.17 522.55 180.97 512.98 176Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.1"/>
+          <path d="M528.67 190.35 538.24 195.32 538.24 189.12 528.67 184.15Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="1">
+          <polygon points="632.35 185.62 584.97 210.21 584.97 221.91 632.35 197.32" fill="light-dark(#d98d58, #5a3023)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="584.97 210.21 545.13 189.53 545.13 201.23 584.97 221.91" fill="light-dark(#f7b984, #874823)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="592.51 164.94 632.35 185.62 584.97 210.21 545.13 189.53" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M584.58 177.37v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="590.87" cy="177.37" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M602.11 186.47v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="608.4" cy="186.47" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M562.79 188.69v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="569.08" cy="188.69" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M580.32 197.78v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="586.61" cy="197.78" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M551.5 202.2 561.46 207.37 561.46 201.17 551.5 196Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.1"/>
+          <path d="M567.84 210.68 577.8 215.85 577.8 209.65 567.84 204.48Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="3">
+          <polygon points="584.34 190.72 513.99 154.2 513.99 170.32 584.34 206.84" fill="light-dark(#dbb7fc, #553773)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="626.05 169.07 584.34 190.72 584.34 206.84 626.05 185.19" fill="light-dark(#b58bdc, #352748)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="555.7 132.55 626.05 169.07 584.34 190.72 513.99 154.2" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <path d="M557.84 148.62v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="564.13" cy="148.62" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M538.66 158.58v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="544.95" cy="158.58" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M588.8 164.69v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="595.09" cy="164.69" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M569.61 174.65v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="575.9" cy="174.65" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M525.25 172.94 542.83 182.07 542.83 173.52 525.25 164.39Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.1"/>
+          <path d="M554.09 187.91 571.68 197.04 571.68 188.49 554.09 179.37Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="5">
+          <polygon points="534.84 143.38 570.02 149.15 605.19 179.89" fill="light-dark(#f7b984, #874823)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="590.87 138.33 626.05 169.07 605.19 179.89 570.02 149.15" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="555.7 132.55 590.87 138.33 570.02 149.15 534.84 143.38" fill="light-dark(#d98d58, #5a3023)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+        </g>
+        <g data-svg-drop-order="6">
+          <polygon points="513.99 154.2 549.17 159.98 584.34 190.72" fill="light-dark(#f7b984, #874823)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="570.02 149.15 605.19 179.89 584.34 190.72 549.17 159.98" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="534.84 143.38 570.02 149.15 549.17 159.98 513.99 154.2" fill="light-dark(#d98d58, #5a3023)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+        </g>
+        <g data-svg-drop-order="0">
+          <circle cx="526.15" cy="210.76" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+          <text x="518.15" y="214.76" fill="light-dark(#a94b18, #ffb479)" font-size="12" font-family="monospace" font-weight="650">01</text>
+        </g>
+        <g data-svg-drop-order="3">
+          <polygon points="760.51 252.14 713.13 276.73 713.13 288.43 760.51 263.84" fill="light-dark(#d98d58, #5a3023)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="713.13 276.73 674.85 256.87 674.85 268.57 713.13 288.43" fill="light-dark(#f7b984, #874823)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="722.23 232.28 760.51 252.14 713.13 276.73 674.85 256.87" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M713.86 244.48v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="720.15" cy="244.48" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M730.71 253.22v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="737" cy="253.22" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M692.07 255.79v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="698.36" cy="255.79" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M708.91 264.53v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="715.2" cy="264.53" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M680.98 269.41 690.55 274.37 690.55 268.17 680.98 263.2Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.1"/>
+          <path d="M696.67 277.55 706.24 282.52 706.24 276.32 696.67 271.35Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="4">
+          <polygon points="800.35 272.82 752.97 297.41 752.97 309.11 800.35 284.52" fill="light-dark(#d98d58, #5a3023)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="752.97 297.41 713.13 276.73 713.13 288.43 752.97 309.11" fill="light-dark(#f7b984, #874823)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="760.51 252.14 800.35 272.82 752.97 297.41 713.13 276.73" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M752.58 264.57v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="758.87" cy="264.57" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M770.11 273.67v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="776.4" cy="273.67" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M730.79 275.89v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="737.08" cy="275.89" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M748.32 284.98v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="754.61" cy="284.98" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M719.5 289.4 729.46 294.57 729.46 288.37 719.5 283.2Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.1"/>
+          <path d="M735.84 297.88 745.8 303.05 745.8 296.85 735.84 291.68Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="6">
+          <polygon points="724.85 266.96 674.85 241.01 674.85 256.87 724.85 282.82" fill="light-dark(#f7b984, #874823)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="772.22 242.37 724.85 266.96 724.85 282.82 772.22 258.23" fill="light-dark(#d98d58, #5a3023)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="722.23 216.42 772.22 242.37 724.85 266.96 674.85 241.01" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M717.14 230.32v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="723.43" cy="230.32" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M695.35 241.63v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="701.64" cy="241.63" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M739.14 241.74v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="745.43" cy="241.74" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M717.35 253.05v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="723.64" cy="253.05" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+        </g>
+        <g data-svg-drop-order="8">
+          <polygon points="761.95 228.64 729.73 245.36 729.73 255.5 761.95 238.78" fill="light-dark(#d98d58, #5a3023)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="729.73 245.36 702.39 231.17 702.39 241.31 729.73 255.5" fill="light-dark(#f7b984, #874823)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="734.61 214.45 761.95 228.64 729.73 245.36 702.39 231.17" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M727.28 222.93v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="733.57" cy="222.93" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M739.31 229.18v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="745.6" cy="229.18" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M712.46 230.63v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="718.75" cy="230.63" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M724.49 236.87v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="730.78" cy="236.87" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+        </g>
+        <g data-svg-drop-order="3">
+          <circle cx="694.15" cy="297.97" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+          <text x="686.15" y="301.97" fill="light-dark(#a94b18, #ffb479)" font-size="12" font-family="monospace" font-weight="650">02</text>
+        </g>
+        <g data-svg-drop-order="6">
+          <polygon points="928.51 339.34 881.13 363.93 881.13 375.63 928.51 351.04" fill="light-dark(#d98d58, #5a3023)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="881.13 363.93 842.85 344.07 842.85 355.77 881.13 375.63" fill="light-dark(#f7b984, #874823)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="890.23 319.48 928.51 339.34 881.13 363.93 842.85 344.07" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M881.86 331.68v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="888.15" cy="331.68" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M898.71 340.42v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="905" cy="340.42" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M860.07 342.99v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="866.36" cy="342.99" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M876.91 351.73v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="883.2" cy="351.73" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M848.98 356.61 858.55 361.57 858.55 355.37 848.98 350.4Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.1"/>
+          <path d="M864.67 364.75 874.24 369.72 874.24 363.52 864.67 358.55Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="7">
+          <polygon points="968.35 360.02 920.97 384.61 920.97 396.31 968.35 371.72" fill="light-dark(#d98d58, #5a3023)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="920.97 384.61 881.13 363.93 881.13 375.63 920.97 396.31" fill="light-dark(#f7b984, #874823)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="928.51 339.34 968.35 360.02 920.97 384.61 881.13 363.93" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M920.58 351.77v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="926.87" cy="351.77" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M938.11 360.87v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="944.4" cy="360.87" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M898.79 363.09v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="905.08" cy="363.09" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M916.32 372.18v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="922.61" cy="372.18" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M887.5 376.6 897.46 381.77 897.46 375.57 887.5 370.4Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.1"/>
+          <path d="M903.84 385.08 913.8 390.25 913.8 384.05 903.84 378.88Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="9">
+          <polygon points="943.98 355.67 870.06 317.3 870.06 332.12 943.98 370.49" fill="light-dark(#8be1df, #235c67)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          <polygon points="966.25 344.11 943.98 355.67 943.98 370.49 966.25 358.93" fill="light-dark(#5bbab6, #183c49)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          <polygon points="892.33 305.75 966.25 344.11 943.98 355.67 870.06 317.3" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          <path d="M902.93 319.61v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.3"/>
+          <ellipse cx="907.01" cy="319.61" rx="4.08" ry="1.968" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.25"/>
+          <path d="M892.69 324.93v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.3"/>
+          <ellipse cx="896.77" cy="324.93" rx="4.08" ry="1.968" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.25"/>
+          <path d="M935.46 336.49v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.3"/>
+          <ellipse cx="939.54" cy="336.49" rx="4.08" ry="1.968" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.25"/>
+          <path d="M925.21 341.81v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.3"/>
+          <ellipse cx="929.29" cy="341.81" rx="4.08" ry="1.968" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.25"/>
+        </g>
+        <g data-svg-drop-order="10">
+          <polygon points="918.87 374.16 844.95 335.8 844.95 345.16 918.87 383.52" fill="light-dark(#f7b984, #874823)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="943.98 361.13 918.87 374.16 918.87 383.52 943.98 370.49" fill="light-dark(#d98d58, #5a3023)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="870.06 322.76 943.98 361.13 918.87 374.16 844.95 335.8" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M879.9 337.03v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="883.98" cy="337.03" rx="4.08" ry="1.968" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M868.35 343.02v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="872.43" cy="343.02" rx="4.08" ry="1.968" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M912.42 353.91v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="916.5" cy="353.91" rx="4.08" ry="1.968" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M900.87 359.9v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="904.95" cy="359.9" rx="4.08" ry="1.968" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+        </g>
+        <g data-svg-drop-order="12">
+          <polygon points="908.58 327.68 877.33 311.46 877.33 321.08 908.58 337.3" fill="light-dark(#8be1df, #235c67)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          <polygon points="930.85 316.12 908.58 327.68 908.58 337.3 930.85 325.74" fill="light-dark(#5bbab6, #183c49)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          <polygon points="899.6 299.9 930.85 316.12 908.58 327.68 877.33 311.46" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
+          <path d="M898.26 307.56v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.3"/>
+          <ellipse cx="902.34" cy="307.56" rx="4.08" ry="1.968" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.25"/>
+          <path d="M888.02 312.88v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.3"/>
+          <ellipse cx="892.1" cy="312.88" rx="4.08" ry="1.968" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.25"/>
+          <path d="M912.01 314.7v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.3"/>
+          <ellipse cx="916.09" cy="314.7" rx="4.08" ry="1.968" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.25"/>
+          <path d="M901.77 320.02v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.3"/>
+          <ellipse cx="905.85" cy="320.02" rx="4.08" ry="1.968" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.25"/>
+        </g>
+        <g data-svg-drop-order="6">
+          <circle cx="862.15" cy="385.17" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+          <text x="854.15" y="389.17" fill="light-dark(#a94b18, #ffb479)" font-size="12" font-family="monospace" font-weight="650">03</text>
+        </g>
       </g>
       <g data-portrait-transform="translate(0 0) scale(0)">
-        <g transform="translate(56 127)">
-          <path d="M0 29l24-29q533-3 1042 0l-1 384-24 29L0 413Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.6"/>
-          <path d="M0 413l1041 0 24-29 1 11-24 32L0 427Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.7"/>
-          <g transform="translate(964 379) scale(0.64)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          </g>
-          <g transform="translate(1010 379) scale(0.64)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          </g>
-        </g>
+        <circle cx="818" cy="97" r="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+        <text x="831" y="103" fill="light-dark(#a94b18, #ffb479)" font-size="13" font-family="monospace" font-weight="650">01</text>
+        <text x="857" y="103" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="de" font-weight="750">CogniFlow Launcher</text>
+        <text x="857" y="103" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="en" opacity="0" font-weight="750">CogniFlow launcher</text>
+        <text x="857" y="125" fill="light-dark(#a94b18, #ffb479)" font-size="14" font-family="monospace" font-weight="650">0.1.28</text>
       </g>
       <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
-        <g transform="translate(16 120)">
-          <path d="M0 29l24-29q175-3 326 0l-1 521-24 29L0 550Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.6"/>
-          <path d="M0 550l325 0 24-29 1 11-24 32L0 564Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.7"/>
-          <g transform="translate(248 516) scale(0.64)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          </g>
-          <g transform="translate(294 516) scale(0.64)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          </g>
-        </g>
+        <circle cx="25" cy="349" r="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+        <text x="38" y="355" fill="light-dark(#a94b18, #ffb479)" font-size="13" font-family="monospace" font-weight="650">01</text>
+        <text x="64" y="355" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="de" font-weight="750">CogniFlow Launcher</text>
+        <text x="64" y="355" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="en" opacity="0" font-weight="750">CogniFlow launcher</text>
+        <text x="64" y="377" fill="light-dark(#a94b18, #ffb479)" font-size="14" font-family="monospace" font-weight="650">0.1.28</text>
       </g>
-      <g transform="translate(78 153) scale(1)" data-portrait-transform="translate(30 151) scale(0.71)">
-        <text x="0" y="0" fill="light-dark(#a94b18, #ffb479)" font-size="32" lang="de" font-weight="750">Installation</text>
-        <text x="0" y="0" fill="light-dark(#a94b18, #ffb479)" font-size="32" lang="en" opacity="0" font-weight="750">Installation</text>
-        <text x="0" y="29" fill="light-dark(#a94b18, #ffb479)" font-size="17" font-family="monospace" font-weight="650">0.1.4</text>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <circle cx="818" cy="151" r="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+        <text x="831" y="157" fill="light-dark(#a94b18, #ffb479)" font-size="13" font-family="monospace" font-weight="650">02</text>
+        <text x="857" y="157" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="de" font-weight="750">Installer (Terminal)</text>
+        <text x="857" y="157" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="en" opacity="0" font-weight="750">Terminal installer</text>
+        <text x="857" y="179" fill="light-dark(#a94b18, #ffb479)" font-size="14" font-family="monospace" font-weight="650">0.1.28</text>
       </g>
-    </g>
-    <g>
-      <g transform="translate(95 182) scale(1)" data-portrait-transform="translate(26 190) scale(0.59)">
-        <g>
-          <title>Snap module</title>
-          <path d="M-7 72l266 0 17-11v11l-17 13H-7Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.4"/>
-          <path d="M0 16l16-12q136-3 257 0l-15 13Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          <path d="M258 17l15-13v62l-16 13Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          <path d="M0 16q136-2 258 1l-1 62-258-1Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.5"/>
-          <g transform="translate(38 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          </g>
-          <g transform="translate(84 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          </g>
-          <text x="13" y="44" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="de" font-weight="750">CogniFlow Launcher</text>
-          <text x="13" y="44" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="en" opacity="0" font-weight="750">CogniFlow launcher</text>
-          <text x="13" y="66" fill="light-dark(#a94b18, #ffb479)" font-size="15" font-family="monospace" font-weight="650">0.1.28</text>
-        </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <circle cx="204" cy="349" r="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+        <text x="217" y="355" fill="light-dark(#a94b18, #ffb479)" font-size="13" font-family="monospace" font-weight="650">02</text>
+        <text x="243" y="355" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="de" font-weight="750">Installer (Terminal)</text>
+        <text x="243" y="355" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="en" opacity="0" font-weight="750">Terminal installer</text>
+        <text x="243" y="377" fill="light-dark(#a94b18, #ffb479)" font-size="14" font-family="monospace" font-weight="650">0.1.28</text>
       </g>
-      <g transform="translate(432 182) scale(1)" data-portrait-transform="translate(198 190) scale(0.59)">
-        <g>
-          <title>Snap module</title>
-          <path d="M-7 72l266 0 17-11v11l-17 13H-7Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.4"/>
-          <path d="M0 16l16-12q136-3 257 0l-15 13Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          <path d="M258 17l15-13v62l-16 13Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          <path d="M0 16q136-2 258 1l-1 62-258-1Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.5"/>
-          <g transform="translate(38 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          </g>
-          <g transform="translate(84 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          </g>
-          <text x="13" y="44" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="de" font-weight="750">Installer (Terminal)</text>
-          <text x="13" y="44" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="en" opacity="0" font-weight="750">Terminal installer</text>
-          <text x="13" y="66" fill="light-dark(#a94b18, #ffb479)" font-size="15" font-family="monospace" font-weight="650">0.1.28</text>
-        </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <circle cx="818" cy="205" r="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+        <text x="831" y="211" fill="light-dark(#a94b18, #ffb479)" font-size="13" font-family="monospace" font-weight="650">03</text>
+        <text x="857" y="211" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="de" font-weight="750">Installationsdienste</text>
+        <text x="857" y="211" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="en" opacity="0" font-weight="750">Installation services</text>
+        <text x="857" y="233" fill="light-dark(#a94b18, #ffb479)" font-size="14" font-family="monospace" font-weight="650">0.1.20</text>
       </g>
-      <g transform="translate(769 182) scale(1)" data-portrait-transform="translate(26 289) scale(0.59)">
-        <g>
-          <title>Snap module</title>
-          <path d="M-7 72l266 0 17-11v11l-17 13H-7Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.4"/>
-          <path d="M0 16l16-12q136-3 257 0l-15 13Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          <path d="M258 17l15-13v62l-16 13Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          <path d="M0 16q136-2 258 1l-1 62-258-1Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.5"/>
-          <g transform="translate(38 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          </g>
-          <g transform="translate(84 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          </g>
-          <text x="13" y="44" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="de" font-weight="750">Installationsdienste</text>
-          <text x="13" y="44" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="en" opacity="0" font-weight="750">Installation services</text>
-          <text x="13" y="66" fill="light-dark(#a94b18, #ffb479)" font-size="15" font-family="monospace" font-weight="650">0.1.20</text>
-        </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <circle cx="25" cy="410" r="5" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+        <text x="38" y="416" fill="light-dark(#a94b18, #ffb479)" font-size="13" font-family="monospace" font-weight="650">03</text>
+        <text x="64" y="416" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="de" font-weight="750">Installationsdienste</text>
+        <text x="64" y="416" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="en" opacity="0" font-weight="750">Installation services</text>
+        <text x="64" y="438" fill="light-dark(#a94b18, #ffb479)" font-size="14" font-family="monospace" font-weight="650">0.1.20</text>
       </g>
     </g>
     <g>
-      <g transform="translate(95 295) scale(1)" data-portrait-transform="translate(198 289) scale(0.59)">
-        <g>
-          <title>Snap module</title>
-          <path d="M-7 72l266 0 17-11v11l-17 13H-7Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.4"/>
-          <path d="M0 16l16-12q136-3 257 0l-15 13Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          <path d="M258 17l15-13v62l-16 13Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          <path d="M0 16q136-2 258 1l-1 62-258-1Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
-          <g transform="translate(38 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          </g>
-          <g transform="translate(84 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          </g>
-          <text x="13" y="44" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="de" font-weight="750">Bootstrap-Kern</text>
-          <text x="13" y="44" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="en" opacity="0" font-weight="750">Bootstrap core</text>
-          <text x="13" y="66" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" font-family="monospace" font-weight="650">0.1.15</text>
+      <g transform="translate(-38 18) scale(0.74)" data-portrait-transform="translate(4 62) scale(0.333)">
+        <g data-svg-drop-order="0">
+          <polygon points="463.36 231.98 415.98 256.57 415.98 268.27 463.36 243.68" fill="light-dark(#719edc, #243355)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="415.98 256.57 377.7 236.7 377.7 248.4 415.98 268.27" fill="light-dark(#a9c9f8, #304f7d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="425.08 212.11 463.36 231.98 415.98 256.57 377.7 236.7" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <path d="M416.71 224.31v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="423" cy="224.31" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M433.56 233.06v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="439.85" cy="233.06" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M394.92 235.62v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="401.21" cy="235.62" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M411.76 244.37v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="418.05" cy="244.37" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M383.83 249.24 393.4 254.21 393.4 248.01 383.83 243.04Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+          <path d="M399.52 257.39 409.09 262.35 409.09 256.15 399.52 251.19Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="1">
+          <polygon points="503.2 252.66 455.82 277.25 455.82 288.95 503.2 264.36" fill="light-dark(#b58bdc, #352748)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="455.82 277.25 415.98 256.57 415.98 268.27 455.82 288.95" fill="light-dark(#dbb7fc, #553773)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="463.36 231.98 503.2 252.66 455.82 277.25 415.98 256.57" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <path d="M455.43 244.41v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="461.72" cy="244.41" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M472.96 253.51v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="479.25" cy="253.51" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M433.64 255.72v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="439.93" cy="255.72" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M451.17 264.82v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="457.46" cy="264.82" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M422.35 269.24 432.31 274.41 432.31 268.21 422.35 263.04Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.1"/>
+          <path d="M438.69 277.72 448.65 282.89 448.65 276.69 438.69 271.52Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="3">
+          <polygon points="455.19 260.09 384.84 223.58 384.84 237.36 455.19 273.87" fill="light-dark(#ebaacb, #73375d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+          <polygon points="496.9 238.44 455.19 260.09 455.19 273.87 496.9 252.22" fill="light-dark(#cc82b3, #542940)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+          <polygon points="426.55 201.93 496.9 238.44 455.19 260.09 384.84 223.58" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.1"/>
+          <path d="M428.69 218v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.3"/>
+          <ellipse cx="434.98" cy="218" rx="6.29" ry="3.034" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.25"/>
+          <path d="M409.51 227.95v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.3"/>
+          <ellipse cx="415.8" cy="227.95" rx="6.29" ry="3.034" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.25"/>
+          <path d="M459.65 234.06v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.3"/>
+          <ellipse cx="465.94" cy="234.06" rx="6.29" ry="3.034" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.25"/>
+          <path d="M440.46 244.02v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.3"/>
+          <ellipse cx="446.75" cy="244.02" rx="6.29" ry="3.034" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.25"/>
+        </g>
+        <g data-svg-drop-order="5">
+          <polygon points="453.93 242.46 395.76 212.27 395.76 224.23 453.93 254.42" fill="light-dark(#dbb7fc, #553773)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="486.19 225.72 453.93 242.46 453.93 254.42 486.19 237.68" fill="light-dark(#b58bdc, #352748)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="428.02 195.53 486.19 225.72 453.93 242.46 395.76 212.27" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <path d="M429.31 208.5v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="435.6" cy="208.5" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M414.47 216.2v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="420.76" cy="216.2" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M454.9 221.79v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="461.19" cy="221.79" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M440.06 229.49v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="446.35" cy="229.49" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+        </g>
+        <g data-svg-drop-order="0">
+          <circle cx="397.0" cy="277.8" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+          <text x="389.0" y="281.8" fill="light-dark(#673c9f, #d6b1ff)" font-size="12" font-family="monospace" font-weight="650">04</text>
+        </g>
+        <g data-svg-drop-order="3">
+          <polygon points="631.36 319.18 583.98 343.77 583.98 355.47 631.36 330.88" fill="light-dark(#719edc, #243355)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="583.98 343.77 545.7 323.9 545.7 335.6 583.98 355.47" fill="light-dark(#a9c9f8, #304f7d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="593.08 299.31 631.36 319.18 583.98 343.77 545.7 323.9" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <path d="M584.71 311.51v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="591" cy="311.51" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M601.56 320.26v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="607.85" cy="320.26" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M562.92 322.82v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="569.21" cy="322.82" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M579.76 331.57v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="586.05" cy="331.57" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M551.83 336.44 561.4 341.41 561.4 335.21 551.83 330.24Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+          <path d="M567.52 344.59 577.09 349.55 577.09 343.35 567.52 338.39Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="4">
+          <polygon points="671.2 339.86 623.82 364.45 623.82 376.15 671.2 351.56" fill="light-dark(#b58bdc, #352748)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="623.82 364.45 583.98 343.77 583.98 355.47 623.82 376.15" fill="light-dark(#dbb7fc, #553773)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="631.36 319.18 671.2 339.86 623.82 364.45 583.98 343.77" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <path d="M623.43 331.61v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="629.72" cy="331.61" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M640.96 340.71v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="647.25" cy="340.71" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M601.64 342.92v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="607.93" cy="342.92" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M619.17 352.02v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="625.46" cy="352.02" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M590.35 356.44 600.31 361.61 600.31 355.41 590.35 350.24Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.1"/>
+          <path d="M606.69 364.92 616.65 370.09 616.65 363.89 606.69 358.72Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="6">
+          <polygon points="595.7 333.99 545.7 308.04 545.7 323.9 595.7 349.85" fill="light-dark(#a9c9f8, #304f7d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="643.07 309.4 595.7 333.99 595.7 349.85 643.07 325.26" fill="light-dark(#719edc, #243355)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="593.08 283.45 643.07 309.4 595.7 333.99 545.7 308.04" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <path d="M587.99 297.36v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="594.28" cy="297.36" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M566.2 308.67v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="572.49" cy="308.67" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M609.99 308.77v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="616.28" cy="308.77" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M588.2 320.09v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="594.49" cy="320.09" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+        </g>
+        <g data-svg-drop-order="8">
+          <polygon points="632.8 295.67 600.58 312.39 600.58 322.53 632.8 305.81" fill="light-dark(#b58bdc, #352748)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="600.58 312.39 573.24 298.2 573.24 308.34 600.58 322.53" fill="light-dark(#dbb7fc, #553773)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="605.46 281.48 632.8 295.67 600.58 312.39 573.24 298.2" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <path d="M598.13 289.97v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="604.42" cy="289.97" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M610.16 296.21v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="616.45" cy="296.21" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M583.31 297.66v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="589.6" cy="297.66" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M595.34 303.91v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="601.63" cy="303.91" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+        </g>
+        <g data-svg-drop-order="3">
+          <circle cx="565.0" cy="365.0" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+          <text x="557.0" y="369.0" fill="light-dark(#673c9f, #d6b1ff)" font-size="12" font-family="monospace" font-weight="650">05</text>
+        </g>
+        <g data-svg-drop-order="6">
+          <polygon points="799.36 406.38 751.98 430.97 751.98 442.67 799.36 418.08" fill="light-dark(#719edc, #243355)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="751.98 430.97 713.7 411.1 713.7 422.8 751.98 442.67" fill="light-dark(#a9c9f8, #304f7d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="761.08 386.51 799.36 406.38 751.98 430.97 713.7 411.1" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <path d="M752.71 398.71v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="759" cy="398.71" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M769.56 407.46v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="775.85" cy="407.46" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M730.92 410.02v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="737.21" cy="410.02" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M747.76 418.77v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="754.05" cy="418.77" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M719.83 423.64 729.4 428.61 729.4 422.41 719.83 417.44Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+          <path d="M735.52 431.79 745.09 436.75 745.09 430.55 735.52 425.59Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="7">
+          <polygon points="839.2 427.06 791.82 451.65 791.82 463.35 839.2 438.76" fill="light-dark(#b58bdc, #352748)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="791.82 451.65 751.98 430.97 751.98 442.67 791.82 463.35" fill="light-dark(#dbb7fc, #553773)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="799.36 406.38 839.2 427.06 791.82 451.65 751.98 430.97" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <path d="M791.43 418.81v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="797.72" cy="418.81" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M808.96 427.91v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="815.25" cy="427.91" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M769.64 430.12v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="775.93" cy="430.12" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M787.17 439.22v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="793.46" cy="439.22" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M758.35 443.64 768.31 448.81 768.31 442.61 758.35 437.44Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.1"/>
+          <path d="M774.69 452.12 784.65 457.29 784.65 451.09 774.69 445.92Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="9">
+          <polygon points="814.83 422.71 740.91 384.34 740.91 399.16 814.83 437.53" fill="light-dark(#96dfad, #23634d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
+          <polygon points="837.1 411.15 814.83 422.71 814.83 437.53 837.1 425.97" fill="light-dark(#6bb287, #174438)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
+          <polygon points="763.18 372.78 837.1 411.15 814.83 422.71 740.91 384.34" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
+          <path d="M773.78 386.64v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
+          <ellipse cx="777.86" cy="386.64" rx="4.08" ry="1.968" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
+          <path d="M763.54 391.96v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
+          <ellipse cx="767.62" cy="391.96" rx="4.08" ry="1.968" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
+          <path d="M806.31 403.53v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
+          <ellipse cx="810.39" cy="403.53" rx="4.08" ry="1.968" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
+          <path d="M796.06 408.84v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
+          <ellipse cx="800.14" cy="408.84" rx="4.08" ry="1.968" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
+        </g>
+        <g data-svg-drop-order="10">
+          <polygon points="789.72 441.2 715.8 402.83 715.8 412.19 789.72 450.56" fill="light-dark(#dbb7fc, #553773)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="814.83 428.17 789.72 441.2 789.72 450.56 814.83 437.53" fill="light-dark(#b58bdc, #352748)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="740.91 389.8 814.83 428.17 789.72 441.2 715.8 402.83" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <path d="M750.75 404.06v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="754.83" cy="404.06" rx="4.08" ry="1.968" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M739.2 410.06v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="743.28" cy="410.06" rx="4.08" ry="1.968" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M783.27 420.94v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="787.35" cy="420.94" rx="4.08" ry="1.968" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M771.72 426.94v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="775.8" cy="426.94" rx="4.08" ry="1.968" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+        </g>
+        <g data-svg-drop-order="12">
+          <polygon points="779.43 394.71 748.18 378.49 748.18 388.11 779.43 404.33" fill="light-dark(#96dfad, #23634d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
+          <polygon points="801.7 383.16 779.43 394.71 779.43 404.33 801.7 392.78" fill="light-dark(#6bb287, #174438)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
+          <polygon points="770.45 366.94 801.7 383.16 779.43 394.71 748.18 378.49" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
+          <path d="M769.11 374.6v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
+          <ellipse cx="773.19" cy="374.6" rx="4.08" ry="1.968" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
+          <path d="M758.87 379.91v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
+          <ellipse cx="762.95" cy="379.91" rx="4.08" ry="1.968" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
+          <path d="M782.86 381.73v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
+          <ellipse cx="786.94" cy="381.73" rx="4.08" ry="1.968" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
+          <path d="M772.62 387.05v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
+          <ellipse cx="776.7" cy="387.05" rx="4.08" ry="1.968" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
+        </g>
+        <g data-svg-drop-order="6">
+          <circle cx="733.0" cy="452.2" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+          <text x="725.0" y="456.2" fill="light-dark(#673c9f, #d6b1ff)" font-size="12" font-family="monospace" font-weight="650">06</text>
         </g>
       </g>
-      <g transform="translate(432 295) scale(1)" data-portrait-transform="translate(26 388) scale(0.59)">
-        <g>
-          <title>Snap module</title>
-          <path d="M-7 72l266 0 17-11v11l-17 13H-7Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.4"/>
-          <path d="M0 16l16-12q136-3 257 0l-15 13Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          <path d="M258 17l15-13v62l-16 13Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          <path d="M0 16q136-2 258 1l-1 62-258-1Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
-          <g transform="translate(38 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          </g>
-          <g transform="translate(84 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          </g>
-          <text x="13" y="44" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="de" font-weight="750">Bootstrap-Steuerung</text>
-          <text x="13" y="44" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="en" opacity="0" font-weight="750">Bootstrap orchestrator</text>
-          <text x="13" y="66" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" font-family="monospace" font-weight="650">0.1.27</text>
-        </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <circle cx="818" cy="259" r="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+        <text x="831" y="265" fill="light-dark(#673c9f, #d6b1ff)" font-size="13" font-family="monospace" font-weight="650">04</text>
+        <text x="857" y="265" fill="light-dark(#673c9f, #d6b1ff)" font-size="21" lang="de" font-weight="750">Bootstrap-Kern</text>
+        <text x="857" y="265" fill="light-dark(#673c9f, #d6b1ff)" font-size="21" lang="en" opacity="0" font-weight="750">Bootstrap core</text>
+        <text x="857" y="287" fill="light-dark(#673c9f, #d6b1ff)" font-size="14" font-family="monospace" font-weight="650">0.1.15</text>
       </g>
-      <g transform="translate(769 295) scale(1)" data-portrait-transform="translate(198 388) scale(0.59)">
-        <g>
-          <title>Snap module</title>
-          <path d="M-7 72l266 0 17-11v11l-17 13H-7Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.4"/>
-          <path d="M0 16l16-12q136-3 257 0l-15 13Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          <path d="M258 17l15-13v62l-16 13Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          <path d="M0 16q136-2 258 1l-1 62-258-1Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
-          <g transform="translate(38 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          </g>
-          <g transform="translate(84 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          </g>
-          <text x="13" y="44" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="de" font-weight="750">Instanz-Bootstrap</text>
-          <text x="13" y="44" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="en" opacity="0" font-weight="750">Instance bootstrap</text>
-          <text x="13" y="66" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" font-family="monospace" font-weight="650">0.1.28</text>
-        </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <circle cx="204" cy="410" r="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+        <text x="217" y="416" fill="light-dark(#673c9f, #d6b1ff)" font-size="13" font-family="monospace" font-weight="650">04</text>
+        <text x="243" y="416" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" lang="de" font-weight="750">Bootstrap-Kern</text>
+        <text x="243" y="416" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" lang="en" opacity="0" font-weight="750">Bootstrap core</text>
+        <text x="243" y="438" fill="light-dark(#673c9f, #d6b1ff)" font-size="14" font-family="monospace" font-weight="650">0.1.15</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <circle cx="818" cy="313" r="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+        <text x="831" y="319" fill="light-dark(#673c9f, #d6b1ff)" font-size="13" font-family="monospace" font-weight="650">05</text>
+        <text x="857" y="319" fill="light-dark(#673c9f, #d6b1ff)" font-size="21" lang="de" font-weight="750">Bootstrap-Steuerung</text>
+        <text x="857" y="319" fill="light-dark(#673c9f, #d6b1ff)" font-size="21" lang="en" opacity="0" font-weight="750">Bootstrap orchestrator</text>
+        <text x="857" y="341" fill="light-dark(#673c9f, #d6b1ff)" font-size="14" font-family="monospace" font-weight="650">0.1.27</text>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <circle cx="25" cy="471" r="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+        <text x="38" y="477" fill="light-dark(#673c9f, #d6b1ff)" font-size="13" font-family="monospace" font-weight="650">05</text>
+        <text x="64" y="477" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" lang="de" font-weight="750">Bootstrap-Steuerung</text>
+        <text x="64" y="477" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" lang="en" opacity="0" font-weight="750">Bootstrap orchestrator</text>
+        <text x="64" y="499" fill="light-dark(#673c9f, #d6b1ff)" font-size="14" font-family="monospace" font-weight="650">0.1.27</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <circle cx="818" cy="367" r="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+        <text x="831" y="373" fill="light-dark(#673c9f, #d6b1ff)" font-size="13" font-family="monospace" font-weight="650">06</text>
+        <text x="857" y="373" fill="light-dark(#673c9f, #d6b1ff)" font-size="21" lang="de" font-weight="750">Instanz-Bootstrap</text>
+        <text x="857" y="373" fill="light-dark(#673c9f, #d6b1ff)" font-size="21" lang="en" opacity="0" font-weight="750">Instance bootstrap</text>
+        <text x="857" y="395" fill="light-dark(#673c9f, #d6b1ff)" font-size="14" font-family="monospace" font-weight="650">0.1.28</text>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <circle cx="204" cy="471" r="5" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+        <text x="217" y="477" fill="light-dark(#673c9f, #d6b1ff)" font-size="13" font-family="monospace" font-weight="650">06</text>
+        <text x="243" y="477" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" lang="de" font-weight="750">Instanz-Bootstrap</text>
+        <text x="243" y="477" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" lang="en" opacity="0" font-weight="750">Instance bootstrap</text>
+        <text x="243" y="499" fill="light-dark(#673c9f, #d6b1ff)" font-size="14" font-family="monospace" font-weight="650">0.1.28</text>
       </g>
     </g>
     <g>
-      <g transform="translate(95 408) scale(1)" data-portrait-transform="translate(26 487) scale(0.59)">
-        <g>
-          <title>Snap module</title>
-          <path d="M-7 72l266 0 17-11v11l-17 13H-7Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.4"/>
-          <path d="M0 16l16-12q136-3 257 0l-15 13Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-          <path d="M258 17l15-13v62l-16 13Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-          <path d="M0 16q136-2 258 1l-1 62-258-1Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.5"/>
-          <g transform="translate(38 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-          </g>
-          <g transform="translate(84 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-          </g>
-          <text x="13" y="44" fill="light-dark(#1f59bf, #91baff)" font-size="23" lang="de" font-weight="750">Lokale Paketquelle</text>
-          <text x="13" y="44" fill="light-dark(#1f59bf, #91baff)" font-size="23" lang="en" opacity="0" font-weight="750">Local package source</text>
-          <text x="13" y="66" fill="light-dark(#1f59bf, #91baff)" font-size="15" font-family="monospace" font-weight="650">0.1.11</text>
+      <g transform="translate(-38 18) scale(0.74)" data-portrait-transform="translate(4 62) scale(0.333)">
+        <g data-svg-drop-order="0">
+          <polygon points="334.21 299.01 286.83 323.6 286.83 335.3 334.21 310.71" fill="light-dark(#719edc, #243355)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="286.83 323.6 248.55 303.74 248.55 315.44 286.83 335.3" fill="light-dark(#a9c9f8, #304f7d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="295.93 279.15 334.21 299.01 286.83 323.6 248.55 303.74" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <path d="M287.56 291.35v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="293.85" cy="291.35" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M304.41 300.09v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="310.7" cy="300.09" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M265.77 302.66v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="272.06" cy="302.66" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M282.61 311.4v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="288.9" cy="311.4" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M254.68 316.28 264.25 321.24 264.25 315.04 254.68 310.07Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+          <path d="M270.37 324.42 279.94 329.39 279.94 323.19 270.37 318.22Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="1">
+          <polygon points="374.05 319.69 326.67 344.28 326.67 355.98 374.05 331.39" fill="light-dark(#719edc, #243355)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="326.67 344.28 286.83 323.6 286.83 335.3 326.67 355.98" fill="light-dark(#a9c9f8, #304f7d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="334.21 299.01 374.05 319.69 326.67 344.28 286.83 323.6" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <path d="M326.28 311.44v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="332.57" cy="311.44" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M343.81 320.54v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="350.1" cy="320.54" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M304.49 322.76v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="310.78" cy="322.76" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M322.02 331.85v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="328.31" cy="331.85" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M293.2 336.27 303.16 341.44 303.16 335.24 293.2 330.07Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+          <path d="M309.54 344.75 319.5 349.92 319.5 343.72 309.54 338.55Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="3">
+          <polygon points="326.04 324.79 255.69 288.27 255.69 304.39 326.04 340.91" fill="light-dark(#dbb7fc, #553773)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="367.75 303.14 326.04 324.79 326.04 340.91 367.75 319.26" fill="light-dark(#b58bdc, #352748)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="297.4 266.62 367.75 303.14 326.04 324.79 255.69 288.27" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <path d="M299.54 282.69v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="305.83" cy="282.69" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M280.36 292.65v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="286.65" cy="292.65" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M330.5 298.76v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="336.79" cy="298.76" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M311.31 308.72v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="317.6" cy="308.72" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M266.95 307.01 284.53 316.14 284.53 307.59 266.95 298.46Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.1"/>
+          <path d="M295.79 321.98 313.38 331.11 313.38 322.56 295.79 313.44Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="5">
+          <polygon points="276.54 277.45 311.72 283.22 346.89 313.96" fill="light-dark(#a9c9f8, #304f7d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="332.57 272.4 367.75 303.14 346.89 313.96 311.72 283.22" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="297.4 266.62 332.57 272.4 311.72 283.22 276.54 277.45" fill="light-dark(#719edc, #243355)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+        </g>
+        <g data-svg-drop-order="6">
+          <polygon points="255.69 288.27 290.87 294.05 326.04 324.79" fill="light-dark(#a9c9f8, #304f7d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="311.72 283.22 346.89 313.96 326.04 324.79 290.87 294.05" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="276.54 277.45 311.72 283.22 290.87 294.05 255.69 288.27" fill="light-dark(#719edc, #243355)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+        </g>
+        <g data-svg-drop-order="0">
+          <circle cx="267.85" cy="344.84" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+          <text x="259.85" y="348.84" fill="light-dark(#1f59bf, #91baff)" font-size="12" font-family="monospace" font-weight="650">07</text>
+        </g>
+        <g data-svg-drop-order="3">
+          <polygon points="502.21 386.21 454.83 410.8 454.83 422.5 502.21 397.91" fill="light-dark(#719edc, #243355)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="454.83 410.8 416.55 390.94 416.55 402.64 454.83 422.5" fill="light-dark(#a9c9f8, #304f7d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="463.93 366.35 502.21 386.21 454.83 410.8 416.55 390.94" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <path d="M455.56 378.55v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="461.85" cy="378.55" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M472.41 387.29v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="478.7" cy="387.29" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M433.77 389.86v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="440.06" cy="389.86" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M450.61 398.6v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="456.9" cy="398.6" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M422.68 403.48 432.25 408.44 432.25 402.24 422.68 397.27Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+          <path d="M438.37 411.62 447.94 416.59 447.94 410.39 438.37 405.42Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="4">
+          <polygon points="542.05 406.89 494.67 431.48 494.67 443.18 542.05 418.59" fill="light-dark(#719edc, #243355)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="494.67 431.48 454.83 410.8 454.83 422.5 494.67 443.18" fill="light-dark(#a9c9f8, #304f7d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="502.21 386.21 542.05 406.89 494.67 431.48 454.83 410.8" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <path d="M494.28 398.64v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="500.57" cy="398.64" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M511.81 407.74v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="518.1" cy="407.74" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M472.49 409.96v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="478.78" cy="409.96" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M490.02 419.05v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="496.31" cy="419.05" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M461.2 423.47 471.16 428.64 471.16 422.44 461.2 417.27Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+          <path d="M477.54 431.95 487.5 437.12 487.5 430.92 477.54 425.75Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="6">
+          <polygon points="494.04 411.99 423.69 375.47 423.69 391.59 494.04 428.11" fill="light-dark(#dbb7fc, #553773)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="535.75 390.34 494.04 411.99 494.04 428.11 535.75 406.46" fill="light-dark(#b58bdc, #352748)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <polygon points="465.4 353.82 535.75 390.34 494.04 411.99 423.69 375.47" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
+          <path d="M467.54 369.89v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="473.83" cy="369.89" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M448.36 379.85v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="454.65" cy="379.85" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M498.5 385.96v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="504.79" cy="385.96" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M479.31 395.92v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+          <ellipse cx="485.6" cy="395.92" rx="6.29" ry="3.034" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <path d="M434.95 394.21 452.53 403.34 452.53 394.79 434.95 385.66Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.1"/>
+          <path d="M463.79 409.18 481.38 418.31 481.38 409.76 463.79 400.64Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="8">
+          <polygon points="444.54 364.65 479.72 370.42 514.89 401.16" fill="light-dark(#a9c9f8, #304f7d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="500.57 359.6 535.75 390.34 514.89 401.16 479.72 370.42" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="465.4 353.82 500.57 359.6 479.72 370.42 444.54 364.65" fill="light-dark(#719edc, #243355)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+        </g>
+        <g data-svg-drop-order="9">
+          <polygon points="423.69 375.47 458.87 381.25 494.04 411.99" fill="light-dark(#a9c9f8, #304f7d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="479.72 370.42 514.89 401.16 494.04 411.99 458.87 381.25" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="444.54 364.65 479.72 370.42 458.87 381.25 423.69 375.47" fill="light-dark(#719edc, #243355)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+        </g>
+        <g data-svg-drop-order="3">
+          <circle cx="435.85" cy="432.04" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+          <text x="427.85" y="436.04" fill="light-dark(#1f59bf, #91baff)" font-size="12" font-family="monospace" font-weight="650">08</text>
+        </g>
+        <g data-svg-drop-order="6">
+          <polygon points="670.21 473.41 622.83 498 622.83 509.7 670.21 485.11" fill="light-dark(#719edc, #243355)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="622.83 498 584.55 478.14 584.55 489.84 622.83 509.7" fill="light-dark(#a9c9f8, #304f7d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="631.93 453.55 670.21 473.41 622.83 498 584.55 478.14" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <path d="M623.56 465.75v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="629.85" cy="465.75" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M640.41 474.49v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="646.7" cy="474.49" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M601.77 477.06v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="608.06" cy="477.06" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M618.61 485.8v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="624.9" cy="485.8" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M590.68 490.68 600.25 495.64 600.25 489.44 590.68 484.47Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+          <path d="M606.37 498.82 615.94 503.79 615.94 497.59 606.37 492.62Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="7">
+          <polygon points="710.05 494.09 662.67 518.68 662.67 530.38 710.05 505.79" fill="light-dark(#719edc, #243355)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="662.67 518.68 622.83 498 622.83 509.7 662.67 530.38" fill="light-dark(#a9c9f8, #304f7d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="670.21 473.41 710.05 494.09 662.67 518.68 622.83 498" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <path d="M662.28 485.84v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="668.57" cy="485.84" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M679.81 494.94v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="686.1" cy="494.94" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M640.49 497.16v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="646.78" cy="497.16" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M658.02 506.25v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="664.31" cy="506.25" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M629.2 510.67 639.16 515.84 639.16 509.64 629.2 504.47Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+          <path d="M645.54 519.15 655.5 524.32 655.5 518.12 645.54 512.95Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.1"/>
+        </g>
+        <g data-svg-drop-order="9">
+          <polygon points="634.55 488.23 584.55 462.28 584.55 478.14 634.55 504.09" fill="light-dark(#f7b984, #874823)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="681.92 463.64 634.55 488.23 634.55 504.09 681.92 479.5" fill="light-dark(#d98d58, #5a3023)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <polygon points="631.93 437.69 681.92 463.64 634.55 488.23 584.55 462.28" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
+          <path d="M626.84 451.59v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="633.13" cy="451.59" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M605.05 462.9v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="611.34" cy="462.9" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M648.84 463.01v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="655.13" cy="463.01" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <path d="M627.05 474.32v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
+          <ellipse cx="633.34" cy="474.32" rx="6.29" ry="3.034" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+        </g>
+        <g data-svg-drop-order="11">
+          <polygon points="671.65 449.91 639.43 466.63 639.43 476.77 671.65 460.05" fill="light-dark(#719edc, #243355)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="639.43 466.63 612.09 452.44 612.09 462.58 639.43 476.77" fill="light-dark(#a9c9f8, #304f7d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <polygon points="644.31 435.72 671.65 449.91 639.43 466.63 612.09 452.44" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
+          <path d="M636.98 444.2v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="643.27" cy="444.2" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M649.01 450.45v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="655.3" cy="450.45" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M622.16 451.9v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="628.45" cy="451.9" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+          <path d="M634.19 458.14v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.3"/>
+          <ellipse cx="640.48" cy="458.14" rx="6.29" ry="3.034" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.25"/>
+        </g>
+        <g data-svg-drop-order="6">
+          <circle cx="603.85" cy="519.24" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+          <text x="595.85" y="523.24" fill="light-dark(#1f59bf, #91baff)" font-size="12" font-family="monospace" font-weight="650">09</text>
         </g>
       </g>
-      <g transform="translate(432 408) scale(1)" data-portrait-transform="translate(198 487) scale(0.59)">
-        <g>
-          <title>Snap module</title>
-          <path d="M-7 72l266 0 17-11v11l-17 13H-7Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.4"/>
-          <path d="M0 16l16-12q136-3 257 0l-15 13Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-          <path d="M258 17l15-13v62l-16 13Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-          <path d="M0 16q136-2 258 1l-1 62-258-1Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.5"/>
-          <g transform="translate(38 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-          </g>
-          <g transform="translate(84 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-          </g>
-          <text x="13" y="44" fill="light-dark(#1f59bf, #91baff)" font-size="23" lang="de" font-weight="750">PyPI-Paketquelle</text>
-          <text x="13" y="44" fill="light-dark(#1f59bf, #91baff)" font-size="23" lang="en" opacity="0" font-weight="750">PyPI package source</text>
-          <text x="13" y="66" fill="light-dark(#1f59bf, #91baff)" font-size="15" font-family="monospace" font-weight="650">0.1.29</text>
-        </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <circle cx="818" cy="421" r="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+        <text x="831" y="427" fill="light-dark(#1f59bf, #91baff)" font-size="13" font-family="monospace" font-weight="650">07</text>
+        <text x="857" y="427" fill="light-dark(#1f59bf, #91baff)" font-size="21" lang="de" font-weight="750">Lokale Paketquelle</text>
+        <text x="857" y="427" fill="light-dark(#1f59bf, #91baff)" font-size="21" lang="en" opacity="0" font-weight="750">Local package source</text>
+        <text x="857" y="449" fill="light-dark(#1f59bf, #91baff)" font-size="14" font-family="monospace" font-weight="650">0.1.11</text>
       </g>
-      <g transform="translate(769 408) scale(1)" data-portrait-transform="translate(26 586) scale(0.59)">
-        <g>
-          <title>Snap module</title>
-          <path d="M-7 72l266 0 17-11v11l-17 13H-7Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.4"/>
-          <path d="M0 16l16-12q136-3 257 0l-15 13Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-          <path d="M258 17l15-13v62l-16 13Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-          <path d="M0 16q136-2 258 1l-1 62-258-1Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.5"/>
-          <g transform="translate(38 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-          </g>
-          <g transform="translate(84 -6) scale(0.7)">
-            <path d="M0 5v8q16 12 32 0V5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-            <ellipse cx="16" cy="5" rx="16" ry="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.1"/>
-          </g>
-          <text x="13" y="44" fill="light-dark(#1f59bf, #91baff)" font-size="23" lang="de" font-weight="750">Laufzeitumgebung</text>
-          <text x="13" y="44" fill="light-dark(#1f59bf, #91baff)" font-size="23" lang="en" opacity="0" font-weight="750">Runtime</text>
-          <text x="13" y="66" fill="light-dark(#1f59bf, #91baff)" font-size="15" font-family="monospace" font-weight="650">0.1.17</text>
-        </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <circle cx="25" cy="532" r="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+        <text x="38" y="538" fill="light-dark(#1f59bf, #91baff)" font-size="13" font-family="monospace" font-weight="650">07</text>
+        <text x="64" y="538" fill="light-dark(#1f59bf, #91baff)" font-size="15" lang="de" font-weight="750">Lokale Paketquelle</text>
+        <text x="64" y="538" fill="light-dark(#1f59bf, #91baff)" font-size="15" lang="en" opacity="0" font-weight="750">Local package source</text>
+        <text x="64" y="560" fill="light-dark(#1f59bf, #91baff)" font-size="14" font-family="monospace" font-weight="650">0.1.11</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <circle cx="818" cy="475" r="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+        <text x="831" y="481" fill="light-dark(#1f59bf, #91baff)" font-size="13" font-family="monospace" font-weight="650">08</text>
+        <text x="857" y="481" fill="light-dark(#1f59bf, #91baff)" font-size="21" lang="de" font-weight="750">PyPI-Paketquelle</text>
+        <text x="857" y="481" fill="light-dark(#1f59bf, #91baff)" font-size="21" lang="en" opacity="0" font-weight="750">PyPI package source</text>
+        <text x="857" y="503" fill="light-dark(#1f59bf, #91baff)" font-size="14" font-family="monospace" font-weight="650">0.1.29</text>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <circle cx="204" cy="532" r="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+        <text x="217" y="538" fill="light-dark(#1f59bf, #91baff)" font-size="13" font-family="monospace" font-weight="650">08</text>
+        <text x="243" y="538" fill="light-dark(#1f59bf, #91baff)" font-size="15" lang="de" font-weight="750">PyPI-Paketquelle</text>
+        <text x="243" y="538" fill="light-dark(#1f59bf, #91baff)" font-size="15" lang="en" opacity="0" font-weight="750">PyPI package source</text>
+        <text x="243" y="560" fill="light-dark(#1f59bf, #91baff)" font-size="14" font-family="monospace" font-weight="650">0.1.29</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <circle cx="818" cy="529" r="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+        <text x="831" y="535" fill="light-dark(#1f59bf, #91baff)" font-size="13" font-family="monospace" font-weight="650">09</text>
+        <text x="857" y="535" fill="light-dark(#1f59bf, #91baff)" font-size="21" lang="de" font-weight="750">Laufzeitumgebung</text>
+        <text x="857" y="535" fill="light-dark(#1f59bf, #91baff)" font-size="21" lang="en" opacity="0" font-weight="750">Runtime</text>
+        <text x="857" y="557" fill="light-dark(#1f59bf, #91baff)" font-size="14" font-family="monospace" font-weight="650">0.1.17</text>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <circle cx="25" cy="593" r="5" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+        <text x="38" y="599" fill="light-dark(#1f59bf, #91baff)" font-size="13" font-family="monospace" font-weight="650">09</text>
+        <text x="64" y="599" fill="light-dark(#1f59bf, #91baff)" font-size="15" lang="de" font-weight="750">Laufzeitumgebung</text>
+        <text x="64" y="599" fill="light-dark(#1f59bf, #91baff)" font-size="15" lang="en" opacity="0" font-weight="750">Runtime</text>
+        <text x="64" y="621" fill="light-dark(#1f59bf, #91baff)" font-size="14" font-family="monospace" font-weight="650">0.1.17</text>
       </g>
     </g>
     <g>
-      <g transform="translate(55 575) scale(1)" data-portrait-transform="translate(24 720) scale(0.57)">
-        <text x="0" y="0" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="de" font-weight="750">Im Branch sind Terminal-Installer und Laufzeit bereits implementiert.</text>
-        <text x="0" y="0" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="en" opacity="0" font-weight="750">The branch contains an implemented terminal installer and runtime.</text>
+      <g transform="translate(55 644) scale(1)" data-portrait-transform="translate(20 692) scale(0.56)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="22" lang="de" font-weight="750">Im Branch sind Terminal-Installer und Laufzeit bereits implementiert.</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="22" lang="en" opacity="0" font-weight="750">The branch contains an implemented terminal installer and runtime.</text>
       </g>
     </g>
   </g>
