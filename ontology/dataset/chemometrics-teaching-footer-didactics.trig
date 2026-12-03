@@ -1,0 +1,72 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+
+<https://w3id.org/project-chemie-digital/graph/paths/level5-review-complete> {
+  ex:rc32 cd:teachingTakeaway ex:ic-spread-answer .
+  ex:rc46 cd:teachingTakeaway ex:rv-n46-info .
+}
+
+<https://w3id.org/project-chemie-digital/graph/paths/level6-statistical-tests> {
+  ex:l6s-p06 cd:teachingTakeaway ex:l6s-lake-takeaway .
+  ex:l6s-p24 cd:teachingTakeaway ex:l6-multiple-reading .
+  ex:l6s-p51 cd:teachingTakeaway ex:l6r-grubbs-result .
+}
+
+<https://w3id.org/project-chemie-digital/graph/paths/level7-anova-intro-review> {
+  ex:l7-intro-step-01 cd:teachingTakeaway ex:l7-intro-takeaway-01 .
+  ex:l7-intro-step-03 cd:teachingTakeaway ex:l7-intro-takeaway-03 .
+  ex:l7-intro-step-04 cd:teachingTakeaway ex:l7-intro-takeaway-04 .
+  ex:l7-intro-step-05 cd:teachingTakeaway ex:l7-setup-takeaway .
+  ex:l7-intro-step-08 cd:teachingTakeaway ex:l7-intro-takeaway-08 .
+  ex:l7-intro-step-09 cd:teachingTakeaway ex:l7-intro-takeaway-09 .
+  ex:l7-intro-step-10 cd:teachingTakeaway ex:l7-intro-takeaway-10 .
+  ex:l7-intro-step-21 cd:teachingTakeaway ex:l7-next-21-takeaway .
+  ex:l7-intro-step-22-question cd:teachingTakeaway ex:l7-teaching-22-question-conclusion .
+  ex:l7-intro-step-23 cd:teachingTakeaway ex:l7-next-23-takeaway .
+  ex:l7-operator-assignment-step cd:teachingTakeaway ex:l7-operator-assignment-takeaway .
+  ex:l7-intro-step-30 cd:teachingTakeaway ex:l7-next-30-takeaway .
+  ex:l7-intro-step-32 cd:teachingTakeaway ex:l7-next-32-takeaway .
+  ex:l7-intro-step-34 cd:teachingTakeaway ex:l7-next-34-takeaway .
+  ex:l7-treatment-design-step cd:teachingTakeaway ex:l7-treatment-design-takeaway .
+  ex:l7-treatment-two-way-step cd:teachingTakeaway ex:l7-treatment-two-way-takeaway .
+  ex:l7-four-tables-step cd:teachingTakeaway ex:l7-four-tables-takeaway .
+  ex:l7-interaction-meaning-step cd:teachingTakeaway ex:l7-interaction-meaning-takeaway .
+  ex:l7-interaction-model-step cd:teachingTakeaway ex:l7-interaction-model-takeaway .
+  ex:l7-interaction-worked-step cd:teachingTakeaway ex:l7-interaction-worked-takeaway .
+  ex:l7-post-hoc-opener-step cd:teachingTakeaway ex:l7-post-hoc-opener-takeaway .
+  ex:l7-post-hoc-cutoff-step cd:teachingTakeaway ex:l7-post-hoc-cutoff-takeaway .
+}
+
+<https://w3id.org/project-chemie-digital/graph/paths/level8-linear-regression> {
+  ex:l8-log-decay-transform-step cd:teachingTakeaway ex:l8-log-decay-transform-takeaway .
+  ex:l8-multiple-regression-coefficients-step cd:teachingTakeaway ex:l8-multiple-regression-coefficients-takeaway .
+}
+
+<https://w3id.org/project-chemie-digital/graph/paths/level9-linear-regression-uncertainty> {
+  ex:l9-step-model-scenario cd:teachingTakeaway ex:l9-cue-model-scenario .
+  ex:l9-step-nested cd:teachingTakeaway ex:l9-cue-nested .
+  ex:l9-step-global cd:teachingTakeaway ex:l9-cue-global .
+  ex:l9-step-anova-table cd:teachingTakeaway ex:l9-cue-anova .
+  ex:l9-step-partial-context cd:teachingTakeaway ex:l9-cue-partial-context .
+  ex:l9-step-heating cd:teachingTakeaway ex:l9-cue-heating .
+  ex:l9-step-heating-borderline cd:teachingTakeaway ex:l9-cue-heating-borderline .
+  ex:l9-step-coeff-context cd:teachingTakeaway ex:l9-cue-coeff-context .
+  ex:l9-step-question cd:teachingTakeaway ex:l9-cue-question .
+  ex:l9-step-measure-at-fixed-time cd:teachingTakeaway ex:l9-cue-measure-at-fixed-time .
+  ex:l9-step-fit-same-run cd:teachingTakeaway ex:l9-cue-fit-same-run .
+  ex:l9-step-error-into-fit cd:teachingTakeaway ex:l9-cue-error-into-fit .
+  ex:l9-step-unknown-covariance cd:teachingTakeaway ex:l9-cue-unknown-covariance .
+  ex:l9-step-gauss-markov cd:teachingTakeaway ex:l9-cue-gauss-markov .
+  ex:l9-step-collapse cd:teachingTakeaway ex:l9-cue-collapse .
+  ex:l9-step-cov-entries cd:teachingTakeaway ex:l9-cue-cov-entries .
+  ex:l9-step-test-one cd:teachingTakeaway ex:l9-cue-test-one .
+  ex:l9-step-test-heating cd:teachingTakeaway ex:l9-cue-test-heating .
+  ex:l9-step-choose cd:teachingTakeaway ex:l9-cue-choose .
+  ex:l9-step-build-strategy cd:teachingTakeaway ex:l9-cue-build-strategy .
+  ex:l9-step-ci-matrix cd:teachingTakeaway ex:l9-cue-ci-matrix .
+  ex:l9-step-propagate cd:teachingTakeaway ex:l9-cue-propagate .
+  ex:l9-step-bands cd:teachingTakeaway ex:l9-cue-bands .
+  ex:l9-step-vectorize cd:teachingTakeaway ex:l9-cue-vectorize .
+  ex:l9-step-intervals cd:teachingTakeaway ex:l9-cue-intervals .
+  ex:l9-step-holdout cd:teachingTakeaway ex:l9-cue-holdout .
+}

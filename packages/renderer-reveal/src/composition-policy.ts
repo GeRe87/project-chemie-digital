@@ -691,25 +691,33 @@ function inferEvidencePracticeGrid(body: readonly SceneBlock[], heading: SceneBl
  * relation evidence; resource equality is used only to resolve that evidence.
  */
 export function inferRevealCompositionPlan(scene: Scene): RevealCompositionPlan {
+  const inferred = inferBodyCompositionPlan(scene);
+  if (!scene.layout) return inferred;
+
+  const footerIds = new Set(scene.layout.footerBlockIds);
+  const blocks = orderedBlocks(scene).filter(block => !(block.kind === "media-reference" && block.mediaType === "text/html"));
+  const footer = blocks.filter(block => footerIds.has(block.id));
+  const content = blocks.filter(block => !footerIds.has(block.id));
+  const heading = isHeading(content[0]) ? content[0] : undefined;
+  const body = heading ? content.slice(1) : content;
+  const visual = body[0];
+  const singleVisual = body.length === 1 && visual && (visual.kind === "diagram" || visual.kind === "chart"
+    || (visual.kind === "media-reference" && visual.mediaType?.startsWith("image/")));
+  const plan: RevealCompositionPlan = singleVisual && inferred.kind !== "visual-stage"
+    ? { kind: "visual-stage", profile: "diagram", mainCount: 1,
+        placements: [...placementsWithHeading(heading), placement(visual, "main", 0)] }
+    : inferred;
+  const bodyPlacements = plan.placements.filter(item => !footerIds.has(item.blockId));
+  const footerOffset = bodyPlacements.filter(item => item.region === "footer").length;
+  return { ...plan, placements: [...bodyPlacements, ...footer.map((block, index) => placement(block, "footer", index + footerOffset))] };
+}
+
+function inferBodyCompositionPlan(scene: Scene): RevealCompositionPlan {
   const blocks = orderedBlocks(scene).filter(block=>block.disclosure?.mode!=="optional"&&!(block.kind==="media-reference"&&block.mediaType==="text/html"));
   if (blocks.length === 0) return { kind: "stack", placements: [], mainCount: 0 };
 
   const heading = isHeading(blocks[0]) ? blocks[0] : undefined;
   const body = heading ? blocks.slice(1) : blocks;
-  if (scene.layout) {
-    const footerIds = new Set(scene.layout.footerBlockIds);
-    const footer = body.filter(block => footerIds.has(block.id));
-    const [visual, ...remaining] = body.filter(block => !footerIds.has(block.id));
-    if (remaining.length || !visual || !(visual.kind === "diagram" || visual.kind === "chart"
-      || (visual.kind === "media-reference" && visual.mediaType?.startsWith("image/")))) {
-      throw new Error(`Scene ${scene.id}: authored footer requires one main visual`);
-    }
-    return {
-      kind: "visual-stage", profile: "diagram", mainCount: 1,
-      placements: [...placementsWithHeading(heading), placement(visual, "main", 0),
-        ...footer.map((block, index) => placement(block, "footer", index))],
-    };
-  }
   if(body.length===1&&body[0]?.kind==="chart"&&body[0].chartType==="observations"&&body[0].view==="moments")return {kind:"visual-stage",profile:"diagram",mainCount:1,placements:[...placementsWithHeading(heading),placement(body[0],"main",0)]};
   if (body.length === 4 && body[0]?.kind === "definition-list" && body[1]?.kind === "table" && body[2]?.kind === "list" && body[3]?.kind === "chart") {
     return { kind: "learning-stage", profile: "scenario-data-visual", mainCount: 2,

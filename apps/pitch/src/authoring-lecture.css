@@ -57,8 +57,8 @@ body[data-presentation-theme="dark"]:is([data-authoring-frame="lecture"], :has(.
     margin: 0 0 .35rem !important;
     text-align: left;
   }
-  html:not(.print-pdf) body:is([data-authoring-frame="lecture"], :has(.pcd-teaching-category)).reveal-scroll .reveal .slides section[data-composition]:has(> :is(table.data-table,.pcd-comparable-table-panel)),
-  html:not(.print-pdf) body:is([data-authoring-frame="lecture"], :has(.pcd-teaching-category)) .reveal .slides section.present[data-composition]:has(> :is(table.data-table,.pcd-comparable-table-panel)) {
+  html:not(.print-pdf) body:is([data-authoring-frame="lecture"], :has(.pcd-teaching-category)).reveal-scroll .reveal .slides section[data-composition]:has(> :is(table.data-table,.pcd-comparable-table-panel)):not([data-composition="stack"]:has(> [data-authored-footer])),
+  html:not(.print-pdf) body:is([data-authoring-frame="lecture"], :has(.pcd-teaching-category)) .reveal .slides section.present[data-composition]:has(> :is(table.data-table,.pcd-comparable-table-panel)):not([data-composition="stack"]:has(> [data-authored-footer])) {
     display: grid !important;
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto minmax(0, 1fr) auto;
@@ -75,14 +75,14 @@ body[data-presentation-theme="dark"]:is([data-authoring-frame="lecture"], :has(.
     max-height: none;
     align-self: start !important;
   }
-  html:not(.print-pdf) body:is([data-authoring-frame="lecture"], :has(.pcd-teaching-category)) .reveal .slides section[data-composition]:has([data-lecture-takeaway]) {
+  html:not(.print-pdf) body:is([data-authoring-frame="lecture"], :has(.pcd-teaching-category)) .reveal .slides section[data-composition]:has([data-lecture-takeaway]):not(:has(> [data-authored-footer])) {
     --pcd-lecture-takeaway-height: 72px;
     --pcd-lecture-takeaway-space: calc(var(--pcd-lecture-takeaway-height) + 6px);
     --pcd-lecture-footer-inset: 24px;
     padding-bottom: calc(18px + var(--pcd-lecture-takeaway-space)) !important;
   }
   html:not(.print-pdf) body:is([data-authoring-frame="lecture"], :has(.pcd-teaching-category)) .reveal .slides section[data-composition]
-    > :is([data-lecture-takeaway], .pcd-composition-region:has(> [data-lecture-takeaway]:only-child)) {
+    > :is([data-lecture-takeaway], .pcd-composition-region:not([data-authored-footer]):has(> [data-lecture-takeaway]:only-child)) {
     position: absolute;
     grid-area: auto !important;
     inset-inline: var(--pcd-lecture-footer-inset);
@@ -94,7 +94,7 @@ body[data-presentation-theme="dark"]:is([data-authoring-frame="lecture"], :has(.
     margin: 0;
   }
   html:not(.print-pdf) body:is([data-authoring-frame="lecture"], :has(.pcd-teaching-category)) .reveal .slides section[data-composition]:has(> .scene-references)
-    > :is([data-lecture-takeaway], .pcd-composition-region:has(> [data-lecture-takeaway]:only-child)) {
+    > :is([data-lecture-takeaway], .pcd-composition-region:not([data-authored-footer]):has(> [data-lecture-takeaway]:only-child)) {
     inset-block-end: var(--pcd-reference-reserve, 48px);
   }
   html:not(.print-pdf) body:is([data-authoring-frame="lecture"], :has(.pcd-teaching-category)) .reveal .slides section[data-composition]

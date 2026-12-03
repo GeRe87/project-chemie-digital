@@ -57,7 +57,7 @@ html:not(.print-pdf) body .reveal .slides
     --pcd-authored-footer-inset: .85rem;
   }
 }
-html:not(.print-pdf) .reveal .slides section:has(> [data-authored-footer])
+html:not(.print-pdf) .reveal .slides section[data-composition="visual-stage"]:has(> [data-authored-footer])
   > :is([data-composition-region="heading"], [data-composition-region-container="main"]) {
   grid-column: 2;
 }
@@ -73,10 +73,44 @@ html:not(.print-pdf) .reveal .slides section[data-composition]
   width: auto;
   max-width: none;
   margin-inline: 0;
-  padding-inline: var(--pcd-authored-footer-inset);
+  padding-inline: var(--pcd-authored-footer-inset, 0);
   align-self: end;
   justify-self: stretch;
   grid-column: 1 / -1;
+}
+html:not(.print-pdf) body .reveal .slides section[data-composition="stack"]
+  > [data-authored-footer] {
+  margin-block-start: auto !important;
+}
+html:not(.print-pdf) body .reveal .slides
+  section[data-composition="stack"][data-composition-main-count]:is(.present, .scroll-page section):has(> [data-authored-footer]) {
+  display: flex !important;
+  flex-direction: column;
+  row-gap: .65rem;
+  padding-block-end: 1.75rem !important;
+  overflow-y: auto !important;
+}
+html:not(.print-pdf) .reveal .slides section[data-composition="stack"]:has(> [data-authored-footer])
+  > :is([data-composition-region], [data-authored-footer]) {
+  flex-shrink: 0;
+}
+@media screen and (max-width: 900px) and (orientation: portrait) {
+  html:not(.print-pdf) body.pcd-native-mobile .reveal .slides
+    section:is([data-composition-profile="formula-deck"], [data-composition-profile="definition-deck"]):is(.present, .scroll-page section):has(> [data-authored-footer]) {
+    display: flex !important;
+    flex-direction: column;
+    padding-block-end: 1.75rem !important;
+    overflow-y: auto !important;
+  }
+  html:not(.print-pdf) body.pcd-native-mobile .reveal .slides
+    section:is([data-composition-profile="formula-deck"], [data-composition-profile="definition-deck"]):has(> [data-authored-footer])
+    > :is([data-composition-region], [data-composition-region-container]) {
+    flex-shrink: 0;
+  }
+  html:not(.print-pdf) body.pcd-native-mobile .reveal .slides
+    section:is([data-composition-profile="formula-deck"], [data-composition-profile="definition-deck"]) > [data-authored-footer] {
+    margin-block-start: auto !important;
+  }
 }
 html:not(.print-pdf) .reveal .slides section[data-composition] > [data-authored-footer] > [data-teaching-content-role] {
   box-sizing: border-box;
