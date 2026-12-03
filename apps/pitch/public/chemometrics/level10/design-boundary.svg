@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="3" data-teaching-stage-group="design-boundary" data-teaching-stage-mode="exclusive">
-<title>Choose feasible low and high temperature and time settings, cross the extremes, and predict at an off-centre setting inside the design space. A separate experimental run at the centre checks the model.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-group="design-boundary" data-teaching-stage-mode="exclusive">
+<title>Choose feasible low and high temperature and time settings, cross the extremes, and use the measured corner responses to predict at an unmeasured setting inside the design space.</title>
 <g data-svg-stage="0" display="none">
 <line x1="96" y1="385" x2="528" y2="385" stroke="#13677e" stroke-width="3" />
 <polygon points="528.0,385.0 516.0,380.0 516.0,390.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
@@ -56,7 +56,7 @@
 <text x="570" y="201" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Combine the low and high settings.</text>
 <text x="570" y="239" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Each dot is a planned condition.</text>
 </g>
-<g data-svg-stage="2" display="none">
+<g data-svg-stage="2">
 <line x1="96" y1="385" x2="528" y2="385" stroke="#13677e" stroke-width="3" />
 <polygon points="528.0,385.0 516.0,380.0 516.0,390.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
 <line x1="96" y1="385" x2="96" y2="60" stroke="#5c3a98" stroke-width="3" />
@@ -84,36 +84,5 @@
 <text x="570" y="136" font-size="28" text-anchor="start" fill="#5c3a98" font-weight="700">Interpolate within the design</text>
 <text x="570" y="201" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Predict the response at an interior setting.</text>
 <text x="570" y="239" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">The diamond marks an unmeasured setting.</text>
-</g>
-<g data-svg-stage="3">
-<line x1="96" y1="385" x2="528" y2="385" stroke="#13677e" stroke-width="3" />
-<polygon points="528.0,385.0 516.0,380.0 516.0,390.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
-<line x1="96" y1="385" x2="96" y2="60" stroke="#5c3a98" stroke-width="3" />
-<polygon points="96.0,60.0 91.0,72.0 101.0,72.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
-<text x="109" y="55" font-size="21" text-anchor="start" fill="#5c3a98" font-weight="700">Reaction time</text>
-<text x="356" y="447" font-size="21" text-anchor="start" fill="#13677e" font-weight="700">Temperature</text>
-<text x="132" y="420" font-size="19" text-anchor="middle" fill="#13677e" font-weight="400">20 °C</text>
-<line x1="132" y1="372" x2="132" y2="390" stroke="#13677e" stroke-width="2" />
-<text x="477" y="420" font-size="19" text-anchor="middle" fill="#13677e" font-weight="400">40 °C</text>
-<line x1="477" y1="372" x2="477" y2="390" stroke="#13677e" stroke-width="2" />
-<text x="80" y="358" font-size="18" text-anchor="end" fill="#5c3a98" font-weight="400">10 min</text>
-<line x1="92" y1="352" x2="102" y2="352" stroke="#5c3a98" stroke-width="2" />
-<text x="80" y="114" font-size="18" text-anchor="end" fill="#5c3a98" font-weight="400">30 min</text>
-<line x1="92" y1="108" x2="102" y2="108" stroke="#5c3a98" stroke-width="2" />
-<polygon points="132.0,352.0 477.0,352.0 477.0,108.0 132.0,108.0" fill="#13677e" stroke="#13677e" fill-opacity="0.14" stroke-opacity=".75" stroke-width="2"/>
-<circle cx="132" cy="108" r="10" fill="#13677e" />
-<circle cx="132" cy="352" r="10" fill="#13677e" />
-<circle cx="477" cy="108" r="10" fill="#13677e" />
-<circle cx="477" cy="352" r="10" fill="#13677e" />
-<polygon points="335.9,281.2 345.9,271.2 355.9,281.2 345.9,291.2" fill="#a14518" stroke="#a14518" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
-<text x="364.9" y="287.24" font-size="20" text-anchor="start" fill="#a14518" font-weight="700">Prediction</text>
-<circle cx="304.5" cy="230.0" r="10" fill="#13677e" />
-<g data-stage-motion="measure-focus">
-<circle cx="304.5" cy="230.0" r="15" fill="none" stroke="#13677e" stroke-width="3"/>
-</g>
-<text x="285.5" y="216.0" font-size="20" text-anchor="end" fill="#13677e" font-weight="700">Centre run</text>
-<text x="570" y="136" font-size="28" text-anchor="start" fill="#5c3a98" font-weight="700">Measure at the centre</text>
-<text x="570" y="201" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Add a measurement at the common centre.</text>
-<text x="570" y="239" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Compare with the prediction at the centre.</text>
 </g>
 </svg>
