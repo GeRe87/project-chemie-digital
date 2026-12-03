@@ -9,271 +9,15 @@
       <g transform="translate(-38 18) scale(0.74)" data-portrait-transform="translate(4 62) scale(0.333)">
         <g data-svg-continuity-slot="map-core" data-svg-continuity-source="map-core"/>
         <g data-svg-continuity-fallback="">
-          <polygon points="649 624.3 103 340.9 103 357.02 649 640.42" fill="light-dark(#dbb7fc, #553773)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          <polygon points="1090 395.4 649 624.3 649 640.42 1090 411.52" fill="light-dark(#b58bdc, #352748)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          <polygon points="544 112 1090 395.4 649 624.3 103 340.9" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1"/>
-          <path d="M537.88 133.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="544" cy="133.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M579.88 155.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="586" cy="155.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M495.88 155.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="502" cy="155.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M621.88 177.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="628" cy="177.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M537.88 177.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="544" cy="177.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M453.88 177.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="460" cy="177.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M663.88 199.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="670" cy="199.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M579.88 199.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="586" cy="199.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M495.88 199.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="502" cy="199.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M411.88 199.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="418" cy="199.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M705.88 221v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="712" cy="221" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M621.88 221v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="628" cy="221" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M537.88 221v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="544" cy="221" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M453.88 221v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="460" cy="221" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M369.88 221v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="376" cy="221" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M747.88 242.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="754" cy="242.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M663.88 242.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="670" cy="242.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M579.88 242.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="586" cy="242.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M495.88 242.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="502" cy="242.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M411.88 242.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="418" cy="242.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M327.88 242.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="334" cy="242.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M789.88 264.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="796" cy="264.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M705.88 264.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="712" cy="264.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M621.88 264.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="628" cy="264.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M537.88 264.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="544" cy="264.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M453.88 264.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="460" cy="264.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M369.88 264.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="376" cy="264.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M285.88 264.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="292" cy="264.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M831.88 286.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="838" cy="286.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M747.88 286.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="754" cy="286.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M663.88 286.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="670" cy="286.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M579.88 286.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="586" cy="286.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M495.88 286.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="502" cy="286.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M411.88 286.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="418" cy="286.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M327.88 286.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="334" cy="286.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M243.88 286.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="250" cy="286.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M873.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="880" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M789.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="796" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M705.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="712" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M621.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="628" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M537.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="544" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M453.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="460" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M369.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="376" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M285.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="292" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M201.88 308.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="208" cy="308.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M915.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="922" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M831.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="838" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M747.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="754" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M663.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="670" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M579.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="586" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M495.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="502" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M411.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="418" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M327.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="334" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M243.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="250" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M159.88 330v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="166" cy="330" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M957.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="964" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M873.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="880" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M789.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="796" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M705.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="712" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M621.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="628" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M537.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="544" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M453.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="460" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M369.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="376" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M285.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="292" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M201.88 351.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="208" cy="351.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M999.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="1006" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M915.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="922" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M831.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="838" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M747.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="754" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M663.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="670" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M579.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="586" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M495.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="502" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M411.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="418" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M327.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="334" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M243.88 373.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="250" cy="373.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M1041.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="1048" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M957.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="964" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M873.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="880" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M789.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="796" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M705.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="712" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M621.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="628" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M537.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="544" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M453.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="460" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M369.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="376" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M285.88 395.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="292" cy="395.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M999.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="1006" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M915.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="922" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M831.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="838" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M747.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="754" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M663.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="670" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M579.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="586" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M495.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="502" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M411.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="418" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M327.88 417.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="334" cy="417.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M957.88 439v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="964" cy="439" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M873.88 439v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="880" cy="439" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M789.88 439v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="796" cy="439" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M705.88 439v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="712" cy="439" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M621.88 439v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="628" cy="439" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M537.88 439v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="544" cy="439" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M453.88 439v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="460" cy="439" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M369.88 439v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="376" cy="439" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M915.88 460.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="922" cy="460.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M831.88 460.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="838" cy="460.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M747.88 460.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="754" cy="460.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M663.88 460.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="670" cy="460.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M579.88 460.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="586" cy="460.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M495.88 460.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="502" cy="460.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M411.88 460.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="418" cy="460.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M873.88 482.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="880" cy="482.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M789.88 482.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="796" cy="482.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M705.88 482.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="712" cy="482.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M621.88 482.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="628" cy="482.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M537.88 482.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="544" cy="482.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M453.88 482.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="460" cy="482.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M831.88 504.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="838" cy="504.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M747.88 504.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="754" cy="504.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M663.88 504.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="670" cy="504.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M579.88 504.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="586" cy="504.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M495.88 504.4v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="502" cy="504.4" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M789.88 526.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="796" cy="526.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M705.88 526.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="712" cy="526.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M621.88 526.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="628" cy="526.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M537.88 526.2v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="544" cy="526.2" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M747.88 548v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="754" cy="548" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M663.88 548v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="670" cy="548" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M579.88 548v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="586" cy="548" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M705.88 569.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="712" cy="569.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M621.88 569.8v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="628" cy="569.8" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
-          <path d="M663.88 591.6v2.736a6.12 2.952 0 0 0 12.24 0v-2.736" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
-          <ellipse cx="670" cy="591.6" rx="6.12" ry="2.952" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.25"/>
+          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.1">
+            <polygon points="649 624.3 103 340.9 103 357.02 649 640.42" fill="light-dark(#dbb7fc, #553773)"/>
+            <polygon points="1090 395.4 649 624.3 649 640.42 1090 411.52" fill="light-dark(#b58bdc, #352748)"/>
+            <polygon points="544 112 1090 395.4 649 624.3 103 340.9" fill="light-dark(#ecdafa, #432f6e)"/>
+            <path d="M540.60 138.60v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M566.22 151.89v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M514.98 151.89v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M591.84 165.19v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M540.60 165.19v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M489.36 165.19v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M617.46 178.49v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M566.22 178.49v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M514.98 178.49v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M463.74 178.49v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M643.08 191.79v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M438.12 191.79v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M591.84 191.79v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M540.60 191.79v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M489.36 191.79v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M617.46 205.09v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M566.22 205.09v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M514.98 205.09v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M463.74 205.09v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M668.70 205.09v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M412.50 205.09v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M694.32 218.38v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M643.08 218.38v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M591.84 218.38v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M540.60 218.38v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M489.36 218.38v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M438.12 218.38v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M386.88 218.38v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M668.70 231.68v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M412.50 231.68v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M719.94 231.68v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M617.46 231.68v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M566.22 231.68v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M514.98 231.68v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M463.74 231.68v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M361.26 231.68v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M694.32 244.98v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M643.08 244.98v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M591.84 244.98v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M540.60 244.98v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M489.36 244.98v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M438.12 244.98v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M386.88 244.98v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M745.56 244.98v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M335.64 244.98v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M617.46 258.28v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M463.74 258.28v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M771.18 258.28v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M719.94 258.28v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M668.70 258.28v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M566.22 258.28v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M514.98 258.28v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M412.50 258.28v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M361.26 258.28v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M310.02 258.28v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M745.56 271.58v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M591.84 271.58v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M489.36 271.58v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M335.64 271.58v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M796.80 271.58v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M694.32 271.58v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M643.08 271.58v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M540.60 271.58v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M438.12 271.58v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M386.88 271.58v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M284.40 271.58v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M771.18 284.87v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M719.94 284.87v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M668.70 284.87v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M617.46 284.87v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M566.22 284.87v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M514.98 284.87v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M463.74 284.87v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M412.50 284.87v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M361.26 284.87v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M310.02 284.87v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M822.42 284.87v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M258.78 284.87v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M848.04 298.17v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M745.56 298.17v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M694.32 298.17v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M643.08 298.17v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M591.84 298.17v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M540.60 298.17v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M489.36 298.17v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M438.12 298.17v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M386.88 298.17v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M335.64 298.17v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M233.16 298.17v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M796.80 298.17v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M284.40 298.17v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M873.66 311.47v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M668.70 311.47v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M566.22 311.47v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M514.98 311.47v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M412.50 311.47v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M207.54 311.47v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M822.42 311.47v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M771.18 311.47v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M719.94 311.47v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M617.46 311.47v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M463.74 311.47v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M361.26 311.47v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M310.02 311.47v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M258.78 311.47v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M899.28 324.77v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M848.04 324.77v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M796.80 324.77v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M745.56 324.77v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M694.32 324.77v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M643.08 324.77v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M591.84 324.77v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M540.60 324.77v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M489.36 324.77v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M438.12 324.77v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M386.88 324.77v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M335.64 324.77v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M284.40 324.77v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M233.16 324.77v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M181.92 324.77v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M924.90 338.07v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M822.42 338.07v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M771.18 338.07v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M617.46 338.07v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M463.74 338.07v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M310.02 338.07v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M258.78 338.07v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M156.30 338.07v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M873.66 338.07v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M719.94 338.07v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M668.70 338.07v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M566.22 338.07v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M514.98 338.07v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M412.50 338.07v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M361.26 338.07v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M207.54 338.07v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M950.52 351.36v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M796.80 351.36v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M284.40 351.36v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M130.68 351.36v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M899.28 351.36v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M848.04 351.36v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M745.56 351.36v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M694.32 351.36v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M643.08 351.36v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M591.84 351.36v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M540.60 351.36v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M489.36 351.36v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M438.12 351.36v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M386.88 351.36v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M335.64 351.36v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M233.16 351.36v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M181.92 351.36v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M976.14 364.66v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M924.90 364.66v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M873.66 364.66v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M822.42 364.66v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M771.18 364.66v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M719.94 364.66v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M668.70 364.66v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M617.46 364.66v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M566.22 364.66v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M514.98 364.66v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M463.74 364.66v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M412.50 364.66v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M361.26 364.66v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M310.02 364.66v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M258.78 364.66v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M207.54 364.66v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M156.30 364.66v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M1001.76 377.96v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M899.28 377.96v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M848.04 377.96v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M796.80 377.96v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M745.56 377.96v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M694.32 377.96v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M643.08 377.96v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M591.84 377.96v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M540.60 377.96v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M489.36 377.96v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M438.12 377.96v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M386.88 377.96v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M335.64 377.96v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M284.40 377.96v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M233.16 377.96v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M181.92 377.96v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M950.52 377.96v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M1027.38 391.26v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M873.66 391.26v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M822.42 391.26v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M719.94 391.26v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M668.70 391.26v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M566.22 391.26v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M514.98 391.26v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M412.50 391.26v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M361.26 391.26v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M258.78 391.26v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M207.54 391.26v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M976.14 391.26v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M924.90 391.26v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M771.18 391.26v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M617.46 391.26v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M463.74 391.26v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M310.02 391.26v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M848.04 404.56v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M694.32 404.56v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M386.88 404.56v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M233.16 404.56v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M1053.00 404.56v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M1001.76 404.56v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M950.52 404.56v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M899.28 404.56v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M796.80 404.56v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M745.56 404.56v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M643.08 404.56v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M591.84 404.56v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M540.60 404.56v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M489.36 404.56v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M438.12 404.56v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M335.64 404.56v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M284.40 404.56v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M976.14 417.85v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M924.90 417.85v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M822.42 417.85v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M771.18 417.85v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M668.70 417.85v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M617.46 417.85v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M463.74 417.85v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M412.50 417.85v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M310.02 417.85v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M258.78 417.85v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M1027.38 417.85v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M873.66 417.85v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M719.94 417.85v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M566.22 417.85v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M514.98 417.85v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M361.26 417.85v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M950.52 431.15v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M796.80 431.15v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M643.08 431.15v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M438.12 431.15v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M284.40 431.15v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M1001.76 431.15v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M899.28 431.15v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M848.04 431.15v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M745.56 431.15v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M694.32 431.15v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M591.84 431.15v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M540.60 431.15v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M489.36 431.15v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M386.88 431.15v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M335.64 431.15v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M976.14 444.45v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M924.90 444.45v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M873.66 444.45v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M822.42 444.45v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M771.18 444.45v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M719.94 444.45v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M668.70 444.45v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M617.46 444.45v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M566.22 444.45v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M514.98 444.45v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M463.74 444.45v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M412.50 444.45v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M361.26 444.45v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M310.02 444.45v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M950.52 457.75v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M899.28 457.75v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M848.04 457.75v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M796.80 457.75v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M745.56 457.75v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M694.32 457.75v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M643.08 457.75v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M591.84 457.75v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M540.60 457.75v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M489.36 457.75v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M438.12 457.75v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M386.88 457.75v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M335.64 457.75v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M924.90 471.05v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M873.66 471.05v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M822.42 471.05v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M771.18 471.05v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M719.94 471.05v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M668.70 471.05v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M617.46 471.05v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M566.22 471.05v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M514.98 471.05v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M463.74 471.05v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M412.50 471.05v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M361.26 471.05v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M899.28 484.34v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M848.04 484.34v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M796.80 484.34v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M745.56 484.34v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M694.32 484.34v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M643.08 484.34v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M591.84 484.34v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M540.60 484.34v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M489.36 484.34v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M438.12 484.34v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M386.88 484.34v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M822.42 497.64v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M771.18 497.64v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M668.70 497.64v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M617.46 497.64v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M566.22 497.64v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M514.98 497.64v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M463.74 497.64v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M412.50 497.64v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M873.66 497.64v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M719.94 497.64v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M796.80 510.94v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M643.08 510.94v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M591.84 510.94v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M489.36 510.94v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M438.12 510.94v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M848.04 510.94v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M745.56 510.94v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M694.32 510.94v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M540.60 510.94v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M617.46 524.24v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M463.74 524.24v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M822.42 524.24v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M771.18 524.24v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M719.94 524.24v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M668.70 524.24v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M566.22 524.24v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M514.98 524.24v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M796.80 537.54v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M745.56 537.54v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M694.32 537.54v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M643.08 537.54v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M591.84 537.54v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M540.60 537.54v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M489.36 537.54v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M719.94 550.83v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M668.70 550.83v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M566.22 550.83v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M514.98 550.83v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M771.18 550.83v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M617.46 550.83v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M694.32 564.13v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M540.60 564.13v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M745.56 564.13v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M643.08 564.13v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M591.84 564.13v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M719.94 577.43v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M668.70 577.43v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M617.46 577.43v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M566.22 577.43v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M694.32 590.73v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M643.08 590.73v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M591.84 590.73v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M668.70 604.03v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M617.46 604.03v1.52a3.40 1.64 0 0 0 6.80 0v-1.52 M643.08 617.32v1.52a3.40 1.64 0 0 0 6.80 0v-1.52" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+            <path d="M540.60 138.60a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M566.22 151.89a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M514.98 151.89a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M591.84 165.19a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M540.60 165.19a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M489.36 165.19a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M617.46 178.49a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M566.22 178.49a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M514.98 178.49a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M463.74 178.49a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M643.08 191.79a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M438.12 191.79a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M591.84 191.79a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M540.60 191.79a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M489.36 191.79a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M617.46 205.09a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M566.22 205.09a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M514.98 205.09a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M463.74 205.09a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M668.70 205.09a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M412.50 205.09a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M694.32 218.38a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M643.08 218.38a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M591.84 218.38a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M540.60 218.38a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M489.36 218.38a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M438.12 218.38a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M386.88 218.38a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M668.70 231.68a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M412.50 231.68a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M719.94 231.68a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M617.46 231.68a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M566.22 231.68a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M514.98 231.68a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M463.74 231.68a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M361.26 231.68a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M694.32 244.98a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M643.08 244.98a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M591.84 244.98a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M540.60 244.98a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M489.36 244.98a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M438.12 244.98a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M386.88 244.98a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M745.56 244.98a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M335.64 244.98a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M617.46 258.28a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M463.74 258.28a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M771.18 258.28a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M719.94 258.28a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M668.70 258.28a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M566.22 258.28a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M514.98 258.28a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M412.50 258.28a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M361.26 258.28a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M310.02 258.28a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M745.56 271.58a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M591.84 271.58a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M489.36 271.58a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M335.64 271.58a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M796.80 271.58a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M694.32 271.58a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M643.08 271.58a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M540.60 271.58a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M438.12 271.58a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M386.88 271.58a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M284.40 271.58a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M771.18 284.87a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M719.94 284.87a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M668.70 284.87a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M617.46 284.87a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M566.22 284.87a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M514.98 284.87a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M463.74 284.87a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M412.50 284.87a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M361.26 284.87a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M310.02 284.87a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M822.42 284.87a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M258.78 284.87a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M848.04 298.17a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M745.56 298.17a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M694.32 298.17a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M643.08 298.17a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M591.84 298.17a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M540.60 298.17a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M489.36 298.17a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M438.12 298.17a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M386.88 298.17a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M335.64 298.17a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M233.16 298.17a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M796.80 298.17a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M284.40 298.17a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M873.66 311.47a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M668.70 311.47a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M566.22 311.47a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M514.98 311.47a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M412.50 311.47a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M207.54 311.47a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M822.42 311.47a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M771.18 311.47a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M719.94 311.47a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M617.46 311.47a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M463.74 311.47a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M361.26 311.47a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M310.02 311.47a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M258.78 311.47a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M899.28 324.77a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M848.04 324.77a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M796.80 324.77a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M745.56 324.77a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M694.32 324.77a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M643.08 324.77a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M591.84 324.77a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M540.60 324.77a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M489.36 324.77a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M438.12 324.77a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M386.88 324.77a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M335.64 324.77a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M284.40 324.77a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M233.16 324.77a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M181.92 324.77a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M924.90 338.07a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M822.42 338.07a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M771.18 338.07a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M617.46 338.07a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M463.74 338.07a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M310.02 338.07a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M258.78 338.07a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M156.30 338.07a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M873.66 338.07a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M719.94 338.07a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M668.70 338.07a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M566.22 338.07a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M514.98 338.07a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M412.50 338.07a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M361.26 338.07a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M207.54 338.07a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M950.52 351.36a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M796.80 351.36a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M284.40 351.36a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M130.68 351.36a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M899.28 351.36a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M848.04 351.36a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M745.56 351.36a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M694.32 351.36a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M643.08 351.36a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M591.84 351.36a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M540.60 351.36a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M489.36 351.36a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M438.12 351.36a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M386.88 351.36a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M335.64 351.36a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M233.16 351.36a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M181.92 351.36a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M976.14 364.66a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M924.90 364.66a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M873.66 364.66a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M822.42 364.66a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M771.18 364.66a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M719.94 364.66a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M668.70 364.66a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M617.46 364.66a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M566.22 364.66a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M514.98 364.66a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M463.74 364.66a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M412.50 364.66a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M361.26 364.66a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M310.02 364.66a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M258.78 364.66a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M207.54 364.66a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M156.30 364.66a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M1001.76 377.96a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M899.28 377.96a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M848.04 377.96a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M796.80 377.96a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M745.56 377.96a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M694.32 377.96a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M643.08 377.96a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M591.84 377.96a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M540.60 377.96a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M489.36 377.96a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M438.12 377.96a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M386.88 377.96a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M335.64 377.96a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M284.40 377.96a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M233.16 377.96a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M181.92 377.96a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M950.52 377.96a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M1027.38 391.26a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M873.66 391.26a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M822.42 391.26a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M719.94 391.26a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M668.70 391.26a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M566.22 391.26a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M514.98 391.26a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M412.50 391.26a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M361.26 391.26a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M258.78 391.26a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M207.54 391.26a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M976.14 391.26a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M924.90 391.26a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M771.18 391.26a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M617.46 391.26a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M463.74 391.26a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M310.02 391.26a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M848.04 404.56a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M694.32 404.56a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M386.88 404.56a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M233.16 404.56a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M1053.00 404.56a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M1001.76 404.56a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M950.52 404.56a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M899.28 404.56a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M796.80 404.56a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M745.56 404.56a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M643.08 404.56a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M591.84 404.56a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M540.60 404.56a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M489.36 404.56a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M438.12 404.56a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M335.64 404.56a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M284.40 404.56a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M976.14 417.85a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M924.90 417.85a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M822.42 417.85a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M771.18 417.85a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M668.70 417.85a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M617.46 417.85a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M463.74 417.85a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M412.50 417.85a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M310.02 417.85a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M258.78 417.85a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M1027.38 417.85a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M873.66 417.85a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M719.94 417.85a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M566.22 417.85a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M514.98 417.85a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M361.26 417.85a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M950.52 431.15a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M796.80 431.15a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M643.08 431.15a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M438.12 431.15a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M284.40 431.15a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M1001.76 431.15a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M899.28 431.15a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M848.04 431.15a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M745.56 431.15a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M694.32 431.15a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M591.84 431.15a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M540.60 431.15a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M489.36 431.15a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M386.88 431.15a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M335.64 431.15a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M976.14 444.45a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M924.90 444.45a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M873.66 444.45a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M822.42 444.45a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M771.18 444.45a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M719.94 444.45a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M668.70 444.45a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M617.46 444.45a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M566.22 444.45a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M514.98 444.45a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M463.74 444.45a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M412.50 444.45a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M361.26 444.45a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M310.02 444.45a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M950.52 457.75a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M899.28 457.75a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M848.04 457.75a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M796.80 457.75a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M745.56 457.75a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M694.32 457.75a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M643.08 457.75a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M591.84 457.75a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M540.60 457.75a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M489.36 457.75a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M438.12 457.75a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M386.88 457.75a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M335.64 457.75a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M924.90 471.05a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M873.66 471.05a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M822.42 471.05a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M771.18 471.05a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M719.94 471.05a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M668.70 471.05a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M617.46 471.05a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M566.22 471.05a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M514.98 471.05a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M463.74 471.05a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M412.50 471.05a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M361.26 471.05a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M899.28 484.34a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M848.04 484.34a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M796.80 484.34a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M745.56 484.34a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M694.32 484.34a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M643.08 484.34a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M591.84 484.34a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M540.60 484.34a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M489.36 484.34a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M438.12 484.34a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M386.88 484.34a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M822.42 497.64a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M771.18 497.64a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M668.70 497.64a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M617.46 497.64a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M566.22 497.64a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M514.98 497.64a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M463.74 497.64a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M412.50 497.64a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M873.66 497.64a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M719.94 497.64a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M796.80 510.94a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M643.08 510.94a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M591.84 510.94a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M489.36 510.94a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M438.12 510.94a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M848.04 510.94a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M745.56 510.94a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M694.32 510.94a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M540.60 510.94a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M617.46 524.24a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M463.74 524.24a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M822.42 524.24a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M771.18 524.24a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M719.94 524.24a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M668.70 524.24a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M566.22 524.24a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M514.98 524.24a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M796.80 537.54a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M745.56 537.54a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M694.32 537.54a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M643.08 537.54a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M591.84 537.54a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M540.60 537.54a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M489.36 537.54a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M719.94 550.83a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M668.70 550.83a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M566.22 550.83a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M514.98 550.83a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M771.18 550.83a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M617.46 550.83a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M694.32 564.13a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M540.60 564.13a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M745.56 564.13a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M643.08 564.13a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M591.84 564.13a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M719.94 577.43a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M668.70 577.43a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M617.46 577.43a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M566.22 577.43a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M694.32 590.73a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M643.08 590.73a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M591.84 590.73a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M668.70 604.03a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M617.46 604.03a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z M643.08 617.32a3.40 1.64 0 0 1 6.80 0a3.40 1.64 0 0 1 -6.80 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+          </g>
           <g transform="matrix(1 .519 0 .76 212.2 411.1)">
-            <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="14" font-family="monospace" font-weight="650">cf-ontology 0.1.0</text>
+            <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" font-family="monospace" font-weight="650">cf-ontology 0.1.0</text>
           </g>
         </g>
       </g>
@@ -281,90 +25,281 @@
     <g>
       <g transform="translate(-38 18) scale(0.74)" data-portrait-transform="translate(4 62) scale(0.333)">
         <g data-svg-drop-order="0">
-          <polygon points="685.2 475.99 529.3 395.07 529.3 405.21 685.2 486.13" fill="light-dark(#96dfad, #23634d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <polygon points="1012.3 397.25 861.48 475.53 861.48 485.67 1012.3 407.39" fill="light-dark(#6bb287, #174438)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <polygon points="861.48 475.53 773.78 430.02 773.78 440.16 861.48 485.67" fill="light-dark(#96dfad, #23634d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <polygon points="773.78 430.02 685.2 475.99 685.2 486.13 773.78 440.16" fill="light-dark(#6bb287, #174438)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <polygon points="768.7 270.81 1012.3 397.25 861.48 475.53 773.78 430.02 685.2 475.99 529.3 395.07" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <path d="M766.93 333.51v3.42a7.65 3.69 0 0 0 15.3 0v-3.42" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="774.58" cy="333.51" rx="7.65" ry="3.69" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
-          <path d="M866.81 385.35v3.42a7.65 3.69 0 0 0 15.3 0v-3.42" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="874.46" cy="385.35" rx="7.65" ry="3.69" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
-          <path d="M666.55 395.72v3.42a7.65 3.69 0 0 0 15.3 0v-3.42" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="674.2" cy="395.72" rx="7.65" ry="3.69" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
-          <path d="M768.23 411.22v3.42a7.65 3.69 0 0 0 15.3 0v-3.42" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="775.88" cy="411.22" rx="7.65" ry="3.69" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="849.9 314.26 610.5 438.52 610.5 447.36 849.9 323.1" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="610.5 438.52 529.3 396.37 529.3 405.21 610.5 447.36" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="529.3 396.37 768.7 272.11 849.9 314.26 610.5 438.52" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M686.28 355.31v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M686.28 355.31a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="1">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="931.1 356.4 780.28 434.69 780.28 443.53 931.1 365.24" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="780.28 434.69 773.78 431.32 773.78 440.16 780.28 443.53" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="773.78 431.32 685.2 477.29 685.2 486.13 773.78 440.16" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="685.2 477.29 610.5 438.52 610.5 447.36 685.2 486.13" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="773.78 431.32 685.2 477.29 610.5 438.52 849.9 314.26 931.1 356.4 780.28 434.69" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M768.47 408.75v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M768.47 408.75a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
         </g>
         <g data-svg-drop-order="2">
-          <polygon points="685.2 466.89 529.3 385.97 529.3 395.07 685.2 475.99" fill="light-dark(#96dfad, #23634d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <polygon points="1012.3 388.15 861.48 466.43 861.48 475.53 1012.3 397.25" fill="light-dark(#6bb287, #174438)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <polygon points="861.48 466.43 773.78 420.92 773.78 430.02 861.48 475.53" fill="light-dark(#96dfad, #23634d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <polygon points="773.78 420.92 685.2 466.89 685.2 475.99 773.78 430.02" fill="light-dark(#6bb287, #174438)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <polygon points="768.7 261.71 1012.3 388.15 861.48 466.43 773.78 420.92 685.2 466.89 529.3 385.97" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <path d="M766.845 324.41v3.458a7.735 3.731 0 0 0 15.47 0v-3.458" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="774.58" cy="324.41" rx="7.735" ry="3.731" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
-          <path d="M866.725 376.25v3.458a7.735 3.731 0 0 0 15.47 0v-3.458" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="874.46" cy="376.25" rx="7.735" ry="3.731" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
-          <path d="M666.465 386.62v3.458a7.735 3.731 0 0 0 15.47 0v-3.458" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="674.2" cy="386.62" rx="7.735" ry="3.731" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
-          <path d="M768.145 402.12v3.458a7.735 3.731 0 0 0 15.47 0v-3.458" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="775.88" cy="402.12" rx="7.735" ry="3.731" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="1012.3 398.55 861.48 476.83 861.48 485.67 1012.3 407.39" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="861.48 476.83 780.28 434.69 780.28 443.53 861.48 485.67" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="780.28 434.69 931.1 356.4 1012.3 398.55 861.48 476.83" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M892.97 416.62v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M892.97 416.62a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
         </g>
-        <g data-svg-drop-order="4">
-          <polygon points="802.51 324.08 755.13 348.67 755.13 360.37 802.51 335.78" fill="light-dark(#6bb287, #174438)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <polygon points="755.13 348.67 716.85 328.81 716.85 340.51 755.13 360.37" fill="light-dark(#96dfad, #23634d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <polygon points="764.23 304.22 802.51 324.08 755.13 348.67 716.85 328.81" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <path d="M755.86 316.42v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="762.15" cy="316.42" rx="6.29" ry="3.034" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
-          <path d="M772.71 325.16v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="779" cy="325.16" rx="6.29" ry="3.034" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
-          <path d="M734.07 327.73v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="740.36" cy="327.73" rx="6.29" ry="3.034" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
-          <path d="M750.91 336.47v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="757.2" cy="336.47" rx="6.29" ry="3.034" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
-          <path d="M722.98 341.35 732.55 346.31 732.55 340.11 722.98 335.14Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.1"/>
-          <path d="M738.67 349.49 748.24 354.46 748.24 348.26 738.67 343.29Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.1"/>
-        </g>
-        <g data-svg-drop-order="5">
-          <polygon points="842.35 344.76 794.97 369.35 794.97 381.05 842.35 356.46" fill="light-dark(#6bb287, #174438)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <polygon points="794.97 369.35 755.13 348.67 755.13 360.37 794.97 381.05" fill="light-dark(#96dfad, #23634d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <polygon points="802.51 324.08 842.35 344.76 794.97 369.35 755.13 348.67" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <path d="M794.58 336.51v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="800.87" cy="336.51" rx="6.29" ry="3.034" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
-          <path d="M812.11 345.61v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="818.4" cy="345.61" rx="6.29" ry="3.034" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
-          <path d="M772.79 347.83v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="779.08" cy="347.83" rx="6.29" ry="3.034" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
-          <path d="M790.32 356.92v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="796.61" cy="356.92" rx="6.29" ry="3.034" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
-          <path d="M761.5 361.34 771.46 366.51 771.46 360.31 761.5 355.14Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.1"/>
-          <path d="M777.84 369.82 787.8 374.99 787.8 368.79 777.84 363.62Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.1"/>
+        <g data-svg-drop-order="6">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="829.6 293.32 709.9 355.45 709.9 365.85 829.6 303.72" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="709.9 355.45 649 323.84 649 334.24 709.9 365.85" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="649 323.84 768.7 261.71 829.6 293.32 709.9 355.45" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M735.98 308.58v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M735.98 308.58a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
         </g>
         <g data-svg-drop-order="7">
-          <polygon points="807.19 316.38 759.82 340.97 759.82 351.11 807.19 326.52" fill="light-dark(#6bb287, #174438)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <polygon points="759.82 340.97 716.85 318.67 716.85 328.81 759.82 351.11" fill="light-dark(#96dfad, #23634d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <polygon points="764.23 294.08 807.19 316.38 759.82 340.97 716.85 318.67" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.1"/>
-          <path d="M757.18 306.96v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="763.47" cy="306.96" rx="6.29" ry="3.034" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
-          <path d="M776.08 316.77v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="782.37" cy="316.77" rx="6.29" ry="3.034" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
-          <path d="M735.38 318.27v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="741.67" cy="318.27" rx="6.29" ry="3.034" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
-          <path d="M754.29 328.08v2.812a6.29 3.034 0 0 0 12.58 0v-2.812" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.3"/>
-          <ellipse cx="760.58" cy="328.08" rx="6.29" ry="3.034" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.25"/>
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="890.5 324.93 770.8 387.06 770.8 397.46 890.5 335.33" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="770.8 387.06 709.9 355.45 709.9 365.85 770.8 397.46" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="709.9 355.45 829.6 293.32 890.5 324.93 770.8 387.06" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M796.88 340.19v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M796.88 340.19a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
         </g>
         <g data-svg-drop-order="8">
-          <polygon points="842.35 338.26 794.97 362.85 794.97 369.35 842.35 344.76" fill="light-dark(#d98d58, #5a3023)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          <polygon points="794.97 362.85 769.97 349.88 769.97 356.38 794.97 369.35" fill="light-dark(#f7b984, #874823)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          <polygon points="817.35 325.29 842.35 338.26 794.97 362.85 769.97 349.88" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.1"/>
-          <path d="M807.48 335.56v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
-          <ellipse cx="811.56" cy="335.56" rx="4.08" ry="1.968" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
-          <path d="M818.48 341.27v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
-          <ellipse cx="822.56" cy="341.27" rx="4.08" ry="1.968" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
-          <path d="M785.68 346.87v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
-          <ellipse cx="789.76" cy="346.87" rx="4.08" ry="1.968" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
-          <path d="M796.68 352.58v1.824a4.08 1.968 0 0 0 8.16 0v-1.824" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.3"/>
-          <ellipse cx="800.76" cy="352.58" rx="4.08" ry="1.968" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.25"/>
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="709.9 355.45 590.2 417.58 590.2 427.98 709.9 365.85" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="590.2 417.58 529.3 385.97 529.3 396.37 590.2 427.98" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="529.3 385.97 649 323.84 709.9 355.45 590.2 417.58" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M616.28 370.71v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M616.28 370.71a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="9">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="951.4 356.54 831.7 418.67 831.7 429.07 951.4 366.94" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="831.7 418.67 770.8 387.06 770.8 397.46 831.7 429.07" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="770.8 387.06 890.5 324.93 951.4 356.54 831.7 418.67" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M857.78 371.80v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M857.78 371.80a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="10">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="770.8 387.06 651.1 449.19 651.1 459.59 770.8 397.46" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="651.1 449.19 590.2 417.58 590.2 427.98 651.1 459.59" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="590.2 417.58 709.9 355.45 770.8 387.06 651.1 449.19" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M677.18 402.32v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M677.18 402.32a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="11">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="1012.3 388.15 892.6 450.28 892.6 460.68 1012.3 398.55" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="892.6 450.28 831.7 418.67 831.7 429.07 892.6 460.68" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="831.7 418.67 951.4 356.54 1012.3 388.15 892.6 450.28" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M918.68 403.41v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M918.68 403.41a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="12">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="831.7 418.67 800.58 434.82 800.58 445.22 831.7 429.07" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="800.58 434.82 773.78 420.92 773.78 431.32 800.58 445.22" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="773.78 420.92 685.2 466.89 685.2 477.29 773.78 431.32" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="685.2 466.89 651.1 449.19 651.1 459.59 685.2 477.29" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="773.78 420.92 685.2 466.89 651.1 449.19 770.8 387.06 831.7 418.67 800.58 434.82" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M748.88 429.59v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M748.88 429.59a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="13">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="861.48 466.43 800.58 434.82 800.58 445.22 861.48 476.83" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="892.6 450.28 861.48 466.43 861.48 476.83 892.6 460.68" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="800.58 434.82 831.7 418.67 892.6 450.28 861.48 466.43" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M843.27 442.55v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M843.27 442.55a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="4">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="765.17 335.52 738.29 321.57 738.29 328.07 765.17 342.02" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="790.83 322.2 765.17 335.52 765.17 342.02 790.83 328.7" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="763.95 308.25 790.83 322.2 765.17 335.52 738.29 321.57" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M761.58 321.89v1.33a2.97 1.43 0 0 0 5.95 0v-1.33" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M761.58 321.89a2.97 1.43 0 0 1 5.95 0a2.97 1.43 0 0 1 -5.95 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="5">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="746.77 352.61 712.63 334.89 712.63 341.39 746.77 359.11" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="772.43 339.29 746.77 352.61 746.77 359.11 772.43 345.79" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="738.29 321.57 772.43 339.29 746.77 352.61 712.63 334.89" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M733.06 333.72v1.33a2.97 1.43 0 0 0 5.95 0v-1.33 M746.04 340.46v1.33a2.97 1.43 0 0 0 5.95 0v-1.33" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M733.06 333.72a2.97 1.43 0 0 1 5.95 0a2.97 1.43 0 0 1 -5.95 0Z M746.04 340.46a2.97 1.43 0 0 1 5.95 0a2.97 1.43 0 0 1 -5.95 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="6">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="792.05 349.47 765.17 335.52 765.17 342.02 792.05 355.97" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="817.71 336.15 792.05 349.47 792.05 355.97 817.71 342.65" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="790.83 322.2 817.71 336.15 792.05 349.47 765.17 335.52" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M788.47 335.84v1.33a2.97 1.43 0 0 0 5.95 0v-1.33" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M788.47 335.84a2.97 1.43 0 0 1 5.95 0a2.97 1.43 0 0 1 -5.95 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="7">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="818.93 363.43 792.05 349.47 792.05 355.97 818.93 369.93" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="844.59 350.11 818.93 363.43 818.93 369.93 844.59 356.61" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="817.71 336.15 844.59 350.11 818.93 363.43 792.05 349.47" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M815.35 349.79v1.33a2.97 1.43 0 0 0 5.95 0v-1.33" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M815.35 349.79a2.97 1.43 0 0 1 5.95 0a2.97 1.43 0 0 1 -5.95 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="8">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="773.65 366.56 746.77 352.61 746.77 359.11 773.65 373.06" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="799.31 353.24 773.65 366.56 773.65 373.06 799.31 359.74" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="772.43 339.29 799.31 353.24 773.65 366.56 746.77 352.61" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M770.06 352.92v1.33a2.97 1.43 0 0 0 5.95 0v-1.33" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M770.06 352.92a2.97 1.43 0 0 1 5.95 0a2.97 1.43 0 0 1 -5.95 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="9">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="818.93 363.43 793.27 376.75 793.27 383.25 818.93 369.93" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="793.27 376.75 773.65 366.56 773.65 373.06 793.27 383.25" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="799.31 353.24 818.93 363.43 793.27 376.75 773.65 366.56" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M793.31 364.99v1.33a2.97 1.43 0 0 0 5.95 0v-1.33" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M793.31 364.99a2.97 1.43 0 0 1 5.95 0a2.97 1.43 0 0 1 -5.95 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="11">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="783.59 310.09 759.4 322.64 759.4 332.52 783.59 319.97" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="759.4 322.64 740.18 312.67 740.18 322.55 759.4 332.52" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="764.37 300.11 783.59 310.09 759.4 322.64 740.18 312.67" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M758.91 311.38v1.33a2.97 1.43 0 0 0 5.95 0v-1.33" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M758.91 311.38a2.97 1.43 0 0 1 5.95 0a2.97 1.43 0 0 1 -5.95 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="12">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="802.8 320.06 778.61 332.62 778.61 342.5 802.8 329.94" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="778.61 332.62 759.4 322.64 759.4 332.52 778.61 342.5" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="783.59 310.09 802.8 320.06 778.61 332.62 759.4 322.64" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M778.12 321.35v1.33a2.97 1.43 0 0 0 5.95 0v-1.33" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M778.12 321.35a2.97 1.43 0 0 1 5.95 0a2.97 1.43 0 0 1 -5.95 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="13">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="759.4 322.64 735.21 335.2 735.21 345.08 759.4 332.52" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="735.21 335.2 715.99 325.23 715.99 335.11 735.21 345.08" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="740.18 312.67 759.4 322.64 735.21 335.2 715.99 325.23" fill="light-dark(#ccf3da, #224f3e)"/>
+          </g>
+          <path d="M719.83 334.83 731.17 340.71 731.17 335.28 719.83 329.4Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="0.9"/>
+        </g>
+        <g data-svg-drop-order="14">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="822.02 330.03 797.83 342.59 797.83 352.47 822.02 339.91" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="797.83 342.59 778.61 332.62 778.61 342.5 797.83 352.47" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="802.8 320.06 822.02 330.03 797.83 342.59 778.61 332.62" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M797.35 331.33v1.33a2.97 1.43 0 0 0 5.95 0v-1.33" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M797.35 331.33a2.97 1.43 0 0 1 5.95 0a2.97 1.43 0 0 1 -5.95 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="15">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="778.61 332.62 754.42 345.17 754.42 355.05 778.61 342.5" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="754.42 345.17 735.21 335.2 735.21 345.08 754.42 355.05" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="759.4 322.64 778.61 332.62 754.42 345.17 735.21 335.2" fill="light-dark(#ccf3da, #224f3e)"/>
+          </g>
+          <path d="M739.05 346.48 750.38 352.37 750.38 345.25 739.05 339.37Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="0.9"/>
+        </g>
+        <g data-svg-drop-order="16">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="841.23 340.01 817.04 352.56 817.04 362.44 841.23 349.89" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="817.04 352.56 797.83 342.59 797.83 352.47 817.04 362.44" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="822.02 330.03 841.23 340.01 817.04 352.56 797.83 342.59" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M816.55 341.30v1.33a2.97 1.43 0 0 0 5.95 0v-1.33" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M816.55 341.30a2.97 1.43 0 0 1 5.95 0a2.97 1.43 0 0 1 -5.95 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="17">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="797.83 342.59 773.63 355.15 773.63 365.03 797.83 352.47" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="773.63 355.15 754.42 345.17 754.42 355.05 773.63 365.03" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="778.61 332.62 797.83 342.59 773.63 355.15 754.42 345.17" fill="light-dark(#ccf3da, #224f3e)"/>
+          </g>
+          <path d="M758.26 354.78 769.6 360.66 769.6 355.23 758.26 349.34Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="0.9"/>
+        </g>
+        <g data-svg-drop-order="18">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="817.04 352.56 792.85 365.12 792.85 375 817.04 362.44" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="792.85 365.12 773.63 355.15 773.63 365.03 792.85 375" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="797.83 342.59 817.04 352.56 792.85 365.12 773.63 355.15" fill="light-dark(#ccf3da, #224f3e)"/>
+          </g>
+          <path d="M777.48 364.75 788.81 370.63 788.81 365.2 777.48 359.32Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="0.9"/>
+        </g>
+        <g data-svg-drop-order="21">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="787.36 303.98 763.16 316.54 763.16 324.6 787.36 312.04" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="763.16 316.54 740.18 304.61 740.18 312.67 763.16 324.6" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="764.37 292.05 787.36 303.98 763.16 316.54 740.18 304.61" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M760.79 304.30v1.33a2.97 1.43 0 0 0 5.95 0v-1.33" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M760.79 304.30a2.97 1.43 0 0 1 5.95 0a2.97 1.43 0 0 1 -5.95 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="22">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="810.34 315.91 786.15 328.47 786.15 336.53 810.34 323.97" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="786.15 328.47 763.16 316.54 763.16 324.6 786.15 336.53" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="787.36 303.98 810.34 315.91 786.15 328.47 763.16 316.54" fill="light-dark(#ccf3da, #224f3e)"/>
+            <path d="M783.77 316.23v1.33a2.97 1.43 0 0 0 5.95 0v-1.33" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+            <path d="M783.77 316.23a2.97 1.43 0 0 1 5.95 0a2.97 1.43 0 0 1 -5.95 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="23">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="763.16 316.54 738.97 329.1 738.97 337.16 763.16 324.6" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="738.97 329.1 715.99 317.17 715.99 325.23 738.97 337.16" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="740.18 304.61 763.16 316.54 738.97 329.1 715.99 317.17" fill="light-dark(#ccf3da, #224f3e)"/>
+          </g>
+          <path d="M720.59 325.76 734.15 332.8 734.15 328.36 720.59 321.33Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="0.9"/>
+        </g>
+        <g data-svg-drop-order="24">
+          <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
+            <polygon points="786.15 328.47 761.95 341.02 761.95 349.08 786.15 336.53" fill="light-dark(#6bb287, #174438)"/>
+            <polygon points="761.95 341.02 738.97 329.1 738.97 337.16 761.95 349.08" fill="light-dark(#96dfad, #23634d)"/>
+            <polygon points="763.16 316.54 786.15 328.47 761.95 341.02 738.97 329.1" fill="light-dark(#ccf3da, #224f3e)"/>
+          </g>
+          <path d="M743.57 339.06 757.13 346.1 757.13 340.29 743.57 333.25Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="0.9"/>
+        </g>
+        <g data-svg-drop-order="24">
+          <g stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.45">
+            <polygon points="828.56 329.02 795.71 346.07 795.71 351.79 828.56 334.74" fill="light-dark(#d98d58, #5a3023)"/>
+            <polygon points="795.71 346.07 786.44 341.25 786.44 346.97 795.71 351.79" fill="light-dark(#f7b984, #874823)"/>
+            <polygon points="819.28 324.2 828.56 329.02 795.71 346.07 786.44 341.25" fill="light-dark(#ffe0b9, #603d28)"/>
+            <path d="M804.52 335.13v1.33a2.97 1.43 0 0 0 5.95 0v-1.33" fill="light-dark(#ffe0b9, #603d28)" stroke-width="1.05"/>
+            <path d="M804.52 335.13a2.97 1.43 0 0 1 5.95 0a2.97 1.43 0 0 1 -5.95 0Z" fill="light-dark(#ffe0b9, #603d28)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="25">
+          <g stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.45">
+            <polygon points="837.83 333.83 804.98 350.88 804.98 356.6 837.83 339.55" fill="light-dark(#d98d58, #5a3023)"/>
+            <polygon points="804.98 350.88 795.71 346.07 795.71 351.79 804.98 356.6" fill="light-dark(#f7b984, #874823)"/>
+            <polygon points="828.56 329.02 837.83 333.83 804.98 350.88 795.71 346.07" fill="light-dark(#ffe0b9, #603d28)"/>
+            <path d="M813.79 339.95v1.33a2.97 1.43 0 0 0 5.95 0v-1.33" fill="light-dark(#ffe0b9, #603d28)" stroke-width="1.05"/>
+            <path d="M813.79 339.95a2.97 1.43 0 0 1 5.95 0a2.97 1.43 0 0 1 -5.95 0Z" fill="light-dark(#ffe0b9, #603d28)" stroke-width="1.05"/>
+          </g>
         </g>
         <g data-svg-drop-order="4">
           <circle cx="736.15" cy="369.91" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
