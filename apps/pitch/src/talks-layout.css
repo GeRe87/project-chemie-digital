@@ -233,6 +233,7 @@ section[data-source-path-id="ex:path-talk-environmental-health-2026"]:has(> .d3-
 
 .teaching-svg-build > g { opacity: 0; visibility: hidden; }
 .teaching-svg-build > g.is-visible { opacity: 1; visibility: visible; }
+.teaching-svg-build > g:not(.is-focused) .teaching-svg-stage-local { display: none; }
 .teaching-svg-build :is(.teaching-svg-sweep, .teaching-svg-pulse) { opacity: 0; }
 .teaching-svg-build :is(.teaching-svg-popup-open-cursor, .teaching-svg-popup-close-cursor) { opacity: 0; }
 
@@ -368,7 +369,8 @@ section[data-source-path-id="ex:path-talk-environmental-health-2026"]:has(> .d3-
 
 @media print {
   .teaching-svg-build > g { opacity: 1; visibility: visible; }
-  .teaching-svg-build > g[data-svg-build-temporary] { display: none; }
+  .teaching-svg-build > g[data-svg-build-temporary],
+  .teaching-svg-build .teaching-svg-stage-local { display: none; }
   .teaching-svg-build g { animation: none !important; }
 }
 

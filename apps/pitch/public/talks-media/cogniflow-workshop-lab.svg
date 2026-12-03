@@ -120,13 +120,13 @@
       <path d="M825 70v110" stroke="light-dark(#006e83, #55e4f3)" stroke-width="2.5" stroke-linecap="round"/>
       <text x="843" y="89" fill="light-dark(#006e83, #55e4f3)" font-family="monospace" font-size="17" font-weight="700">ID:0021</text>
       <g fill="light-dark(#405b71, #a9c5d6)" font-size="21">
-        <text x="843" y="123" lang="de">Typ</text><text x="843" y="123" lang="en" opacity="0">Type</text>
+        <text x="843" y="115" lang="de">Typ</text><text x="843" y="115" lang="en" opacity="0">Type</text>
         <text x="843" y="149" lang="de">Hersteller</text><text x="843" y="149" lang="en" opacity="0">Vendor</text>
         <text x="843" y="177" lang="de">Rohdaten</text><text x="843" y="177" lang="en" opacity="0">Raw data</text>
         <text x="1037" y="177" lang="de">Datei</text><text x="1037" y="177" lang="en" opacity="0">File</text>
       </g>
-      <g fill="light-dark(#112a40, #f3f9ff)" font-size="26" font-weight="700">
-        <text x="948" y="123">HPLC–MS/MS</text>
+      <g fill="light-dark(#112a40, #f3f9ff)" font-size="24" font-weight="700">
+        <text x="948" y="115">HPLC–MS/MS</text>
         <text x="948" y="149">SCIEX (MS)</text>
       </g>
       <text x="948" y="177" fill="light-dark(#006e83, #55e4f3)" font-family="monospace" font-size="20" font-weight="700">.wiff</text>
@@ -148,13 +148,13 @@
       <path d="M825 236v110" stroke="light-dark(#994600, #ffbf75)" stroke-width="2.5" stroke-linecap="round"/>
       <text x="843" y="255" fill="light-dark(#994600, #ffbf75)" font-family="monospace" font-size="17" font-weight="700">ID:0022</text>
       <g fill="light-dark(#405b71, #a9c5d6)" font-size="21">
-        <text x="843" y="289" lang="de">Typ</text><text x="843" y="289" lang="en" opacity="0">Type</text>
+        <text x="843" y="281" lang="de">Typ</text><text x="843" y="281" lang="en" opacity="0">Type</text>
         <text x="843" y="315" lang="de">Hersteller</text><text x="843" y="315" lang="en" opacity="0">Vendor</text>
         <text x="843" y="343" lang="de">Rohdaten</text><text x="843" y="343" lang="en" opacity="0">Raw data</text>
         <text x="1037" y="343" lang="de">Datei</text><text x="1037" y="343" lang="en" opacity="0">File</text>
       </g>
-      <g fill="light-dark(#112a40, #f3f9ff)" font-size="26" font-weight="700">
-        <text x="948" y="289">LC–HRMS</text>
+      <g fill="light-dark(#112a40, #f3f9ff)" font-size="24" font-weight="700">
+        <text x="948" y="281">LC–HRMS</text>
         <text x="948" y="315">Thermo Scientific</text>
       </g>
       <text x="948" y="343" fill="light-dark(#994600, #ffbf75)" font-family="monospace" font-size="20" font-weight="700">.raw</text>
@@ -176,13 +176,13 @@
       <path d="M825 402v110" stroke="light-dark(#68459a, #c6a9ff)" stroke-width="2.5" stroke-linecap="round"/>
       <text x="843" y="421" fill="light-dark(#68459a, #c6a9ff)" font-family="monospace" font-size="17" font-weight="700">ID:0023</text>
       <g fill="light-dark(#405b71, #a9c5d6)" font-size="21">
-        <text x="843" y="455" lang="de">Typ</text><text x="843" y="455" lang="en" opacity="0">Type</text>
+        <text x="843" y="447" lang="de">Typ</text><text x="843" y="447" lang="en" opacity="0">Type</text>
         <text x="843" y="481" lang="de">Hersteller</text><text x="843" y="481" lang="en" opacity="0">Vendor</text>
         <text x="843" y="509" lang="de">Rohdaten</text><text x="843" y="509" lang="en" opacity="0">Raw data</text>
         <text x="1037" y="509" lang="de">Ordner</text><text x="1037" y="509" lang="en" opacity="0">Folder</text>
       </g>
-      <g fill="light-dark(#112a40, #f3f9ff)" font-size="26" font-weight="700">
-        <text x="948" y="455">GC–MS</text>
+      <g fill="light-dark(#112a40, #f3f9ff)" font-size="24" font-weight="700">
+        <text x="948" y="447">GC–MS</text>
         <text x="948" y="481">Agilent</text>
       </g>
       <text x="948" y="509" fill="light-dark(#68459a, #c6a9ff)" font-family="monospace" font-size="20" font-weight="700">.D</text>

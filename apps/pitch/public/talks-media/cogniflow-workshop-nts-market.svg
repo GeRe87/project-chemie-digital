@@ -61,10 +61,13 @@
         <text x="0" y="67" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Bei Bedarf nachinstallieren</text>
         <text x="0" y="67" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Install when needed</text>
       </g>
-      <g transform="translate(878 173) scale(1)" data-portrait-transform="translate(124 244) scale(0.82)">
-        <path d="M0 -29q87-3 175 0l-1 48q-87 2-174 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.2"/>
-        <text x="25" y="2" fill="light-dark(#a94b18, #ffb479)" font-size="25" lang="de" font-weight="750">Installieren</text>
-        <text x="25" y="2" fill="light-dark(#a94b18, #ffb479)" font-size="25" lang="en" opacity="0" font-weight="750">Install</text>
+      <g>
+        <title>Current stage only</title>
+        <g transform="translate(878 173) scale(1)" data-portrait-transform="translate(124 244) scale(0.82)">
+          <path d="M0 -29q87-3 175 0l-1 48q-87 2-174 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.2"/>
+          <text x="25" y="2" fill="light-dark(#a94b18, #ffb479)" font-size="25" lang="de" font-weight="750">Installieren</text>
+          <text x="25" y="2" fill="light-dark(#a94b18, #ffb479)" font-size="25" lang="en" opacity="0" font-weight="750">Install</text>
+        </g>
       </g>
     </g>
     <g>

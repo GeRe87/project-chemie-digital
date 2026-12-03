@@ -32,9 +32,9 @@
         <text x="0" y="127" fill="light-dark(#a94b18, #ffb479)" font-size="30" lang="en" opacity="0" font-weight="750">Installation</text>
         <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">Profile und Pläne</text>
         <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">Profiles and plans</text>
-        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">für den Installer</text>
-        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">for the installer</text>
-        <path d="M0 197q101-3 199 0" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.3"/>
+        <text x="0" y="195" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">für den Installer</text>
+        <text x="0" y="195" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">for the installer</text>
+        <path d="M0 211q101-3 199 0" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.3"/>
       </g>
       <g transform="translate(278 240) scale(1)" data-portrait-transform="translate(202 174) scale(0.64)">
         <g transform="translate(8 3) scale(0.94)" data-portrait-transform="translate(8 3) scale(0.94)">
@@ -45,9 +45,9 @@
         <text x="0" y="127" fill="light-dark(#a94b18, #ffb479)" font-size="30" lang="en" opacity="0" font-weight="750">Packages</text>
         <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">CogniFlow-Pakete</text>
         <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">CogniFlow packages</text>
-        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">Vorlagen und Beiträge</text>
-        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">Templates and contributions</text>
-        <path d="M0 197q101-3 199 0" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.3"/>
+        <text x="0" y="195" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">Vorlagen und Beiträge</text>
+        <text x="0" y="195" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">Templates, contributions</text>
+        <path d="M0 211q101-3 199 0" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.3"/>
       </g>
     </g>
     <g>
@@ -65,9 +65,9 @@
         <text x="0" y="127" fill="light-dark(#006e83, #61e3ed)" font-size="30" lang="en" opacity="0" font-weight="750">Processing</text>
         <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">Schritte, Pipelines</text>
         <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">Steps, pipelines</text>
-        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">und Anschlüsse</text>
-        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">and ports</text>
-        <path d="M0 197q101-3 199 0" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.3"/>
+        <text x="0" y="195" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">und Anschlüsse</text>
+        <text x="0" y="195" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">and ports</text>
+        <path d="M0 211q101-3 199 0" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.3"/>
       </g>
       <g transform="translate(724 240) scale(1)" data-portrait-transform="translate(202 342) scale(0.64)">
         <g transform="translate(8 3) scale(0.94)" data-portrait-transform="translate(8 3) scale(0.94)">
@@ -80,9 +80,9 @@
         <text x="0" y="127" fill="light-dark(#a33072, #ff9ed2)" font-size="30" lang="en" opacity="0" font-weight="750">Workspace</text>
         <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">Arbeitsbereiche und</text>
         <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">Workspaces and</text>
-        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">ihre Beschreibung</text>
-        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">their description</text>
-        <path d="M0 197q101-3 199 0" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.3"/>
+        <text x="0" y="195" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">ihre Beschreibung</text>
+        <text x="0" y="195" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">their description</text>
+        <path d="M0 211q101-3 199 0" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.3"/>
       </g>
     </g>
     <g>
@@ -101,9 +101,9 @@
         <text x="0" y="127" fill="light-dark(#673c9f, #d6b1ff)" font-size="30" lang="en" opacity="0" font-weight="750">Another domain</text>
         <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">Platz für neue</text>
         <text x="0" y="159" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">Room for new</text>
-        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">Konzepte</text>
-        <text x="0" y="185" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">concepts</text>
-        <path d="M0 197q101-3 199 0" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.3"/>
+        <text x="0" y="195" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">Konzepte</text>
+        <text x="0" y="195" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">concepts</text>
+        <path d="M0 211q101-3 199 0" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.3"/>
       </g>
       <g transform="translate(56 486) scale(1)" data-portrait-transform="translate(23 679) scale(0.61)">
         <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="27" lang="de" font-weight="750">Pipeline-Editor und Web-UI nutzen mehrere Domains</text>

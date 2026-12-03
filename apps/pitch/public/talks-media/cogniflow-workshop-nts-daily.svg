@@ -37,8 +37,8 @@
         </g>
         <text x="0" y="206" fill="light-dark(#1f59bf, #91baff)" font-size="29" lang="de" font-weight="750">Massensignale erkennen</text>
         <text x="0" y="206" fill="light-dark(#1f59bf, #91baff)" font-size="29" lang="en" opacity="0" font-weight="750">Detect mass peaks</text>
-        <text x="0" y="233" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Peak Detector · HRMS-Profile</text>
-        <text x="0" y="233" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Peak Detector · HRMS profiles</text>
+        <text x="0" y="244" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Peak Detector · HRMS-Profile</text>
+        <text x="0" y="244" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Peak Detector · HRMS profiles</text>
       </g>
     </g>
     <g>
@@ -59,8 +59,8 @@
         </g>
         <text x="0" y="206" fill="light-dark(#006e83, #61e3ed)" font-size="29" lang="de" font-weight="750">EICs extrahieren</text>
         <text x="0" y="206" fill="light-dark(#006e83, #61e3ed)" font-size="29" lang="en" opacity="0" font-weight="750">Extract EICs</text>
-        <text x="0" y="233" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">traceFind · Ionenchromatogramme</text>
-        <text x="0" y="233" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">traceFind · ion chromatograms</text>
+        <text x="0" y="244" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">traceFind · Ionenchromatogramme</text>
+        <text x="0" y="244" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">traceFind · ion chromatograms</text>
       </g>
     </g>
     <g>
@@ -82,12 +82,12 @@
         </g>
         <text x="0" y="206" fill="light-dark(#00704b, #7bf0ab)" font-size="29" lang="de" font-weight="750">LC-Peaks integrieren</text>
         <text x="0" y="206" fill="light-dark(#00704b, #7bf0ab)" font-size="29" lang="en" opacity="0" font-weight="750">Integrate LC peaks</text>
-        <text x="0" y="233" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Peak Detector · EIC-Profile</text>
-        <text x="0" y="233" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Peak Detector · EIC profiles</text>
+        <text x="0" y="244" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Peak Detector · EIC-Profile</text>
+        <text x="0" y="244" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Peak Detector · EIC profiles</text>
       </g>
     </g>
     <g>
-      <g transform="translate(52 449) scale(1)" data-portrait-transform="translate(25 494) scale(0.69)">
+      <g transform="translate(52 449) scale(1)" data-portrait-transform="translate(25 506) scale(0.69)">
         <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="29" lang="de" font-weight="750">Featuretabelle des Tages</text>
         <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="29" lang="en" opacity="0" font-weight="750">Daily feature table</text>
         <text x="0" y="37" fill="light-dark(#525267, #d9cce9)" font-size="17" font-family="monospace" font-weight="650">ID</text>
@@ -105,7 +105,7 @@
         <text x="0" y="145" fill="light-dark(#006e83, #61e3ed)" font-size="17" font-family="monospace" font-weight="650">F-053  287.1120  4.82</text>
         <text x="226" y="145" fill="light-dark(#006e83, #61e3ed)" font-size="17" font-family="monospace" font-weight="650">34</text>
       </g>
-      <g transform="translate(439 465) scale(1.08)" data-portrait-transform="translate(303 505) scale(0.65)">
+      <g transform="translate(439 465) scale(1.08)" data-portrait-transform="translate(303 517) scale(0.65)">
         <g data-svg-continuity-source="nts-features">
           <path d="M2 3q46-3 92 0l-1 63q-46 2-91 0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.2"/>
           <path d="M3 19q46-1 89 0M3 35h90M3 51l90-1M46 4v60M73 4v60" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.1"/>
@@ -117,9 +117,9 @@
         <path d="M581 511q59 -4 119 0m-11-8 11 8-11 8" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="3"/>
       </g>
       <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
-        <path d="M41 601q2 14 0 29m-7-8 7 8 7-8" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+        <path d="M41 613q2 14 0 29m-7-8 7 8 7-8" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
       </g>
-      <g transform="translate(730 501) scale(1)" data-portrait-transform="translate(24 659) scale(0.72)">
+      <g transform="translate(730 501) scale(1)" data-portrait-transform="translate(24 672) scale(0.72)">
         <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="27" lang="de" font-weight="750">NTS-Run erfolgreich beendet</text>
         <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="27" lang="en" opacity="0" font-weight="750">NTS run completed</text>
         <text x="0" y="32" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Startet direkt die 7-Tage-Pipeline</text>

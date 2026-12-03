@@ -2707,8 +2707,8 @@
         <text x="204" y="578" fill="light-dark(#006e83, #61e3ed)" font-size="13" font-family="monospace" font-weight="650">0.1.0</text>
         <text x="20" y="623" fill="light-dark(#525267, #d9cce9)" font-size="18" lang="de">Registrierte Dienstoperationen</text>
         <text x="20" y="623" fill="light-dark(#525267, #d9cce9)" font-size="18" lang="en" opacity="0">Registered service operations</text>
-        <text x="20" y="644" fill="light-dark(#525267, #d9cce9)" font-size="18" lang="de">sind per MCP abrufbar.</text>
-        <text x="20" y="644" fill="light-dark(#525267, #d9cce9)" font-size="18" lang="en" opacity="0">can be called through MCP.</text>
+        <text x="20" y="652" fill="light-dark(#525267, #d9cce9)" font-size="18" lang="de">sind per MCP abrufbar.</text>
+        <text x="20" y="652" fill="light-dark(#525267, #d9cce9)" font-size="18" lang="en" opacity="0">can be called through MCP.</text>
       </g>
     </g>
     <g>
@@ -5134,8 +5134,8 @@
         <text x="751" y="562" fill="light-dark(#525267, #d9cce9)" font-size="14" lang="en" opacity="0">Semantic contract exists.</text>
         <text x="751" y="584" fill="light-dark(#00704b, #7bf0ab)" font-size="15" lang="de" font-weight="750">Pipeline-Ausführung</text>
         <text x="751" y="584" fill="light-dark(#00704b, #7bf0ab)" font-size="15" lang="en" opacity="0" font-weight="750">Pipeline execution</text>
-        <text x="751" y="608" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="de" font-weight="750">In Arbeit</text>
-        <text x="751" y="608" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="en" opacity="0" font-weight="750">In development</text>
+        <text x="751" y="616" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="de" font-weight="750">In Arbeit</text>
+        <text x="751" y="616" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="en" opacity="0" font-weight="750">In development</text>
         <path d="M956 522v92" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.2"/>
         <text x="971" y="536" fill="light-dark(#673c9f, #d6b1ff)" font-size="17" lang="de" font-weight="750">Web-UI</text>
         <text x="971" y="536" fill="light-dark(#673c9f, #d6b1ff)" font-size="17" lang="en" opacity="0" font-weight="750">Web UI</text>

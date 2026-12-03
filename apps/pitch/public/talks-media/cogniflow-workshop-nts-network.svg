@@ -9,7 +9,7 @@
         <text x="0" y="33" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Intensity profiles from the same 7-day window</text>
       </g>
       <g transform="translate(981 19) scale(0.93)" data-portrait-transform="translate(276 65) scale(0.63)">
-        <g data-svg-continuity-slot="nts-rise" data-svg-continuity-source="nts-rise"/>
+        <g data-svg-continuity-slot="nts-rise"/>
         <g data-svg-continuity-fallback="">
           <path d="M3 5v55l116 1" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.3"/>
           <path d="M8 53l17-4 17-11 17 2 17-13 17-7 19-17m-11 3 11-3-3 11" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3.9"/>
@@ -44,8 +44,11 @@
         <circle cx="617" cy="277" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
         <circle cx="518" cy="307" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
         <circle cx="577" cy="355" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
-        <text x="25" y="77" fill="light-dark(#00704b, #7bf0ab)" font-size="17" font-family="monospace" font-weight="650">F-010</text>
-        <text x="223" y="134" fill="light-dark(#00704b, #7bf0ab)" font-size="17" font-family="monospace" font-weight="650">F-036</text>
+        <g>
+          <title>Current stage only</title>
+          <text x="25" y="77" fill="light-dark(#00704b, #7bf0ab)" font-size="17" font-family="monospace" font-weight="650">F-010</text>
+          <text x="223" y="134" fill="light-dark(#00704b, #7bf0ab)" font-size="17" font-family="monospace" font-weight="650">F-036</text>
+        </g>
       </g>
       <g transform="translate(721 146) scale(1)" data-portrait-transform="translate(23 376) scale(0.73)">
         <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="27" lang="de" font-weight="750">Kanten gewichten</text>

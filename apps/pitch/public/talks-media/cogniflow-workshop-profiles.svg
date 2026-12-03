@@ -55,28 +55,28 @@
         <path d="M211 45h-15v15m51-15h15v15M211 110h-15v-15m51 15h15v-15" fill="none" stroke="light-dark(#006e83, #63dfed)" stroke-width="3.3"/>
         <text x="229" y="136" text-anchor="middle" fill="light-dark(#006e83, #63dfed)" font-family="monospace" font-size="17" font-weight="700">ID:PC-03</text>
         <g fill="light-dark(#006e83, #63dfed)"><text x="289" y="71" font-size="32" font-weight="750">CogniFlow</text>
-          <text x="289" y="100" lang="de" font-size="22" fill="light-dark(#5e546b, #c9bddb)">auf allen drei Rechnern</text><text x="289" y="100" lang="en" opacity="0" font-size="22" fill="light-dark(#5e546b, #c9bddb)">on all three PCs</text>
+          <text x="289" y="108" lang="de" font-size="22" fill="light-dark(#5e546b, #c9bddb)">auf allen drei Rechnern</text><text x="289" y="108" lang="en" opacity="0" font-size="22" fill="light-dark(#5e546b, #c9bddb)">on all three PCs</text>
         </g>
       </g>
       <g transform="translate(630 45)" data-portrait-transform="translate(24 210) scale(0.66)">
         <path d="M74 42h-15v15m103-15h15v15M74 125h-15v-15m103 15h15v-15" fill="none" stroke="light-dark(#007047, #77edaa)" stroke-width="3.3"/>
         <text x="118" y="150" text-anchor="middle" fill="light-dark(#007047, #77edaa)" font-family="monospace" font-size="17" font-weight="700">ID:SRV-01</text>
         <g fill="light-dark(#007047, #77edaa)"><text x="289" y="71" font-size="32" font-weight="750">CogniFlow</text>
-          <text x="289" y="100" lang="de" font-size="22" fill="light-dark(#5e546b, #c9bddb)">laufende Sensordaten</text><text x="289" y="100" lang="en" opacity="0" font-size="22" fill="light-dark(#5e546b, #c9bddb)">live sensor data</text>
+          <text x="289" y="108" lang="de" font-size="22" fill="light-dark(#5e546b, #c9bddb)">laufende Sensordaten</text><text x="289" y="108" lang="en" opacity="0" font-size="22" fill="light-dark(#5e546b, #c9bddb)">live sensor data</text>
         </g>
       </g>
       <g transform="translate(38 320)" data-portrait-transform="translate(24 396) scale(0.66)">
         <path d="M70 32h-15v15m136-15h15v15M70 140h-15v-15m136 15h15v-15" fill="none" stroke="light-dark(#63409c, #c5a5ff)" stroke-width="3.3"/>
         <text x="130.5" y="158" text-anchor="middle" fill="light-dark(#63409c, #c5a5ff)" font-family="monospace" font-size="17" font-weight="700">ID:DEV-01</text>
         <g fill="light-dark(#63409c, #c5a5ff)"><text x="289" y="71" font-size="32" font-weight="750">CogniFlow</text>
-          <text x="289" y="100" lang="de" font-size="22" fill="light-dark(#5e546b, #c9bddb)">für Entwicklung und Tests</text><text x="289" y="100" lang="en" opacity="0" font-size="22" fill="light-dark(#5e546b, #c9bddb)">for development and testing</text>
+          <text x="289" y="108" lang="de" font-size="22" fill="light-dark(#5e546b, #c9bddb)">für Entwicklung und Tests</text><text x="289" y="108" lang="en" opacity="0" font-size="22" fill="light-dark(#5e546b, #c9bddb)">for development and testing</text>
         </g>
       </g>
       <g transform="translate(630 320)" data-portrait-transform="translate(24 582) scale(0.66)">
         <path d="M76 36h-15v15m127-15h15v15M76 135h-15v-15m127 15h15v-15" fill="none" stroke="light-dark(#a74b16, #ffb175)" stroke-width="3.3"/>
         <text x="132" y="155" text-anchor="middle" fill="light-dark(#a74b16, #ffb175)" font-family="monospace" font-size="17" font-weight="700">ID:TAB-01</text>
         <g fill="light-dark(#a74b16, #ffb175)"><text x="289" y="71" font-size="32" font-weight="750">CogniFlow</text>
-          <text x="289" y="100" lang="de" font-size="22" fill="light-dark(#5e546b, #c9bddb)">zeigt Ergebnisse an</text><text x="289" y="100" lang="en" opacity="0" font-size="22" fill="light-dark(#5e546b, #c9bddb)">displays results</text>
+          <text x="289" y="108" lang="de" font-size="22" fill="light-dark(#5e546b, #c9bddb)">zeigt Ergebnisse an</text><text x="289" y="108" lang="en" opacity="0" font-size="22" fill="light-dark(#5e546b, #c9bddb)">displays results</text>
         </g>
       </g>
     </g>
