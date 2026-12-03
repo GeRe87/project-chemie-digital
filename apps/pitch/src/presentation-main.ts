@@ -344,14 +344,6 @@ const referenceRails = Array.from(root.querySelectorAll<HTMLElement>("section > 
 const footerLayouts = new Map<HTMLElement, { section: HTMLElement; combined: boolean }>();
 for (const rail of referenceRails) {
   const section = rail.parentElement!;
-  const questionFooter = section.querySelector<HTMLElement>(
-    ':scope > [data-composition-region-container="footer"]:has(> [data-teaching-content-role="cd:guidingQuestion"]):has(> [data-teaching-content-role="cd:answerResource"])',
-  );
-  if (questionFooter) {
-    questionFooter.dataset.questionFooter = "";
-    questionFooter.prepend(rail);
-    continue;
-  }
   const observation = section.querySelector<HTMLElement>('[data-resource-id~="ex:l7-spread-observation"]');
   const stagedFooter = section.querySelector<HTMLElement>(
     '[data-lecture-takeaway][data-relation-path~="cd:revealAtStage"]',

@@ -50,6 +50,32 @@ class AnovaIntroTests(unittest.TestCase):
     def scene(self, number):
         return self.doc['scenes'][SCENE_ORDER.index(number)]
 
+    def test_authored_footer_is_bound_to_the_selected_layout_graph(self):
+        scene = self.scene('-pair-limits')
+        layout_graph = URIRef(GB + 'layout/level7-anova-intro-review')
+        self.assertEqual(scene["layout"], {
+            "footerBlockIds": ["ex:l7-pair-limits-item-3--block"],
+            "source": [{"resourceId": "ex:l7-scene-pair-limits", "relationPath": "cd:footerItem",
+                        "provenanceIds": [str(layout_graph)]}],
+        })
+        scene_id = EX["l7-scene-pair-limits"]
+        foreign_item = EX["l10-item-title-question"]
+        ref = CoursePathReference(str(EX["path-level7-anova-intro-review"]), GB + "paths/level7-anova-intro-review")
+        foreign_graph = self.ds.graph(URIRef(GB + "layout/level10-doe-i"))
+        foreign = (scene_id, CD.footerItem, foreign_item)
+        foreign_graph.add(foreign)
+        try:
+            self.assertEqual(compile_scene_document(self.ds, ref), self.doc)
+        finally:
+            foreign_graph.remove(foreign)
+        graph = self.ds.graph(layout_graph)
+        graph.add(foreign)
+        try:
+            with self.assertRaisesRegex(ValueError, "outside the selected scene"):
+                compile_scene_document(self.ds, ref)
+        finally:
+            graph.remove(foreign)
+
     def test_order_and_reuse(self):
         expected = [compact(review_scene(i))+'--scene' for i in SCENE_ORDER]
         self.assertEqual([s['id'] for s in self.doc['scenes']], expected)

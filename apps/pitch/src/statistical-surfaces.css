@@ -44,48 +44,48 @@ html:not(.print-pdf) body .reveal .slides section[data-composition]:has(> .scene
   position: static;
 }
 html:not(.print-pdf) body .reveal .slides
-  section[data-composition="visual-stage"]:is(.present, .scroll-page section):has(> [data-question-footer]) {
-  --pcd-question-footer-inset: 24px;
+  section[data-composition="visual-stage"]:is(.present, .scroll-page section):has(> [data-authored-footer]) {
+  --pcd-authored-footer-inset: 24px;
   display: grid !important;
-  grid-template-columns: var(--pcd-question-footer-inset) minmax(0, 1fr) var(--pcd-question-footer-inset);
+  grid-template-columns: var(--pcd-authored-footer-inset) minmax(0, 1fr) var(--pcd-authored-footer-inset);
   grid-template-rows: auto minmax(0, 1fr) auto !important;
   padding-inline: 0 !important;
   padding-block-end: 1.75rem !important;
 }
 @media screen and (max-width: 900px) and (orientation: portrait) {
-  html:not(.print-pdf) body.pcd-native-mobile .reveal .slides section:has(> [data-question-footer]) {
-    --pcd-question-footer-inset: .85rem;
+  html:not(.print-pdf) body.pcd-native-mobile .reveal .slides section:has(> [data-authored-footer]) {
+    --pcd-authored-footer-inset: .85rem;
   }
 }
-html:not(.print-pdf) .reveal .slides section:has(> [data-question-footer])
+html:not(.print-pdf) .reveal .slides section:has(> [data-authored-footer])
   > :is([data-composition-region="heading"], [data-composition-region-container="main"]) {
   grid-column: 2;
 }
-html:not(.print-pdf) .reveal .slides section:has(> [data-question-footer])
+html:not(.print-pdf) .reveal .slides section:has(> [data-authored-footer])
   > [data-composition-region-container="main"] {
   min-height: 0;
   overflow: auto;
 }
 html:not(.print-pdf) .reveal .slides section[data-composition]
-  > [data-composition-region-container="footer"][data-question-footer] {
+  > [data-composition-region-container="footer"][data-authored-footer] {
   display: grid;
   gap: .4rem;
   width: auto;
   max-width: none;
   margin-inline: 0;
-  padding-inline: var(--pcd-question-footer-inset);
+  padding-inline: var(--pcd-authored-footer-inset);
   align-self: end;
   justify-self: stretch;
   grid-column: 1 / -1;
 }
-html:not(.print-pdf) .reveal .slides section[data-composition] > [data-question-footer] > [data-teaching-content-role] {
+html:not(.print-pdf) .reveal .slides section[data-composition] > [data-authored-footer] > [data-teaching-content-role] {
   box-sizing: border-box;
   width: 100%;
   max-width: none;
   margin-inline: 0;
 }
-html:not(.print-pdf) [data-question-footer]
-  > [data-teaching-content-role="cd:answerResource"][aria-hidden="true"] {
+html:not(.print-pdf) [data-authored-footer]
+  > [data-teaching-content-role][aria-hidden="true"] {
   display: none !important;
 }
 .reveal .slides section[data-composition] .pcd-slide-footer > .pcd-footer-observation {

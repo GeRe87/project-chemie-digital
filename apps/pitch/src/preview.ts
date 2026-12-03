@@ -677,6 +677,17 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
     }
 
     const compositionRegions = new Map<string, MinimalElement>();
+    const authoredFooterPlacement = scene.layout
+      ? composition.placements.find(placement => placement.region === "footer")
+      : undefined;
+    const hasReferences = scene.blocks.some(block => block.kind === "media-reference" && block.mediaType === "text/html");
+    let referenceRail: MinimalElement | undefined;
+    const createReferenceRail = (parent: MinimalElement): MinimalElement => {
+      const rail = dom.createElement("footer");
+      rail.className = "scene-references";
+      parent.appendChild(rail);
+      return rail;
+    };
     const definitionPairs = resolveDefinitionFormulaPairs(scene);
     const formulaUnits = resolveFormulaLegendUnits(scene);
     const formulaUnitByStart = new Map(formulaUnits.map(unit => [unit[0]!.id, unit]));
@@ -698,10 +709,14 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
         region.setAttribute("data-composition-region-container", placement.region);
         compositionRegions.set(placement.region, region);
         section.appendChild(region);
+        if (scene.layout && placement.region === "footer") {
+          region.setAttribute("data-authored-footer", "");
+          sourceAttributes(region, scene.layout.source);
+          if (hasReferences) referenceRail = createReferenceRail(region);
+        }
       }
       return region;
     };
-    let referenceRail: MinimalElement | undefined;
     let optionalContent: MinimalElement | undefined;
     let formulaSupportParent: MinimalElement | undefined;
     const optionalParent = (block:SceneBlock): MinimalElement => {
@@ -753,11 +768,8 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
         continue;
       }
       if (block.kind === "media-reference" && block.mediaType === "text/html") {
-        if (!referenceRail) {
-          referenceRail = dom.createElement("footer");
-          referenceRail.className = "scene-references";
-          section.appendChild(referenceRail);
-        }
+        if (!referenceRail && authoredFooterPlacement) compositionParent(authoredFooterPlacement);
+        referenceRail ??= createReferenceRail(section);
         appendBlock(referenceRail, dom, block, headingId);
         continue;
       }

@@ -528,6 +528,8 @@ export interface Scene {
   readonly readingOrder: readonly string[];
   readonly narration?: string;
   readonly accessibility?: AccessibilityMetadata;
+  /** Authored placement of selected statement blocks, independent of their teaching role. */
+  readonly layout?: { readonly footerBlockIds: readonly string[]; readonly source: readonly SourceReference[] };
   /** Optional authored primary subject for orientation, independent of block layout. */
   readonly topic?: { readonly label: string; readonly source: readonly SourceReference[] };
 }
@@ -1145,5 +1147,16 @@ export function validateSceneDocument(document: unknown): asserts document is Sc
     validateSource(scene.source, `Scene ${scene.id} source`);
     validateBlocks(scene.blocks, `Scene ${scene.id}`, document.version);
     validateOrderedIds(scene.readingOrder, scene.blocks.map((block) => block.id), `Scene ${scene.id} readingOrder`);
+    if (scene.layout !== undefined) {
+      const layout = scene.layout;
+      if (layout.footerBlockIds.length === 0
+        || new Set(layout.footerBlockIds).size !== layout.footerBlockIds.length
+        || !layout.footerBlockIds.every(id => scene.blocks.some(block =>
+          block.id === id && block.kind === "prose" && block.intent?.kind === "explain"
+          && block.disclosure?.mode !== "optional"))) {
+        throw new SceneContractError(`Scene ${scene.id} layout requires distinct selected teaching statements and source references`);
+      }
+      validateSource(layout.source, `Scene ${scene.id} layout source`);
+    }
   }
 }

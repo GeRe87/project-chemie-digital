@@ -696,6 +696,20 @@ export function inferRevealCompositionPlan(scene: Scene): RevealCompositionPlan 
 
   const heading = isHeading(blocks[0]) ? blocks[0] : undefined;
   const body = heading ? blocks.slice(1) : blocks;
+  if (scene.layout) {
+    const footerIds = new Set(scene.layout.footerBlockIds);
+    const footer = body.filter(block => footerIds.has(block.id));
+    const [visual, ...remaining] = body.filter(block => !footerIds.has(block.id));
+    if (remaining.length || !visual || !(visual.kind === "diagram" || visual.kind === "chart"
+      || (visual.kind === "media-reference" && visual.mediaType?.startsWith("image/")))) {
+      throw new Error(`Scene ${scene.id}: authored footer requires one main visual`);
+    }
+    return {
+      kind: "visual-stage", profile: "diagram", mainCount: 1,
+      placements: [...placementsWithHeading(heading), placement(visual, "main", 0),
+        ...footer.map((block, index) => placement(block, "footer", index))],
+    };
+  }
   if(body.length===1&&body[0]?.kind==="chart"&&body[0].chartType==="observations"&&body[0].view==="moments")return {kind:"visual-stage",profile:"diagram",mainCount:1,placements:[...placementsWithHeading(heading),placement(body[0],"main",0)]};
   if (body.length === 4 && body[0]?.kind === "definition-list" && body[1]?.kind === "table" && body[2]?.kind === "list" && body[3]?.kind === "chart") {
     return { kind: "learning-stage", profile: "scenario-data-visual", mainCount: 2,

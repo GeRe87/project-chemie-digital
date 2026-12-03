@@ -1,0 +1,6 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+
+<https://w3id.org/project-chemie-digital/graph/layout/level7-anova-intro-review> {
+  ex:l7-scene-pair-limits cd:footerItem ex:l7-pair-limits-item-3 .
+}
