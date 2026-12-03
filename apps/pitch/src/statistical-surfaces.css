@@ -45,20 +45,47 @@ html:not(.print-pdf) body .reveal .slides section[data-composition]:has(> .scene
 }
 html:not(.print-pdf) body .reveal .slides
   section[data-composition="visual-stage"]:is(.present, .scroll-page section):has(> [data-question-footer]) {
+  --pcd-question-footer-inset: 24px;
   display: grid !important;
+  grid-template-columns: var(--pcd-question-footer-inset) minmax(0, 1fr) var(--pcd-question-footer-inset);
   grid-template-rows: auto minmax(0, 1fr) auto !important;
+  padding-inline: 0 !important;
   padding-block-end: 1.75rem !important;
+}
+@media screen and (max-width: 900px) and (orientation: portrait) {
+  html:not(.print-pdf) body.pcd-native-mobile .reveal .slides section:has(> [data-question-footer]) {
+    --pcd-question-footer-inset: .85rem;
+  }
+}
+html:not(.print-pdf) .reveal .slides section:has(> [data-question-footer])
+  > :is([data-composition-region="heading"], [data-composition-region-container="main"]) {
+  grid-column: 2;
 }
 html:not(.print-pdf) .reveal .slides section:has(> [data-question-footer])
   > [data-composition-region-container="main"] {
   min-height: 0;
   overflow: auto;
 }
-.reveal .slides section[data-composition] > [data-question-footer] {
+html:not(.print-pdf) .reveal .slides section[data-composition]
+  > [data-composition-region-container="footer"][data-question-footer] {
   display: grid;
   gap: .4rem;
+  width: auto;
   max-width: none;
+  margin-inline: 0;
   align-self: end;
+  justify-self: stretch;
+  grid-column: 1 / -1;
+}
+html:not(.print-pdf) [data-question-footer] > .scene-references {
+  margin-inline: var(--pcd-question-footer-inset);
+}
+html:not(.print-pdf) .reveal .slides section[data-composition] > [data-question-footer] > [data-teaching-content-role] {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
+  border-radius: 0;
 }
 html:not(.print-pdf) [data-question-footer]
   > [data-teaching-content-role="cd:answerResource"][aria-hidden="true"] {
