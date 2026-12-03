@@ -105,6 +105,11 @@ function mountSvgSteps(figure: HTMLElement, svg: SVGSVGElement): () => void {
       ["Dispatch pulse", "teaching-svg-pulse"],
       ["Delayed arrival", "teaching-svg-delayed"],
       ["Snap module", "teaching-svg-snap-module"],
+      ["Click popup", "teaching-svg-popup-step"],
+      ["Popup surface", "teaching-svg-popup-surface"],
+      ["Open cursor", "teaching-svg-popup-open-cursor"],
+      ["Close cursor", "teaching-svg-popup-close-cursor"],
+      ["Click ring", "teaching-svg-click-ring"],
     ]);
     const zoomCenter = opening.getAttribute("data-zoom-center");
     if (zoomCenter) {
@@ -126,6 +131,8 @@ function mountSvgSteps(figure: HTMLElement, svg: SVGSVGElement): () => void {
     regions[0].classList.add("is-visible");
   }
 
+  const popupSteps = build ? regions.filter(region => region.classList.contains("teaching-svg-popup-step")) : [];
+  let previousStep = 1;
   const update = (event: Event) => {
     const step = (event as CustomEvent<{step: number}>).detail.step;
     if (step > 1 && opening.classList.contains("teaching-svg-zoom-out")) {
@@ -140,6 +147,14 @@ function mountSvgSteps(figure: HTMLElement, svg: SVGSVGElement): () => void {
         region.classList.toggle("is-visible", visible);
       }
     });
+    for (const popup of popupSteps) {
+      const popupStep = regions.indexOf(popup) + 1;
+      popup.classList.toggle("is-opening", step === popupStep
+        && (previousStep === popupStep - 1 || (previousStep === step && popup.classList.contains("is-opening"))));
+      popup.classList.toggle("is-closing", step === popupStep + 1
+        && (previousStep === popupStep || (previousStep === step && popup.classList.contains("is-closing"))));
+    }
+    previousStep = step;
   };
   figure.addEventListener("pcd-presentation-step", update);
   return () => {

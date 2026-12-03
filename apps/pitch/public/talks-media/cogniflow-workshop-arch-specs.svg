@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 592" data-portrait-viewbox="0 0 385 753" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 596" data-portrait-viewbox="0 0 385 865" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
   <g>
     <title>Presentation build steps</title>
     <g>
-      <g transform="translate(59 50) scale(1)" data-portrait-transform="translate(24 34) scale(0.61)">
-        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="29" lang="de" font-weight="750">Beispiel: Ein Schritt für die Datenverarbeitung</text>
-        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="29" lang="en" opacity="0" font-weight="750">Example: a step for processing data</text>
-        <text x="0" y="34" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">Die Domain legt fest, was ein Schritt angeben muss.</text>
-        <text x="0" y="34" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">The domain defines what a step must declare.</text>
+      <g transform="translate(43 51) scale(1)" data-portrait-transform="translate(23 31) scale(0.68)">
+        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="32" lang="de" font-weight="750">Konkrete Schritte, generische Anschlüsse</text>
+        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="32" lang="en" opacity="0" font-weight="750">Concrete steps, generic ports</text>
+        <text x="0" y="32" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Die Verarbeitungsdomain gibt die Regeln für Anschlüsse vor.</text>
+        <text x="0" y="32" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">The processing domain defines the rules for ports.</text>
       </g>
-      <g transform="translate(982 24) scale(0.78)" data-portrait-transform="translate(292 79) scale(0.63)">
+      <g transform="translate(1032 27) scale(0.68)" data-portrait-transform="translate(296 62) scale(0.5)">
         <g data-svg-continuity-slot="arch-processing"/>
         <g data-svg-continuity-fallback="">
           <path d="M4 6q52-3 104 0l-1 75q-52 2-103 0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.8"/>
@@ -20,75 +20,115 @@
       </g>
     </g>
     <g>
-      <g transform="translate(60 144) scale(1)" data-portrait-transform="translate(24 174) scale(0.75)">
-        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="27" lang="de" font-weight="750">Regeln der Domain</text>
-        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="27" lang="en" opacity="0" font-weight="750">Domain rules</text>
+      <g transform="translate(405 236) scale(1)" data-portrait-transform="translate(58 279) scale(0.88)">
+        <path d="M0 0q154-3 308 0l-1 222q-154 2-307 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
+        <text x="17" y="37" fill="light-dark(#006e83, #61e3ed)" font-size="24" font-family="monospace" font-weight="650">traceFind</text>
+        <path d="M17 54q137-3 274 0" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+        <text x="17" y="90" fill="light-dark(#006e83, #61e3ed)" font-size="22" lang="de" font-weight="750">X · Vektor</text>
+        <text x="17" y="90" fill="light-dark(#006e83, #61e3ed)" font-size="22" lang="en" opacity="0" font-weight="750">X · vector</text>
+        <text x="160" y="90" fill="light-dark(#a33072, #ff9ed2)" font-size="22" lang="de" font-weight="750">Y · Vektor</text>
+        <text x="160" y="90" fill="light-dark(#a33072, #ff9ed2)" font-size="22" lang="en" opacity="0" font-weight="750">Y · vector</text>
+        <text x="17" y="152" fill="light-dark(#525267, #d9cce9)" font-size="19" lang="de">Ausgang</text>
+        <text x="17" y="152" fill="light-dark(#525267, #d9cce9)" font-size="19" lang="en" opacity="0">Output</text>
+        <text x="17" y="179" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="de" font-weight="750">Gruppenvektor</text>
+        <text x="17" y="179" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="en" opacity="0" font-weight="750">Group vector</text>
+        <circle cx="308" cy="174" r="4.2" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
       </g>
-      <g transform="translate(346 145) scale(1)" data-portrait-transform="translate(27 222) scale(0.77)">
-        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="24" lang="de" font-weight="750">Eingänge</text>
-        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="24" lang="en" opacity="0" font-weight="750">Inputs</text>
-      </g>
-      <g transform="translate(565 145) scale(1)" data-portrait-transform="translate(135 222) scale(0.77)">
-        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="24" lang="de" font-weight="750">Ausgänge</text>
-        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="24" lang="en" opacity="0" font-weight="750">Outputs</text>
-      </g>
-      <g transform="translate(780 145) scale(1)" data-portrait-transform="translate(247 222) scale(0.77)">
-        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="24" lang="de" font-weight="750">Parameter</text>
-        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="24" lang="en" opacity="0" font-weight="750">Parameters</text>
+      <g transform="translate(803 236) scale(1)" data-portrait-transform="translate(58 520) scale(0.88)">
+        <path d="M0 0q159-3 318 0l-1 222q-159 2-317 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.5"/>
+        <text x="17" y="37" fill="light-dark(#00704b, #7bf0ab)" font-size="24" font-family="monospace" font-weight="650">Peak Detector</text>
+        <path d="M17 54q142-3 284 0" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <text x="17" y="90" fill="light-dark(#006e83, #61e3ed)" font-size="22" lang="de" font-weight="750">X · Vektor</text>
+        <text x="17" y="90" fill="light-dark(#006e83, #61e3ed)" font-size="22" lang="en" opacity="0" font-weight="750">X · vector</text>
+        <text x="160" y="90" fill="light-dark(#a33072, #ff9ed2)" font-size="22" lang="de" font-weight="750">Y · Vektor</text>
+        <text x="160" y="90" fill="light-dark(#a33072, #ff9ed2)" font-size="22" lang="en" opacity="0" font-weight="750">Y · vector</text>
+        <text x="17" y="152" fill="light-dark(#525267, #d9cce9)" font-size="19" lang="de">Optionaler Eingang</text>
+        <text x="17" y="152" fill="light-dark(#525267, #d9cce9)" font-size="19" lang="en" opacity="0">Optional input</text>
+        <text x="17" y="179" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="de" font-weight="750">Gruppenvektor</text>
+        <text x="17" y="179" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="en" opacity="0" font-weight="750">Group vector</text>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <circle cx="0" cy="174" r="4.2" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+        </g>
+        <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+          <circle cx="318" cy="174" r="4.2" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+        </g>
       </g>
       <g data-portrait-transform="translate(0 0) scale(0)">
-        <path d="M341 163q378-4 735 0" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.6"/>
+        <path d="M821 463q2 10 0 20m-7-8 7 8 7-8" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.5"/>
+        <path d="M984 463q2 10 0 20m-7-8 7 8 7-8" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.5"/>
       </g>
-      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
-        <path d="M24 240q152-3 327 0" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.2"/>
+      <g transform="translate(811 507) scale(1)" data-portrait-transform="translate(61 753) scale(0.87)">
+        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="23" lang="de" font-weight="750">Peakposition</text>
+        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="23" lang="en" opacity="0" font-weight="750">Peak position</text>
+      </g>
+      <g transform="translate(973 507) scale(1)" data-portrait-transform="translate(61 803) scale(0.87)">
+        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="23" lang="de" font-weight="750">Peakfläche</text>
+        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="23" lang="en" opacity="0" font-weight="750">Peak area</text>
       </g>
     </g>
     <g>
-      <g transform="translate(59 245) scale(1)" data-portrait-transform="translate(24 294) scale(0.59)">
-        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="29" lang="de" font-weight="750">Konkrete Bausteine</text>
-        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="29" lang="en" opacity="0" font-weight="750">Concrete components</text>
-        <text x="0" y="34" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Die Spezifikation beschreibt den Schritt.</text>
-        <text x="0" y="34" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">The specification describes the step.</text>
-        <text x="0" y="61" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Der ausführbare Baustein setzt ihn um.</text>
-        <text x="0" y="61" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">The executable component implements it.</text>
+      <g transform="translate(43 119) scale(1)" data-portrait-transform="translate(58 109) scale(0.88)">
+        <path d="M0 0q132-3 264 0l-1 163q-132 2-263 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+        <text x="18" y="34" fill="light-dark(#673c9f, #d6b1ff)" font-size="24" lang="de" font-weight="750">Messdatei → Reader</text>
+        <text x="18" y="34" fill="light-dark(#673c9f, #d6b1ff)" font-size="24" lang="en" opacity="0" font-weight="750">Measurement file → reader</text>
+        <text x="18" y="64" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="de">Datenadapter</text>
+        <text x="18" y="64" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="en" opacity="0">Data adapters</text>
+        <circle cx="25" cy="97" r="5" fill="light-dark(#006e83, #61e3ed)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+        <text x="42" y="104" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="de" font-weight="750">Retentionszeit</text>
+        <text x="42" y="104" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="en" opacity="0" font-weight="750">Retention time</text>
+        <circle cx="25" cy="134" r="5" fill="light-dark(#a33072, #ff9ed2)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+        <text x="42" y="141" fill="light-dark(#a33072, #ff9ed2)" font-size="23" lang="de" font-weight="750">Intensität</text>
+        <text x="42" y="141" fill="light-dark(#a33072, #ff9ed2)" font-size="23" lang="en" opacity="0" font-weight="750">Intensity</text>
       </g>
-      <g transform="translate(102 369) scale(1)" data-portrait-transform="translate(27 368) scale(0.66)">
-        <text x="0" y="0" fill="light-dark(#006e83, #61e3ed)" font-size="26" font-family="monospace" font-weight="650">traceFind</text>
-        <g transform="translate(0 21)">
-          <path d="M0 16q92-2 180 0V43C189 43 189 34 200 34C223 34 223 73 200 73C189 73 189 64 180 64V90H0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.7"/>
-          <text x="18" y="44" fill="light-dark(#006e83, #61e3ed)" font-size="20" lang="de" font-weight="750">Ausgang</text>
-          <text x="18" y="44" fill="light-dark(#006e83, #61e3ed)" font-size="20" lang="en" opacity="0" font-weight="750">Output</text>
-          <text x="20" y="73" fill="light-dark(#006e83, #61e3ed)" font-size="20" font-family="monospace" font-weight="650">EIC</text>
-        </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M307 216h25v-61h523v81m-398-81v81" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="3"/>
+        <path d="M307 253h54v-58h87m18 0h380m18 0h89v41m-401-41v41" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="3"/>
+        <path d="M451 229l6 7 6-7m386 0 6 7 6-7" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
+        <path d="M546 229l6 7 6-7m389 0 6 7 6-7" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.5"/>
       </g>
-      <g transform="translate(733 369) scale(1)" data-portrait-transform="translate(187 492) scale(0.66)">
-        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="24" font-family="monospace" font-weight="650">Peak Detector</text>
-        <g transform="translate(0 21)">
-          <path d="M0 16q90-2 180 0V90H0V64C9 64 9 73 20 73C43 73 43 34 20 34C9 34 9 43 0 43Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.7"/>
-          <text x="54" y="44" fill="light-dark(#00704b, #7bf0ab)" font-size="20" lang="de" font-weight="750">Eingang</text>
-          <text x="54" y="44" fill="light-dark(#00704b, #7bf0ab)" font-size="20" lang="en" opacity="0" font-weight="750">Input</text>
-          <text x="56" y="73" fill="light-dark(#00704b, #7bf0ab)" font-size="20" font-family="monospace" font-weight="650">EIC</text>
-        </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <path d="M58 194h-36v63h83v22m-83-22v241h83v22" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.6"/>
+        <path d="M58 227h-22v21m0 18v6h159v7m-159-7v216m0 18v7h159v7" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.6"/>
+        <path d="M99 274l6 5 6-5m-12 241 6 5 6-5" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.2"/>
+        <path d="M189 274l6 5 6-5m-12 241 6 5 6-5" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.2"/>
+      </g>
+      <g transform="translate(405 236) scale(1)" data-portrait-transform="translate(58 279) scale(0.88)">
+        <text x="17" y="118" fill="light-dark(#006e83, #61e3ed)" font-size="20" lang="de">Retentionszeit</text>
+        <text x="17" y="118" fill="light-dark(#006e83, #61e3ed)" font-size="20" lang="en" opacity="0">Retention time</text>
+        <text x="160" y="118" fill="light-dark(#a33072, #ff9ed2)" font-size="20" lang="de">Intensität</text>
+        <text x="160" y="118" fill="light-dark(#a33072, #ff9ed2)" font-size="20" lang="en" opacity="0">Intensity</text>
+      </g>
+      <g transform="translate(803 236) scale(1)" data-portrait-transform="translate(58 520) scale(0.88)">
+        <text x="17" y="118" fill="light-dark(#006e83, #61e3ed)" font-size="20" lang="de">Retentionszeit</text>
+        <text x="17" y="118" fill="light-dark(#006e83, #61e3ed)" font-size="20" lang="en" opacity="0">Retention time</text>
+        <text x="160" y="118" fill="light-dark(#a33072, #ff9ed2)" font-size="20" lang="de">Intensität</text>
+        <text x="160" y="118" fill="light-dark(#a33072, #ff9ed2)" font-size="20" lang="en" opacity="0">Intensity</text>
       </g>
     </g>
     <g>
       <g data-portrait-transform="translate(0 0) scale(0)">
-        <path d="M374 441q151 -4 302 0m-11-8 11 8-11 8" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3"/>
+        <path d="M720 410q38 -4 77 0m-11-8 11 8-11 8" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="3"/>
       </g>
       <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
-        <path d="M176 444q2 27 0 55m-7-8 7 8 7-8" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.5"/>
+        <path d="M329 432h24q8 0 8 8v225q0 8-8 8h-14m5-5-5 5 5 5" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.6"/>
       </g>
-      <g transform="translate(407 420) scale(1)" data-portrait-transform="translate(56 461) scale(0.76)">
-        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="27" lang="de" font-weight="750">EIC → EIC</text>
-        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="27" lang="en" opacity="0" font-weight="750">EIC → EIC</text>
+      <g transform="translate(405 236) scale(1)" data-portrait-transform="translate(58 279) scale(0.88)">
+        <text x="17" y="207" fill="light-dark(#a94b18, #ffb479)" font-size="20" lang="de">Gruppen in Retentionszeit</text>
+        <text x="17" y="207" fill="light-dark(#a94b18, #ffb479)" font-size="20" lang="en" opacity="0">Groups in retention time</text>
       </g>
-      <g transform="translate(58 551) scale(1)" data-portrait-transform="translate(24 650) scale(0.67)">
-        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="25" lang="de" font-weight="750">Passende Anschlüsse lassen sich verbinden.</text>
-        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="25" lang="en" opacity="0" font-weight="750">Matching ports can be connected.</text>
-        <text x="0" y="28" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="de">Der gemeinsame Vertrag hält den Austausch nachvollziehbar.</text>
-        <text x="0" y="28" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="en" opacity="0">The shared contract makes the exchange traceable.</text>
+      <g transform="translate(803 236) scale(1)" data-portrait-transform="translate(58 520) scale(0.88)">
+        <text x="17" y="207" fill="light-dark(#a94b18, #ffb479)" font-size="20" lang="de">Gruppen in Retentionszeit</text>
+        <text x="17" y="207" fill="light-dark(#a94b18, #ffb479)" font-size="20" lang="en" opacity="0">Groups in retention time</text>
       </g>
-      <g transform="translate(1008 499) scale(0.86)" data-portrait-transform="translate(291 680) scale(0.54)">
+      <g transform="translate(811 533) scale(1)" data-portrait-transform="translate(61 772) scale(0.87)">
+        <text x="0" y="0" fill="light-dark(#525267, #d9cce9)" font-size="19" lang="de">auf der Zeitachse</text>
+        <text x="0" y="0" fill="light-dark(#525267, #d9cce9)" font-size="19" lang="en" opacity="0">on the time axis</text>
+      </g>
+      <g transform="translate(973 533) scale(1)" data-portrait-transform="translate(61 822) scale(0.87)">
+        <text x="0" y="0" fill="light-dark(#525267, #d9cce9)" font-size="19" lang="de">Intensität über Zeit</text>
+        <text x="0" y="0" fill="light-dark(#525267, #d9cce9)" font-size="19" lang="en" opacity="0">intensity over time</text>
+      </g>
+      <g transform="translate(43 504) scale(0.71)" data-portrait-transform="translate(290 770) scale(0.55)">
         <g data-svg-continuity-source="arch-connection">
           <g transform="translate(1 1) scale(.33 .66)">
             <path d="M0 16q92-2 180 0V43C189 43 189 34 200 34C223 34 223 73 200 73C189 73 189 64 180 64V90H0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.7"/>
@@ -97,6 +137,10 @@
             </g>
           </g>
         </g>
+      </g>
+      <g transform="translate(166 542) scale(1)" data-portrait-transform="translate(61 851) scale(0.74)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="27" lang="de" font-weight="750">Der Kontext wandert mit den Daten.</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="27" lang="en" opacity="0" font-weight="750">Context travels with the data.</text>
       </g>
     </g>
   </g>
