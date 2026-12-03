@@ -24,8 +24,12 @@
     ex:l10-step-esi a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 3 ;
-        cd:usesResource ex:l10-heading-esi, ex:l10-media-esi, ex:l10-reference-17 ;
-        cd:usesScene ex:l10-scene-esi .
+        cd:usesResource ex:l10-heading-esi, ex:l10-media-esi, ex:l10-reference-17, ex:l10-question-esi, ex:l10-answer-esi ;
+        cd:usesScene ex:l10-scene-esi ;
+        cd:guidingQuestion ex:l10-question-esi ;
+        cd:guidingQuestionAnswerStep ex:l10-step-esi ;
+        cd:answersGuidingQuestion ex:l10-question-esi ;
+        cd:answerResource ex:l10-answer-esi .
 
     ex:l10-step-process a cd:PathStep ;
         cd:authoredResource true ;

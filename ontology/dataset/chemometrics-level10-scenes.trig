@@ -95,13 +95,31 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-17 .
 
+    ex:l10-item-esi-question a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l10-question-esi .
+
+    ex:l10-item-esi-answer a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 5 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l10-answer-esi ;
+        cd:revealAtStage 3 ;
+        cd:revealOn ex:l10-media-esi .
+
     ex:l10-scene-esi a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l10-topic ;
-        cd:hasSceneItem ex:l10-item-esi-heading, ex:l10-item-esi-media, ex:l10-item-esi-reference-17 ;
+        cd:hasSceneItem ex:l10-item-esi-heading, ex:l10-item-esi-media, ex:l10-item-esi-reference-17, ex:l10-item-esi-question, ex:l10-item-esi-answer ;
         cd:hasSource ex:l10-source-17, ex:l10-source-teaching ;
         cd:narration "The spray voltage acts at the capillary and the desolvation temperature acts in the drying region. Measure signal-to-noise for a fixed target ion at fixed analyte concentration and acquisition settings. This response is distinct from a calibration slope."@en ;
-        cd:teachingSceneType cd:InterpretationSlide .
+        cd:teachingSceneType cd:UseCaseSlide .
 
     ex:l10-item-process-heading a cd:SceneItem ;
         cd:authoredResource true ;
