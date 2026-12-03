@@ -94,7 +94,7 @@ class PresentationCollectionTest(unittest.TestCase):
             "Spezifikationen machen es konkret",
             "Was Partner davon haben",
         ])
-        for (_, media), detail in zip(architecture, ["Semantics First", "wedding ring", "several domains",
+        for (_, media), detail in zip(architecture, ["Semantics First", "Coupling K1", "several domains",
                                                     "data adapters", "foundation for FAIR"]):
             self.assertTrue(media["uri"].endswith("?stages=build"))
             self.assertIn(detail, media["translations"]["en"])

@@ -25,40 +25,74 @@
         <g transform="translate(45 69) scale(1)" data-portrait-transform="translate(25 38) scale(0.75)">
           <path d="M0 0q222-3 445 0l-1 430q-222 2-444 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.5"/>
           <path d="M17 343q199-3 412 0" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.8"/>
-          <g transform="translate(107 33) scale(1.23)">
-            <circle cx="92" cy="54" r="30" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
-            <path d="M81 57q10 12 21 0" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.1"/>
-            <circle cx="82" cy="49" r="1.3" fill="light-dark(#302445, #f0e2ff)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
-            <circle cx="102" cy="49" r="1.3" fill="light-dark(#302445, #f0e2ff)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
-            <path d="M72 30q6-17 19-11m-2 5q8-11 20-5" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="3"/>
-            <path d="M91 85l1 73m0 0-35 47-14 3m49-50q16 26 38 51h13" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="4.4"/>
-            <path d="M91 96q-15 19-44 27l-20-15m64-12q25 12 41 3l20-19" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="4.0"/>
-          </g>
           <g>
-            <title>Comic emphasis</title>
-            <circle cx="141" cy="167" r="16" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
-            <circle cx="294" cy="131" r="16" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
-            <path d="M123 166l-13 4m30-23-4-12m174-12 15-6m-15 17 15 6" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.7"/>
-            <path d="M137 171q7-15 13-4m138-36q8-14 14-3" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.2"/>
+            <title>Snap module</title>
+            <path d="M24 232q196-4 397 0m-397 14q196-4 397 0" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.5"/>
+            <path d="M34 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+            <path d="M58 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+            <path d="M82 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+            <path d="M106 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+            <path d="M130 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+            <path d="M154 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+            <path d="M178 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+            <path d="M202 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+            <path d="M226 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+            <path d="M250 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+            <path d="M274 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+            <path d="M298 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+            <path d="M322 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+            <path d="M346 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+            <path d="M370 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+            <path d="M394 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+            <path d="M418 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+            <g transform="translate(21 133)">
+              <path d="M3 73v-26l15-4 1-27h40v19q27-2 41 13v25Z" fill="light-dark(#ffae9f, #67313a)" stroke="light-dark(#9f3037, #ff9c9b)" stroke-width="3.1"/>
+              <path d="M13 16q24-8 51 0m-4 19 2-14h13l2 17M10 73h99v9H8Z" fill="light-dark(#ffae9f, #67313a)" stroke="light-dark(#9f3037, #ff9c9b)" stroke-width="2.6"/>
+              <path d="M27 25q12-3 24 0l-1 20q-12 2-23 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#9f3037, #ff9c9b)" stroke-width="2"/>
+              <path d="M15 76l-14 8m105-8h14" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.5"/>
+              <circle cx="28" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+              <circle cx="28" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+              <circle cx="78" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+              <circle cx="78" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+            </g>
+            <g transform="translate(157 133)">
+              <path d="M0 30q56-3 112 0l-1 45q-56 2-111 0Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.9"/>
+              <path d="M4 35q54-9 103-1m-83 5v27m31-27v27m32-27v27" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.1"/>
+              <path d="M0 75h112v7H0Zm0 4h-12m124-1h12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.3"/>
+              <circle cx="25" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+              <circle cx="25" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+              <circle cx="86" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+              <circle cx="86" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+            </g>
+            <g transform="translate(293 133)">
+              <path d="M0 30q56-3 112 0l-1 45q-56 2-111 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.9"/>
+              <path d="M4 35q54-9 103-1m-83 5v27m31-27v27m32-27v27" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.1"/>
+              <path d="M0 75h112v7H0Zm0 4h-12m124-1h12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.3"/>
+              <circle cx="25" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+              <circle cx="25" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+              <circle cx="86" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+              <circle cx="86" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+            </g>
+            <path d="M141 212h4" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.6"/>
           </g>
-          <text x="18" y="379" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="de" font-weight="750">Ein Mensch hat zwei Hände.</text>
-          <text x="18" y="379" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="en" opacity="0" font-weight="750">A person has two hands.</text>
-          <text x="18" y="410" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="de">Das ist die allgemeine Beschreibung.</text>
-          <text x="18" y="410" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="en" opacity="0">That is the general description.</text>
+          <text x="18" y="379" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="de" font-weight="750">Ein Zug hat Wagen.</text>
+          <text x="18" y="379" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="en" opacity="0" font-weight="750">A train has cars.</text>
+          <text x="18" y="410" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="de">Hier sind es zwei Wagen und eine Lok.</text>
+          <text x="18" y="410" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="en" opacity="0">This one has two cars and an engine.</text>
         </g>
       </g>
       <g transform="translate(530 72) scale(1)" data-portrait-transform="translate(18 390) scale(0.56)">
         <text x="12" y="53" fill="light-dark(#006e83, #61e3ed)" font-size="22" lang="de" font-weight="750">Konzept</text>
         <text x="12" y="53" fill="light-dark(#006e83, #61e3ed)" font-size="22" lang="en" opacity="0" font-weight="750">Concept</text>
-        <path d="M86 117v61m-6-9 6 9 6-9" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.8"/>
-        <text x="122" y="151" fill="light-dark(#006e83, #61e3ed)" font-size="19" lang="de" text-anchor="middle">hat 2</text>
-        <text x="122" y="151" fill="light-dark(#006e83, #61e3ed)" font-size="19" lang="en" opacity="0" text-anchor="middle">has 2</text>
+        <path d="M86 117v66m-6-9 6 9 6-9" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.8"/>
+        <text x="113" y="153" fill="light-dark(#006e83, #61e3ed)" font-size="19" lang="de" text-anchor="middle">hat</text>
+        <text x="113" y="153" fill="light-dark(#006e83, #61e3ed)" font-size="19" lang="en" opacity="0" text-anchor="middle">has</text>
         <path d="M12 75q74-3 148 0l-1 42q-74 2-147 0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
-        <text x="86.0" y="103" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="de" text-anchor="middle" font-weight="750">Mensch</text>
-        <text x="86.0" y="103" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="en" opacity="0" text-anchor="middle" font-weight="750">Person</text>
-        <path d="M12 178q74-3 148 0l-1 42q-74 2-147 0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
-        <text x="86.0" y="206" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="de" text-anchor="middle" font-weight="750">Hand</text>
-        <text x="86.0" y="206" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="en" opacity="0" text-anchor="middle" font-weight="750">Hand</text>
+        <text x="86.0" y="103" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="de" text-anchor="middle" font-weight="750">Zug</text>
+        <text x="86.0" y="103" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="en" opacity="0" text-anchor="middle" font-weight="750">Train</text>
+        <path d="M12 183q74-3 148 0l-1 42q-74 2-147 0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
+        <text x="86.0" y="211" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="de" text-anchor="middle" font-weight="750">Wagen</text>
+        <text x="86.0" y="211" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="en" opacity="0" text-anchor="middle" font-weight="750">Car</text>
       </g>
     </g>
     <g>
@@ -67,34 +101,51 @@
         <g transform="translate(45 69) scale(1)" data-portrait-transform="translate(25 38) scale(0.75)">
           <path d="M0 0q222-3 445 0l-1 430q-222 2-444 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.5"/>
           <path d="M17 343q199-3 412 0" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.8"/>
-          <g transform="translate(65 33) scale(1.14)">
-            <path d="M116 222q-13-24-26-47l-24-29q-9-13 2-22 8-7 17 3l22 17-11-79q-2-14 10-17 11-2 15 13l16 51-4-78q0-15 13-16 12-1 14 14l9 76 9-67q2-14 14-13 13 1 11 17l-3 72 13-47q4-11 14-8 12 4 7 19l-15 63q-4 37-31 69l-4 34h-57Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="3.3"/>
-            <path d="M111 153q29 1 52 38m29-74q-5 24-20 41m31-85-24-2m-11-2-30 1m-20 14-18 4" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.9"/>
-          </g>
+          <path d="M24 247q196-4 397 0m-397 14q196-4 397 0" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.5"/>
+          <path d="M34 248l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M58 248l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M82 248l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M106 248l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M130 248l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M154 248l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M178 248l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M202 248l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M226 248l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M250 248l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M274 248l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M298 248l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M322 248l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M346 248l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M370 248l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M394 248l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M418 248l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M26 112q61-4 125 0v103q-68 5-125 0Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="3.5"/>
+          <path d="M294 112q66-4 125 0v103q-67 4-125 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3.5"/>
+          <path d="M44 131h90m-89 16h90m174-16h91m-90 16h91" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.1"/>
+          <circle cx="72" cy="235" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+          <circle cx="372" cy="235" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+          <path d="M151 191q29 2 49-6h20m73 6q-23 4-44-5h-21" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="5.2"/>
           <g>
-            <title>Comic motion</title>
-            <path d="M288 100q-7-27-17-23m4 10-4-10 11 2" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.8"/>
-            <text x="297" y="111" fill="light-dark(#673c9f, #d6b1ff)" font-size="26" lang="de" font-weight="750">Ringfinger</text>
-            <text x="297" y="111" fill="light-dark(#673c9f, #d6b1ff)" font-size="26" lang="en" opacity="0" font-weight="750">Ring finger</text>
+            <title>Comic emphasis</title>
+            <path d="M203 176q22-5 41 3l-5 18q-19 4-37-4Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="3.5"/>
+            <circle cx="222" cy="187" r="4" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+            <path d="M204 149l-6-12m25 10v-14m17 18 9-12" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.5"/>
           </g>
-          <text x="18" y="379" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="de" font-weight="750">Eine Hand hat fünf Finger.</text>
-          <text x="18" y="379" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="en" opacity="0" font-weight="750">A hand has five fingers.</text>
-          <text x="18" y="410" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="de">Einer davon heißt Ringfinger.</text>
-          <text x="18" y="410" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="en" opacity="0">One of them is called the ring finger.</text>
+          <text x="176" y="106" fill="light-dark(#a94b18, #ffb479)" font-size="27" lang="de" font-weight="750">Kupplung</text>
+          <text x="176" y="106" fill="light-dark(#a94b18, #ffb479)" font-size="27" lang="en" opacity="0" font-weight="750">Coupling</text>
+          <text x="18" y="379" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="de" font-weight="750">Wagen haben Kupplungen.</text>
+          <text x="18" y="379" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="en" opacity="0" font-weight="750">Cars have couplings.</text>
+          <text x="18" y="410" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="de">Mit einer Kupplung lassen sich zwei Wagen verbinden.</text>
+          <text x="18" y="410" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="en" opacity="0">A coupling can link two cars.</text>
         </g>
       </g>
       <g transform="translate(530 72) scale(1)" data-portrait-transform="translate(18 390) scale(0.56)">
-        <path d="M86 220v58m-6-9 6 9 6-9M86 388v-68m-6 10 6-10 6 10" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.8"/>
-        <text x="122" y="255" fill="light-dark(#006e83, #61e3ed)" font-size="19" lang="de" text-anchor="middle">hat 5</text>
-        <text x="122" y="255" fill="light-dark(#006e83, #61e3ed)" font-size="19" lang="en" opacity="0" text-anchor="middle">has 5</text>
-        <text x="123" y="356" fill="light-dark(#006e83, #61e3ed)" font-size="19" lang="de" text-anchor="middle">ist ein</text>
-        <text x="123" y="356" fill="light-dark(#006e83, #61e3ed)" font-size="19" lang="en" opacity="0" text-anchor="middle">is a</text>
-        <path d="M12 278q74-3 148 0l-1 42q-74 2-147 0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
-        <text x="86.0" y="306" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="de" text-anchor="middle" font-weight="750">Finger</text>
-        <text x="86.0" y="306" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="en" opacity="0" text-anchor="middle" font-weight="750">Finger</text>
-        <path d="M12 388q74-3 148 0l-1 42q-74 2-147 0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
-        <text x="86.0" y="416" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="de" text-anchor="middle" font-weight="750">Ringfinger</text>
-        <text x="86.0" y="416" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="en" opacity="0" text-anchor="middle" font-weight="750">Ring finger</text>
+        <path d="M86 225v83m-6-9 6 9 6-9" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.8"/>
+        <text x="113" y="269" fill="light-dark(#006e83, #61e3ed)" font-size="19" lang="de" text-anchor="middle">hat</text>
+        <text x="113" y="269" fill="light-dark(#006e83, #61e3ed)" font-size="19" lang="en" opacity="0" text-anchor="middle">has</text>
+        <path d="M12 308q74-3 148 0l-1 42q-74 2-147 0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
+        <text x="86.0" y="336" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="de" text-anchor="middle" font-weight="750">Kupplung</text>
+        <text x="86.0" y="336" fill="light-dark(#006e83, #61e3ed)" font-size="23" lang="en" opacity="0" text-anchor="middle" font-weight="750">Coupling</text>
       </g>
     </g>
     <g>
@@ -103,115 +154,169 @@
         <g transform="translate(45 69) scale(1)" data-portrait-transform="translate(25 38) scale(0.75)">
           <path d="M0 0q222-3 445 0l-1 430q-222 2-444 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.5"/>
           <path d="M17 343q199-3 412 0" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.8"/>
-          <g transform="translate(22 69) scale(.92)">
-            <circle cx="92" cy="54" r="30" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
-            <path d="M81 57q10 12 21 0" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.1"/>
-            <circle cx="82" cy="49" r="1.3" fill="light-dark(#302445, #f0e2ff)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
-            <circle cx="102" cy="49" r="1.3" fill="light-dark(#302445, #f0e2ff)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
-            <path d="M72 30q6-17 19-11m-2 5q8-11 20-5" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="3"/>
-            <path d="M91 85l1 73m0 0-35 47-14 3m49-50q16 26 38 51h13" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="4.4"/>
-            <path d="M91 97q-31 31-52 31m53-31q34 9 56-23" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="4.0"/>
+          <path d="M24 232q196-4 397 0m-397 14q196-4 397 0" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.5"/>
+          <path d="M34 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M58 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M82 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M106 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M130 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M154 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M178 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M202 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M226 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M250 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M274 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M298 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M322 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M346 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M370 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M394 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <path d="M418 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+          <g transform="translate(21 133)">
+            <path d="M3 73v-26l15-4 1-27h40v19q27-2 41 13v25Z" fill="light-dark(#ffae9f, #67313a)" stroke="light-dark(#9f3037, #ff9c9b)" stroke-width="3.1"/>
+            <path d="M13 16q24-8 51 0m-4 19 2-14h13l2 17M10 73h99v9H8Z" fill="light-dark(#ffae9f, #67313a)" stroke="light-dark(#9f3037, #ff9c9b)" stroke-width="2.6"/>
+            <path d="M27 25q12-3 24 0l-1 20q-12 2-23 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#9f3037, #ff9c9b)" stroke-width="2"/>
+            <path d="M15 76l-14 8m105-8h14" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.5"/>
+            <circle cx="28" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+            <circle cx="28" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+            <circle cx="78" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+            <circle cx="78" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
           </g>
-          <text x="61" y="291" fill="light-dark(#673c9f, #d6b1ff)" font-size="27" lang="de" font-weight="750">Gerrit</text>
-          <text x="61" y="291" fill="light-dark(#673c9f, #d6b1ff)" font-size="27" lang="en" opacity="0" font-weight="750">Gerrit</text>
-          <g transform="translate(193 38) scale(.96)">
-            <path d="M116 222q-13-24-26-47l-24-29q-9-13 2-22 8-7 17 3l22 17-11-79q-2-14 10-17 11-2 15 13l16 51-4-78q0-15 13-16 12-1 14 14l9 76 9-67q2-14 14-13 13 1 11 17l-3 72 13-47q4-11 14-8 12 4 7 19l-15 63q-4 37-31 69l-4 34h-57Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="3.3"/>
-            <path d="M111 153q29 1 52 38m29-74q-5 24-20 41m31-85-24-2m-11-2-30 1m-20 14-18 4" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.9"/>
-            <g>
-              <title>Comic emphasis</title>
-              <path d="M173 82l28 3-2 10-27-3Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.7"/>
-              <path d="M202 81l25-13m-13 18 15 1m-37-12 8-20" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.6"/>
-            </g>
+          <g transform="translate(157 133)">
+            <path d="M0 30q56-3 112 0l-1 45q-56 2-111 0Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.9"/>
+            <path d="M4 35q54-9 103-1m-83 5v27m31-27v27m32-27v27" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.1"/>
+            <path d="M0 75h112v7H0Zm0 4h-12m124-1h12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.3"/>
+            <circle cx="25" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+            <circle cx="25" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+            <circle cx="86" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+            <circle cx="86" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
           </g>
-          <path d="M165 136q35-25 55-12" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.1"/>
-          <text x="18" y="379" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="de" font-weight="750">Dieser Mensch ist Gerrit.</text>
-          <text x="18" y="379" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="en" opacity="0" font-weight="750">This person is Gerrit.</text>
-          <text x="18" y="410" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="de">An seinem Ringfinger trägt er einen Ehering.</text>
-          <text x="18" y="410" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="en" opacity="0">He wears a wedding ring on his ring finger.</text>
+          <g transform="translate(311 133)">
+            <path d="M0 30q56-3 112 0l-1 45q-56 2-111 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.9"/>
+            <path d="M4 35q54-9 103-1m-83 5v27m31-27v27m32-27v27" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.1"/>
+            <path d="M0 75h112v7H0Zm0 4h-12m124-1h12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.3"/>
+            <circle cx="25" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+            <circle cx="25" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+            <circle cx="86" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+            <circle cx="86" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+          </g>
+          <path d="M141 212h4" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.6"/>
+          <text x="51" y="281" fill="light-dark(#9f3037, #ff9c9b)" font-size="22" lang="de" font-weight="750">Lok</text>
+          <text x="51" y="281" fill="light-dark(#9f3037, #ff9c9b)" font-size="22" lang="en" opacity="0" font-weight="750">Engine</text>
+          <text x="171" y="281" fill="light-dark(#1f59bf, #91baff)" font-size="22" lang="de" font-weight="750">Wagen A</text>
+          <text x="171" y="281" fill="light-dark(#1f59bf, #91baff)" font-size="22" lang="en" opacity="0" font-weight="750">Car A</text>
+          <text x="332" y="281" fill="light-dark(#00704b, #7bf0ab)" font-size="22" lang="de" font-weight="750">Wagen B</text>
+          <text x="332" y="281" fill="light-dark(#00704b, #7bf0ab)" font-size="22" lang="en" opacity="0" font-weight="750">Car B</text>
+          <text x="18" y="379" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="de" font-weight="750">Das ist der rote Zug.</text>
+          <text x="18" y="379" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="en" opacity="0" font-weight="750">This is the red train.</text>
+          <text x="18" y="410" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="de">Zu ihm gehören Wagen A und Wagen B.</text>
+          <text x="18" y="410" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="en" opacity="0">Car A and Car B belong to it.</text>
         </g>
       </g>
       <g transform="translate(530 72) scale(1)" data-portrait-transform="translate(18 390) scale(0.56)">
-        <text x="280" y="53" fill="light-dark(#673c9f, #d6b1ff)" font-size="22" lang="de" font-weight="750">Spezifikation</text>
-        <text x="280" y="53" fill="light-dark(#673c9f, #d6b1ff)" font-size="22" lang="en" opacity="0" font-weight="750">Specification</text>
-        <path d="M280 96H160m10-6-10 6 10 6" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.7"/>
-        <text x="220" y="84" fill="light-dark(#673c9f, #d6b1ff)" font-size="19" lang="de" text-anchor="middle">ist ein</text>
-        <text x="220" y="84" fill="light-dark(#673c9f, #d6b1ff)" font-size="19" lang="en" opacity="0" text-anchor="middle">is a</text>
-        <path d="M309 117q-32 31-32 60v191q0 12 13 20m-10-4 10 4-5-9" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.7"/>
-        <text x="289" y="262" fill="light-dark(#673c9f, #d6b1ff)" font-size="20" lang="de">hat</text>
-        <text x="289" y="262" fill="light-dark(#673c9f, #d6b1ff)" font-size="20" lang="en" opacity="0">has</text>
-        <path d="M217 407h-57m9-6-9 6 9 6M403 407h61m-9-6 9 6-9 6" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.7"/>
-        <text x="189" y="394" fill="light-dark(#673c9f, #d6b1ff)" font-size="17" lang="de" text-anchor="middle">ist ein</text>
-        <text x="189" y="394" fill="light-dark(#673c9f, #d6b1ff)" font-size="17" lang="en" opacity="0" text-anchor="middle">is a</text>
-        <text x="435" y="394" fill="light-dark(#673c9f, #d6b1ff)" font-size="18" lang="de" text-anchor="middle">trägt</text>
-        <text x="435" y="394" fill="light-dark(#673c9f, #d6b1ff)" font-size="18" lang="en" opacity="0" text-anchor="middle">wears</text>
-        <path d="M280 75q72-3 144 0l-1 42q-72 2-143 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
-        <text x="352.0" y="103" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="de" text-anchor="middle" font-weight="750">Gerrit</text>
-        <text x="352.0" y="103" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="en" opacity="0" text-anchor="middle" font-weight="750">Gerrit</text>
-        <path d="M217 388q93-3 186 0l-1 42q-93 2-185 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
-        <text x="310.0" y="416" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="de" text-anchor="middle" font-weight="750">Gerrits Ringfinger</text>
-        <text x="310.0" y="416" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="en" opacity="0" text-anchor="middle" font-weight="750">Gerrit’s ring finger</text>
-        <path d="M464 388q72-3 145 0l-1 42q-72 2-144 0Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.5"/>
-        <text x="536.5" y="416" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="de" text-anchor="middle" font-weight="750">Ehering</text>
-        <text x="536.5" y="416" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="en" opacity="0" text-anchor="middle" font-weight="750">Wedding ring</text>
+        <text x="278" y="53" fill="light-dark(#673c9f, #d6b1ff)" font-size="22" lang="de" font-weight="750">Spezifikation</text>
+        <text x="278" y="53" fill="light-dark(#673c9f, #d6b1ff)" font-size="22" lang="en" opacity="0" font-weight="750">Specification</text>
+        <path d="M341 96H160m10-6-10 6 10 6" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.7"/>
+        <text x="249" y="84" fill="light-dark(#673c9f, #d6b1ff)" font-size="19" lang="de" text-anchor="middle">ist ein</text>
+        <text x="249" y="84" fill="light-dark(#673c9f, #d6b1ff)" font-size="19" lang="en" opacity="0" text-anchor="middle">is a</text>
+        <path d="M414 117v47H311v58m-6-9 6 9 6-9M414 164h102v58m-6-9 6 9 6-9" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.7"/>
+        <text x="426" y="151" fill="light-dark(#673c9f, #d6b1ff)" font-size="20" lang="de">hat</text>
+        <text x="426" y="151" fill="light-dark(#673c9f, #d6b1ff)" font-size="20" lang="en" opacity="0">has</text>
+        <path d="M239 243h-32q-10 0-10-10v-20q0-9-9-9h-28m9-6-9 6 9 6" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.7"/>
+        <text x="172" y="187" fill="light-dark(#1f59bf, #91baff)" font-size="17" lang="de">ist ein</text>
+        <text x="172" y="187" fill="light-dark(#1f59bf, #91baff)" font-size="17" lang="en" opacity="0">is a</text>
+        <path d="M341 75q73-3 146 0l-1 42q-73 2-145 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+        <text x="414.0" y="103" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="de" text-anchor="middle" font-weight="750">Roter Zug</text>
+        <text x="414.0" y="103" fill="light-dark(#673c9f, #d6b1ff)" font-size="23" lang="en" opacity="0" text-anchor="middle" font-weight="750">Red train</text>
+        <path d="M239 222q72-3 144 0l-1 42q-72 2-143 0Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.5"/>
+        <text x="311.0" y="250" fill="light-dark(#1f59bf, #91baff)" font-size="23" lang="de" text-anchor="middle" font-weight="750">Wagen A</text>
+        <text x="311.0" y="250" fill="light-dark(#1f59bf, #91baff)" font-size="23" lang="en" opacity="0" text-anchor="middle" font-weight="750">Car A</text>
+        <path d="M444 222q72-3 144 0l-1 42q-72 2-143 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.5"/>
+        <text x="516.0" y="250" fill="light-dark(#00704b, #7bf0ab)" font-size="23" lang="de" text-anchor="middle" font-weight="750">Wagen B</text>
+        <text x="516.0" y="250" fill="light-dark(#00704b, #7bf0ab)" font-size="23" lang="en" opacity="0" text-anchor="middle" font-weight="750">Car B</text>
       </g>
     </g>
     <g>
       <g transform="translate(45 69) scale(1)" data-portrait-transform="translate(25 38) scale(0.75)">
         <path d="M0 0q222-3 445 0l-1 430q-222 2-444 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.5"/>
         <path d="M17 343q199-3 412 0" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.8"/>
-        <g transform="translate(48 75)">
-          <g>
-            <title>Comic motion</title>
-            <circle cx="92" cy="54" r="30" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
-            <path d="M81 57q10 12 21 0" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.1"/>
-            <circle cx="82" cy="49" r="1.3" fill="light-dark(#302445, #f0e2ff)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
-            <circle cx="102" cy="49" r="1.3" fill="light-dark(#302445, #f0e2ff)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
-            <path d="M72 30q6-17 19-11m-2 5q8-11 20-5" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="3"/>
-            <path d="M91 85l1 73m0 0-35 47-14 3m49-50q16 26 38 51h13" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="4.4"/>
-            <path d="M92 99q-39 24-64 8m64-8q19 28 53 24" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="4.0"/>
+        <path d="M24 232q196-4 397 0m-397 14q196-4 397 0" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.5"/>
+        <path d="M34 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M58 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M82 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M106 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M130 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M154 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M178 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M202 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M226 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M250 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M274 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M298 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M322 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M346 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M370 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M394 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M418 233l-9 13" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <g transform="translate(21 133)">
+          <path d="M3 73v-26l15-4 1-27h40v19q27-2 41 13v25Z" fill="light-dark(#ffae9f, #67313a)" stroke="light-dark(#9f3037, #ff9c9b)" stroke-width="3.1"/>
+          <path d="M13 16q24-8 51 0m-4 19 2-14h13l2 17M10 73h99v9H8Z" fill="light-dark(#ffae9f, #67313a)" stroke="light-dark(#9f3037, #ff9c9b)" stroke-width="2.6"/>
+          <path d="M27 25q12-3 24 0l-1 20q-12 2-23 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#9f3037, #ff9c9b)" stroke-width="2"/>
+          <path d="M15 76l-14 8m105-8h14" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.5"/>
+          <circle cx="28" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+          <circle cx="28" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+          <circle cx="78" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+          <circle cx="78" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+        </g>
+        <g transform="translate(157 133)">
+          <path d="M0 30q56-3 112 0l-1 45q-56 2-111 0Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.9"/>
+          <path d="M4 35q54-9 103-1m-83 5v27m31-27v27m32-27v27" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.1"/>
+          <path d="M0 75h112v7H0Zm0 4h-12m124-1h12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.3"/>
+          <circle cx="25" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+          <circle cx="25" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+          <circle cx="86" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+          <circle cx="86" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+        </g>
+        <g>
+          <title>Snap module</title>
+          <g transform="translate(293 133)">
+            <path d="M0 30q56-3 112 0l-1 45q-56 2-111 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.9"/>
+            <path d="M4 35q54-9 103-1m-83 5v27m31-27v27m32-27v27" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.1"/>
+            <path d="M0 75h112v7H0Zm0 4h-12m124-1h12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.3"/>
+            <circle cx="25" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+            <circle cx="25" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+            <circle cx="86" cy="88" r="11" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
+            <circle cx="86" cy="88" r="3.8" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
           </g>
         </g>
-        <g transform="translate(219 75)">
-          <g>
-            <title>Comic motion</title>
-            <circle cx="92" cy="54" r="30" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
-            <path d="M81 57q10 12 21 0" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.1"/>
-            <circle cx="82" cy="49" r="1.3" fill="light-dark(#302445, #f0e2ff)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
-            <circle cx="102" cy="49" r="1.3" fill="light-dark(#302445, #f0e2ff)" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2"/>
-            <path d="M64 49q-8-30 20-40 30-7 39 30l4 24m-55-41q17 7 28-4 12 7 17 20" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="3.8"/>
-            <path d="M91 85l1 73m0 0-35 47-14 3m49-50q16 26 38 51h13" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="4.4"/>
-            <path d="M92 99q-18 25-53 24m53-24q34 21 55 0" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="4.0"/>
-          </g>
-        </g>
-        <text x="110" y="314" fill="light-dark(#673c9f, #d6b1ff)" font-size="24" lang="de" font-weight="750">Gerrit</text>
-        <text x="110" y="314" fill="light-dark(#673c9f, #d6b1ff)" font-size="24" lang="en" opacity="0" font-weight="750">Gerrit</text>
-        <text x="265" y="314" fill="light-dark(#a33072, #ff9ed2)" font-size="24" lang="de" font-weight="750">Elisabeth</text>
-        <text x="265" y="314" fill="light-dark(#a33072, #ff9ed2)" font-size="24" lang="en" opacity="0" font-weight="750">Elisabeth</text>
+        <path d="M141 212h4" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.6"/>
         <g>
           <title>Comic emphasis</title>
-          <path d="M193 198q31 10 65 0" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="3.3"/>
-          <circle cx="223" cy="201" r="12" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
-          <circle cx="223" cy="201" r="6" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
-          <path d="M223 174v-13m-13 18-9-9m35 8 10-11" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.6"/>
+          <path d="M280 210q8 6 16 0" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="3.1"/>
+          <circle cx="286" cy="211" r="4.2" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+          <path d="M286 196v-9m-8 11-7-6m23 6 7-6" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.3"/>
         </g>
-        <text x="18" y="379" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="de" font-weight="750">Gerrit und Elisabeth sind verheiratet.</text>
-        <text x="18" y="379" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="en" opacity="0" font-weight="750">Gerrit and Elisabeth are married.</text>
-        <text x="18" y="410" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="de">Der Ehering steht für ihre Ehe.</text>
-        <text x="18" y="410" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="en" opacity="0">The wedding ring stands for their marriage.</text>
+        <text x="51" y="281" fill="light-dark(#9f3037, #ff9c9b)" font-size="22" lang="de" font-weight="750">Lok</text>
+        <text x="51" y="281" fill="light-dark(#9f3037, #ff9c9b)" font-size="22" lang="en" opacity="0" font-weight="750">Engine</text>
+        <text x="171" y="281" fill="light-dark(#1f59bf, #91baff)" font-size="22" lang="de" font-weight="750">Wagen A</text>
+        <text x="171" y="281" fill="light-dark(#1f59bf, #91baff)" font-size="22" lang="en" opacity="0" font-weight="750">Car A</text>
+        <text x="314" y="281" fill="light-dark(#00704b, #7bf0ab)" font-size="22" lang="de" font-weight="750">Wagen B</text>
+        <text x="314" y="281" fill="light-dark(#00704b, #7bf0ab)" font-size="22" lang="en" opacity="0" font-weight="750">Car B</text>
+        <text x="18" y="379" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="de" font-weight="750">Kupplung K1 verbindet die Wagen.</text>
+        <text x="18" y="379" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="en" opacity="0" font-weight="750">Coupling K1 links the cars.</text>
+        <text x="18" y="410" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="de">Wagen A und Wagen B sind jetzt gekoppelt.</text>
+        <text x="18" y="410" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="en" opacity="0">Car A and Car B are now coupled.</text>
       </g>
       <g transform="translate(530 72) scale(1)" data-portrait-transform="translate(18 390) scale(0.56)">
-        <path d="M438 228v-61h-75q-6 0-6-7v-43m-6 9 6-9 6 9M438 167h95q7 0 7-7v-43m-6 9 6-9 6 9" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.7"/>
-        <text x="453" y="202" fill="light-dark(#a33072, #ff9ed2)" font-size="19" lang="de">verbindet</text>
-        <text x="453" y="202" fill="light-dark(#a33072, #ff9ed2)" font-size="19" lang="en" opacity="0">connects</text>
-        <path d="M541 388v-132q0-9-9-9h-19m9-6-9 6 9 6" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.7"/>
-        <text x="552" y="320" fill="light-dark(#a94b18, #ffb479)" font-size="18" lang="de">steht für</text>
-        <text x="552" y="320" fill="light-dark(#a94b18, #ffb479)" font-size="18" lang="en" opacity="0">stands for</text>
-        <path d="M466 75q72-3 145 0l-1 42q-72 2-144 0Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.5"/>
-        <text x="538.5" y="103" fill="light-dark(#a33072, #ff9ed2)" font-size="23" lang="de" text-anchor="middle" font-weight="750">Elisabeth</text>
-        <text x="538.5" y="103" fill="light-dark(#a33072, #ff9ed2)" font-size="23" lang="en" opacity="0" text-anchor="middle" font-weight="750">Elisabeth</text>
-        <path d="M365 228q74-3 148 0l-1 42q-74 2-147 0Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.5"/>
-        <text x="439.0" y="256" fill="light-dark(#a33072, #ff9ed2)" font-size="23" lang="de" text-anchor="middle" font-weight="750">Ehe</text>
-        <text x="439.0" y="256" fill="light-dark(#a33072, #ff9ed2)" font-size="23" lang="en" opacity="0" text-anchor="middle" font-weight="750">Marriage</text>
+        <path d="M414 376v-53H311v-59m-6 9 6-9 6 9M414 323h102v-59m-6 9 6-9 6 9" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.7"/>
+        <text x="429" y="354" fill="light-dark(#a94b18, #ffb479)" font-size="19" lang="de">verbindet</text>
+        <text x="429" y="354" fill="light-dark(#a94b18, #ffb479)" font-size="19" lang="en" opacity="0">connects</text>
+        <path d="M335 397H212q-10 0-10-10v-50q0-8-9-8h-33m9-6-9 6 9 6" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.7"/>
+        <text x="260" y="386" fill="light-dark(#a94b18, #ffb479)" font-size="18" lang="de" text-anchor="middle">ist eine</text>
+        <text x="260" y="386" fill="light-dark(#a94b18, #ffb479)" font-size="18" lang="en" opacity="0" text-anchor="middle">is a</text>
+        <path d="M335 376q79-3 158 0l-1 42q-79 2-157 0Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.5"/>
+        <text x="414.0" y="404" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="de" text-anchor="middle" font-weight="750">Kupplung K1</text>
+        <text x="414.0" y="404" fill="light-dark(#a94b18, #ffb479)" font-size="23" lang="en" opacity="0" text-anchor="middle" font-weight="750">Coupling K1</text>
       </g>
       <g data-portrait-transform="translate(0 0) scale(0)">
         <text x="536" y="548" fill="light-dark(#673c9f, #d6b1ff)" font-size="25" lang="de" font-weight="750">Begriffe und Beziehungen ergeben ein Wissensnetz.</text>
