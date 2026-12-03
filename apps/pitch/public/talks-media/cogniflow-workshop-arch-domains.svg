@@ -87,7 +87,10 @@
     </g>
     <g>
       <g data-portrait-transform="translate(0 0) scale(0)">
-        <path d="M990 204v26" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.7"/>
+        <path d="M990 230v-26h21m10 0h15m10 0h15m10 0h15m10 0h15m10 0h15" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.7"/>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <path d="M24 491h74M65 491v13m44-13h12m10 0h12m10 0h12m10 0h12m10 0h12" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.9"/>
       </g>
       <g transform="translate(947 240) scale(1)" data-portrait-transform="translate(24 511) scale(0.64)">
         <g transform="translate(8 3) scale(0.94)" data-portrait-transform="translate(8 3) scale(0.94)">

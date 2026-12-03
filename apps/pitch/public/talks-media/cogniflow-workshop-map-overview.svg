@@ -346,6 +346,111 @@
           <circle cx="693.73" cy="294.65" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
           <text x="685.73" y="298.65" fill="light-dark(#a94b18, #ffb479)" font-size="12" font-family="monospace" font-weight="650">02</text>
         </g>
+        <g data-svg-drop-order="0">
+          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
+            <polygon points="323.5 298.27 220.6 351.68 220.6 360.52 323.5 307.11" fill="light-dark(#cc82b3, #542940)"/>
+            <polygon points="220.6 351.68 195.4 338.6 195.4 347.44 220.6 360.52" fill="light-dark(#ebaacb, #73375d)"/>
+            <polygon points="195.4 338.6 225.85 301 298.3 285.19 323.5 298.27 220.6 351.68" fill="light-dark(#fbd9ec, #623051)"/>
+            <path d="M249.41 314.95v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+            <path d="M249.41 314.95a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="1">
+          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
+            <polygon points="369.7 322.25 266.8 375.66 266.8 384.5 369.7 331.09" fill="light-dark(#cc82b3, #542940)"/>
+            <polygon points="266.8 375.66 220.6 351.68 220.6 360.52 266.8 384.5" fill="light-dark(#ebaacb, #73375d)"/>
+            <polygon points="220.6 351.68 323.5 298.27 369.7 322.25 266.8 375.66" fill="light-dark(#fbd9ec, #623051)"/>
+            <path d="M291.83 336.97v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+            <path d="M291.83 336.97a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="2">
+          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
+            <polygon points="394.9 335.33 364.45 372.93 364.45 381.77 394.9 344.17" fill="light-dark(#cc82b3, #542940)"/>
+            <polygon points="364.45 372.93 364.45 372.94 364.45 381.78 364.45 381.77" fill="light-dark(#cc82b3, #542940)"/>
+            <polygon points="364.45 372.94 292 388.74 292 397.58 364.45 381.78" fill="light-dark(#cc82b3, #542940)"/>
+            <polygon points="292 388.74 266.8 375.66 266.8 384.5 292 397.58" fill="light-dark(#ebaacb, #73375d)"/>
+            <polygon points="364.45 372.94 292 388.74 266.8 375.66 369.7 322.25 394.9 335.33 364.45 372.93" fill="light-dark(#fbd9ec, #623051)"/>
+            <path d="M338.74 361.31v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+            <path d="M338.74 361.31a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="6">
+          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
+            <polygon points="311.95 281.88 260.5 308.58 260.5 318.98 311.95 292.28" fill="light-dark(#cc82b3, #542940)"/>
+            <polygon points="260.5 308.58 225.85 290.59 225.85 301 260.5 318.98" fill="light-dark(#ebaacb, #73375d)"/>
+            <polygon points="225.85 290.59 225.85 290.59 298.3 274.79 311.95 281.88 260.5 308.58" fill="light-dark(#fbd9ec, #623051)"/>
+            <path d="M261.18 289.29v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+            <path d="M261.18 289.29a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="7">
+          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
+            <polygon points="346.6 299.86 295.15 326.56 295.15 336.97 346.6 310.26" fill="light-dark(#cc82b3, #542940)"/>
+            <polygon points="295.15 326.56 260.5 308.58 260.5 318.98 295.15 336.97" fill="light-dark(#ebaacb, #73375d)"/>
+            <polygon points="260.5 308.58 311.95 281.88 346.6 299.86 295.15 326.56" fill="light-dark(#fbd9ec, #623051)"/>
+            <path d="M300.24 304.22v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+            <path d="M300.24 304.22a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="8">
+          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
+            <polygon points="260.5 308.58 209.05 335.28 209.05 345.69 260.5 318.98" fill="light-dark(#cc82b3, #542940)"/>
+            <polygon points="209.05 335.28 195.4 328.2 195.4 338.6 209.05 345.69" fill="light-dark(#ebaacb, #73375d)"/>
+            <polygon points="195.4 328.2 225.85 290.59 225.85 290.59 260.5 308.58 209.05 335.28" fill="light-dark(#fbd9ec, #623051)"/>
+            <path d="M220.02 310.65v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+            <path d="M220.02 310.65a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="9">
+          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
+            <polygon points="381.25 317.84 329.8 344.55 329.8 354.95 381.25 328.25" fill="light-dark(#cc82b3, #542940)"/>
+            <polygon points="329.8 344.55 295.15 326.56 295.15 336.97 329.8 354.95" fill="light-dark(#ebaacb, #73375d)"/>
+            <polygon points="295.15 326.56 346.6 299.86 381.25 317.84 329.8 344.55" fill="light-dark(#fbd9ec, #623051)"/>
+            <path d="M334.88 322.20v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+            <path d="M334.88 322.20a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="10">
+          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
+            <polygon points="295.15 326.56 243.7 353.27 243.7 363.67 295.15 336.97" fill="light-dark(#cc82b3, #542940)"/>
+            <polygon points="243.7 353.27 209.05 335.28 209.05 345.69 243.7 363.67" fill="light-dark(#ebaacb, #73375d)"/>
+            <polygon points="209.05 335.28 260.5 308.58 295.15 326.56 243.7 353.27" fill="light-dark(#fbd9ec, #623051)"/>
+            <path d="M248.78 330.93v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+            <path d="M248.78 330.93a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="11">
+          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
+            <polygon points="394.9 324.93 364.45 362.54 364.45 372.94 394.9 335.33" fill="light-dark(#cc82b3, #542940)"/>
+            <polygon points="364.45 362.54 329.8 344.55 329.8 354.95 364.45 372.94" fill="light-dark(#ebaacb, #73375d)"/>
+            <polygon points="364.45 362.54 329.8 344.55 381.25 317.84 394.9 324.93 364.45 362.54" fill="light-dark(#fbd9ec, #623051)"/>
+            <path d="M363.66 342.48v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+            <path d="M363.66 342.48a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="12">
+          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
+            <polygon points="329.8 344.55 278.35 371.25 278.35 381.66 329.8 354.95" fill="light-dark(#cc82b3, #542940)"/>
+            <polygon points="278.35 371.25 243.7 353.27 243.7 363.67 278.35 381.66" fill="light-dark(#ebaacb, #73375d)"/>
+            <polygon points="243.7 353.27 295.15 326.56 329.8 344.55 278.35 371.25" fill="light-dark(#fbd9ec, #623051)"/>
+            <path d="M283.44 348.91v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+            <path d="M283.44 348.91a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="13">
+          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
+            <polygon points="364.45 362.54 292 378.34 292 388.74 364.45 372.94" fill="light-dark(#cc82b3, #542940)"/>
+            <polygon points="292 378.34 278.35 371.25 278.35 381.66 292 388.74" fill="light-dark(#ebaacb, #73375d)"/>
+            <polygon points="292 378.34 278.35 371.25 329.8 344.55 364.45 362.54 364.45 362.54" fill="light-dark(#fbd9ec, #623051)"/>
+            <path d="M322.50 363.84v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+            <path d="M322.50 363.84a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="14">
+          <circle cx="242.23" cy="343.7" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+          <text x="234.23" y="347.7" fill="light-dark(#a33072, #ff9ed2)" font-size="12" font-family="monospace" font-weight="650">07</text>
+        </g>
         <g data-svg-drop-order="3">
           <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
             <polygon points="638.5 320.07 535.6 373.48 535.6 382.32 638.5 328.91" fill="light-dark(#cc82b3, #542940)"/>
@@ -556,292 +661,6 @@
           <circle cx="863.83" cy="382.94" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
           <text x="855.83" y="386.94" fill="light-dark(#006e83, #61e3ed)" font-size="12" font-family="monospace" font-weight="650">03</text>
         </g>
-        <g data-svg-drop-order="6">
-          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
-            <polygon points="808.6 408.36 705.7 461.77 705.7 470.61 808.6 417.2" fill="light-dark(#b58bdc, #352748)"/>
-            <polygon points="705.7 461.77 659.5 437.79 659.5 446.63 705.7 470.61" fill="light-dark(#dbb7fc, #553773)"/>
-            <polygon points="659.5 437.79 745.6 393.1 779.2 393.1 808.6 408.36 705.7 461.77" fill="light-dark(#ecdafa, #432f6e)"/>
-            <path d="M736.40 418.82v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-            <path d="M736.40 418.82a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="7">
-          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
-            <polygon points="854.8 432.34 751.9 485.75 751.9 494.59 854.8 441.18" fill="light-dark(#b58bdc, #352748)"/>
-            <polygon points="751.9 485.75 705.7 461.77 705.7 470.61 751.9 494.59" fill="light-dark(#dbb7fc, #553773)"/>
-            <polygon points="705.7 461.77 808.6 408.36 854.8 432.34 751.9 485.75" fill="light-dark(#ecdafa, #432f6e)"/>
-            <path d="M776.93 447.06v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-            <path d="M776.93 447.06a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="8">
-          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
-            <polygon points="901 456.32 814.9 501.01 814.9 509.85 901 465.16" fill="light-dark(#b58bdc, #352748)"/>
-            <polygon points="781.3 501.01 751.9 485.75 751.9 494.59 781.3 509.85" fill="light-dark(#dbb7fc, #553773)"/>
-            <polygon points="814.9 501.01 781.3 501.01 781.3 509.85 814.9 509.85" fill="light-dark(#b58bdc, #352748)"/>
-            <polygon points="781.3 501.01 751.9 485.75 854.8 432.34 901 456.32 814.9 501.01" fill="light-dark(#ecdafa, #432f6e)"/>
-            <path d="M817.46 475.29v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-            <path d="M817.46 475.29a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="12">
-          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
-            <polygon points="797.05 391.96 745.6 418.67 745.6 429.07 797.05 402.37" fill="light-dark(#b58bdc, #352748)"/>
-            <polygon points="745.6 418.67 710.95 400.69 710.95 411.09 745.6 429.07" fill="light-dark(#dbb7fc, #553773)"/>
-            <polygon points="710.95 400.69 745.6 382.7 779.2 382.7 797.05 391.96 745.6 418.67" fill="light-dark(#ecdafa, #432f6e)"/>
-            <path d="M752.36 395.34v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-            <path d="M752.36 395.34a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="13">
-          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
-            <polygon points="831.7 409.95 780.25 436.66 780.25 447.06 831.7 420.35" fill="light-dark(#b58bdc, #352748)"/>
-            <polygon points="780.25 436.66 745.6 418.67 745.6 429.07 780.25 447.06" fill="light-dark(#dbb7fc, #553773)"/>
-            <polygon points="745.6 418.67 797.05 391.96 831.7 409.95 780.25 436.66" fill="light-dark(#ecdafa, #432f6e)"/>
-            <path d="M785.33 414.31v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-            <path d="M785.33 414.31a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="14">
-          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
-            <polygon points="745.6 418.67 694.15 445.38 694.15 455.78 745.6 429.07" fill="light-dark(#b58bdc, #352748)"/>
-            <polygon points="694.15 445.38 659.5 427.39 659.5 437.79 694.15 455.78" fill="light-dark(#dbb7fc, #553773)"/>
-            <polygon points="659.5 427.39 710.95 400.69 745.6 418.67 694.15 445.38" fill="light-dark(#ecdafa, #432f6e)"/>
-            <path d="M699.23 423.03v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-            <path d="M699.23 423.03a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="15">
-          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
-            <polygon points="866.35 427.94 814.9 454.64 814.9 465.04 866.35 438.34" fill="light-dark(#b58bdc, #352748)"/>
-            <polygon points="814.9 454.64 780.25 436.66 780.25 447.06 814.9 465.04" fill="light-dark(#dbb7fc, #553773)"/>
-            <polygon points="780.25 436.66 831.7 409.95 866.35 427.94 814.9 454.64" fill="light-dark(#ecdafa, #432f6e)"/>
-            <path d="M819.98 432.30v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-            <path d="M819.98 432.30a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="16">
-          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
-            <polygon points="780.25 436.66 728.8 463.36 728.8 473.76 780.25 447.06" fill="light-dark(#b58bdc, #352748)"/>
-            <polygon points="728.8 463.36 694.15 445.38 694.15 455.78 728.8 473.76" fill="light-dark(#dbb7fc, #553773)"/>
-            <polygon points="694.15 445.38 745.6 418.67 780.25 436.66 728.8 463.36" fill="light-dark(#ecdafa, #432f6e)"/>
-            <path d="M733.88 441.02v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-            <path d="M733.88 441.02a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="17">
-          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
-            <polygon points="901 445.92 849.55 472.62 849.55 483.03 901 456.32" fill="light-dark(#b58bdc, #352748)"/>
-            <polygon points="849.55 472.62 814.9 454.64 814.9 465.04 849.55 483.03" fill="light-dark(#dbb7fc, #553773)"/>
-            <polygon points="814.9 454.64 866.35 427.94 901 445.92 849.55 472.62" fill="light-dark(#ecdafa, #432f6e)"/>
-            <path d="M854.63 450.28v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-            <path d="M854.63 450.28a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="18">
-          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
-            <polygon points="814.9 454.64 763.45 481.35 763.45 491.75 814.9 465.04" fill="light-dark(#b58bdc, #352748)"/>
-            <polygon points="763.45 481.35 728.8 463.36 728.8 473.76 763.45 491.75" fill="light-dark(#dbb7fc, #553773)"/>
-            <polygon points="728.8 463.36 780.25 436.66 814.9 454.64 763.45 481.35" fill="light-dark(#ecdafa, #432f6e)"/>
-            <path d="M768.53 459.00v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-            <path d="M768.53 459.00a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="19">
-          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
-            <polygon points="849.55 472.62 814.9 490.61 814.9 501.01 849.55 483.03" fill="light-dark(#b58bdc, #352748)"/>
-            <polygon points="781.3 490.61 763.45 481.35 763.45 491.75 781.3 501.01" fill="light-dark(#dbb7fc, #553773)"/>
-            <polygon points="814.9 490.61 781.3 490.61 781.3 501.01 814.9 501.01" fill="light-dark(#b58bdc, #352748)"/>
-            <polygon points="781.3 490.61 763.45 481.35 814.9 454.64 849.55 472.62 814.9 490.61" fill="light-dark(#ecdafa, #432f6e)"/>
-            <path d="M801.50 477.97v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-            <path d="M801.50 477.97a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="20">
-          <circle cx="727.33" cy="453.79" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
-          <text x="719.33" y="457.79" fill="light-dark(#673c9f, #d6b1ff)" font-size="12" font-family="monospace" font-weight="650">06</text>
-        </g>
-      </g>
-      <g data-portrait-transform="translate(0 0) scale(0)">
-        <text x="34" y="510" fill="light-dark(#a94b18, #ffb479)" font-size="14" font-family="monospace" font-weight="650">01</text>
-        <text x="62" y="510" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="de" font-weight="750">Installation</text>
-        <text x="62" y="510" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="en" opacity="0" font-weight="750">Installation</text>
-        <text x="62" y="528" fill="light-dark(#a94b18, #ffb479)" font-size="14" font-family="monospace" font-weight="650">0.1.4</text>
-      </g>
-      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
-        <text x="16" y="276" fill="light-dark(#a94b18, #ffb479)" font-size="11" font-family="monospace" font-weight="650">01</text>
-        <text x="44" y="276" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="de" font-weight="750">Installation</text>
-        <text x="44" y="276" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="en" opacity="0" font-weight="750">Installation</text>
-        <text x="44" y="294" fill="light-dark(#a94b18, #ffb479)" font-size="11" font-family="monospace" font-weight="650">0.1.4</text>
-      </g>
-      <g data-portrait-transform="translate(0 0) scale(0)">
-        <text x="264" y="510" fill="light-dark(#a94b18, #ffb479)" font-size="14" font-family="monospace" font-weight="650">02</text>
-        <text x="292" y="510" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="de" font-weight="750">Pakete</text>
-        <text x="292" y="510" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="en" opacity="0" font-weight="750">Packages</text>
-        <text x="292" y="528" fill="light-dark(#a94b18, #ffb479)" font-size="14" font-family="monospace" font-weight="650">0.1.0</text>
-      </g>
-      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
-        <text x="141" y="276" fill="light-dark(#a94b18, #ffb479)" font-size="11" font-family="monospace" font-weight="650">02</text>
-        <text x="169" y="276" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="de" font-weight="750">Pakete</text>
-        <text x="169" y="276" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="en" opacity="0" font-weight="750">Packages</text>
-        <text x="169" y="294" fill="light-dark(#a94b18, #ffb479)" font-size="11" font-family="monospace" font-weight="650">0.1.0</text>
-      </g>
-      <g data-portrait-transform="translate(0 0) scale(0)">
-        <text x="494" y="510" fill="light-dark(#006e83, #61e3ed)" font-size="14" font-family="monospace" font-weight="650">03</text>
-        <text x="522" y="510" fill="light-dark(#006e83, #61e3ed)" font-size="21" lang="de" font-weight="750">Dienste</text>
-        <text x="522" y="510" fill="light-dark(#006e83, #61e3ed)" font-size="21" lang="en" opacity="0" font-weight="750">Services</text>
-        <text x="522" y="528" fill="light-dark(#006e83, #61e3ed)" font-size="14" font-family="monospace" font-weight="650">0.1.0</text>
-      </g>
-      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
-        <text x="266" y="276" fill="light-dark(#006e83, #61e3ed)" font-size="11" font-family="monospace" font-weight="650">03</text>
-        <text x="294" y="276" fill="light-dark(#006e83, #61e3ed)" font-size="15" lang="de" font-weight="750">Dienste</text>
-        <text x="294" y="276" fill="light-dark(#006e83, #61e3ed)" font-size="15" lang="en" opacity="0" font-weight="750">Services</text>
-        <text x="294" y="294" fill="light-dark(#006e83, #61e3ed)" font-size="11" font-family="monospace" font-weight="650">0.1.0</text>
-      </g>
-      <g data-portrait-transform="translate(0 0) scale(0)">
-        <text x="34" y="558" fill="light-dark(#006e83, #61e3ed)" font-size="14" font-family="monospace" font-weight="650">04</text>
-        <text x="62" y="558" fill="light-dark(#006e83, #61e3ed)" font-size="21" lang="de" font-weight="750">Verarbeitung</text>
-        <text x="62" y="558" fill="light-dark(#006e83, #61e3ed)" font-size="21" lang="en" opacity="0" font-weight="750">Processing</text>
-        <text x="62" y="576" fill="light-dark(#006e83, #61e3ed)" font-size="14" font-family="monospace" font-weight="650">0.1.0</text>
-      </g>
-      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
-        <text x="16" y="314" fill="light-dark(#006e83, #61e3ed)" font-size="11" font-family="monospace" font-weight="650">04</text>
-        <text x="44" y="314" fill="light-dark(#006e83, #61e3ed)" font-size="15" lang="de" font-weight="750">Verarbeitung</text>
-        <text x="44" y="314" fill="light-dark(#006e83, #61e3ed)" font-size="15" lang="en" opacity="0" font-weight="750">Processing</text>
-        <text x="44" y="332" fill="light-dark(#006e83, #61e3ed)" font-size="11" font-family="monospace" font-weight="650">0.1.0</text>
-      </g>
-      <g data-portrait-transform="translate(0 0) scale(0)">
-        <text x="264" y="558" fill="light-dark(#a33072, #ff9ed2)" font-size="14" font-family="monospace" font-weight="650">05</text>
-        <text x="292" y="558" fill="light-dark(#a33072, #ff9ed2)" font-size="21" lang="de" font-weight="750">Workspace</text>
-        <text x="292" y="558" fill="light-dark(#a33072, #ff9ed2)" font-size="21" lang="en" opacity="0" font-weight="750">Workspace</text>
-        <text x="292" y="576" fill="light-dark(#a33072, #ff9ed2)" font-size="14" font-family="monospace" font-weight="650">0.1.0</text>
-      </g>
-      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
-        <text x="141" y="314" fill="light-dark(#a33072, #ff9ed2)" font-size="11" font-family="monospace" font-weight="650">05</text>
-        <text x="169" y="314" fill="light-dark(#a33072, #ff9ed2)" font-size="15" lang="de" font-weight="750">Workspace</text>
-        <text x="169" y="314" fill="light-dark(#a33072, #ff9ed2)" font-size="15" lang="en" opacity="0" font-weight="750">Workspace</text>
-        <text x="169" y="332" fill="light-dark(#a33072, #ff9ed2)" font-size="11" font-family="monospace" font-weight="650">0.1.0</text>
-      </g>
-      <g data-portrait-transform="translate(0 0) scale(0)">
-        <text x="494" y="558" fill="light-dark(#673c9f, #d6b1ff)" font-size="14" font-family="monospace" font-weight="650">06</text>
-        <text x="522" y="558" fill="light-dark(#673c9f, #d6b1ff)" font-size="21" lang="de" font-weight="750">Provider</text>
-        <text x="522" y="558" fill="light-dark(#673c9f, #d6b1ff)" font-size="21" lang="en" opacity="0" font-weight="750">Providers</text>
-        <text x="522" y="576" fill="light-dark(#673c9f, #d6b1ff)" font-size="14" font-family="monospace" font-weight="650">0.1.0</text>
-      </g>
-      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
-        <text x="266" y="314" fill="light-dark(#673c9f, #d6b1ff)" font-size="11" font-family="monospace" font-weight="650">06</text>
-        <text x="294" y="314" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" lang="de" font-weight="750">Provider</text>
-        <text x="294" y="314" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" lang="en" opacity="0" font-weight="750">Providers</text>
-        <text x="294" y="332" fill="light-dark(#673c9f, #d6b1ff)" font-size="11" font-family="monospace" font-weight="650">0.1.0</text>
-      </g>
-    </g>
-    <g>
-      <g transform="translate(-25 22) scale(0.69)" data-portrait-transform="translate(-11 28) scale(0.343)">
-        <g data-svg-drop-order="0">
-          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
-            <polygon points="323.5 298.27 220.6 351.68 220.6 360.52 323.5 307.11" fill="light-dark(#cc82b3, #542940)"/>
-            <polygon points="220.6 351.68 195.4 338.6 195.4 347.44 220.6 360.52" fill="light-dark(#ebaacb, #73375d)"/>
-            <polygon points="195.4 338.6 225.85 301 298.3 285.19 323.5 298.27 220.6 351.68" fill="light-dark(#fbd9ec, #623051)"/>
-            <path d="M249.41 314.95v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-            <path d="M249.41 314.95a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="1">
-          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
-            <polygon points="369.7 322.25 266.8 375.66 266.8 384.5 369.7 331.09" fill="light-dark(#cc82b3, #542940)"/>
-            <polygon points="266.8 375.66 220.6 351.68 220.6 360.52 266.8 384.5" fill="light-dark(#ebaacb, #73375d)"/>
-            <polygon points="220.6 351.68 323.5 298.27 369.7 322.25 266.8 375.66" fill="light-dark(#fbd9ec, #623051)"/>
-            <path d="M291.83 336.97v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-            <path d="M291.83 336.97a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="2">
-          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
-            <polygon points="394.9 335.33 364.45 372.93 364.45 381.77 394.9 344.17" fill="light-dark(#cc82b3, #542940)"/>
-            <polygon points="364.45 372.93 364.45 372.94 364.45 381.78 364.45 381.77" fill="light-dark(#cc82b3, #542940)"/>
-            <polygon points="364.45 372.94 292 388.74 292 397.58 364.45 381.78" fill="light-dark(#cc82b3, #542940)"/>
-            <polygon points="292 388.74 266.8 375.66 266.8 384.5 292 397.58" fill="light-dark(#ebaacb, #73375d)"/>
-            <polygon points="364.45 372.94 292 388.74 266.8 375.66 369.7 322.25 394.9 335.33 364.45 372.93" fill="light-dark(#fbd9ec, #623051)"/>
-            <path d="M338.74 361.31v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-            <path d="M338.74 361.31a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="6">
-          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
-            <polygon points="311.95 281.88 260.5 308.58 260.5 318.98 311.95 292.28" fill="light-dark(#cc82b3, #542940)"/>
-            <polygon points="260.5 308.58 225.85 290.59 225.85 301 260.5 318.98" fill="light-dark(#ebaacb, #73375d)"/>
-            <polygon points="225.85 290.59 225.85 290.59 298.3 274.79 311.95 281.88 260.5 308.58" fill="light-dark(#fbd9ec, #623051)"/>
-            <path d="M261.18 289.29v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-            <path d="M261.18 289.29a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="7">
-          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
-            <polygon points="346.6 299.86 295.15 326.56 295.15 336.97 346.6 310.26" fill="light-dark(#cc82b3, #542940)"/>
-            <polygon points="295.15 326.56 260.5 308.58 260.5 318.98 295.15 336.97" fill="light-dark(#ebaacb, #73375d)"/>
-            <polygon points="260.5 308.58 311.95 281.88 346.6 299.86 295.15 326.56" fill="light-dark(#fbd9ec, #623051)"/>
-            <path d="M300.24 304.22v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-            <path d="M300.24 304.22a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="8">
-          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
-            <polygon points="260.5 308.58 209.05 335.28 209.05 345.69 260.5 318.98" fill="light-dark(#cc82b3, #542940)"/>
-            <polygon points="209.05 335.28 195.4 328.2 195.4 338.6 209.05 345.69" fill="light-dark(#ebaacb, #73375d)"/>
-            <polygon points="195.4 328.2 225.85 290.59 225.85 290.59 260.5 308.58 209.05 335.28" fill="light-dark(#fbd9ec, #623051)"/>
-            <path d="M220.02 310.65v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-            <path d="M220.02 310.65a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="9">
-          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
-            <polygon points="381.25 317.84 329.8 344.55 329.8 354.95 381.25 328.25" fill="light-dark(#cc82b3, #542940)"/>
-            <polygon points="329.8 344.55 295.15 326.56 295.15 336.97 329.8 354.95" fill="light-dark(#ebaacb, #73375d)"/>
-            <polygon points="295.15 326.56 346.6 299.86 381.25 317.84 329.8 344.55" fill="light-dark(#fbd9ec, #623051)"/>
-            <path d="M334.88 322.20v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-            <path d="M334.88 322.20a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="10">
-          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
-            <polygon points="295.15 326.56 243.7 353.27 243.7 363.67 295.15 336.97" fill="light-dark(#cc82b3, #542940)"/>
-            <polygon points="243.7 353.27 209.05 335.28 209.05 345.69 243.7 363.67" fill="light-dark(#ebaacb, #73375d)"/>
-            <polygon points="209.05 335.28 260.5 308.58 295.15 326.56 243.7 353.27" fill="light-dark(#fbd9ec, #623051)"/>
-            <path d="M248.78 330.93v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-            <path d="M248.78 330.93a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="11">
-          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
-            <polygon points="394.9 324.93 364.45 362.54 364.45 372.94 394.9 335.33" fill="light-dark(#cc82b3, #542940)"/>
-            <polygon points="364.45 362.54 329.8 344.55 329.8 354.95 364.45 372.94" fill="light-dark(#ebaacb, #73375d)"/>
-            <polygon points="364.45 362.54 329.8 344.55 381.25 317.84 394.9 324.93 364.45 362.54" fill="light-dark(#fbd9ec, #623051)"/>
-            <path d="M363.66 342.48v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-            <path d="M363.66 342.48a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="12">
-          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
-            <polygon points="329.8 344.55 278.35 371.25 278.35 381.66 329.8 354.95" fill="light-dark(#cc82b3, #542940)"/>
-            <polygon points="278.35 371.25 243.7 353.27 243.7 363.67 278.35 381.66" fill="light-dark(#ebaacb, #73375d)"/>
-            <polygon points="243.7 353.27 295.15 326.56 329.8 344.55 278.35 371.25" fill="light-dark(#fbd9ec, #623051)"/>
-            <path d="M283.44 348.91v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-            <path d="M283.44 348.91a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="13">
-          <g stroke="light-dark(#a33072, #ff9ed2)" stroke-width="1.45">
-            <polygon points="364.45 362.54 292 378.34 292 388.74 364.45 372.94" fill="light-dark(#cc82b3, #542940)"/>
-            <polygon points="292 378.34 278.35 371.25 278.35 381.66 292 388.74" fill="light-dark(#ebaacb, #73375d)"/>
-            <polygon points="292 378.34 278.35 371.25 329.8 344.55 364.45 362.54 364.45 362.54" fill="light-dark(#fbd9ec, #623051)"/>
-            <path d="M322.50 363.84v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-            <path d="M322.50 363.84a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#fbd9ec, #623051)" stroke-width="1.05"/>
-          </g>
-        </g>
-        <g data-svg-drop-order="14">
-          <circle cx="242.23" cy="343.7" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
-          <text x="234.23" y="347.7" fill="light-dark(#a33072, #ff9ed2)" font-size="12" font-family="monospace" font-weight="650">07</text>
-        </g>
         <g data-svg-drop-order="3">
           <g stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.45">
             <polygon points="502 390.92 399.1 444.33 399.1 453.17 502 399.76" fill="light-dark(#719edc, #243355)"/>
@@ -946,6 +765,111 @@
         <g data-svg-drop-order="17">
           <circle cx="420.73" cy="436.35" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
           <text x="412.73" y="440.35" fill="light-dark(#1f59bf, #91baff)" font-size="12" font-family="monospace" font-weight="650">08</text>
+        </g>
+        <g data-svg-drop-order="6">
+          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
+            <polygon points="808.6 408.36 705.7 461.77 705.7 470.61 808.6 417.2" fill="light-dark(#b58bdc, #352748)"/>
+            <polygon points="705.7 461.77 659.5 437.79 659.5 446.63 705.7 470.61" fill="light-dark(#dbb7fc, #553773)"/>
+            <polygon points="659.5 437.79 745.6 393.1 779.2 393.1 808.6 408.36 705.7 461.77" fill="light-dark(#ecdafa, #432f6e)"/>
+            <path d="M736.40 418.82v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+            <path d="M736.40 418.82a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="7">
+          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
+            <polygon points="854.8 432.34 751.9 485.75 751.9 494.59 854.8 441.18" fill="light-dark(#b58bdc, #352748)"/>
+            <polygon points="751.9 485.75 705.7 461.77 705.7 470.61 751.9 494.59" fill="light-dark(#dbb7fc, #553773)"/>
+            <polygon points="705.7 461.77 808.6 408.36 854.8 432.34 751.9 485.75" fill="light-dark(#ecdafa, #432f6e)"/>
+            <path d="M776.93 447.06v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+            <path d="M776.93 447.06a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="8">
+          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
+            <polygon points="901 456.32 814.9 501.01 814.9 509.85 901 465.16" fill="light-dark(#b58bdc, #352748)"/>
+            <polygon points="781.3 501.01 751.9 485.75 751.9 494.59 781.3 509.85" fill="light-dark(#dbb7fc, #553773)"/>
+            <polygon points="814.9 501.01 781.3 501.01 781.3 509.85 814.9 509.85" fill="light-dark(#b58bdc, #352748)"/>
+            <polygon points="781.3 501.01 751.9 485.75 854.8 432.34 901 456.32 814.9 501.01" fill="light-dark(#ecdafa, #432f6e)"/>
+            <path d="M817.46 475.29v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+            <path d="M817.46 475.29a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="12">
+          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
+            <polygon points="797.05 391.96 745.6 418.67 745.6 429.07 797.05 402.37" fill="light-dark(#b58bdc, #352748)"/>
+            <polygon points="745.6 418.67 710.95 400.69 710.95 411.09 745.6 429.07" fill="light-dark(#dbb7fc, #553773)"/>
+            <polygon points="710.95 400.69 745.6 382.7 779.2 382.7 797.05 391.96 745.6 418.67" fill="light-dark(#ecdafa, #432f6e)"/>
+            <path d="M752.36 395.34v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+            <path d="M752.36 395.34a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="13">
+          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
+            <polygon points="831.7 409.95 780.25 436.66 780.25 447.06 831.7 420.35" fill="light-dark(#b58bdc, #352748)"/>
+            <polygon points="780.25 436.66 745.6 418.67 745.6 429.07 780.25 447.06" fill="light-dark(#dbb7fc, #553773)"/>
+            <polygon points="745.6 418.67 797.05 391.96 831.7 409.95 780.25 436.66" fill="light-dark(#ecdafa, #432f6e)"/>
+            <path d="M785.33 414.31v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+            <path d="M785.33 414.31a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="14">
+          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
+            <polygon points="745.6 418.67 694.15 445.38 694.15 455.78 745.6 429.07" fill="light-dark(#b58bdc, #352748)"/>
+            <polygon points="694.15 445.38 659.5 427.39 659.5 437.79 694.15 455.78" fill="light-dark(#dbb7fc, #553773)"/>
+            <polygon points="659.5 427.39 710.95 400.69 745.6 418.67 694.15 445.38" fill="light-dark(#ecdafa, #432f6e)"/>
+            <path d="M699.23 423.03v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+            <path d="M699.23 423.03a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="15">
+          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
+            <polygon points="866.35 427.94 814.9 454.64 814.9 465.04 866.35 438.34" fill="light-dark(#b58bdc, #352748)"/>
+            <polygon points="814.9 454.64 780.25 436.66 780.25 447.06 814.9 465.04" fill="light-dark(#dbb7fc, #553773)"/>
+            <polygon points="780.25 436.66 831.7 409.95 866.35 427.94 814.9 454.64" fill="light-dark(#ecdafa, #432f6e)"/>
+            <path d="M819.98 432.30v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+            <path d="M819.98 432.30a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="16">
+          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
+            <polygon points="780.25 436.66 728.8 463.36 728.8 473.76 780.25 447.06" fill="light-dark(#b58bdc, #352748)"/>
+            <polygon points="728.8 463.36 694.15 445.38 694.15 455.78 728.8 473.76" fill="light-dark(#dbb7fc, #553773)"/>
+            <polygon points="694.15 445.38 745.6 418.67 780.25 436.66 728.8 463.36" fill="light-dark(#ecdafa, #432f6e)"/>
+            <path d="M733.88 441.02v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+            <path d="M733.88 441.02a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="17">
+          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
+            <polygon points="901 445.92 849.55 472.62 849.55 483.03 901 456.32" fill="light-dark(#b58bdc, #352748)"/>
+            <polygon points="849.55 472.62 814.9 454.64 814.9 465.04 849.55 483.03" fill="light-dark(#dbb7fc, #553773)"/>
+            <polygon points="814.9 454.64 866.35 427.94 901 445.92 849.55 472.62" fill="light-dark(#ecdafa, #432f6e)"/>
+            <path d="M854.63 450.28v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+            <path d="M854.63 450.28a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="18">
+          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
+            <polygon points="814.9 454.64 763.45 481.35 763.45 491.75 814.9 465.04" fill="light-dark(#b58bdc, #352748)"/>
+            <polygon points="763.45 481.35 728.8 463.36 728.8 473.76 763.45 491.75" fill="light-dark(#dbb7fc, #553773)"/>
+            <polygon points="728.8 463.36 780.25 436.66 814.9 454.64 763.45 481.35" fill="light-dark(#ecdafa, #432f6e)"/>
+            <path d="M768.53 459.00v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+            <path d="M768.53 459.00a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="19">
+          <g stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45">
+            <polygon points="849.55 472.62 814.9 490.61 814.9 501.01 849.55 483.03" fill="light-dark(#b58bdc, #352748)"/>
+            <polygon points="781.3 490.61 763.45 481.35 763.45 491.75 781.3 501.01" fill="light-dark(#dbb7fc, #553773)"/>
+            <polygon points="814.9 490.61 781.3 490.61 781.3 501.01 814.9 501.01" fill="light-dark(#b58bdc, #352748)"/>
+            <polygon points="781.3 490.61 763.45 481.35 814.9 454.64 849.55 472.62 814.9 490.61" fill="light-dark(#ecdafa, #432f6e)"/>
+            <path d="M801.50 477.97v1.48a3.31 1.60 0 0 0 6.63 0v-1.48" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+            <path d="M801.50 477.97a3.31 1.60 0 0 1 6.63 0a3.31 1.60 0 0 1 -6.63 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke-width="1.05"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="20">
+          <circle cx="727.33" cy="453.79" r="12" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+          <text x="719.33" y="457.79" fill="light-dark(#673c9f, #d6b1ff)" font-size="12" font-family="monospace" font-weight="650">06</text>
         </g>
         <g data-svg-drop-order="6">
           <g stroke="light-dark(#00704b, #7bf0ab)" stroke-width="1.45">
@@ -1362,6 +1286,78 @@
             <polygon points="629.7 417.37 633.48 419.33 629.91 421.18 626.13 419.22" fill="light-dark(#ffe0b9, #603d28)"/>
           </g>
         </g>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <text x="34" y="510" fill="light-dark(#a94b18, #ffb479)" font-size="14" font-family="monospace" font-weight="650">01</text>
+        <text x="62" y="510" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="de" font-weight="750">Installation</text>
+        <text x="62" y="510" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="en" opacity="0" font-weight="750">Installation</text>
+        <text x="62" y="528" fill="light-dark(#a94b18, #ffb479)" font-size="14" font-family="monospace" font-weight="650">0.1.4</text>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <text x="16" y="276" fill="light-dark(#a94b18, #ffb479)" font-size="11" font-family="monospace" font-weight="650">01</text>
+        <text x="44" y="276" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="de" font-weight="750">Installation</text>
+        <text x="44" y="276" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="en" opacity="0" font-weight="750">Installation</text>
+        <text x="44" y="294" fill="light-dark(#a94b18, #ffb479)" font-size="11" font-family="monospace" font-weight="650">0.1.4</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <text x="264" y="510" fill="light-dark(#a94b18, #ffb479)" font-size="14" font-family="monospace" font-weight="650">02</text>
+        <text x="292" y="510" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="de" font-weight="750">Pakete</text>
+        <text x="292" y="510" fill="light-dark(#a94b18, #ffb479)" font-size="21" lang="en" opacity="0" font-weight="750">Packages</text>
+        <text x="292" y="528" fill="light-dark(#a94b18, #ffb479)" font-size="14" font-family="monospace" font-weight="650">0.1.0</text>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <text x="141" y="276" fill="light-dark(#a94b18, #ffb479)" font-size="11" font-family="monospace" font-weight="650">02</text>
+        <text x="169" y="276" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="de" font-weight="750">Pakete</text>
+        <text x="169" y="276" fill="light-dark(#a94b18, #ffb479)" font-size="15" lang="en" opacity="0" font-weight="750">Packages</text>
+        <text x="169" y="294" fill="light-dark(#a94b18, #ffb479)" font-size="11" font-family="monospace" font-weight="650">0.1.0</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <text x="494" y="510" fill="light-dark(#006e83, #61e3ed)" font-size="14" font-family="monospace" font-weight="650">03</text>
+        <text x="522" y="510" fill="light-dark(#006e83, #61e3ed)" font-size="21" lang="de" font-weight="750">Dienste</text>
+        <text x="522" y="510" fill="light-dark(#006e83, #61e3ed)" font-size="21" lang="en" opacity="0" font-weight="750">Services</text>
+        <text x="522" y="528" fill="light-dark(#006e83, #61e3ed)" font-size="14" font-family="monospace" font-weight="650">0.1.0</text>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <text x="266" y="276" fill="light-dark(#006e83, #61e3ed)" font-size="11" font-family="monospace" font-weight="650">03</text>
+        <text x="294" y="276" fill="light-dark(#006e83, #61e3ed)" font-size="15" lang="de" font-weight="750">Dienste</text>
+        <text x="294" y="276" fill="light-dark(#006e83, #61e3ed)" font-size="15" lang="en" opacity="0" font-weight="750">Services</text>
+        <text x="294" y="294" fill="light-dark(#006e83, #61e3ed)" font-size="11" font-family="monospace" font-weight="650">0.1.0</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <text x="34" y="558" fill="light-dark(#006e83, #61e3ed)" font-size="14" font-family="monospace" font-weight="650">04</text>
+        <text x="62" y="558" fill="light-dark(#006e83, #61e3ed)" font-size="21" lang="de" font-weight="750">Verarbeitung</text>
+        <text x="62" y="558" fill="light-dark(#006e83, #61e3ed)" font-size="21" lang="en" opacity="0" font-weight="750">Processing</text>
+        <text x="62" y="576" fill="light-dark(#006e83, #61e3ed)" font-size="14" font-family="monospace" font-weight="650">0.1.0</text>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <text x="16" y="314" fill="light-dark(#006e83, #61e3ed)" font-size="11" font-family="monospace" font-weight="650">04</text>
+        <text x="44" y="314" fill="light-dark(#006e83, #61e3ed)" font-size="15" lang="de" font-weight="750">Verarbeitung</text>
+        <text x="44" y="314" fill="light-dark(#006e83, #61e3ed)" font-size="15" lang="en" opacity="0" font-weight="750">Processing</text>
+        <text x="44" y="332" fill="light-dark(#006e83, #61e3ed)" font-size="11" font-family="monospace" font-weight="650">0.1.0</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <text x="264" y="558" fill="light-dark(#a33072, #ff9ed2)" font-size="14" font-family="monospace" font-weight="650">05</text>
+        <text x="292" y="558" fill="light-dark(#a33072, #ff9ed2)" font-size="21" lang="de" font-weight="750">Workspace</text>
+        <text x="292" y="558" fill="light-dark(#a33072, #ff9ed2)" font-size="21" lang="en" opacity="0" font-weight="750">Workspace</text>
+        <text x="292" y="576" fill="light-dark(#a33072, #ff9ed2)" font-size="14" font-family="monospace" font-weight="650">0.1.0</text>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <text x="141" y="314" fill="light-dark(#a33072, #ff9ed2)" font-size="11" font-family="monospace" font-weight="650">05</text>
+        <text x="169" y="314" fill="light-dark(#a33072, #ff9ed2)" font-size="15" lang="de" font-weight="750">Workspace</text>
+        <text x="169" y="314" fill="light-dark(#a33072, #ff9ed2)" font-size="15" lang="en" opacity="0" font-weight="750">Workspace</text>
+        <text x="169" y="332" fill="light-dark(#a33072, #ff9ed2)" font-size="11" font-family="monospace" font-weight="650">0.1.0</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <text x="494" y="558" fill="light-dark(#673c9f, #d6b1ff)" font-size="14" font-family="monospace" font-weight="650">06</text>
+        <text x="522" y="558" fill="light-dark(#673c9f, #d6b1ff)" font-size="21" lang="de" font-weight="750">Provider</text>
+        <text x="522" y="558" fill="light-dark(#673c9f, #d6b1ff)" font-size="21" lang="en" opacity="0" font-weight="750">Providers</text>
+        <text x="522" y="576" fill="light-dark(#673c9f, #d6b1ff)" font-size="14" font-family="monospace" font-weight="650">0.1.0</text>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <text x="266" y="314" fill="light-dark(#673c9f, #d6b1ff)" font-size="11" font-family="monospace" font-weight="650">06</text>
+        <text x="294" y="314" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" lang="de" font-weight="750">Provider</text>
+        <text x="294" y="314" fill="light-dark(#673c9f, #d6b1ff)" font-size="15" lang="en" opacity="0" font-weight="750">Providers</text>
+        <text x="294" y="332" fill="light-dark(#673c9f, #d6b1ff)" font-size="11" font-family="monospace" font-weight="650">0.1.0</text>
       </g>
       <g data-portrait-transform="translate(0 0) scale(0)">
         <text x="34" y="606" fill="light-dark(#a33072, #ff9ed2)" font-size="14" font-family="monospace" font-weight="650">07</text>
