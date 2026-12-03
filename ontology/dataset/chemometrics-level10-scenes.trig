@@ -238,7 +238,7 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-ofat-path-heading, ex:l10-item-ofat-path-media, ex:l10-item-ofat-path-reference-21 ;
         cd:hasSource ex:l10-source-21, ex:l10-source-teaching ;
-        cd:narration "At fixed pH, first raise temperature at 10 minutes. Reduction goes from 60 to 68 percent. At 40 degrees, increasing time lowers it to 55 percent, so the sequence keeps the 68 percent setting. The crossed settings reveal 70 percent at 20 degrees and 30 minutes. The temperature effect is plus 8 points at 10 minutes and minus 15 points at 30 minutes. This is the interaction from ANOVA and regression. Cross the relevant settings to observe both effects."@en ;
+        cd:narration "At fixed pH, first raise temperature at 10 minutes. Reduction goes from 60 to 68 percent. At 40 degrees, increasing time lowers it to 55 percent, so the sequence keeps the 68 percent setting. The crossed settings reveal 70 percent at 20 degrees and 30 minutes. The temperature effect is plus 8 points at 10 minutes and minus 15 points at 30 minutes. This is the interaction from ANOVA and regression. Cross the relevant settings to observe both effects. Tilt the design space to see the response as height: 70 percent at 20 °C and 30 min versus 68 percent at 40 °C and 10 min. The surface interpolates the four measured corners."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
     ex:l10-item-line-heading a cd:SceneItem ;

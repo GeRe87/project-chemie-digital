@@ -109,7 +109,7 @@
 
     ex:l10-media-ofat-path a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "One-factor-at-a-time optimization from 20 degrees and 10 minutes keeps 40 degrees and 10 minutes at 68 percent. The crossed settings reveal 70 percent at 20 degrees and 30 minutes. The temperature effect reverses from plus 8 to minus 15 percentage points between the two times."@en ;
+        cd:alternativeText "One-factor-at-a-time optimization from 20 degrees and 10 minutes keeps 40 degrees and 10 minutes at 68 percent. The crossed settings reveal 70 percent at 20 degrees and 30 minutes. The temperature effect reverses from plus 8 to minus 15 percentage points between the two times. The final view lifts the four measurements into an illustrative interpolated response surface."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/ofat-path.svg"^^xsd:anyURI .

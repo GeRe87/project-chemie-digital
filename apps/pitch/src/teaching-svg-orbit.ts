@@ -5,15 +5,37 @@ const initialAzimuth = 0.46;
 const initialElevation = 0.39;
 const rotationPerPixel = 0.008;
 
-/** Numeric geometry only. Paths, surfaces and marks stay in their authored SVG
- * groups so the presentation runtime still owns the reveal state. */
-export function mountTeachingSvgOrbit(svg: SVGSVGElement): () => void {
-  if (svg.dataset.teachingOrbit !== "true") return () => {};
-  const marks = [...svg.querySelectorAll<SVGElement>("[data-orbit-points]")].map(node => ({
+export function teachingSvgMarks(root: ParentNode) {
+  const marks = [...root.querySelectorAll<SVGElement>("[data-orbit-points]")].map(node => ({
     node,
     points: node.dataset.orbitPoints!.split(" ").map(point => point.split(",").map(Number) as unknown as Point3),
     offset: node.dataset.orbitOffset?.split(",").map(Number) ?? [0, 0],
   }));
+  return marks;
+}
+
+export function positionTeachingSvgMarks(marks: ReturnType<typeof teachingSvgMarks>, project: (point: Point3) => Point2): void {
+  for (const { node, points, offset: [dx = 0, dy = 0] } of marks) {
+    const screen = points.map(project);
+    const coordinates = screen.map(point => point.map(value => value.toFixed(2)).join(","));
+    if (node.localName === "polygon") {
+      node.setAttribute("points", coordinates.join(" "));
+    } else if (node.localName === "path") {
+      node.setAttribute("d", "M" + coordinates.join(" L"));
+    } else {
+      const [u, v] = screen[0]!;
+      const attribute = node.localName === "circle" ? "c" : "";
+      node.setAttribute(attribute + "x", (u + dx).toFixed(2));
+      node.setAttribute(attribute + "y", (v + dy).toFixed(2));
+    }
+  }
+}
+
+/** Numeric geometry only. Paths, surfaces and marks stay in their authored SVG
+ * groups so the presentation runtime still owns the reveal state. */
+export function mountTeachingSvgOrbit(svg: SVGSVGElement): () => void {
+  if (svg.dataset.teachingOrbit !== "true") return () => {};
+  const marks = teachingSvgMarks(svg);
   const points = marks.flatMap(mark => mark.points);
   if (!points.length) return () => {};
   const { x, y, width, height } = svg.viewBox.baseVal;
@@ -37,20 +59,7 @@ export function mountTeachingSvgOrbit(svg: SVGSVGElement): () => void {
       return [x + width / 2 + (u - (left + right) / 2) * scale,
               y + height * 0.50 + (v - (top + bottom) / 2) * scale];
     };
-    for (const { node, points, offset: [dx = 0, dy = 0] } of marks) {
-      const screen = points.map(project);
-      const coordinates = screen.map(point => point.map(value => value.toFixed(2)).join(","));
-      if (node.localName === "polygon") {
-        node.setAttribute("points", coordinates.join(" "));
-      } else if (node.localName === "path") {
-        node.setAttribute("d", "M" + coordinates.join(" L"));
-      } else {
-        const [u, v] = screen[0]!;
-        const attribute = node.localName === "circle" ? "c" : "";
-        node.setAttribute(attribute + "x", (u + dx).toFixed(2));
-        node.setAttribute(attribute + "y", (v + dy).toFixed(2));
-      }
-    }
+    positionTeachingSvgMarks(marks, project);
   }
 
   function rotateBy(horizontal: number, vertical: number) {

@@ -1,6 +1,6 @@
 /** Presentation metadata lives on the authored SVG, never in a scene-ID registry. */
 export function svgStageContract(count: string | null, mode: string | null) {
-  if (!count || !/^[1-4]$/u.test(count) || !['exclusive', 'cumulative'].includes(mode ?? 'exclusive')) return undefined;
+  if (!count || !/^[1-5]$/u.test(count) || !['exclusive', 'cumulative'].includes(mode ?? 'exclusive')) return undefined;
   return { count: Number(count), mode: mode ?? 'exclusive' };
 }
 

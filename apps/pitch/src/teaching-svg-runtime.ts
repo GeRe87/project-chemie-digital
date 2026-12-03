@@ -2,6 +2,7 @@ import { walkSceneBlocks } from "../../../packages/core/src/scene-blocks.ts";
 import { resolvePublicAssetUrl } from "./public-asset-url.ts";
 import { isPanoramicMedia } from "./media-geometry.ts";
 import { mountTeachingSvgOrbit } from "./teaching-svg-orbit.ts";
+import { mountTeachingSvgTilt } from "./teaching-svg-tilt.ts";
 import { mountTeachingSvgParameter, validTeachingParameterAttribute } from "./teaching-svg-parameter.ts";
 import type { SceneBlock } from "../../../packages/core/src/scene-document.ts";
 
@@ -21,13 +22,15 @@ export function safeSvgAttribute(name: string, value: string): boolean {
   }
   if (name === "data-fluid-y") return /^\d{1,4} \d{1,4}$/u.test(value);
   if (name === "data-fluid-row") return /^\d{1,4}$/u.test(value);
-  if (name === "data-teaching-stage-count") return /^[1-4]$/u.test(value);
+  if (name === "data-teaching-stage-count") return /^[1-5]$/u.test(value);
   if (name === "data-teaching-stage-group") return /^[a-z][a-z\d-]{0,47}$/u.test(value);
   if (name === "data-teaching-stage-mode") return value === "exclusive" || value === "cumulative";
-  if (name === "data-svg-stage") return /^[0-4]$/u.test(value);
+  if (name === "data-svg-stage") return /^[0-5]$/u.test(value);
   if (name === "data-stage-motion") return /^(stir|warm|clock|deplete|sample|spray|evaporate|transfer|esi-drop|esi-vapor|esi-ion|liquid|particle|feed|measure-focus|measure-trace)$/u.test(value);
   if (name === "data-pair-reveal") return value === "true";
   if (name === "data-pair-points") return value === "selected" || value === "context";
+  if (name === "data-teaching-tilt") return /^-?\d{1,4},-?\d{1,4}$/u.test(value);
+  if (name === "data-tilt-layer") return value === "appear" || value === "fade";
   if (name === "data-teaching-orbit") return value === "true";
   if (name === "data-orbit-points") {
     const points = value.split(" ");
@@ -118,8 +121,9 @@ export async function mountTeachingSvgMedia(root: ParentNode): Promise<() => voi
       const interactive = !document.documentElement.classList.contains("print-pdf");
       const unmountFluidRows = interactive && dimensions?.length === 4 ? mountFluidSvgRows(svg, dimensions) : () => {};
       const unmountOrbit = interactive ? mountTeachingSvgOrbit(svg) : () => {};
+      const unmountTilt = interactive ? mountTeachingSvgTilt(figure, svg) : () => {};
       const unmountParameter = interactive ? mountTeachingSvgParameter(svg) : () => {};
-      cleanup.push(() => { unmountParameter(); unmountOrbit(); unmountFluidRows(); svg.replaceWith(image); });
+      cleanup.push(() => { unmountParameter(); unmountTilt(); unmountOrbit(); unmountFluidRows(); svg.replaceWith(image); });
     } catch {
       // Accessible image remains; an unsupported SVG never becomes inline markup.
       figure.dataset.mediaEnhancement = "static-fallback";
