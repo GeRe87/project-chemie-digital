@@ -1,6 +1,6 @@
 {
   "artifactVersion": "1.0",
-  "datasetFingerprint": "sha256:859432782983fdcda1c45dfc0df34b58d8cb28e11fbd039d71cfac81afbbb417",
+  "datasetFingerprint": "sha256:a28f25bb8688d9d6c808685d27ac738464c1f87c4dcc6fccb8627e93a865f97d",
   "datasetSnapshot": {
     "entities": [
       {
@@ -20931,7 +20931,7 @@
         ]
       }
     ],
-    "identity": "sha256:859432782983fdcda1c45dfc0df34b58d8cb28e11fbd039d71cfac81afbbb417",
+    "identity": "sha256:a28f25bb8688d9d6c808685d27ac738464c1f87c4dcc6fccb8627e93a865f97d",
     "source": [
       {
         "provenanceIds": [
@@ -54534,7 +54534,7 @@
               "text": "Wie qAlgorithms Fits und Bins bestimmt"
             },
             {
-              "alternativeText": "Running Regression zeigt eine Ionenspur mit zwei Peaks aus dem Environmental-Health-Talk. Ein Fitfenster gleitet kontinuierlich über die Messpunkte, während sich der lokale Fit laufend anpasst. Danach werden die zwei ausgewählten Peakfits hervorgehoben. Annotationen zeigen die geschätzte Position, Form und Fläche sowie die Unsicherheiten dieser Schätzungen. qBinning zeigt daneben zum Beispieldatensatz normalverteilte simulierte Stichproben. Die Verteilung der größten Nachbarlücken aus 10 000 Wiederholungen liefert im Lehrbeispiel die Grenze am 95. Perzentil. Der verwendete qAlgorithms-Stand ist am 99. Perzentil kalibriert. Die größte Lücke oberhalb der Grenze führt zu einem Schnitt. Erneute Tests der Teilgruppen ergeben drei Gruppen ohne weitere Schnitte. Mitwirkende: Max Reuschenbach und Felix Drees.",
+              "alternativeText": "Sechs Peaks unterschiedlicher Breite, Form und Höhe wandern in einer Schleife über die waagerechte LC-Säule. Am Ausgang erreicht in jedem Scan mindestens ein Ion das Massenspektrometer. Im Überlappungsbereich erscheinen mehrere Ionen gleichzeitig im Spektrum. Der Plot daneben ergänzt bei jedem Scan die gemessenen m/z-Werte am rechten Rand seines laufenden Retentionszeitfensters. Im Zoom auf Ion A und Ion B ist die Streuung innerhalb der beiden Spuren kleiner als die Lücke zwischen ihnen. qBinning vergleicht in einem separaten Lehrbeispiel die größte Nachbarlücke mit der Verteilung aus 10 000 normalverteilten Stichproben. Das Lehrbeispiel nutzt das 95. Perzentil, die Implementierung das 99. Perzentil. Nach zwei Schnitten bleiben drei Gruppen. Anschließend zeigt Running Regression an einer Ionenspur aus dem Environmental-Health-Talk ein gleitendes Fitfenster und zwei ausgewählte Fits mit Position, Form, Fläche und Unsicherheiten. Mitwirkende: Max Reuschenbach und Felix Drees.",
               "disclosure": {
                 "mode": "initial",
                 "order": 1
@@ -54569,11 +54569,11 @@
                   "resourceId": "ex:eglv-10a-qalgorithms-methoden-visual"
                 }
               ],
-              "uri": "/talks-eglv/10a-qalgorithms-methoden.svg?stages=8&mode=layers"
+              "uri": "/talks-eglv/10a-qalgorithms-methoden.svg?stages=10&mode=layers"
             }
           ],
           "id": "ex:eglv-10a-qalgorithms-methoden-scene--scene",
-          "narration": "09:40–11:30\n\nDie Ionenspur ist das Beispiel aus dem Environmental-Health-Talk. Klick 1: Das Fenster gleitet über die Messpunkte. Der lineare Rechenkern berechnet an jeder Fensterposition einen lokalen Peakfit. Klick 2: Die zwei ausgewählten Fits sind hervorgehoben, je einer pro Peak. Klick 3: Die Modelle liefern Position, Form und Fläche der Peaks. Aus der Streuung der Punkte um den Fit lassen sich die Unsicherheiten dieser Schätzungen ableiten. Gestrichelte Linien zeigen, wo der Fit außerhalb seines Fensters fortgeführt wird. Klick 4: Bei qBinning fragen wir, wie groß die größte Nachbarlücke wäre, wenn alle Zentroiden aus einer Normalverteilung stammen. Wir ziehen gleich viele Punkte, sortieren nach m/z und merken die größte Lücke. Klick 5: Nach 10 000 Wiederholungen sehen wir, wie häufig welche Maximallücken auftreten. Klick 6: Im Lehrbeispiel liegen 95 Prozent der Werte links der Grenze. Die Implementierung verwendet eine Kalibrierung am 99. Perzentil. Die beobachtete Maximallücke liegt über der Beispielgrenze. Klick 7: Wir trennen an der Lücke und testen beide Teilgruppen mit Grenzen für ihre jeweilige Punktzahl. Klick 8: Nach dem zweiten Schnitt bleibt in keiner Gruppe eine Lücke über der Grenze. Über die Retentionszeit geordnet ergeben die Gruppen Ionenspuren.",
+          "narration": "09:40–11:30\n\nSechs unterschiedlich breite und hohe Peaks wandern in einer Schleife zum Ende der LC-Säule. An der ESI-Quelle kommen laufend Ionen an. Das Spektrum zeigt bei Überlappung mehrere Ionen zugleich. Rechts kommen die m/z-Werte am Rand des wandernden Retentionszeitfensters hinzu. Klick 1: Im Zoom auf Ion A und Ion B überlappen die Spuren zeitlich. Die Lücke zwischen ihren m/z-Werten ist größer als die Streuung innerhalb der Spuren. Klick 2: Das separate qBinning-Lehrbeispiel fragt, wie groß eine maximale Nachbarlücke bei einer einzigen normalverteilten Gruppe wäre. Klick 3: Aus 10 000 Wiederholungen entsteht eine Verteilung der Maximallücken. Klick 4: Das Lehrbeispiel nimmt das 95. Perzentil, die Implementierung ist am 99. Perzentil kalibriert. Klick 5: Die beobachtete Lücke überschreitet die Beispielgrenze, wir trennen an dieser Stelle und prüfen die Teilgruppen erneut. Klick 6: Nach dem zweiten Schnitt ergeben sich drei Gruppen. Nach Retentionszeit geordnet werden daraus Ionenspuren. Klick 7: Die gezeigte Ionenspur für den Fit stammt aus dem Environmental-Health-Talk. Klick 8: Das Fenster gleitet über die Punkte. Der lineare Rechenkern berechnet in jeder Position einen lokalen Fit. Klick 9: Je Peak bleibt ein ausgewählter Fit. Klick 10: Die Fits liefern Position, Form, Fläche und die Unsicherheiten dieser Schätzungen.",
           "readingOrder": [
             "ex:eglv-10a-qalgorithms-methoden-heading-item--block",
             "ex:eglv-10a-qalgorithms-methoden-visual-item--block"

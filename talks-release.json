@@ -1,6 +1,6 @@
 {
-  "sourceSha": "4cbc3c921358938bab5cb6f92b60f970b0c572cd",
-  "datasetFingerprint": "sha256:859432782983fdcda1c45dfc0df34b58d8cb28e11fbd039d71cfac81afbbb417",
-  "buildManifestSha256": "5c654ee04fd94dc0fa07f83d31ca8c274b2d51bd0868b3effb35f82879d157b1",
+  "sourceSha": "2048f55a0c70b636734941f869793ad4352a97e7",
+  "datasetFingerprint": "sha256:a28f25bb8688d9d6c808685d27ac738464c1f87c4dcc6fccb8627e93a865f97d",
+  "buildManifestSha256": "90bede2a7583c0fb9c6179334b30a698d02b6831dbbd133bea34cd5466cb8475",
   "destinationBranch": "gh-pages-talks"
 }
