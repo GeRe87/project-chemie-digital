@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title description">
 <title id="title">Wie qAlgorithms Fits und Bins bestimmt</title>
-<desc id="description">Zwei chromatographische Peaks wandern über die waagerechte LC-Säule, verlassen rechts das Sichtfenster und kehren links wieder. An der ESI-Quelle zeigt das Spektrum abwechselnd Ion A, beide Ionen und Ion B. Die zugehörigen m/z-Werte werden im selben Zyklus nach Retentionszeit aufgetragen. Der Zoom vergleicht die Streuung in einer Spur mit der Lücke zwischen beiden Spuren. Danach folgen das qBinning-Normalmodell mit einem separaten Beispieldatensatz und Running Regression mit Peakposition, Form, Fläche und Unsicherheiten.</desc>
+<desc id="description">Sechs chromatographische Peaks wandern in einer Schleife über die LC-Säule. Die Peaks sind so versetzt, dass in jedem Scan mindestens ein Ion an der ESI-Quelle ankommt. Das Spektrum zeigt bei Überlappung mehrere Ionen gleichzeitig. Dieselben Zentroiden erscheinen rechts in einem laufenden Retentionszeitfenster. Der m/z-Zoom vergleicht die Streuung innerhalb der Spuren von Ion A und Ion B mit der Lücke zwischen beiden. Darauf folgen Normalmodell, ein separates qBinning-Lehrbeispiel und Running Regression.</desc>
 <style><![CDATA[
 :root {
       --ink:#142338; --muted:#42536c; --line:#b9c6d8; --paper:#f8faff;
@@ -74,12 +74,16 @@
     .scan-rest { display:inline; }
   }
 
-  :root { --ion-a:#004c93; --ion-b:#a34b19; --ion-b-band:#f6cb98; }
+  :root { --ion-a:#004c93; --ion-b:#a34b19; --ion-c:#007a76; --ion-d:#794195; --ion-e:#3e6e2d; --ion-f:#a33464; --ion-b-band:#f6cb98; }
   @media (prefers-color-scheme: dark) {
-    :root { --ion-a:#8ed0ff; --ion-b:#ffb474; --ion-b-band:#72472a; }
+    :root { --ion-a:#8ed0ff; --ion-b:#ffb474; --ion-c:#65e2d3; --ion-d:#cdb2e8; --ion-e:#b1df8d; --ion-f:#f0a6ce; --ion-b-band:#72472a; }
   }
   .lc-a { fill:var(--ion-a); color:var(--ion-a); }
   .lc-b { fill:var(--ion-b); color:var(--ion-b); }
+  .lc-c { fill:var(--ion-c); color:var(--ion-c); }
+  .lc-d { fill:var(--ion-d); color:var(--ion-d); }
+  .lc-e { fill:var(--ion-e); color:var(--ion-e); }
+  .lc-f { fill:var(--ion-f); color:var(--ion-f); }
   .lc-trace,.lc-stick,.lc-spray { fill:none; stroke:currentColor; stroke-width:3.5; stroke-linecap:round; }
   .lc-peak-fill { fill-opacity:.20; }
   .lc-spray { opacity:var(--spray); }
@@ -87,58 +91,19 @@
   .lc-overlap { fill:var(--ion-b-band); opacity:.42; }
   .lc-guide { fill:none; stroke:var(--muted); stroke-width:2; stroke-linejoin:round; }
   .lc-guide.lc-a { stroke:var(--ion-a); }
-  .lc-peak-a { --start:-78px; --exit:552.0px; --rest:124px; }
-  .lc-peak-b { --start:-146px; --exit:484.0px; --rest:224px; }
-  .lc-peak-a,.lc-peak-b { animation:lc-travel 12.0s linear infinite; }
-  .lc-spectrum-frame { opacity:0; animation:lc-spectrum 12.0s steps(1,end) var(--begin) infinite; }
+  .lc-moving-peaks { animation:lc-travel 12s linear infinite; }
+  .lc-spectrum-frame { opacity:0; animation:lc-spectrum 12s steps(1,end) var(--begin) infinite; }
+  .lc-rolling-scatter { animation:lc-roll 12s steps(96,end) infinite; }
   .lc-static-scan { display:none; }
-  @keyframes lc-travel {
-    0% {transform:translateX(var(--start))}
-    75.00000%,100% {transform:translateX(var(--exit))}
-  }
-  @keyframes lc-spectrum { 0% {opacity:1} 0.716146%,100% {opacity:0} }
+  @keyframes lc-travel { from {transform:translateX(0)} to {transform:translateX(732px)} }
+  @keyframes lc-spectrum { 0% {opacity:1} 1.04166667%,100% {opacity:0} }
+  @keyframes lc-roll { from {transform:translateX(0)} to {transform:translateX(-506.7000px)} }
   @media (prefers-reduced-motion: reduce) {
-    .lc-peak-a,.lc-peak-b { animation:none; transform:translateX(var(--rest)); }
+    .lc-moving-peaks { animation:none; transform:translateX(190.625px); }
     .lc-spectrum-frame { animation:none; opacity:0; }
     .lc-static-scan { display:inline; }
+    .lc-rolling-scatter { animation:none; transform:translateX(-131.9531px); }
   }
-
-  .lc-scan-cloud { animation:lc-clear-cloud 12.0s linear infinite; }
-  .lc-acquired { opacity:0; animation-duration:12.0s; animation-timing-function:steps(1,end); animation-iteration-count:infinite; }
-  @keyframes lc-clear-cloud { 0%,87% {opacity:1} 94%,97% {opacity:0} 100% {opacity:1} }
-  @media (prefers-reduced-motion: reduce) {
-    .lc-scan-cloud,.lc-acquired { animation:none!important; opacity:1; }
-  }
-  @keyframes lc-point-19 { 0% {opacity:0} 39.856771% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-20 { 0% {opacity:0} 40.572917% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-21 { 0% {opacity:0} 41.289063% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-22 { 0% {opacity:0} 42.005208% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-23 { 0% {opacity:0} 42.721354% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-24 { 0% {opacity:0} 43.437500% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-25 { 0% {opacity:0} 44.153646% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-26 { 0% {opacity:0} 44.869792% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-27 { 0% {opacity:0} 45.585938% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-28 { 0% {opacity:0} 46.302083% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-29 { 0% {opacity:0} 47.018229% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-30 { 0% {opacity:0} 47.734375% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-31 { 0% {opacity:0} 48.450521% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-32 { 0% {opacity:0} 49.166667% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-33 { 0% {opacity:0} 49.882812% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-34 { 0% {opacity:0} 50.598958% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-35 { 0% {opacity:0} 51.315104% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-36 { 0% {opacity:0} 52.031250% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-37 { 0% {opacity:0} 52.747396% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-38 { 0% {opacity:0} 53.463542% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-39 { 0% {opacity:0} 54.179688% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-40 { 0% {opacity:0} 54.895833% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-41 { 0% {opacity:0} 55.611979% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-42 { 0% {opacity:0} 56.328125% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-43 { 0% {opacity:0} 57.044271% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-44 { 0% {opacity:0} 57.760417% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-45 { 0% {opacity:0} 58.476562% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-46 { 0% {opacity:0} 59.192708% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-47 { 0% {opacity:0} 59.908854% {opacity:1} 97%,100% {opacity:0} }
-  @keyframes lc-point-48 { 0% {opacity:0} 60.625000% {opacity:1} 97%,100% {opacity:0} }
 ]]></style>
 
 <view id="stage-1" viewBox="0 522 1128 522"/>
@@ -151,384 +116,780 @@
 <view id="stage-8" viewBox="0 4176 1128 522"/>
 <view id="stage-9" viewBox="0 4698 1128 522"/>
 <view id="stage-10" viewBox="0 5220 1128 522"/>
-<view id="stage-11" viewBox="0 5742 1128 522"/>
 <defs>
   <clipPath id="portrait-0"><circle cx="839" cy="35" r="23"/></clipPath>
   <clipPath id="portrait-1"><circle cx="871" cy="35" r="23"/></clipPath>
 </defs>
 <defs>
-  <clipPath id="lc-column-window"><rect x="18" y="113" width="293" height="137"/></clipPath>
-
-  <g id="lc-column">
-    <rect x="18" y="120" width="293" height="130" rx="8" class="paper"/>
-    <path d="M18 247H311" class="axis"/>
-    <g clip-path="url(#lc-column-window)">
-      <g class="lc-peak-a lc-a"><path d="M-90 245.80L-87 245.39L-84 244.86L-81 244.18L-78 243.32L-75 242.25L-72 240.94L-69 239.33L-66 237.40L-63 235.09L-60 232.38L-57 229.24L-54 225.63L-51 221.54L-48 216.97L-45 211.94L-42 206.47L-39 200.61L-36 194.43L-33 188.02L-30 181.49L-27 174.97L-24 168.58L-21 162.47L-18 156.79L-15 151.69L-12 147.30L-9 143.75L-6 141.14L-3 139.54L0 139.00L3 139.54L6 141.14L9 143.75L12 147.30L15 151.69L18 156.79L21 162.47L24 168.58L27 174.97L30 181.49L33 188.02L36 194.43L39 200.61L42 206.47L45 211.94L48 216.97L51 221.54L54 225.63L57 229.24L60 232.38L63 235.09L66 237.40L69 239.33L72 240.94L75 242.25L78 243.32L81 244.18L84 244.86L87 245.39L90 245.80L90 247H-90Z" class="lc-peak-fill"/><path d="M-90 245.80L-87 245.39L-84 244.86L-81 244.18L-78 243.32L-75 242.25L-72 240.94L-69 239.33L-66 237.40L-63 235.09L-60 232.38L-57 229.24L-54 225.63L-51 221.54L-48 216.97L-45 211.94L-42 206.47L-39 200.61L-36 194.43L-33 188.02L-30 181.49L-27 174.97L-24 168.58L-21 162.47L-18 156.79L-15 151.69L-12 147.30L-9 143.75L-6 141.14L-3 139.54L0 139.00L3 139.54L6 141.14L9 143.75L12 147.30L15 151.69L18 156.79L21 162.47L24 168.58L27 174.97L30 181.49L33 188.02L36 194.43L39 200.61L42 206.47L45 211.94L48 216.97L51 221.54L54 225.63L57 229.24L60 232.38L63 235.09L66 237.40L69 239.33L72 240.94L75 242.25L78 243.32L81 244.18L84 244.86L87 245.39L90 245.80" class="lc-trace"/><text x="0.00" y="199.00" class="body strong lc-a" text-anchor="middle">A</text></g>
-      <g class="lc-peak-b lc-b"><path d="M-90 245.97L-87 245.61L-84 245.16L-81 244.57L-78 243.84L-75 242.92L-72 241.79L-69 240.41L-66 238.74L-63 236.76L-60 234.43L-57 231.72L-54 228.62L-51 225.10L-48 221.18L-45 216.85L-42 212.14L-39 207.10L-36 201.79L-33 196.28L-30 190.67L-27 185.05L-24 179.56L-21 174.30L-18 169.42L-15 165.03L-12 161.26L-9 158.21L-6 155.96L-3 154.58L0 154.12L3 154.58L6 155.96L9 158.21L12 161.26L15 165.03L18 169.42L21 174.30L24 179.56L27 185.05L30 190.67L33 196.28L36 201.79L39 207.10L42 212.14L45 216.85L48 221.18L51 225.10L54 228.62L57 231.72L60 234.43L63 236.76L66 238.74L69 240.41L72 241.79L75 242.92L78 243.84L81 244.57L84 245.16L87 245.61L90 245.97L90 247H-90Z" class="lc-peak-fill"/><path d="M-90 245.97L-87 245.61L-84 245.16L-81 244.57L-78 243.84L-75 242.92L-72 241.79L-69 240.41L-66 238.74L-63 236.76L-60 234.43L-57 231.72L-54 228.62L-51 225.10L-48 221.18L-45 216.85L-42 212.14L-39 207.10L-36 201.79L-33 196.28L-30 190.67L-27 185.05L-24 179.56L-21 174.30L-18 169.42L-15 165.03L-12 161.26L-9 158.21L-6 155.96L-3 154.58L0 154.12L3 154.58L6 155.96L9 158.21L12 161.26L15 165.03L18 169.42L21 174.30L24 179.56L27 185.05L30 190.67L33 196.28L36 201.79L39 207.10L42 212.14L45 216.85L48 221.18L51 225.10L54 228.62L57 231.72L60 234.43L63 236.76L66 238.74L69 240.41L72 241.79L75 242.92L78 243.84L81 244.57L84 245.16L87 245.61L90 245.97" class="lc-trace"/><text x="0.00" y="208.00" class="body strong lc-b" text-anchor="middle">B</text></g>
-    </g>
-    <path d="M4 300H22" class="blue profile"/>
-    <rect x="22" y="281" width="281" height="38" rx="19" class="lc-device"/>
-    <path d="M46 300H282m-9-5 9 5-9 5" class="axis"/>
-    <path d="M302 293h15l14 7-14 7h-15z" class="lc-device"/>
-    <path d="M331 300h17m-6-4 6 4-6 4" class="blue profile"/>
-    <text x="309.00" y="355.00" class="detail strong" text-anchor="end">ESI-Quelle</text>
-  </g>
-
+<clipPath id="lc-column-window"><rect x="18" y="113" width="293" height="137"/></clipPath>
+<clipPath id="lc-scatter-window"><rect x="764" y="160" width="340.7" height="190"/></clipPath>
+<g id="lc-peak-f" class="lc-f"><path d="M-120 246.00L-117 245.75L-114 245.44L-111 245.07L-108 244.62L-105 244.08L-102 243.45L-99 242.70L-96 241.82L-93 240.79L-90 239.61L-87 238.25L-84 236.69L-81 234.94L-78 232.96L-75 230.75L-72 228.31L-69 225.62L-66 222.68L-63 219.49L-60 216.07L-57 212.41L-54 208.55L-51 204.50L-48 200.29L-45 195.95L-42 191.54L-39 187.08L-36 182.63L-33 178.25L-30 173.99L-27 169.91L-24 166.07L-21 162.52L-18 159.32L-15 156.51L-12 154.15L-9 152.27L-6 150.91L-3 150.08L0 149.80L3 150.08L6 150.91L9 152.27L12 154.15L15 156.51L18 159.32L21 162.52L24 166.07L27 169.91L30 173.99L33 178.25L36 182.63L39 187.08L42 191.54L45 195.95L48 200.29L51 204.50L54 208.55L57 212.41L60 216.07L63 219.49L66 222.68L69 225.62L72 228.31L75 230.75L78 232.96L81 234.94L84 236.69L87 238.25L90 239.61L93 240.79L96 241.82L99 242.70L102 243.45L105 244.08L108 244.62L111 245.07L114 245.44L117 245.75L120 246.00L120 247H-120Z" class="lc-peak-fill"/><path d="M-120 246.00L-117 245.75L-114 245.44L-111 245.07L-108 244.62L-105 244.08L-102 243.45L-99 242.70L-96 241.82L-93 240.79L-90 239.61L-87 238.25L-84 236.69L-81 234.94L-78 232.96L-75 230.75L-72 228.31L-69 225.62L-66 222.68L-63 219.49L-60 216.07L-57 212.41L-54 208.55L-51 204.50L-48 200.29L-45 195.95L-42 191.54L-39 187.08L-36 182.63L-33 178.25L-30 173.99L-27 169.91L-24 166.07L-21 162.52L-18 159.32L-15 156.51L-12 154.15L-9 152.27L-6 150.91L-3 150.08L0 149.80L3 150.08L6 150.91L9 152.27L12 154.15L15 156.51L18 159.32L21 162.52L24 166.07L27 169.91L30 173.99L33 178.25L36 182.63L39 187.08L42 191.54L45 195.95L48 200.29L51 204.50L54 208.55L57 212.41L60 216.07L63 219.49L66 222.68L69 225.62L72 228.31L75 230.75L78 232.96L81 234.94L84 236.69L87 238.25L90 239.61L93 240.79L96 241.82L99 242.70L102 243.45L105 244.08L108 244.62L111 245.07L114 245.44L117 245.75L120 246.00" class="lc-trace"/><text x="0.00" y="200.00" class="body strong lc-f" text-anchor="middle">F</text></g><g id="lc-peak-a" class="lc-a"><path d="M-120 245.89L-117 245.61L-114 245.27L-111 244.85L-108 244.36L-105 243.76L-102 243.05L-99 242.22L-96 241.24L-93 240.10L-90 238.78L-87 237.27L-84 235.55L-81 233.60L-78 231.40L-75 228.95L-72 226.23L-69 223.24L-66 219.98L-63 216.44L-60 212.63L-57 208.57L-54 204.28L-51 199.78L-48 195.10L-45 190.28L-42 185.37L-39 180.42L-36 175.48L-33 170.62L-30 165.88L-27 161.35L-24 157.08L-21 153.13L-18 149.57L-15 146.46L-12 143.83L-9 141.75L-6 140.23L-3 139.31L0 139.00L3 139.31L6 140.23L9 141.75L12 143.83L15 146.46L18 149.57L21 153.13L24 157.08L27 161.35L30 165.88L33 170.62L36 175.48L39 180.42L42 185.37L45 190.28L48 195.10L51 199.78L54 204.28L57 208.57L60 212.63L63 216.44L66 219.98L69 223.24L72 226.23L75 228.95L78 231.40L81 233.60L84 235.55L87 237.27L90 238.78L93 240.10L96 241.24L99 242.22L102 243.05L105 243.76L108 244.36L111 244.85L114 245.27L117 245.61L120 245.89L120 247H-120Z" class="lc-peak-fill"/><path d="M-120 245.89L-117 245.61L-114 245.27L-111 244.85L-108 244.36L-105 243.76L-102 243.05L-99 242.22L-96 241.24L-93 240.10L-90 238.78L-87 237.27L-84 235.55L-81 233.60L-78 231.40L-75 228.95L-72 226.23L-69 223.24L-66 219.98L-63 216.44L-60 212.63L-57 208.57L-54 204.28L-51 199.78L-48 195.10L-45 190.28L-42 185.37L-39 180.42L-36 175.48L-33 170.62L-30 165.88L-27 161.35L-24 157.08L-21 153.13L-18 149.57L-15 146.46L-12 143.83L-9 141.75L-6 140.23L-3 139.31L0 139.00L3 139.31L6 140.23L9 141.75L12 143.83L15 146.46L18 149.57L21 153.13L24 157.08L27 161.35L30 165.88L33 170.62L36 175.48L39 180.42L42 185.37L45 190.28L48 195.10L51 199.78L54 204.28L57 208.57L60 212.63L63 216.44L66 219.98L69 223.24L72 226.23L75 228.95L78 231.40L81 233.60L84 235.55L87 237.27L90 238.78L93 240.10L96 241.24L99 242.22L102 243.05L105 243.76L108 244.36L111 244.85L114 245.27L117 245.61L120 245.89" class="lc-trace"/><text x="0.00" y="200.00" class="body strong lc-a" text-anchor="middle">A</text></g><g id="lc-peak-b" class="lc-b"><path d="M-120 246.01L-117 245.76L-114 245.46L-111 245.09L-108 244.65L-105 244.12L-102 243.49L-99 242.74L-96 241.87L-93 240.86L-90 239.69L-87 238.34L-84 236.81L-81 235.07L-78 233.12L-75 230.94L-72 228.52L-69 225.86L-66 222.95L-63 219.80L-60 216.41L-57 212.80L-54 208.98L-51 204.97L-48 200.81L-45 196.52L-42 192.15L-39 187.74L-36 183.35L-33 179.02L-30 174.81L-27 170.77L-24 166.97L-21 163.46L-18 160.29L-15 157.52L-12 155.18L-9 153.32L-6 151.97L-3 151.15L0 150.88L3 151.15L6 151.97L9 153.32L12 155.18L15 157.52L18 160.29L21 163.46L24 166.97L27 170.77L30 174.81L33 179.02L36 183.35L39 187.74L42 192.15L45 196.52L48 200.81L51 204.97L54 208.98L57 212.80L60 216.41L63 219.80L66 222.95L69 225.86L72 228.52L75 230.94L78 233.12L81 235.07L84 236.81L87 238.34L90 239.69L93 240.86L96 241.87L99 242.74L102 243.49L105 244.12L108 244.65L111 245.09L114 245.46L117 245.76L120 246.01L120 247H-120Z" class="lc-peak-fill"/><path d="M-120 246.01L-117 245.76L-114 245.46L-111 245.09L-108 244.65L-105 244.12L-102 243.49L-99 242.74L-96 241.87L-93 240.86L-90 239.69L-87 238.34L-84 236.81L-81 235.07L-78 233.12L-75 230.94L-72 228.52L-69 225.86L-66 222.95L-63 219.80L-60 216.41L-57 212.80L-54 208.98L-51 204.97L-48 200.81L-45 196.52L-42 192.15L-39 187.74L-36 183.35L-33 179.02L-30 174.81L-27 170.77L-24 166.97L-21 163.46L-18 160.29L-15 157.52L-12 155.18L-9 153.32L-6 151.97L-3 151.15L0 150.88L3 151.15L6 151.97L9 153.32L12 155.18L15 157.52L18 160.29L21 163.46L24 166.97L27 170.77L30 174.81L33 179.02L36 183.35L39 187.74L42 192.15L45 196.52L48 200.81L51 204.97L54 208.98L57 212.80L60 216.41L63 219.80L66 222.95L69 225.86L72 228.52L75 230.94L78 233.12L81 235.07L84 236.81L87 238.34L90 239.69L93 240.86L96 241.87L99 242.74L102 243.49L105 244.12L108 244.65L111 245.09L114 245.46L117 245.76L120 246.01" class="lc-trace"/><text x="0.00" y="200.00" class="body strong lc-b" text-anchor="middle">B</text></g><g id="lc-peak-c" class="lc-c"><path d="M-120 245.96L-117 245.69L-114 245.37L-111 244.98L-108 244.51L-105 243.95L-102 243.29L-99 242.50L-96 241.58L-93 240.51L-90 239.28L-87 237.86L-84 236.24L-81 234.40L-78 232.34L-75 230.03L-72 227.48L-69 224.67L-66 221.60L-63 218.27L-60 214.69L-57 210.88L-54 206.84L-51 202.61L-48 198.21L-45 193.68L-42 189.07L-39 184.42L-36 179.77L-33 175.20L-30 170.75L-27 166.49L-24 162.47L-21 158.77L-18 155.42L-15 152.49L-12 150.02L-9 148.06L-6 146.64L-3 145.77L0 145.48L3 145.77L6 146.64L9 148.06L12 150.02L15 152.49L18 155.42L21 158.77L24 162.47L27 166.49L30 170.75L33 175.20L36 179.77L39 184.42L42 189.07L45 193.68L48 198.21L51 202.61L54 206.84L57 210.88L60 214.69L63 218.27L66 221.60L69 224.67L72 227.48L75 230.03L78 232.34L81 234.40L84 236.24L87 237.86L90 239.28L93 240.51L96 241.58L99 242.50L102 243.29L105 243.95L108 244.51L111 244.98L114 245.37L117 245.69L120 245.96L120 247H-120Z" class="lc-peak-fill"/><path d="M-120 245.96L-117 245.69L-114 245.37L-111 244.98L-108 244.51L-105 243.95L-102 243.29L-99 242.50L-96 241.58L-93 240.51L-90 239.28L-87 237.86L-84 236.24L-81 234.40L-78 232.34L-75 230.03L-72 227.48L-69 224.67L-66 221.60L-63 218.27L-60 214.69L-57 210.88L-54 206.84L-51 202.61L-48 198.21L-45 193.68L-42 189.07L-39 184.42L-36 179.77L-33 175.20L-30 170.75L-27 166.49L-24 162.47L-21 158.77L-18 155.42L-15 152.49L-12 150.02L-9 148.06L-6 146.64L-3 145.77L0 145.48L3 145.77L6 146.64L9 148.06L12 150.02L15 152.49L18 155.42L21 158.77L24 162.47L27 166.49L30 170.75L33 175.20L36 179.77L39 184.42L42 189.07L45 193.68L48 198.21L51 202.61L54 206.84L57 210.88L60 214.69L63 218.27L66 221.60L69 224.67L72 227.48L75 230.03L78 232.34L81 234.40L84 236.24L87 237.86L90 239.28L93 240.51L96 241.58L99 242.50L102 243.29L105 243.95L108 244.51L111 244.98L114 245.37L117 245.69L120 245.96" class="lc-trace"/><text x="0.00" y="200.00" class="body strong lc-c" text-anchor="middle">C</text></g><g id="lc-peak-d" class="lc-d"><path d="M-120 246.05L-117 245.81L-114 245.51L-111 245.15L-108 244.73L-105 244.21L-102 243.60L-99 242.89L-96 242.05L-93 241.07L-90 239.93L-87 238.64L-84 237.15L-81 235.47L-78 233.59L-75 231.48L-72 229.14L-69 226.57L-66 223.76L-63 220.71L-60 217.44L-57 213.95L-54 210.26L-51 206.39L-48 202.36L-45 198.22L-42 194.00L-39 189.74L-36 185.49L-33 181.31L-30 177.24L-27 173.34L-24 169.67L-21 166.27L-18 163.21L-15 160.53L-12 158.28L-9 156.48L-6 155.18L-3 154.39L0 154.12L3 154.39L6 155.18L9 156.48L12 158.28L15 160.53L18 163.21L21 166.27L24 169.67L27 173.34L30 177.24L33 181.31L36 185.49L39 189.74L42 194.00L45 198.22L48 202.36L51 206.39L54 210.26L57 213.95L60 217.44L63 220.71L66 223.76L69 226.57L72 229.14L75 231.48L78 233.59L81 235.47L84 237.15L87 238.64L90 239.93L93 241.07L96 242.05L99 242.89L102 243.60L105 244.21L108 244.73L111 245.15L114 245.51L117 245.81L120 246.05L120 247H-120Z" class="lc-peak-fill"/><path d="M-120 246.05L-117 245.81L-114 245.51L-111 245.15L-108 244.73L-105 244.21L-102 243.60L-99 242.89L-96 242.05L-93 241.07L-90 239.93L-87 238.64L-84 237.15L-81 235.47L-78 233.59L-75 231.48L-72 229.14L-69 226.57L-66 223.76L-63 220.71L-60 217.44L-57 213.95L-54 210.26L-51 206.39L-48 202.36L-45 198.22L-42 194.00L-39 189.74L-36 185.49L-33 181.31L-30 177.24L-27 173.34L-24 169.67L-21 166.27L-18 163.21L-15 160.53L-12 158.28L-9 156.48L-6 155.18L-3 154.39L0 154.12L3 154.39L6 155.18L9 156.48L12 158.28L15 160.53L18 163.21L21 166.27L24 169.67L27 173.34L30 177.24L33 181.31L36 185.49L39 189.74L42 194.00L45 198.22L48 202.36L51 206.39L54 210.26L57 213.95L60 217.44L63 220.71L66 223.76L69 226.57L72 229.14L75 231.48L78 233.59L81 235.47L84 237.15L87 238.64L90 239.93L93 241.07L96 242.05L99 242.89L102 243.60L105 244.21L108 244.73L111 245.15L114 245.51L117 245.81L120 246.05" class="lc-trace"/><text x="0.00" y="200.00" class="body strong lc-d" text-anchor="middle">D</text></g><g id="lc-peak-e" class="lc-e"><path d="M-120 245.94L-117 245.67L-114 245.34L-111 244.94L-108 244.46L-105 243.89L-102 243.21L-99 242.41L-96 241.47L-93 240.38L-90 239.11L-87 237.66L-84 236.01L-81 234.13L-78 232.03L-75 229.67L-72 227.06L-69 224.19L-66 221.06L-63 217.66L-60 214.00L-57 210.11L-54 205.99L-51 201.66L-48 197.17L-45 192.55L-42 187.84L-39 183.08L-36 178.34L-33 173.67L-30 169.13L-27 164.78L-24 160.68L-21 156.89L-18 153.47L-15 150.48L-12 147.96L-9 145.96L-6 144.50L-3 143.62L0 143.32L3 143.62L6 144.50L9 145.96L12 147.96L15 150.48L18 153.47L21 156.89L24 160.68L27 164.78L30 169.13L33 173.67L36 178.34L39 183.08L42 187.84L45 192.55L48 197.17L51 201.66L54 205.99L57 210.11L60 214.00L63 217.66L66 221.06L69 224.19L72 227.06L75 229.67L78 232.03L81 234.13L84 236.01L87 237.66L90 239.11L93 240.38L96 241.47L99 242.41L102 243.21L105 243.89L108 244.46L111 244.94L114 245.34L117 245.67L120 245.94L120 247H-120Z" class="lc-peak-fill"/><path d="M-120 245.94L-117 245.67L-114 245.34L-111 244.94L-108 244.46L-105 243.89L-102 243.21L-99 242.41L-96 241.47L-93 240.38L-90 239.11L-87 237.66L-84 236.01L-81 234.13L-78 232.03L-75 229.67L-72 227.06L-69 224.19L-66 221.06L-63 217.66L-60 214.00L-57 210.11L-54 205.99L-51 201.66L-48 197.17L-45 192.55L-42 187.84L-39 183.08L-36 178.34L-33 173.67L-30 169.13L-27 164.78L-24 160.68L-21 156.89L-18 153.47L-15 150.48L-12 147.96L-9 145.96L-6 144.50L-3 143.62L0 143.32L3 143.62L6 144.50L9 145.96L12 147.96L15 150.48L18 153.47L21 156.89L24 160.68L27 164.78L30 169.13L33 173.67L36 178.34L39 183.08L42 187.84L45 192.55L48 197.17L51 201.66L54 205.99L57 210.11L60 214.00L63 217.66L66 221.06L69 224.19L72 227.06L75 229.67L78 232.03L81 234.13L84 236.01L87 237.66L90 239.11L93 240.38L96 241.47L99 242.41L102 243.21L105 243.89L108 244.46L111 244.94L114 245.34L117 245.67L120 245.94" class="lc-trace"/><text x="0.00" y="200.00" class="body strong lc-e" text-anchor="middle">E</text></g>
+<g id="lc-point-tile">
+<circle data-point="1-f" cx="1101.800" cy="190.21" r="2.45" class="lc-f"/>
+<circle data-point="2-f" cx="1107.078" cy="188.97" r="2.45" class="lc-f"/>
+<circle data-point="3-f" cx="1112.356" cy="185.21" r="2.45" class="lc-f"/>
+<circle data-point="4-f" cx="1117.634" cy="188.95" r="2.45" class="lc-f"/>
+<circle data-point="5-f" cx="1122.912" cy="187.78" r="2.45" class="lc-f"/>
+<circle data-point="6-f" cx="1128.191" cy="187.30" r="2.45" class="lc-f"/>
+<circle data-point="7-f" cx="1133.469" cy="189.54" r="2.45" class="lc-f"/>
+<circle data-point="8-f" cx="1138.747" cy="185.50" r="2.45" class="lc-f"/>
+<circle data-point="9-f" cx="1144.025" cy="187.53" r="2.45" class="lc-f"/>
+<circle data-point="9-a" cx="1144.025" cy="297.82" r="2.45" class="lc-a"/>
+<circle data-point="10-f" cx="1149.303" cy="191.13" r="2.45" class="lc-f"/>
+<circle data-point="10-a" cx="1149.303" cy="295.03" r="2.45" class="lc-a"/>
+<circle data-point="11-f" cx="1154.581" cy="185.28" r="2.45" class="lc-f"/>
+<circle data-point="11-a" cx="1154.581" cy="297.77" r="2.45" class="lc-a"/>
+<circle data-point="12-a" cx="1159.859" cy="298.53" r="2.45" class="lc-a"/>
+<circle data-point="13-a" cx="1165.138" cy="293.30" r="2.45" class="lc-a"/>
+<circle data-point="14-a" cx="1170.416" cy="297.53" r="2.45" class="lc-a"/>
+<circle data-point="15-a" cx="1175.694" cy="299.47" r="2.45" class="lc-a"/>
+<circle data-point="16-a" cx="1180.972" cy="294.03" r="2.45" class="lc-a"/>
+<circle data-point="17-a" cx="1186.250" cy="296.75" r="2.45" class="lc-a"/>
+<circle data-point="18-a" cx="1191.528" cy="298.02" r="2.45" class="lc-a"/>
+<circle data-point="19-a" cx="1196.806" cy="295.54" r="2.45" class="lc-a"/>
+<circle data-point="20-a" cx="1202.084" cy="298.11" r="2.45" class="lc-a"/>
+<circle data-point="21-a" cx="1207.362" cy="295.85" r="2.45" class="lc-a"/>
+<circle data-point="22-a" cx="1212.641" cy="295.02" r="2.45" class="lc-a"/>
+<circle data-point="23-a" cx="1217.919" cy="300.02" r="2.45" class="lc-a"/>
+<circle data-point="24-a" cx="1223.197" cy="295.86" r="2.45" class="lc-a"/>
+<circle data-point="24-b" cx="1223.197" cy="259.01" r="2.45" class="lc-b"/>
+<circle data-point="25-a" cx="1228.475" cy="293.91" r="2.45" class="lc-a"/>
+<circle data-point="25-b" cx="1228.475" cy="261.09" r="2.45" class="lc-b"/>
+<circle data-point="26-a" cx="1233.753" cy="299.56" r="2.45" class="lc-a"/>
+<circle data-point="26-b" cx="1233.753" cy="264.64" r="2.45" class="lc-b"/>
+<circle data-point="27-a" cx="1239.031" cy="296.74" r="2.45" class="lc-a"/>
+<circle data-point="27-b" cx="1239.031" cy="260.39" r="2.45" class="lc-b"/>
+<circle data-point="28-a" cx="1244.309" cy="295.09" r="2.45" class="lc-a"/>
+<circle data-point="28-b" cx="1244.309" cy="261.72" r="2.45" class="lc-b"/>
+<circle data-point="29-b" cx="1249.587" cy="262.45" r="2.45" class="lc-b"/>
+<circle data-point="30-b" cx="1254.866" cy="260.40" r="2.45" class="lc-b"/>
+<circle data-point="31-b" cx="1260.144" cy="264.03" r="2.45" class="lc-b"/>
+<circle data-point="32-b" cx="1265.422" cy="261.65" r="2.45" class="lc-b"/>
+<circle data-point="33-b" cx="1270.700" cy="258.83" r="2.45" class="lc-b"/>
+<circle data-point="34-b" cx="1275.978" cy="264.75" r="2.45" class="lc-b"/>
+<circle data-point="35-b" cx="1281.256" cy="262.62" r="2.45" class="lc-b"/>
+<circle data-point="36-b" cx="1286.534" cy="258.87" r="2.45" class="lc-b"/>
+<circle data-point="37-b" cx="1291.812" cy="263.44" r="2.45" class="lc-b"/>
+<circle data-point="38-b" cx="1297.091" cy="262.25" r="2.45" class="lc-b"/>
+<circle data-point="39-b" cx="1302.369" cy="260.99" r="2.45" class="lc-b"/>
+<circle data-point="40-b" cx="1307.647" cy="263.20" r="2.45" class="lc-b"/>
+<circle data-point="40-c" cx="1307.647" cy="327.75" r="2.45" class="lc-c"/>
+<circle data-point="41-b" cx="1312.925" cy="259.97" r="2.45" class="lc-b"/>
+<circle data-point="41-c" cx="1312.925" cy="324.73" r="2.45" class="lc-c"/>
+<circle data-point="42-b" cx="1318.203" cy="262.03" r="2.45" class="lc-b"/>
+<circle data-point="42-c" cx="1318.203" cy="329.42" r="2.45" class="lc-c"/>
+<circle data-point="43-b" cx="1323.481" cy="264.75" r="2.45" class="lc-b"/>
+<circle data-point="43-c" cx="1323.481" cy="328.51" r="2.45" class="lc-c"/>
+<circle data-point="44-c" cx="1328.759" cy="323.61" r="2.45" class="lc-c"/>
+<circle data-point="45-c" cx="1334.037" cy="328.74" r="2.45" class="lc-c"/>
+<circle data-point="46-c" cx="1339.316" cy="328.97" r="2.45" class="lc-c"/>
+<circle data-point="47-c" cx="1344.594" cy="325.02" r="2.45" class="lc-c"/>
+<circle data-point="48-c" cx="1349.872" cy="328.03" r="2.45" class="lc-c"/>
+<circle data-point="49-c" cx="1355.150" cy="327.07" r="2.45" class="lc-c"/>
+<circle data-point="50-c" cx="1360.428" cy="326.59" r="2.45" class="lc-c"/>
+<circle data-point="51-c" cx="1365.706" cy="329.47" r="2.45" class="lc-c"/>
+<circle data-point="52-c" cx="1370.984" cy="325.14" r="2.45" class="lc-c"/>
+<circle data-point="53-c" cx="1376.262" cy="325.99" r="2.45" class="lc-c"/>
+<circle data-point="54-c" cx="1381.541" cy="330.82" r="2.45" class="lc-c"/>
+<circle data-point="55-c" cx="1386.819" cy="325.60" r="2.45" class="lc-c"/>
+<circle data-point="56-c" cx="1392.097" cy="325.33" r="2.45" class="lc-c"/>
+<circle data-point="56-d" cx="1392.097" cy="218.43" r="2.45" class="lc-d"/>
+<circle data-point="57-c" cx="1397.375" cy="329.66" r="2.45" class="lc-c"/>
+<circle data-point="57-d" cx="1397.375" cy="219.91" r="2.45" class="lc-d"/>
+<circle data-point="58-c" cx="1402.653" cy="326.46" r="2.45" class="lc-c"/>
+<circle data-point="58-d" cx="1402.653" cy="216.96" r="2.45" class="lc-d"/>
+<circle data-point="59-d" cx="1407.931" cy="219.36" r="2.45" class="lc-d"/>
+<circle data-point="60-d" cx="1413.209" cy="217.59" r="2.45" class="lc-d"/>
+<circle data-point="61-d" cx="1418.487" cy="216.88" r="2.45" class="lc-d"/>
+<circle data-point="62-d" cx="1423.766" cy="221.42" r="2.45" class="lc-d"/>
+<circle data-point="63-d" cx="1429.044" cy="217.15" r="2.45" class="lc-d"/>
+<circle data-point="64-d" cx="1434.322" cy="215.64" r="2.45" class="lc-d"/>
+<circle data-point="65-d" cx="1439.600" cy="221.42" r="2.45" class="lc-d"/>
+<circle data-point="66-d" cx="1444.878" cy="218.15" r="2.45" class="lc-d"/>
+<circle data-point="67-d" cx="1450.156" cy="216.37" r="2.45" class="lc-d"/>
+<circle data-point="68-d" cx="1455.434" cy="219.75" r="2.45" class="lc-d"/>
+<circle data-point="69-d" cx="1460.712" cy="217.47" r="2.45" class="lc-d"/>
+<circle data-point="70-d" cx="1465.991" cy="218.71" r="2.45" class="lc-d"/>
+<circle data-point="71-d" cx="1471.269" cy="219.61" r="2.45" class="lc-d"/>
+<circle data-point="72-d" cx="1476.547" cy="215.35" r="2.45" class="lc-d"/>
+<circle data-point="72-e" cx="1476.547" cy="237.33" r="2.45" class="lc-e"/>
+<circle data-point="73-d" cx="1481.825" cy="219.42" r="2.45" class="lc-d"/>
+<circle data-point="73-e" cx="1481.825" cy="243.11" r="2.45" class="lc-e"/>
+<circle data-point="74-d" cx="1487.103" cy="220.90" r="2.45" class="lc-d"/>
+<circle data-point="74-e" cx="1487.103" cy="240.56" r="2.45" class="lc-e"/>
+<circle data-point="75-e" cx="1492.381" cy="236.92" r="2.45" class="lc-e"/>
+<circle data-point="76-e" cx="1497.659" cy="241.95" r="2.45" class="lc-e"/>
+<circle data-point="77-e" cx="1502.938" cy="240.62" r="2.45" class="lc-e"/>
+<circle data-point="78-e" cx="1508.216" cy="238.88" r="2.45" class="lc-e"/>
+<circle data-point="79-e" cx="1513.494" cy="241.28" r="2.45" class="lc-e"/>
+<circle data-point="80-e" cx="1518.772" cy="238.51" r="2.45" class="lc-e"/>
+<circle data-point="81-e" cx="1524.050" cy="240.35" r="2.45" class="lc-e"/>
+<circle data-point="82-e" cx="1529.328" cy="242.66" r="2.45" class="lc-e"/>
+<circle data-point="83-e" cx="1534.606" cy="237.07" r="2.45" class="lc-e"/>
+<circle data-point="84-e" cx="1539.884" cy="239.63" r="2.45" class="lc-e"/>
+<circle data-point="85-e" cx="1545.162" cy="243.35" r="2.45" class="lc-e"/>
+<circle data-point="86-e" cx="1550.441" cy="238.06" r="2.45" class="lc-e"/>
+<circle data-point="87-e" cx="1555.719" cy="239.34" r="2.45" class="lc-e"/>
+<circle data-point="88-e" cx="1560.997" cy="241.56" r="2.45" class="lc-e"/>
+<circle data-point="89-f" cx="1566.275" cy="187.09" r="2.45" class="lc-f"/>
+<circle data-point="89-e" cx="1566.275" cy="238.91" r="2.45" class="lc-e"/>
+<circle data-point="90-f" cx="1571.553" cy="189.71" r="2.45" class="lc-f"/>
+<circle data-point="90-e" cx="1571.553" cy="241.31" r="2.45" class="lc-e"/>
+<circle data-point="91-f" cx="1576.831" cy="185.80" r="2.45" class="lc-f"/>
+<circle data-point="91-e" cx="1576.831" cy="239.90" r="2.45" class="lc-e"/>
+<circle data-point="92-f" cx="1582.109" cy="186.88" r="2.45" class="lc-f"/>
+<circle data-point="93-f" cx="1587.387" cy="191.32" r="2.45" class="lc-f"/>
+<circle data-point="94-f" cx="1592.666" cy="185.86" r="2.45" class="lc-f"/>
+<circle data-point="95-f" cx="1597.944" cy="185.97" r="2.45" class="lc-f"/>
+<circle data-point="96-f" cx="1603.222" cy="190.56" r="2.45" class="lc-f"/>
+</g>
 </defs>
-<text x="0.00" y="50.00" class="title" text-anchor="start">Zwei Peaks auf der LC-Trennsäule</text>
-  <rect x="0" y="82" width="1128" height="366" rx="14" class="blue surface"/>
-  <use href="#lc-column" transform="translate(101 -68) scale(1.37)"/>
-  <text x="664.00" y="202.00" class="card-title blue accent" text-anchor="start">Zeitversetzte Elution</text>
-  <text x="664.00" y="241.00" class="body" text-anchor="start">Beide Stoffe erreichen den Ausgang</text>
-  <text x="664.00" y="269.00" class="body" text-anchor="start">für kurze Zeit gemeinsam.</text>
-  <text x="0.00" y="486.00" class="source" text-anchor="start">Schematischer LC-HRMS-Messablauf</text>
-<g data-stage="1" transform="translate(0 522)">
-
-  <rect x="0" y="0" width="1128" height="522" class="canvas"/>
-  <text x="0.00" y="42.00" class="title" text-anchor="start">Von der LC-Trennung zu zwei Ionenspuren</text>
+<rect width="1128" height="522" class="canvas"/>
+  <text x="0.00" y="42.00" class="title" text-anchor="start">Von der LC-Trennung zu Ionenspuren</text>
   <rect x="0" y="58" width="355" height="391" rx="14" class="blue surface"/>
   <rect x="367" y="58" width="292" height="391" rx="14" class="blue surface"/>
   <rect x="671" y="58" width="457" height="391" rx="14" class="green surface"/>
   <text x="20.00" y="100.00" class="card-title blue accent" text-anchor="start">LC-Trennsäule</text>
   <text x="387.00" y="100.00" class="card-title blue accent" text-anchor="start">MS-Spektrum</text>
   <text x="691.00" y="100.00" class="card-title green accent" text-anchor="start">m/z gegen Retentionszeit</text>
-  <use href="#lc-column"/>
+  <rect x="18" y="120" width="293" height="130" rx="8" class="paper"/>
+  <path d="M18 247H311" class="axis"/>
+  <g clip-path="url(#lc-column-window)">
+    <g class="lc-moving-peaks">
+    <use href="#lc-peak-f" x="-430.15"/>
+<use href="#lc-peak-f" x="301.85"/>
+<use href="#lc-peak-f" x="1033.85"/>
+<use href="#lc-peak-a" x="-552.15"/>
+<use href="#lc-peak-a" x="179.85"/>
+<use href="#lc-peak-a" x="911.85"/>
+<use href="#lc-peak-b" x="-668.05"/>
+<use href="#lc-peak-b" x="63.95"/>
+<use href="#lc-peak-b" x="795.95"/>
+<use href="#lc-peak-c" x="-787.00"/>
+<use href="#lc-peak-c" x="-55.00"/>
+<use href="#lc-peak-c" x="677.00"/>
+<use href="#lc-peak-d" x="-909.00"/>
+<use href="#lc-peak-d" x="-177.00"/>
+<use href="#lc-peak-d" x="555.00"/>
+<use href="#lc-peak-e" x="-1034.05"/>
+<use href="#lc-peak-e" x="-302.05"/>
+<use href="#lc-peak-e" x="429.95"/>
+    </g>
+  </g>
+  <path d="M4 300H22" class="blue profile"/>
+  <rect x="22" y="281" width="281" height="38" rx="19" class="lc-device"/>
+  <path d="M46 300H282m-9-5 9 5-9 5" class="axis"/>
+  <path d="M302 293h15l14 7-14 7h-15z" class="lc-device"/>
+  <path d="M331 300h17m-6-4 6 4-6 4" class="blue profile"/>
+  <text x="309.00" y="355.00" class="detail strong" text-anchor="end">ESI-Quelle</text>
   <text x="387.00" y="131.00" class="detail" text-anchor="start">Relative Intensität</text>
   <text x="690.00" y="131.00" class="detail" text-anchor="start">m/z</text>
   <path d="M377 167V349H639M764 166V349H1105" class="axis"/>
   <path d="M377 229H639M377 289H639" class="axis line-soft"/>
-  <path d="M760.00 335.93L1105.00 335.93" class="axis line-soft"/>
-<text x="754.00" y="341.93" class="detail" text-anchor="end">300,118</text>
-<path d="M760.00 283.64L1105.00 283.64" class="axis line-soft"/>
-<text x="754.00" y="289.64" class="detail" text-anchor="end">300,122</text>
-<path d="M760.00 231.36L1105.00 231.36" class="axis line-soft"/>
-<text x="754.00" y="237.36" class="detail" text-anchor="end">300,126</text>
-<path d="M760.00 179.07L1105.00 179.07" class="axis line-soft"/>
-<text x="754.00" y="185.07" class="detail" text-anchor="end">300,130</text>
-  <path d="M799.28 349.00L799.28 356.00" class="axis"/>
-<text x="799.28" y="375.00" class="detail" text-anchor="middle">4,35</text>
-<path d="M893.34 349.00L893.34 356.00" class="axis"/>
-<text x="893.34" y="375.00" class="detail" text-anchor="middle">4,75</text>
-<path d="M987.41 349.00L987.41 356.00" class="axis"/>
-<text x="987.41" y="375.00" class="detail" text-anchor="middle">5,15</text>
-<path d="M1081.48 349.00L1081.48 356.00" class="axis"/>
-<text x="1081.48" y="375.00" class="detail" text-anchor="middle">5,55</text>
-  <text x="639.00" y="408.00" class="detail" text-anchor="end">m/z</text>
-  <text x="1105.00" y="408.00" class="detail" text-anchor="end">Retentionszeit (min)</text>
-  <text x="433.14" y="376.00" class="detail" text-anchor="middle">300,120</text>
-  <text x="582.86" y="376.00" class="detail" text-anchor="middle">300,128</text>
-  <g class="lc-scan-cloud">
-  <circle data-point="20-a" cx="865.23" cy="313.96" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-19"/>
-<circle data-point="21-a" cx="870.56" cy="307.19" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-20"/>
-<circle data-point="22-a" cx="875.89" cy="304.70" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-21"/>
-<circle data-point="23-a" cx="881.22" cy="319.69" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-22"/>
-<circle data-point="24-a" cx="886.55" cy="307.21" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-23"/>
-<circle data-point="25-a" cx="891.88" cy="301.37" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-24"/>
-<circle data-point="26-a" cx="897.20" cy="318.33" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-25"/>
-<circle data-point="27-a" cx="902.53" cy="309.87" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-26"/>
-<circle data-point="28-a" cx="907.86" cy="304.92" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-27"/>
-<circle data-point="29-a" cx="913.19" cy="313.61" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-28"/>
-<circle data-point="30-a" cx="918.52" cy="306.46" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-29"/>
-<circle data-point="31-a" cx="923.84" cy="311.71" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-30"/>
-<circle data-point="31-b" cx="923.84" cy="214.45" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-30"/>
-<circle data-point="32-a" cx="929.17" cy="314.53" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-31"/>
-<circle data-point="32-b" cx="929.17" cy="203.18" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-31"/>
-<circle data-point="33-a" cx="934.50" cy="300.33" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-32"/>
-<circle data-point="33-b" cx="934.50" cy="196.36" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-32"/>
-<circle data-point="34-a" cx="939.83" cy="312.46" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-33"/>
-<circle data-point="34-b" cx="939.83" cy="213.97" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-33"/>
-<circle data-point="35-a" cx="945.16" cy="318.24" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-34"/>
-<circle data-point="35-b" cx="945.16" cy="205.98" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-34"/>
-<circle data-point="36-a" cx="950.48" cy="300.79" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-35"/>
-<circle data-point="36-b" cx="950.48" cy="199.10" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-35"/>
-<circle data-point="37-a" cx="955.81" cy="309.58" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-36"/>
-<circle data-point="37-b" cx="955.81" cy="209.35" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-36"/>
-<circle data-point="38-a" cx="961.14" cy="315.55" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-37"/>
-<circle data-point="38-b" cx="961.14" cy="203.05" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-37"/>
-<circle data-point="39-b" cx="966.47" cy="205.95" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-38"/>
-<circle data-point="40-b" cx="971.80" cy="209.91" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-39"/>
-<circle data-point="41-b" cx="977.12" cy="196.55" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-40"/>
-<circle data-point="42-b" cx="982.45" cy="207.30" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-41"/>
-<circle data-point="43-b" cx="987.78" cy="214.00" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-42"/>
-<circle data-point="44-b" cx="993.11" cy="196.11" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-43"/>
-<circle data-point="45-b" cx="998.44" cy="204.38" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-44"/>
-<circle data-point="46-b" cx="1003.77" cy="212.15" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-45"/>
-<circle data-point="47-b" cx="1009.09" cy="200.72" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-46"/>
-<circle data-point="48-b" cx="1014.42" cy="206.56" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-47"/>
-<circle data-point="49-b" cx="1019.75" cy="205.27" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-48"/>
+  <path d="M760.00 340.29L1105.00 340.29" class="axis line-soft"/>
+<text x="754.00" y="346.29" class="detail" text-anchor="end">300,110</text>
+<path d="M760.00 296.71L1105.00 296.71" class="axis line-soft"/>
+<text x="754.00" y="302.71" class="detail" text-anchor="end">300,120</text>
+<path d="M760.00 253.14L1105.00 253.14" class="axis line-soft"/>
+<text x="754.00" y="259.14" class="detail" text-anchor="end">300,130</text>
+<path d="M760.00 209.57L1105.00 209.57" class="axis line-soft"/>
+<text x="754.00" y="215.57" class="detail" text-anchor="end">300,140</text>
+<path d="M760.00 166.00L1105.00 166.00" class="axis line-soft"/>
+<text x="754.00" y="172.00" class="detail" text-anchor="end">300,150</text>
+  <text x="639.00" y="405.00" class="detail" text-anchor="end">m/z</text>
+  <text x="1105.00" y="405.00" class="detail" text-anchor="end">Retentionszeit (laufendes Fenster)</text>
+  <path d="M389.48 349.00L389.48 355.00" class="axis"/><text x="389.48" y="376.00" class="detail" text-anchor="middle">300,11</text><path d="M514.24 349.00L514.24 355.00" class="axis"/><text x="514.24" y="376.00" class="detail" text-anchor="middle">300,13</text><path d="M639.00 349.00L639.00 355.00" class="axis"/><text x="639.00" y="376.00" class="detail" text-anchor="middle">300,15</text>
+  <path d="M764 349v6m170-6v6m170-6v6" class="axis"/>
+  <text x="764.00" y="375.00" class="detail" text-anchor="start">früher</text>
+  <text x="1105.00" y="375.00" class="detail" text-anchor="end">neuer Scan</text>
+  <g clip-path="url(#lc-scatter-window)">
+    <g class="lc-rolling-scatter">
+      <use href="#lc-point-tile" x="-506.7000"/>
+      <use href="#lc-point-tile"/>
+    </g>
   </g>
-  <g data-scan="1" class="lc-spectrum-frame" style="--begin:3.15000s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 01 (4,20 min)</text>
-</g><g data-scan="2" class="lc-spectrum-frame" style="--begin:3.23594s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 02 (4,22 min)</text>
-</g><g data-scan="3" class="lc-spectrum-frame" style="--begin:3.32187s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 03 (4,25 min)</text>
-</g><g data-scan="4" class="lc-spectrum-frame" style="--begin:3.40781s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 04 (4,27 min)</text>
-</g><g data-scan="5" class="lc-spectrum-frame" style="--begin:3.49375s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 05 (4,29 min)</text>
-</g><g data-scan="6" class="lc-spectrum-frame" style="--begin:3.57969s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 06 (4,31 min)</text>
-</g><g data-scan="7" class="lc-spectrum-frame" style="--begin:3.66562s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 07 (4,34 min)</text>
-</g><g data-scan="8" class="lc-spectrum-frame" style="--begin:3.75156s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 08 (4,36 min)</text>
-</g><g data-scan="9" class="lc-spectrum-frame" style="--begin:3.83750s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 09 (4,38 min)</text>
-</g><g data-scan="10" class="lc-spectrum-frame" style="--begin:3.92344s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 10 (4,40 min)</text>
-</g><g data-scan="11" class="lc-spectrum-frame" style="--begin:4.00938s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 11 (4,43 min)</text>
-</g><g data-scan="12" class="lc-spectrum-frame" style="--begin:4.09531s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 12 (4,45 min)</text>
-</g><g data-scan="13" class="lc-spectrum-frame" style="--begin:4.18125s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 13 (4,47 min)</text>
-</g><g data-scan="14" class="lc-spectrum-frame" style="--begin:4.26719s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 14 (4,49 min)</text>
-</g><g data-scan="15" class="lc-spectrum-frame" style="--begin:4.35313s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 15 (4,52 min)</text>
-</g><g data-scan="16" class="lc-spectrum-frame" style="--begin:4.43906s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 16 (4,54 min)</text>
-</g><g data-scan="17" class="lc-spectrum-frame" style="--begin:4.52500s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 17 (4,56 min)</text>
-</g><g data-scan="18" class="lc-spectrum-frame" style="--begin:4.61094s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 18 (4,59 min)</text>
-</g><g data-scan="19" class="lc-spectrum-frame" style="--begin:4.69688s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 19 (4,61 min)</text>
-</g><g data-scan="20" class="lc-spectrum-frame" style="--begin:4.78281s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 20 (4,63 min)</text>
-<path d="M427.16 349.00L427.16 318.31" class="lc-a lc-stick"/>
-<text x="427.16" y="308.31" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.20"/>
-</g><g data-scan="21" class="lc-spectrum-frame" style="--begin:4.86875s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 21 (4,65 min)</text>
-<path d="M436.85 349.00L436.85 305.78" class="lc-a lc-stick"/>
-<text x="436.85" y="295.78" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.28"/>
-</g><g data-scan="22" class="lc-spectrum-frame" style="--begin:4.95469s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 22 (4,68 min)</text>
-<path d="M440.43 349.00L440.43 290.55" class="lc-a lc-stick"/>
-<text x="440.43" y="280.55" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.37"/>
-</g><g data-scan="23" class="lc-spectrum-frame" style="--begin:5.04063s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 23 (4,70 min)</text>
-<path d="M418.96 349.00L418.96 273.06" class="lc-a lc-stick"/>
-<text x="418.96" y="263.06" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.48"/>
-</g><g data-scan="24" class="lc-spectrum-frame" style="--begin:5.12656s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 24 (4,72 min)</text>
-<path d="M436.83 349.00L436.83 254.22" class="lc-a lc-stick"/>
-<text x="436.83" y="244.22" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.60"/>
-</g><g data-scan="25" class="lc-spectrum-frame" style="--begin:5.21250s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 25 (4,74 min)</text>
-<path d="M445.19 349.00L445.19 235.37" class="lc-a lc-stick"/>
-<text x="445.19" y="225.37" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.72"/>
-</g><g data-scan="26" class="lc-spectrum-frame" style="--begin:5.29844s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 26 (4,77 min)</text>
-<path d="M420.90 349.00L420.90 218.15" class="lc-a lc-stick"/>
-<text x="420.90" y="208.15" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.83"/>
-</g><g data-scan="27" class="lc-spectrum-frame" style="--begin:5.38438s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 27 (4,79 min)</text>
-<path d="M433.02 349.00L433.02 204.25" class="lc-a lc-stick"/>
-<text x="433.02" y="194.25" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.92"/>
-</g><g data-scan="28" class="lc-spectrum-frame" style="--begin:5.47031s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 28 (4,81 min)</text>
-<path d="M440.11 349.00L440.11 195.19" class="lc-a lc-stick"/>
-<text x="440.11" y="185.19" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.98"/>
-</g><g data-scan="29" class="lc-spectrum-frame" style="--begin:5.55625s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 29 (4,83 min)</text>
-<path d="M427.66 349.00L427.66 192.00" class="lc-a lc-stick"/>
-<text x="427.66" y="182.00" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:1.00"/>
-</g><g data-scan="30" class="lc-spectrum-frame" style="--begin:5.64219s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 30 (4,86 min)</text>
-<path d="M437.90 349.00L437.90 195.06" class="lc-a lc-stick"/>
-<text x="437.90" y="185.06" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.98"/>
-</g><g data-scan="31" class="lc-spectrum-frame" style="--begin:5.72813s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 31 (4,88 min)</text>
-<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
-<path d="M430.39 349.00L430.39 204.01" class="lc-a lc-stick"/>
-<text x="430.39" y="194.01" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.92"/>
-<path d="M569.64 349.00L569.64 325.40" class="lc-b lc-stick"/>
-<text x="569.64" y="315.40" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.15"/>
-</g><g data-scan="32" class="lc-spectrum-frame" style="--begin:5.81406s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 32 (4,90 min)</text>
-<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
-<path d="M426.35 349.00L426.35 217.82" class="lc-a lc-stick"/>
-<text x="426.35" y="207.82" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.84"/>
-<path d="M585.77 349.00L585.77 315.36" class="lc-b lc-stick"/>
-<text x="585.77" y="305.36" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.21"/>
-</g><g data-scan="33" class="lc-spectrum-frame" style="--begin:5.90000s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 33 (4,93 min)</text>
-<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
-<path d="M446.68 349.00L446.68 234.99" class="lc-a lc-stick"/>
-<text x="446.68" y="224.99" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.73"/>
-<path d="M595.54 349.00L595.54 302.94" class="lc-b lc-stick"/>
-<text x="595.54" y="292.94" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.29"/>
-</g><g data-scan="34" class="lc-spectrum-frame" style="--begin:5.98594s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 34 (4,95 min)</text>
-<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
-<path d="M429.32 349.00L429.32 253.82" class="lc-a lc-stick"/>
-<text x="429.32" y="243.82" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.61"/>
-<path d="M570.32 349.00L570.32 288.43" class="lc-b lc-stick"/>
-<text x="570.32" y="278.43" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.39"/>
-</g><g data-scan="35" class="lc-spectrum-frame" style="--begin:6.07188s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 35 (4,97 min)</text>
-<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
-<path d="M421.04 349.00L421.04 272.68" class="lc-a lc-stick"/>
-<text x="421.04" y="262.68" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.49"/>
-<path d="M581.76 349.00L581.76 272.47" class="lc-b lc-stick"/>
-<text x="581.76" y="262.47" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.49"/>
-</g><g data-scan="36" class="lc-spectrum-frame" style="--begin:6.15781s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 36 (4,99 min)</text>
-<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
-<path d="M446.02 349.00L446.02 290.20" class="lc-a lc-stick"/>
-<text x="446.02" y="280.20" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.37"/>
-<path d="M591.61 349.00L591.61 256.13" class="lc-b lc-stick"/>
-<text x="591.61" y="246.13" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.59"/>
-</g><g data-scan="37" class="lc-spectrum-frame" style="--begin:6.24375s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 37 (5,02 min)</text>
-<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
-<path d="M433.43 349.00L433.43 305.49" class="lc-a lc-stick"/>
-<text x="433.43" y="295.49" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.28"/>
-<path d="M576.94 349.00L576.94 240.73" class="lc-b lc-stick"/>
-<text x="576.94" y="230.73" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.69"/>
-</g><g data-scan="38" class="lc-spectrum-frame" style="--begin:6.32969s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 38 (5,04 min)</text>
-<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
-<path d="M424.89 349.00L424.89 318.08" class="lc-a lc-stick"/>
-<text x="424.89" y="308.08" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.20"/>
-<path d="M585.96 349.00L585.96 227.76" class="lc-b lc-stick"/>
-<text x="585.96" y="217.76" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.77"/>
-</g><g data-scan="39" class="lc-spectrum-frame" style="--begin:6.41563s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 39 (5,06 min)</text>
-<path d="M581.81 349.00L581.81 218.59" class="lc-b lc-stick"/>
-<text x="581.81" y="208.59" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.83"/>
-</g><g data-scan="40" class="lc-spectrum-frame" style="--begin:6.50156s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 40 (5,08 min)</text>
-<path d="M576.13 349.00L576.13 214.25" class="lc-b lc-stick"/>
-<text x="576.13" y="204.25" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.86"/>
-</g><g data-scan="41" class="lc-spectrum-frame" style="--begin:6.58750s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 41 (5,11 min)</text>
-<path d="M595.26 349.00L595.26 215.25" class="lc-b lc-stick"/>
-<text x="595.26" y="205.25" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.85"/>
-</g><g data-scan="42" class="lc-spectrum-frame" style="--begin:6.67344s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 42 (5,13 min)</text>
-<path d="M579.87 349.00L579.87 221.48" class="lc-b lc-stick"/>
-<text x="579.87" y="211.48" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.81"/>
-</g><g data-scan="43" class="lc-spectrum-frame" style="--begin:6.75938s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 43 (5,15 min)</text>
-<path d="M570.28 349.00L570.28 232.21" class="lc-b lc-stick"/>
-<text x="570.28" y="222.21" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.74"/>
-</g><g data-scan="44" class="lc-spectrum-frame" style="--begin:6.84531s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 44 (5,17 min)</text>
-<path d="M595.89 349.00L595.89 246.25" class="lc-b lc-stick"/>
-<text x="595.89" y="236.25" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.65"/>
-</g><g data-scan="45" class="lc-spectrum-frame" style="--begin:6.93125s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 45 (5,20 min)</text>
-<path d="M584.05 349.00L584.05 262.16" class="lc-b lc-stick"/>
-<text x="584.05" y="252.16" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.55"/>
-</g><g data-scan="46" class="lc-spectrum-frame" style="--begin:7.01719s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 46 (5,22 min)</text>
-<path d="M572.93 349.00L572.93 278.51" class="lc-b lc-stick"/>
-<text x="572.93" y="268.51" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.45"/>
-</g><g data-scan="47" class="lc-spectrum-frame" style="--begin:7.10313s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 47 (5,24 min)</text>
-<path d="M589.28 349.00L589.28 294.03" class="lc-b lc-stick"/>
-<text x="589.28" y="284.03" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.35"/>
-</g><g data-scan="48" class="lc-spectrum-frame" style="--begin:7.18906s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 48 (5,26 min)</text>
-<path d="M580.93 349.00L580.93 307.82" class="lc-b lc-stick"/>
-<text x="580.93" y="297.82" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.26"/>
-</g><g data-scan="49" class="lc-spectrum-frame" style="--begin:7.27500s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 49 (5,29 min)</text>
-<path d="M582.77 349.00L582.77 319.37" class="lc-b lc-stick"/>
-<text x="582.77" y="309.37" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.19"/>
-</g><g data-scan="50" class="lc-spectrum-frame" style="--begin:7.36094s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 50 (5,31 min)</text>
-</g><g data-scan="51" class="lc-spectrum-frame" style="--begin:7.44688s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 51 (5,33 min)</text>
-</g><g data-scan="52" class="lc-spectrum-frame" style="--begin:7.53281s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 52 (5,36 min)</text>
-</g><g data-scan="53" class="lc-spectrum-frame" style="--begin:7.61875s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 53 (5,38 min)</text>
-</g><g data-scan="54" class="lc-spectrum-frame" style="--begin:7.70469s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 54 (5,40 min)</text>
-</g><g data-scan="55" class="lc-spectrum-frame" style="--begin:7.79063s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 55 (5,42 min)</text>
-</g><g data-scan="56" class="lc-spectrum-frame" style="--begin:7.87656s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 56 (5,45 min)</text>
-</g><g data-scan="57" class="lc-spectrum-frame" style="--begin:7.96250s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 57 (5,47 min)</text>
-</g><g data-scan="58" class="lc-spectrum-frame" style="--begin:8.04844s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 58 (5,49 min)</text>
-</g><g data-scan="59" class="lc-spectrum-frame" style="--begin:8.13438s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 59 (5,51 min)</text>
-</g><g data-scan="60" class="lc-spectrum-frame" style="--begin:8.22031s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 60 (5,54 min)</text>
-</g><g data-scan="61" class="lc-spectrum-frame" style="--begin:8.30625s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 61 (5,56 min)</text>
-</g><g data-scan="62" class="lc-spectrum-frame" style="--begin:8.39219s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 62 (5,58 min)</text>
-</g><g data-scan="63" class="lc-spectrum-frame" style="--begin:8.47813s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 63 (5,60 min)</text>
-</g><g data-scan="64" class="lc-spectrum-frame" style="--begin:8.56406s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 64 (5,63 min)</text>
-</g><g data-scan="65" class="lc-spectrum-frame" style="--begin:8.65000s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 65 (5,65 min)</text>
+  <g data-scan="1" class="lc-spectrum-frame" style="--begin:0.0000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 01 von 96</text>
+<path d="M604.34 349.00L604.34 207.03" class="lc-f lc-stick"/>
+<text x="604.34" y="198.03" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.876"/>
+</g><g data-scan="2" class="lc-spectrum-frame" style="--begin:0.1250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 02 von 96</text>
+<path d="M606.11 349.00L606.11 203.31" class="lc-f lc-stick"/>
+<text x="606.11" y="194.31" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.899"/>
+</g><g data-scan="3" class="lc-spectrum-frame" style="--begin:0.2500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 03 von 96</text>
+<path d="M611.49 349.00L611.49 204.92" class="lc-f lc-stick"/>
+<text x="611.49" y="195.92" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.889"/>
+</g><g data-scan="4" class="lc-spectrum-frame" style="--begin:0.3750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 04 von 96</text>
+<path d="M606.14 349.00L606.14 211.68" class="lc-f lc-stick"/>
+<text x="606.14" y="202.68" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.848"/>
+</g><g data-scan="5" class="lc-spectrum-frame" style="--begin:0.5000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 05 von 96</text>
+<path d="M607.81 349.00L607.81 222.88" class="lc-f lc-stick"/>
+<text x="607.81" y="213.88" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.779"/>
+</g><g data-scan="6" class="lc-spectrum-frame" style="--begin:0.6250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 06 von 96</text>
+<path d="M608.50 349.00L608.50 237.37" class="lc-f lc-stick"/>
+<text x="608.50" y="228.37" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.689"/>
+</g><g data-scan="7" class="lc-spectrum-frame" style="--begin:0.7500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 07 von 96</text>
+<path d="M605.30 349.00L605.30 253.78" class="lc-f lc-stick"/>
+<text x="605.30" y="244.78" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.588"/>
+</g><g data-scan="8" class="lc-spectrum-frame" style="--begin:0.8750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 08 von 96</text>
+<path d="M611.08 349.00L611.08 270.73" class="lc-f lc-stick"/>
+<text x="611.08" y="261.73" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.483"/>
+</g><g data-scan="9" class="lc-spectrum-frame" style="--begin:1.0000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 09 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">F + A im selben Scan</text>
+<path d="M608.17 349.00L608.17 287.00" class="lc-f lc-stick"/>
+<text x="608.17" y="278.00" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.383"/>
+<path d="M450.28 349.00L450.28 315.13" class="lc-a lc-stick"/>
+<text x="450.28" y="306.13" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 305l13 0" class="lc-a lc-spray" style="--spray:0.209"/>
+</g><g data-scan="10" class="lc-spectrum-frame" style="--begin:1.1250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 10 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">F + A im selben Scan</text>
+<path d="M603.02 349.00L603.02 301.67" class="lc-f lc-stick"/>
+<text x="603.02" y="292.67" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.292"/>
+<path d="M454.26 349.00L454.26 302.28" class="lc-a lc-stick"/>
+<text x="454.26" y="293.28" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 305l13 0" class="lc-a lc-spray" style="--spray:0.288"/>
+</g><g data-scan="11" class="lc-spectrum-frame" style="--begin:1.2500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 11 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">F + A im selben Scan</text>
+<path d="M611.39 349.00L611.39 314.18" class="lc-f lc-stick"/>
+<text x="611.39" y="305.18" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.215"/>
+<path d="M450.34 349.00L450.34 286.88" class="lc-a lc-stick"/>
+<text x="450.34" y="277.88" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 305l13 0" class="lc-a lc-spray" style="--spray:0.383"/>
+</g><g data-scan="12" class="lc-spectrum-frame" style="--begin:1.3750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 12 von 96</text>
+<path d="M449.26 349.00L449.26 269.42" class="lc-a lc-stick"/>
+<text x="449.26" y="260.42" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.491"/>
+</g><g data-scan="13" class="lc-spectrum-frame" style="--begin:1.5000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 13 von 96</text>
+<path d="M456.75 349.00L456.75 250.74" class="lc-a lc-stick"/>
+<text x="456.75" y="241.74" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.607"/>
+</g><g data-scan="14" class="lc-spectrum-frame" style="--begin:1.6250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 14 von 96</text>
+<path d="M450.69 349.00L450.69 232.09" class="lc-a lc-stick"/>
+<text x="450.69" y="223.09" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.722"/>
+</g><g data-scan="15" class="lc-spectrum-frame" style="--begin:1.7500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 15 von 96</text>
+<path d="M447.91 349.00L447.91 214.95" class="lc-a lc-stick"/>
+<text x="447.91" y="205.95" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.827"/>
+</g><g data-scan="16" class="lc-spectrum-frame" style="--begin:1.8750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 16 von 96</text>
+<path d="M455.69 349.00L455.69 200.87" class="lc-a lc-stick"/>
+<text x="455.69" y="191.87" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.914"/>
+</g><g data-scan="17" class="lc-spectrum-frame" style="--begin:2.0000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 17 von 96</text>
+<path d="M451.81 349.00L451.81 191.26" class="lc-a lc-stick"/>
+<text x="451.81" y="182.26" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.974"/>
+</g><g data-scan="18" class="lc-spectrum-frame" style="--begin:2.1250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 18 von 96</text>
+<path d="M449.99 349.00L449.99 187.12" class="lc-a lc-stick"/>
+<text x="449.99" y="178.12" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.999"/>
+</g><g data-scan="19" class="lc-spectrum-frame" style="--begin:2.2500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 19 von 96</text>
+<path d="M453.54 349.00L453.54 188.91" class="lc-a lc-stick"/>
+<text x="453.54" y="179.91" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.988"/>
+</g><g data-scan="20" class="lc-spectrum-frame" style="--begin:2.3750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 20 von 96</text>
+<path d="M449.86 349.00L449.86 196.42" class="lc-a lc-stick"/>
+<text x="449.86" y="187.42" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.942"/>
+</g><g data-scan="21" class="lc-spectrum-frame" style="--begin:2.5000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 21 von 96</text>
+<path d="M453.09 349.00L453.09 208.86" class="lc-a lc-stick"/>
+<text x="453.09" y="199.86" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.865"/>
+</g><g data-scan="22" class="lc-spectrum-frame" style="--begin:2.6250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 22 von 96</text>
+<path d="M454.29 349.00L454.29 224.96" class="lc-a lc-stick"/>
+<text x="454.29" y="215.96" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.766"/>
+</g><g data-scan="23" class="lc-spectrum-frame" style="--begin:2.7500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 23 von 96</text>
+<path d="M447.13 349.00L447.13 243.20" class="lc-a lc-stick"/>
+<text x="447.13" y="234.20" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.653"/>
+</g><g data-scan="24" class="lc-spectrum-frame" style="--begin:2.8750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 24 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A + B im selben Scan</text>
+<path d="M453.09 349.00L453.09 262.03" class="lc-a lc-stick"/>
+<text x="453.09" y="253.03" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.537"/>
+<path d="M505.84 349.00L505.84 320.86" class="lc-b lc-stick"/>
+<text x="505.84" y="311.86" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 305l13 0" class="lc-b lc-spray" style="--spray:0.174"/>
+</g><g data-scan="25" class="lc-spectrum-frame" style="--begin:3.0000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 25 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A + B im selben Scan</text>
+<path d="M455.87 349.00L455.87 280.11" class="lc-a lc-stick"/>
+<text x="455.87" y="271.11" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.425"/>
+<path d="M502.87 349.00L502.87 309.89" class="lc-b lc-stick"/>
+<text x="502.87" y="300.89" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 305l13 0" class="lc-b lc-spray" style="--spray:0.241"/>
+</g><g data-scan="26" class="lc-spectrum-frame" style="--begin:3.1250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 26 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A + B im selben Scan</text>
+<path d="M447.78 349.00L447.78 296.41" class="lc-a lc-stick"/>
+<text x="447.78" y="287.41" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.325"/>
+<path d="M497.78 349.00L497.78 296.62" class="lc-b lc-stick"/>
+<text x="497.78" y="287.62" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 305l13 0" class="lc-b lc-spray" style="--spray:0.323"/>
+</g><g data-scan="27" class="lc-spectrum-frame" style="--begin:3.2500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 27 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A + B im selben Scan</text>
+<path d="M451.81 349.00L451.81 310.31" class="lc-a lc-stick"/>
+<text x="451.81" y="301.31" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.239"/>
+<path d="M503.86 349.00L503.86 281.40" class="lc-b lc-stick"/>
+<text x="503.86" y="272.40" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 305l13 0" class="lc-b lc-spray" style="--spray:0.417"/>
+</g><g data-scan="28" class="lc-spectrum-frame" style="--begin:3.3750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 28 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A + B im selben Scan</text>
+<path d="M454.18 349.00L454.18 321.57" class="lc-a lc-stick"/>
+<text x="454.18" y="312.57" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.169"/>
+<path d="M501.95 349.00L501.95 264.91" class="lc-b lc-stick"/>
+<text x="501.95" y="255.91" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 305l13 0" class="lc-b lc-spray" style="--spray:0.519"/>
+</g><g data-scan="29" class="lc-spectrum-frame" style="--begin:3.5000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 29 von 96</text>
+<path d="M500.92 349.00L500.92 248.21" class="lc-b lc-stick"/>
+<text x="500.92" y="239.21" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 298l13 -2" class="lc-b lc-spray" style="--spray:0.622"/>
+</g><g data-scan="30" class="lc-spectrum-frame" style="--begin:3.6250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 30 von 96</text>
+<path d="M503.85 349.00L503.85 232.57" class="lc-b lc-stick"/>
+<text x="503.85" y="223.57" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 298l13 -2" class="lc-b lc-spray" style="--spray:0.719"/>
+</g><g data-scan="31" class="lc-spectrum-frame" style="--begin:3.7500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 31 von 96</text>
+<path d="M498.65 349.00L498.65 219.39" class="lc-b lc-stick"/>
+<text x="498.65" y="210.39" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 298l13 -2" class="lc-b lc-spray" style="--spray:0.800"/>
+</g><g data-scan="32" class="lc-spectrum-frame" style="--begin:3.8750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 32 von 96</text>
+<path d="M502.05 349.00L502.05 209.95" class="lc-b lc-stick"/>
+<text x="502.05" y="200.95" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 298l13 -2" class="lc-b lc-spray" style="--spray:0.858"/>
+</g><g data-scan="33" class="lc-spectrum-frame" style="--begin:4.0000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 33 von 96</text>
+<path d="M506.09 349.00L506.09 205.25" class="lc-b lc-stick"/>
+<text x="506.09" y="196.25" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 298l13 -2" class="lc-b lc-spray" style="--spray:0.887"/>
+</g><g data-scan="34" class="lc-spectrum-frame" style="--begin:4.1250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 34 von 96</text>
+<path d="M497.62 349.00L497.62 205.78" class="lc-b lc-stick"/>
+<text x="497.62" y="196.78" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 298l13 -2" class="lc-b lc-spray" style="--spray:0.884"/>
+</g><g data-scan="35" class="lc-spectrum-frame" style="--begin:4.2500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 35 von 96</text>
+<path d="M500.66 349.00L500.66 211.49" class="lc-b lc-stick"/>
+<text x="500.66" y="202.49" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 298l13 -2" class="lc-b lc-spray" style="--spray:0.849"/>
+</g><g data-scan="36" class="lc-spectrum-frame" style="--begin:4.3750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 36 von 96</text>
+<path d="M506.04 349.00L506.04 221.76" class="lc-b lc-stick"/>
+<text x="506.04" y="212.76" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 298l13 -2" class="lc-b lc-spray" style="--spray:0.785"/>
+</g><g data-scan="37" class="lc-spectrum-frame" style="--begin:4.5000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 37 von 96</text>
+<path d="M499.50 349.00L499.50 235.54" class="lc-b lc-stick"/>
+<text x="499.50" y="226.54" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 298l13 -2" class="lc-b lc-spray" style="--spray:0.700"/>
+</g><g data-scan="38" class="lc-spectrum-frame" style="--begin:4.6250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 38 von 96</text>
+<path d="M501.20 349.00L501.20 251.51" class="lc-b lc-stick"/>
+<text x="501.20" y="242.51" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 298l13 -2" class="lc-b lc-spray" style="--spray:0.602"/>
+</g><g data-scan="39" class="lc-spectrum-frame" style="--begin:4.7500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 39 von 96</text>
+<path d="M503.00 349.00L503.00 268.26" class="lc-b lc-stick"/>
+<text x="503.00" y="259.26" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 298l13 -2" class="lc-b lc-spray" style="--spray:0.498"/>
+</g><g data-scan="40" class="lc-spectrum-frame" style="--begin:4.8750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 40 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">B + C im selben Scan</text>
+<path d="M499.84 349.00L499.84 284.57" class="lc-b lc-stick"/>
+<text x="499.84" y="275.57" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 298l13 -2" class="lc-b lc-spray" style="--spray:0.398"/>
+<path d="M407.42 349.00L407.42 314.95" class="lc-c lc-stick"/>
+<text x="407.42" y="305.95" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 305l13 0" class="lc-c lc-spray" style="--spray:0.210"/>
+</g><g data-scan="41" class="lc-spectrum-frame" style="--begin:5.0000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 41 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">B + C im selben Scan</text>
+<path d="M504.46 349.00L504.46 299.45" class="lc-b lc-stick"/>
+<text x="504.46" y="290.45" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 298l13 -2" class="lc-b lc-spray" style="--spray:0.306"/>
+<path d="M411.75 349.00L411.75 302.37" class="lc-c lc-stick"/>
+<text x="411.75" y="293.37" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 305l13 0" class="lc-c lc-spray" style="--spray:0.288"/>
+</g><g data-scan="42" class="lc-spectrum-frame" style="--begin:5.1250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 42 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">B + C im selben Scan</text>
+<path d="M501.51 349.00L501.51 312.27" class="lc-b lc-stick"/>
+<text x="501.51" y="303.27" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 298l13 -2" class="lc-b lc-spray" style="--spray:0.227"/>
+<path d="M405.03 349.00L405.03 287.46" class="lc-c lc-stick"/>
+<text x="405.03" y="278.46" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 305l13 0" class="lc-c lc-spray" style="--spray:0.380"/>
+</g><g data-scan="43" class="lc-spectrum-frame" style="--begin:5.2500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 43 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">B + C im selben Scan</text>
+<path d="M497.61 349.00L497.61 322.77" class="lc-b lc-stick"/>
+<text x="497.61" y="313.77" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 298l13 -2" class="lc-b lc-spray" style="--spray:0.162"/>
+<path d="M406.34 349.00L406.34 270.74" class="lc-c lc-stick"/>
+<text x="406.34" y="261.74" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 305l13 0" class="lc-c lc-spray" style="--spray:0.483"/>
+</g><g data-scan="44" class="lc-spectrum-frame" style="--begin:5.3750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 44 von 96</text>
+<path d="M413.35 349.00L413.35 253.09" class="lc-c lc-stick"/>
+<text x="413.35" y="244.09" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 298l13 -2" class="lc-c lc-spray" style="--spray:0.592"/>
+</g><g data-scan="45" class="lc-spectrum-frame" style="--begin:5.5000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 45 von 96</text>
+<path d="M406.00 349.00L406.00 235.72" class="lc-c lc-stick"/>
+<text x="406.00" y="226.72" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 298l13 -2" class="lc-c lc-spray" style="--spray:0.699"/>
+</g><g data-scan="46" class="lc-spectrum-frame" style="--begin:5.6250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 46 von 96</text>
+<path d="M405.68 349.00L405.68 220.07" class="lc-c lc-stick"/>
+<text x="405.68" y="211.07" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 298l13 -2" class="lc-c lc-spray" style="--spray:0.796"/>
+</g><g data-scan="47" class="lc-spectrum-frame" style="--begin:5.7500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 47 von 96</text>
+<path d="M411.33 349.00L411.33 207.58" class="lc-c lc-stick"/>
+<text x="411.33" y="198.58" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 298l13 -2" class="lc-c lc-spray" style="--spray:0.873"/>
+</g><g data-scan="48" class="lc-spectrum-frame" style="--begin:5.8750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 48 von 96</text>
+<path d="M407.02 349.00L407.02 199.51" class="lc-c lc-stick"/>
+<text x="407.02" y="190.51" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 298l13 -2" class="lc-c lc-spray" style="--spray:0.923"/>
+</g><g data-scan="49" class="lc-spectrum-frame" style="--begin:6.0000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 49 von 96</text>
+<path d="M408.40 349.00L408.40 196.72" class="lc-c lc-stick"/>
+<text x="408.40" y="187.72" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 298l13 -2" class="lc-c lc-spray" style="--spray:0.940"/>
+</g><g data-scan="50" class="lc-spectrum-frame" style="--begin:6.1250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 50 von 96</text>
+<path d="M409.09 349.00L409.09 199.51" class="lc-c lc-stick"/>
+<text x="409.09" y="190.51" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 298l13 -2" class="lc-c lc-spray" style="--spray:0.923"/>
+</g><g data-scan="51" class="lc-spectrum-frame" style="--begin:6.2500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 51 von 96</text>
+<path d="M404.96 349.00L404.96 207.58" class="lc-c lc-stick"/>
+<text x="404.96" y="198.58" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 298l13 -2" class="lc-c lc-spray" style="--spray:0.873"/>
+</g><g data-scan="52" class="lc-spectrum-frame" style="--begin:6.3750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 52 von 96</text>
+<path d="M411.16 349.00L411.16 220.07" class="lc-c lc-stick"/>
+<text x="411.16" y="211.07" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 298l13 -2" class="lc-c lc-spray" style="--spray:0.796"/>
+</g><g data-scan="53" class="lc-spectrum-frame" style="--begin:6.5000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 53 von 96</text>
+<path d="M409.94 349.00L409.94 235.72" class="lc-c lc-stick"/>
+<text x="409.94" y="226.72" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 298l13 -2" class="lc-c lc-spray" style="--spray:0.699"/>
+</g><g data-scan="54" class="lc-spectrum-frame" style="--begin:6.6250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 54 von 96</text>
+<path d="M403.02 349.00L403.02 253.09" class="lc-c lc-stick"/>
+<text x="403.02" y="244.09" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 298l13 -2" class="lc-c lc-spray" style="--spray:0.592"/>
+</g><g data-scan="55" class="lc-spectrum-frame" style="--begin:6.7500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 55 von 96</text>
+<path d="M410.50 349.00L410.50 270.74" class="lc-c lc-stick"/>
+<text x="410.50" y="261.74" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 298l13 -2" class="lc-c lc-spray" style="--spray:0.483"/>
+</g><g data-scan="56" class="lc-spectrum-frame" style="--begin:6.8750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 56 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">C + D im selben Scan</text>
+<path d="M410.89 349.00L410.89 287.46" class="lc-c lc-stick"/>
+<text x="410.89" y="278.46" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 298l13 -2" class="lc-c lc-spray" style="--spray:0.380"/>
+<path d="M563.93 349.00L563.93 317.84" class="lc-d lc-stick"/>
+<text x="563.93" y="308.84" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 305l13 0" class="lc-d lc-spray" style="--spray:0.192"/>
+</g><g data-scan="57" class="lc-spectrum-frame" style="--begin:7.0000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 57 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">C + D im selben Scan</text>
+<path d="M404.70 349.00L404.70 302.37" class="lc-c lc-stick"/>
+<text x="404.70" y="293.37" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 298l13 -2" class="lc-c lc-spray" style="--spray:0.288"/>
+<path d="M561.81 349.00L561.81 306.34" class="lc-d lc-stick"/>
+<text x="561.81" y="297.34" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 305l13 0" class="lc-d lc-spray" style="--spray:0.263"/>
+</g><g data-scan="58" class="lc-spectrum-frame" style="--begin:7.1250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 58 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">C + D im selben Scan</text>
+<path d="M409.27 349.00L409.27 314.95" class="lc-c lc-stick"/>
+<text x="409.27" y="305.95" class="detail strong lc-c" text-anchor="middle">C</text>
+<path d="M339 298l13 -2" class="lc-c lc-spray" style="--spray:0.210"/>
+<path d="M566.04 349.00L566.04 292.70" class="lc-d lc-stick"/>
+<text x="566.04" y="283.70" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 305l13 0" class="lc-d lc-spray" style="--spray:0.348"/>
+</g><g data-scan="59" class="lc-spectrum-frame" style="--begin:7.2500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 59 von 96</text>
+<path d="M562.60 349.00L562.60 277.40" class="lc-d lc-stick"/>
+<text x="562.60" y="268.40" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 298l13 -2" class="lc-d lc-spray" style="--spray:0.442"/>
+</g><g data-scan="60" class="lc-spectrum-frame" style="--begin:7.3750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 60 von 96</text>
+<path d="M565.14 349.00L565.14 261.25" class="lc-d lc-stick"/>
+<text x="565.14" y="252.25" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 298l13 -2" class="lc-d lc-spray" style="--spray:0.542"/>
+</g><g data-scan="61" class="lc-spectrum-frame" style="--begin:7.5000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 61 von 96</text>
+<path d="M566.16 349.00L566.16 245.36" class="lc-d lc-stick"/>
+<text x="566.16" y="236.36" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 298l13 -2" class="lc-d lc-spray" style="--spray:0.640"/>
+</g><g data-scan="62" class="lc-spectrum-frame" style="--begin:7.6250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 62 von 96</text>
+<path d="M559.65 349.00L559.65 231.04" class="lc-d lc-stick"/>
+<text x="559.65" y="222.04" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 298l13 -2" class="lc-d lc-spray" style="--spray:0.728"/>
+</g><g data-scan="63" class="lc-spectrum-frame" style="--begin:7.7500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 63 von 96</text>
+<path d="M565.76 349.00L565.76 219.61" class="lc-d lc-stick"/>
+<text x="565.76" y="210.61" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 298l13 -2" class="lc-d lc-spray" style="--spray:0.799"/>
+</g><g data-scan="64" class="lc-spectrum-frame" style="--begin:7.8750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 64 von 96</text>
+<path d="M567.94 349.00L567.94 212.23" class="lc-d lc-stick"/>
+<text x="567.94" y="203.23" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 298l13 -2" class="lc-d lc-spray" style="--spray:0.844"/>
+</g><g data-scan="65" class="lc-spectrum-frame" style="--begin:8.0000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 65 von 96</text>
+<path d="M559.66 349.00L559.66 209.68" class="lc-d lc-stick"/>
+<text x="559.66" y="200.68" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 298l13 -2" class="lc-d lc-spray" style="--spray:0.860"/>
+</g><g data-scan="66" class="lc-spectrum-frame" style="--begin:8.1250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 66 von 96</text>
+<path d="M564.33 349.00L564.33 212.23" class="lc-d lc-stick"/>
+<text x="564.33" y="203.23" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 298l13 -2" class="lc-d lc-spray" style="--spray:0.844"/>
+</g><g data-scan="67" class="lc-spectrum-frame" style="--begin:8.2500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 67 von 96</text>
+<path d="M566.89 349.00L566.89 219.61" class="lc-d lc-stick"/>
+<text x="566.89" y="210.61" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 298l13 -2" class="lc-d lc-spray" style="--spray:0.799"/>
+</g><g data-scan="68" class="lc-spectrum-frame" style="--begin:8.3750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 68 von 96</text>
+<path d="M562.05 349.00L562.05 231.04" class="lc-d lc-stick"/>
+<text x="562.05" y="222.04" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 298l13 -2" class="lc-d lc-spray" style="--spray:0.728"/>
+</g><g data-scan="69" class="lc-spectrum-frame" style="--begin:8.5000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 69 von 96</text>
+<path d="M565.31 349.00L565.31 245.36" class="lc-d lc-stick"/>
+<text x="565.31" y="236.36" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 298l13 -2" class="lc-d lc-spray" style="--spray:0.640"/>
+</g><g data-scan="70" class="lc-spectrum-frame" style="--begin:8.6250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 70 von 96</text>
+<path d="M563.53 349.00L563.53 261.25" class="lc-d lc-stick"/>
+<text x="563.53" y="252.25" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 298l13 -2" class="lc-d lc-spray" style="--spray:0.542"/>
+</g><g data-scan="71" class="lc-spectrum-frame" style="--begin:8.7500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 71 von 96</text>
+<path d="M562.25 349.00L562.25 277.40" class="lc-d lc-stick"/>
+<text x="562.25" y="268.40" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 298l13 -2" class="lc-d lc-spray" style="--spray:0.442"/>
+</g><g data-scan="72" class="lc-spectrum-frame" style="--begin:8.8750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 72 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">D + E im selben Scan</text>
+<path d="M568.35 349.00L568.35 292.70" class="lc-d lc-stick"/>
+<text x="568.35" y="283.70" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 298l13 -2" class="lc-d lc-spray" style="--spray:0.348"/>
+<path d="M536.87 349.00L536.87 318.65" class="lc-e lc-stick"/>
+<text x="536.87" y="309.65" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 305l13 0" class="lc-e lc-spray" style="--spray:0.187"/>
+</g><g data-scan="73" class="lc-spectrum-frame" style="--begin:9.0000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 73 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">D + E im selben Scan</text>
+<path d="M562.52 349.00L562.52 306.34" class="lc-d lc-stick"/>
+<text x="562.52" y="297.34" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 298l13 -2" class="lc-d lc-spray" style="--spray:0.263"/>
+<path d="M528.60 349.00L528.60 306.82" class="lc-e lc-stick"/>
+<text x="528.60" y="297.82" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 305l13 0" class="lc-e lc-spray" style="--spray:0.260"/>
+</g><g data-scan="74" class="lc-spectrum-frame" style="--begin:9.1250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 74 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">D + E im selben Scan</text>
+<path d="M560.40 349.00L560.40 317.84" class="lc-d lc-stick"/>
+<text x="560.40" y="308.84" class="detail strong lc-d" text-anchor="middle">D</text>
+<path d="M339 298l13 -2" class="lc-d lc-spray" style="--spray:0.192"/>
+<path d="M532.26 349.00L532.26 292.50" class="lc-e lc-stick"/>
+<text x="532.26" y="283.50" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 305l13 0" class="lc-e lc-spray" style="--spray:0.349"/>
+</g><g data-scan="75" class="lc-spectrum-frame" style="--begin:9.2500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 75 von 96</text>
+<path d="M537.46 349.00L537.46 276.08" class="lc-e lc-stick"/>
+<text x="537.46" y="267.08" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 298l13 -2" class="lc-e lc-spray" style="--spray:0.450"/>
+</g><g data-scan="76" class="lc-spectrum-frame" style="--begin:9.3750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 76 von 96</text>
+<path d="M530.27 349.00L530.27 258.30" class="lc-e lc-stick"/>
+<text x="530.27" y="249.30" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 298l13 -2" class="lc-e lc-spray" style="--spray:0.560"/>
+</g><g data-scan="77" class="lc-spectrum-frame" style="--begin:9.5000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 77 von 96</text>
+<path d="M532.17 349.00L532.17 240.28" class="lc-e lc-stick"/>
+<text x="532.17" y="231.28" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 298l13 -2" class="lc-e lc-spray" style="--spray:0.671"/>
+</g><g data-scan="78" class="lc-spectrum-frame" style="--begin:9.6250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 78 von 96</text>
+<path d="M534.65 349.00L534.65 223.41" class="lc-e lc-stick"/>
+<text x="534.65" y="214.41" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 298l13 -2" class="lc-e lc-spray" style="--spray:0.775"/>
+</g><g data-scan="79" class="lc-spectrum-frame" style="--begin:9.7500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 79 von 96</text>
+<path d="M531.22 349.00L531.22 209.19" class="lc-e lc-stick"/>
+<text x="531.22" y="200.19" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 298l13 -2" class="lc-e lc-spray" style="--spray:0.863"/>
+</g><g data-scan="80" class="lc-spectrum-frame" style="--begin:9.8750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 80 von 96</text>
+<path d="M535.19 349.00L535.19 199.02" class="lc-e lc-stick"/>
+<text x="535.19" y="190.02" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 298l13 -2" class="lc-e lc-spray" style="--spray:0.926"/>
+</g><g data-scan="81" class="lc-spectrum-frame" style="--begin:10.0000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 81 von 96</text>
+<path d="M532.56 349.00L532.56 193.94" class="lc-e lc-stick"/>
+<text x="532.56" y="184.94" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 298l13 -2" class="lc-e lc-spray" style="--spray:0.957"/>
+</g><g data-scan="82" class="lc-spectrum-frame" style="--begin:10.1250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 82 von 96</text>
+<path d="M529.25 349.00L529.25 194.51" class="lc-e lc-stick"/>
+<text x="529.25" y="185.51" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 298l13 -2" class="lc-e lc-spray" style="--spray:0.954"/>
+</g><g data-scan="83" class="lc-spectrum-frame" style="--begin:10.2500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 83 von 96</text>
+<path d="M537.25 349.00L537.25 200.67" class="lc-e lc-stick"/>
+<text x="537.25" y="191.67" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 298l13 -2" class="lc-e lc-spray" style="--spray:0.916"/>
+</g><g data-scan="84" class="lc-spectrum-frame" style="--begin:10.3750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 84 von 96</text>
+<path d="M533.58 349.00L533.58 211.75" class="lc-e lc-stick"/>
+<text x="533.58" y="202.75" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 298l13 -2" class="lc-e lc-spray" style="--spray:0.847"/>
+</g><g data-scan="85" class="lc-spectrum-frame" style="--begin:10.5000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 85 von 96</text>
+<path d="M528.26 349.00L528.26 226.62" class="lc-e lc-stick"/>
+<text x="528.26" y="217.62" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 298l13 -2" class="lc-e lc-spray" style="--spray:0.755"/>
+</g><g data-scan="86" class="lc-spectrum-frame" style="--begin:10.6250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 86 von 96</text>
+<path d="M535.83 349.00L535.83 243.84" class="lc-e lc-stick"/>
+<text x="535.83" y="234.84" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 298l13 -2" class="lc-e lc-spray" style="--spray:0.649"/>
+</g><g data-scan="87" class="lc-spectrum-frame" style="--begin:10.7500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 87 von 96</text>
+<path d="M534.00 349.00L534.00 261.91" class="lc-e lc-stick"/>
+<text x="534.00" y="252.91" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 298l13 -2" class="lc-e lc-spray" style="--spray:0.538"/>
+</g><g data-scan="88" class="lc-spectrum-frame" style="--begin:10.8750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 88 von 96</text>
+<path d="M530.81 349.00L530.81 279.50" class="lc-e lc-stick"/>
+<text x="530.81" y="270.50" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 298l13 -2" class="lc-e lc-spray" style="--spray:0.429"/>
+</g><g data-scan="89" class="lc-spectrum-frame" style="--begin:11.0000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 89 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">F + E im selben Scan</text>
+<path d="M608.80 349.00L608.80 318.52" class="lc-f lc-stick"/>
+<text x="608.80" y="309.52" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.188"/>
+<path d="M534.62 349.00L534.62 295.55" class="lc-e lc-stick"/>
+<text x="534.62" y="286.55" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 305l13 0" class="lc-e lc-spray" style="--spray:0.330"/>
+</g><g data-scan="90" class="lc-spectrum-frame" style="--begin:11.1250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 90 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">F + E im selben Scan</text>
+<path d="M605.06 349.00L605.06 306.95" class="lc-f lc-stick"/>
+<text x="605.06" y="297.95" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.260"/>
+<path d="M531.18 349.00L531.18 309.39" class="lc-e lc-stick"/>
+<text x="531.18" y="300.39" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 305l13 0" class="lc-e lc-spray" style="--spray:0.245"/>
+</g><g data-scan="91" class="lc-spectrum-frame" style="--begin:11.2500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 91 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">F + E im selben Scan</text>
+<path d="M610.66 349.00L610.66 293.09" class="lc-f lc-stick"/>
+<text x="610.66" y="284.09" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.345"/>
+<path d="M533.20 349.00L533.20 320.71" class="lc-e lc-stick"/>
+<text x="533.20" y="311.71" class="detail strong lc-e" text-anchor="middle">E</text>
+<path d="M339 305l13 0" class="lc-e lc-spray" style="--spray:0.175"/>
+</g><g data-scan="92" class="lc-spectrum-frame" style="--begin:11.3750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 92 von 96</text>
+<path d="M609.11 349.00L609.11 277.38" class="lc-f lc-stick"/>
+<text x="609.11" y="268.38" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.442"/>
+</g><g data-scan="93" class="lc-spectrum-frame" style="--begin:11.5000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 93 von 96</text>
+<path d="M602.75 349.00L602.75 260.57" class="lc-f lc-stick"/>
+<text x="602.75" y="251.57" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.546"/>
+</g><g data-scan="94" class="lc-spectrum-frame" style="--begin:11.6250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 94 von 96</text>
+<path d="M610.56 349.00L610.56 243.78" class="lc-f lc-stick"/>
+<text x="610.56" y="234.78" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.650"/>
+</g><g data-scan="95" class="lc-spectrum-frame" style="--begin:11.7500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 95 von 96</text>
+<path d="M610.41 349.00L610.41 228.35" class="lc-f lc-stick"/>
+<text x="610.41" y="219.35" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.745"/>
+</g><g data-scan="96" class="lc-spectrum-frame" style="--begin:11.8750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 96 von 96</text>
+<path d="M603.84 349.00L603.84 215.68" class="lc-f lc-stick"/>
+<text x="603.84" y="206.68" class="detail strong lc-f" text-anchor="middle">F</text>
+<path d="M339 298l13 -2" class="lc-f lc-spray" style="--spray:0.823"/>
 </g>
-  <g data-scan="35" class="lc-static-scan" style="--begin:6.07188s">
-<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 35 (4,97 min)</text>
-<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
-<path d="M421.04 349.00L421.04 272.68" class="lc-a lc-stick"/>
-<text x="421.04" y="262.68" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.49"/>
-<path d="M581.76 349.00L581.76 272.47" class="lc-b lc-stick"/>
-<text x="581.76" y="262.47" class="detail strong lc-b" text-anchor="middle">B</text>
-<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.49"/>
+  <g data-scan="26" class="lc-static-scan" style="--begin:3.1250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 26 von 96</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A + B im selben Scan</text>
+<path d="M447.78 349.00L447.78 296.41" class="lc-a lc-stick"/>
+<text x="447.78" y="287.41" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M339 298l13 -2" class="lc-a lc-spray" style="--spray:0.325"/>
+<path d="M497.78 349.00L497.78 296.62" class="lc-b lc-stick"/>
+<text x="497.78" y="287.62" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M339 305l13 0" class="lc-b lc-spray" style="--spray:0.323"/>
 </g>
   <text x="0.00" y="486.00" class="source" text-anchor="start">Schematische Messdaten</text>
-
-</g>
-<g data-stage="2" transform="translate(0 1044)">
+<g data-stage="1" transform="translate(0 522)">
 <rect width="1128" height="522" class="canvas"/>
-  <text x="0.00" y="43.00" class="title" text-anchor="start">Zwei Ionenspuren im m/z-Zoom</text>
+  <text x="0.00" y="43.00" class="title" text-anchor="start">m/z-Zoom auf Ion A und Ion B</text>
   <rect x="0" y="64" width="1128" height="431" rx="14" class="blue surface"/>
   <rect x="131" y="81" width="686" height="340" rx="10" class="paper"/>
-  <rect x="449.53" y="91" width="81.50" height="316" class="lc-overlap"/>
+  <rect x="429.16" y="91" width="84.90" height="316" class="lc-overlap"/>
   <path d="M149 91V407H801" class="axis"/>
   <path d="M145.00 384.43L801.00 384.43" class="axis line-soft"/>
 <text x="139.00" y="390.43" class="detail" text-anchor="end">300,118</text>
@@ -539,67 +900,62 @@
 <path d="M145.00 113.57L801.00 113.57" class="axis line-soft"/>
 <text x="139.00" y="119.57" class="detail" text-anchor="end">300,130</text>
   <text x="84.00" y="105.00" class="detail" text-anchor="end">m/z</text>
-  <path d="M171.48 407.00L171.48 414.00" class="axis"/>
-<text x="171.48" y="433.00" class="detail" text-anchor="middle">4,25</text>
-<path d="M373.83 407.00L373.83 414.00" class="axis"/>
-<text x="373.83" y="433.00" class="detail" text-anchor="middle">4,70</text>
-<path d="M576.17 407.00L576.17 414.00" class="axis"/>
-<text x="576.17" y="433.00" class="detail" text-anchor="middle">5,15</text>
-<path d="M778.52 407.00L778.52 414.00" class="axis"/>
-<text x="778.52" y="433.00" class="detail" text-anchor="middle">5,60</text>
+  <path d="M182.96 407.00L182.96 414.00" class="axis"/><text x="182.96" y="432.00" class="detail" text-anchor="middle">4,32</text><path d="M318.79 407.00L318.79 414.00" class="axis"/><text x="318.79" y="432.00" class="detail" text-anchor="middle">4,44</text><path d="M454.62 407.00L454.62 414.00" class="axis"/><text x="454.62" y="432.00" class="detail" text-anchor="middle">4,56</text><path d="M590.46 407.00L590.46 414.00" class="axis"/><text x="590.46" y="432.00" class="detail" text-anchor="middle">4,68</text><path d="M726.29 407.00L726.29 414.00" class="axis"/><text x="726.29" y="432.00" class="detail" text-anchor="middle">4,80</text>
   <text x="801.00" y="462.00" class="detail" text-anchor="end">Retentionszeit (min)</text>
-  <path d="M449.53 110v-13H531.03v13" class="lc-guide"/>
-  <text x="490.28" y="132.00" class="detail strong" text-anchor="middle">Zeitliche Überlappung</text>
-  <circle data-point="20-a" cx="342.56" cy="346.50" r="4.4" class="lc-a"/>
-<circle data-point="21-a" cx="352.75" cy="334.81" r="4.4" class="lc-a"/>
-<circle data-point="22-a" cx="362.94" cy="330.50" r="4.4" class="lc-a"/>
-<circle data-point="23-a" cx="373.13" cy="356.39" r="4.4" class="lc-a"/>
-<circle data-point="24-a" cx="383.31" cy="334.84" r="4.4" class="lc-a"/>
-<circle data-point="25-a" cx="393.50" cy="324.75" r="4.4" class="lc-a"/>
-<circle data-point="26-a" cx="403.69" cy="354.05" r="4.4" class="lc-a"/>
-<circle data-point="27-a" cx="413.87" cy="339.44" r="4.4" class="lc-a"/>
-<circle data-point="28-a" cx="424.06" cy="330.88" r="4.4" class="lc-a"/>
-<circle data-point="29-a" cx="434.25" cy="345.89" r="4.4" class="lc-a"/>
-<circle data-point="30-a" cx="444.44" cy="333.55" r="4.4" class="lc-a"/>
-<circle data-point="31-a" cx="454.62" cy="342.61" r="4.4" class="lc-a"/>
-<circle data-point="31-b" cx="454.62" cy="174.66" r="4.4" class="lc-b"/>
-<circle data-point="32-a" cx="464.81" cy="347.48" r="4.4" class="lc-a"/>
-<circle data-point="32-b" cx="464.81" cy="155.20" r="4.4" class="lc-b"/>
-<circle data-point="33-a" cx="475.00" cy="322.96" r="4.4" class="lc-a"/>
-<circle data-point="33-b" cx="475.00" cy="143.42" r="4.4" class="lc-b"/>
-<circle data-point="34-a" cx="485.19" cy="343.90" r="4.4" class="lc-a"/>
-<circle data-point="34-b" cx="485.19" cy="173.84" r="4.4" class="lc-b"/>
-<circle data-point="35-a" cx="495.38" cy="353.88" r="4.4" class="lc-a"/>
-<circle data-point="35-b" cx="495.38" cy="160.03" r="4.4" class="lc-b"/>
-<circle data-point="36-a" cx="505.56" cy="323.76" r="4.4" class="lc-a"/>
-<circle data-point="36-b" cx="505.56" cy="148.16" r="4.4" class="lc-b"/>
-<circle data-point="37-a" cx="515.75" cy="338.94" r="4.4" class="lc-a"/>
-<circle data-point="37-b" cx="515.75" cy="165.85" r="4.4" class="lc-b"/>
-<circle data-point="38-a" cx="525.94" cy="349.24" r="4.4" class="lc-a"/>
-<circle data-point="38-b" cx="525.94" cy="154.97" r="4.4" class="lc-b"/>
-<circle data-point="39-b" cx="536.12" cy="159.98" r="4.4" class="lc-b"/>
-<circle data-point="40-b" cx="546.31" cy="166.83" r="4.4" class="lc-b"/>
-<circle data-point="41-b" cx="556.50" cy="143.76" r="4.4" class="lc-b"/>
-<circle data-point="42-b" cx="566.69" cy="162.32" r="4.4" class="lc-b"/>
-<circle data-point="43-b" cx="576.88" cy="173.88" r="4.4" class="lc-b"/>
-<circle data-point="44-b" cx="587.06" cy="143.00" r="4.4" class="lc-b"/>
-<circle data-point="45-b" cx="597.25" cy="157.28" r="4.4" class="lc-b"/>
-<circle data-point="46-b" cx="607.44" cy="170.69" r="4.4" class="lc-b"/>
-<circle data-point="47-b" cx="617.62" cy="150.96" r="4.4" class="lc-b"/>
-<circle data-point="48-b" cx="627.81" cy="161.04" r="4.4" class="lc-b"/>
-<circle data-point="49-b" cx="638.00" cy="158.82" r="4.4" class="lc-b"/>
-  <path d="M827 174.66h13v148.30h-13" class="lc-guide"/>
-  <path d="M827 322.96h13v33.43h-13" class="lc-a lc-guide"/>
-  <text x="855.00" y="243.81" class="body strong" text-anchor="start">Lücke zwischen</text>
-  <text x="855.00" y="268.81" class="body" text-anchor="start">den Spuren</text>
-  <text x="855.00" y="344.68" class="body strong lc-a" text-anchor="start">Streuung in Spur A</text>
+  <path d="M429.16 110v-13H514.05v13" class="lc-guide"/>
+  <text x="471.60" y="132.00" class="detail strong" text-anchor="middle">Zeitliche Überlappung</text>
+  <circle cx="182.96" cy="345.00" r="4.65" class="lc-a"/>
+<circle cx="199.94" cy="330.58" r="4.65" class="lc-a"/>
+<circle cx="216.92" cy="344.76" r="4.65" class="lc-a"/>
+<circle cx="233.90" cy="348.68" r="4.65" class="lc-a"/>
+<circle cx="250.88" cy="321.59" r="4.65" class="lc-a"/>
+<circle cx="267.85" cy="343.49" r="4.65" class="lc-a"/>
+<circle cx="284.83" cy="353.57" r="4.65" class="lc-a"/>
+<circle cx="301.81" cy="325.40" r="4.65" class="lc-a"/>
+<circle cx="318.79" cy="339.46" r="4.65" class="lc-a"/>
+<circle cx="335.77" cy="346.05" r="4.65" class="lc-a"/>
+<circle cx="352.75" cy="333.18" r="4.65" class="lc-a"/>
+<circle cx="369.73" cy="346.50" r="4.65" class="lc-a"/>
+<circle cx="386.71" cy="334.81" r="4.65" class="lc-a"/>
+<circle cx="403.69" cy="330.50" r="4.65" class="lc-a"/>
+<circle cx="420.67" cy="356.39" r="4.65" class="lc-a"/>
+<circle cx="437.65" cy="334.84" r="4.65" class="lc-a"/>
+<circle cx="437.65" cy="143.95" r="4.65" class="lc-b"/>
+<circle cx="454.62" cy="324.75" r="4.65" class="lc-a"/>
+<circle cx="454.62" cy="154.72" r="4.65" class="lc-b"/>
+<circle cx="471.60" cy="354.05" r="4.65" class="lc-a"/>
+<circle cx="471.60" cy="173.12" r="4.65" class="lc-b"/>
+<circle cx="488.58" cy="339.44" r="4.65" class="lc-a"/>
+<circle cx="488.58" cy="151.11" r="4.65" class="lc-b"/>
+<circle cx="505.56" cy="330.88" r="4.65" class="lc-a"/>
+<circle cx="505.56" cy="158.03" r="4.65" class="lc-b"/>
+<circle cx="522.54" cy="161.78" r="4.65" class="lc-b"/>
+<circle cx="539.52" cy="151.15" r="4.65" class="lc-b"/>
+<circle cx="556.50" cy="169.97" r="4.65" class="lc-b"/>
+<circle cx="573.48" cy="157.66" r="4.65" class="lc-b"/>
+<circle cx="590.46" cy="143.04" r="4.65" class="lc-b"/>
+<circle cx="607.44" cy="173.71" r="4.65" class="lc-b"/>
+<circle cx="624.42" cy="162.69" r="4.65" class="lc-b"/>
+<circle cx="641.40" cy="143.22" r="4.65" class="lc-b"/>
+<circle cx="658.38" cy="166.89" r="4.65" class="lc-b"/>
+<circle cx="675.35" cy="160.74" r="4.65" class="lc-b"/>
+<circle cx="692.33" cy="154.22" r="4.65" class="lc-b"/>
+<circle cx="709.31" cy="165.67" r="4.65" class="lc-b"/>
+<circle cx="726.29" cy="148.94" r="4.65" class="lc-b"/>
+<circle cx="743.27" cy="159.61" r="4.65" class="lc-b"/>
+<circle cx="760.25" cy="173.72" r="4.65" class="lc-b"/>
+  <path d="M827 173.72h13v147.87h-13" class="lc-guide"/>
+  <path d="M827 321.59h13v34.80h-13" class="lc-a lc-guide"/>
+  <text x="855.00" y="242.66" class="body strong" text-anchor="start">Lücke zwischen</text>
+  <text x="855.00" y="267.66" class="body" text-anchor="start">den Spuren</text>
+  <text x="855.00" y="343.99" class="body strong lc-a" text-anchor="start">Streuung in Spur A</text>
   <circle cx="899" cy="403" r="5.2" class="lc-a"/>
   <text x="913.00" y="409.00" class="detail" text-anchor="start">Ion A</text>
   <circle cx="997" cy="403" r="5.2" class="lc-b"/>
   <text x="1011.00" y="409.00" class="detail" text-anchor="start">Ion B</text>
   <text x="0.00" y="519.00" class="source" text-anchor="start">Schematische Messdaten</text>
 </g>
-<g data-stage="3" transform="translate(0 1566)">
+<g data-stage="2" transform="translate(0 1044)">
   <rect x="0" y="0" width="1128" height="522" rx="0" class="canvas"/>
   <image x="816" y="12" width="46" height="46" href="data:image/jpeg;base64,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" clip-path="url(#portrait-0)" preserveAspectRatio="xMidYMid slice"/>
   <circle cx="839" cy="35" r="23" class="avatar"/>
@@ -664,7 +1020,7 @@
   <text x="24" y="294" class="detail" text-anchor="start">18 Punkte ziehen, sortieren und die größte Lücke merken</text>
   <text x="0" y="518" class="source" text-anchor="start">Simulierte Normalstichproben · Anschauliches Beispiel mit gemeinsamer m/z-Streuung</text>
 </g>
-<g data-stage="4" transform="translate(0 2088)">
+<g data-stage="3" transform="translate(0 1566)">
   <rect x="29" y="154" width="488" height="116" rx="8" class="paper"/>
   <path d="M60 235H498" class="axis"/>
   <path d="M60.00 234.98L64.30 234.97L68.60 234.95L72.90 234.94L77.20 234.92L81.50 234.89L85.80 234.85L90.10 234.80L94.40 234.74L98.70 234.66L103.00 234.56L107.30 234.44L111.60 234.28L115.90 234.09L120.20 233.85L124.50 233.55L128.80 233.19L133.10 232.76L137.40 232.24L141.70 231.63L146.00 230.90L150.30 230.05L154.60 229.06L158.90 227.92L163.20 226.61L167.50 225.12L171.80 223.44L176.10 221.57L180.40 219.49L184.70 217.20L189.00 214.70L193.30 212.01L197.60 209.12L201.90 206.05L206.20 202.82L210.50 199.47L214.80 196.01L219.10 192.49L223.40 188.95L227.70 185.44L232.00 181.99L236.30 178.67L240.60 175.52L244.90 172.59L249.20 169.94L253.50 167.61L257.80 165.64L262.10 164.07L266.40 162.93L270.70 162.23L275.00 162.00L279.30 162.23L283.60 162.93L287.90 164.07L292.20 165.64L296.50 167.61L300.80 169.94L305.10 172.59L309.40 175.52L313.70 178.67L318.00 181.99L322.30 185.44L326.60 188.95L330.90 192.49L335.20 196.01L339.50 199.47L343.80 202.82L348.10 206.05L352.40 209.12L356.70 212.01L361.00 214.70L365.30 217.20L369.60 219.49L373.90 221.57L378.20 223.44L382.50 225.12L386.80 226.61L391.10 227.92L395.40 229.06L399.70 230.05L404.00 230.90L408.30 231.63L412.60 232.24L416.90 232.76L421.20 233.19L425.50 233.55L429.80 233.85L434.10 234.09L438.40 234.28L442.70 234.44L447.00 234.56L451.30 234.66L455.60 234.74L459.90 234.80L464.20 234.85L468.50 234.89L472.80 234.92L477.10 234.94L481.40 234.95L485.70 234.97L490.00 234.98" class="blue profile" opacity=".42"/>
@@ -805,7 +1161,7 @@
   <path d="M456.33 432v5" class="axis"/>
   <text x="456.333" y="448" class="source" text-anchor="middle">4</text>
 </g>
-<g data-stage="5" transform="translate(0 2610)">
+<g data-stage="4" transform="translate(0 2088)">
   <g class="appear">
     <rect x="18" y="275" width="517" height="29" rx="0" class="blue surface"/>
     <text x="28" y="295" class="detail strong" text-anchor="start">Beispielgrenze · 95 % der Maximallücken liegen links</text>
@@ -820,7 +1176,7 @@
     <text x="610" y="380" class="detail" text-anchor="start">Abstände in Einheiten der m/z-Streuung.</text>
   </g>
 </g>
-<g data-stage="6" transform="translate(0 3132)">
+<g data-stage="5" transform="translate(0 2610)">
   <g class="appear">
     <rect x="590" y="153" width="531" height="343" rx="8" class="violet surface"/>
     <rect x="609" y="154" width="493" height="116" rx="8" class="paper"/>
@@ -855,7 +1211,7 @@
     <text x="624" y="440" class="source" text-anchor="start">Diese Teilgruppe bleibt zusammen</text>
   </g>
 </g>
-<g data-stage="7" transform="translate(0 3654)">
+<g data-stage="6" transform="translate(0 3132)">
   <g class="appear">
     <rect x="590" y="153" width="531" height="343" rx="8" class="violet surface"/>
     <rect x="609" y="154" width="493" height="116" rx="8" class="paper"/>
@@ -895,7 +1251,7 @@
     <text x="610" y="447" class="detail" text-anchor="start">Nach Retentionszeit ordnen → Ionenspuren</text>
   </g>
 </g>
-<g data-stage="8" transform="translate(0 4176)">
+<g data-stage="7" transform="translate(0 3654)">
 <rect width="1128" height="522" class="canvas"/>
 <text x="0" y="44" class="title" text-anchor="start">Running Regression</text>
 
@@ -991,7 +1347,7 @@
 <circle cx="1030.00" cy="403.91" r="3.55" class="fill-blue"/>
 <text x="0" y="519" class="source" text-anchor="start">Beispiel-Ionenspur und lokale Fits aus dem Environmental-Health-Talk</text>
 </g>
-<g data-stage="9" transform="translate(0 4698)">
+<g data-stage="8" transform="translate(0 4176)">
   <g class="scan-live">
     <rect x="103.00" y="150" width="185.40" height="263" rx="5" class="fit-window"><animate attributeName="x" dur="6.4s" calcMode="linear" fill="freeze" values="103.00;118.45;133.90;149.35;164.80;180.25;195.70;211.15;226.60;242.05;257.50;272.95;288.40;303.85;319.30;334.75;350.20;365.65;381.10;396.55;412.00;427.45;442.90;458.35;473.80;489.25;504.70;520.15;535.60;551.05;566.50;581.95;597.40;612.85;628.30;643.75;659.20;674.65;690.10;705.55;721.00;736.45;751.90;767.35;782.80;798.25;813.70;829.15;844.60"/></rect>
     <path d="M103.00 404.45L110.73 404.57L118.45 404.68L126.18 404.77L133.90 404.84L141.62 404.89L149.35 404.93L157.07 404.95L164.80 404.96L172.52 404.95L180.25 404.92L187.97 404.88L195.70 404.82L203.42 404.77L211.15 404.73L218.88 404.72L226.60 404.72L234.32 404.75L242.05 404.80L249.78 404.87L257.50 404.95L265.22 405.06L272.95 405.19L280.67 405.33L288.40 405.49" class="green profile fit-prominent"><animate attributeName="d" dur="6.4s" calcMode="linear" fill="freeze" values="M103.00 404.45L110.73 404.57L118.45 404.68L126.18 404.77L133.90 404.84L141.62 404.89L149.35 404.93L157.07 404.95L164.80 404.96L172.52 404.95L180.25 404.92L187.97 404.88L195.70 404.82L203.42 404.77L211.15 404.73L218.88 404.72L226.60 404.72L234.32 404.75L242.05 404.80L249.78 404.87L257.50 404.95L265.22 405.06L272.95 405.19L280.67 405.33L288.40 405.49;M118.45 404.35L126.18 404.48L133.90 404.60L141.62 404.70L149.35 404.79L157.07 404.86L164.80 404.92L172.52 404.97L180.25 405.00L187.97 405.01L195.70 405.01L203.42 405.00L211.15 404.98L218.88 404.95L226.60 404.92L234.32 404.90L242.05 404.88L249.78 404.87L257.50 404.86L265.22 404.85L272.95 404.85L280.67 404.85L288.40 404.86L296.12 404.87L303.85 404.88;M133.90 405.18L141.62 405.09L149.35 405.01L157.08 404.95L164.80 404.89L172.53 404.85L180.25 404.83L187.98 404.81L195.70 404.81L203.43 404.82L211.15 404.85L218.88 404.89L226.60 404.94L234.32 404.99L242.05 405.02L249.78 405.02L257.50 405.02L265.23 404.99L272.95 404.94L280.67 404.87L288.40 404.78L296.12 404.68L303.85 404.55L311.58 404.40L319.30 404.22;M149.35 405.44L157.08 405.30L164.80 405.17L172.53 405.06L180.25 404.96L187.98 404.88L195.70 404.81L203.43 404.76L211.15 404.73L218.88 404.71L226.60 404.72L234.32 404.74L242.05 404.77L249.78 404.81L257.50 404.85L265.22 404.87L272.95 404.89L280.67 404.90L288.40 404.90L296.12 404.89L303.85 404.88L311.57 404.86L319.30 404.83L327.02 404.79L334.75 404.75;M164.80 404.62L172.53 404.69L180.25 404.76L187.98 404.81L195.70 404.86L203.43 404.89L211.15 404.91L218.88 404.92L226.60 404.92L234.32 404.90L242.05 404.88L249.78 404.84L257.50 404.80L265.22 404.75L272.95 404.73L280.67 404.72L288.40 404.73L296.12 404.76L303.85 404.80L311.58 404.86L319.30 404.94L327.02 405.04L334.75 405.15L342.47 405.28L350.20 405.42;M180.25 404.27L187.98 404.42L195.70 404.56L203.43 404.67L211.15 404.77L218.88 404.85L226.60 404.92L234.33 404.97L242.05 405.00L249.78 405.02L257.50 405.02L265.23 405.01L272.95 404.98L280.67 404.95L288.40 404.92L296.12 404.89L303.85 404.87L311.58 404.85L319.30 404.83L327.03 404.82L334.75 404.81L342.47 404.80L350.20 404.80L357.92 404.80L365.65 404.80;M195.70 405.06L203.43 404.98L211.15 404.91L218.88 404.86L226.60 404.82L234.32 404.80L242.05 404.79L249.78 404.79L257.50 404.81L265.22 404.85L272.95 404.90L280.67 404.96L288.40 405.04L296.12 405.11L303.85 405.14L311.57 405.13L319.30 405.09L327.02 405.01L334.75 404.89L342.47 404.74L350.20 404.54L357.92 404.30L365.65 404.01L373.38 403.67L381.10 403.27;M211.15 405.62L218.88 405.37L226.60 405.15L234.33 404.96L242.05 404.81L249.78 404.70L257.50 404.62L265.23 404.59L272.95 404.60L280.67 404.65L288.40 404.74L296.12 404.87L303.85 405.04L311.58 405.18L319.30 405.25L327.02 405.25L334.75 405.17L342.48 405.01L350.20 404.76L357.92 404.43L365.65 404.00L373.38 403.46L381.10 402.79L388.82 401.96L396.55 400.95;M226.60 405.09L234.32 404.92L242.05 404.77L249.78 404.66L257.50 404.58L265.22 404.54L272.95 404.54L280.67 404.57L288.40 404.64L296.12 404.75L303.85 404.89L311.57 405.06L319.30 405.26L327.02 405.42L334.75 405.44L342.47 405.34L350.20 405.11L357.92 404.73L365.65 404.20L373.38 403.47L381.10 402.50L388.82 401.25L396.55 399.63L404.27 397.53L412.00 394.81;M242.05 404.52L249.78 404.48L257.50 404.46L265.23 404.47L272.95 404.50L280.67 404.55L288.40 404.62L296.12 404.71L303.85 404.82L311.58 404.95L319.30 405.11L327.02 405.27L334.75 405.46L342.47 405.55L350.20 405.46L357.92 405.16L365.65 404.65L373.38 403.87L381.10 402.77L388.82 401.23L396.55 399.12L404.27 396.21L412.00 392.16L419.72 386.47L427.45 378.37;M257.50 404.87L265.23 404.84L272.95 404.83L280.68 404.82L288.40 404.82L296.12 404.83L303.85 404.84L311.58 404.87L319.30 404.90L327.03 404.94L334.75 404.99L342.48 405.05L350.20 405.11L357.92 405.05L365.65 404.74L373.38 404.13L381.10 403.16L388.82 401.74L396.55 399.70L404.28 396.77L412.00 392.56L419.72 386.42L427.45 377.31L435.18 363.53L442.90 342.21;M272.95 405.14L280.67 405.23L288.40 405.29L296.12 405.31L303.85 405.30L311.58 405.26L319.30 405.19L327.02 405.08L334.75 404.93L342.47 404.75L350.20 404.53L357.92 404.27L365.65 403.96L373.38 403.48L381.10 402.65L388.82 401.39L396.55 399.57L404.27 396.98L412.00 393.27L419.72 387.95L427.45 380.18L435.18 368.63L442.90 351.14L450.62 324.01L458.35 280.95;M288.40 404.17L296.12 404.78L303.85 405.23L311.58 405.52L319.30 405.68L327.03 405.72L334.75 405.63L342.48 405.42L350.20 405.07L357.92 404.56L365.65 403.87L373.38 402.96L381.10 401.77L388.82 400.20L396.55 398.12L404.27 395.35L412.00 391.63L419.72 386.61L427.45 379.76L435.18 370.27L442.90 356.95L450.62 338.00L458.35 310.61L466.07 270.37L473.80 210.30;M303.85 402.88L311.58 404.18L319.30 405.06L327.02 405.63L334.75 405.94L342.47 406.02L350.20 405.89L357.92 405.52L365.65 404.89L373.38 403.92L381.10 402.51L388.82 400.51L396.55 397.65L404.27 393.82L412.00 388.99L419.72 382.90L427.45 375.19L435.18 365.43L442.90 353.05L450.62 337.31L458.35 317.27L466.07 291.72L473.80 259.08L481.52 217.32L489.25 163.79;M319.30 403.41L327.03 404.60L334.75 405.36L342.48 405.78L350.20 405.92L357.92 405.79L365.65 405.38L373.38 404.63L381.10 403.46L388.82 401.71L396.55 399.13L404.27 395.31L412.00 389.57L419.72 381.65L427.45 371.74L435.18 359.63L442.90 345.11L450.62 328.10L458.35 308.60L466.07 286.79L473.80 262.98L481.52 237.67L489.25 211.52L496.97 185.37L504.70 160.14;M334.75 404.95L342.48 405.38L350.20 405.54L357.93 405.45L365.65 405.10L373.38 404.44L381.10 403.41L388.82 401.89L396.55 399.69L404.28 396.50L412.00 391.86L419.72 384.97L427.45 374.57L435.18 360.24L442.90 342.75L450.62 322.31L458.35 299.47L466.07 275.20L473.80 250.80L481.53 227.88L489.25 208.13L496.97 193.15L504.70 184.23L512.42 182.18L520.15 187.17;M350.20 405.61L357.93 405.25L365.65 404.68L373.38 403.85L381.10 402.70L388.82 401.12L396.55 398.97L404.28 396.02L412.00 391.96L419.73 386.29L427.45 378.28L435.18 366.78L442.90 349.98L450.62 327.69L458.35 301.85L466.07 273.65L473.80 244.87L481.53 217.77L489.25 194.84L496.98 178.39L504.70 170.20L512.42 171.18L520.15 181.21L527.88 199.19L535.60 223.20;M365.65 405.32L373.38 404.00L381.10 402.36L388.82 400.28L396.55 397.65L404.27 394.30L412.00 389.98L419.72 384.38L427.45 377.06L435.18 367.42L442.90 354.62L450.62 337.47L458.35 314.31L466.07 285.90L473.80 255.56L481.52 225.42L489.25 198.04L496.97 176.06L504.70 161.81L512.42 156.86L520.15 161.79L527.88 176.02L535.60 197.98L543.32 225.35L551.05 255.48;M381.10 404.72L388.82 401.96L396.55 398.40L404.27 393.87L412.00 388.16L419.72 381.04L427.45 372.24L435.18 361.49L442.90 348.49L450.62 332.92L458.35 314.50L466.07 292.92L473.80 267.93L481.52 241.29L489.25 216.15L496.97 194.45L504.70 177.99L512.42 168.24L520.15 166.12L527.88 171.82L535.60 184.80L543.32 203.88L551.05 227.40L558.77 253.46L566.50 280.18;M396.55 402.37L404.28 397.40L412.00 390.67L419.72 381.87L427.45 370.71L435.18 357.03L442.90 340.81L450.62 322.28L458.35 301.91L466.07 280.46L473.80 258.92L481.53 238.47L489.25 220.37L496.97 205.43L504.70 194.21L512.42 187.41L520.15 185.46L527.88 188.50L535.60 196.32L543.33 208.42L551.05 224.06L558.77 242.31L566.50 262.15L574.22 282.59L581.95 302.72;M412.00 394.27L419.73 385.43L427.45 373.74L435.18 358.88L442.90 340.80L450.62 319.79L458.35 296.54L466.07 272.17L473.80 248.20L481.53 226.35L489.25 208.42L496.97 195.98L504.70 190.20L512.42 189.66L520.15 192.43L527.88 198.39L535.60 207.28L543.33 218.72L551.05 232.24L558.78 247.31L566.50 263.38L574.22 279.88L581.95 296.32L589.67 312.25L597.40 327.28;M427.45 374.88L435.18 360.40L442.90 342.67L450.62 321.87L458.35 298.59L466.07 273.82L473.80 248.93L481.53 225.59L489.25 205.56L496.98 190.51L504.70 181.77L512.43 180.14L520.15 185.76L527.88 195.93L535.60 207.95L543.33 221.46L551.05 236.06L558.78 251.37L566.50 266.99L574.23 282.57L581.95 297.78L589.67 312.35L597.40 326.05L605.12 338.72L612.85 350.25;M442.90 340.78L450.62 321.05L458.35 299.13L466.07 275.83L473.80 252.29L481.52 229.84L489.25 209.96L496.97 194.07L504.70 183.38L512.42 178.75L520.15 180.55L527.88 188.64L535.60 202.36L543.32 218.80L551.05 235.49L558.77 252.13L566.50 268.46L574.22 284.25L581.95 299.30L589.67 313.44L597.40 326.58L605.12 338.62L612.85 349.53L620.57 359.31L628.30 367.97;M458.35 293.06L466.07 271.97L473.80 250.98L481.53 231.13L489.25 213.53L496.97 199.24L504.70 189.18L512.42 184.03L520.15 184.12L527.88 189.46L535.60 199.69L543.32 214.11L551.05 231.81L558.77 250.38L566.50 268.00L574.22 284.56L581.95 299.97L589.67 314.19L597.40 327.19L605.12 338.96L612.85 349.54L620.57 358.97L628.30 367.29L636.02 374.59L643.75 380.93;M473.80 240.95L481.53 224.49L489.25 210.34L496.97 199.23L504.70 191.77L512.42 188.35L520.15 189.18L527.88 194.20L535.60 203.14L543.33 215.51L551.05 230.64L558.78 247.79L566.50 266.15L574.22 283.99L581.95 300.16L589.67 314.75L597.40 327.84L605.12 339.51L612.85 349.87L620.58 359.00L628.30 367.02L636.02 374.03L643.75 380.11L651.48 385.37L659.20 389.89;M489.25 203.22L496.98 194.14L504.70 188.55L512.43 186.74L520.15 188.79L527.88 194.60L535.60 203.88L543.33 216.17L551.05 230.89L558.78 247.38L566.50 264.93L574.22 282.88L581.95 300.60L589.67 316.67L597.40 330.33L605.12 341.96L612.85 351.87L620.58 360.33L628.30 367.55L636.02 373.73L643.75 379.03L651.48 383.57L659.20 387.47L666.92 390.83L674.65 393.71;M504.70 193.01L512.43 189.19L520.15 189.39L527.88 193.61L535.60 201.61L543.33 212.98L551.05 227.14L558.78 243.41L566.50 261.03L574.23 279.26L581.95 297.42L589.68 314.92L597.40 331.26L605.12 345.04L612.85 355.74L620.58 364.11L628.30 370.71L636.02 375.92L643.75 380.05L651.48 383.34L659.20 385.94L666.92 387.98L674.65 389.56L682.38 390.74L690.10 391.58;M520.15 200.18L527.88 201.84L535.60 207.26L543.32 216.16L551.05 228.06L558.77 242.38L566.50 258.42L574.22 275.48L581.95 292.86L589.67 309.94L597.40 326.18L605.12 341.18L612.85 354.66L620.57 365.41L628.30 373.12L636.02 378.68L643.75 382.66L651.48 385.45L659.20 387.31L666.92 388.39L674.65 388.79L682.37 388.54L690.10 387.61L697.82 385.93L705.55 383.36;M535.60 212.11L543.33 222.63L551.05 235.07L558.78 248.96L566.50 263.83L574.22 279.20L581.95 294.63L589.67 309.70L597.40 324.09L605.12 337.51L612.85 349.79L620.57 360.79L628.30 370.46L636.02 377.96L643.75 383.07L651.48 386.50L659.20 388.68L666.92 389.86L674.65 390.17L682.38 389.65L690.10 388.25L697.82 385.80L705.55 382.01L713.27 376.40L721.00 368.18;M551.05 227.45L558.78 248.68L566.50 268.07L574.22 285.71L581.95 301.67L589.67 316.02L597.40 328.88L605.12 340.33L612.85 350.48L620.58 359.44L628.30 367.30L636.02 374.17L643.75 380.14L651.48 384.72L659.20 387.71L666.92 389.50L674.65 390.31L682.38 390.24L690.10 389.28L697.83 387.31L705.55 384.09L713.27 379.21L721.00 371.95L728.73 361.19L736.45 345.06;M566.50 248.59L574.23 278.33L581.95 301.66L589.68 320.08L597.40 334.73L605.12 346.45L612.85 355.89L620.58 363.53L628.30 369.75L636.02 374.83L643.75 379.00L651.48 382.43L659.20 385.25L666.92 387.28L674.65 388.37L682.38 388.63L690.10 388.09L697.83 386.69L705.55 384.28L713.27 380.62L721.00 375.27L728.73 367.59L736.45 356.51L744.18 340.41L751.90 316.61;M581.95 277.70L589.68 309.37L597.40 331.73L605.12 347.74L612.85 359.34L620.58 367.82L628.30 374.06L636.02 378.63L643.75 381.94L651.48 384.26L659.20 385.77L666.93 386.58L674.65 386.75L682.38 386.35L690.10 385.38L697.83 383.78L705.55 381.46L713.27 378.25L721.00 373.92L728.73 368.15L736.45 360.47L744.18 350.20L751.90 336.38L759.62 317.59L767.35 291.74;M597.40 311.85L605.12 337.95L612.85 355.34L620.57 367.13L628.30 375.22L636.02 380.79L643.75 384.56L651.48 387.00L659.20 388.39L666.92 388.88L674.65 388.52L682.38 387.28L690.10 385.02L697.82 381.96L705.55 378.39L713.27 374.22L721.00 369.34L728.73 363.61L736.45 356.86L744.17 348.87L751.90 339.40L759.62 328.11L767.35 314.62L775.07 298.44L782.80 278.95;M612.85 343.79L620.58 360.60L628.30 371.73L636.02 379.18L643.75 384.18L651.48 387.45L659.20 389.44L666.92 390.40L674.65 390.45L682.38 389.60L690.10 387.73L697.82 384.62L705.55 379.85L713.27 373.70L721.00 366.86L728.73 359.35L736.45 351.22L744.18 342.55L751.90 333.45L759.62 324.04L767.35 314.49L775.07 304.96L782.80 295.67L790.52 286.81L798.25 278.60;M628.30 368.33L636.02 376.48L643.75 382.04L651.48 385.81L659.20 388.24L666.92 389.63L674.65 390.14L682.38 389.82L690.10 388.65L697.83 386.47L705.55 383.05L713.27 377.95L721.00 370.49L728.73 361.03L736.45 350.71L744.18 339.82L751.90 328.73L759.62 317.87L767.35 307.74L775.07 298.83L782.80 291.60L790.52 286.47L798.25 283.73L805.98 283.54L813.70 285.90;M643.75 384.29L651.48 386.44L659.20 387.81L666.92 388.53L674.65 388.63L682.37 388.12L690.10 386.98L697.82 385.10L705.55 382.35L713.27 378.48L721.00 373.17L728.73 365.89L736.45 355.89L744.17 343.77L751.90 331.09L759.62 318.42L767.35 306.41L775.07 295.77L782.80 287.17L790.52 281.19L798.25 278.24L805.98 278.54L813.70 282.06L821.42 288.56L829.15 297.58;M659.20 392.33L666.93 391.12L674.65 389.61L682.38 387.76L690.10 385.50L697.83 382.75L705.55 379.41L713.27 375.34L721.00 370.38L728.73 364.30L736.45 356.83L744.18 347.58L751.90 336.08L759.62 323.23L767.35 310.73L775.07 299.28L782.80 289.56L790.52 282.23L798.25 277.76L805.98 276.50L813.70 278.51L821.43 283.66L829.15 291.59L836.88 301.76L844.60 313.51;M674.65 393.68L682.38 390.51L690.10 386.90L697.82 382.79L705.55 378.15L713.27 372.90L721.00 367.00L728.73 360.39L736.45 353.00L744.17 344.78L751.90 335.65L759.62 325.55L767.35 314.43L775.07 303.31L782.80 293.66L790.52 286.07L798.25 281.03L805.98 278.86L813.70 279.70L821.42 283.51L829.15 290.03L836.88 298.84L844.60 309.39L852.32 321.07L860.05 333.26;M690.10 389.65L697.83 384.73L705.55 379.14L713.27 372.85L721.00 365.89L728.73 358.30L736.45 350.14L744.18 341.50L751.90 332.52L759.62 323.35L767.35 314.17L775.08 305.17L782.80 296.57L790.52 289.24L798.25 284.21L805.98 281.78L813.70 282.10L821.43 285.15L829.15 290.75L836.88 298.54L844.60 308.08L852.33 318.84L860.05 330.26L867.77 341.82L875.50 353.05;M705.55 381.71L713.27 374.72L721.00 366.89L728.73 358.32L736.45 349.14L744.18 339.56L751.90 329.84L759.62 320.28L767.35 311.20L775.07 302.95L782.80 295.86L790.52 290.22L798.25 286.28L805.98 284.44L813.70 285.00L821.43 287.95L829.15 293.11L836.88 300.21L844.60 308.87L852.32 318.66L860.05 329.12L867.77 339.82L875.50 350.35L883.23 360.36L890.95 369.60;M721.00 369.64L728.73 360.44L736.45 350.45L744.17 339.95L751.90 329.26L759.62 318.79L767.35 308.97L775.07 300.25L782.80 293.05L790.52 287.77L798.25 284.67L805.98 283.92L813.70 285.58L821.42 289.40L829.15 295.05L836.88 302.29L844.60 310.77L852.32 320.13L860.05 330.02L867.77 340.05L875.50 349.92L883.23 359.34L890.95 368.10L898.67 376.04L906.40 383.07;M736.45 352.14L744.18 341.32L751.90 330.23L759.62 319.27L767.35 308.94L775.08 299.72L782.80 292.08L790.52 286.44L798.25 283.12L805.98 282.31L813.70 284.06L821.43 288.26L829.15 294.67L836.88 302.66L844.60 311.61L852.32 321.18L860.05 331.05L867.77 340.92L875.50 350.52L883.23 359.62L890.95 368.06L898.68 375.72L906.40 382.51L914.12 388.43L921.85 393.49;M751.90 331.10L759.62 319.84L767.35 309.15L775.07 299.56L782.80 291.57L790.52 285.62L798.25 282.06L805.98 281.10L813.70 282.80L821.42 287.06L829.15 293.62L836.88 302.11L844.60 312.07L852.32 322.54L860.05 332.80L867.77 342.65L875.50 351.96L883.23 360.60L890.95 368.50L898.67 375.61L906.40 381.93L914.12 387.45L921.85 392.22L929.57 396.28L937.30 399.69;M767.35 311.81L775.08 301.16L782.80 292.07L790.52 285.07L798.25 280.60L805.98 278.95L813.70 280.22L821.43 284.33L829.15 291.01L836.88 299.86L844.60 310.34L852.33 321.87L860.05 333.86L867.77 345.10L875.50 354.88L883.23 363.37L890.95 370.72L898.68 377.06L906.40 382.53L914.12 387.23L921.85 391.25L929.58 394.69L937.30 397.62L945.02 400.11L952.75 402.23;M782.80 296.57L790.52 288.63L798.25 283.08L805.98 280.28L813.70 280.43L821.43 283.51L829.15 289.31L836.88 297.47L844.60 307.48L852.32 318.75L860.05 330.69L867.77 342.70L875.50 354.29L883.23 364.35L890.95 372.41L898.68 378.91L906.40 384.18L914.12 388.47L921.85 391.98L929.57 394.87L937.30 397.26L945.02 399.24L952.75 400.89L960.48 402.27L968.20 403.43;M798.25 285.21L805.98 283.34L813.70 283.97L821.42 287.04L829.15 292.40L836.88 299.74L844.60 308.66L852.32 318.72L860.05 329.44L867.77 340.36L875.50 351.06L883.23 361.19L890.95 370.49L898.67 378.26L906.40 384.26L914.12 388.95L921.85 392.63L929.57 395.54L937.30 397.85L945.02 399.70L952.75 401.19L960.48 402.38L968.20 403.34L975.92 404.11L983.65 404.72;M813.70 281.17L821.43 286.96L829.15 294.19L836.88 302.58L844.60 311.83L852.33 321.62L860.05 331.62L867.77 341.54L875.50 351.14L883.23 360.21L890.95 368.58L898.68 376.16L906.40 382.87L914.12 388.34L921.85 392.49L929.57 395.68L937.30 398.14L945.02 400.04L952.75 401.52L960.48 402.68L968.20 403.56L975.93 404.24L983.65 404.73L991.38 405.08L999.10 405.29;M829.15 288.16L836.88 300.11L844.60 311.79L852.32 323.03L860.05 333.71L867.77 343.72L875.50 352.99L883.23 361.46L890.95 369.11L898.67 375.95L906.40 381.99L914.12 387.26L921.85 391.83L929.57 395.47L937.30 398.19L945.02 400.23L952.75 401.76L960.48 402.90L968.20 403.73L975.92 404.32L983.65 404.70L991.38 404.91L999.10 404.94L1006.82 404.80L1014.55 404.49;M844.60 303.85L852.33 319.71L860.05 333.34L867.77 345.06L875.50 355.11L883.23 363.73L890.95 371.11L898.68 377.42L906.40 382.81L914.12 387.41L921.85 391.34L929.58 394.68L937.30 397.52L945.02 399.79L952.75 401.49L960.48 402.75L968.20 403.68L975.93 404.34L983.65 404.78L991.38 405.03L999.10 405.11L1006.83 405.03L1014.55 404.76L1022.27 404.31L1030.00 403.64"/></path>
@@ -1003,7 +1359,7 @@
   <rect x="553" y="112" width="497" height="30" rx="5" class="paper"/>
   <text x="1030" y="133" class="detail strong" text-anchor="end">Wanderndes Fenster · lokaler Fit</text>
 </g>
-<g data-stage="10" transform="translate(0 5220)">
+<g data-stage="9" transform="translate(0 4698)">
   <g class="appear">
     <rect x="78" y="103" width="990" height="329" rx="10" class="paper"/>
     <text x="102" y="132" class="detail" text-anchor="start">Ionensignal (relativ)</text>
@@ -1086,7 +1442,7 @@
     <text x="1030" y="133" class="detail strong" text-anchor="end">Zwei ausgewählte Fits</text>
   </g>
 </g>
-<g data-stage="11" transform="translate(0 5742)">
+<g data-stage="10" transform="translate(0 5220)">
   <g class="appear">
     <rect x="78" y="103" width="990" height="329" rx="10" class="paper"/>
     <text x="102" y="132" class="detail" text-anchor="start">Ionensignal (relativ)</text>
