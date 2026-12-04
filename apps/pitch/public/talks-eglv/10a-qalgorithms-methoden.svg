@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title description">
 <title id="title">Wie qAlgorithms Fits und Bins bestimmt</title>
-<desc id="description">Auf einer LC-Trennsäule eluieren zwei teilweise überlappende Peaks. Die ESI-Quelle leitet die Ionen zum MS. Im animierten Spektrum erscheinen die Ionen für manche Scans gemeinsam. Die m/z-Werte ergeben zwei leicht streuende, zeitlich überlappende Spuren. Der Zoom zeigt die größere Lücke zwischen den Spuren. qBinning testet die größte Nachbarlücke gegenüber simulierten Normalstichproben. Das Lehrbeispiel nutzt das 95. Perzentil, der verwendete qAlgorithms-Stand das 99. Perzentil. Anschließend zeigt Running Regression das gleitende Fitfenster, die ausgewählten Peakfits sowie Position, Form, Fläche und Unsicherheiten.</desc>
+<desc id="description">Zwei chromatographische Peaks wandern über die waagerechte LC-Säule, verlassen rechts das Sichtfenster und kehren links wieder. An der ESI-Quelle zeigt das Spektrum abwechselnd Ion A, beide Ionen und Ion B. Die zugehörigen m/z-Werte werden im selben Zyklus nach Retentionszeit aufgetragen. Der Zoom vergleicht die Streuung in einer Spur mit der Lücke zwischen beiden Spuren. Danach folgen das qBinning-Normalmodell mit einem separaten Beispieldatensatz und Running Regression mit Peakposition, Form, Fläche und Unsicherheiten.</desc>
 <style><![CDATA[
 :root {
       --ink:#142338; --muted:#42536c; --line:#b9c6d8; --paper:#f8faff;
@@ -80,25 +80,65 @@
   }
   .lc-a { fill:var(--ion-a); color:var(--ion-a); }
   .lc-b { fill:var(--ion-b); color:var(--ion-b); }
-  .lc-curve,.lc-stick { fill:none; stroke:currentColor; stroke-width:3.5; stroke-linecap:round; }
-  .lc-band { fill-opacity:.35; stroke:currentColor; stroke-width:1.75; }
-  .lc-pipe { fill:none; stroke:var(--blue); stroke-width:4; stroke-linecap:round; }
+  .lc-trace,.lc-stick,.lc-spray { fill:none; stroke:currentColor; stroke-width:3.5; stroke-linecap:round; }
+  .lc-peak-fill { fill-opacity:.20; }
+  .lc-spray { opacity:var(--spray); }
   .lc-device { fill:var(--paper); stroke:var(--blue); stroke-width:2; stroke-linejoin:round; }
   .lc-overlap { fill:var(--ion-b-band); opacity:.42; }
-  .lc-guide,.lc-cursor { fill:none; stroke:var(--muted); stroke-width:2; stroke-linejoin:round; }
+  .lc-guide { fill:none; stroke:var(--muted); stroke-width:2; stroke-linejoin:round; }
   .lc-guide.lc-a { stroke:var(--ion-a); }
-  .lc-cursor { stroke-dasharray:3 4; opacity:.72; }
-  .lc-scan,.lc-scan-last { opacity:0; }
-  .lc-scan { animation:lc-show-scan .42s steps(1,end) var(--begin) forwards; }
-  .lc-scan-last,.lc-new-point { animation:lc-add-point .18s ease-out var(--begin) both; }
+  .lc-peak-a { --start:-78px; --exit:552.0px; --rest:124px; }
+  .lc-peak-b { --start:-146px; --exit:484.0px; --rest:224px; }
+  .lc-peak-a,.lc-peak-b { animation:lc-travel 12.0s linear infinite; }
+  .lc-spectrum-frame { opacity:0; animation:lc-spectrum 12.0s steps(1,end) var(--begin) infinite; }
   .lc-static-scan { display:none; }
-  @keyframes lc-show-scan { from {opacity:1} to {opacity:0} }
-  @keyframes lc-add-point { from {opacity:0} to {opacity:1} }
+  @keyframes lc-travel {
+    0% {transform:translateX(var(--start))}
+    75.00000%,100% {transform:translateX(var(--exit))}
+  }
+  @keyframes lc-spectrum { 0% {opacity:1} 0.716146%,100% {opacity:0} }
   @media (prefers-reduced-motion: reduce) {
-    .lc-scan,.lc-scan-last { animation:none; opacity:0; }
-    .lc-new-point { animation:none; opacity:1; }
+    .lc-peak-a,.lc-peak-b { animation:none; transform:translateX(var(--rest)); }
+    .lc-spectrum-frame { animation:none; opacity:0; }
     .lc-static-scan { display:inline; }
   }
+
+  .lc-scan-cloud { animation:lc-clear-cloud 12.0s linear infinite; }
+  .lc-acquired { opacity:0; animation-duration:12.0s; animation-timing-function:steps(1,end); animation-iteration-count:infinite; }
+  @keyframes lc-clear-cloud { 0%,87% {opacity:1} 94%,97% {opacity:0} 100% {opacity:1} }
+  @media (prefers-reduced-motion: reduce) {
+    .lc-scan-cloud,.lc-acquired { animation:none!important; opacity:1; }
+  }
+  @keyframes lc-point-19 { 0% {opacity:0} 39.856771% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-20 { 0% {opacity:0} 40.572917% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-21 { 0% {opacity:0} 41.289063% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-22 { 0% {opacity:0} 42.005208% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-23 { 0% {opacity:0} 42.721354% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-24 { 0% {opacity:0} 43.437500% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-25 { 0% {opacity:0} 44.153646% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-26 { 0% {opacity:0} 44.869792% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-27 { 0% {opacity:0} 45.585938% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-28 { 0% {opacity:0} 46.302083% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-29 { 0% {opacity:0} 47.018229% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-30 { 0% {opacity:0} 47.734375% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-31 { 0% {opacity:0} 48.450521% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-32 { 0% {opacity:0} 49.166667% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-33 { 0% {opacity:0} 49.882812% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-34 { 0% {opacity:0} 50.598958% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-35 { 0% {opacity:0} 51.315104% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-36 { 0% {opacity:0} 52.031250% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-37 { 0% {opacity:0} 52.747396% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-38 { 0% {opacity:0} 53.463542% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-39 { 0% {opacity:0} 54.179688% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-40 { 0% {opacity:0} 54.895833% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-41 { 0% {opacity:0} 55.611979% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-42 { 0% {opacity:0} 56.328125% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-43 { 0% {opacity:0} 57.044271% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-44 { 0% {opacity:0} 57.760417% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-45 { 0% {opacity:0} 58.476562% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-46 { 0% {opacity:0} 59.192708% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-47 { 0% {opacity:0} 59.908854% {opacity:1} 97%,100% {opacity:0} }
+  @keyframes lc-point-48 { 0% {opacity:0} 60.625000% {opacity:1} 97%,100% {opacity:0} }
 ]]></style>
 
 <view id="stage-1" viewBox="0 522 1128 522"/>
@@ -115,338 +155,447 @@
 <defs>
   <clipPath id="portrait-0"><circle cx="839" cy="35" r="23"/></clipPath>
   <clipPath id="portrait-1"><circle cx="871" cy="35" r="23"/></clipPath>
-<g id="lc-instrument">
-  <rect x="0" y="0" width="1128" height="222" rx="14" class="blue surface"/>
-  <rect x="38" y="27" width="535" height="114" rx="9" class="paper"/>
-  <text x="67.00" y="52.00" class="detail strong" text-anchor="start">Chromatographische Peaks</text>
-  <path d="M64 130H539" class="axis"/>
-  <path d="M64.00 115.75L70.33 113.67L76.67 111.40L83.00 108.94L89.33 106.30L95.67 103.48L102.00 100.51L108.33 97.39L114.67 94.17L121.00 90.86L127.33 87.49L133.67 84.12L140.00 80.77L146.33 77.49L152.67 74.33L159.00 71.33L165.33 68.54L171.67 66.00L178.00 63.75L184.33 61.83L190.67 60.27L197.00 59.11L203.33 58.35L209.67 58.02L216.00 58.11L222.33 58.64L228.67 59.58L235.00 60.92L241.33 62.65L247.67 64.72L254.00 67.11L260.33 69.76L266.67 72.66L273.00 75.73L279.33 78.95L285.67 82.27L292.00 85.63L298.33 89.00L304.67 92.35L311.00 95.62L317.33 98.80L323.67 101.86L330.00 104.76L336.33 107.50L342.67 110.07L349.00 112.44L355.33 114.63L361.67 116.62L368.00 118.43L374.33 120.05L380.67 121.49L387.00 122.77L393.33 123.89L399.67 124.87L406.00 125.72L412.33 126.45L418.67 127.07L425.00 127.60L431.33 128.04L437.67 128.42L444.00 128.72L450.33 128.98L456.67 129.19L463.00 129.36L469.33 129.49L475.67 129.61L482.00 129.69L488.33 129.76L494.67 129.82L501.00 129.86L507.33 129.89L513.67 129.92L520.00 129.94L526.33 129.96L532.67 129.97L539.00 129.98" class="lc-a lc-curve"/>
-  <path d="M64.00 129.98L70.33 129.97L76.67 129.96L83.00 129.95L89.33 129.93L95.67 129.91L102.00 129.88L108.33 129.84L114.67 129.80L121.00 129.74L127.33 129.66L133.67 129.57L140.00 129.45L146.33 129.30L152.67 129.12L159.00 128.90L165.33 128.64L171.67 128.32L178.00 127.94L184.33 127.48L190.67 126.95L197.00 126.32L203.33 125.59L209.67 124.75L216.00 123.78L222.33 122.68L228.67 121.44L235.00 120.05L241.33 118.49L247.67 116.78L254.00 114.90L260.33 112.86L266.67 110.65L273.00 108.30L279.33 105.80L285.67 103.17L292.00 100.44L298.33 97.62L304.67 94.74L311.00 91.84L317.33 88.95L323.67 86.10L330.00 83.33L336.33 80.68L342.67 78.20L349.00 75.91L355.33 73.86L361.67 72.08L368.00 70.60L374.33 69.44L380.67 68.63L387.00 68.18L393.33 68.09L399.67 68.38L406.00 69.03L412.33 70.04L418.67 71.37L425.00 73.03L431.33 74.96L437.67 77.15L444.00 79.55L450.33 82.13L456.67 84.85L463.00 87.66L469.33 90.54L475.67 93.44L482.00 96.34L488.33 99.18L494.67 101.96L501.00 104.63L507.33 107.19L513.67 109.61L520.00 111.89L526.33 114.00L532.67 115.96L539.00 117.75" class="lc-b lc-curve"/>
-  <text x="205.00" y="83.00" class="body strong lc-a" text-anchor="end">A</text>
-  <text x="395.00" y="91.00" class="body strong lc-b" text-anchor="start">B</text>
-  <path d="M64 170H36m537 0h32" class="lc-pipe"/>
-  <rect x="63" y="152" width="510" height="36" rx="18" class="lc-device"/>
-  <path d="M87 170H552" class="axis line-soft"/>
-  <path d="m543 165 9 5-9 5" class="axis"/>
-  <ellipse cx="225" cy="170" rx="20" ry="9" class="lc-a lc-band"/>
-  <ellipse cx="408" cy="170" rx="20" ry="9" class="lc-b lc-band"/>
-  <text x="317.00" y="211.00" class="body strong" text-anchor="middle">LC-Trennsäule</text>
-  <path d="M608 162h45l17 8-17 8h-45z" class="lc-device"/>
-  <path d="M670 170h59" class="axis" stroke-dasharray="3 5"/>
-  <circle cx="691" cy="162" r="3" class="lc-a"/>
-  <circle cx="700" cy="174" r="3" class="lc-b"/>
-  <circle cx="714" cy="167" r="2.8" class="lc-a"/>
-  <text x="655.00" y="211.00" class="body strong" text-anchor="middle">ESI-Quelle</text>
-  <rect x="729" y="103" width="356" height="85" rx="13" class="lc-device"/>
-  <path d="M729 170h40l21-18h65" class="axis"/>
-  <path d="M789 130v38m15-38v30m15-30v30m15-30v30" class="axis line-soft"/>
-  <rect x="870" y="119" width="174" height="54" rx="6" class="blue surface"/>
-  <path d="M889 158h20l8-21 7 21h22l7-29 7 29h27l6-14 7 14h25" class="blue profile"/>
-  <text x="910.00" y="211.00" class="body strong" text-anchor="middle">Massenspektrometer</text>
-</g>
 </defs>
-<text x="0" y="52" class="title">Von der LC-Trennung zum MS-Scan</text>
-<use href="#lc-instrument" transform="translate(0 125)"/>
-<text x="45" y="402" class="claim">Zwei Stoffe verlassen die Säule zeitversetzt</text>
-<text x="45" y="436" class="body">Im Überlappungsbereich gelangen beide gleichzeitig in die ESI-Quelle.</text>
-<text x="0" y="517" class="source">Schematischer LC-HRMS-Messablauf</text>
+<defs>
+  <clipPath id="lc-column-window"><rect x="18" y="113" width="293" height="137"/></clipPath>
+
+  <g id="lc-column">
+    <rect x="18" y="120" width="293" height="130" rx="8" class="paper"/>
+    <path d="M18 247H311" class="axis"/>
+    <g clip-path="url(#lc-column-window)">
+      <g class="lc-peak-a lc-a"><path d="M-90 245.80L-87 245.39L-84 244.86L-81 244.18L-78 243.32L-75 242.25L-72 240.94L-69 239.33L-66 237.40L-63 235.09L-60 232.38L-57 229.24L-54 225.63L-51 221.54L-48 216.97L-45 211.94L-42 206.47L-39 200.61L-36 194.43L-33 188.02L-30 181.49L-27 174.97L-24 168.58L-21 162.47L-18 156.79L-15 151.69L-12 147.30L-9 143.75L-6 141.14L-3 139.54L0 139.00L3 139.54L6 141.14L9 143.75L12 147.30L15 151.69L18 156.79L21 162.47L24 168.58L27 174.97L30 181.49L33 188.02L36 194.43L39 200.61L42 206.47L45 211.94L48 216.97L51 221.54L54 225.63L57 229.24L60 232.38L63 235.09L66 237.40L69 239.33L72 240.94L75 242.25L78 243.32L81 244.18L84 244.86L87 245.39L90 245.80L90 247H-90Z" class="lc-peak-fill"/><path d="M-90 245.80L-87 245.39L-84 244.86L-81 244.18L-78 243.32L-75 242.25L-72 240.94L-69 239.33L-66 237.40L-63 235.09L-60 232.38L-57 229.24L-54 225.63L-51 221.54L-48 216.97L-45 211.94L-42 206.47L-39 200.61L-36 194.43L-33 188.02L-30 181.49L-27 174.97L-24 168.58L-21 162.47L-18 156.79L-15 151.69L-12 147.30L-9 143.75L-6 141.14L-3 139.54L0 139.00L3 139.54L6 141.14L9 143.75L12 147.30L15 151.69L18 156.79L21 162.47L24 168.58L27 174.97L30 181.49L33 188.02L36 194.43L39 200.61L42 206.47L45 211.94L48 216.97L51 221.54L54 225.63L57 229.24L60 232.38L63 235.09L66 237.40L69 239.33L72 240.94L75 242.25L78 243.32L81 244.18L84 244.86L87 245.39L90 245.80" class="lc-trace"/><text x="0.00" y="199.00" class="body strong lc-a" text-anchor="middle">A</text></g>
+      <g class="lc-peak-b lc-b"><path d="M-90 245.97L-87 245.61L-84 245.16L-81 244.57L-78 243.84L-75 242.92L-72 241.79L-69 240.41L-66 238.74L-63 236.76L-60 234.43L-57 231.72L-54 228.62L-51 225.10L-48 221.18L-45 216.85L-42 212.14L-39 207.10L-36 201.79L-33 196.28L-30 190.67L-27 185.05L-24 179.56L-21 174.30L-18 169.42L-15 165.03L-12 161.26L-9 158.21L-6 155.96L-3 154.58L0 154.12L3 154.58L6 155.96L9 158.21L12 161.26L15 165.03L18 169.42L21 174.30L24 179.56L27 185.05L30 190.67L33 196.28L36 201.79L39 207.10L42 212.14L45 216.85L48 221.18L51 225.10L54 228.62L57 231.72L60 234.43L63 236.76L66 238.74L69 240.41L72 241.79L75 242.92L78 243.84L81 244.57L84 245.16L87 245.61L90 245.97L90 247H-90Z" class="lc-peak-fill"/><path d="M-90 245.97L-87 245.61L-84 245.16L-81 244.57L-78 243.84L-75 242.92L-72 241.79L-69 240.41L-66 238.74L-63 236.76L-60 234.43L-57 231.72L-54 228.62L-51 225.10L-48 221.18L-45 216.85L-42 212.14L-39 207.10L-36 201.79L-33 196.28L-30 190.67L-27 185.05L-24 179.56L-21 174.30L-18 169.42L-15 165.03L-12 161.26L-9 158.21L-6 155.96L-3 154.58L0 154.12L3 154.58L6 155.96L9 158.21L12 161.26L15 165.03L18 169.42L21 174.30L24 179.56L27 185.05L30 190.67L33 196.28L36 201.79L39 207.10L42 212.14L45 216.85L48 221.18L51 225.10L54 228.62L57 231.72L60 234.43L63 236.76L66 238.74L69 240.41L72 241.79L75 242.92L78 243.84L81 244.57L84 245.16L87 245.61L90 245.97" class="lc-trace"/><text x="0.00" y="208.00" class="body strong lc-b" text-anchor="middle">B</text></g>
+    </g>
+    <path d="M4 300H22" class="blue profile"/>
+    <rect x="22" y="281" width="281" height="38" rx="19" class="lc-device"/>
+    <path d="M46 300H282m-9-5 9 5-9 5" class="axis"/>
+    <path d="M302 293h15l14 7-14 7h-15z" class="lc-device"/>
+    <path d="M331 300h17m-6-4 6 4-6 4" class="blue profile"/>
+    <text x="309.00" y="355.00" class="detail strong" text-anchor="end">ESI-Quelle</text>
+  </g>
+
+</defs>
+<text x="0.00" y="50.00" class="title" text-anchor="start">Zwei Peaks auf der LC-Trennsäule</text>
+  <rect x="0" y="82" width="1128" height="366" rx="14" class="blue surface"/>
+  <use href="#lc-column" transform="translate(101 -68) scale(1.37)"/>
+  <text x="664.00" y="202.00" class="card-title blue accent" text-anchor="start">Zeitversetzte Elution</text>
+  <text x="664.00" y="241.00" class="body" text-anchor="start">Beide Stoffe erreichen den Ausgang</text>
+  <text x="664.00" y="269.00" class="body" text-anchor="start">für kurze Zeit gemeinsam.</text>
+  <text x="0.00" y="486.00" class="source" text-anchor="start">Schematischer LC-HRMS-Messablauf</text>
 <g data-stage="1" transform="translate(0 522)">
-<rect width="1128" height="522" class="canvas"/>
-  <use href="#lc-instrument"/>
-  <rect x="0" y="236" width="508" height="269" rx="13" class="blue surface"/>
-  <rect x="519" y="236" width="609" height="269" rx="13" class="green surface"/>
-  <text x="20.00" y="276.00" class="card-title blue accent" text-anchor="start">MS-Spektrum</text>
-  <text x="538.00" y="276.00" class="card-title green accent" text-anchor="start">Messpunkte über die Retentionszeit</text>
-  <text x="73.00" y="309.00" class="detail" text-anchor="start">Relative Intensität</text>
-  <text x="539.00" y="309.00" class="detail" text-anchor="start">m/z</text>
-  <path d="M73 318V454H479M598 320V454H1079" class="axis"/>
-  <path d="M73 386H479M73 420H479" class="axis line-soft"/>
-  <path d="M592.00 444.43L1079.00 444.43" class="axis line-soft"/>
-<text x="585.00" y="450.43" class="detail" text-anchor="end">300,118</text>
-<path d="M592.00 406.14L1079.00 406.14" class="axis line-soft"/>
-<text x="585.00" y="412.14" class="detail" text-anchor="end">300,122</text>
-<path d="M592.00 367.86L1079.00 367.86" class="axis line-soft"/>
-<text x="585.00" y="373.86" class="detail" text-anchor="end">300,126</text>
-<path d="M592.00 329.57L1079.00 329.57" class="axis line-soft"/>
-<text x="585.00" y="335.57" class="detail" text-anchor="end">300,130</text>
-  <path d="M614.59 454.00L614.59 459.00" class="axis"/>
-<text x="614.59" y="477.00" class="detail" text-anchor="middle">4,25</text>
-<path d="M763.86 454.00L763.86 459.00" class="axis"/>
-<text x="763.86" y="477.00" class="detail" text-anchor="middle">4,70</text>
-<path d="M913.14 454.00L913.14 459.00" class="axis"/>
-<text x="913.14" y="477.00" class="detail" text-anchor="middle">5,15</text>
-<path d="M1062.41 454.00L1062.41 459.00" class="axis"/>
-<text x="1062.41" y="477.00" class="detail" text-anchor="middle">5,60</text>
-  <text x="1079.00" y="495.00" class="detail" text-anchor="end">Retentionszeit (min)</text>
-  <text x="480.00" y="494.00" class="detail" text-anchor="end">m/z</text>
-  <text x="152.00" y="477.00" class="detail" text-anchor="end">300,120</text>
-  <text x="400.00" y="477.00" class="detail" text-anchor="start">300,128</text>
-  <path d="M160.00 454v6M392.00 454v6" class="axis"/>
-  <circle cx="598.00" cy="431.03" r="3.7" class="lc-a lc-new-point" style="--begin:0.00s"/>
-<circle cx="624.72" cy="422.41" r="3.7" class="lc-a lc-new-point" style="--begin:0.42s"/>
-<circle cx="651.44" cy="433.90" r="3.7" class="lc-a lc-new-point" style="--begin:0.84s"/>
-<circle cx="678.17" cy="418.59" r="3.7" class="lc-a lc-new-point" style="--begin:1.26s"/>
-<circle cx="704.89" cy="424.33" r="3.7" class="lc-a lc-new-point" style="--begin:1.68s"/>
-<circle cx="731.61" cy="429.11" r="3.7" class="lc-a lc-new-point" style="--begin:2.10s"/>
-<circle cx="758.33" cy="417.63" r="3.7" class="lc-a lc-new-point" style="--begin:2.52s"/>
-<circle cx="785.06" cy="431.03" r="3.7" class="lc-a lc-new-point" style="--begin:2.94s"/>
-<circle cx="785.06" cy="342.01" r="3.7" class="lc-b lc-new-point" style="--begin:2.94s"/>
-<circle cx="811.78" cy="421.46" r="3.7" class="lc-a lc-new-point" style="--begin:3.36s"/>
-<circle cx="811.78" cy="357.33" r="3.7" class="lc-b lc-new-point" style="--begin:3.36s"/>
-<circle cx="838.50" cy="432.94" r="3.7" class="lc-a lc-new-point" style="--begin:3.78s"/>
-<circle cx="838.50" cy="345.84" r="3.7" class="lc-b lc-new-point" style="--begin:3.78s"/>
-<circle cx="865.22" cy="417.63" r="3.7" class="lc-a lc-new-point" style="--begin:4.20s"/>
-<circle cx="865.22" cy="353.50" r="3.7" class="lc-b lc-new-point" style="--begin:4.20s"/>
-<circle cx="891.94" cy="427.20" r="3.7" class="lc-a lc-new-point" style="--begin:4.62s"/>
-<circle cx="891.94" cy="340.10" r="3.7" class="lc-b lc-new-point" style="--begin:4.62s"/>
-<circle cx="918.67" cy="349.67" r="3.7" class="lc-b lc-new-point" style="--begin:5.04s"/>
-<circle cx="945.39" cy="343.93" r="3.7" class="lc-b lc-new-point" style="--begin:5.46s"/>
-<circle cx="972.11" cy="354.46" r="3.7" class="lc-b lc-new-point" style="--begin:5.88s"/>
-<circle cx="998.83" cy="340.10" r="3.7" class="lc-b lc-new-point" style="--begin:6.30s"/>
-<circle cx="1025.56" cy="348.71" r="3.7" class="lc-b lc-new-point" style="--begin:6.72s"/>
-<circle cx="1052.28" cy="355.41" r="3.7" class="lc-b lc-new-point" style="--begin:7.14s"/>
-<circle cx="1079.00" cy="344.89" r="3.7" class="lc-b lc-new-point" style="--begin:7.56s"/>
-  <g data-scan="1" class="lc-scan" style="--begin:0.00s">
-<path d="M64.00 59V130" class="lc-cursor"/>
-<path d="M598.00 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 01 von 19 (4,20 min)</text>
-<path d="M142.60 454.00L142.60 430.25" class="lc-a lc-stick"/>
-<text x="142.60" y="424.25" class="detail strong lc-a" text-anchor="middle">A</text>
+
+  <rect x="0" y="0" width="1128" height="522" class="canvas"/>
+  <text x="0.00" y="42.00" class="title" text-anchor="start">Von der LC-Trennung zu zwei Ionenspuren</text>
+  <rect x="0" y="58" width="355" height="391" rx="14" class="blue surface"/>
+  <rect x="367" y="58" width="292" height="391" rx="14" class="blue surface"/>
+  <rect x="671" y="58" width="457" height="391" rx="14" class="green surface"/>
+  <text x="20.00" y="100.00" class="card-title blue accent" text-anchor="start">LC-Trennsäule</text>
+  <text x="387.00" y="100.00" class="card-title blue accent" text-anchor="start">MS-Spektrum</text>
+  <text x="691.00" y="100.00" class="card-title green accent" text-anchor="start">m/z gegen Retentionszeit</text>
+  <use href="#lc-column"/>
+  <text x="387.00" y="131.00" class="detail" text-anchor="start">Relative Intensität</text>
+  <text x="690.00" y="131.00" class="detail" text-anchor="start">m/z</text>
+  <path d="M377 167V349H639M764 166V349H1105" class="axis"/>
+  <path d="M377 229H639M377 289H639" class="axis line-soft"/>
+  <path d="M760.00 335.93L1105.00 335.93" class="axis line-soft"/>
+<text x="754.00" y="341.93" class="detail" text-anchor="end">300,118</text>
+<path d="M760.00 283.64L1105.00 283.64" class="axis line-soft"/>
+<text x="754.00" y="289.64" class="detail" text-anchor="end">300,122</text>
+<path d="M760.00 231.36L1105.00 231.36" class="axis line-soft"/>
+<text x="754.00" y="237.36" class="detail" text-anchor="end">300,126</text>
+<path d="M760.00 179.07L1105.00 179.07" class="axis line-soft"/>
+<text x="754.00" y="185.07" class="detail" text-anchor="end">300,130</text>
+  <path d="M799.28 349.00L799.28 356.00" class="axis"/>
+<text x="799.28" y="375.00" class="detail" text-anchor="middle">4,35</text>
+<path d="M893.34 349.00L893.34 356.00" class="axis"/>
+<text x="893.34" y="375.00" class="detail" text-anchor="middle">4,75</text>
+<path d="M987.41 349.00L987.41 356.00" class="axis"/>
+<text x="987.41" y="375.00" class="detail" text-anchor="middle">5,15</text>
+<path d="M1081.48 349.00L1081.48 356.00" class="axis"/>
+<text x="1081.48" y="375.00" class="detail" text-anchor="middle">5,55</text>
+  <text x="639.00" y="408.00" class="detail" text-anchor="end">m/z</text>
+  <text x="1105.00" y="408.00" class="detail" text-anchor="end">Retentionszeit (min)</text>
+  <text x="433.14" y="376.00" class="detail" text-anchor="middle">300,120</text>
+  <text x="582.86" y="376.00" class="detail" text-anchor="middle">300,128</text>
+  <g class="lc-scan-cloud">
+  <circle data-point="20-a" cx="865.23" cy="313.96" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-19"/>
+<circle data-point="21-a" cx="870.56" cy="307.19" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-20"/>
+<circle data-point="22-a" cx="875.89" cy="304.70" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-21"/>
+<circle data-point="23-a" cx="881.22" cy="319.69" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-22"/>
+<circle data-point="24-a" cx="886.55" cy="307.21" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-23"/>
+<circle data-point="25-a" cx="891.88" cy="301.37" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-24"/>
+<circle data-point="26-a" cx="897.20" cy="318.33" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-25"/>
+<circle data-point="27-a" cx="902.53" cy="309.87" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-26"/>
+<circle data-point="28-a" cx="907.86" cy="304.92" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-27"/>
+<circle data-point="29-a" cx="913.19" cy="313.61" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-28"/>
+<circle data-point="30-a" cx="918.52" cy="306.46" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-29"/>
+<circle data-point="31-a" cx="923.84" cy="311.71" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-30"/>
+<circle data-point="31-b" cx="923.84" cy="214.45" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-30"/>
+<circle data-point="32-a" cx="929.17" cy="314.53" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-31"/>
+<circle data-point="32-b" cx="929.17" cy="203.18" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-31"/>
+<circle data-point="33-a" cx="934.50" cy="300.33" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-32"/>
+<circle data-point="33-b" cx="934.50" cy="196.36" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-32"/>
+<circle data-point="34-a" cx="939.83" cy="312.46" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-33"/>
+<circle data-point="34-b" cx="939.83" cy="213.97" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-33"/>
+<circle data-point="35-a" cx="945.16" cy="318.24" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-34"/>
+<circle data-point="35-b" cx="945.16" cy="205.98" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-34"/>
+<circle data-point="36-a" cx="950.48" cy="300.79" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-35"/>
+<circle data-point="36-b" cx="950.48" cy="199.10" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-35"/>
+<circle data-point="37-a" cx="955.81" cy="309.58" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-36"/>
+<circle data-point="37-b" cx="955.81" cy="209.35" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-36"/>
+<circle data-point="38-a" cx="961.14" cy="315.55" r="3.55" class="lc-a lc-acquired" style="animation-name:lc-point-37"/>
+<circle data-point="38-b" cx="961.14" cy="203.05" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-37"/>
+<circle data-point="39-b" cx="966.47" cy="205.95" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-38"/>
+<circle data-point="40-b" cx="971.80" cy="209.91" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-39"/>
+<circle data-point="41-b" cx="977.12" cy="196.55" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-40"/>
+<circle data-point="42-b" cx="982.45" cy="207.30" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-41"/>
+<circle data-point="43-b" cx="987.78" cy="214.00" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-42"/>
+<circle data-point="44-b" cx="993.11" cy="196.11" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-43"/>
+<circle data-point="45-b" cx="998.44" cy="204.38" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-44"/>
+<circle data-point="46-b" cx="1003.77" cy="212.15" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-45"/>
+<circle data-point="47-b" cx="1009.09" cy="200.72" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-46"/>
+<circle data-point="48-b" cx="1014.42" cy="206.56" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-47"/>
+<circle data-point="49-b" cx="1019.75" cy="205.27" r="3.55" class="lc-b lc-acquired" style="animation-name:lc-point-48"/>
+  </g>
+  <g data-scan="1" class="lc-spectrum-frame" style="--begin:3.15000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 01 (4,20 min)</text>
+</g><g data-scan="2" class="lc-spectrum-frame" style="--begin:3.23594s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 02 (4,22 min)</text>
+</g><g data-scan="3" class="lc-spectrum-frame" style="--begin:3.32187s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 03 (4,25 min)</text>
+</g><g data-scan="4" class="lc-spectrum-frame" style="--begin:3.40781s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 04 (4,27 min)</text>
+</g><g data-scan="5" class="lc-spectrum-frame" style="--begin:3.49375s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 05 (4,29 min)</text>
+</g><g data-scan="6" class="lc-spectrum-frame" style="--begin:3.57969s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 06 (4,31 min)</text>
+</g><g data-scan="7" class="lc-spectrum-frame" style="--begin:3.66562s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 07 (4,34 min)</text>
+</g><g data-scan="8" class="lc-spectrum-frame" style="--begin:3.75156s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 08 (4,36 min)</text>
+</g><g data-scan="9" class="lc-spectrum-frame" style="--begin:3.83750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 09 (4,38 min)</text>
+</g><g data-scan="10" class="lc-spectrum-frame" style="--begin:3.92344s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 10 (4,40 min)</text>
+</g><g data-scan="11" class="lc-spectrum-frame" style="--begin:4.00938s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 11 (4,43 min)</text>
+</g><g data-scan="12" class="lc-spectrum-frame" style="--begin:4.09531s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 12 (4,45 min)</text>
+</g><g data-scan="13" class="lc-spectrum-frame" style="--begin:4.18125s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 13 (4,47 min)</text>
+</g><g data-scan="14" class="lc-spectrum-frame" style="--begin:4.26719s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 14 (4,49 min)</text>
+</g><g data-scan="15" class="lc-spectrum-frame" style="--begin:4.35313s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 15 (4,52 min)</text>
+</g><g data-scan="16" class="lc-spectrum-frame" style="--begin:4.43906s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 16 (4,54 min)</text>
+</g><g data-scan="17" class="lc-spectrum-frame" style="--begin:4.52500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 17 (4,56 min)</text>
+</g><g data-scan="18" class="lc-spectrum-frame" style="--begin:4.61094s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 18 (4,59 min)</text>
+</g><g data-scan="19" class="lc-spectrum-frame" style="--begin:4.69688s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 19 (4,61 min)</text>
+</g><g data-scan="20" class="lc-spectrum-frame" style="--begin:4.78281s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 20 (4,63 min)</text>
+<path d="M427.16 349.00L427.16 318.31" class="lc-a lc-stick"/>
+<text x="427.16" y="308.31" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.20"/>
+</g><g data-scan="21" class="lc-spectrum-frame" style="--begin:4.86875s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 21 (4,65 min)</text>
+<path d="M436.85 349.00L436.85 305.78" class="lc-a lc-stick"/>
+<text x="436.85" y="295.78" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.28"/>
+</g><g data-scan="22" class="lc-spectrum-frame" style="--begin:4.95469s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 22 (4,68 min)</text>
+<path d="M440.43 349.00L440.43 290.55" class="lc-a lc-stick"/>
+<text x="440.43" y="280.55" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.37"/>
+</g><g data-scan="23" class="lc-spectrum-frame" style="--begin:5.04063s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 23 (4,70 min)</text>
+<path d="M418.96 349.00L418.96 273.06" class="lc-a lc-stick"/>
+<text x="418.96" y="263.06" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.48"/>
+</g><g data-scan="24" class="lc-spectrum-frame" style="--begin:5.12656s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 24 (4,72 min)</text>
+<path d="M436.83 349.00L436.83 254.22" class="lc-a lc-stick"/>
+<text x="436.83" y="244.22" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.60"/>
+</g><g data-scan="25" class="lc-spectrum-frame" style="--begin:5.21250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 25 (4,74 min)</text>
+<path d="M445.19 349.00L445.19 235.37" class="lc-a lc-stick"/>
+<text x="445.19" y="225.37" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.72"/>
+</g><g data-scan="26" class="lc-spectrum-frame" style="--begin:5.29844s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 26 (4,77 min)</text>
+<path d="M420.90 349.00L420.90 218.15" class="lc-a lc-stick"/>
+<text x="420.90" y="208.15" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.83"/>
+</g><g data-scan="27" class="lc-spectrum-frame" style="--begin:5.38438s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 27 (4,79 min)</text>
+<path d="M433.02 349.00L433.02 204.25" class="lc-a lc-stick"/>
+<text x="433.02" y="194.25" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.92"/>
+</g><g data-scan="28" class="lc-spectrum-frame" style="--begin:5.47031s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 28 (4,81 min)</text>
+<path d="M440.11 349.00L440.11 195.19" class="lc-a lc-stick"/>
+<text x="440.11" y="185.19" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.98"/>
+</g><g data-scan="29" class="lc-spectrum-frame" style="--begin:5.55625s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 29 (4,83 min)</text>
+<path d="M427.66 349.00L427.66 192.00" class="lc-a lc-stick"/>
+<text x="427.66" y="182.00" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:1.00"/>
+</g><g data-scan="30" class="lc-spectrum-frame" style="--begin:5.64219s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 30 (4,86 min)</text>
+<path d="M437.90 349.00L437.90 195.06" class="lc-a lc-stick"/>
+<text x="437.90" y="185.06" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.98"/>
+</g><g data-scan="31" class="lc-spectrum-frame" style="--begin:5.72813s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 31 (4,88 min)</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
+<path d="M430.39 349.00L430.39 204.01" class="lc-a lc-stick"/>
+<text x="430.39" y="194.01" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.92"/>
+<path d="M569.64 349.00L569.64 325.40" class="lc-b lc-stick"/>
+<text x="569.64" y="315.40" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.15"/>
+</g><g data-scan="32" class="lc-spectrum-frame" style="--begin:5.81406s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 32 (4,90 min)</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
+<path d="M426.35 349.00L426.35 217.82" class="lc-a lc-stick"/>
+<text x="426.35" y="207.82" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.84"/>
+<path d="M585.77 349.00L585.77 315.36" class="lc-b lc-stick"/>
+<text x="585.77" y="305.36" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.21"/>
+</g><g data-scan="33" class="lc-spectrum-frame" style="--begin:5.90000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 33 (4,93 min)</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
+<path d="M446.68 349.00L446.68 234.99" class="lc-a lc-stick"/>
+<text x="446.68" y="224.99" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.73"/>
+<path d="M595.54 349.00L595.54 302.94" class="lc-b lc-stick"/>
+<text x="595.54" y="292.94" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.29"/>
+</g><g data-scan="34" class="lc-spectrum-frame" style="--begin:5.98594s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 34 (4,95 min)</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
+<path d="M429.32 349.00L429.32 253.82" class="lc-a lc-stick"/>
+<text x="429.32" y="243.82" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.61"/>
+<path d="M570.32 349.00L570.32 288.43" class="lc-b lc-stick"/>
+<text x="570.32" y="278.43" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.39"/>
+</g><g data-scan="35" class="lc-spectrum-frame" style="--begin:6.07188s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 35 (4,97 min)</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
+<path d="M421.04 349.00L421.04 272.68" class="lc-a lc-stick"/>
+<text x="421.04" y="262.68" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.49"/>
+<path d="M581.76 349.00L581.76 272.47" class="lc-b lc-stick"/>
+<text x="581.76" y="262.47" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.49"/>
+</g><g data-scan="36" class="lc-spectrum-frame" style="--begin:6.15781s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 36 (4,99 min)</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
+<path d="M446.02 349.00L446.02 290.20" class="lc-a lc-stick"/>
+<text x="446.02" y="280.20" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.37"/>
+<path d="M591.61 349.00L591.61 256.13" class="lc-b lc-stick"/>
+<text x="591.61" y="246.13" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.59"/>
+</g><g data-scan="37" class="lc-spectrum-frame" style="--begin:6.24375s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 37 (5,02 min)</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
+<path d="M433.43 349.00L433.43 305.49" class="lc-a lc-stick"/>
+<text x="433.43" y="295.49" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.28"/>
+<path d="M576.94 349.00L576.94 240.73" class="lc-b lc-stick"/>
+<text x="576.94" y="230.73" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.69"/>
+</g><g data-scan="38" class="lc-spectrum-frame" style="--begin:6.32969s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 38 (5,04 min)</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
+<path d="M424.89 349.00L424.89 318.08" class="lc-a lc-stick"/>
+<text x="424.89" y="308.08" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.20"/>
+<path d="M585.96 349.00L585.96 227.76" class="lc-b lc-stick"/>
+<text x="585.96" y="217.76" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.77"/>
+</g><g data-scan="39" class="lc-spectrum-frame" style="--begin:6.41563s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 39 (5,06 min)</text>
+<path d="M581.81 349.00L581.81 218.59" class="lc-b lc-stick"/>
+<text x="581.81" y="208.59" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.83"/>
+</g><g data-scan="40" class="lc-spectrum-frame" style="--begin:6.50156s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 40 (5,08 min)</text>
+<path d="M576.13 349.00L576.13 214.25" class="lc-b lc-stick"/>
+<text x="576.13" y="204.25" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.86"/>
+</g><g data-scan="41" class="lc-spectrum-frame" style="--begin:6.58750s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 41 (5,11 min)</text>
+<path d="M595.26 349.00L595.26 215.25" class="lc-b lc-stick"/>
+<text x="595.26" y="205.25" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.85"/>
+</g><g data-scan="42" class="lc-spectrum-frame" style="--begin:6.67344s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 42 (5,13 min)</text>
+<path d="M579.87 349.00L579.87 221.48" class="lc-b lc-stick"/>
+<text x="579.87" y="211.48" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.81"/>
+</g><g data-scan="43" class="lc-spectrum-frame" style="--begin:6.75938s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 43 (5,15 min)</text>
+<path d="M570.28 349.00L570.28 232.21" class="lc-b lc-stick"/>
+<text x="570.28" y="222.21" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.74"/>
+</g><g data-scan="44" class="lc-spectrum-frame" style="--begin:6.84531s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 44 (5,17 min)</text>
+<path d="M595.89 349.00L595.89 246.25" class="lc-b lc-stick"/>
+<text x="595.89" y="236.25" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.65"/>
+</g><g data-scan="45" class="lc-spectrum-frame" style="--begin:6.93125s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 45 (5,20 min)</text>
+<path d="M584.05 349.00L584.05 262.16" class="lc-b lc-stick"/>
+<text x="584.05" y="252.16" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.55"/>
+</g><g data-scan="46" class="lc-spectrum-frame" style="--begin:7.01719s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 46 (5,22 min)</text>
+<path d="M572.93 349.00L572.93 278.51" class="lc-b lc-stick"/>
+<text x="572.93" y="268.51" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.45"/>
+</g><g data-scan="47" class="lc-spectrum-frame" style="--begin:7.10313s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 47 (5,24 min)</text>
+<path d="M589.28 349.00L589.28 294.03" class="lc-b lc-stick"/>
+<text x="589.28" y="284.03" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.35"/>
+</g><g data-scan="48" class="lc-spectrum-frame" style="--begin:7.18906s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 48 (5,26 min)</text>
+<path d="M580.93 349.00L580.93 307.82" class="lc-b lc-stick"/>
+<text x="580.93" y="297.82" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.26"/>
+</g><g data-scan="49" class="lc-spectrum-frame" style="--begin:7.27500s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 49 (5,29 min)</text>
+<path d="M582.77 349.00L582.77 319.37" class="lc-b lc-stick"/>
+<text x="582.77" y="309.37" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.19"/>
+</g><g data-scan="50" class="lc-spectrum-frame" style="--begin:7.36094s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 50 (5,31 min)</text>
+</g><g data-scan="51" class="lc-spectrum-frame" style="--begin:7.44688s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 51 (5,33 min)</text>
+</g><g data-scan="52" class="lc-spectrum-frame" style="--begin:7.53281s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 52 (5,36 min)</text>
+</g><g data-scan="53" class="lc-spectrum-frame" style="--begin:7.61875s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 53 (5,38 min)</text>
+</g><g data-scan="54" class="lc-spectrum-frame" style="--begin:7.70469s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 54 (5,40 min)</text>
+</g><g data-scan="55" class="lc-spectrum-frame" style="--begin:7.79063s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 55 (5,42 min)</text>
+</g><g data-scan="56" class="lc-spectrum-frame" style="--begin:7.87656s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 56 (5,45 min)</text>
+</g><g data-scan="57" class="lc-spectrum-frame" style="--begin:7.96250s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 57 (5,47 min)</text>
+</g><g data-scan="58" class="lc-spectrum-frame" style="--begin:8.04844s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 58 (5,49 min)</text>
+</g><g data-scan="59" class="lc-spectrum-frame" style="--begin:8.13438s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 59 (5,51 min)</text>
+</g><g data-scan="60" class="lc-spectrum-frame" style="--begin:8.22031s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 60 (5,54 min)</text>
+</g><g data-scan="61" class="lc-spectrum-frame" style="--begin:8.30625s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 61 (5,56 min)</text>
+</g><g data-scan="62" class="lc-spectrum-frame" style="--begin:8.39219s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 62 (5,58 min)</text>
+</g><g data-scan="63" class="lc-spectrum-frame" style="--begin:8.47813s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 63 (5,60 min)</text>
+</g><g data-scan="64" class="lc-spectrum-frame" style="--begin:8.56406s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 64 (5,63 min)</text>
+</g><g data-scan="65" class="lc-spectrum-frame" style="--begin:8.65000s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 65 (5,65 min)</text>
 </g>
-<g data-scan="2" class="lc-scan" style="--begin:0.42s">
-<path d="M90.39 59V130" class="lc-cursor"/>
-<path d="M624.72 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 02 von 19 (4,28 min)</text>
-<path d="M168.70 454.00L168.70 413.73" class="lc-a lc-stick"/>
-<text x="168.70" y="407.73" class="detail strong lc-a" text-anchor="middle">A</text>
-<circle cx="707" cy="176" r="5" class="lc-a"/>
+  <g data-scan="35" class="lc-static-scan" style="--begin:6.07188s">
+<text x="638.00" y="430.00" class="detail" text-anchor="end">Scan 35 (4,97 min)</text>
+<text x="638.00" y="155.00" class="detail strong" text-anchor="end">A und B im selben Scan</text>
+<path d="M421.04 349.00L421.04 272.68" class="lc-a lc-stick"/>
+<text x="421.04" y="262.68" class="detail strong lc-a" text-anchor="middle">A</text>
+<path d="M340 292l13 5" class="lc-a lc-spray" style="--spray:0.49"/>
+<path d="M581.76 349.00L581.76 272.47" class="lc-b lc-stick"/>
+<text x="581.76" y="262.47" class="detail strong lc-b" text-anchor="middle">B</text>
+<path d="M340 309l13 -5" class="lc-b lc-spray" style="--spray:0.49"/>
 </g>
-<g data-scan="3" class="lc-scan" style="--begin:0.84s">
-<path d="M116.78 59V130" class="lc-cursor"/>
-<path d="M651.44 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 03 von 19 (4,36 min)</text>
-<path d="M133.90 454.00L133.90 392.45" class="lc-a lc-stick"/>
-<text x="133.90" y="386.45" class="detail strong lc-a" text-anchor="middle">A</text>
-<circle cx="724" cy="176" r="5" class="lc-a"/>
-</g>
-<g data-scan="4" class="lc-scan" style="--begin:1.26s">
-<path d="M143.17 59V130" class="lc-cursor"/>
-<path d="M678.17 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 04 von 19 (4,44 min)</text>
-<path d="M180.30 454.00L180.30 369.20" class="lc-a lc-stick"/>
-<text x="180.30" y="363.20" class="detail strong lc-a" text-anchor="middle">A</text>
-<circle cx="690" cy="176" r="5" class="lc-a"/>
-</g>
-<g data-scan="5" class="lc-scan" style="--begin:1.68s">
-<path d="M169.56 59V130" class="lc-cursor"/>
-<path d="M704.89 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 05 von 19 (4,52 min)</text>
-<path d="M162.90 454.00L162.90 348.69" class="lc-a lc-stick"/>
-<text x="162.90" y="342.69" class="detail strong lc-a" text-anchor="middle">A</text>
-<circle cx="707" cy="176" r="5" class="lc-a"/>
-</g>
-<g data-scan="6" class="lc-scan" style="--begin:2.10s">
-<path d="M195.94 59V130" class="lc-cursor"/>
-<path d="M731.61 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 06 von 19 (4,60 min)</text>
-<path d="M148.40 454.00L148.40 336.12" class="lc-a lc-stick"/>
-<text x="148.40" y="330.12" class="detail strong lc-a" text-anchor="middle">A</text>
-<circle cx="724" cy="176" r="5" class="lc-a"/>
-</g>
-<g data-scan="7" class="lc-scan" style="--begin:2.52s">
-<path d="M222.33 59V130" class="lc-cursor"/>
-<path d="M758.33 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 07 von 19 (4,68 min)</text>
-<path d="M183.20 454.00L183.20 335.06" class="lc-a lc-stick"/>
-<text x="183.20" y="329.06" class="detail strong lc-a" text-anchor="middle">A</text>
-<circle cx="690" cy="176" r="5" class="lc-a"/>
-</g>
-<g data-scan="8" class="lc-scan" style="--begin:2.94s">
-<path d="M248.72 59V130" class="lc-cursor"/>
-<path d="M785.06 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 08 von 19 (4,76 min)</text>
-<path d="M142.60 454.00L142.60 345.83" class="lc-a lc-stick"/>
-<text x="142.60" y="339.83" class="detail strong lc-a" text-anchor="middle">A</text>
-<circle cx="707" cy="176" r="5" class="lc-a"/>
-<path d="M412.30 454.00L412.30 431.46" class="lc-b lc-stick"/>
-<text x="412.30" y="425.46" class="detail strong lc-b" text-anchor="middle">B</text>
-<text x="479.00" y="309.00" class="detail strong" text-anchor="end">Beide Ionen im Scan</text>
-</g>
-<g data-scan="9" class="lc-scan" style="--begin:3.36s">
-<path d="M275.11 59V130" class="lc-cursor"/>
-<path d="M811.78 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 09 von 19 (4,84 min)</text>
-<path d="M171.60 454.00L171.60 365.32" class="lc-a lc-stick"/>
-<text x="171.60" y="359.32" class="detail strong lc-a" text-anchor="middle">A</text>
-<circle cx="724" cy="176" r="5" class="lc-a"/>
-<path d="M365.90 454.00L365.90 416.46" class="lc-b lc-stick"/>
-<text x="365.90" y="410.46" class="detail strong lc-b" text-anchor="middle">B</text>
-<circle cx="724" cy="165" r="5" class="lc-b"/>
-<text x="479.00" y="309.00" class="detail strong" text-anchor="end">Beide Ionen im Scan</text>
-</g>
-<g data-scan="10" class="lc-scan" style="--begin:3.78s">
-<path d="M301.50 59V130" class="lc-cursor"/>
-<path d="M838.50 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 10 von 19 (4,93 min)</text>
-<path d="M136.80 454.00L136.80 388.47" class="lc-a lc-stick"/>
-<text x="136.80" y="382.47" class="detail strong lc-a" text-anchor="middle">A</text>
-<circle cx="690" cy="176" r="5" class="lc-a"/>
-<path d="M400.70 454.00L400.70 397.65" class="lc-b lc-stick"/>
-<text x="400.70" y="391.65" class="detail strong lc-b" text-anchor="middle">B</text>
-<circle cx="690" cy="165" r="5" class="lc-b"/>
-<text x="479.00" y="309.00" class="detail strong" text-anchor="end">Beide Ionen im Scan</text>
-</g>
-<g data-scan="11" class="lc-scan" style="--begin:4.20s">
-<path d="M327.89 59V130" class="lc-cursor"/>
-<path d="M865.22 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 11 von 19 (5,01 min)</text>
-<path d="M183.20 454.00L183.20 410.35" class="lc-a lc-stick"/>
-<text x="183.20" y="404.35" class="detail strong lc-a" text-anchor="middle">A</text>
-<circle cx="707" cy="176" r="5" class="lc-a"/>
-<path d="M377.50 454.00L377.50 377.74" class="lc-b lc-stick"/>
-<text x="377.50" y="371.74" class="detail strong lc-b" text-anchor="middle">B</text>
-<circle cx="707" cy="165" r="5" class="lc-b"/>
-<text x="479.00" y="309.00" class="detail strong" text-anchor="end">Beide Ionen im Scan</text>
-</g>
-<g data-scan="12" class="lc-scan" style="--begin:4.62s">
-<path d="M354.28 59V130" class="lc-cursor"/>
-<path d="M891.94 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 12 von 19 (5,09 min)</text>
-<path d="M154.20 454.00L154.20 427.80" class="lc-a lc-stick"/>
-<text x="154.20" y="421.80" class="detail strong lc-a" text-anchor="middle">A</text>
-<path d="M418.10 454.00L418.10 360.97" class="lc-b lc-stick"/>
-<text x="418.10" y="354.97" class="detail strong lc-b" text-anchor="middle">B</text>
-<circle cx="724" cy="165" r="5" class="lc-b"/>
-<text x="479.00" y="309.00" class="detail strong" text-anchor="end">Beide Ionen im Scan</text>
-</g>
-<g data-scan="13" class="lc-scan" style="--begin:5.04s">
-<path d="M380.67 59V130" class="lc-cursor"/>
-<path d="M918.67 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 13 von 19 (5,17 min)</text>
-<path d="M389.10 454.00L389.10 351.71" class="lc-b lc-stick"/>
-<text x="389.10" y="345.71" class="detail strong lc-b" text-anchor="middle">B</text>
-<circle cx="690" cy="165" r="5" class="lc-b"/>
-</g>
-<g data-scan="14" class="lc-scan" style="--begin:5.46s">
-<path d="M407.06 59V130" class="lc-cursor"/>
-<path d="M945.39 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 14 von 19 (5,25 min)</text>
-<path d="M406.50 454.00L406.50 352.62" class="lc-b lc-stick"/>
-<text x="406.50" y="346.62" class="detail strong lc-b" text-anchor="middle">B</text>
-<circle cx="707" cy="165" r="5" class="lc-b"/>
-</g>
-<g data-scan="15" class="lc-scan" style="--begin:5.88s">
-<path d="M433.44 59V130" class="lc-cursor"/>
-<path d="M972.11 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 15 von 19 (5,33 min)</text>
-<path d="M374.60 454.00L374.60 363.44" class="lc-b lc-stick"/>
-<text x="374.60" y="357.44" class="detail strong lc-b" text-anchor="middle">B</text>
-<circle cx="724" cy="165" r="5" class="lc-b"/>
-</g>
-<g data-scan="16" class="lc-scan" style="--begin:6.30s">
-<path d="M459.83 59V130" class="lc-cursor"/>
-<path d="M998.83 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 16 von 19 (5,41 min)</text>
-<path d="M418.10 454.00L418.10 381.07" class="lc-b lc-stick"/>
-<text x="418.10" y="375.07" class="detail strong lc-b" text-anchor="middle">B</text>
-<circle cx="690" cy="165" r="5" class="lc-b"/>
-</g>
-<g data-scan="17" class="lc-scan" style="--begin:6.72s">
-<path d="M486.22 59V130" class="lc-cursor"/>
-<path d="M1025.56 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 17 von 19 (5,49 min)</text>
-<path d="M392.00 454.00L392.00 401.07" class="lc-b lc-stick"/>
-<text x="392.00" y="395.07" class="detail strong lc-b" text-anchor="middle">B</text>
-<circle cx="707" cy="165" r="5" class="lc-b"/>
-</g>
-<g data-scan="18" class="lc-scan" style="--begin:7.14s">
-<path d="M512.61 59V130" class="lc-cursor"/>
-<path d="M1052.28 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 18 von 19 (5,57 min)</text>
-<path d="M371.70 454.00L371.70 419.37" class="lc-b lc-stick"/>
-<text x="371.70" y="413.37" class="detail strong lc-b" text-anchor="middle">B</text>
-<circle cx="724" cy="165" r="5" class="lc-b"/>
-</g>
-<g data-scan="19" class="lc-scan-last" style="--begin:7.56s">
-<path d="M539.00 59V130" class="lc-cursor"/>
-<path d="M1079.00 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 19 von 19 (5,65 min)</text>
-<path d="M403.60 454.00L403.60 433.58" class="lc-b lc-stick"/>
-<text x="403.60" y="427.58" class="detail strong lc-b" text-anchor="middle">B</text>
-</g>
-  <g data-rest-scan="true" class="lc-static-scan" style="--begin:3.78s">
-<path d="M301.50 59V130" class="lc-cursor"/>
-<path d="M838.50 320V454" class="lc-cursor"/>
-<text x="481.00" y="276.00" class="detail" text-anchor="end">Scan 10 von 19 (4,93 min)</text>
-<path d="M136.80 454.00L136.80 388.47" class="lc-a lc-stick"/>
-<text x="136.80" y="382.47" class="detail strong lc-a" text-anchor="middle">A</text>
-<circle cx="690" cy="176" r="5" class="lc-a"/>
-<path d="M400.70 454.00L400.70 397.65" class="lc-b lc-stick"/>
-<text x="400.70" y="391.65" class="detail strong lc-b" text-anchor="middle">B</text>
-<circle cx="690" cy="165" r="5" class="lc-b"/>
-<text x="479.00" y="309.00" class="detail strong" text-anchor="end">Beide Ionen im Scan</text>
-</g>
-  <text x="0.00" y="521.00" class="source" text-anchor="start">Schematische Messdaten</text>
+  <text x="0.00" y="486.00" class="source" text-anchor="start">Schematische Messdaten</text>
+
 </g>
 <g data-stage="2" transform="translate(0 1044)">
 <rect width="1128" height="522" class="canvas"/>
   <text x="0.00" y="43.00" class="title" text-anchor="start">Zwei Ionenspuren im m/z-Zoom</text>
   <rect x="0" y="64" width="1128" height="431" rx="14" class="blue surface"/>
   <rect x="131" y="81" width="686" height="340" rx="10" class="paper"/>
-  <rect x="384.44" y="91" width="181.11" height="316" class="lc-overlap"/>
+  <rect x="449.53" y="91" width="81.50" height="316" class="lc-overlap"/>
   <path d="M149 91V407H801" class="axis"/>
-  <path d="M143.00 384.43L801.00 384.43" class="axis line-soft"/>
-<text x="136.00" y="390.43" class="detail" text-anchor="end">300,118</text>
-<path d="M143.00 294.14L801.00 294.14" class="axis line-soft"/>
-<text x="136.00" y="300.14" class="detail" text-anchor="end">300,122</text>
-<path d="M143.00 203.86L801.00 203.86" class="axis line-soft"/>
-<text x="136.00" y="209.86" class="detail" text-anchor="end">300,126</text>
-<path d="M143.00 113.57L801.00 113.57" class="axis line-soft"/>
-<text x="136.00" y="119.57" class="detail" text-anchor="end">300,130</text>
+  <path d="M145.00 384.43L801.00 384.43" class="axis line-soft"/>
+<text x="139.00" y="390.43" class="detail" text-anchor="end">300,118</text>
+<path d="M145.00 294.14L801.00 294.14" class="axis line-soft"/>
+<text x="139.00" y="300.14" class="detail" text-anchor="end">300,122</text>
+<path d="M145.00 203.86L801.00 203.86" class="axis line-soft"/>
+<text x="139.00" y="209.86" class="detail" text-anchor="end">300,126</text>
+<path d="M145.00 113.57L801.00 113.57" class="axis line-soft"/>
+<text x="139.00" y="119.57" class="detail" text-anchor="end">300,130</text>
   <text x="84.00" y="105.00" class="detail" text-anchor="end">m/z</text>
-  <path d="M171.48 407.00L171.48 412.00" class="axis"/>
-<text x="171.48" y="430.00" class="detail" text-anchor="middle">4,25</text>
-<path d="M373.83 407.00L373.83 412.00" class="axis"/>
-<text x="373.83" y="430.00" class="detail" text-anchor="middle">4,70</text>
-<path d="M576.17 407.00L576.17 412.00" class="axis"/>
-<text x="576.17" y="430.00" class="detail" text-anchor="middle">5,15</text>
-<path d="M778.52 407.00L778.52 412.00" class="axis"/>
-<text x="778.52" y="430.00" class="detail" text-anchor="middle">5,60</text>
+  <path d="M171.48 407.00L171.48 414.00" class="axis"/>
+<text x="171.48" y="433.00" class="detail" text-anchor="middle">4,25</text>
+<path d="M373.83 407.00L373.83 414.00" class="axis"/>
+<text x="373.83" y="433.00" class="detail" text-anchor="middle">4,70</text>
+<path d="M576.17 407.00L576.17 414.00" class="axis"/>
+<text x="576.17" y="433.00" class="detail" text-anchor="middle">5,15</text>
+<path d="M778.52 407.00L778.52 414.00" class="axis"/>
+<text x="778.52" y="433.00" class="detail" text-anchor="middle">5,60</text>
   <text x="801.00" y="462.00" class="detail" text-anchor="end">Retentionszeit (min)</text>
-  <path d="M384.44 110v-13H565.56v13" class="lc-guide"/>
-  <text x="475.00" y="132.00" class="detail strong" text-anchor="middle">Zeitliche Überlappung</text>
-  <circle cx="149.00" cy="352.83" r="5.1" class="lc-a" />
-<circle cx="185.22" cy="332.51" r="5.1" class="lc-a" />
-<circle cx="221.44" cy="359.60" r="5.1" class="lc-a" />
-<circle cx="257.67" cy="323.49" r="5.1" class="lc-a" />
-<circle cx="293.89" cy="337.03" r="5.1" class="lc-a" />
-<circle cx="330.11" cy="348.31" r="5.1" class="lc-a" />
-<circle cx="366.33" cy="321.23" r="5.1" class="lc-a" />
-<circle cx="402.56" cy="352.83" r="5.1" class="lc-a" />
-<circle cx="402.56" cy="142.91" r="5.1" class="lc-b" />
-<circle cx="438.78" cy="330.26" r="5.1" class="lc-a" />
-<circle cx="438.78" cy="179.03" r="5.1" class="lc-b" />
-<circle cx="475.00" cy="357.34" r="5.1" class="lc-a" />
-<circle cx="475.00" cy="151.94" r="5.1" class="lc-b" />
-<circle cx="511.22" cy="321.23" r="5.1" class="lc-a" />
-<circle cx="511.22" cy="170.00" r="5.1" class="lc-b" />
-<circle cx="547.44" cy="343.80" r="5.1" class="lc-a" />
-<circle cx="547.44" cy="138.40" r="5.1" class="lc-b" />
-<circle cx="583.67" cy="160.97" r="5.1" class="lc-b" />
-<circle cx="619.89" cy="147.43" r="5.1" class="lc-b" />
-<circle cx="656.11" cy="172.26" r="5.1" class="lc-b" />
-<circle cx="692.33" cy="138.40" r="5.1" class="lc-b" />
-<circle cx="728.56" cy="158.71" r="5.1" class="lc-b" />
-<circle cx="764.78" cy="174.51" r="5.1" class="lc-b" />
-<circle cx="801.00" cy="149.69" r="5.1" class="lc-b" />
-  <path d="M827 179.03h13v142.20h-13" class="lc-guide"/>
-  <path d="M827 321.23h13v38.37h-13" class="lc-a lc-guide"/>
-  <text x="855.00" y="245.13" class="body strong" text-anchor="start">Lücke zwischen</text>
-  <text x="855.00" y="270.13" class="body" text-anchor="start">den Spuren</text>
-  <text x="855.00" y="345.41" class="body strong lc-a" text-anchor="start">Streuung in Spur A</text>
-  <circle cx="899.00" cy="403.00" r="5.2" class="lc-a" />
+  <path d="M449.53 110v-13H531.03v13" class="lc-guide"/>
+  <text x="490.28" y="132.00" class="detail strong" text-anchor="middle">Zeitliche Überlappung</text>
+  <circle data-point="20-a" cx="342.56" cy="346.50" r="4.4" class="lc-a"/>
+<circle data-point="21-a" cx="352.75" cy="334.81" r="4.4" class="lc-a"/>
+<circle data-point="22-a" cx="362.94" cy="330.50" r="4.4" class="lc-a"/>
+<circle data-point="23-a" cx="373.13" cy="356.39" r="4.4" class="lc-a"/>
+<circle data-point="24-a" cx="383.31" cy="334.84" r="4.4" class="lc-a"/>
+<circle data-point="25-a" cx="393.50" cy="324.75" r="4.4" class="lc-a"/>
+<circle data-point="26-a" cx="403.69" cy="354.05" r="4.4" class="lc-a"/>
+<circle data-point="27-a" cx="413.87" cy="339.44" r="4.4" class="lc-a"/>
+<circle data-point="28-a" cx="424.06" cy="330.88" r="4.4" class="lc-a"/>
+<circle data-point="29-a" cx="434.25" cy="345.89" r="4.4" class="lc-a"/>
+<circle data-point="30-a" cx="444.44" cy="333.55" r="4.4" class="lc-a"/>
+<circle data-point="31-a" cx="454.62" cy="342.61" r="4.4" class="lc-a"/>
+<circle data-point="31-b" cx="454.62" cy="174.66" r="4.4" class="lc-b"/>
+<circle data-point="32-a" cx="464.81" cy="347.48" r="4.4" class="lc-a"/>
+<circle data-point="32-b" cx="464.81" cy="155.20" r="4.4" class="lc-b"/>
+<circle data-point="33-a" cx="475.00" cy="322.96" r="4.4" class="lc-a"/>
+<circle data-point="33-b" cx="475.00" cy="143.42" r="4.4" class="lc-b"/>
+<circle data-point="34-a" cx="485.19" cy="343.90" r="4.4" class="lc-a"/>
+<circle data-point="34-b" cx="485.19" cy="173.84" r="4.4" class="lc-b"/>
+<circle data-point="35-a" cx="495.38" cy="353.88" r="4.4" class="lc-a"/>
+<circle data-point="35-b" cx="495.38" cy="160.03" r="4.4" class="lc-b"/>
+<circle data-point="36-a" cx="505.56" cy="323.76" r="4.4" class="lc-a"/>
+<circle data-point="36-b" cx="505.56" cy="148.16" r="4.4" class="lc-b"/>
+<circle data-point="37-a" cx="515.75" cy="338.94" r="4.4" class="lc-a"/>
+<circle data-point="37-b" cx="515.75" cy="165.85" r="4.4" class="lc-b"/>
+<circle data-point="38-a" cx="525.94" cy="349.24" r="4.4" class="lc-a"/>
+<circle data-point="38-b" cx="525.94" cy="154.97" r="4.4" class="lc-b"/>
+<circle data-point="39-b" cx="536.12" cy="159.98" r="4.4" class="lc-b"/>
+<circle data-point="40-b" cx="546.31" cy="166.83" r="4.4" class="lc-b"/>
+<circle data-point="41-b" cx="556.50" cy="143.76" r="4.4" class="lc-b"/>
+<circle data-point="42-b" cx="566.69" cy="162.32" r="4.4" class="lc-b"/>
+<circle data-point="43-b" cx="576.88" cy="173.88" r="4.4" class="lc-b"/>
+<circle data-point="44-b" cx="587.06" cy="143.00" r="4.4" class="lc-b"/>
+<circle data-point="45-b" cx="597.25" cy="157.28" r="4.4" class="lc-b"/>
+<circle data-point="46-b" cx="607.44" cy="170.69" r="4.4" class="lc-b"/>
+<circle data-point="47-b" cx="617.62" cy="150.96" r="4.4" class="lc-b"/>
+<circle data-point="48-b" cx="627.81" cy="161.04" r="4.4" class="lc-b"/>
+<circle data-point="49-b" cx="638.00" cy="158.82" r="4.4" class="lc-b"/>
+  <path d="M827 174.66h13v148.30h-13" class="lc-guide"/>
+  <path d="M827 322.96h13v33.43h-13" class="lc-a lc-guide"/>
+  <text x="855.00" y="243.81" class="body strong" text-anchor="start">Lücke zwischen</text>
+  <text x="855.00" y="268.81" class="body" text-anchor="start">den Spuren</text>
+  <text x="855.00" y="344.68" class="body strong lc-a" text-anchor="start">Streuung in Spur A</text>
+  <circle cx="899" cy="403" r="5.2" class="lc-a"/>
   <text x="913.00" y="409.00" class="detail" text-anchor="start">Ion A</text>
-  <circle cx="997.00" cy="403.00" r="5.2" class="lc-b" />
+  <circle cx="997" cy="403" r="5.2" class="lc-b"/>
   <text x="1011.00" y="409.00" class="detail" text-anchor="start">Ion B</text>
   <text x="0.00" y="519.00" class="source" text-anchor="start">Schematische Messdaten</text>
 </g>
