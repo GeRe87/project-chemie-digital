@@ -36,7 +36,7 @@ class PresentationCollectionTest(unittest.TestCase):
             for document in artifact["sceneDocuments"]
         }
         self.assertEqual({
-            "ex:path-talk-cogniflow-workshop-2026": 21,
+            "ex:path-talk-cogniflow-workshop-2026": 22,
             "ex:path-talk-microplastics-ted-gc-ms": 29,
             "ex:path-talk-environmental-health-2026": 15,
         }, documents)
@@ -111,6 +111,9 @@ class PresentationCollectionTest(unittest.TestCase):
         for detail in ("cf-ontology 0.1.0", "cf-runtime 0.1.17", "cf_service_mcp_server 0.1.15",
                        "cf-workspace-store 0.2.0.dev1", "Pipeline execution is in development", "is planned"):
             self.assertIn(detail, module_map["translations"]["en"])
+        thanks_heading, thanks_media = workshop["scenes"][-1]["blocks"]
+        self.assertEqual(thanks_heading["translations"], {"de": "Vielen Dank!", "en": "Thank you!"})
+        self.assertTrue(thanks_media["uri"].endswith("cogniflow-workshop-thanks.svg?stages=build"))
         self.assertEqual([logo["label"] for logo in title["logos"] if logo.get("funder")],
                          ["Ministerium für Umwelt, Naturschutz und Verkehr des Landes Nordrhein-Westfalen"])
 

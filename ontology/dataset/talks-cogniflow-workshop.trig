@@ -75,7 +75,7 @@
       ex:step-cogniflow-workshop-nts-align, ex:step-cogniflow-workshop-nts-trend, ex:step-cogniflow-workshop-nts-network,
       ex:step-cogniflow-workshop-arch-core, ex:step-cogniflow-workshop-arch-semantics, ex:step-cogniflow-workshop-arch-domains,
       ex:step-cogniflow-workshop-arch-specs, ex:step-cogniflow-workshop-arch-benefits,
-      ex:step-cogniflow-workshop-roadmap, ex:step-cogniflow-workshop-map-overview ;
+      ex:step-cogniflow-workshop-roadmap, ex:step-cogniflow-workshop-map-overview, ex:step-cogniflow-workshop-thanks ;
     cd:authoredResource true .
   ex:step-cogniflow-workshop-title a cd:PathStep ; cd:position 1 ;
     cd:usesResource ex:talk-cogniflow-workshop-2026 ;
@@ -140,6 +140,9 @@
   ex:step-cogniflow-workshop-map-overview a cd:PathStep ; cd:position 21 ;
     cd:usesResource ex:cogniflow-wastewater-monitoring ;
     cd:usesScene ex:scene-cogniflow-workshop-map-overview ; cd:authoredResource true .
+  ex:step-cogniflow-workshop-thanks a cd:PathStep ; cd:position 22 ;
+    cd:usesResource ex:cogniflow-wastewater-monitoring ;
+    cd:usesScene ex:scene-cogniflow-workshop-thanks ; cd:authoredResource true .
 }
 
 <https://w3id.org/project-chemie-digital/graph/scenes/talk-cogniflow-workshop-2026> {
@@ -183,6 +186,29 @@
   ex:item-cogniflow-workshop-profiles-media a cd:SceneItem ; cd:position 2 ;
     cd:selectsResource ex:cogniflow-workshop-profiles-media ; cd:communicativeRole cd:MediaRole ;
     cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+
+  ex:scene-cogniflow-workshop-thanks a cd:SceneDefinition ;
+    cd:focusConcept ex:cogniflow-wastewater-monitoring ;
+    cd:hasSceneItem ex:item-cogniflow-workshop-thanks-heading, ex:item-cogniflow-workshop-thanks-media ;
+    cd:authoredResource true .
+  ex:item-cogniflow-workshop-thanks-heading a cd:SceneItem ; cd:position 1 ;
+    cd:selectsResource ex:cogniflow-workshop-thanks-heading ; cd:communicativeRole cd:HeadingRole ;
+    cd:selectionPath "skos:prefLabel@de" ; cd:language "de" ; cd:authoredResource true .
+  ex:item-cogniflow-workshop-thanks-media a cd:SceneItem ; cd:position 2 ;
+    cd:selectsResource ex:cogniflow-workshop-thanks-media ; cd:communicativeRole cd:MediaRole ;
+    cd:selectionPath "cd:uri" ; cd:language "de" ; cd:authoredResource true .
+}
+
+<https://w3id.org/project-chemie-digital/graph/knowledge/cogniflow-workshop-thanks> {
+  ex:cogniflow-workshop-thanks-heading a cd:Interpretation ;
+    skos:prefLabel "Vielen Dank!"@de, "Thank you!"@en ;
+    cd:authoredResource true .
+  ex:cogniflow-workshop-thanks-media a cd:MediaAsset ;
+    cd:uri "/talks-media/cogniflow-workshop-thanks.svg?stages=build"^^xsd:anyURI ;
+    cd:mediaType "image/svg+xml" ;
+    cd:alternativeText "Zum Abschluss baut sich die handgezeichnete Stonecastle-Burg zwischen zwei kleinen Wissensnetzen auf."@de,
+      "On the closing slide, the hand-drawn Stonecastle builds up between two small knowledge networks."@en ;
+    cd:authoredResource true .
 }
 
 <https://w3id.org/project-chemie-digital/graph/knowledge/cogniflow-workshop-lab> {
