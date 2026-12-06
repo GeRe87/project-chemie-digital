@@ -202,13 +202,13 @@ section[data-source-path-id="ex:path-talk-environmental-health-2026"]:has(> .d3-
 .teaching-svg[lang="en"] [lang="en"] { opacity: 1; }
 .reveal .slides h2[data-translation-de][data-translation-en] { text-transform: none; }
 
-#pitch-slides > section[id="ex:scene-cogniflow-workshop-nts-daily--scene"] > h2 {
+#pitch-slides > section[id$="-nts-daily--scene"] > h2 {
   font-size: min(var(--pcd-lecture-heading, 58px), 58px) !important;
   text-wrap: nowrap;
 }
 
 @media (max-width: 700px) and (orientation: portrait) {
-  body.pcd-native-mobile #pitch-slides > section[id="ex:scene-cogniflow-workshop-nts-daily--scene"] > h2 {
+  body.pcd-native-mobile #pitch-slides > section[id$="-nts-daily--scene"] > h2 {
     font-size: 3.55vw !important;
     padding-top: .55rem;
   }
