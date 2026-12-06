@@ -67,7 +67,7 @@ def generate_course(offering_id: str, *, language: str = "en", collection: bool 
     # preparation idempotent instead of accumulating identical world markers.
     shell = re.sub(r'\s*<meta name="pitch-course-world" content="enabled"\s*/>', '', shell)
     shell = re.sub(r'\s*<link data-pcd-collection-icon="true"[^>]*>', '', shell)
-    shell = re.sub(r'\s*<(?:base|meta) data-pcd-direct-talk="true"[^>]*>', '', shell)
+    shell = re.sub(r'\s*<meta data-pcd-direct-talk="true"[^>]*>', '', shell)
     if direct_path:
         shell = shell.replace("</head>", '<meta data-pcd-direct-talk="true" name="robots" content="noindex" />\n</head>')
     if collection:
@@ -91,7 +91,7 @@ def generate_course(offering_id: str, *, language: str = "en", collection: bool 
         shell = shell.replace("Open static course content", "Open static presentation content")
         shell = shell.replace("Zur Präsentation springen", "Skip to presentation")
     if direct_path:
-        shell = shell.replace("</head>", f'<base data-pcd-direct-talk="true" href="{direct_path}" />\n</head>')
+        shell = shell.replace("</head>", f'<meta data-pcd-direct-talk="true" name="pitch-direct-talk" content="{direct_path}" />\n</head>')
     RUNTIME.PITCH_INDEX.write_text(shell, encoding="utf-8", newline="\n")
     return artifact
 

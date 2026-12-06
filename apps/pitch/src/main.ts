@@ -52,7 +52,7 @@ if (!requested && /^\d+(?:\/0)?$/.test(directScene)) {
     offset += entry.sceneIds.length + 2; // existing level buffer and return sentinel
   }
 }
-const directTalk = manifest.collection && document.querySelector("base[data-pcd-direct-talk]");
+const directTalk = manifest.collection && document.querySelector('meta[name="pitch-direct-talk"]');
 if (directTalk && manifest.documents.length !== 1) throw new Error("Direct presentation must contain one talk");
 const selected = directTalk ? manifest.documents[0] : manifest.documents.find(d => d.id === requested
   || d.pathId === requested || (directScene && d.sceneIds.includes(directScene)));

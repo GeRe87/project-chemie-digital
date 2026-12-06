@@ -66,8 +66,8 @@ class AssetReferences(HTMLParser):
             self.references.append(attrs["href"])
         if tag == "script" and "src" in attrs:
             self.scripts.append(attrs["src"])
-        if tag == "base" and attrs.get("data-pcd-direct-talk") == "true":
-            self.direct_path = attrs.get("href", "")
+        if tag == "meta" and attrs.get("name") == "pitch-direct-talk":
+            self.direct_path = attrs.get("content", "")
         if tag == "meta" and attrs.get("name") == "robots" and attrs.get("content") == "noindex":
             self.noindex = True
 
