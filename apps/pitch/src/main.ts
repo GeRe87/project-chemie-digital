@@ -17,7 +17,7 @@ if (!document.querySelector('meta[name="pitch-course-world"]')) {
   await startPresentation(canonicalRuntimeArtifact);
 } else {
 performance.mark("pcd-world-bootstrap-start");
-const manifestResponse = await fetch(resolvePublicAssetUrl("course-runtime/manifest.json"));
+const manifestResponse = await fetch(resolvePublicAssetUrl("course-runtime/manifest.json"), { cache: "no-cache" });
 if (!manifestResponse.ok) throw new Error(`Could not load course manifest (${manifestResponse.status})`);
 const manifest = await manifestResponse.json() as {
   offering: TeachingOfferingRuntimeDocument;
@@ -61,7 +61,7 @@ if (selected) {
   // scroll restoration is scoped only to pathname, not the selected level.
   sessionStorage.removeItem("reveal-scroll-top");
   sessionStorage.removeItem("reveal-scroll-origin");
-  const response = await fetch(resolvePublicAssetUrl(selected.runtime));
+  const response = await fetch(resolvePublicAssetUrl(selected.runtime), { cache: "no-cache" });
   if (!response.ok) throw new Error(`Could not load selected level (${response.status})`);
   const artifact = await response.json();
   if (artifact.sceneDocuments.length !== 1 || artifact.sceneDocuments[0].id !== selected.id) throw new Error("Selected runtime identity mismatch");
