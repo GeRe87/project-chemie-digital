@@ -1,0 +1,404 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 603" data-portrait-viewbox="0 0 385 756" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+  <g>
+    <title>Presentation build steps</title>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M47 24Q47 11 63 10q528-5 1057 0 15 0 15 14l-2 450q0 12-15 12-517 3-1056 1-15 0-15-14Z" fill="light-dark(#fdfbff, #171528)" stroke="light-dark(#8168a1, #a78dca)" stroke-width="2.9"/>
+        <path d="M48 53V25q0-14 16-14 526-5 1056 0 14 0 14 14v28q-596 3-1086 0Z" fill="light-dark(#eee2fb, #292039)" stroke="light-dark(#8168a1, #a78dca)" stroke-width="2.3"/>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+        <path d="M12 19Q12 8 25 8q158-2 336 0 12 0 12 12l-1 569q0 12-13 12-163 2-334 0-12 0-12-12Z" fill="light-dark(#fdfbff, #171528)" stroke="light-dark(#8168a1, #a78dca)" stroke-width="2.1"/>
+        <path d="M12 39V19Q12 8 25 8q158-2 336 0 12 0 12 12v19q-177 2-361 0Z" fill="light-dark(#eee2fb, #292039)" stroke="light-dark(#8168a1, #a78dca)" stroke-width="1.9"/>
+      </g>
+      <g data-portrait-transform="translate(-18 3) scale(0.66)">
+        <circle cx="69" cy="32" r="4.7" fill="light-dark(#a74417, #ffb175)"/>
+        <circle cx="85" cy="32" r="4.7" fill="light-dark(#006e83, #63dfed)"/>
+        <circle cx="101" cy="32" r="4.7" fill="light-dark(#007047, #77edaa)"/>
+        <text x="127" y="41" fill="light-dark(#39274d, #f0deff)" font-size="26" font-weight="750">CogniFlow Web UI</text>
+      </g>
+      <g data-portrait-transform="translate(-313 0) scale(0.64)">
+        <g data-svg-continuity-slot="workflow-run" transform="translate(945 17) scale(0.78)"/>
+        <g data-svg-continuity-fallback="" transform="translate(945 17) scale(0.78)">
+          <path d="M2 4q32-3 62-2l1 39-63 2Z" fill="light-dark(#d5b9ff, #654095)" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="3"/>
+          <path d="M10 15l4 4 7-8m-11 20 4 4 8-8m7-12 26-1m-26 16 24-1" fill="none" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="2.6"/>
+        </g>
+        <text x="1011" y="40" fill="light-dark(#66409e, #d6b2ff)" font-size="20" font-family="monospace" font-weight="650">R-042</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M72 74q262-3 524-1l-1 132q-228 4-523 0Z" fill="light-dark(#fff3e3, #342119)" stroke="light-dark(#a74417, #ffb175)" stroke-width="1.8"/>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+        <path d="M23 51q163-2 337 0l-1 88q-157 2-336 0Z" fill="light-dark(#fff3e3, #342119)" stroke="light-dark(#a74417, #ffb175)" stroke-width="1.34"/>
+      </g>
+      <g data-portrait-transform="translate(-32 -3) scale(0.72)">
+        <text x="91" y="104" fill="light-dark(#a74417, #ffb175)" font-size="28" lang="de" font-weight="750">Bericht ansehen</text>
+        <text x="91" y="104" fill="light-dark(#a74417, #ffb175)" font-size="28" lang="en" opacity="0" font-weight="750">View report</text>
+        <text x="92" y="137" fill="light-dark(#a74417, #ffb175)" font-size="18" font-family="monospace" font-weight="650">report.json</text>
+        <text x="91" y="166" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="de">Schema v1.0</text>
+        <text x="91" y="166" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="en" opacity="0">Schema v1.0</text>
+        <text x="91" y="189" fill="light-dark(#61516b, #d4c3df)" font-size="19" lang="de">Peakflächen und Kennwerte</text>
+        <text x="91" y="189" fill="light-dark(#61516b, #d4c3df)" font-size="19" lang="en" opacity="0">Peak areas and derived values</text>
+      </g>
+      <g data-portrait-transform="translate(-34 -9) scale(0.66)">
+        <path d="M395 121l1 62 169 1" fill="none" stroke="light-dark(#a74417, #ffb175)" stroke-width="2.3"/>
+        <path d="M396 178q17-1 28-4 9-4 15-24 4-9 10 5 5 12 14 17 9 3 19-1 10-5 17-28 4-12 11 6 6 17 15 22 17 6 37 2" fill="none" stroke="light-dark(#a74417, #ffb175)" stroke-width="3"/>
+        <path d="M449 156v22m61-28v28" fill="none" stroke="light-dark(#a74417, #ffb175)" stroke-width="1.1"/>
+        <text x="395" y="112" fill="light-dark(#a74417, #ffb175)" font-size="19" lang="de">Chromatogramm</text>
+        <text x="395" y="112" fill="light-dark(#a74417, #ffb175)" font-size="19" lang="en" opacity="0">Chromatogram</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M620 74q254-4 489 0l-1 132q-248 3-488 0Z" fill="light-dark(#e8f8ef, #182c27)" stroke="light-dark(#007047, #77edaa)" stroke-width="1.8"/>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+        <path d="M23 148q161-2 337 0l-1 86q-163 2-336 0Z" fill="light-dark(#e8f8ef, #182c27)" stroke="light-dark(#007047, #77edaa)" stroke-width="1.34"/>
+      </g>
+      <g data-portrait-transform="translate(-422 96) scale(0.71)">
+        <text x="642" y="104" fill="light-dark(#007047, #77edaa)" font-size="28" lang="de" font-weight="750">Run verwalten</text>
+        <text x="642" y="104" fill="light-dark(#007047, #77edaa)" font-size="28" lang="en" opacity="0" font-weight="750">Manage run</text>
+        <text x="644" y="138" fill="light-dark(#007047, #77edaa)" font-size="17" font-family="monospace" font-weight="650">P-014</text>
+        <text x="642" y="171" fill="light-dark(#61516b, #d4c3df)" font-size="21" lang="de">Run-Protokoll</text>
+        <text x="642" y="171" fill="light-dark(#61516b, #d4c3df)" font-size="21" lang="en" opacity="0">Run log</text>
+      </g>
+      <g data-portrait-transform="translate(-415 93) scale(0.73)">
+        <path d="M857 114q88-2 195-1l-1 34q-104 2-195 0Z" fill="light-dark(#82dfaf, #256850)" stroke="light-dark(#007047, #77edaa)" stroke-width="1.5"/>
+        <path d="M868 129l6 6 11-13" fill="none" stroke="light-dark(#007047, #77edaa)" stroke-width="2.7"/>
+        <text x="894" y="136" fill="light-dark(#007047, #77edaa)" font-size="21" lang="de" font-weight="750">Abgeschlossen</text>
+        <text x="894" y="136" fill="light-dark(#007047, #77edaa)" font-size="21" lang="en" opacity="0" font-weight="750">Completed</text>
+        <text x="858" y="179" fill="light-dark(#007047, #77edaa)" font-size="17" font-family="monospace" font-weight="650">R-042</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M72 260q454-3 1034 0l1 30q-526 4-1035 0Z" fill="light-dark(#f4ebff, #261f38)" stroke="light-dark(#8168a1, #a78dca)" stroke-width="1.6"/>
+        <text x="107" y="282" fill="light-dark(#66409e, #d6b2ff)" font-size="20" lang="de" font-weight="750">Pipeline-Schritt</text>
+        <text x="107" y="282" fill="light-dark(#66409e, #d6b2ff)" font-size="20" lang="en" opacity="0" font-weight="750">Pipeline step</text>
+        <text x="380" y="282" fill="light-dark(#66409e, #d6b2ff)" font-size="20" lang="de" font-weight="750">Ein- und Ausgabe</text>
+        <text x="380" y="282" fill="light-dark(#66409e, #d6b2ff)" font-size="20" lang="en" opacity="0" font-weight="750">Input and output</text>
+        <text x="742" y="282" fill="light-dark(#66409e, #d6b2ff)" font-size="20" lang="de" font-weight="750">Dokumentation</text>
+        <text x="742" y="282" fill="light-dark(#66409e, #d6b2ff)" font-size="20" lang="en" opacity="0" font-weight="750">Documentation</text>
+      </g>
+      <g data-portrait-transform="translate(-24 73) scale(0.75)">
+        <text x="72" y="245" fill="light-dark(#66409e, #d6b2ff)" font-size="29" lang="de" font-weight="750">Run erneut öffnen</text>
+        <text x="72" y="245" fill="light-dark(#66409e, #d6b2ff)" font-size="29" lang="en" opacity="0" font-weight="750">Reopen the run</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <text x="322" y="245" fill="light-dark(#61516b, #d4c3df)" font-size="22" lang="de">Pro Schritt sind Modul, Version, Parameter, Ein-/Ausgaben und Prüfdetails hinterlegt.</text>
+        <text x="322" y="245" fill="light-dark(#61516b, #d4c3df)" font-size="22" lang="en" opacity="0">Each step records its module, version, parameters, inputs, outputs and checks.</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+        <text x="30" y="283" fill="light-dark(#61516b, #d4c3df)" font-size="15" lang="de">Module, Versionen, Parameter, Daten und Prüfungen</text>
+        <text x="30" y="283" fill="light-dark(#61516b, #d4c3df)" font-size="15" lang="en" opacity="0">Modules, versions, parameters, data and checks</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M73 340q499 2 1033 0" fill="none" stroke="light-dark(#8168a1, #a78dca)" stroke-width="1.25"/>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+        <path d="M29 373q151 1 325 0" fill="none" stroke="light-dark(#8168a1, #a78dca)" stroke-width="1.1"/>
+      </g>
+      <g data-portrait-transform="translate(-33 83) scale(0.74)">
+        <path d="M84 310l6 6 10-13" fill="none" stroke="light-dark(#a74417, #ffb175)" stroke-width="3"/>
+        <text x="109" y="320" fill="light-dark(#a74417, #ffb175)" font-size="17" font-family="monospace" font-weight="650">01</text>
+        <text x="149" y="320" fill="light-dark(#a74417, #ffb175)" font-size="26" lang="de" font-weight="750">Rohdaten einlesen</text>
+        <text x="149" y="320" fill="light-dark(#a74417, #ffb175)" font-size="26" lang="en" opacity="0" font-weight="750">Read raw data</text>
+      </g>
+      <g data-portrait-transform="translate(-252 91) scale(0.79)">
+        <text x="380" y="320" fill="light-dark(#61516b, #d4c3df)" font-size="23" lang="de">probe_021.wiff → Signaltabelle</text>
+        <text x="380" y="320" fill="light-dark(#61516b, #d4c3df)" font-size="23" lang="en" opacity="0">probe_021.wiff → signal table</text>
+      </g>
+      <g data-portrait-transform="translate(-531 117) scale(0.78)">
+        <text x="742" y="320" fill="light-dark(#61516b, #d4c3df)" font-size="22" lang="de">Reader v1.4 · Datei geprüft</text>
+        <text x="742" y="320" fill="light-dark(#61516b, #d4c3df)" font-size="22" lang="en" opacity="0">Reader v1.4 · file validated</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M73 387q499 2 1033 0" fill="none" stroke="light-dark(#8168a1, #a78dca)" stroke-width="1.25"/>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+        <path d="M29 448q151 1 325 0" fill="none" stroke="light-dark(#8168a1, #a78dca)" stroke-width="1.1"/>
+      </g>
+      <g data-portrait-transform="translate(-33 123) scale(0.74)">
+        <path d="M84 357l6 6 10-13" fill="none" stroke="light-dark(#006e83, #63dfed)" stroke-width="3"/>
+        <text x="109" y="367" fill="light-dark(#006e83, #63dfed)" font-size="17" font-family="monospace" font-weight="650">02</text>
+        <text x="149" y="367" fill="light-dark(#006e83, #63dfed)" font-size="26" lang="de" font-weight="750">Peaks integrieren</text>
+        <text x="149" y="367" fill="light-dark(#006e83, #63dfed)" font-size="26" lang="en" opacity="0" font-weight="750">Integrate peaks</text>
+      </g>
+      <g data-portrait-transform="translate(-252 129) scale(0.79)">
+        <text x="380" y="367" fill="light-dark(#61516b, #d4c3df)" font-size="23" lang="de">Signaltabelle → Peakflächen</text>
+        <text x="380" y="367" fill="light-dark(#61516b, #d4c3df)" font-size="23" lang="en" opacity="0">Signal table → peak areas</text>
+      </g>
+      <g data-portrait-transform="translate(-531 156) scale(0.78)">
+        <text x="742" y="367" fill="light-dark(#61516b, #d4c3df)" font-size="22" lang="de">Integration v2.1 · Zeitfenster 4–6 min</text>
+        <text x="742" y="367" fill="light-dark(#61516b, #d4c3df)" font-size="22" lang="en" opacity="0">Integration v2.1 · window 4–6 min</text>
+      </g>
+    </g>
+    <g data-svg-build-temporary="" opacity="0">
+      <title>Click popup</title>
+      <g>
+        <title>Popup surface</title>
+        <g data-portrait-transform="translate(0 0) scale(0)">
+          <path d="M47 24Q47 11 63 10q528-5 1057 0 15 0 15 14l-2 450q0 12-15 12-517 3-1056 1-15 0-15-14Z" fill="light-dark(#514365, #0b0913)" fill-opacity="0.40"/>
+        </g>
+        <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+          <path d="M12 19Q12 8 25 8q158-2 336 0 12 0 12 12l-1 569q0 12-13 12-163 2-334 0-12 0-12-12Z" fill="light-dark(#514365, #0b0913)" fill-opacity="0.40"/>
+        </g>
+        <g transform="translate(123 59) scale(0.82)" data-portrait-transform="translate(25 86) scale(0.86)">
+          <g data-portrait-transform="translate(0 0) scale(0)">
+            <path d="M55 58q571-3 1070 0l-1 416q0 7-9 7-532 2-1052 0-8 0-8-7Z" transform="translate(6 7)" fill="light-dark(#332740, #070611)" fill-opacity="0.40"/>
+          </g>
+          <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+            <path d="M17 44q168-1 351 0l-1 542q0 9-8 9-158 2-333 0-9 0-9-9Z" transform="translate(4 5)" fill="light-dark(#332740, #070611)" fill-opacity="0.40"/>
+          </g>
+          <g data-portrait-transform="translate(0 0) scale(0)">
+            <path d="M55 58q571-3 1070 0l-1 416q0 7-9 7-532 2-1052 0-8 0-8-7Z" fill="light-dark(#fdfbff, #171528)" stroke="light-dark(#8168a1, #a78dca)" stroke-width="3"/>
+          </g>
+          <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+            <path d="M17 44q168-1 351 0l-1 542q0 9-8 9-158 2-333 0-9 0-9-9Z" fill="light-dark(#fdfbff, #171528)" stroke="light-dark(#8168a1, #a78dca)" stroke-width="3"/>
+          </g>
+          <g data-portrait-transform="translate(-22 11) scale(0.7)">
+            <text x="72" y="91" fill="light-dark(#006e83, #63dfed)" font-size="31" lang="de" font-weight="750">02 · Peak-Integration</text>
+            <text x="72" y="91" fill="light-dark(#006e83, #63dfed)" font-size="31" lang="en" opacity="0" font-weight="750">02 · Peak integration</text>
+          </g>
+          <g data-portrait-transform="translate(-356 18) scale(0.66)">
+            <path d="M914 81l14 14m0-14-14 14" fill="none" stroke="light-dark(#61516b, #d4c3df)" stroke-width="2.2"/>
+            <text x="940" y="95" fill="light-dark(#61516b, #d4c3df)" font-size="21" lang="de">Schließen</text>
+            <text x="940" y="95" fill="light-dark(#61516b, #d4c3df)" font-size="21" lang="en" opacity="0">Close</text>
+          </g>
+          <g data-portrait-transform="translate(-24 26) scale(0.73)">
+            <text x="75" y="123" fill="light-dark(#61516b, #d4c3df)" font-size="21" lang="de" font-weight="750">Peakprofile</text>
+            <text x="75" y="123" fill="light-dark(#61516b, #d4c3df)" font-size="21" lang="en" opacity="0" font-weight="750">Peak profiles</text>
+          </g>
+          <g data-portrait-transform="translate(-21 35) scale(0.67)">
+            <path d="M75 182q164 2 367 0" fill="none" stroke="light-dark(#8168a1, #a78dca)" stroke-width="1.45"/>
+            <text x="92" y="151" fill="light-dark(#39274d, #f0deff)" font-size="21" font-family="monospace" font-weight="650">PK-01</text>
+            <text x="92" y="176" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="de">4,41 min</text>
+            <text x="92" y="176" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="en" opacity="0">4.41 min</text>
+            <g transform="translate(0 169)">
+              <path d="M256 0q21 0 32-6 10-5 19-25 7-14 17 6 8 19 20 24 16 5 41 2" fill="none" stroke="light-dark(#8168a1, #a78dca)" stroke-width="2.4"/>
+            </g>
+            <path d="M415 146l7 7-7 7" fill="none" stroke="light-dark(#8168a1, #a78dca)" stroke-width="2.45"/>
+          </g>
+          <g data-portrait-transform="translate(-21 33) scale(0.67)">
+            <path d="M73 193q170-3 371 0l-2 64q-164 3-368 0Z" fill="light-dark(#d9f5f8, #233e51)" stroke="light-dark(#006e83, #63dfed)" stroke-width="1.9"/>
+            <text x="92" y="226" fill="light-dark(#006e83, #63dfed)" font-size="21" font-family="monospace" font-weight="650">PK-02</text>
+            <text x="92" y="251" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="de">4,95 min</text>
+            <text x="92" y="251" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="en" opacity="0">4.95 min</text>
+            <g transform="translate(0 246) scale(1 0.83)">
+              <path d="M256 0q24 0 36-8 9-6 24-37 8-17 17 4 14 31 26 37 10 5 26 4" fill="none" stroke="light-dark(#006e83, #63dfed)" stroke-width="2.4"/>
+            </g>
+            <path d="M415 221l7 7-7 7" fill="none" stroke="light-dark(#006e83, #63dfed)" stroke-width="2.45"/>
+          </g>
+          <g data-portrait-transform="translate(-21 30) scale(0.67)">
+            <path d="M75 332q164 2 367 0" fill="none" stroke="light-dark(#8168a1, #a78dca)" stroke-width="1.45"/>
+            <text x="92" y="301" fill="light-dark(#39274d, #f0deff)" font-size="21" font-family="monospace" font-weight="650">PK-03</text>
+            <text x="92" y="326" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="de">5,62 min</text>
+            <text x="92" y="326" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="en" opacity="0">5.62 min</text>
+            <g transform="translate(0 319)">
+              <path d="M256 0q22 1 36-7 11-6 22-18 12-15 24-1 16 17 30 23 8 3 17 3" fill="none" stroke="light-dark(#8168a1, #a78dca)" stroke-width="2.4"/>
+            </g>
+            <path d="M415 296l7 7-7 7" fill="none" stroke="light-dark(#8168a1, #a78dca)" stroke-width="2.45"/>
+          </g>
+          <g data-portrait-transform="translate(0 0) scale(0)">
+            <path d="M493 123q273-3 611 0l-1 342q-282 3-610 0Z" fill="light-dark(#f7fcfc, #191f30)" stroke="light-dark(#006e83, #63dfed)" stroke-width="1.7"/>
+          </g>
+          <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+            <path d="M25 273q157-3 336 1l-1 312q-167 3-335 0Z" fill="light-dark(#f7fcfc, #191f30)" stroke="light-dark(#006e83, #63dfed)" stroke-width="1.5"/>
+          </g>
+          <g data-portrait-transform="translate(-345 187) scale(0.73)">
+            <text x="522" y="158" fill="light-dark(#006e83, #63dfed)" font-size="24" font-family="monospace" font-weight="650">PK-02</text>
+            <text x="622" y="158" fill="light-dark(#006e83, #63dfed)" font-size="25" lang="de" font-weight="750">Kurvenanpassung und Integration</text>
+            <text x="622" y="158" fill="light-dark(#006e83, #63dfed)" font-size="25" lang="en" opacity="0" font-weight="750">Curve fitting and integration</text>
+          </g>
+          <g data-portrait-transform="translate(-323 217) scale(0.62)">
+            <text x="580" y="191" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="de">Signal (a.u.)</text>
+            <text x="580" y="191" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="en" opacity="0">Signal (a.u.)</text>
+          </g>
+          <g data-portrait-transform="translate(-326 233) scale(0.64)">
+            <path d="M578 204l1 151 484 1m-6-5 6 5-6 5" fill="none" stroke="light-dark(#61516b, #d4c3df)" stroke-width="1.65"/>
+            <path d="M673 343c36-5 63-30 92-84 16-32 31-52 57-54 24 1 42 21 59 50 31 52 54 80 87 88v12h-295Z" fill="light-dark(#a6e4ec, #276078)" stroke="light-dark(#a6e4ec, #276078)" stroke-width="1"/>
+            <path d="M582 350c41 0 69-2 91-7 36-5 63-30 92-84 16-32 31-52 57-54 24 1 42 21 59 50 31 52 54 80 87 88 30 8 59 7 93 7" fill="none" stroke="light-dark(#006e83, #63dfed)" stroke-width="3"/>
+            <path d="M673 344v18m295-18v18" fill="none" stroke="light-dark(#006e83, #63dfed)" stroke-width="2"/>
+            <circle cx="589" cy="347" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="617" cy="351" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="647" cy="346" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="681" cy="341" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="710" cy="326" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="736" cy="306" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="759" cy="268" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="784" cy="220" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="805" cy="212" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="824" cy="200" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="846" cy="217" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="867" cy="235" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="889" cy="271" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="911" cy="313" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="941" cy="332" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="970" cy="346" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="999" cy="348" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="1026" cy="347" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <circle cx="1050" cy="351" r="3.55" fill="light-dark(#a74417, #ffb175)" stroke="light-dark(#f7fcfc, #191f30)" stroke-width="1.3"/>
+            <text x="650" y="383" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="de">4,80</text>
+            <text x="650" y="383" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="en" opacity="0">4.80</text>
+            <text x="800" y="383" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="de">4,95</text>
+            <text x="800" y="383" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="en" opacity="0">4.95</text>
+            <text x="949" y="383" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="de">5,10</text>
+            <text x="949" y="383" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="en" opacity="0">5.10</text>
+            <g data-portrait-transform="translate(0 0) scale(0)">
+              <text x="1010" y="383" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="de">Zeit (min)</text>
+              <text x="1010" y="383" fill="light-dark(#61516b, #d4c3df)" font-size="20" lang="en" opacity="0">Time (min)</text>
+            </g>
+          </g>
+          <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+            <text x="350" y="501" text-anchor="end" fill="light-dark(#61516b, #d4c3df)" font-size="14" lang="de">Zeit (min)</text>
+            <text x="350" y="501" text-anchor="end" fill="light-dark(#61516b, #d4c3df)" font-size="14" lang="en" opacity="0">Time (min)</text>
+          </g>
+          <g data-portrait-transform="translate(-310 244) scale(0.67)">
+            <circle cx="532" cy="414" r="4.2" fill="light-dark(#a74417, #ffb175)"/>
+            <text x="548" y="421" fill="light-dark(#61516b, #d4c3df)" font-size="21" lang="de">Messpunkte</text>
+            <text x="548" y="421" fill="light-dark(#61516b, #d4c3df)" font-size="21" lang="en" opacity="0">Data points</text>
+          </g>
+          <g data-portrait-transform="translate(-317 244) scale(0.67)">
+            <path d="M698 414q10-2 24 0" fill="none" stroke="light-dark(#006e83, #63dfed)" stroke-width="3"/>
+            <text x="734" y="421" fill="light-dark(#61516b, #d4c3df)" font-size="21" lang="de">Gauß-Fit</text>
+            <text x="734" y="421" fill="light-dark(#61516b, #d4c3df)" font-size="21" lang="en" opacity="0">Gaussian fit</text>
+          </g>
+          <g data-portrait-transform="translate(-356 244) scale(0.67)">
+            <path d="M886 406l23 1v13l-23-1Z" fill="light-dark(#a6e4ec, #276078)" stroke="light-dark(#006e83, #63dfed)" stroke-width="1.4"/>
+            <text x="921" y="421" fill="light-dark(#61516b, #d4c3df)" font-size="21" lang="de">Integrierte Fläche</text>
+            <text x="921" y="421" fill="light-dark(#61516b, #d4c3df)" font-size="21" lang="en" opacity="0">Integrated area</text>
+          </g>
+          <g data-portrait-transform="translate(0 0) scale(0)">
+            <text x="522" y="451" fill="light-dark(#006e83, #63dfed)" font-size="22" lang="de" font-weight="750">Peakfläche 12,4 a.u.·min  ·  Integrationsfenster 4,80–5,10 min</text>
+            <text x="522" y="451" fill="light-dark(#006e83, #63dfed)" font-size="22" lang="en" opacity="0" font-weight="750">Peak area 12.4 a.u.·min  ·  Integration window 4.80–5.10 min</text>
+          </g>
+          <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+            <text x="40" y="553" fill="light-dark(#006e83, #63dfed)" font-size="17" lang="de" font-weight="750">Peakfläche 12,4 a.u.·min</text>
+            <text x="40" y="553" fill="light-dark(#006e83, #63dfed)" font-size="17" lang="en" opacity="0" font-weight="750">Peak area 12.4 a.u.·min</text>
+            <text x="40" y="573" fill="light-dark(#61516b, #d4c3df)" font-size="16" lang="de">Integrationsfenster 4,80–5,10 min</text>
+            <text x="40" y="573" fill="light-dark(#61516b, #d4c3df)" font-size="16" lang="en" opacity="0">Integration window 4.80–5.10 min</text>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(165 358) scale(1)" data-portrait-transform="translate(89 390) scale(0.82)">
+        <g>
+          <title>Open cursor</title>
+          <g>
+            <title>Click ring</title>
+            <circle cx="0" cy="0" r="13" fill="none" stroke="light-dark(#a74417, #ffb175)" stroke-width="2.7"/>
+          </g>
+          <path d="M0 0l9 32 6-10 9 10 5-5-9-10 12-4Z" fill="light-dark(#fff9f0, #fff4e8)" stroke="light-dark(#351d4e, #351d4e)" stroke-width="2.7"/>
+        </g>
+      </g>
+      <g transform="translate(878 131) scale(1)" data-portrait-transform="translate(242 152) scale(0.82)">
+        <g>
+          <title>Close cursor</title>
+          <g>
+            <title>Click ring</title>
+            <circle cx="0" cy="0" r="13" fill="none" stroke="light-dark(#a74417, #ffb175)" stroke-width="2.7"/>
+          </g>
+          <path d="M0 0l9 32 6-10 9 10 5-5-9-10 12-4Z" fill="light-dark(#fff9f0, #fff4e8)" stroke="light-dark(#351d4e, #351d4e)" stroke-width="2.7"/>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M73 434q499 2 1033 0" fill="none" stroke="light-dark(#8168a1, #a78dca)" stroke-width="1.25"/>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+        <path d="M29 523q151 1 325 0" fill="none" stroke="light-dark(#8168a1, #a78dca)" stroke-width="1.1"/>
+      </g>
+      <g data-portrait-transform="translate(-33 164) scale(0.74)">
+        <path d="M84 404l6 6 10-13" fill="none" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="3"/>
+        <text x="109" y="414" fill="light-dark(#66409e, #d6b2ff)" font-size="17" font-family="monospace" font-weight="650">03</text>
+        <text x="149" y="414" fill="light-dark(#66409e, #d6b2ff)" font-size="26" lang="de" font-weight="750">Ergebnisse berechnen</text>
+        <text x="149" y="414" fill="light-dark(#66409e, #d6b2ff)" font-size="26" lang="en" opacity="0" font-weight="750">Calculate results</text>
+      </g>
+      <g data-portrait-transform="translate(-252 167) scale(0.79)">
+        <text x="380" y="414" fill="light-dark(#61516b, #d4c3df)" font-size="23" lang="de">Peakflächen → Kennwerte</text>
+        <text x="380" y="414" fill="light-dark(#61516b, #d4c3df)" font-size="23" lang="en" opacity="0">Peak areas → derived values</text>
+      </g>
+      <g data-portrait-transform="translate(-531 194) scale(0.78)">
+        <text x="742" y="414" fill="light-dark(#61516b, #d4c3df)" font-size="22" lang="de">Berechnung v1.2 · Kalibrierung CAL-03</text>
+        <text x="742" y="414" fill="light-dark(#61516b, #d4c3df)" font-size="22" lang="en" opacity="0">Calculation v1.2 · calibration CAL-03</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M73 481q499 2 1033 0" fill="none" stroke="light-dark(#8168a1, #a78dca)" stroke-width="1.25"/>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+        <path d="M29 598q151 1 325 0" fill="none" stroke="light-dark(#8168a1, #a78dca)" stroke-width="1.1"/>
+      </g>
+      <g data-portrait-transform="translate(-33 204) scale(0.74)">
+        <path d="M84 451l6 6 10-13" fill="none" stroke="light-dark(#007047, #77edaa)" stroke-width="3"/>
+        <text x="109" y="461" fill="light-dark(#007047, #77edaa)" font-size="17" font-family="monospace" font-weight="650">04</text>
+        <text x="149" y="461" fill="light-dark(#007047, #77edaa)" font-size="26" lang="de" font-weight="750">Bericht erzeugen</text>
+        <text x="149" y="461" fill="light-dark(#007047, #77edaa)" font-size="26" lang="en" opacity="0" font-weight="750">Generate report</text>
+      </g>
+      <g data-portrait-transform="translate(-252 205) scale(0.79)">
+        <text x="380" y="461" fill="light-dark(#61516b, #d4c3df)" font-size="23" lang="de">Kennwerte → report.json</text>
+        <text x="380" y="461" fill="light-dark(#61516b, #d4c3df)" font-size="23" lang="en" opacity="0">Derived values → report.json</text>
+      </g>
+      <g data-portrait-transform="translate(-531 232) scale(0.78)">
+        <text x="742" y="461" fill="light-dark(#61516b, #d4c3df)" font-size="22" lang="de">Reporter v1.0 · Schema v1.0</text>
+        <text x="742" y="461" fill="light-dark(#61516b, #d4c3df)" font-size="22" lang="en" opacity="0">Reporter v1.0 · schema v1.0</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(-9 278) scale(0.67)">
+        <text x="49" y="524" fill="light-dark(#39274d, #f0deff)" font-size="29" lang="de" font-weight="750">FAIR im Workflow</text>
+        <text x="49" y="524" fill="light-dark(#39274d, #f0deff)" font-size="29" lang="en" opacity="0" font-weight="750">FAIR in the workflow</text>
+      </g>
+      <g data-portrait-transform="translate(-14 229) scale(0.76)">
+        <text x="50" y="560" fill="light-dark(#a74417, #ffb175)" font-size="23" lang="de" font-weight="750">F · Auffindbar</text>
+        <text x="50" y="560" fill="light-dark(#a74417, #ffb175)" font-size="23" lang="en" opacity="0" font-weight="750">F · Findable</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <text x="50" y="588" fill="light-dark(#61516b, #d4c3df)" font-size="18" lang="de">Persistente IDs, suchbare Metadaten</text>
+        <text x="50" y="588" fill="light-dark(#61516b, #d4c3df)" font-size="18" lang="en" opacity="0">Persistent IDs, searchable metadata</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+        <text x="24" y="679" fill="light-dark(#61516b, #d4c3df)" font-size="16.5" lang="de">IDs und Metadaten</text>
+        <text x="24" y="679" fill="light-dark(#61516b, #d4c3df)" font-size="16.5" lang="en" opacity="0">IDs and metadata</text>
+      </g>
+      <g data-portrait-transform="translate(-47 229) scale(0.76)">
+        <text x="332" y="560" fill="light-dark(#006e83, #63dfed)" font-size="23" lang="de" font-weight="750">A · Zugänglich</text>
+        <text x="332" y="560" fill="light-dark(#006e83, #63dfed)" font-size="23" lang="en" opacity="0" font-weight="750">A · Accessible</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <text x="332" y="588" fill="light-dark(#61516b, #d4c3df)" font-size="18" lang="de">Offenes Protokoll, Zugriff mit Rechten</text>
+        <text x="332" y="588" fill="light-dark(#61516b, #d4c3df)" font-size="18" lang="en" opacity="0">Open protocol, access with permissions</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+        <text x="205" y="679" fill="light-dark(#61516b, #d4c3df)" font-size="16.5" lang="de">Protokoll und Rechte</text>
+        <text x="205" y="679" fill="light-dark(#61516b, #d4c3df)" font-size="16.5" lang="en" opacity="0">Protocol and permissions</text>
+      </g>
+      <g data-portrait-transform="translate(-448 282) scale(0.76)">
+        <text x="621" y="560" fill="light-dark(#66409e, #d6b2ff)" font-size="23" lang="de" font-weight="750">I · Interoperabel</text>
+        <text x="621" y="560" fill="light-dark(#66409e, #d6b2ff)" font-size="23" lang="en" opacity="0" font-weight="750">I · Interoperable</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+          <text x="621" y="588" fill="light-dark(#61516b, #d4c3df)" font-size="18" lang="de">Maschinenlesbare Schemata, Vokabulare</text>
+        <text x="621" y="588" fill="light-dark(#61516b, #d4c3df)" font-size="18" lang="en" opacity="0">Machine-readable schemas, vocabularies</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+        <text x="24" y="732" fill="light-dark(#61516b, #d4c3df)" font-size="16.5" lang="de">Schemata und Vokabulare</text>
+        <text x="24" y="732" fill="light-dark(#61516b, #d4c3df)" font-size="16.5" lang="en" opacity="0">Schemas and vocabularies</text>
+      </g>
+      <g data-portrait-transform="translate(-477 282) scale(0.76)">
+        <text x="898" y="560" fill="light-dark(#007047, #77edaa)" font-size="23" lang="de" font-weight="750">R · Wiederverwendbar</text>
+        <text x="898" y="560" fill="light-dark(#007047, #77edaa)" font-size="23" lang="en" opacity="0" font-weight="750">R · Reusable</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <text x="898" y="588" fill="light-dark(#61516b, #d4c3df)" font-size="18" lang="de">Herkunft, Versionen, Nutzungsrechte</text>
+        <text x="898" y="588" fill="light-dark(#61516b, #d4c3df)" font-size="18" lang="en" opacity="0">Provenance, versions and reuse terms</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(1)" transform="scale(0)">
+        <text x="205" y="732" fill="light-dark(#61516b, #d4c3df)" font-size="16.5" lang="de">Herkunft und Nutzungsrechte</text>
+        <text x="205" y="732" fill="light-dark(#61516b, #d4c3df)" font-size="16.5" lang="en" opacity="0">Provenance and reuse terms</text>
+      </g>
+    </g>
+  </g>
+</svg>

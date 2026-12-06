@@ -1,0 +1,60 @@
+{
+  "bindings": [
+    {
+      "pathGraphId": "https://w3id.org/project-chemie-digital/graph/paths/talk-cogniflow-workshop-2026",
+      "pathId": "https://w3id.org/project-chemie-digital/resource/path-talk-cogniflow-workshop-2026",
+      "sceneDocumentId": "ex:path-talk-cogniflow-workshop-2026--scene-document"
+    }
+  ],
+  "collection": {
+    "graphId": "https://w3id.org/project-chemie-digital/graph/presentations/cogniflow-vision",
+    "id": "https://w3id.org/project-chemie-digital/resource/cogniflow-vision",
+    "talks": [
+      {
+        "event": {
+          "date": "2026-12-07",
+          "id": "https://w3id.org/project-chemie-digital/resource/event-cogniflow-workshop-2026",
+          "location": "Duisburg-Rheinhausen",
+          "name": "Erster CogniFlow Workshop"
+        },
+        "id": "https://w3id.org/project-chemie-digital/resource/talk-cogniflow-workshop-2026",
+        "pathGraphId": "https://w3id.org/project-chemie-digital/graph/paths/talk-cogniflow-workshop-2026",
+        "pathId": "https://w3id.org/project-chemie-digital/resource/path-talk-cogniflow-workshop-2026",
+        "title": "CogniFlow: Einführung und Vision"
+      }
+    ],
+    "title": "CogniFlow: Introduction and Vision",
+    "version": "1.0"
+  },
+  "documents": [
+    {
+      "id": "ex:path-talk-cogniflow-workshop-2026--scene-document",
+      "pathId": "ex:path-talk-cogniflow-workshop-2026",
+      "runtime": "course-runtime/03ddd2a432f65443.json",
+      "sceneIds": [
+        "ex:scene-cogniflow-workshop-title--scene",
+        "ex:scene-cogniflow-workshop-lab--scene",
+        "ex:scene-cogniflow-workshop-plant--scene",
+        "ex:scene-cogniflow-workshop-profiles--scene",
+        "ex:scene-cogniflow-workshop-trigger--scene",
+        "ex:scene-cogniflow-workshop-processing--scene",
+        "ex:scene-cogniflow-workshop-workspace--scene",
+        "ex:scene-cogniflow-workshop-review--scene",
+        "ex:scene-cogniflow-workshop-nts-design--scene",
+        "ex:scene-cogniflow-workshop-nts-market--scene",
+        "ex:scene-cogniflow-workshop-nts-daily--scene",
+        "ex:scene-cogniflow-workshop-nts-align--scene",
+        "ex:scene-cogniflow-workshop-nts-trend--scene",
+        "ex:scene-cogniflow-workshop-nts-network--scene",
+        "ex:scene-cogniflow-workshop-arch-core--scene",
+        "ex:scene-cogniflow-workshop-arch-semantics--scene",
+        "ex:scene-cogniflow-workshop-arch-domains--scene",
+        "ex:scene-cogniflow-workshop-arch-specs--scene",
+        "ex:scene-cogniflow-workshop-arch-benefits--scene",
+        "ex:scene-cogniflow-workshop-roadmap--scene",
+        "ex:scene-cogniflow-workshop-map-overview--scene",
+        "ex:scene-cogniflow-workshop-thanks--scene"
+      ]
+    }
+  ]
+}

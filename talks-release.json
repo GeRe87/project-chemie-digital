@@ -1,6 +1,12 @@
 {
-  "sourceSha": "2048f55a0c70b636734941f869793ad4352a97e7",
-  "datasetFingerprint": "sha256:a28f25bb8688d9d6c808685d27ac738464c1f87c4dcc6fccb8627e93a865f97d",
-  "buildManifestSha256": "90bede2a7583c0fb9c6179334b30a698d02b6831dbbd133bea34cd5466cb8475",
-  "destinationBranch": "gh-pages-talks"
+  "sourceSha": "90aa1342ab60fe1f752e190e5196ba74ab057e53",
+  "datasetFingerprint": "sha256:10429f5914c891372c2b3840081f5c175dc3592b85ac83407668c921e79b54b9",
+  "buildManifestSha256": "a754c7171c9deb7b22e8b482fffe1cfe29d02b46e234763187a2edc18b7728b5",
+  "destinationBranch": "gh-pages-talks",
+  "directTalks": {
+    "cogniflow-vision": {
+      "datasetFingerprint": "sha256:10429f5914c891372c2b3840081f5c175dc3592b85ac83407668c921e79b54b9",
+      "buildManifestSha256": "29e64818fceec570b11a013cb24829ff32d161894b57d773054abe1b4cb2cec0"
+    }
+  }
 }

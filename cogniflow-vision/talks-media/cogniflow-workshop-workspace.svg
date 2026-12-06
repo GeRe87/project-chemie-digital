@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 552" data-portrait-viewbox="0 0 385 747" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+  <g>
+    <title>Presentation build steps</title>
+    <g>
+      <g data-portrait-transform="translate(-6 10) scale(0.65)" >
+      <g data-svg-continuity-slot="workflow-run" data-svg-continuity-source="workflow-run" transform="translate(53 50) scale(1.3)"/>
+      <g data-svg-continuity-fallback="" transform="translate(53 50) scale(1.3)"><path d="M2 4q32-3 62-2l1 39-63 2Z" fill="light-dark(#d5b9ff, #654095)" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="3"/>
+      <path d="M10 15l4 4 7-8m-11 20 4 4 8-8m7-12 26-1m-26 16 24-1" fill="none" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="2.6"/></g>
+      <text x="157" y="82" lang="de" fill="light-dark(#39274d, #f0deff)" font-size="34" font-weight="750">Workspace</text><text x="157" y="82" lang="en" opacity="0" fill="light-dark(#39274d, #f0deff)" font-size="34" font-weight="750">Workspace</text>
+      <text x="160" y="120" font-family="monospace" font-size="18" font-weight="650" fill="light-dark(#66409e, #d6b2ff)">R-042</text>
+      <text x="243" y="120" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="24">Ausgaben dieses Runs</text><text x="243" y="120" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="24">Outputs from this run</text>
+      </g>
+    </g>
+    <g>
+      <path data-portrait-transform="translate(0 0) scale(0)" d="M99 142v26h-2v30m-7-8 7 8 7-8" fill="none" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="3.3" />
+      <g data-portrait-transform="translate(-3 27) scale(0.67)" >
+
+      <text x="52" y="226" lang="de" fill="light-dark(#66409e, #d6b2ff)" font-size="31" font-weight="750">Run-Protokoll</text><text x="52" y="226" lang="en" opacity="0" fill="light-dark(#66409e, #d6b2ff)" font-size="31" font-weight="750">Run log</text>
+      <g transform="translate(52 250) scale(0.88)"><path d="M3 5q27-3 68-1l1 88-68 1Z" fill="light-dark(#d5b9ff, #654095)" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="3"/><path d="M14 28l5 4 9-9m-14 22 5 5 9-9m-14 24 5 4 9-10m8-31 23-1m-23 18 23-1m-23 20 23-1" fill="none" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="2.5"/></g>
+
+      <text x="52" y="360" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="23">Start- und Endzeit</text><text x="52" y="360" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="23">Start and end timestamps</text>
+      <text x="52" y="394" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="23">Run-ID R-042 · Pipeline P-014</text><text x="52" y="394" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="23">Run ID R-042 · Pipeline P-014</text>
+      <text x="52" y="428" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="23">Versionen von Pipeline und Modulen</text><text x="52" y="428" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="23">Pipeline and module versions</text>
+      <text x="52" y="462" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="23">Prüfstatus und Zertifizierungsreferenz</text><text x="52" y="462" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="23">Checks and certification reference</text>
+
+      </g>
+    </g>
+    <g>
+      <path data-portrait-transform="translate(0 0) scale(0)" d="M99 168q184-1 372 0v30m-7-8 7 8 7-8" fill="none" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="3.3" />
+      <g data-portrait-transform="translate(-274 224) scale(0.67)" >
+
+      <text x="455" y="226" lang="de" fill="light-dark(#007047, #77edaa)" font-size="31" font-weight="750">Lokale Datenbank</text><text x="455" y="226" lang="en" opacity="0" fill="light-dark(#007047, #77edaa)" font-size="31" font-weight="750">Local database</text>
+      <g transform="translate(455 250)"><path d="M3 19q30-19 69-2l1 59q-36 22-69 1Z" fill="light-dark(#90f0d7, #237f68)" stroke="light-dark(#007047, #77edaa)" stroke-width="3"/><ellipse cx="38" cy="17" rx="35" ry="13" fill="light-dark(#90f0d7, #237f68)" stroke="light-dark(#007047, #77edaa)" stroke-width="3"/><path d="M3 35q35 24 69-1M3 55q35 24 70-1" fill="none" stroke="light-dark(#007047, #77edaa)" stroke-width="2.6"/></g>
+
+      <text x="455" y="360" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="23">Verarbeitete Ergebnisse</text><text x="455" y="360" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="23">Processed results</text>
+      <text x="455" y="394" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="23">z. B. Peakflächen und Kennwerte</text><text x="455" y="394" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="23">e.g. peak areas and derived values</text>
+      <text x="455" y="428" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="23">mit Run R-042 verknüpft</text><text x="455" y="428" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="23">linked to run R-042</text>
+
+      </g>
+    </g>
+    <g>
+      <path data-portrait-transform="translate(0 0) scale(0)" d="M471 168q184-1 378-1v31m-7-8 7 8 7-8" fill="none" stroke="light-dark(#66409e, #d6b2ff)" stroke-width="3.3" />
+      <g data-portrait-transform="translate(-538 415) scale(0.67)" >
+
+      <text x="850" y="226" lang="de" fill="light-dark(#a74417, #ffb175)" font-size="31" font-weight="750">Berichtsdatei</text><text x="850" y="226" lang="en" opacity="0" fill="light-dark(#a74417, #ffb175)" font-size="31" font-weight="750">Report file</text>
+      <g transform="translate(850 250)"><g stroke="light-dark(#a74417, #ffb175)" stroke-width="2.8">
+      <path d="M3 2q20-2 37-1l17 17 1 54-56 2Z" fill="light-dark(#ffc771, #9a541e)"/>
+      <path d="M40 1l-1 18 18-1M12 32q17-2 34-1M12 43l34-1m-33 11 24-1" fill="none"/>
+      </g></g>
+      <text x="850" y="352" font-family="monospace" font-size="18" font-weight="650" fill="light-dark(#a74417, #ffb175)">report.json</text>
+      <text x="850" y="390" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="23">Versioniertes Berichtsschema</text><text x="850" y="390" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="23">Versioned report schema</text>
+      <text x="850" y="424" lang="de" fill="light-dark(#61516b, #d4c3df)" font-size="23">im Berichtsschritt erzeugt</text><text x="850" y="424" lang="en" opacity="0" fill="light-dark(#61516b, #d4c3df)" font-size="23">generated by the report step</text>
+
+      </g>
+    </g>
+  </g>
+</svg>

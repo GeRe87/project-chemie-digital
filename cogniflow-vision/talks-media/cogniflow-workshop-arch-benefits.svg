@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 552" data-portrait-viewbox="0 0 385 747" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+  <g>
+    <title>Presentation build steps</title>
+    <g>
+      <g transform="translate(56 44) scale(1)" data-portrait-transform="translate(23 26) scale(0.7)">
+        <text x="0" y="0" fill="light-dark(#302445, #f0e2ff)" font-size="30" lang="de" font-weight="750">Im Labor und im Monitoring</text>
+        <text x="0" y="0" fill="light-dark(#302445, #f0e2ff)" font-size="30" lang="en" opacity="0" font-weight="750">In the lab and in monitoring</text>
+      </g>
+      <g transform="translate(1000 30) scale(0.86)" data-portrait-transform="translate(290 70) scale(0.64)">
+        <g data-svg-continuity-slot="arch-connection"/>
+        <g data-svg-continuity-fallback="">
+          <g transform="translate(1 1) scale(.33 .66)">
+            <path d="M0 16q92-2 180 0V43C189 43 189 34 200 34C223 34 223 73 200 73C189 73 189 64 180 64V90H0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.7"/>
+            <g transform="translate(180 0)">
+              <path d="M0 16q90-2 180 0V90H0V64C9 64 9 73 20 73C43 73 43 34 20 34C9 34 9 43 0 43Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.7"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(56 167) scale(1)" data-portrait-transform="translate(26 154) scale(0.65)">
+        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="34" lang="de" font-weight="750">Erweitern</text>
+        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="34" lang="en" opacity="0" font-weight="750">Extend</text>
+        <g transform="translate(4 34) scale(1.34)">
+          <g transform="translate(1 1) scale(.33 .66)">
+            <path d="M0 16q92-2 180 0V43C189 43 189 34 200 34C223 34 223 73 200 73C189 73 189 64 180 64V90H0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.7"/>
+            <g transform="translate(180 0)">
+              <path d="M0 16q90-2 180 0V90H0V64C9 64 9 73 20 73C43 73 43 34 20 34C9 34 9 43 0 43Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.7"/>
+            </g>
+          </g>
+        </g>
+        <text x="0" y="184" fill="light-dark(#00704b, #7bf0ab)" font-size="25" lang="de" font-weight="750">Neue Module ergänzen</text>
+        <text x="0" y="184" fill="light-dark(#00704b, #7bf0ab)" font-size="25" lang="en" opacity="0" font-weight="750">Add new modules</text>
+        <text x="0" y="215" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">für dieselben Schnittstellen.</text>
+        <text x="0" y="215" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">for the same interfaces.</text>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(432 167) scale(1)" data-portrait-transform="translate(26 335) scale(0.65)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="34" lang="de" font-weight="750">Automatisieren</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="34" lang="en" opacity="0" font-weight="750">Automate</text>
+        <g transform="translate(4 35) scale(.85)">
+          <g transform="translate(4 7) scale(.8)">
+            <path d="M10 10l67-2 31 26-1 73-98-1Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="3"/>
+            <path d="M77 8l-1 27 32-1M27 54l52-1m-52 15 42-1m-42 15 33-1" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.9"/>
+          </g>
+          <path d="M104 58q38 -4 77 0m-11-8 11 8-11 8" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="3"/>
+          <g transform="translate(204 20)">
+            <path d="M4 6q52-3 104 0l-1 75q-52 2-103 0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.8"/>
+            <path d="M5 22q54-2 102 0M16 66q17 0 27-9 10-13 18-21 6-7 12 7 11 19 24 22" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="3"/>
+            <circle cx="14" cy="14" r="2.1" fill="light-dark(#006e83, #61e3ed)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+            <circle cx="24" cy="14" r="2.1" fill="light-dark(#006e83, #61e3ed)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+            <circle cx="34" cy="14" r="2.1" fill="light-dark(#006e83, #61e3ed)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+          </g>
+        </g>
+        <text x="0" y="184" fill="light-dark(#673c9f, #d6b1ff)" font-size="25" lang="de" font-weight="750">Eine neue Messdatei stößt</text>
+        <text x="0" y="184" fill="light-dark(#673c9f, #d6b1ff)" font-size="25" lang="en" opacity="0" font-weight="750">A new measurement file</text>
+        <text x="0" y="215" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="de">die hinterlegte Pipeline an.</text>
+        <text x="0" y="215" fill="light-dark(#525267, #d9cce9)" font-size="23" lang="en" opacity="0">triggers the assigned pipeline.</text>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(817 167) scale(1)" data-portrait-transform="translate(26 515) scale(0.65)">
+        <text x="0" y="0" fill="light-dark(#a33072, #ff9ed2)" font-size="34" lang="de" font-weight="750">Nachvollziehen</text>
+        <text x="0" y="0" fill="light-dark(#a33072, #ff9ed2)" font-size="34" lang="en" opacity="0" font-weight="750">Trace</text>
+        <g transform="translate(4 35) scale(.96)">
+          <path d="M3 9q87-3 178 1l-1 103-176 1Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="3"/>
+          <path d="M18 37l131-1m-131 24 110-2m-110 25 84-1" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.4"/>
+          <circle cx="153" cy="89" r="13" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+          <path d="M146 90l5 4 9-11" fill="none" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.3"/>
+        </g>
+        <text x="0" y="184" fill="light-dark(#a33072, #ff9ed2)" font-size="25" lang="de" font-weight="750">Run-ID, Versionen, Parameter</text>
+        <text x="0" y="184" fill="light-dark(#a33072, #ff9ed2)" font-size="25" lang="en" opacity="0" font-weight="750">Run ID, versions, parameters</text>
+        <text x="0" y="215" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">und Datenherkunft bleiben sichtbar.</text>
+        <text x="0" y="215" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">and data provenance stay visible.</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M55 491q524-4 1068 0" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.3"/>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <path d="M24 687q162-4 337 0" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.9"/>
+      </g>
+      <g transform="translate(55 533) scale(1)" data-portrait-transform="translate(25 707) scale(0.62)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="26" lang="de" font-weight="750">Gemeinsame Beschreibungen sind eine Grundlage für FAIR.</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="26" lang="en" opacity="0" font-weight="750">Shared descriptions provide a foundation for FAIR.</text>
+      </g>
+    </g>
+  </g>
+</svg>

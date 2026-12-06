@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="144" viewBox="0 0 360 144">
+  <defs>
+    <linearGradient id="land" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#092940"/><stop offset="1" stop-color="#156477"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#2388ba"/><stop offset="1" stop-color="#7de4df"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="144" fill="url(#land)"/>
+  <g fill="none" stroke="#90cbd4" stroke-opacity=".22">
+    <path d="M-20 35C58-24 115 6 129 32s-40 37-41 64 19 41 66 66"/>
+    <path d="M-12 49C54 1 98 15 110 34S66 74 64 96s24 41 61 65"/>
+    <path d="M196-6c-13 25 6 43 47 45s77-28 126-8m-163-46c-11 23 8 37 39 38s69-25 125-9"/>
+    <path d="M243 151c15-33 69-47 128-32m-110 34c22-20 68-32 106-19"/>
+  </g>
+  <path d="M155-22c89 36 21 51-34 75-56 24-37 60 39 101" fill="none" stroke="#071d2c" stroke-opacity=".28" stroke-width="46"/>
+  <path d="M155-22c89 36 21 51-34 75-56 24-37 60 39 101" fill="none" stroke="url(#water)" stroke-width="32"/>
+  <g fill="none" stroke="#e1fffc" stroke-linecap="round" stroke-opacity=".58" stroke-width="1.5">
+    <path d="M156-7c47 24 11 38-42 61s-37 54 3 82"/>
+    <path d="M174-5c35 28-8 40-53 62s-29 46 18 77"/>
+  </g>
+  <g fill="#12364a" stroke="#a9d8db" stroke-width="1.4" stroke-linejoin="round">
+    <path d="M24 64V43l17-10v10l17-10v10h15v21z"/>
+    <path d="M61 43V25h7v18"/>
+    <path d="M29 52h5m8 0h5m8 0h5"/>
+  </g>
+  <path d="M73 56h18l21 8" stroke="#fdd084" stroke-dasharray="3 4" stroke-width="2" fill="none"/>
+  <circle cx="112" cy="64" r="8" fill="#192d3c" stroke="#fdd084" stroke-width="2"/>
+  <circle cx="112" cy="64" r="2.7" fill="#fdd084"/>
+  <path d="M122 64h70" stroke="#fdd084" stroke-dasharray="3 5" stroke-width="1.7" fill="none"/>
+  <rect x="193" y="33" width="142" height="77" rx="8" fill="#092b40" stroke="#94d5dc" stroke-opacity=".8"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M207 48v49h113M207 80h113m-113-16h113m-83-16v49m30-49v49m30-49v49" stroke="#7ab5c5" stroke-opacity=".30"/>
+    <path d="M208 93h10l4-9 4 9h11l5-25 5 25h10l3-10 5 10h10l6-14 5 14h10l6-6 4 6h13" stroke="#83e8da" stroke-width="2"/>
+    <path d="M266 93h5l5-12 6-31 6 31 5 12h5" stroke="#ffd28c" stroke-width="2.4"/>
+  </g>
+  <circle cx="282" cy="50" r="3" fill="#ffd28c"/>
+</svg>

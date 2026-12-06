@@ -1,6 +1,6 @@
 {
   "artifactVersion": "1.0",
-  "datasetFingerprint": "sha256:a28f25bb8688d9d6c808685d27ac738464c1f87c4dcc6fccb8627e93a865f97d",
+  "datasetFingerprint": "sha256:10429f5914c891372c2b3840081f5c175dc3592b85ac83407668c921e79b54b9",
   "datasetSnapshot": {
     "entities": [
       {
@@ -20879,6 +20879,7 @@
         "source": [
           {
             "provenanceIds": [
+              "https://w3id.org/project-chemie-digital/graph/presentations/cogniflow-vision",
               "https://w3id.org/project-chemie-digital/graph/presentations/talks"
             ],
             "resourceId": "ex:ude"
@@ -20894,6 +20895,7 @@
         "source": [
           {
             "provenanceIds": [
+              "https://w3id.org/project-chemie-digital/graph/presentations/cogniflow-vision",
               "https://w3id.org/project-chemie-digital/graph/presentations/talks"
             ],
             "resourceId": "ex:ude-chemistry"
@@ -20909,6 +20911,7 @@
         "source": [
           {
             "provenanceIds": [
+              "https://w3id.org/project-chemie-digital/graph/presentations/cogniflow-vision",
               "https://w3id.org/project-chemie-digital/graph/presentations/talks"
             ],
             "resourceId": "ex:ude-iac"
@@ -20931,7 +20934,7 @@
         ]
       }
     ],
-    "identity": "sha256:a28f25bb8688d9d6c808685d27ac738464c1f87c4dcc6fccb8627e93a865f97d",
+    "identity": "sha256:10429f5914c891372c2b3840081f5c175dc3592b85ac83407668c921e79b54b9",
     "source": [
       {
         "provenanceIds": [
@@ -20983,6 +20986,7 @@
           "https://w3id.org/project-chemie-digital/graph/paths/talk-eglv-forum-wissen-2026",
           "https://w3id.org/project-chemie-digital/graph/paths/talk-environmental-health-2026",
           "https://w3id.org/project-chemie-digital/graph/paths/talk-microplastics-ted-gc-ms",
+          "https://w3id.org/project-chemie-digital/graph/presentations/cogniflow-vision",
           "https://w3id.org/project-chemie-digital/graph/presentations/talks",
           "https://w3id.org/project-chemie-digital/graph/scenes/eglv-01-titel",
           "https://w3id.org/project-chemie-digital/graph/scenes/eglv-02-gerrit-iac",

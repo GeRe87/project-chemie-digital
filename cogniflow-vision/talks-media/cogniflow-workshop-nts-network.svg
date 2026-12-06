@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 620" data-portrait-viewbox="0 0 385 759" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+  <g>
+    <title>Presentation build steps</title>
+    <g>
+      <g transform="translate(52 42) scale(1)" data-portrait-transform="translate(23 27) scale(0.7)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="31" lang="de" font-weight="750">Welche Features verlaufen ähnlich?</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="31" lang="en" opacity="0" font-weight="750">Which features have similar profiles?</text>
+        <text x="0" y="33" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Intensitätsprofile aus demselben 7-Tage-Fenster</text>
+        <text x="0" y="33" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Intensity profiles from the same 7-day window</text>
+      </g>
+      <g transform="translate(981 19) scale(0.93)" data-portrait-transform="translate(276 65) scale(0.63)">
+        <g data-svg-continuity-slot="nts-rise" data-svg-continuity-source="nts-rise"/>
+        <g data-svg-continuity-fallback="">
+          <path d="M3 5v55l116 1" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.3"/>
+          <path d="M8 53l17-4 17-11 17 2 17-13 17-7 19-17m-11 3 11-3-3 11" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3.9"/>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(50 130) scale(0.92)" data-portrait-transform="translate(23 130) scale(0.54)">
+        <path d="M133 94l70 36" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="5"/>
+        <path d="M133 94l-31 90" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.5"/>
+        <path d="M203 130l-19 89" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="4"/>
+        <path d="M102 184l82 35" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="3"/>
+        <path d="M203 130l155 -33" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
+        <path d="M358 97l65 46" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="4"/>
+        <path d="M358 97l-34 80" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="3"/>
+        <path d="M423 143l-22 79" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="3.8"/>
+        <path d="M324 177l77 45" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="4.2"/>
+        <path d="M401 222l145 4" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.4"/>
+        <path d="M546 226l71 51" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="4"/>
+        <path d="M546 226l-28 81" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="3"/>
+        <path d="M617 277l-40 78" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="3.3"/>
+        <path d="M518 307l59 48" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="4.2"/>
+        <circle cx="133" cy="94" r="10" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="203" cy="130" r="10" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="102" cy="184" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="184" cy="219" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="358" cy="97" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+        <circle cx="423" cy="143" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+        <circle cx="324" cy="177" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+        <circle cx="401" cy="222" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+        <circle cx="546" cy="226" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+        <circle cx="617" cy="277" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+        <circle cx="518" cy="307" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+        <circle cx="577" cy="355" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+        <g>
+          <title>Current stage only</title>
+          <text x="25" y="77" fill="light-dark(#00704b, #7bf0ab)" font-size="17" font-family="monospace" font-weight="650">F-010</text>
+          <text x="223" y="134" fill="light-dark(#00704b, #7bf0ab)" font-size="17" font-family="monospace" font-weight="650">F-036</text>
+        </g>
+      </g>
+      <g transform="translate(721 146) scale(1)" data-portrait-transform="translate(23 376) scale(0.73)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="27" lang="de" font-weight="750">Kanten gewichten</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="27" lang="en" opacity="0" font-weight="750">Weight the edges</text>
+        <text x="0" y="34" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Spearman-Rangkorrelation oder</text>
+        <text x="0" y="34" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Spearman rank correlation or</text>
+        <text x="0" y="62" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Korrelation der Tagesdifferenzen</text>
+        <text x="0" y="62" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">correlation of daily differences</text>
+        <text x="0" y="94" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="de">Dickere Kante = höhere Ähnlichkeit</text>
+        <text x="0" y="94" fill="light-dark(#525267, #d9cce9)" font-size="20" lang="en" opacity="0">Thicker edge = greater similarity</text>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(50 130) scale(0.92)" data-portrait-transform="translate(23 130) scale(0.54)">
+        <path d="M71 121q38-64 92-58 59 7 70 60 15 43-12 89-28 38-79 32-51-6-64-39-21-46-7-84Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.3"/>
+        <path d="M303 129q24-62 73-64 55 0 75 54 18 42-2 86-25 43-77 40-47-5-61-32-26-31-8-84Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.3"/>
+        <path d="M489 250q34-50 67-47 56 1 77 48 27 42-9 85-22 35-66 37-54-4-70-37-26-45 1-86Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.3"/>
+        <path d="M133 94l70 36" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="5"/>
+        <path d="M133 94l-31 90" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.5"/>
+        <path d="M203 130l-19 89" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="4"/>
+        <path d="M102 184l82 35" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="3"/>
+        <path d="M203 130l155 -33" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.3"/>
+        <path d="M358 97l65 46" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="4"/>
+        <path d="M358 97l-34 80" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="3"/>
+        <path d="M423 143l-22 79" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="3.8"/>
+        <path d="M324 177l77 45" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="4.2"/>
+        <path d="M401 222l145 4" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.4"/>
+        <path d="M546 226l71 51" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="4"/>
+        <path d="M546 226l-28 81" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="3"/>
+        <path d="M617 277l-40 78" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="3.3"/>
+        <path d="M518 307l59 48" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="4.2"/>
+        <circle cx="133" cy="94" r="10" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="203" cy="130" r="10" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="102" cy="184" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="184" cy="219" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="358" cy="97" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+        <circle cx="423" cy="143" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+        <circle cx="324" cy="177" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+        <circle cx="401" cy="222" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+        <circle cx="546" cy="226" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+        <circle cx="617" cy="277" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+        <circle cx="518" cy="307" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+        <circle cx="577" cy="355" r="7" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+        <text x="25" y="77" fill="light-dark(#00704b, #7bf0ab)" font-size="17" font-family="monospace" font-weight="650">F-010</text>
+        <text x="223" y="134" fill="light-dark(#00704b, #7bf0ab)" font-size="17" font-family="monospace" font-weight="650">F-036</text>
+      </g>
+      <g transform="translate(723 281) scale(1)" data-portrait-transform="translate(23 493) scale(0.76)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="28" lang="de" font-weight="750">Ähnliche Profile clustern</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="28" lang="en" opacity="0" font-weight="750">Cluster similar profiles</text>
+        <text x="0" y="31" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="de">Knoten = Features · Farben = Cluster</text>
+        <text x="0" y="31" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="en" opacity="0">Nodes = features · colors = clusters</text>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(50 130) scale(0.92)" data-portrait-transform="translate(23 130) scale(0.54)">
+        <path d="M141 100l53 25" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="5"/>
+        <circle cx="133" cy="94" r="12" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="203" cy="130" r="12" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <path d="M119 67l8-8 7 7m-7-7v18m73 23 7-8 7 8m-7-8v19" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3"/>
+      </g>
+      <g transform="translate(722 363) scale(1)" data-portrait-transform="translate(23 554) scale(0.75)">
+        <path d="M0 -29q199-3 399 0l-1 48q-199 2-398 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.2"/>
+        <text x="20" y="2" fill="light-dark(#00704b, #7bf0ab)" font-size="25" lang="de" font-weight="750">Filter: steigende Features</text>
+        <text x="20" y="2" fill="light-dark(#00704b, #7bf0ab)" font-size="25" lang="en" opacity="0" font-weight="750">Filter: rising features</text>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(722 458) scale(1)" data-portrait-transform="translate(24 628) scale(0.76)">
+        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="21" font-family="monospace" font-weight="650">F-010</text>
+        <text x="81" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="22" lang="de" font-weight="750">Intensitätsprofil öffnen</text>
+        <text x="81" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="22" lang="en" opacity="0" font-weight="750">Open the intensity profile</text>
+      </g>
+      <g transform="translate(724 469) scale(1)" data-portrait-transform="translate(27 641) scale(0.77)">
+        <path d="M0 0v84l266 1" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M0 74 44 70 88 62 132 51 175 47 219 34 263 18" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3"/>
+        <circle cx="0" cy="74" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="44" cy="70" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="88" cy="62" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="132" cy="51" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="175" cy="47" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="219" cy="34" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="263" cy="18" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <text x="0" y="107" fill="light-dark(#525267, #d9cce9)" font-size="15" font-family="monospace" font-weight="650">T−6</text>
+        <text x="244" y="107" fill="light-dark(#525267, #d9cce9)" font-size="15" font-family="monospace" font-weight="650">T₀</text>
+      </g>
+    </g>
+  </g>
+</svg>

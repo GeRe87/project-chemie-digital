@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 510" data-portrait-viewbox="0 0 385 725" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+  <g>
+    <title>Presentation build steps</title>
+    <g>
+      <g transform="translate(55 51) scale(1)" data-portrait-transform="translate(24 30) scale(0.8)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="31" lang="de" font-weight="750">Ein Profil pro Feature</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="31" lang="en" opacity="0" font-weight="750">One profile per feature</text>
+        <text x="0" y="34" fill="light-dark(#525267, #d9cce9)" font-size="24" lang="de">Trainierter Klassifikator auf ASCA-Profilen</text>
+        <text x="0" y="34" fill="light-dark(#525267, #d9cce9)" font-size="24" lang="en" opacity="0">Trained classifier on ASCA profiles</text>
+      </g>
+      <g transform="translate(996 27) scale(0.9)" data-portrait-transform="translate(282 77) scale(0.68)">
+        <g data-svg-continuity-slot="nts-week"/>
+        <g data-svg-continuity-fallback="">
+          <path d="M2 10q56-3 112 0l-1 62q-56 2-111 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.2"/>
+          <path d="M3 25h110M3 42h110M3 57h110M19 11v60m16-60v60m16-61v62m16-62v62m16-62v61m16-61v61M24 3v13M92 3v13" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(61 171) scale(1)" data-portrait-transform="translate(27 178) scale(0.66)">
+        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="29" lang="de" font-weight="750">Steigender Trend</text>
+        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="29" lang="en" opacity="0" font-weight="750">Rising trend</text>
+        <text x="0" y="35" fill="light-dark(#00704b, #7bf0ab)" font-size="17" font-family="monospace" font-weight="650">F-010</text>
+        <path d="M0 60v101l208 1" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M0 149 34 144 68 135 102 122 137 117 171 101 205 82" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3"/>
+        <circle cx="0" cy="149" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="34" cy="144" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="68" cy="135" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="102" cy="122" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="137" cy="117" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="171" cy="101" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <circle cx="205" cy="82" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+        <text x="0" y="184" fill="light-dark(#525267, #d9cce9)" font-size="15" font-family="monospace" font-weight="650">T−6</text>
+        <text x="186" y="184" fill="light-dark(#525267, #d9cce9)" font-size="15" font-family="monospace" font-weight="650">T₀</text>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(343 171) scale(1)" data-portrait-transform="translate(200 178) scale(0.66)">
+        <text x="0" y="0" fill="light-dark(#1f59bf, #91baff)" font-size="29" lang="de" font-weight="750">Fallender Trend</text>
+        <text x="0" y="0" fill="light-dark(#1f59bf, #91baff)" font-size="29" lang="en" opacity="0" font-weight="750">Falling trend</text>
+        <text x="0" y="35" fill="light-dark(#1f59bf, #91baff)" font-size="17" font-family="monospace" font-weight="650">F-022</text>
+        <path d="M0 60v101l208 1" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M0 78 34 84 68 89 102 105 137 119 171 123 205 134" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="3"/>
+        <circle cx="0" cy="78" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+        <circle cx="34" cy="84" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+        <circle cx="68" cy="89" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+        <circle cx="102" cy="105" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+        <circle cx="137" cy="119" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+        <circle cx="171" cy="123" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+        <circle cx="205" cy="134" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2"/>
+        <text x="0" y="184" fill="light-dark(#525267, #d9cce9)" font-size="15" font-family="monospace" font-weight="650">T−6</text>
+        <text x="186" y="184" fill="light-dark(#525267, #d9cce9)" font-size="15" font-family="monospace" font-weight="650">T₀</text>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(626 171) scale(1)" data-portrait-transform="translate(27 363) scale(0.66)">
+        <text x="0" y="0" fill="light-dark(#a94b18, #ffb479)" font-size="29" lang="de" font-weight="750">Peak</text>
+        <text x="0" y="0" fill="light-dark(#a94b18, #ffb479)" font-size="29" lang="en" opacity="0" font-weight="750">Peak</text>
+        <text x="0" y="35" fill="light-dark(#a94b18, #ffb479)" font-size="17" font-family="monospace" font-weight="650">F-041</text>
+        <path d="M0 60v101l208 1" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M0 150 34 142 68 131 102 73 137 115 171 139 205 144" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="3"/>
+        <circle cx="0" cy="150" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+        <circle cx="34" cy="142" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+        <circle cx="68" cy="131" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+        <circle cx="102" cy="73" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+        <circle cx="137" cy="115" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+        <circle cx="171" cy="139" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+        <circle cx="205" cy="144" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2"/>
+        <text x="0" y="184" fill="light-dark(#525267, #d9cce9)" font-size="15" font-family="monospace" font-weight="650">T−6</text>
+        <text x="186" y="184" fill="light-dark(#525267, #d9cce9)" font-size="15" font-family="monospace" font-weight="650">T₀</text>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(908 171) scale(1)" data-portrait-transform="translate(200 363) scale(0.66)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="29" lang="de" font-weight="750">Flach</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="29" lang="en" opacity="0" font-weight="750">Flat</text>
+        <text x="0" y="35" fill="light-dark(#673c9f, #d6b1ff)" font-size="17" font-family="monospace" font-weight="650">F-044</text>
+        <path d="M0 60v101l208 1" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="1.9"/>
+        <path d="M0 113 34 112 68 112 102 114 137 111 171 113 205 111" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="3"/>
+        <circle cx="0" cy="113" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+        <circle cx="34" cy="112" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+        <circle cx="68" cy="112" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+        <circle cx="102" cy="114" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+        <circle cx="137" cy="111" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+        <circle cx="171" cy="113" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+        <circle cx="205" cy="111" r="2.8" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+        <text x="0" y="184" fill="light-dark(#525267, #d9cce9)" font-size="15" font-family="monospace" font-weight="650">T−6</text>
+        <text x="186" y="184" fill="light-dark(#525267, #d9cce9)" font-size="15" font-family="monospace" font-weight="650">T₀</text>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(56 428) scale(1)" data-portrait-transform="translate(24 550) scale(0.75)">
+        <text x="0" y="0" fill="light-dark(#525267, #d9cce9)" font-size="25" lang="de">Zu wenig Historie? Noch keine Klasse.</text>
+        <text x="0" y="0" fill="light-dark(#525267, #d9cce9)" font-size="25" lang="en" opacity="0">Too little history? No class yet.</text>
+        <text x="0" y="32" fill="light-dark(#525267, #d9cce9)" font-size="17" font-family="monospace" font-weight="650">F-053</text>
+      </g>
+      <g transform="translate(634 419) scale(1)" data-portrait-transform="translate(25 686) scale(0.74)">
+        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="25" lang="de" font-weight="750">Steigende Features gezielt ansehen</text>
+        <text x="0" y="0" fill="light-dark(#00704b, #7bf0ab)" font-size="25" lang="en" opacity="0" font-weight="750">Inspect rising features</text>
+      </g>
+      <g transform="translate(995 382) scale(0.82)" data-portrait-transform="translate(284 634) scale(0.62)">
+        <g data-svg-continuity-source="nts-rise">
+          <path d="M3 5v55l116 1" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.3"/>
+          <path d="M8 53l17-4 17-11 17 2 17-13 17-7 19-17m-11 3 11-3-3 11" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3.9"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

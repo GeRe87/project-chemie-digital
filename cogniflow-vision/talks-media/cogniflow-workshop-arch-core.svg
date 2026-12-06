@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 670" data-portrait-viewbox="0 0 385 804" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+  <g>
+    <title>Presentation build steps</title>
+    <g>
+      <g transform="translate(55 43) scale(1)" data-portrait-transform="translate(23 26) scale(0.69)">
+        <text x="0" y="0" fill="light-dark(#302445, #f0e2ff)" font-size="30" lang="de" font-weight="750">Hierarchische Modularität</text>
+        <text x="0" y="0" fill="light-dark(#302445, #f0e2ff)" font-size="30" lang="en" opacity="0" font-weight="750">Hierarchical modularity</text>
+        <text x="0" y="35" fill="light-dark(#525267, #d9cce9)" font-size="24" lang="de">Ein gemeinsamer Standard für Erweiterungen</text>
+        <text x="0" y="35" fill="light-dark(#525267, #d9cce9)" font-size="24" lang="en" opacity="0">A shared standard for extensions</text>
+      </g>
+      <g transform="translate(1001 22) scale(0.85)" data-portrait-transform="translate(279 67) scale(0.66)">
+        <g data-svg-continuity-slot="nts-rise"/>
+        <g data-svg-continuity-fallback="">
+          <path d="M3 5v55l116 1" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.3"/>
+          <path d="M8 53l17-4 17-11 17 2 17-13 17-7 19-17m-11 3 11-3-3 11" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3.9"/>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(70 431) scale(1)" data-portrait-transform="translate(28 523) scale(0.52)">
+        <g data-svg-continuity-source="arch-core">
+          <path d="M4 35l37-21 82 0 29 18-31 22-83 1Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="3.1"/>
+          <path d="M4 35v25l34 19 83 0 31-20V32M38 55v24m83-25v25" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="3.1"/>
+          <path d="M43 32l18 11 25-16m13-1 16 8-16 10" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+        </g>
+      </g>
+      <g transform="translate(260 428) scale(1)" data-portrait-transform="translate(127 518) scale(0.64)">
+        <text x="0" y="20" fill="light-dark(#673c9f, #d6b1ff)" font-size="31" lang="de" font-weight="750">Kern</text>
+        <text x="0" y="20" fill="light-dark(#673c9f, #d6b1ff)" font-size="31" lang="en" opacity="0" font-weight="750">Core</text>
+        <text x="0" y="55" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="de" font-weight="750">Wie wird erweitert?</text>
+        <text x="0" y="55" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="en" opacity="0" font-weight="750">How do we extend it?</text>
+        <text x="0" y="87" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Nur Regeln für Erweiterungen.</text>
+        <text x="0" y="87" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Rules for extensions only.</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M243 532q339-4 735 0" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.3"/>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <path d="M26 614q159-2 331 0" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.3"/>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(70 287) scale(1)" data-portrait-transform="translate(28 343) scale(0.52)">
+        <path d="M1 22l39-17 83 2 28 16-33 20-84 1Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="3"/>
+        <path d="M34 44v23l84 0 33-20V23M1 22v23l33 22" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="3"/>
+        <path d="M46 26l55-2m-39 9 22-1" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.4"/>
+      </g>
+      <g transform="translate(260 284) scale(1)" data-portrait-transform="translate(127 338) scale(0.64)">
+        <text x="0" y="20" fill="light-dark(#006e83, #61e3ed)" font-size="31" lang="de" font-weight="750">Concept Domains</text>
+        <text x="0" y="20" fill="light-dark(#006e83, #61e3ed)" font-size="31" lang="en" opacity="0" font-weight="750">Concept domains</text>
+        <text x="0" y="55" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="de" font-weight="750">Was lässt sich beschreiben?</text>
+        <text x="0" y="55" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="en" opacity="0" font-weight="750">What can we describe?</text>
+        <text x="0" y="87" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Regeln für eine Art von Funktion.</text>
+        <text x="0" y="87" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Rules for a kind of functionality.</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M243 388q339-4 735 0" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.3"/>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M131 416q-4-18 0-48m-8 9 8-9 8 9" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.8"/>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <path d="M70 494q-4-23 0-58m-7 8 7-8 7 8" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.4"/>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(70 145) scale(1)" data-portrait-transform="translate(28 171) scale(0.52)">
+        <path d="M1 45l39-18 83 0 28 18-32 19-86 1Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3"/>
+        <path d="M1 45v20l33 19h85l32-19V45M34 65v19m85-20v20" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="3"/>
+        <path d="M27 8q15-3 31 0l-1 34q-15 2-30 0Z" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.2"/>
+        <path d="M84 4q18-3 36 0l-1 33q-18 2-35 0Z" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.2"/>
+      </g>
+      <g transform="translate(260 142) scale(1)" data-portrait-transform="translate(127 166) scale(0.64)">
+        <text x="0" y="20" fill="light-dark(#00704b, #7bf0ab)" font-size="31" lang="de" font-weight="750">Spezifikationen</text>
+        <text x="0" y="20" fill="light-dark(#00704b, #7bf0ab)" font-size="31" lang="en" opacity="0" font-weight="750">Specifications</text>
+        <text x="0" y="55" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="de" font-weight="750">Wie wird es konkret umgesetzt?</text>
+        <text x="0" y="55" fill="light-dark(#302445, #f0e2ff)" font-size="26" lang="en" opacity="0" font-weight="750">How is it implemented?</text>
+        <text x="0" y="87" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Bausteine folgen den Regeln ihrer Domain.</text>
+        <text x="0" y="87" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">Components follow their domain rules.</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M243 246q339-4 735 0" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.3"/>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M131 274q-4-18 0-48m-8 9 8-9 8 9" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.8"/>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <path d="M70 316q-4-23 0-60m-7 8 7-8 7 8" fill="none" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2.4"/>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M57 553q519-4 1065 0" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.4"/>
+      </g>
+      <g transform="translate(60 589) scale(1)" data-portrait-transform="translate(25 648) scale(0.68)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="34" lang="de" font-weight="750">Semantics First</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="34" lang="en" opacity="0" font-weight="750">Semantics First</text>
+      </g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <text x="60" y="622" fill="light-dark(#302445, #f0e2ff)" font-size="22" lang="de">Regeln, Konzepte und Spezifikationen beschreiben wir plattformneutral.</text>
+        <text x="60" y="622" fill="light-dark(#302445, #f0e2ff)" font-size="22" lang="en" opacity="0">Rules, concepts and specifications are described in a platform-neutral form.</text>
+        <text x="60" y="651" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Menschen und Maschinen können sie lesen und zu Wissensnetzen verknüpfen.</text>
+        <text x="60" y="651" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">People and machines can read them and link them into knowledge networks.</text>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <text x="25" y="677" fill="light-dark(#302445, #f0e2ff)" font-size="16" lang="de">Regeln, Konzepte und Spezifikationen</text>
+        <text x="25" y="677" fill="light-dark(#302445, #f0e2ff)" font-size="16" lang="en" opacity="0">Rules, concepts and specifications</text>
+        <text x="25" y="699" fill="light-dark(#302445, #f0e2ff)" font-size="16" lang="de">sind plattformneutral beschrieben.</text>
+        <text x="25" y="699" fill="light-dark(#302445, #f0e2ff)" font-size="16" lang="en" opacity="0">use a platform-neutral form.</text>
+        <text x="25" y="731" fill="light-dark(#525267, #d9cce9)" font-size="16" lang="de">Für Menschen und Maschinen lesbar.</text>
+        <text x="25" y="731" fill="light-dark(#525267, #d9cce9)" font-size="16" lang="en" opacity="0">Readable by people and machines.</text>
+        <text x="25" y="753" fill="light-dark(#525267, #d9cce9)" font-size="16" lang="de">So lassen sich Wissensnetze aufbauen.</text>
+        <text x="25" y="753" fill="light-dark(#525267, #d9cce9)" font-size="16" lang="en" opacity="0">This lets us build knowledge networks.</text>
+      </g>
+      <g transform="translate(1011 568) scale(0.79)" data-portrait-transform="translate(294 748) scale(0.57)">
+        <g data-svg-continuity-source="semantics-network">
+          <path d="M17 29l46-16 35 33-37 23-44-40 44 40 2-56" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.4"/>
+          <circle cx="17" cy="29" r="8" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+          <circle cx="63" cy="13" r="7" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2"/>
+          <circle cx="61" cy="69" r="8" fill="light-dark(#ccf3da, #224f3e)" stroke="light-dark(#00704b, #7bf0ab)" stroke-width="2"/>
+          <circle cx="98" cy="46" r="7" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

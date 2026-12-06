@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 603" data-portrait-viewbox="0 0 385 816" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+  <g>
+    <title>Presentation build steps</title>
+    <g>
+      <g transform="translate(38 45)" data-portrait-transform="translate(24 24) scale(0.66)">
+        <g fill="light-dark(#39274d, #f0deff)" font-size="29" font-weight="760"><text x="0" y="0" lang="de" >Chromatografie-Rechner</text><text x="0" y="0" lang="en" opacity="0" >Chromatography PCs</text></g>
+        <g data-svg-continuity-slot="chromatography-pc-1" data-svg-continuity-source="workflow-pc" transform="translate(33 56) scale(1.45)"/>
+        <g data-svg-continuity-fallback="" transform="translate(33 56) scale(1.45)" stroke="light-dark(#075c65, #a3f4dc)" stroke-width="2.4">
+          <path d="M0 2q16-2 34-1l1 21-35 2Z" fill="light-dark(#7ee6c8, #44cba6)"/>
+          <path d="M18 23l1 9m-10 2 20-1" fill="none"/>
+        </g>
+        <g data-svg-continuity-slot="chromatography-pc-2" transform="translate(118 56) scale(1.45)"/>
+        <g data-svg-continuity-fallback="" transform="translate(118 56) scale(1.45)" stroke="light-dark(#075c65, #a3f4dc)" stroke-width="2.4">
+          <path d="M0 2q16-2 34-1l1 21-35 2Z" fill="light-dark(#7ee6c8, #44cba6)"/>
+          <path d="M18 23l1 9m-10 2 20-1" fill="none"/>
+        </g>
+        <g data-svg-continuity-slot="chromatography-pc-3" transform="translate(203 56) scale(1.45)"/>
+        <g data-svg-continuity-fallback="" transform="translate(203 56) scale(1.45)" stroke="light-dark(#075c65, #a3f4dc)" stroke-width="2.4">
+          <path d="M0 2q16-2 34-1l1 21-35 2Z" fill="light-dark(#7ee6c8, #44cba6)"/>
+          <path d="M18 23l1 9m-10 2 20-1" fill="none"/>
+        </g>
+      </g>
+      <g transform="translate(630 45)" data-portrait-transform="translate(24 210) scale(0.66)">
+        <g fill="light-dark(#39274d, #f0deff)" font-size="29" font-weight="760"><text x="0" y="0" lang="de" >Anlagenserver</text><text x="0" y="0" lang="en" opacity="0" >Plant server</text></g>
+        <g data-svg-continuity-slot="monitoring-server" transform="translate(70 50) scale(2.35)"/>
+        <g data-svg-continuity-fallback="" transform="translate(70 50) scale(2.35)" stroke="light-dark(#007047, #77edaa)" fill="none" stroke-width="2">
+          <path d="M0 1q17-1 39-1l-1 11-38 1Z M0 16l38-1 1 11-39 1ZM30 6h4m-4 15h4"/>
+        </g>
+      </g>
+      <g transform="translate(38 320)" data-portrait-transform="translate(24 396) scale(0.66)">
+        <g fill="light-dark(#39274d, #f0deff)" font-size="29" font-weight="760"><text x="0" y="0" lang="de" >Arbeitsplatz im Büro</text><text x="0" y="0" lang="en" opacity="0" >Office workstation</text></g>
+        <g transform="translate(66 41)" stroke="light-dark(#63409c, #c5a5ff)" stroke-width="3">
+          <path d="M3 4Q64 0 124 3l2 60-123 2Z" fill="light-dark(#d2afff, #663ba3)"/>
+          <path d="M14 13l99-2 2 43-100 1Z" fill="light-dark(#8cf0de, #267b69)"/>
+          <path d="M51 67l-2 12m26-13 3 12m-38 1q24-2 49-1M29 27l-7 5 7 6m17-12 9 5-9 7m-13 5 7-20" fill="none" stroke-width="2.1"/>
+          <path d="M21 88q48-4 86-1l6 9-98 2Z" fill="light-dark(#d2afff, #663ba3)"/>
+          <path d="M65 30l32-2m-32 10 29-1m-28 9h19" fill="none" stroke-width="1.8"/>
+        </g>
+      </g>
+      <g transform="translate(630 320)" data-portrait-transform="translate(24 582) scale(0.66)">
+        <g fill="light-dark(#39274d, #f0deff)" font-size="29" font-weight="760"><text x="0" y="0" lang="de" >Tablet</text><text x="0" y="0" lang="en" opacity="0" >Tablet</text></g>
+        <g transform="translate(72 38)" stroke="light-dark(#a74b16, #ffb175)" stroke-width="3">
+          <path d="M9 10Q57 8 108 9q7 1 7 7l1 65q0 7-9 7L10 90q-8 1-8-8L1 19q0-9 8-9Z" fill="light-dark(#ffdb7b, #9a5a18)"/>
+          <path d="M13 18 105 18l1 54-91 2Z" fill="light-dark(#7ee6c8, #44cba6)"/>
+          <path d="M25 29l1 35 65-1m-60-8 14-4 10-13 12 14 14-17 10-4m-33 48h9" fill="none" stroke-width="2.1"/>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(38 45)" data-portrait-transform="translate(24 24) scale(0.66)">
+        <path d="M41 45h-15v15m51-15h15v15M41 110h-15v-15m51 15h15v-15" fill="none" stroke="light-dark(#006e83, #63dfed)" stroke-width="3.3"/>
+        <text x="59" y="136" text-anchor="middle" fill="light-dark(#006e83, #63dfed)" font-family="monospace" font-size="17" font-weight="700">ID:PC-01</text>
+        <path d="M126 45h-15v15m51-15h15v15M126 110h-15v-15m51 15h15v-15" fill="none" stroke="light-dark(#006e83, #63dfed)" stroke-width="3.3"/>
+        <text x="144" y="136" text-anchor="middle" fill="light-dark(#006e83, #63dfed)" font-family="monospace" font-size="17" font-weight="700">ID:PC-02</text>
+        <path d="M211 45h-15v15m51-15h15v15M211 110h-15v-15m51 15h15v-15" fill="none" stroke="light-dark(#006e83, #63dfed)" stroke-width="3.3"/>
+        <text x="229" y="136" text-anchor="middle" fill="light-dark(#006e83, #63dfed)" font-family="monospace" font-size="17" font-weight="700">ID:PC-03</text>
+        <g fill="light-dark(#006e83, #63dfed)"><text x="289" y="71" font-size="32" font-weight="750">CogniFlow</text>
+          <text x="289" y="108" lang="de" font-size="22" fill="light-dark(#5e546b, #c9bddb)">auf allen drei Rechnern</text><text x="289" y="108" lang="en" opacity="0" font-size="22" fill="light-dark(#5e546b, #c9bddb)">on all three PCs</text>
+        </g>
+      </g>
+      <g transform="translate(630 45)" data-portrait-transform="translate(24 210) scale(0.66)">
+        <path d="M74 42h-15v15m103-15h15v15M74 125h-15v-15m103 15h15v-15" fill="none" stroke="light-dark(#007047, #77edaa)" stroke-width="3.3"/>
+        <text x="118" y="150" text-anchor="middle" fill="light-dark(#007047, #77edaa)" font-family="monospace" font-size="17" font-weight="700">ID:SRV-01</text>
+        <g fill="light-dark(#007047, #77edaa)"><text x="289" y="71" font-size="32" font-weight="750">CogniFlow</text>
+          <text x="289" y="108" lang="de" font-size="22" fill="light-dark(#5e546b, #c9bddb)">laufende Sensordaten</text><text x="289" y="108" lang="en" opacity="0" font-size="22" fill="light-dark(#5e546b, #c9bddb)">live sensor data</text>
+        </g>
+      </g>
+      <g transform="translate(38 320)" data-portrait-transform="translate(24 396) scale(0.66)">
+        <path d="M70 32h-15v15m136-15h15v15M70 140h-15v-15m136 15h15v-15" fill="none" stroke="light-dark(#63409c, #c5a5ff)" stroke-width="3.3"/>
+        <text x="130.5" y="158" text-anchor="middle" fill="light-dark(#63409c, #c5a5ff)" font-family="monospace" font-size="17" font-weight="700">ID:DEV-01</text>
+        <g fill="light-dark(#63409c, #c5a5ff)"><text x="289" y="71" font-size="32" font-weight="750">CogniFlow</text>
+          <text x="289" y="108" lang="de" font-size="22" fill="light-dark(#5e546b, #c9bddb)">für Entwicklung und Tests</text><text x="289" y="108" lang="en" opacity="0" font-size="22" fill="light-dark(#5e546b, #c9bddb)">for development and testing</text>
+        </g>
+      </g>
+      <g transform="translate(630 320)" data-portrait-transform="translate(24 582) scale(0.66)">
+        <path d="M76 36h-15v15m127-15h15v15M76 135h-15v-15m127 15h15v-15" fill="none" stroke="light-dark(#a74b16, #ffb175)" stroke-width="3.3"/>
+        <text x="132" y="155" text-anchor="middle" fill="light-dark(#a74b16, #ffb175)" font-family="monospace" font-size="17" font-weight="700">ID:TAB-01</text>
+        <g fill="light-dark(#a74b16, #ffb175)"><text x="289" y="71" font-size="32" font-weight="750">CogniFlow</text>
+          <text x="289" y="108" lang="de" font-size="22" fill="light-dark(#5e546b, #c9bddb)">zeigt Ergebnisse an</text><text x="289" y="108" lang="en" opacity="0" font-size="22" fill="light-dark(#5e546b, #c9bddb)">displays results</text>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(38 45)" data-portrait-transform="translate(24 24) scale(0.66)">
+        <g transform="translate(0 168)">
+          <g>
+            <path d="M0 13h29l1-11 38-1 1 11 25-1 1-10 37-1 1 11L196 12v15l12 1v15l-12-1v13Q102 57 67 55L0 55Z" fill="light-dark(#8cf0de, #267b69)" stroke="light-dark(#085f55, #9afbe0)" stroke-width="3"/>
+            <text x="98" y="42" text-anchor="middle" fill="light-dark(#085f55, #9afbe0)" font-size="25" font-weight="750">Basic</text>
+          </g>
+        </g>
+        <g transform="translate(196 168)">
+          <g>
+            <title>Snap module</title>
+            <path d="M0 13h29l1-11 38-1 1 11 25-1 1-10 37-1 1 11L306 12v43Q159 57 104 55L0 56V42l12 1V28l-12-1Z" fill="light-dark(#d2afff, #663ba3)" stroke="light-dark(#5a308c, #ead0ff)" stroke-width="3"/>
+            <text x="153" y="42" text-anchor="middle" fill="light-dark(#5a308c, #ead0ff)" font-size="25" font-weight="750">Chromatography</text>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(630 45)" data-portrait-transform="translate(24 210) scale(0.66)">
+        <g transform="translate(0 168)">
+          <g>
+            <path d="M0 13h29l1-11 38-1 1 11 25-1 1-10 37-1 1 11L196 12v15l12 1v15l-12-1v13Q102 57 67 55L0 55Z" fill="light-dark(#ffdb7b, #9a5a18)" stroke="light-dark(#814115, #ffe1a1)" stroke-width="3"/>
+            <text x="98" y="42" text-anchor="middle" fill="light-dark(#814115, #ffe1a1)" font-size="25" font-weight="750">Minimal</text>
+          </g>
+        </g>
+        <g transform="translate(196 168)">
+          <g>
+            <title>Snap module</title>
+            <path d="M0 13h29l1-11 38-1 1 11 25-1 1-10 37-1 1 11L306 12v43Q159 57 104 55L0 56V42l12 1V28l-12-1Z" fill="light-dark(#99edac, #267950)" stroke="light-dark(#176647, #b8ffcf)" stroke-width="3"/>
+            <text x="153" y="42" text-anchor="middle" fill="light-dark(#176647, #b8ffcf)" font-size="25" font-weight="750">Online Monitoring</text>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(38 320)" data-portrait-transform="translate(24 396) scale(0.66)">
+        <g transform="translate(0 177)">
+          <g>
+            <path d="M0 13h29l1-11 38-1 1 11 25-1 1-10 37-1 1 11L225 12v43Q117 57 77 55L0 55Z" fill="light-dark(#ffb1b8, #a04766)" stroke="light-dark(#803149, #ffd7e5)" stroke-width="3"/>
+            <text x="112.5" y="42" text-anchor="middle" fill="light-dark(#803149, #ffd7e5)" font-size="25" font-weight="750">Full</text>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(630 320)" data-portrait-transform="translate(24 582) scale(0.66)">
+        <g transform="translate(0 177)">
+          <g>
+            <path d="M0 13h29l1-11 38-1 1 11 25-1 1-10 37-1 1 11L225 12v43Q117 57 77 55L0 55Z" fill="light-dark(#a8d7ff, #3d65a5)" stroke="light-dark(#224e99, #d6e8ff)" stroke-width="3"/>
+            <text x="112.5" y="42" text-anchor="middle" fill="light-dark(#224e99, #d6e8ff)" font-size="25" font-weight="750">Viewer</text>
+          </g>
+        </g>
+      </g>
+      <g fill="light-dark(#39274d, #f0deff)" font-size="23" font-weight="680" data-portrait-transform="translate(10 343) scale(0.75)">
+        <text x="38" y="580" lang="de" >Die Aufgabe bestimmt, welche Module laufen.</text><text x="38" y="580" lang="en" opacity="0" >The task determines which modules run.</text>
+      </g>
+    </g>
+  </g>
+</svg>

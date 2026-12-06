@@ -1,0 +1,320 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 550" data-portrait-viewbox="0 0 385 1041" data-drawing-style="whiteboard" font-family="'Patrick Hand', 'Segoe Print', cursive" stroke-linecap="round" stroke-linejoin="round">
+  <g>
+    <title>Presentation build steps</title>
+    <g>
+      <g transform="translate(40 42) scale(1)" data-portrait-transform="translate(24 29) scale(0.81)">
+        <text x="0" y="0" fill="light-dark(#a24d0c, #ffbf67)" font-size="31" lang="de" font-weight="750">CogniFlow · Sandcastle</text>
+        <text x="0" y="0" fill="light-dark(#a24d0c, #ffbf67)" font-size="31" lang="en" opacity="0" font-weight="750">CogniFlow · Sandcastle</text>
+        <text x="0" y="35" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="de">Vor rund einem Jahr</text>
+        <text x="0" y="35" fill="light-dark(#525267, #d9cce9)" font-size="22" lang="en" opacity="0">About a year ago</text>
+      </g>
+      <g transform="translate(41 88) scale(1)" data-portrait-transform="translate(17 68) scale(0.83)">
+        <path d="M15 197q35-25 73-25 27-22 77-11 38 7 64 5 47-3 87 27-16 20-70 22-62 11-126 4-77 0-105-22Z" fill="light-dark(#ffdf9a, #75461d)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2.5"/>
+        <path d="M26 214q36 8 77 7m100 3q46-1 101-10m-136 17 20 1" fill="none" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="1.9"/>
+        <circle cx="44" cy="191" r="1.35" fill="light-dark(#a24d0c, #ffbf67)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2"/>
+        <circle cx="61" cy="199" r="1.35" fill="light-dark(#a24d0c, #ffbf67)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2"/>
+        <circle cx="91" cy="214" r="1.35" fill="light-dark(#a24d0c, #ffbf67)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2"/>
+        <circle cx="113" cy="201" r="1.35" fill="light-dark(#a24d0c, #ffbf67)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2"/>
+        <circle cx="231" cy="202" r="1.35" fill="light-dark(#a24d0c, #ffbf67)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2"/>
+        <circle cx="286" cy="195" r="1.35" fill="light-dark(#a24d0c, #ffbf67)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2"/>
+        <circle cx="273" cy="208" r="1.35" fill="light-dark(#a24d0c, #ffbf67)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2"/>
+        <circle cx="213" cy="216" r="1.35" fill="light-dark(#a24d0c, #ffbf67)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2"/>
+        <circle cx="139" cy="210" r="1.35" fill="light-dark(#a24d0c, #ffbf67)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2"/>
+        <g transform="translate(79 106)">
+          <path d="M0 84L-1 0h13v13h13V0h13v13h13V0H65l-1 84q-32 7-64 0Z" fill="light-dark(#ffc679, #9e5725)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="3.3"/>
+          <path d="M25 39q6-13 13 0v15h-13Zm-14 35 6-1m32 13 7 0" fill="none" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2.1"/>
+        </g>
+        <g transform="translate(192 91)">
+          <path d="M0 103L-1 0h13v13h13V0h13v13h13V0H67l-1 103q-33 7-66 0Z" fill="light-dark(#ffc679, #9e5725)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="3.3"/>
+          <path d="M26 39q6-13 13 0v15h-13Zm-14 35 6-1m33 13 7 0" fill="none" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2.1"/>
+        </g>
+        <path d="M120 189l-1-65h24v13h18v-13h21v12h17v-12h22l-1 67q-44 10-100-2Z" fill="light-dark(#ffdf9a, #75461d)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="3.3"/>
+        <path d="M153 194v-26q14-26 30-1v27" fill="light-dark(#f2be89, #78492e)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2.8"/>
+        <path d="M126 152l16-1m57-5 14 2m-87 30 10-1m67-10 14 1" fill="none" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="1.8"/>
+        <g transform="translate(54 199) scale(0.8 0.8)">
+          <path d="M0 11q6-22 20-9 5 5 5 11Q12 18 0 11Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2.4"/>
+          <path d="M4 10l5-7m1 9 2-10m4 10-1-8m5 7-1-5" fill="none" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="1.4"/>
+        </g>
+        <g transform="translate(273 204) scale(-0.68 0.68)">
+          <path d="M0 11q6-22 20-9 5 5 5 11Q12 18 0 11Z" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2.4"/>
+          <path d="M4 10l5-7m1 9 2-10m4 10-1-8m5 7-1-5" fill="none" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="1.4"/>
+        </g>
+        <path d="M216 91l2-48q17 2 38 14-21 7-38 3" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.7"/>
+      </g>
+      <g transform="translate(43 372) scale(1)" data-portrait-transform="translate(24 286) scale(0.75)">
+        <text x="0" y="0" fill="light-dark(#a24d0c, #ffbf67)" font-size="27" lang="de" font-weight="750">Erster Gehversuch</text>
+        <text x="0" y="0" fill="light-dark(#a24d0c, #ffbf67)" font-size="27" lang="en" opacity="0" font-weight="750">First prototype</text>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(41 88) scale(1)" data-portrait-transform="translate(17 68) scale(0.83)">
+        <g>
+          <title>Snap module</title>
+          <g transform="translate(138 53)">
+            <path d="M0 76L-1 0h12v13h12V0h12v13h12V0H64l-1 76q-32 7-63 0Z" fill="light-dark(#ffc679, #9e5725)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="3.3"/>
+            <path d="M25 39q6-13 13 0v15h-13Zm-14 35 6-1m32 13 7 0" fill="none" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2.1"/>
+          </g>
+          <path d="M155 53V26q19 1 36 10-21 8-36 4" fill="light-dark(#ffe0b9, #603d28)" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.5"/>
+        </g>
+        <g>
+          <title>Snap module</title>
+          <g transform="translate(59 73)">
+            <path d="M0 56L-1 0h10v13h10V0h10v13h10V0H53l-1 56q-26 7-52 0Z" fill="light-dark(#ffdf9a, #75461d)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="3.3"/>
+            <path d="M19 39q6-13 13 0v15h-13Zm-14 35 6-1m26 13 7 0" fill="none" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2.1"/>
+          </g>
+          <path d="M91 125q23-19 48-7m-39 5 30 13" fill="none" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2.3"/>
+        </g>
+        <g>
+          <title>Snap module</title>
+          <g transform="translate(239 58)">
+            <path d="M0 59L-1 0h10v13h10V0h10v13h10V0H50l-1 59q-25 7-49 0Z" fill="light-dark(#ffdf9a, #75461d)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="3.3"/>
+            <path d="M18 39q6-13 13 0v15h-13Zm-14 35 6-1m25 13 7 0" fill="none" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2.1"/>
+          </g>
+          <path d="M246 119q24 2 29-8m-8 9 2 14" fill="none" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2.2"/>
+        </g>
+        <path d="M42 121l-12-3m16-13-7-10m257-53 8-10m1 20 16-2" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="2.2"/>
+      </g>
+      <g transform="translate(43 407) scale(1)" data-portrait-transform="translate(24 316) scale(0.75)">
+        <text x="0" y="0" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="de">Wir probieren vieles aus.</text>
+        <text x="0" y="0" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="en" opacity="0">We try out many ideas.</text>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(41 88) scale(1)" data-portrait-transform="translate(17 68) scale(0.83)">
+        <path d="M159 57l14 20-9 12 16 15-6 21 15 11-10 22 17 16-9 20" fill="none" stroke="light-dark(#875039, #efb490)" stroke-width="3.5"/>
+        <path d="M176 126l-13 2-8 14-19 5m43-57 14-4 9 6m60 31-10 12 6 13-13 15 8 23" fill="none" stroke="light-dark(#875039, #efb490)" stroke-width="2.3"/>
+        <g>
+          <g data-svg-drop-order="2">
+          <path d="M281 130l16 1 8 9-7 12-15-6Z" fill="light-dark(#ffc679, #9e5725)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2.4"/>
+          <path d="M292 118l10 0m-1 7 9 2M278 154l-6 7" fill="none" stroke="light-dark(#a94b18, #ffb479)" stroke-width="1.7"/>
+          </g>
+        </g>
+        <path d="M300 176l10-6 10 8-6 10-14-2Zm-18 17 7-7 7 8-4 6Z" fill="light-dark(#ffc679, #9e5725)" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2.3"/>
+        <path d="M38 182q3-13 15-11-3-15 9-17 8-1 12 8 12-4 18 8" fill="none" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="1.9"/>
+      </g>
+      <g transform="translate(43 466) scale(1)" data-portrait-transform="translate(24 351) scale(0.75)">
+        <text x="0" y="0" fill="light-dark(#875039, #efb490)" font-size="27" lang="de" font-weight="750">Die Komplexität wächst mit.</text>
+        <text x="0" y="0" fill="light-dark(#875039, #efb490)" font-size="27" lang="en" opacity="0" font-weight="750">Complexity grows with it.</text>
+        <text x="0" y="33" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="de">Die Konstruktion hält kaum noch.</text>
+        <text x="0" y="33" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="en" opacity="0">The structure starts to give way.</text>
+        <text x="0" y="60" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="de">Die Erfahrungen nehmen wir mit.</text>
+        <text x="0" y="60" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="en" opacity="0">We take what we learned with us.</text>
+      </g>
+    </g>
+    <g>
+      <g transform="translate(426 42) scale(1)" data-portrait-transform="translate(24 432) scale(0.81)">
+        <text x="0" y="0" fill="light-dark(#197444, #78ee95)" font-size="31" lang="de" font-weight="750">streamfind · Treehouse</text>
+        <text x="0" y="0" fill="light-dark(#197444, #78ee95)" font-size="31" lang="en" opacity="0" font-weight="750">streamfind · Treehouse</text>
+      </g>
+      <g transform="translate(427 82) scale(1)" data-portrait-transform="translate(20 444) scale(0.78)">
+        <path d="M40 225q64-8 242 1m-219 11q61-2 174 0" fill="none" stroke="light-dark(#197444, #78ee95)" stroke-width="2.4"/>
+        <path d="M15 92q-16-26 12-42 7-23 32-19 18-31 50-17 23-22 52-5 39-21 60 8 43-12 58 22 29-1 36 25 23 25-2 39-9 23-34 19-23 20-53 10L63 142q-38 13-50-14-9-13 2-36Z" fill="light-dark(#a9ec96, #285f40)" stroke="light-dark(#197444, #78ee95)" stroke-width="3.4"/>
+        <path d="M55 91q-16-17 5-31 15-22 42-7 13-19 44-12 19-13 39 3 35-5 48 16 24 0 27 23-5 19-33 23-14 15-36 6L91 121q-25-3-36-30Z" fill="light-dark(#72cd7a, #357d4e)" stroke="light-dark(#197444, #78ee95)" stroke-width="2.1"/>
+        <path d="M119 226q22-18 23-76l-5-49-33-30 6-9 39 29 11 31 21-45 19-20 8 8-29 45-9 35q2 58 30 80-41 12-81 1Z" fill="light-dark(#f2be89, #78492e)" stroke="light-dark(#875039, #efb490)" stroke-width="3"/>
+        <path d="M155 143q4 35-7 66m13-24q3 21 10 30m-21-99-9-17" fill="none" stroke="light-dark(#875039, #efb490)" stroke-width="2.2"/>
+        <path d="M62 164q86-4 191-1l-1 13q-112 5-190 0Z" fill="light-dark(#f2be89, #78492e)" stroke="light-dark(#875039, #efb490)" stroke-width="3"/>
+        <path d="M79 95q66-1 132 0l1 70-134 0Z" fill="light-dark(#f2be89, #78492e)" stroke="light-dark(#875039, #efb490)" stroke-width="3.6"/>
+        <path d="M78 115l134-1M78 138h134m-132 15h132" fill="none" stroke="light-dark(#875039, #efb490)" stroke-width="1.7"/>
+        <path d="M62 102l56-45 74 1 36 44q-106 5-166 0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="3.5"/>
+        <path d="M78 95l50-28m-14 29 33-27m-8 27 26-28m4 28 17-28m8 26 3-13" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+        <path d="M91 113q24-3 48 0l-1 35q-24 2-47 0Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
+        <path d="M98 140q8 0 13-6l7-10 6 5 8-8" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.3"/>
+        <path d="M155 165l1-49q17-9 35 0v48m-8-27 3-2" fill="none" stroke="light-dark(#875039, #efb490)" stroke-width="2.5"/>
+        <path d="M209 162l25 64m-14-64 25 64m-29-47h11m-6 14h12m-7 14 12-1m-7 14 13-1" fill="none" stroke="light-dark(#875039, #efb490)" stroke-width="2.25"/>
+        <path d="M229 144q14-16 34-8 22 8 40-3" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.4"/>
+        <circle cx="229" cy="144" r="3.5" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+        <circle cx="265" cy="136" r="3.5" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+        <circle cx="304" cy="133" r="4.2" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2"/>
+        <path d="M35 86q8-11 15-8m208-33q11 2 13 9m-216 8q9-7 17-4m196 49q11 3 21-6" fill="none" stroke="light-dark(#197444, #78ee95)" stroke-width="2.15"/>
+      </g>
+      <g transform="translate(426 372) scale(1)" data-portrait-transform="translate(24 657) scale(0.75)">
+        <text x="0" y="0" fill="light-dark(#197444, #78ee95)" font-size="27" lang="de" font-weight="750">Datenpipelines in der Praxis</text>
+        <text x="0" y="0" fill="light-dark(#197444, #78ee95)" font-size="27" lang="en" opacity="0" font-weight="750">Data pipelines in practice</text>
+        <text x="0" y="33" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="de">Ein weiteres Projekt,</text>
+        <text x="0" y="33" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="en" opacity="0">Another project</text>
+        <text x="0" y="60" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="de">aus dem wir lernen.</text>
+        <text x="0" y="60" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="en" opacity="0">we can learn from.</text>
+      </g>
+    </g>
+    <g>
+      <g data-portrait-transform="translate(0 0) scale(0)">
+        <path d="M339 298q20 25 57 25h347q34-1 52-24l20-23" fill="none" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="3.2"/>
+        <path d="M711 281q20 8 33 31 24 25 53-10l20-24" fill="none" stroke="light-dark(#197444, #78ee95)" stroke-width="3.2"/>
+        <path d="M804 279l15-4-1 14" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="3.4"/>
+      </g>
+      <g transform="scale(0)" data-portrait-transform="translate(0 0) scale(1)">
+        <path d="M294 247q58-1 58 40l-1 374q0 26-14 48l-15 24" fill="none" stroke="light-dark(#a24d0c, #ffbf67)" stroke-width="2.5"/>
+        <path d="M279 570q57 0 55 42l-2 68q0 30-13 55" fill="none" stroke="light-dark(#197444, #78ee95)" stroke-width="2.5"/>
+        <path d="M316 727l2 11 11-4" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.6"/>
+      </g>
+      <g transform="translate(826 42) scale(1)" data-portrait-transform="translate(24 748) scale(0.81)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="31" lang="de" font-weight="750">CogniFlow · Stonecastle</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="31" lang="en" opacity="0" font-weight="750">CogniFlow · Stonecastle</text>
+      </g>
+      <g transform="translate(836 88) scale(1)" data-portrait-transform="translate(22 760) scale(0.83)">
+        <path d="M0 218q87 10 274 1" fill="none" stroke="light-dark(#826a9d, #927eb1)" stroke-width="2.1"/>
+        <g transform="translate(9 201)">
+          <path d="M0 0l58 -29h218l-58 29Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.6"/>
+          <path d="M0 0h218v16q-109 2-218 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+          <path d="M218 0l58 -29v16l-58 29Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+          <path d="M223 4l49 -24" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.5"/>
+        </g>
+        <g transform="translate(31 191)">
+          <path d="M0 0q5-6 13-4 6 3-1 7-7 3-12-3Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45"/>
+        </g>
+        <g transform="translate(61 191)">
+          <path d="M0 0q5-6 13-4 6 3-1 7-7 3-12-3Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45"/>
+        </g>
+        <g transform="translate(89 191)">
+          <path d="M0 0q5-6 13-4 6 3-1 7-7 3-12-3Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45"/>
+        </g>
+        <g transform="translate(121 191)">
+          <path d="M0 0q5-6 13-4 6 3-1 7-7 3-12-3Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45"/>
+        </g>
+        <g transform="translate(151 191)">
+          <path d="M0 0q5-6 13-4 6 3-1 7-7 3-12-3Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45"/>
+        </g>
+        <g transform="translate(183 191)">
+          <path d="M0 0q5-6 13-4 6 3-1 7-7 3-12-3Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45"/>
+        </g>
+        <g transform="translate(215 191)">
+          <path d="M0 0q5-6 13-4 6 3-1 7-7 3-12-3Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45"/>
+        </g>
+        <g transform="translate(242 171)">
+          <path d="M0 0q5-6 13-4 6 3-1 7-7 3-12-3Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45"/>
+        </g>
+        <g transform="translate(269 163)">
+          <path d="M0 0q5-6 13-4 6 3-1 7-7 3-12-3Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45"/>
+        </g>
+        <g transform="translate(79 176)">
+          <path d="M0 0q5-6 13-4 6 3-1 7-7 3-12-3Z" fill="light-dark(#fbf8ff, #1b192d)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.45"/>
+        </g>
+        <g data-svg-drop-order="0">
+          <g transform="translate(45 180)">
+            <path d="M0 0l24 -12h51l-24 12Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.6"/>
+            <path d="M0 0h51v16q-25 2-51 0Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.5"/>
+            <path d="M51 0l24 -12v16l-24 12Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.5"/>
+            <path d="M56 4l15 -7" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.5"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="1">
+          <g transform="translate(181 180)">
+            <path d="M0 0l24 -12h45l-24 12Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.6"/>
+            <path d="M0 0h45v16q-22 2-45 0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
+            <path d="M45 0l24 -12v16l-24 12Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
+            <path d="M50 4l15 -7" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.5"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="2">
+          <g transform="translate(84 167)">
+            <path d="M0 0l23 -12h108l-23 11Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.6"/>
+            <path d="M0 0h108v14q-54 2-108 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+            <path d="M108 0l23 -12v14l-23 11Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+            <path d="M113 4l14 -7" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.5"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="3">
+          <g transform="translate(43 157)">
+            <path d="M0 0l22 -11h49l-22 11Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.6"/>
+            <path d="M0 0h49v17q-24 2-49 0Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.5"/>
+            <path d="M49 0l22 -11v17l-22 11Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.5"/>
+            <path d="M54 4l13 -6" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.5"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="4">
+          <g transform="translate(179 157)">
+            <path d="M0 0l22 -11h50l-22 11Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.6"/>
+            <path d="M0 0h50v17q-25 2-50 0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
+            <path d="M50 0l22 -11v17l-22 11Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
+            <path d="M55 4l13 -6" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.5"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="5">
+          <g transform="translate(83 137)">
+            <path d="M0 0l22 -11h46l-22 11Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.6"/>
+            <path d="M0 0h46v18q-23 2-46 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+            <path d="M46 0l22 -11v18l-22 11Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+            <path d="M51 4l13 -6" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.5"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="6">
+          <g transform="translate(148 138)">
+            <path d="M0 0l22 -11h40l-22 11Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.6"/>
+            <path d="M0 0h40v18q-20 2-40 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+            <path d="M40 0l22 -11v18l-22 11Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+            <path d="M45 4l13 -6" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.5"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="7">
+          <g transform="translate(42 133)">
+            <path d="M0 0l24 -12h47l-24 12Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.6"/>
+            <path d="M0 0h47v17q-23 2-47 0Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.5"/>
+            <path d="M47 0l24 -12v17l-24 12Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.5"/>
+            <path d="M52 4l15 -7" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.5"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="8">
+          <g transform="translate(183 133)">
+            <path d="M0 0l21 -11h45l-21 10Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.6"/>
+            <path d="M0 0h45v17q-22 2-45 0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
+            <path d="M45 0l21 -11v17l-21 10Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
+            <path d="M50 4l12 -6" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.5"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="9">
+          <g transform="translate(99 114)">
+            <path d="M0 0l23 -12h80l-23 11Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.6"/>
+            <path d="M0 0h80v20q-40 2-80 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+            <path d="M80 0l23 -12v20l-23 11Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+            <path d="M85 4l14 -7" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.5"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="10">
+          <g transform="translate(40 109)">
+            <path d="M0 0l26 -13h51l-26 13Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.6"/>
+            <path d="M0 0h51v17q-25 2-51 0Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.5"/>
+            <path d="M51 0l26 -13v17l-26 13Z" fill="light-dark(#dceaff, #263f75)" stroke="light-dark(#1f59bf, #91baff)" stroke-width="2.5"/>
+            <path d="M56 4l17 -8" fill="none" stroke="light-dark(#1f59bf, #91baff)" stroke-width="1.5"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="11">
+          <g transform="translate(181 111)">
+            <path d="M0 0l24 -12h51l-24 12Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.6"/>
+            <path d="M0 0h51v16q-25 2-51 0Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
+            <path d="M51 0l24 -12v16l-24 12Z" fill="light-dark(#c8f4f4, #1a505b)" stroke="light-dark(#006e83, #61e3ed)" stroke-width="2.5"/>
+            <path d="M56 4l15 -7" fill="none" stroke="light-dark(#006e83, #61e3ed)" stroke-width="1.5"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="12">
+          <g transform="translate(114 91)">
+            <path d="M0 0l25 -13h53l-25 12Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.6"/>
+            <path d="M0 0h53v19q-26 2-53 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+            <path d="M53 0l25 -13v19l-25 12Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+            <path d="M58 4l16 -8" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.5"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="13">
+          <g transform="translate(102 68)">
+            <path d="M0 0l24 -12h73l-24 12Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.6"/>
+            <path d="M0 0h73v16q-36 2-73 0Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+            <path d="M73 0l24 -12v16l-24 12Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.5"/>
+            <path d="M78 4l15 -7" fill="none" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="1.5"/>
+          </g>
+        </g>
+        <g data-svg-drop-order="14">
+          <path d="M118 66v-12h15v12h12V52h15v13h12v-9h13v13l-12 8-55 1Z" fill="light-dark(#ecdafa, #432f6e)" stroke="light-dark(#673c9f, #d6b1ff)" stroke-width="2.6"/>
+          <path d="M144 51l2-28q23-1 42 13-24 9-42 5" fill="light-dark(#fbd9ec, #623051)" stroke="light-dark(#a33072, #ff9ed2)" stroke-width="2.5"/>
+          <path d="M56 133v-11q5-8 11 0v11m128 2v-11q7-8 13 0v11m-76-18v-14q7-10 13 0v14" fill="none" stroke="light-dark(#302445, #f0e2ff)" stroke-width="2.1"/>
+        </g>
+      </g>
+      <g transform="translate(826 372) scale(1)" data-portrait-transform="translate(24 969) scale(0.75)">
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="27" lang="de" font-weight="750">Von Anfang an mitgedacht</text>
+        <text x="0" y="0" fill="light-dark(#673c9f, #d6b1ff)" font-size="27" lang="en" opacity="0" font-weight="750">Designed in from the start</text>
+        <text x="0" y="33" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="de">Ein gemeinsamer Kern</text>
+        <text x="0" y="33" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="en" opacity="0">A shared core</text>
+        <text x="0" y="60" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="de">und klare Modulgrenzen.</text>
+        <text x="0" y="60" fill="light-dark(#525267, #d9cce9)" font-size="21" lang="en" opacity="0">and clear module boundaries.</text>
+      </g>
+    </g>
+  </g>
+</svg>
