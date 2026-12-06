@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title desc">
+  <title id="title">Wie ähnlich muss m/z sein?</title>
+  <desc id="desc">Dieselben zwei m/z-Schätzwerte stehen einander bei kleiner und großer Unsicherheit gegenüber. Bei kleiner Unsicherheit liegen die Bereiche auseinander, bei großer überlappen sie. Beim Weiterklicken verschwinden die Balken und die beiden Bewertungen. Die Schätzwerte bleiben stehen. Ein Hinweis erklärt, dass Feature-Listen die Unsicherheit häufig nicht angeben.</desc>
+  <style><![CDATA[
+    :root {
+      --ink:#142338; --muted:#465a71; --line:#adbed1; --paper:#f4f7fb;
+      --blue:#004c93; --violet:#702c84; --green:#1d6d56; --gold:#805000; --callout:#e3eef9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink:#f3f7fd; --muted:#c2cfe4; --line:#6a7e98; --paper:#182a43;
+        --blue:#8bc6f3; --violet:#d9b8ee; --green:#8fd2bb; --gold:#ffd284; --callout:#1b3658;
+      }
+    }
+    text { font-family:Aptos,"Segoe UI",Arial,sans-serif; fill:var(--ink); }
+    .heading { font-size:28px; font-weight:750; }
+    .feature,.conclusion { font-size:22px; font-weight:700; }
+    .small { font-size:18px; fill:var(--muted); }
+    .blue { color:var(--blue); fill:var(--blue); }
+    .violet { color:var(--violet); fill:var(--violet); }
+    .gold { fill:var(--gold); }
+    .green { fill:var(--green); }
+    .paper { fill:var(--paper); }
+    .callout { fill:var(--callout); }
+    .axis,.distance,.guide,.interval path { fill:none; stroke-linecap:round; stroke-linejoin:round; }
+    .axis,.distance { stroke:var(--muted); stroke-width:1.8; }
+    .guide { stroke:var(--line); stroke-width:1.5; stroke-dasharray:3 6; }
+    .interval { transform-box:fill-box; transform-origin:center; animation:var(--interval-animation,none); }
+    .interval path { stroke:currentColor; stroke-width:4; }
+    @keyframes reveal { from { transform:scaleX(.08); opacity:0; } to { transform:scaleX(1); opacity:1; } }
+    .on-entry { --interval-animation:reveal 850ms 240ms ease-out both; }
+    .retiring { animation:hide-uncertainty 380ms ease-out both; }
+    .missing-note { animation:show-note 260ms 200ms ease-out both; }
+    @keyframes hide-uncertainty { from { opacity:1; } to { opacity:0; } }
+    @keyframes show-note { from { opacity:0; } to { opacity:1; } }
+    @media (prefers-reduced-motion:reduce) {
+      .interval,.missing-note { animation:none; }
+      .retiring { display:none; }
+    }
+  ]]></style>
+  <view id="stage-1" viewBox="0 522 1128 522"/>
+  <defs>
+    <g id="measurements">
+      <text x="0" y="42" class="heading blue">Zwei Features, gleicher m/z-Abstand</text>
+      <circle cx="720" cy="34" r="7" class="blue"/>
+      <text x="735" y="40" class="small">Schätzwert</text>
+      <g transform="translate(0 86)">
+        <rect width="548" height="330" rx="16" class="paper"/>
+        <path d="M228 101v175 M332 101v175" class="guide"/>
+        <path d="M228 97v14 M228 104h104 M332 97v14" class="distance"/>
+        <text x="280" y="90" text-anchor="middle" class="small">Abstand</text>
+        <path d="M146 277H474m-8 -6 8 6 -8 6" class="axis"/>
+        <text x="484" y="283" class="small">m/z</text>
+        <text x="28" y="206" class="feature blue">Feature A</text>
+        <circle cx="228" cy="199" r="8" class="blue"/>
+        <text x="28" y="263" class="feature violet">Feature B</text>
+        <circle cx="332" cy="256" r="8" class="violet"/>
+
+      </g>
+      <g transform="translate(580 86)">
+        <rect width="548" height="330" rx="16" class="paper"/>
+        <path d="M228 101v175 M332 101v175" class="guide"/>
+        <path d="M228 97v14 M228 104h104 M332 97v14" class="distance"/>
+        <text x="280" y="90" text-anchor="middle" class="small">Abstand</text>
+        <path d="M146 277H474m-8 -6 8 6 -8 6" class="axis"/>
+        <text x="484" y="283" class="small">m/z</text>
+        <text x="28" y="206" class="feature blue">Feature A</text>
+        <circle cx="228" cy="199" r="8" class="blue"/>
+        <text x="28" y="263" class="feature violet">Feature B</text>
+        <circle cx="332" cy="256" r="8" class="violet"/>
+
+      </g>
+    </g>
+    <g id="uncertainty">
+      <path d="M873 34h35m-35 -6v12m35 -12v12" class="distance"/>
+      <text x="922" y="40" class="small">Unsicherheitsbereich</text>
+      <g transform="translate(0 86)">
+        <text x="28" y="45" class="heading">Kleine Unsicherheit</text>
+        <g class="interval blue">
+          <path d="M198 199H258"/>
+          <path d="M198 190v18 M258 190v18"/>
+        </g>
+        <g class="interval violet">
+          <path d="M302 256H362"/>
+          <path d="M302 247v18 M362 247v18"/>
+        </g>
+        <text x="28" y="308" class="conclusion gold">m/z spricht gegen einen Treffer</text>
+      </g>
+      <g transform="translate(580 86)">
+        <text x="28" y="45" class="heading">Große Unsicherheit</text>
+        <g class="interval blue">
+          <path d="M145 199H311"/>
+          <path d="M145 190v18 M311 190v18"/>
+        </g>
+        <g class="interval violet">
+          <path d="M249 256H415"/>
+          <path d="M249 247v18 M415 247v18"/>
+        </g>
+        <text x="28" y="308" class="conclusion green">Die m/z-Werte sind vereinbar</text>
+      </g>
+    </g>
+  </defs>
+  <use href="#measurements"/>
+  <use href="#uncertainty" class="on-entry"/>
+  <g data-stage="1" transform="translate(0 522)">
+    <use href="#measurements"/>
+    <use href="#uncertainty" class="retiring"/>
+    <g class="missing-note">
+      <text x="28" y="131" class="heading">Fall 1</text>
+      <text x="608" y="131" class="heading">Fall 2</text>
+      <rect x="0" y="438" width="1128" height="67" rx="16" class="callout"/>
+      <text x="28" y="479" class="conclusion blue">In Feature-Listen fehlt diese Unsicherheit häufig.</text>
+    </g>
+  </g>
+</svg>

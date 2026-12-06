@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title description">
+  <title id="title">Vielen Dank</title>
+  <desc id="description">Dank an EGLV und Felix Drees für die Einladung sowie an die beteiligten Forschenden. Vortrag von Dr. Gerrit Renner, Analytical Data Science, Instrumentelle Analytische Chemie, Universität Duisburg-Essen.</desc>
+  <style><![CDATA[
+    :root {
+      --ink:#142338;--muted:#465a71;--paper:#f5f8fc;--rule:#cbd7e3;
+      --blue:#004c93;--blue-panel:#e3eef9;--green:#1d6d56;--green-panel:#dff2eb;
+      --violet:#702c84;--violet-panel:#f0e6f6;--gold:#805000;--gold-panel:#fff1d3;
+    }
+    @media(prefers-color-scheme:dark) {
+      :root {
+        --ink:#f3f7fd;--muted:#c2cfe4;--paper:#182a43;--rule:#60748d;
+        --blue:#8bc6f3;--blue-panel:#1b3658;--green:#8fd2bb;--green-panel:#204039;
+        --violet:#d9b8ee;--violet-panel:#38294c;--gold:#ffd284;--gold-panel:#473722;
+      }
+    }
+    text { font-family:Aptos,"Segoe UI",Arial,sans-serif;fill:var(--ink); }
+    .hero { font-size:38px;font-weight:745; }
+    .head { font-size:29px;font-weight:745; }
+    .label { font-size:23px;font-weight:730; }
+    .body { font-size:21px; }
+    .small { font-size:18px; }
+    .foot { font-size:16px; }
+    .strong { font-weight:710; }
+    .muted { fill:var(--muted); }
+    .paper { fill:var(--paper); }
+    .rule { stroke:var(--rule);stroke-width:1.55; }
+    .blue { --accent:var(--blue);--tint:var(--blue-panel); }
+    .green { --accent:var(--green);--tint:var(--green-panel); }
+    .violet { --accent:var(--violet);--tint:var(--violet-panel); }
+    .gold { --accent:var(--gold);--tint:var(--gold-panel); }
+    .paint { fill:var(--accent); }
+    .tint { fill:var(--tint); }
+    .line { fill:none;stroke:var(--accent);stroke-width:3;stroke-linecap:round;stroke-linejoin:round; }
+    .reveal { animation:appear .43s var(--delay,0s) ease both; }
+    .draw { stroke-dasharray:1;animation:draw .86s var(--delay,0s) ease both; }
+    @keyframes appear { from { opacity:0; } }
+    @keyframes draw { from { stroke-dashoffset:1; } }
+    @media(prefers-reduced-motion:reduce) { .reveal,.draw { animation:none; } }
+  ]]></style>
+
+
+  <g class="blue">
+    <rect x="0" y="15" width="1128" height="455" rx="18" class="tint"/>
+    <text x="38" y="81" class="hero paint">Danke für die Einladung</text>
+    <text x="38" y="122" class="label">EGLV Forum Wissen und Felix Drees</text>
+    <path d="M38 157h578" class="rule"/>
+    <text x="38" y="205" class="label paint">Mitwirkende an den gezeigten Arbeiten</text>
+    <text x="38" y="242" class="body">Lotta Hohrenk-Danzouma, Reyhaneh Armin, Maryam Vosough</text>
+    <text x="38" y="276" class="body">Kirsten Purschke, Max Reuschenbach, Daniel Höhn, Vahideh Mahram</text>
+    <text x="38" y="361" class="label">Dr. Gerrit Renner</text>
+    <text x="38" y="395" class="small">Analytical Data Science, Instrumentelle Analytische Chemie</text>
+    <text x="38" y="425" class="small">Universität Duisburg-Essen</text>
+    <path d="M763 167h138q30 0 39-41l10-53 11 109q6 38 22 17l15-27 14 12h70"
+          pathLength="1" class="line draw"/>
+    <path d="M766 281q36-29 72 0t72 0t72 0t72 0M766 317q36-29 72 0t72 0t72 0t72 0"
+          pathLength="1" class="line draw" style="--delay:.32s"/>
+    <path d="M923 213c-12 21-40 44-40 68a40 40 0 0 0 80 0c0-24-28-47-40-68"
+          pathLength="1" class="line draw" style="--delay:.1s"/>
+  </g>
+
+</svg>

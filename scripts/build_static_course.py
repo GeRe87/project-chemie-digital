@@ -46,7 +46,8 @@ def check_python_dependencies():
             raise ValueError(f"Production dependency mismatch: {name}=={expected} required; install scripts/requirements-static-build.txt in an isolated Python environment")
 
 
-def build(offering: str, output: Path, base: str, offline: bool = False, *, collection: bool = False) -> dict:
+def build(offering: str, output: Path, base: str, offline: bool = False, *, collection: bool = False,
+          direct_path: str | None = None) -> dict:
     # Never let old successful evidence authorize a failed new attempt.
     if output.exists() and any(output.iterdir()):
         marker = output / MARKER
@@ -58,6 +59,8 @@ def build(offering: str, output: Path, base: str, offline: bool = False, *, coll
             raise ValueError("Output has unfamiliar changes; evidence invalidated, files preserved")
     (output / MARKER).unlink(missing_ok=True)
     validate_base(base)
+    if direct_path and (not collection or base != "./"):
+        raise ValueError("A direct presentation requires a collection build with relative assets")
     if sys.version_info < (3, 11):
         raise ValueError("Python 3.11+ required")
     check_python_dependencies()
@@ -76,7 +79,10 @@ def build(offering: str, output: Path, base: str, offline: bool = False, *, coll
     spec = importlib.util.spec_from_file_location("offering_generator", generator_path)
     generator = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(generator)
-    artifact = generator.generate_course(offering, **({"collection": True} if collection else {}))
+    options = {"collection": True} if collection else {}
+    if direct_path:
+        options["direct_path"] = direct_path
+    artifact = generator.generate_course(offering, **options)
     output.parent.mkdir(parents=True, exist_ok=True)
     # Only this helper's temporary build is emptied by Vite. Existing Pitch dist
     # and output from other offerings remain untouched.
@@ -110,9 +116,11 @@ def main():
     parser.add_argument("--base", default="/")
     parser.add_argument("--offline", action="store_true", help="Require an already prepared, integrity-verified vendor tree; no downloads")
     parser.add_argument("--collection", action="store_true", help="Select a scientific presentation collection instead of a teaching offering")
+    parser.add_argument("--direct-path", help="Open a single talk directly at this path, e.g. /example/")
     args = parser.parse_args()
     try:
-        build(args.offering_id, output_path(args.out_dir), args.base, args.offline, collection=args.collection)
+        build(args.offering_id, output_path(args.out_dir), args.base, args.offline,
+              collection=args.collection, direct_path=args.direct_path)
         return 0
     except (OSError, ValueError, RuntimeError, subprocess.CalledProcessError) as error:
         print(f"Static course build failed: {error}", file=sys.stderr)

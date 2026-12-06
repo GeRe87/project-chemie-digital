@@ -15,6 +15,11 @@ metadata fields and optional values. There is no invented date, location or logo
 For local authoring, `npm run talks:dev` generates the same semantic manifest and
 starts the shared Pitch Vite app on port 5186; `npm run generate:talks` only generates.
 
+The Talks overview looks up graphical abstracts by the talk's canonical resource
+IRI in `apps/pitch/src/talks-world.ts`. Put the SVG in
+`apps/pitch/public/talks-assets/` and provide an alternative text describing the
+graphic. Talks without artwork use the same card with a title and an open button.
+
 The CogniFlow workshop opens with a title scene, a staged laboratory plan,
 a zoom out to the treatment plant, and a scene showing modular profiles.
 The next four scenes follow one measurement through event matching, execution,
@@ -35,6 +40,13 @@ laboratory PCs and the server into the new layout together. The first PC
 continues into the trigger scene, and the same job/run icon carries through
 execution, workspace outputs and review. The scenes retain standalone artwork
 for static previews.
+
+The CogniFlow Vision deck belongs to its own single-talk collection. It opens
+directly at `/cogniflow-vision/` and has no card or runtime entry in Talks
+Overworld. Build it with `npm run build:cogniflow-vision` and publish the
+contents of `dist/cogniflow-vision` under `cogniflow-vision/` on
+`gh-pages-talks`. Build the Overworld separately and keep the other deployed
+subdirectories. The direct entry requests `noindex`. The link is public.
 
 ## Production build
 

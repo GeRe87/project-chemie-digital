@@ -36,12 +36,18 @@ class PresentationCollectionTest(unittest.TestCase):
             for document in artifact["sceneDocuments"]
         }
         self.assertEqual({
-            "ex:path-talk-cogniflow-workshop-2026": 22,
             "ex:path-talk-microplastics-ted-gc-ms": 29,
             "ex:path-talk-environmental-health-2026": 15,
+            "ex:path-talk-eglv-forum-wissen-2026": 32,
         }, documents)
-        workshop = next(document for document in artifact["sceneDocuments"]
-                        if document["sourcePathId"] == "ex:path-talk-cogniflow-workshop-2026")
+        self.assertNotIn("cogniflow-workshop", R.canonical_json(artifact).lower())
+
+    def test_direct_cogniflow_collection_has_only_the_workshop(self):
+        artifact = P.build_collection_artifact(EX + "cogniflow-vision")
+        self.assertEqual(len(artifact["sceneDocuments"]), 1)
+        workshop = artifact["sceneDocuments"][0]
+        self.assertEqual(workshop["sourcePathId"], "ex:path-talk-cogniflow-workshop-2026")
+        self.assertEqual(len(workshop["scenes"]), 22)
         title = workshop["scenes"][0]["presentationTitle"]
         self.assertEqual(title["title"], "CogniFlow: Introduction and Vision")
         self.assertEqual(title["german"]["title"], "CogniFlow: Einführung und Vision")

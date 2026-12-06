@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title description">
+  <title id="title">Welche Fehler macht das Modell?</title>
+  <desc id="description">Vorläufiger Vergleich des Random Forest mit Fachurteilen anhand direkter, vorbereiteter Profilwerte. Zwei gleich lange Balken zeigen die Modellurteile als Anteile der jeweiligen Gruppe. Petrol markiert korrekte Einstufungen, Orange markiert Fehler. Klick 1: Von 287 fachlich bestätigten Peaks erkannte das Modell 197. Es übersah 90, also 31,4 Prozent. Klick 2: Von 1.232 fachlich als Artefakt bewerteten Profilen erkannte das Modell 1.180 korrekt als kein Peak. 52 hielt es für Peaks, also 4,2 Prozent. Weitere Messserien sollen zeigen, wie stabil beide Fehlerraten sind.</desc>
+  <style><![CDATA[
+    :root {
+      --ink:#142338;--muted:#465a71;--paper:#f5f8fc;--track:#dbe4ee;
+      --blue:#004c93;--blue-panel:#e3eef9;
+      --correct:#005b70;--correct-panel:#dceff3;--error:#a94a00;--error-panel:#fbe9d8;
+    }
+    @media(prefers-color-scheme:dark) {
+      :root {
+        --ink:#f3f7fd;--muted:#c2cfe4;--paper:#182a43;--track:#30455e;
+        --blue:#8bc6f3;--blue-panel:#1b3658;
+        --correct:#78d6e8;--correct-panel:#1d3e4d;--error:#ffae67;--error-panel:#503928;
+      }
+    }
+    text { font-family:Aptos,"Segoe UI",Arial,sans-serif;fill:var(--ink); }
+    .head { font-size:29px;font-weight:745; }
+    .label { font-size:23px;font-weight:730; }
+    .body { font-size:20px; }
+    .small { font-size:18px; }
+    .foot { font-size:16px; }
+    .strong { font-weight:710; }
+    .number { font-size:40px;font-weight:745; }
+    .muted { fill:var(--muted); }
+    .paper { fill:var(--paper); }
+    .track { fill:var(--track); }
+    .blue { --accent:var(--blue);--tint:var(--blue-panel); }
+    .correct { --accent:var(--correct);--tint:var(--correct-panel); }
+    .error { --accent:var(--error);--tint:var(--error-panel); }
+    .paint { fill:var(--accent); }
+    .tint { fill:var(--tint); }
+    .icon { fill:none;stroke:var(--accent);stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round; }
+    .reveal { animation:appear .43s var(--delay,0s) ease both; }
+    .fill-bar { animation:fill-bar .68s ease-out both;transform-box:fill-box;transform-origin:left center; }
+    @keyframes appear { from { opacity:0; } }
+    @keyframes fill-bar { from { transform:scaleX(0); } }
+    @media(prefers-reduced-motion:reduce) { .reveal,.fill-bar { animation:none; } }
+  ]]></style>
+  <view id="stage-1" viewBox="0 522 1128 522"/>
+  <view id="stage-2" viewBox="0 1044 1128 522"/>
+  <defs>
+    <clipPath id="row-1"><rect x="24" y="140" width="696" height="27" rx="9"/></clipPath>
+    <clipPath id="row-2"><rect x="24" y="314" width="696" height="27" rx="9"/></clipPath>
+  </defs>
+
+  <text x="0" y="46" class="head paint blue">Vorläufiger Vergleich mit Fachurteilen</text>
+  <rect x="767" y="31" width="15" height="15" rx="3" class="paint correct"/>
+  <text x="792" y="45" class="small paint correct">Richtig eingestuft</text>
+  <rect x="960" y="31" width="15" height="15" rx="3" class="paint error"/>
+  <text x="985" y="45" class="small paint error">Falsch eingestuft</text>
+  <rect x="0" y="80" width="1128" height="155" rx="15" class="paper"/>
+  <text x="24" y="119" class="label">Fachlich als Peak bewertet</text>
+  <text x="720" y="119" text-anchor="end" class="small muted">287 Profile</text>
+  <rect x="24" y="140" width="696" height="27" rx="9" class="track"/>
+  <rect x="0" y="254" width="1128" height="155" rx="15" class="paper"/>
+  <text x="24" y="293" class="label">Fachlich als Artefakt bewertet</text>
+  <text x="720" y="293" text-anchor="end" class="small muted">1.232 Profile</text>
+  <rect x="24" y="314" width="696" height="27" rx="9" class="track"/>
+  <text x="0" y="506" class="foot muted">Test mit vorbereiteten direkten Profilwerten aus Vahideh Mahrams PhD-Seminar</text>
+  <text x="1128" y="506" text-anchor="end" class="foot muted">Jeder Balken entspricht 100 % seiner Gruppe</text>
+
+  <g transform="translate(0 522)" data-stage="1">
+    <g clip-path="url(#row-1)">
+      <g class="fill-bar">
+        <rect x="24" y="140" width="477.742" height="27" class="paint correct"/>
+        <rect x="501.742" y="140" width="218.258" height="27" class="paint error"/>
+      </g>
+    </g>
+    <g class="reveal" style="--delay:.25s">
+      <text x="24" y="201" class="body paint correct"><tspan class="strong">197</tspan> als Peak eingestuft</text>
+      <text x="720" y="201" text-anchor="end" class="body paint error"><tspan class="strong">90</tspan> als kein Peak eingestuft</text>
+    </g>
+    <g class="error reveal" style="--delay:.46s">
+      <rect x="754" y="101" width="352" height="114" rx="13" class="tint"/>
+      <text x="776" y="147" class="number paint">31,4 %</text>
+      <text x="776" y="184" class="body strong paint">90 Peaks übersehen</text>
+    </g>
+  </g>
+  <g transform="translate(0 1044)" data-stage="2">
+    <g clip-path="url(#row-2)">
+      <g class="fill-bar">
+        <rect x="24" y="314" width="666.623" height="27" class="paint correct"/>
+        <rect x="690.623" y="314" width="29.377" height="27" class="paint error"/>
+      </g>
+    </g>
+    <g class="reveal" style="--delay:.25s">
+      <text x="24" y="375" class="body paint correct"><tspan class="strong">1.180</tspan> als kein Peak eingestuft</text>
+      <text x="720" y="375" text-anchor="end" class="body paint error"><tspan class="strong">52</tspan> als Peak eingestuft</text>
+    </g>
+    <g class="error reveal" style="--delay:.46s">
+      <rect x="754" y="275" width="352" height="114" rx="13" class="tint"/>
+      <text x="776" y="321" class="number paint">4,2 %</text>
+      <text x="776" y="358" class="body strong paint">52 Artefakte als Peak eingestuft</text>
+    </g>
+    <g class="blue reveal" style="--delay:.58s">
+      <rect x="0" y="432" width="1128" height="45" rx="10" class="tint"/>
+      <circle cx="23" cy="452" r="7" class="icon"/>
+      <path d="m28 457 6 6" class="icon"/>
+      <text x="47" y="461" class="body paint">Wie stabil sind beide Fehlerraten in weiteren Messserien?</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title description">
+  <title id="title">Gleiche Rohdaten, andere Feature-Listen</title>
+  <desc id="description">Vergleich von vier Auswertungen derselben LC-HRMS-Daten nach Hohrenk et al. (2020). Der Anteil der Features, die alle vier Programme finden, beträgt in den vollständigen Listen 8 bis 12 Prozent und in den Listen der 100 intensivsten Features jeweils 10 Prozent.</desc>
+  <style><![CDATA[
+  :root {
+    --fg:#142338; --muted:#42536c; --line:#b9c6d8; --paper:#f7faff; --row:#eef3f9;
+    --blue:#004c93; --blue-bg:#e3eef9; --green:#30684e; --green-bg:#e1f1e7;
+    --violet:#782f88; --violet-bg:#f1e8f6; --gold:#784b00; --gold-bg:#fff0d4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fg:#f4f7fd; --muted:#c2d0e6; --line:#637994; --paper:#14233a; --row:#192b43;
+      --blue:#78b8e7; --blue-bg:#172f50; --green:#9bceab; --green-bg:#203f38;
+      --violet:#d0bbea; --violet-bg:#362648; --gold:#feca56; --gold-bg:#443421;
+    }
+  }
+  text { font-family:Aptos,"Segoe UI",Arial,sans-serif; fill:var(--fg); }
+  .center { text-anchor:middle; }
+  .pretitle { font-size:28px; font-weight:750; fill:var(--blue); }
+  .author { font-size:18px; font-weight:750; }
+  .detail { font-size:18px; fill:var(--muted); }
+  .source { font-size:17px; fill:var(--muted); }
+  .table-title { font-size:22px; font-weight:750; fill:var(--blue); }
+  .column { font-size:16px; font-weight:700; fill:var(--muted); }
+  .tool { font-size:22px; font-weight:700; }
+  .value { font-size:25px; font-weight:750; }
+  .surface { fill:var(--surface,var(--paper)); }
+  .accent { fill:var(--accent,var(--blue)); }
+  .connector { fill:none; stroke:var(--line); stroke-width:2.5; stroke-linecap:round; stroke-linejoin:round; }
+  .outline { fill:none; stroke:var(--accent,var(--blue)); stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; }
+  .blue { --accent:var(--blue); --surface:var(--blue-bg); }
+  .green { --accent:var(--green); --surface:var(--green-bg); }
+  .violet { --accent:var(--violet); --surface:var(--violet-bg); }
+  .gold { --accent:var(--gold); --surface:var(--gold-bg); }
+  .data-row { fill:var(--row); }
+  .shared { fill:var(--blue); }
+  .focus { fill:var(--gold-bg); stroke:var(--gold); stroke-width:1.7; }
+  .emphasized { --blue:var(--gold); }
+  .note { font-size:21px; font-weight:750; }
+  .appear { animation:appear .42s ease both; animation-delay:var(--delay,0s); }
+  @keyframes appear { from { opacity:0; } }
+  @media (prefers-reduced-motion: reduce) { .appear { animation:none; } }
+  ]]></style>
+  <view id="stage-1" viewBox="0 522 1128 522"/>
+  <view id="stage-2" viewBox="0 1044 1128 522"/>
+  <view id="stage-3" viewBox="0 1566 1128 522"/>
+  <defs>
+    <clipPath id="table-first-half"><rect x="0" y="150" width="704" height="284"/></clipPath>
+    <clipPath id="portrait-clip"><circle cx="847" cy="35" r="26"/></clipPath>
+    <g id="sheet" class="outline">
+      <path d="M0 0h17l7 7v24H0zM17 0v7h7M5 13h14M5 18h14M5 23h11"/>
+    </g>
+    <g id="header">
+      <text x="0" y="44" class="pretitle">Vier Auswertungen im Vergleich</text>
+      <image x="821" y="9" width="52" height="52" href="data:image/jpeg;base64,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" clip-path="url(#portrait-clip)" preserveAspectRatio="xMidYMid slice"/>
+      <text x="890" y="32" class="author">Lotta Hohrenk-Danzouma</text>
+      <text x="890" y="55" class="detail">Softwarevergleich</text>
+      <path d="M0 78H1128" class="connector"/>
+    </g>
+    <g id="citation">
+      <text x="0" y="512" class="source">Eigene Darstellung, angelehnt an Hohrenk et al. (2020), Abb. 3C und 4C</text>
+      <text x="1128" y="512" class="source" text-anchor="end">DOI 10.1021/acs.analchem.9b04095</text>
+    </g>
+    <g id="table-rows">
+      <text x="22" y="172" class="column">Software</text>
+      <path d="M0 185H1128" class="connector"/>
+      <rect x="0" y="199" width="1128" height="50" rx="8" class="data-row"/>
+      <circle cx="25" cy="224" r="6" class="green accent"/>
+      <text x="44" y="232" class="tool">enviMass</text>
+      <rect x="0" y="257" width="1128" height="50" rx="8" class="data-row"/>
+      <circle cx="25" cy="282" r="6" class="blue accent"/>
+      <text x="44" y="290" class="tool">Compound Discoverer</text>
+      <rect x="0" y="315" width="1128" height="50" rx="8" class="data-row"/>
+      <circle cx="25" cy="340" r="6" class="violet accent"/>
+      <text x="44" y="348" class="tool">MZmine2</text>
+      <rect x="0" y="373" width="1128" height="50" rx="8" class="data-row"/>
+      <circle cx="25" cy="398" r="6" class="gold accent"/>
+      <text x="44" y="406" class="tool">XCMS online</text>
+    </g>
+    <g id="all-lists">
+    <text x="515" y="110" class="table-title center">Vollständige Feature-Listen</text>
+    <text x="515" y="136" class="detail center">6 Fließgewässerproben</text>
+    <text x="410" y="172" class="column center">Nur dieses Programm</text>
+    <text x="620" y="172" class="column center">In allen vier</text>
+    </g>
+    <g id="all-lists-values">
+      <text x="410" y="233" class="value center">38 %</text>
+      <text x="620" y="233" class="value shared center">8 %</text>
+      <text x="410" y="291" class="value center">47 %</text>
+      <text x="620" y="291" class="value shared center">8 %</text>
+      <text x="410" y="349" class="value center">42 %</text>
+      <text x="620" y="349" class="value shared center">9 %</text>
+      <text x="410" y="407" class="value center">54 %</text>
+      <text x="620" y="407" class="value shared center">12 %</text>
+    </g>
+    <g id="top-lists">
+    <text x="925" y="110" class="table-title center">100 intensivste Features</text>
+    <text x="925" y="136" class="detail center">6 Fließgewässer- und 3 Ablaufproben</text>
+    <text x="817" y="172" class="column center">Nur dieses Programm</text>
+    <text x="1031" y="172" class="column center">In allen vier</text>
+    </g>
+    <g id="top-lists-values">
+      <text x="817" y="233" class="value center">32 %</text>
+      <text x="1031" y="233" class="value shared center">10 %</text>
+      <text x="817" y="291" class="value center">29 %</text>
+      <text x="1031" y="291" class="value shared center">10 %</text>
+      <text x="817" y="349" class="value center">42 %</text>
+      <text x="1031" y="349" class="value shared center">10 %</text>
+      <text x="817" y="407" class="value center">44 %</text>
+      <text x="1031" y="407" class="value shared center">10 %</text>
+    </g>
+  </defs>
+  <use href="#header"/>
+  <g class="blue">
+    <rect x="22" y="218" width="252" height="115" rx="11" class="surface"/>
+    <use href="#sheet" x="47" y="259"/>
+    <text x="91" y="269" class="tool">Rohdateien</text>
+    <text x="91" y="299" class="detail">Wasserproben</text>
+  </g>
+  <path d="M274 276H341M341 148V404" class="connector"/>
+  <text x="444" y="110" class="column">Software zur Datenprozessierung</text>
+  <text x="1040" y="110" class="column" text-anchor="end">Ergebnis je Programm</text>
+  <g class="green appear" style="--delay:0.00s">
+    <path d="M341 148H416m-8 -7l8 7l-8 7" class="connector"/>
+    <rect x="424" y="123" width="405" height="50" rx="9" class="surface"/>
+    <circle cx="449" cy="148" r="6" class="accent"/>
+    <text x="472" y="156" class="tool">enviMass</text>
+    <path d="M839 148H896m-8 -7l8 7l-8 7" class="connector"/>
+    <use href="#sheet" x="917" y="133"/>
+    <text x="956" y="155" class="detail">Feature-Liste</text>
+  </g>
+  <g class="blue appear" style="--delay:0.09s">
+    <path d="M341 233H416m-8 -7l8 7l-8 7" class="connector"/>
+    <rect x="424" y="208" width="405" height="50" rx="9" class="surface"/>
+    <circle cx="449" cy="233" r="6" class="accent"/>
+    <text x="472" y="241" class="tool">Compound Discoverer</text>
+    <path d="M839 233H896m-8 -7l8 7l-8 7" class="connector"/>
+    <use href="#sheet" x="917" y="218"/>
+    <text x="956" y="240" class="detail">Feature-Liste</text>
+  </g>
+  <g class="violet appear" style="--delay:0.18s">
+    <path d="M341 318H416m-8 -7l8 7l-8 7" class="connector"/>
+    <rect x="424" y="293" width="405" height="50" rx="9" class="surface"/>
+    <circle cx="449" cy="318" r="6" class="accent"/>
+    <text x="472" y="326" class="tool">MZmine2</text>
+    <path d="M839 318H896m-8 -7l8 7l-8 7" class="connector"/>
+    <use href="#sheet" x="917" y="303"/>
+    <text x="956" y="325" class="detail">Feature-Liste</text>
+  </g>
+  <g class="gold appear" style="--delay:0.27s">
+    <path d="M341 403H416m-8 -7l8 7l-8 7" class="connector"/>
+    <rect x="424" y="378" width="405" height="50" rx="9" class="surface"/>
+    <circle cx="449" cy="403" r="6" class="accent"/>
+    <text x="472" y="411" class="tool">XCMS online</text>
+    <path d="M839 403H896m-8 -7l8 7l-8 7" class="connector"/>
+    <use href="#sheet" x="917" y="388"/>
+    <text x="956" y="410" class="detail">Feature-Liste</text>
+  </g>
+  <text x="424" y="461" class="note">Algorithmen und Filterschritte unterscheiden sich.</text>
+  <use href="#citation"/>
+  <g transform="translate(0 522)">
+    <use href="#header"/>
+    <use href="#table-rows" clip-path="url(#table-first-half)"/>
+    <use href="#all-lists"/>
+    <use href="#all-lists-values"/>
+    <rect x="727" y="209" width="400" height="99" rx="10" class="blue surface"/>
+    <text x="742" y="246" class="note">Bezugsgröße je Zeile</text>
+    <text x="742" y="277" class="detail">Feature-Liste des jeweiligen Programms</text>
+    <use href="#citation"/>
+  </g>
+  <g transform="translate(0 1044)">
+    <use href="#header"/>
+    <use href="#table-rows"/>
+    <use href="#all-lists"/>
+    <use href="#top-lists"/>
+    <use href="#all-lists-values"/>
+    <use href="#top-lists-values"/>
+    <text x="0" y="465" class="detail">Prozentwerte beziehen sich jeweils auf die Liste des Programms in derselben Zeile.</text>
+    <use href="#citation"/>
+  </g>
+  <g transform="translate(0 1566)">
+    <use href="#header"/>
+    <use href="#table-rows"/>
+    <use href="#all-lists"/>
+    <use href="#top-lists"/>
+    <g class="appear">
+      <rect x="557" y="149" width="126" height="281" rx="8" class="focus"/>
+      <rect x="968" y="149" width="126" height="281" rx="8" class="focus"/>
+      <text x="620" y="172" class="column center">In allen vier</text>
+      <text x="1031" y="172" class="column center">In allen vier</text>
+    </g>
+    <use href="#all-lists-values" class="emphasized"/>
+    <use href="#top-lists-values" class="emphasized"/>
+    <text x="0" y="466" class="note">Unterschiede bei Replikat- und Blindprobenfiltern spielten eine Rolle.</text>
+    <use href="#citation"/>
+  </g>
+</svg>

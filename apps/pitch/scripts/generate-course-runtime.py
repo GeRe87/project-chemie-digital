@@ -22,7 +22,8 @@ CHEMOMETRICS_OFFERING = (
 )
 
 
-def generate_course(offering_id: str, *, language: str = "en", collection: bool = False) -> dict:
+def generate_course(offering_id: str, *, language: str = "en", collection: bool = False,
+                    direct_path: str | None = None) -> dict:
     from presentation_collection import build_collection_artifact
     builder = build_collection_artifact if collection else RUNTIME.build_offering_artifact
     base_artifact = builder(
@@ -35,6 +36,9 @@ def generate_course(offering_id: str, *, language: str = "en", collection: bool 
         base_artifact["sceneDocuments"],
         dataset,
     )
+    if direct_path is not None and (not collection or len(artifact["sceneDocuments"]) != 1
+                                    or not re.fullmatch(r"/[a-z0-9]+(?:-[a-z0-9]+)*/", direct_path)):
+        raise ValueError("A direct path requires a single-talk collection and a lowercase path segment")
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(RUNTIME.canonical_json(artifact), encoding="utf-8", newline="\n")
     # Disposable per-level transports. The world manifest contains identities,
@@ -63,6 +67,9 @@ def generate_course(offering_id: str, *, language: str = "en", collection: bool 
     # preparation idempotent instead of accumulating identical world markers.
     shell = re.sub(r'\s*<meta name="pitch-course-world" content="enabled"\s*/>', '', shell)
     shell = re.sub(r'\s*<link data-pcd-collection-icon="true"[^>]*>', '', shell)
+    shell = re.sub(r'\s*<(?:base|meta) data-pcd-direct-talk="true"[^>]*>', '', shell)
+    if direct_path:
+        shell = shell.replace("</head>", '<meta data-pcd-direct-talk="true" name="robots" content="noindex" />\n</head>')
     if collection:
         shell = shell.replace('</head>', '<link data-pcd-collection-icon="true" rel="icon" href="data:," />\n</head>')
     shell = shell.replace('</head>', '<meta name="pitch-course-world" content="enabled" />\n  </head>')
@@ -83,6 +90,8 @@ def generate_course(offering_id: str, *, language: str = "en", collection: bool 
     if collection:
         shell = shell.replace("Open static course content", "Open static presentation content")
         shell = shell.replace("Zur Präsentation springen", "Skip to presentation")
+    if direct_path:
+        shell = shell.replace("</head>", f'<base data-pcd-direct-talk="true" href="{direct_path}" />\n</head>')
     RUNTIME.PITCH_INDEX.write_text(shell, encoding="utf-8", newline="\n")
     return artifact
 

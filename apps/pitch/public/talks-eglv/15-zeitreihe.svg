@@ -1,0 +1,469 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title desc">
+<title id="title">Unbekannte Signale im Netz</title>
+<desc id="desc">Drei schematische Sieben-Tage-Profile von E11. Klick 1 vergleicht nacheinander je zwei Kurven und schreibt ihren Korrelationsabstand in eine Tabelle. Danach werden die drei Tabellenzeilen einzeln hervorgehoben, und jede Zeile erzeugt eine Kante zwischen den entsprechenden Markern. Klick 2 ergänzt Un-47, Klick 3 ergänzt das isolierte Signal Un-69, Klick 4 öffnet einen schematischen Ausschnitt des größeren Studiennetzes.</desc>
+<style><![CDATA[
+  :root {
+    --ink:#142338; --muted:#465a71; --grid:#bac8d7; --blue:#004c93; --blue-panel:#e3eef9;
+    --green:#1d6d56; --green-panel:#dff2eb; --violet:#702c84; --violet-panel:#f0e6f6;
+    --gold:#805000; --gold-panel:#fff1d3; --paper:#f7f9fd;
+  }
+  @media (prefers-color-scheme:dark) {
+    :root {
+      --ink:#f3f7fd; --muted:#c2cfe4; --grid:#6a7e98; --blue:#8bc6f3; --blue-panel:#1b3658;
+      --green:#8fd2bb; --green-panel:#204039; --violet:#d9b8ee; --violet-panel:#38294c;
+      --gold:#ffd284; --gold-panel:#473722; --paper:#182a43;
+    }
+  }
+  text { font-family:Aptos,"Segoe UI",Arial,sans-serif; fill:var(--ink); }
+  .title { font-size:30px; font-weight:750; }
+  .head { font-size:25px; font-weight:750; }
+  .label { font-size:21px; font-weight:730; }
+  .caption { font-size:20px; }
+  .small { font-size:17px; fill:var(--muted); }
+  .footnote { font-size:17px; fill:var(--muted); }
+  .blue { fill:var(--blue); } .green { fill:var(--green); } .violet { fill:var(--violet); } .gold { fill:var(--gold); }
+  .blue-panel { fill:var(--blue-panel); } .green-panel { fill:var(--green-panel); }
+  .violet-panel { fill:var(--violet-panel); } .gold-panel { fill:var(--gold-panel); } .paper { fill:var(--paper); }
+  .pipe,.stream,.blue-line,.green-line,.gold-line,.violet-line,.axis,.icon,.unknown-edge { fill:none; stroke-linecap:round; stroke-linejoin:round; }
+  .pipe { stroke:var(--blue); stroke-width:9; opacity:.28; }
+  .stream { stroke:var(--blue); stroke-width:3.2; stroke-dasharray:4 34; animation:flow 1.8s linear infinite; }
+  .blue-line { stroke:var(--blue); stroke-width:3.5; }
+  .green-line { stroke:var(--green); stroke-width:3.5; }
+  .gold-line,.unknown-edge { stroke:var(--gold); stroke-width:3.5; }
+  .violet-line { stroke:var(--violet); stroke-width:3.5; }
+  .unknown-edge { stroke-dasharray:7 6; }
+  .axis { stroke:var(--grid); stroke-width:1.5; }
+  .icon { stroke:var(--blue); stroke-width:3; }
+  .sample-site { fill:var(--paper); stroke-width:3; }
+  .sample-direct { stroke:var(--green); } .sample-in { stroke:var(--gold); }
+  .draw { stroke-dasharray:1; animation:draw .85s ease both; }
+  .show { animation:show .48s ease both; }
+  .node-text { fill:var(--paper); font-size:17px; font-weight:760; }
+  @keyframes flow { to { stroke-dashoffset:-38; } }
+  @keyframes draw { from { stroke-dashoffset:1; } }
+  @keyframes show { from { opacity:0; } }
+  @media (prefers-reduced-motion:reduce) {
+    .stream,.draw,.show { animation:none; }
+  }
+
+  .edge-guide { fill:none;stroke:var(--violet);stroke-width:1.8;stroke-linecap:round; }
+  .edge-anchor { fill:var(--paper);stroke:var(--violet);stroke-width:1.8; }
+  .network-canvas { fill:#fff; } .red { fill:#9b365e; } .red-panel { fill:#fae5ef; }
+  .red-line { fill:none;stroke:#9b365e; } .network-thin { stroke-width:2.35; }
+  .network-bridge { fill:none;stroke:var(--muted);stroke-width:2;opacity:.68; }
+  .network-link { fill:var(--muted); }
+  .network-ring { fill:var(--paper);stroke:var(--gold);stroke-width:3.4; }
+  @media(prefers-color-scheme:dark) {
+    .network-canvas { fill:#0c1728; } .red { fill:#f3a4c3; }
+    .red-panel { fill:#48263d; } .red-line { stroke:#f3a4c3; }
+  }
+
+
+  .compact-card { transform-origin:0 0; animation:compact-card .88s ease-in-out both; }
+  .compare-phase { animation:compare-phase 7.1s linear both; }
+  .appear { animation:show var(--duration) var(--delay) ease both; }
+  .compare-pair { animation:compare-pair var(--duration) var(--delay) linear both; }
+  .compare-outline,.read-row,.chip { fill:none;stroke-width:2.7; }
+  .chip { fill:var(--violet-panel);stroke:var(--violet);stroke-width:1.6; }
+  .compare-outline.blue { stroke:var(--blue); } .compare-outline.violet { stroke:var(--violet); }
+  .compare-outline.green { stroke:var(--green); } .read-row { stroke:var(--violet); }
+  .compare-trace { stroke-dasharray:1; animation:draw .59s calc(var(--delay) + .19s) ease both; }
+  .travel-value { animation:travel-value var(--duration) var(--delay) linear both; }
+  .read-active { animation:compare-pair var(--duration) var(--delay) linear both; }
+  .edge-draw { stroke-dasharray:1;animation:draw var(--duration) var(--delay) ease both; }
+  .edge-ready { animation:show .12s var(--delay) ease both; }
+  @keyframes compact-card { to { transform:translate(var(--dx),51px) scale(.622); } }
+  @keyframes compare-phase { 0%,88% { opacity:1; } 100% { opacity:0; } }
+  @keyframes compare-pair { 0%,100% { opacity:0; } 14%,86% { opacity:1; } }
+  @keyframes travel-value { 0%,100% { opacity:0; } 15%,88% { opacity:1; } }
+  @media(prefers-reduced-motion:reduce) {
+    .compare-phase,.compare-pair,.travel-value,.read-active { display:none; }
+    .appear,.edge-ready,.edge-draw { animation:none;stroke-dasharray:none; }
+  }
+]]></style>
+<view id="stage-1" viewBox="0 522 1128 522"/>
+<view id="stage-2" viewBox="0 1044 1128 522"/>
+<view id="stage-3" viewBox="0 1566 1128 522"/>
+<view id="stage-4" viewBox="0 2088 1128 522"/>
+<text x="0" y="46" text-anchor="start" class="title blue">Drei Zeitprofile aus Betrieb E11</text>
+<text x="0" y="506" text-anchor="start" class="footnote">Schematische Profile und Beispielwerte · Netzprinzip nach Armin et al. (2025)</text>
+<g class="" transform="translate(0 0)" >
+<rect x="0" y="87" width="348" height="258" rx="16" class="paper"/>
+<text x="22" y="126" text-anchor="start" class="head blue">E11-Marker 1</text>
+<text x="22" y="155" text-anchor="start" class="small">Relative Intensität</text>
+<path d="M24 173v120h298 M24 233h298" class="axis" />
+<path d="M25 229.1L74 240.46L123 224.84L172 195.02L221 207.8L270 217.74L319 182.24" class="blue-line" />
+<circle cx="25" cy="229.1" r="5" class="blue"/>
+<circle cx="74" cy="240.46" r="5" class="blue"/>
+<circle cx="123" cy="224.84" r="5" class="blue"/>
+<circle cx="172" cy="195.02" r="5" class="blue"/>
+<circle cx="221" cy="207.8" r="5" class="blue"/>
+<circle cx="270" cy="217.74" r="5" class="blue"/>
+<circle cx="319" cy="182.24" r="5" class="blue"/>
+<text x="24" y="321" text-anchor="start" class="small">Tag 1</text>
+<text x="324" y="321" text-anchor="end" class="small">Tag 7</text>
+</g>
+<g class="" transform="translate(390 0)" >
+<rect x="0" y="87" width="348" height="258" rx="16" class="paper"/>
+<text x="22" y="126" text-anchor="start" class="head violet">E11-Marker 2</text>
+<text x="22" y="155" text-anchor="start" class="small">Relative Intensität</text>
+<path d="M24 173v120h298 M24 233h298" class="axis" />
+<path d="M25 222L74 237.62L123 220.58L172 200.7L221 199.28L270 219.16L319 175.14" class="violet-line" />
+<circle cx="25" cy="222" r="5" class="violet"/>
+<circle cx="74" cy="237.62" r="5" class="violet"/>
+<circle cx="123" cy="220.58" r="5" class="violet"/>
+<circle cx="172" cy="200.7" r="5" class="violet"/>
+<circle cx="221" cy="199.28" r="5" class="violet"/>
+<circle cx="270" cy="219.16" r="5" class="violet"/>
+<circle cx="319" cy="175.14" r="5" class="violet"/>
+<text x="24" y="321" text-anchor="start" class="small">Tag 1</text>
+<text x="324" y="321" text-anchor="end" class="small">Tag 7</text>
+</g>
+<g class="" transform="translate(780 0)" >
+<rect x="0" y="87" width="348" height="258" rx="16" class="paper"/>
+<text x="22" y="126" text-anchor="start" class="head green">E11-Marker 3</text>
+<text x="22" y="155" text-anchor="start" class="small">Relative Intensität</text>
+<path d="M24 173v120h298 M24 233h298" class="axis" />
+<path d="M25 220.58L74 234.78L123 216.32L172 187.92L221 212.06L270 212.06L319 180.82" class="green-line" />
+<circle cx="25" cy="220.58" r="5" class="green"/>
+<circle cx="74" cy="234.78" r="5" class="green"/>
+<circle cx="123" cy="216.32" r="5" class="green"/>
+<circle cx="172" cy="187.92" r="5" class="green"/>
+<circle cx="221" cy="212.06" r="5" class="green"/>
+<circle cx="270" cy="212.06" r="5" class="green"/>
+<circle cx="319" cy="180.82" r="5" class="green"/>
+<text x="24" y="321" text-anchor="start" class="small">Tag 1</text>
+<text x="324" y="321" text-anchor="end" class="small">Tag 7</text>
+</g>
+<g class="" transform="translate(0 522)" data-stage="1">
+<rect x="0" y="0" width="1128" height="522" rx="0" class="network-canvas"/>
+<text x="0" y="46" text-anchor="start" class="title blue">Vom Profilabstand zur Kante</text>
+<text x="0" y="510" text-anchor="start" class="footnote">Schematische Profile und Beispielwerte · Netzprinzip nach Armin et al. (2025)</text>
+<g class="compare-phase" >
+<g class="" transform="translate(0 0)" >
+<g class="compact-card" style="--dx:6px">
+<rect x="0" y="87" width="348" height="258" rx="16" class="paper"/>
+<text x="22" y="126" text-anchor="start" class="head blue">E11-Marker 1</text>
+<text x="22" y="155" text-anchor="start" class="small">Relative Intensität</text>
+<path d="M24 173v120h298 M24 233h298" class="axis" />
+<path d="M25 229.1L74 240.46L123 224.84L172 195.02L221 207.8L270 217.74L319 182.24" class="blue-line" />
+<circle cx="25" cy="229.1" r="5" class="blue"/>
+<circle cx="74" cy="240.46" r="5" class="blue"/>
+<circle cx="123" cy="224.84" r="5" class="blue"/>
+<circle cx="172" cy="195.02" r="5" class="blue"/>
+<circle cx="221" cy="207.8" r="5" class="blue"/>
+<circle cx="270" cy="217.74" r="5" class="blue"/>
+<circle cx="319" cy="182.24" r="5" class="blue"/>
+<text x="24" y="321" text-anchor="start" class="small">Tag 1</text>
+<text x="324" y="321" text-anchor="end" class="small">Tag 7</text>
+</g>
+</g>
+<g class="" transform="translate(390 0)" >
+<g class="compact-card" style="--dx:-140px">
+<rect x="0" y="87" width="348" height="258" rx="16" class="paper"/>
+<text x="22" y="126" text-anchor="start" class="head violet">E11-Marker 2</text>
+<text x="22" y="155" text-anchor="start" class="small">Relative Intensität</text>
+<path d="M24 173v120h298 M24 233h298" class="axis" />
+<path d="M25 222L74 237.62L123 220.58L172 200.7L221 199.28L270 219.16L319 175.14" class="violet-line" />
+<circle cx="25" cy="222" r="5" class="violet"/>
+<circle cx="74" cy="237.62" r="5" class="violet"/>
+<circle cx="123" cy="220.58" r="5" class="violet"/>
+<circle cx="172" cy="200.7" r="5" class="violet"/>
+<circle cx="221" cy="199.28" r="5" class="violet"/>
+<circle cx="270" cy="219.16" r="5" class="violet"/>
+<circle cx="319" cy="175.14" r="5" class="violet"/>
+<text x="24" y="321" text-anchor="start" class="small">Tag 1</text>
+<text x="324" y="321" text-anchor="end" class="small">Tag 7</text>
+</g>
+</g>
+<g class="" transform="translate(780 0)" >
+<g class="compact-card" style="--dx:-286px">
+<rect x="0" y="87" width="348" height="258" rx="16" class="paper"/>
+<text x="22" y="126" text-anchor="start" class="head green">E11-Marker 3</text>
+<text x="22" y="155" text-anchor="start" class="small">Relative Intensität</text>
+<path d="M24 173v120h298 M24 233h298" class="axis" />
+<path d="M25 220.58L74 234.78L123 216.32L172 187.92L221 212.06L270 212.06L319 180.82" class="green-line" />
+<circle cx="25" cy="220.58" r="5" class="green"/>
+<circle cx="74" cy="234.78" r="5" class="green"/>
+<circle cx="123" cy="216.32" r="5" class="green"/>
+<circle cx="172" cy="187.92" r="5" class="green"/>
+<circle cx="221" cy="212.06" r="5" class="green"/>
+<circle cx="270" cy="212.06" r="5" class="green"/>
+<circle cx="319" cy="180.82" r="5" class="green"/>
+<text x="24" y="321" text-anchor="start" class="small">Tag 1</text>
+<text x="324" y="321" text-anchor="end" class="small">Tag 7</text>
+</g>
+</g>
+</g>
+<g class="appear" style="--delay:0.65s;--duration:0.35s" >
+<rect x="753" y="78" width="375" height="357" rx="16" class="paper"/>
+<text x="776" y="115" text-anchor="start" class="head violet">Abstandstabelle</text>
+<text x="776" y="144" text-anchor="start" class="small">Kleine Werte stehen für ähnliche Profile.</text>
+<text x="776" y="169" text-anchor="start" class="small">Abstand: 1 minus Pearson-Korrelation</text>
+<path d="M776 186h328" class="axis" />
+<text x="776" y="211" text-anchor="start" class="small">Markerpaar</text>
+<text x="1096" y="211" text-anchor="end" class="small">Abstand</text>
+<path d="M776 265h328" class="axis" />
+<path d="M776 309h328" class="axis" />
+<path d="M776 353h328" class="axis" />
+</g>
+<g class="compare-pair" style="--delay:1.05s;--duration:1.68s" >
+<rect x="6" y="289" width="707" height="178" rx="14" class="paper"/>
+<text x="27" y="322" text-anchor="start" class="label violet">Marker 1 und 2 im Vergleich</text>
+<path d="M31 345v93h630  M31 391h630" class="axis" />
+<rect x="6" y="105" width="217" height="162" rx="10" class="compare-outline blue"/>
+<path d="M38 388.5L140 397.3L242 385.2L344 362.1L446 372L548 379.7L650 352.2" class="blue-line compare-trace" pathLength="1"/>
+<rect x="250" y="105" width="217" height="162" rx="10" class="compare-outline violet"/>
+<path d="M38 383L140 395.1L242 381.9L344 366.5L446 365.4L548 380.8L650 346.7" class="violet-line compare-trace" pathLength="1"/>
+</g>
+<g class="travel-value" style="--delay:1.15s;--duration:0.45s" >
+<animateMotion begin="1.15s" dur="0.45s" path="M114 259 Q114 285 300 306" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".33 0 .58 1" fill="freeze"/>
+<circle cx="0" cy="0" r="6.6" class="blue"/>
+</g>
+<g class="travel-value" style="--delay:1.15s;--duration:0.45s" >
+<animateMotion begin="1.15s" dur="0.45s" path="M358 259 Q358 285 419 306" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".33 0 .58 1" fill="freeze"/>
+<circle cx="0" cy="0" r="6.6" class="violet"/>
+</g>
+<g class="travel-value" style="--delay:1.94s;--duration:0.61s" >
+<animateMotion begin="1.94s" dur="0.61s" path="M661 325 C722 326 817 241 1064 241" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".33 0 .58 1" fill="freeze"/>
+<rect x="-34" y="-17" width="68" height="34" rx="10" class="violet-panel chip"/>
+<text x="0" y="7" text-anchor="middle" class="small violet">0,03</text>
+</g>
+<g class="appear distance-row" style="--delay:2.55s;--duration:0.19s" data-distance-pair="1-2">
+<rect x="772" y="222" width="334" height="38" rx="8" class="violet-panel"/>
+<text x="784" y="247" text-anchor="start" class="caption">Marker 1 ↔ 2</text>
+<text x="1096" y="247" text-anchor="end" class="label violet">0,03</text>
+</g>
+<g class="compare-pair" style="--delay:2.85s;--duration:1.68s" >
+<rect x="6" y="289" width="707" height="178" rx="14" class="paper"/>
+<text x="27" y="322" text-anchor="start" class="label violet">Marker 1 und 3 im Vergleich</text>
+<path d="M31 345v93h630  M31 391h630" class="axis" />
+<rect x="6" y="105" width="217" height="162" rx="10" class="compare-outline blue"/>
+<path d="M38 388.5L140 397.3L242 385.2L344 362.1L446 372L548 379.7L650 352.2" class="blue-line compare-trace" pathLength="1"/>
+<rect x="494" y="105" width="217" height="162" rx="10" class="compare-outline green"/>
+<path d="M38 381.9L140 392.9L242 378.6L344 356.6L446 375.3L548 375.3L650 351.1" class="green-line compare-trace" pathLength="1"/>
+</g>
+<g class="travel-value" style="--delay:2.95s;--duration:0.45s" >
+<animateMotion begin="2.95s" dur="0.45s" path="M114 259 Q114 285 300 306" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".33 0 .58 1" fill="freeze"/>
+<circle cx="0" cy="0" r="6.6" class="blue"/>
+</g>
+<g class="travel-value" style="--delay:2.95s;--duration:0.45s" >
+<animateMotion begin="2.95s" dur="0.45s" path="M602 259 Q602 285 419 306" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".33 0 .58 1" fill="freeze"/>
+<circle cx="0" cy="0" r="6.6" class="green"/>
+</g>
+<g class="travel-value" style="--delay:3.74s;--duration:0.61s" >
+<animateMotion begin="3.74s" dur="0.61s" path="M661 325 C722 326 817 285 1064 285" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".33 0 .58 1" fill="freeze"/>
+<rect x="-34" y="-17" width="68" height="34" rx="10" class="violet-panel chip"/>
+<text x="0" y="7" text-anchor="middle" class="small violet">0,02</text>
+</g>
+<g class="appear distance-row" style="--delay:4.35s;--duration:0.19s" data-distance-pair="1-3">
+<rect x="772" y="266" width="334" height="38" rx="8" class="violet-panel"/>
+<text x="784" y="291" text-anchor="start" class="caption">Marker 1 ↔ 3</text>
+<text x="1096" y="291" text-anchor="end" class="label violet">0,02</text>
+</g>
+<g class="compare-pair" style="--delay:4.65s;--duration:1.68s" >
+<rect x="6" y="289" width="707" height="178" rx="14" class="paper"/>
+<text x="27" y="322" text-anchor="start" class="label violet">Marker 2 und 3 im Vergleich</text>
+<path d="M31 345v93h630  M31 391h630" class="axis" />
+<rect x="250" y="105" width="217" height="162" rx="10" class="compare-outline violet"/>
+<path d="M38 383L140 395.1L242 381.9L344 366.5L446 365.4L548 380.8L650 346.7" class="violet-line compare-trace" pathLength="1"/>
+<rect x="494" y="105" width="217" height="162" rx="10" class="compare-outline green"/>
+<path d="M38 381.9L140 392.9L242 378.6L344 356.6L446 375.3L548 375.3L650 351.1" class="green-line compare-trace" pathLength="1"/>
+</g>
+<g class="travel-value" style="--delay:4.75s;--duration:0.45s" >
+<animateMotion begin="4.75s" dur="0.45s" path="M358 259 Q358 285 300 306" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".33 0 .58 1" fill="freeze"/>
+<circle cx="0" cy="0" r="6.6" class="violet"/>
+</g>
+<g class="travel-value" style="--delay:4.75s;--duration:0.45s" >
+<animateMotion begin="4.75s" dur="0.45s" path="M602 259 Q602 285 419 306" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".33 0 .58 1" fill="freeze"/>
+<circle cx="0" cy="0" r="6.6" class="green"/>
+</g>
+<g class="travel-value" style="--delay:5.54s;--duration:0.61s" >
+<animateMotion begin="5.54s" dur="0.61s" path="M661 325 C722 326 817 329 1064 329" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".33 0 .58 1" fill="freeze"/>
+<rect x="-34" y="-17" width="68" height="34" rx="10" class="violet-panel chip"/>
+<text x="0" y="7" text-anchor="middle" class="small violet">0,09</text>
+</g>
+<g class="appear distance-row" style="--delay:6.15s;--duration:0.19s" data-distance-pair="2-3">
+<rect x="772" y="310" width="334" height="38" rx="8" class="violet-panel"/>
+<text x="784" y="335" text-anchor="start" class="caption">Marker 2 ↔ 3</text>
+<text x="1096" y="335" text-anchor="end" class="label violet">0,09</text>
+</g>
+<g class="appear" style="--delay:6.45s;--duration:0.55s" >
+<rect x="0" y="78" width="730" height="360" rx="16" class="paper"/>
+<rect x="25" y="104" width="406" height="308" rx="16" class="blue-panel"/>
+<text x="50" y="140" text-anchor="start" class="head blue">Betrieb E11</text>
+<text x="50" y="170" text-anchor="start" class="small">über Fingerabdrücke zugeordnet</text>
+</g>
+<g class="travel-value" style="--delay:6.3s;--duration:0.65s" >
+<animateMotion begin="6.3s" dur="0.65s" path="M114 216 Q114 181 114 236" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".33 0 .58 1" fill="freeze"/>
+<circle cx="0" cy="0" r="12" class="blue"/>
+</g>
+<g class="travel-value" style="--delay:6.39s;--duration:0.65s" >
+<animateMotion begin="6.39s" dur="0.65s" path="M358 216 Q306 176 255 211" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".33 0 .58 1" fill="freeze"/>
+<circle cx="0" cy="0" r="12" class="violet"/>
+</g>
+<g class="travel-value" style="--delay:6.48s;--duration:0.65s" >
+<animateMotion begin="6.48s" dur="0.65s" path="M602 216 Q445 181 289 294" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".33 0 .58 1" fill="freeze"/>
+<circle cx="0" cy="0" r="12" class="green"/>
+</g>
+<g class="read-active" style="--delay:7.35s;--duration:0.83s" >
+<rect x="772" y="222" width="334" height="38" rx="8" class="read-row"/>
+</g>
+<g class="travel-value" style="--delay:7.45s;--duration:0.69s" >
+<animateMotion begin="7.45s" dur="0.69s" path="M1059 242 C873 242 620 223.5 184.5 223.5" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".33 0 .58 1" fill="freeze"/>
+<rect x="-34" y="-17" width="68" height="34" rx="10" class="violet-panel chip"/>
+<text x="0" y="7" text-anchor="middle" class="small violet">0,03</text>
+</g>
+<g class="edge-ready" style="--delay:8.1s;--duration:0.32s" data-edge-pair="1-2">
+<path d="M114 236L255 211" class="blue-line edge-draw" pathLength="1"/>
+</g>
+<g class="read-active" style="--delay:8.36s;--duration:0.83s" >
+<rect x="772" y="266" width="334" height="38" rx="8" class="read-row"/>
+</g>
+<g class="travel-value" style="--delay:8.46s;--duration:0.69s" >
+<animateMotion begin="8.46s" dur="0.69s" path="M1059 286 C873 286 620 265 201.5 265" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".33 0 .58 1" fill="freeze"/>
+<rect x="-34" y="-17" width="68" height="34" rx="10" class="violet-panel chip"/>
+<text x="0" y="7" text-anchor="middle" class="small violet">0,02</text>
+</g>
+<g class="edge-ready" style="--delay:9.11s;--duration:0.32s" data-edge-pair="1-3">
+<path d="M114 236L289 294" class="blue-line edge-draw" pathLength="1"/>
+</g>
+<g class="read-active" style="--delay:9.37s;--duration:0.83s" >
+<rect x="772" y="310" width="334" height="38" rx="8" class="read-row"/>
+</g>
+<g class="travel-value" style="--delay:9.47s;--duration:0.69s" >
+<animateMotion begin="9.47s" dur="0.69s" path="M1059 330 C873 330 620 252.5 272 252.5" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".33 0 .58 1" fill="freeze"/>
+<rect x="-34" y="-17" width="68" height="34" rx="10" class="violet-panel chip"/>
+<text x="0" y="7" text-anchor="middle" class="small violet">0,09</text>
+</g>
+<g class="edge-ready" style="--delay:10.12s;--duration:0.32s" data-edge-pair="2-3">
+<path d="M255 211L289 294" class="blue-line edge-draw" pathLength="1"/>
+</g>
+<g class="appear" style="--delay:6.89s;--duration:0.24s" >
+<circle cx="114" cy="236" r="13" class="blue"/>
+<text x="114" y="211" text-anchor="middle" class="small">Marker 1</text>
+</g>
+<g class="appear" style="--delay:6.98s;--duration:0.24s" >
+<circle cx="255" cy="211" r="13" class="violet"/>
+<text x="280" y="216" text-anchor="start" class="small">Marker 2</text>
+</g>
+<g class="appear" style="--delay:7.07s;--duration:0.24s" >
+<circle cx="289" cy="294" r="13" class="green"/>
+<text x="289" y="329" text-anchor="middle" class="small">Marker 3</text>
+</g>
+<g class="appear" style="--delay:6.95s;--duration:0.4s" >
+<text x="776" y="393" text-anchor="start" class="small violet">Beispielregel: Abstand unter 0,30</text>
+<text x="776" y="415" text-anchor="start" class="small">Dann werden die zwei Knoten verbunden.</text>
+</g>
+</g>
+<g data-stage="2" class="show" transform="translate(0 1044)">
+<rect x="753" y="78" width="375" height="357" rx="0" class="network-canvas"/>
+<rect x="755" y="78" width="373" height="102" rx="16" class="violet-panel"/>
+<text x="778" y="116" class="label violet" text-anchor="start">Ein Knoten steht für ein Feature.</text>
+<text x="778" y="146" class="small" text-anchor="start">Drei Profilpaare ergeben hier drei Kanten.</text>
+  <path d="M148 324L119 248M161 326L247 221M165 332L277 298" class="unknown-edge"/>
+  <circle cx="153" cy="336" r="13" class="gold"/>
+  <text x="153" y="371" class="small" text-anchor="middle">Un-47</text>
+  <rect x="755" y="193" width="373" height="117" rx="16" class="gold-panel"/>
+  <text x="778" y="230" class="label gold" text-anchor="start">Un-47 passt zur E11-Gruppe</text>
+  <text x="778" y="263" class="small" text-anchor="start">Mehrere korrelierende E11-Marker</text>
+  <text x="778" y="286" class="small" text-anchor="start">machen E11 zur plausiblen Spur.</text>
+  <g data-edge-explainer="profile-similarity">
+    <path d="M225 314v121l15 15" class="edge-guide draw" pathLength="1"/>
+    <circle cx="225" cy="314" r="4.3" class="edge-anchor"/>
+    <rect x="0" y="450" width="730" height="41" rx="12" class="violet-panel"/>
+    <text x="20" y="477" class="label violet">Die Kanten beruhen auf den zuvor berechneten Profilähnlichkeiten.</text>
+  </g>
+</g>
+<g data-stage="3" class="show" transform="translate(0 1566)">
+<rect x="451" y="104" width="253" height="173" rx="16" class="green-panel"/>
+<text x="473" y="140" class="label green" text-anchor="start">Weitere Betriebe</text>
+<path d="M494 195L579 180 655 211" class="green-line"/>
+<circle cx="494" cy="195" r="13" class="green"/>
+<circle cx="579" cy="180" r="13" class="green"/>
+<circle cx="655" cy="211" r="13" class="green"/>
+<text x="494" y="230" class="small" text-anchor="middle">Feature</text>
+<text x="579" y="215" class="small" text-anchor="middle">Feature</text>
+<text x="655" y="246" class="small" text-anchor="middle">Feature</text>
+  <circle cx="577" cy="344" r="12" class="violet"/>
+  <text x="577" y="377" class="small" text-anchor="middle">Un-69 ohne starke Kante</text>
+  <rect x="755" y="324" width="373" height="114" rx="16" class="blue-panel"/>
+  <text x="778" y="361" class="label blue" text-anchor="start">Gezielt nachbeproben</text>
+  <text x="778" y="391" class="small" text-anchor="start">An E11 und am zugehörigen Knoten.</text>
+  <text x="778" y="416" class="small" text-anchor="start">So lassen sich Hinweise überprüfen.</text>
+</g>
+<g class="show" transform="translate(0 2088)" data-stage="4">
+<rect x="0" y="0" width="1128" height="522" rx="0" class="network-canvas"/>
+<text x="0" y="45" text-anchor="start" class="title blue">Ausschnitt aus dem Korrelationsnetz</text>
+<rect x="0" y="77" width="821" height="392" rx="16" class="paper"/>
+<rect x="847" y="77" width="281" height="392" rx="16" class="paper"/>
+<rect x="22" y="110" width="306" height="136" rx="15" class="blue-panel"/>
+<text x="36" y="135" text-anchor="start" class="label blue">E11</text>
+<rect x="475" y="110" width="317" height="129" rx="15" class="gold-panel"/>
+<text x="489" y="135" text-anchor="start" class="label gold">D11 und weitere</text>
+<rect x="22" y="275" width="287" height="148" rx="15" class="green-panel"/>
+<text x="36" y="300" text-anchor="start" class="label green">D2 / D3</text>
+<rect x="326" y="280" width="213" height="132" rx="15" class="red-panel"/>
+<text x="340" y="305" text-anchor="start" class="label red">E2</text>
+<rect x="557" y="292" width="235" height="142" rx="15" class="violet-panel"/>
+<text x="571" y="317" text-anchor="start" class="label violet">E1</text>
+<path d="M289 186L361 179 M361 179L417 164 M417 164L524 175 M246 216L243 257 M243 257L242 335 M242 335L364 341 M509 377L563 364 M563 364L602 355" class="network-bridge" />
+<circle cx="361" cy="179" r="4.5" class="network-link"/>
+<circle cx="417" cy="164" r="4.5" class="network-link"/>
+<circle cx="243" cy="257" r="4.5" class="network-link"/>
+<circle cx="563" cy="364" r="4.5" class="network-link"/>
+<path d="M105 167L157 150 M105 167L194 186 M157 150L194 186 M157 150L243 149 M194 186L289 186 M243 149L246 216 M243 149L289 186 M289 186L246 216 M194 186L246 216" class="blue-line network-thin" />
+<circle cx="105" cy="167" r="7.3" class="blue"/>
+<circle cx="157" cy="150" r="7.3" class="blue"/>
+<circle cx="194" cy="186" r="7.3" class="blue"/>
+<circle cx="243" cy="149" r="7.3" class="blue"/>
+<circle cx="289" cy="186" r="7.3" class="blue"/>
+<circle cx="246" cy="216" r="7.3" class="blue"/>
+<path d="M524 175L574 148 M524 175L615 186 M574 148L615 186 M574 148L658 145 M615 186L658 145 M615 186L699 185 M658 145L699 185 M658 145L749 157 M699 185L749 157" class="gold-line network-thin" />
+<circle cx="524" cy="175" r="7.3" class="gold"/>
+<circle cx="574" cy="148" r="7.3" class="gold"/>
+<circle cx="615" cy="186" r="7.3" class="gold"/>
+<circle cx="658" cy="145" r="7.3" class="gold"/>
+<circle cx="699" cy="185" r="7.3" class="gold"/>
+<circle cx="749" cy="157" r="7.3" class="gold"/>
+<path d="M102 339L162 321 M162 321L199 369 M162 321L242 335 M199 369L242 335 M199 369L275 382 M242 335L275 382" class="green-line network-thin" />
+<circle cx="102" cy="339" r="7.3" class="green"/>
+<circle cx="162" cy="321" r="7.3" class="green"/>
+<circle cx="199" cy="369" r="7.3" class="green"/>
+<circle cx="242" cy="335" r="7.3" class="green"/>
+<circle cx="275" cy="382" r="7.3" class="green"/>
+<path d="M364 341L406 321 M364 341L445 378 M406 321L445 378 M406 321L480 335 M445 378L480 335 M445 378L509 377 M480 335L509 377" class="red-line network-thin" />
+<circle cx="364" cy="341" r="7.3" class="red"/>
+<circle cx="406" cy="321" r="7.3" class="red"/>
+<circle cx="445" cy="378" r="7.3" class="red"/>
+<circle cx="480" cy="335" r="7.3" class="red"/>
+<circle cx="509" cy="377" r="7.3" class="red"/>
+<path d="M602 355L650 331 M602 355L691 380 M650 331L691 380 M650 331L745 338 M691 380L745 338" class="violet-line network-thin" />
+<circle cx="602" cy="355" r="7.3" class="violet"/>
+<circle cx="650" cy="331" r="7.3" class="violet"/>
+<circle cx="691" cy="380" r="7.3" class="violet"/>
+<circle cx="745" cy="338" r="7.3" class="violet"/>
+<path d="M51 200L105 167 M51 200L157 150 M51 200L194 186 M50 380L102 339 M50 380L162 321 M50 380L199 369 M742 405L691 380 M742 405L745 338" class="unknown-edge network-thin" />
+<circle cx="51" cy="200" r="8.5" class="network-ring"/>
+<circle cx="50" cy="380" r="8.5" class="network-ring"/>
+<circle cx="742" cy="405" r="8.5" class="network-ring"/>
+<circle cx="680" cy="258" r="8.5" class="network-ring"/>
+<text x="40" y="231" text-anchor="start" class="small gold">Un-47</text>
+<text x="38" y="412" text-anchor="start" class="small gold">Un-61</text>
+<text x="717" y="430" text-anchor="start" class="small gold">Un-46</text>
+<text x="699" y="264" text-anchor="start" class="small gold">Un-69</text>
+<text x="870" y="117" text-anchor="start" class="label">Knoten und Kanten</text>
+<circle cx="879" cy="155" r="7.5" class="blue"/>
+<text x="898" y="161" text-anchor="start" class="small">Betrieb zugeordnet</text>
+<circle cx="879" cy="190" r="7.5" class="network-ring"/>
+<text x="898" y="196" text-anchor="start" class="small">Herkunft zunächst offen</text>
+<path d="M870 226h21" class="network-bridge" />
+<text x="898" y="232" text-anchor="start" class="small">Berechnete Profilähnlichkeit</text>
+<path d="M870 256h233" class="axis" />
+<text x="870" y="297" text-anchor="start" class="label gold">Un-47</text>
+<text x="870" y="325" text-anchor="start" class="small">Mehrere Kanten zu E11</text>
+<text x="870" y="386" text-anchor="start" class="label gold">Un-69</text>
+<text x="870" y="414" text-anchor="start" class="small">Isoliert im Ausschnitt</text>
+<text x="0" y="505" text-anchor="start" class="footnote">Schematische Auswahl und neu angeordnete Knoten nach Abb. 5 · Armin et al. (2025)</text>
+</g>
+</svg>

@@ -52,8 +52,10 @@ if (!requested && /^\d+(?:\/0)?$/.test(directScene)) {
     offset += entry.sceneIds.length + 2; // existing level buffer and return sentinel
   }
 }
-const selected = manifest.documents.find(d => d.id === requested || d.pathId === requested
-  || (directScene && d.sceneIds.includes(directScene)));
+const directTalk = manifest.collection && document.querySelector("base[data-pcd-direct-talk]");
+if (directTalk && manifest.documents.length !== 1) throw new Error("Direct presentation must contain one talk");
+const selected = directTalk ? manifest.documents[0] : manifest.documents.find(d => d.id === requested
+  || d.pathId === requested || (directScene && d.sceneIds.includes(directScene)));
 document.body.dataset.presentationTheme = url.searchParams.get("theme") === "light" ? "light" : "dark";
 if (selected) {
   performance.mark("pcd-level-load-start");
@@ -66,7 +68,10 @@ if (selected) {
   const artifact = await response.json();
   if (artifact.sceneDocuments.length !== 1 || artifact.sceneDocuments[0].id !== selected.id) throw new Error("Selected runtime identity mismatch");
   const { startPresentation } = await import("./presentation-main.ts");
-  await startPresentation(artifact, model, manifest.collection ? { profile: talksPresentationProfile, collectionTitle: manifest.collection.title } : undefined);
+  await startPresentation(artifact, model, manifest.collection ? {
+    profile: talksPresentationProfile,
+    collectionTitle: directTalk ? undefined : manifest.collection.title,
+  } : undefined);
   performance.measure("pcd-level-initialization", "pcd-level-load-start");
 } else {
   const presentation = document.querySelector<HTMLElement>(".reveal")!;

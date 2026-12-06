@@ -15,8 +15,15 @@ resolvePresentationCollection(collection, artifact.sceneDocuments.map((d: {id: s
 // A source IRI is not an assertion that a product name should appear in copy.
 const CANONICAL_SOURCE_IRI = /https:\/\/cogniflow\.odea-project\.org\/[A-Za-z0-9_./#%~-]+/g;
 const FORBIDDEN_BRAND = /cogniflow/i;
+const WORKSHOP_COLLECTION_ID = "https://w3id.org/project-chemie-digital/resource/cogniflow-vision";
 const WORKSHOP_ID = "https://w3id.org/project-chemie-digital/resource/talk-cogniflow-workshop-2026";
 const WORKSHOP_DOCUMENT_ID = "ex:path-talk-cogniflow-workshop-2026--scene-document";
+const workshopCollection = collection.id === WORKSHOP_COLLECTION_ID;
+if (workshopCollection
+  ? collection.talks.length !== 1 || collection.talks[0]?.id !== WORKSHOP_ID
+  : collection.talks.some((talk: {id: string}) => talk.id === WORKSHOP_ID)) {
+  throw new Error("The CogniFlow workshop must use its dedicated direct collection");
+}
 const WORKSHOP_TITLES = new Set([
   "CogniFlow als Baukasten",
   "CogniFlow as a modular toolkit",
@@ -53,8 +60,9 @@ function assertPublicPresentationPolicy(value: unknown): void {
       node.forEach((item, index) => check(item, `${path}[${index}]`, undefined, workshop));
     } else {
       const id = (node as { id?: string }).id;
-      const workshopRecord = (path.startsWith("collection.talks[") && key === undefined && id === WORKSHOP_ID)
-        || (path.startsWith("sceneDocuments[") && key === undefined && id === WORKSHOP_DOCUMENT_ID);
+      const workshopRecord = workshopCollection && ((path === "collection" && id === WORKSHOP_COLLECTION_ID)
+        || (path.startsWith("collection.talks[") && key === undefined && id === WORKSHOP_ID)
+        || (path.startsWith("sceneDocuments[") && key === undefined && id === WORKSHOP_DOCUMENT_ID));
       for (const [field, child] of Object.entries(node)) {
         check(child, `${path}.${field}`, key === "translations" ? "text" : field, workshop || workshopRecord);
       }

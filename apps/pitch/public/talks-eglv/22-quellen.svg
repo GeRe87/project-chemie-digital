@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-labelledby="title description">
+  <title id="title">Publikationen und Software</title>
+  <desc id="description">Literatur zur NTS-Auswertung, zum Softwarevergleich, zu qAlgorithms, zu Zeitprofilen und zu beiden Abwasser-Fallstudien. Die Softwareübersicht nennt qAlgorithms, mzmine, xcms, enviMass und Compound Discoverer. Die Links finden sich auch in der Quellenübersicht des Offline-Pakets.</desc>
+  <style><![CDATA[
+    :root {
+      --ink:#142338;--muted:#465a71;--paper:#f5f8fc;--rule:#cbd7e3;
+      --blue:#004c93;--blue-panel:#e3eef9;--green:#1d6d56;--green-panel:#dff2eb;
+      --violet:#702c84;--violet-panel:#f0e6f6;--gold:#805000;--gold-panel:#fff1d3;
+    }
+    @media(prefers-color-scheme:dark) {
+      :root {
+        --ink:#f3f7fd;--muted:#c2cfe4;--paper:#182a43;--rule:#60748d;
+        --blue:#8bc6f3;--blue-panel:#1b3658;--green:#8fd2bb;--green-panel:#204039;
+        --violet:#d9b8ee;--violet-panel:#38294c;--gold:#ffd284;--gold-panel:#473722;
+      }
+    }
+    text { font-family:Aptos,"Segoe UI",Arial,sans-serif;fill:var(--ink); }
+    .hero { font-size:38px;font-weight:745; }
+    .head { font-size:29px;font-weight:745; }
+    .label { font-size:23px;font-weight:730; }
+    .body { font-size:21px; }
+    .small { font-size:18px; }
+    .foot { font-size:16px; }
+    .strong { font-weight:710; }
+    .muted { fill:var(--muted); }
+    .paper { fill:var(--paper); }
+    .rule { stroke:var(--rule);stroke-width:1.55; }
+    .blue { --accent:var(--blue);--tint:var(--blue-panel); }
+    .green { --accent:var(--green);--tint:var(--green-panel); }
+    .violet { --accent:var(--violet);--tint:var(--violet-panel); }
+    .gold { --accent:var(--gold);--tint:var(--gold-panel); }
+    .paint { fill:var(--accent); }
+    .tint { fill:var(--tint); }
+    .line { fill:none;stroke:var(--accent);stroke-width:3;stroke-linecap:round;stroke-linejoin:round; }
+    .reveal { animation:appear .43s var(--delay,0s) ease both; }
+    .draw { stroke-dasharray:1;animation:draw .86s var(--delay,0s) ease both; }
+    @keyframes appear { from { opacity:0; } }
+    @keyframes draw { from { stroke-dashoffset:1; } }
+    @media(prefers-reduced-motion:reduce) { .reveal,.draw { animation:none; } }
+  ]]></style>
+
+
+  <text x="0" y="40" class="head paint blue">Literatur aus dem Vortrag</text>
+  <text x="700" y="40" class="head paint green">Software</text>
+  <rect x="0" y="66" width="674" height="410" rx="16" class="paper"/>
+  <rect x="700" y="66" width="428" height="356" rx="16" class="paper"/>
+  <text x="20" y="103" class="body strong">Renner &amp; Reuschenbach (2023)</text><text x="20" y="127" class="small muted">Überblick zur NTS-Datenauswertung</text><line x1="20" y1="141" x2="653" y2="141" class="rule"/>
+<text x="20" y="159" class="body strong">Hohrenk et al. (2020)</text><text x="20" y="183" class="small muted">Vergleich von vier Programmen</text><line x1="20" y1="197" x2="653" y2="197" class="rule"/>
+<text x="20" y="215" class="body strong">Reuschenbach et al. (2022–2024)</text><text x="20" y="239" class="small muted">qCentroids, qBinning und qPeaks</text><line x1="20" y1="253" x2="653" y2="253" class="rule"/>
+<text x="20" y="271" class="body strong">Armin et al. (2025)</text><text x="20" y="295" class="small muted">Signalherkunft im Industriepark</text><line x1="20" y1="309" x2="653" y2="309" class="rule"/>
+<text x="20" y="327" class="body strong">Purschke et al. (2020) und Armin et al. (2026)</text><text x="20" y="351" class="small muted">Zeitprofile und Trendanalyse</text><line x1="20" y1="365" x2="653" y2="365" class="rule"/>
+<text x="20" y="383" class="body strong">Drees et al. (2026)</text><text x="20" y="407" class="small muted">Oxidative Abwasserbehandlung</text><line x1="20" y1="421" x2="653" y2="421" class="rule"/>
+<text x="20" y="439" class="body strong">Höhn et al. (2026)</text><text x="20" y="463" class="small muted">Poster zur automatisierten Feature-Erkennung</text>
+  <text x="720" y="103" class="body strong paint green">qAlgorithms</text><text x="720" y="127" class="small muted">LC-HRMS-Datenprozessierung</text><line x1="720" y1="147" x2="1108" y2="147" class="rule"/>
+<text x="720" y="170" class="body strong">mzmine</text><text x="720" y="194" class="small muted">Aufbereitung und Feature-Erkennung</text><line x1="720" y1="214" x2="1108" y2="214" class="rule"/>
+<text x="720" y="237" class="body strong">xcms</text><text x="720" y="261" class="small muted">LC-MS-Datenprozessierung in R</text><line x1="720" y1="281" x2="1108" y2="281" class="rule"/>
+<text x="720" y="304" class="body strong">enviMass</text><text x="720" y="328" class="small muted">LC-HRMS und Zeittrends</text><line x1="720" y1="348" x2="1108" y2="348" class="rule"/>
+<text x="720" y="371" class="body strong">Compound Discoverer</text><text x="720" y="395" class="small muted">LC-MS-Auswertung von Thermo Fisher</text>
+  <text x="700" y="452" class="small muted">DOIs und Projektseiten in Quellen.html</text>
+
+</svg>

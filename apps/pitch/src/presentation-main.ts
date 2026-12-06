@@ -42,6 +42,7 @@ import { prependLectureTitle, resolveLectureTitle } from "./lecture-title.ts";
 import { mountMathematicalDerivations } from "./mathematical-derivation-runtime.ts";
 import { authoredSvgUris, hasAuthoredSvgBuild, mountTeachingSvgMedia } from "./teaching-svg-runtime.ts";
 import { mountTeachingSvgContinuity } from "./teaching-svg-continuity.ts";
+import { mountTalkSvgStages } from "./talk-svg-stages.ts";
 import type { CanonicalRuntimeArtifact } from "./graph-scene-data.ts";
 import { validateCanonicalRuntimeArtifact } from "../../../packages/core/src/canonical-runtime.ts";
 import type { PitchCourseWorldModel } from "./course-world.ts";
@@ -186,6 +187,7 @@ const appearance = resolvePresentationAppearance(window.location.search, documen
 // Keep keyboard shortcuts and the floating theme lamp, without a toolbar rail.
 shellRoot.hidden = appearance.profile.showToolbar === false;
 for (const message of appearance.diagnostics) console.warn(message);
+const unmountTalkSvgStages = mountTalkSvgStages(root, window.location.href);
 const teachingMediaOptions = { stagedTalkSections: new Set<Element>(healthTalkSections) };
 const destroyTalkMedia = healthTalkSections.length || localSvgUris.some(hasAuthoredSvgBuild)
   ? await mountTeachingSvgMedia(root, teachingMediaOptions) : undefined;
@@ -547,6 +549,7 @@ window.addEventListener("pagehide", () => {
   unmountWheel();
   unmountPresentationStageNavigation();
   unmountPresentationSteps();
+  unmountTalkSvgStages();
   unmountMathematicalDerivations();
   unmountPresentationProjection();
   unmountPresentationLaserPointer();

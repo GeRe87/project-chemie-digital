@@ -1,0 +1,329 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="522" viewBox="0 0 1128 522" role="img" aria-label="Drei Fragen an dieselben Messdaten"><title>Drei Fragen an dieselben Messdaten</title><style><![CDATA[
+:root {
+  --paper: #ffffff;
+  --ink: #142338;
+  --muted: #42536c;
+  --line: #b9c6d8;
+  --blue: #004c93;
+  --teal: #30684e;
+  --rust: #ad3229;
+  --violet: #782f88;
+  --coral: #9b365e;
+  --amber: #784b00;
+  --panel: #f8faff;
+  --neutral-panel: #edf1fa;
+  --blue-panel: #e3eef9;
+  --green-panel: #e1f1e7;
+  --violet-panel: #f1e8f6;
+  --rose-panel: #fae5ef;
+  --warm-panel: #fff0d4;
+  --red-panel: #fae8e4;
+  --chart-grid: #dce4ef;
+  --chart-axis: #607691;
+  --chart-marker: #a2b5ca;
+  --river-water: #64a6d9;
+  --river-outline: #004c93;
+  --river-ripple: #f0f7ff;
+  --canopy: #5fa381;
+  --canopy-light: #9bceab;
+  --canopy-medium: #83bc98;
+  --device-display: #214569;
+  --device-trace: #9bceab;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0c1728;
+    --ink: #f4f7fd;
+    --muted: #c2d0e6;
+    --line: #637994;
+    --blue: #64a6d9;
+    --teal: #9bceab;
+    --rust: #ff887d;
+    --violet: #c5b0e3;
+    --coral: #ee7aad;
+    --amber: #feca00;
+    --panel: #192b43;
+    --neutral-panel: #203149;
+    --blue-panel: #172f50;
+    --green-panel: #203f38;
+    --violet-panel: #362648;
+    --rose-panel: #462338;
+    --warm-panel: #443421;
+    --red-panel: #442a2f;
+    --chart-grid: #344c68;
+    --chart-axis: #8fa7c4;
+    --chart-marker: #6f8cac;
+    --river-water: #306b9a;
+    --river-outline: #64a6d9;
+    --river-ripple: #dfe4f2;
+    --canopy: #6bae91;
+    --canopy-light: #365c4d;
+    --canopy-medium: #477a62;
+    --device-display: #0c1728;
+    --device-trace: #9bceab;
+  }
+}
+* { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+body { font-family: "Aptos","Segoe UI",Arial,sans-serif; background: #071e2b; color: var(--ink); }
+#stage { position: absolute; width: 1280px; height: 720px; top: 50%; left: 50%;
+  transform: translate(-50%,-50%) scale(var(--scale, 1)); background: var(--paper); }
+.slide { display: none; position: absolute; inset: 0; padding: 57px 76px 64px; overflow: hidden; }
+.slide.active { display: block; }
+.slide.dark { background: transparent; color: var(--ink); }
+.slide.dark .muted { color: var(--muted); }
+.slide.dark a { color: var(--blue); }
+h1,h2,h3,p,figure { margin: 0; }
+h1,h2,h3 { letter-spacing: -.035em; }
+h1 { font-size: 93px; line-height: .99; font-weight: 720; }
+h2 { font-size: 57px; line-height: 1.04; font-weight: 720; margin-bottom: 24px; }
+h3 { font-size: 32px; line-height: 1.11; }
+p { line-height: 1.32; font-size: 25px; }
+.muted { color: var(--muted); }
+.kicker { font-size: 20px; font-weight: 700; letter-spacing: .055em; margin-bottom: 17px; color: var(--teal); }
+.dark .kicker { color: #8fddd6; }
+.tone-blue { --accent: var(--blue); --tint: var(--blue-panel); }
+.tone-teal { --accent: var(--teal); --tint: var(--green-panel); }
+.tone-violet { --accent: var(--violet); --tint: var(--violet-panel); }
+.tone-coral { --accent: var(--coral); --tint: var(--rose-panel); }
+.tone-amber { --accent: var(--amber); --tint: var(--warm-panel); }
+.pictogram { display: block; width: 74px; height: 74px; flex: 0 0 74px; color: var(--accent,var(--teal)); }
+.pictogram .disc { fill: var(--tint,var(--green-panel)); }
+.pictogram.small { width: 48px; height: 48px; flex-basis: 48px; }
+.iconline { display: flex; align-items: center; gap: 15px; }
+.iconline .pictogram { margin: 0; }
+.contributors { position: absolute; top: 26px; right: 75px; display: flex; gap: 12px; align-items: center; }
+.contributor-caption { color: var(--muted); font-size: 15px; font-weight: 650; line-height: 1.16; text-align: right; }
+.contributor-caption span { display: block; }
+.portrait-stack { display: flex; align-items: center; padding-right: 2px; }
+.portrait-stack img { position: relative; display: block; width: 54px; height: 54px;
+  border-radius: 50%; border: 3px solid var(--paper); background: var(--neutral-panel); box-shadow: 0 0 0 1px var(--line); }
+.portrait-stack img + img { margin-left: -13px; }
+.lead { font-size: 29px; }
+.source { position: absolute; bottom: 31px; left: 76px; right: 270px; font-size: 15px; color: var(--muted); }
+a { color: var(--blue); text-underline-offset: .18em; }
+.cover-content { position: relative; z-index: 1; margin-top: 45px; }
+.cover-sub { margin-top: 28px; font-size: 32px; max-width: 690px; }
+.cover-meta { margin-top: 62px; font-size: 22px; }
+.cover-motif { position: absolute; width: 560px; height: 628px; top: 85px; right: -42px; opacity: .93; }
+.profile-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 38px; margin-top: 32px; }
+.profile-grid > div { border-top: 4px solid var(--accent); padding-top: 18px; }
+.profile-grid .iconline { margin-bottom: 16px; }
+.profile-grid p { font-size: 24px; }
+.profile-grid p + p { margin-top: 12px; }
+.speaker-profile { display: grid; grid-template-columns: 260px 1fr; gap: 44px; margin-top: 30px; }
+.speaker-photo { width: 260px; height: 364px; object-fit: cover; object-position: center 29%; border-radius: 6px; }
+.speaker-detail > div { border-top: 3px solid var(--accent); padding: 14px 0 18px; }
+.speaker-detail h3 { font-size: 28px; }
+.speaker-detail p { font-size: 22px; margin-top: 10px; }
+.river-frame { margin-top: 23px; }
+.river-frame .chart { border-radius: 8px; }
+.river-frame .callout { margin-top: 18px; }
+.river-flow { animation: river-flow 18s linear infinite; }
+@keyframes river-flow { to { stroke-dashoffset: -110; } }
+.sample-day { opacity: 0; }
+.shown .sample-day { animation: sample-appear .22s ease-out var(--delay) both; }
+@keyframes sample-appear { to { opacity: 1; } }
+.route-panel { margin-top: 19px; }
+.route-panel .chart { display: block; }
+.use-cases { margin-top: 32px; }
+.use-cases > div { display: grid; grid-template-columns: 1fr 1.32fr; gap: 30px;
+  align-items: center; padding: 17px 0; border-top: 2px solid var(--line); }
+.use-cases h3 { font-size: 30px; }
+.use-cases p { font-size: 24px; }
+.ml-process .iconline { gap: 13px; }
+.ml-process .iconline + .iconline { margin-top: 21px; }
+.ml-process h3 { font-size: 25px; margin-bottom: 4px; }
+.ml-process p { font-size: 21px; }
+.hypotheses { display: grid; grid-template-columns: 1fr 1fr; gap: 35px; margin-top: 30px; }
+.hypotheses > div { border-top: 4px solid var(--accent); padding-top: 16px; }
+.hypotheses .iconline { margin-bottom: 12px; }
+.hypotheses p { font-size: 23px; }
+.split { display: grid; grid-template-columns: 1.64fr 1fr; gap: 40px; align-items: center; }
+.split-even { grid-template-columns: 1fr 1fr; }
+.side { border-left: 4px solid var(--teal); padding-left: 24px; }
+.side p + p { margin-top: 22px; }
+.side .prompt { margin-top: 25px; color: var(--blue); }
+.slide#zulauf .side { padding-left: 0; border: 0; }
+.unknown-metrics { margin: 15px 0 0 63px; max-width: 300px; font-size: 22px; }
+.callout { margin-top: 22px; padding: 14px 0 0; border-top: 2px solid var(--line); font-size: 26px; }
+.chart { display: block; width: 100%; height: auto; }
+.chart text { font-family: inherit; fill: var(--muted); }
+.chart .chart-title { fill: var(--ink); font-weight: 700; }
+.comparison { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 36px; margin-top: 35px; }
+.comparison > div { border-top: 4px solid var(--accent,var(--line)); padding-top: 15px; }
+.comparison .pictogram, .process .pictogram, .ladder .pictogram, .backtrack .pictogram {
+  margin-bottom: 17px;
+}
+.comparison h3 { margin-bottom: 12px; }
+.comparison p { font-size: 23px; }
+.tokens { display: flex; gap: 10px; margin: 18px 0 20px; align-items: center; height: 35px; }
+.tokens i { font-style: normal; display: grid; place-items: center; width: 37px; height: 35px; border-radius: 3px;
+  border: 2px solid var(--line); color: var(--muted); font-size: 18px; font-weight: 700; }
+.tokens i.picked, .tokens i.new { background: var(--tint); border-color: var(--accent); color: var(--accent); }
+.process { display: grid; grid-template-columns: repeat(3,1fr); gap: 26px 30px; align-items: start; margin-top: 30px; }
+.process > div { border-top: 4px solid var(--accent,var(--line)); padding-top: 12px; }
+.process h3 { font-size: 26px; }
+.process p { font-size: 21px; margin: 9px 0 0; }
+.lc-panels { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; margin-top: 26px; }
+.lc-panels h3 { font-size: 30px; margin: 0 0 10px; }
+.lc-panels figure { border-top: 4px solid var(--accent); padding-top: 16px; }
+.lc-panels .chart { background: var(--tint); border-radius: 4px; }
+.lc-panels figcaption { margin-top: 11px; font-size: 20px; }
+.algo { display: grid; grid-template-columns: repeat(3,1fr); gap: 26px; margin-top: 23px; }
+.algo > div { min-width: 0; border-top: 4px solid var(--accent,var(--teal)); padding-top: 15px; }
+.algo h3 { color: var(--accent,var(--blue)); }
+.algo p { font-size: 22px; margin-top: 12px; }
+.algo .chart { margin-top: 18px; }
+.legend { display: flex; gap: 24px; flex-wrap: wrap; align-items: center; font-size: 19px; margin: 6px 0 0 54px; }
+.key { display: inline-block; width: 21px; height: 4px; margin-right: 8px; vertical-align: middle; background: var(--blue); }
+.key.b { background: var(--rust); }
+.key.dashed { height: 0; border-top: 3px dashed var(--rust); background: none; }
+.two-charts { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; margin-top: 30px; }
+.two-charts h3 { margin-bottom: 10px; }
+.two-charts p { font-size: 23px; margin-top: 12px; }
+.treatment { display: flex; align-items: center; gap: 16px; margin-top: 29px; padding: 12px 0; }
+.treatment strong { font-size: 23px; }
+.treatment .iconline { gap: 9px; }
+.treatment .pictogram { width: 38px; height: 38px; flex-basis: 38px; }
+.treatment span { color: var(--muted); font-size: 22px; }
+.results { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 16px; }
+.results > div { border-top: 3px solid var(--line); padding-top: 16px; }
+.results p { font-size: 22px; }
+.percent { font-size: 68px; font-weight: 740; letter-spacing: -.065em; line-height: 1.03; color: var(--blue); }
+.percent.alt { color: var(--teal); }
+.compare-label { font-weight: 700; color: var(--muted); }
+.bench-metrics { margin-top: 23px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.bench-metrics > div { border-top: 4px solid var(--accent); padding-top: 14px; }
+.bench-metrics h3 { color: var(--accent); }
+.bench-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 16px; }
+.bench-pair strong { display: block; font-size: 54px; line-height: 1.10; letter-spacing: -.055em; color: var(--accent); }
+.bench-pair p { font-size: 21px; }
+.coverage { margin-top: 24px; }
+.coverage > div { display: grid; grid-template-columns: 1.12fr 1.6fr .56fr; gap: 15px;
+  align-items: center; padding: 15px 0; border-top: 2px solid var(--line); }
+.coverage strong { font-size: 25px; }
+.coverage p { font-size: 22px; }
+.coverage progress { width: 100%; height: 17px; appearance: none; overflow: hidden; border: 0; border-radius: 3px; background: var(--neutral-panel); }
+.coverage progress::-webkit-progress-bar { background: var(--neutral-panel); }
+.coverage progress::-webkit-progress-value { background: var(--accent); }
+.backtrack { display: grid; grid-template-columns: 1fr 1fr 1.25fr 1fr; gap: 23px; margin-top: 44px; }
+.backtrack > div { min-width: 0; border-top: 4px solid var(--accent,var(--teal)); padding-top: 15px; }
+.backtrack h3 { font-size: 28px; margin-bottom: 12px; }
+.backtrack p { font-size: 21px; }
+.feature-table { width: 100%; border-collapse: collapse; margin-top: 31px; font-size: 26px; text-align: left; }
+.feature-table th, .feature-table td { padding: 15px 22px; border-bottom: 2px solid var(--line); }
+.feature-table thead th { font-size: 22px; font-weight: 650; color: var(--muted); }
+.feature-table tbody th { font-weight: 750; color: var(--blue); }
+.feature-table tbody tr:nth-child(2) th { color: var(--rust); }
+.feature-table td { font-variant-numeric: tabular-nums; }
+.ladder { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 38px; }
+.ladder > div { padding-top: 17px; border-top: 4px solid var(--accent,var(--teal)); }
+.ladder h3 { margin-bottom: 13px; }
+.ladder p { font-size: 23px; }
+.diagnosis { margin-top: 25px; }
+.diagnosis > div { display: grid; grid-template-columns: 1fr 1.42fr; align-items: center;
+  gap: 24px; padding: 13px 0; border-top: 2px solid var(--line); }
+.diagnosis h3 { font-size: 29px; }
+.diagnosis p { font-size: 23px; }
+.takeaways { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 28px; margin: 38px 0 46px; }
+.takeaways > div { border-top: 3px solid var(--accent,var(--blue)); padding-top: 19px; }
+.takeaways p { font-size: 24px; }
+.question { max-width: 995px; font-size: 42px; line-height: 1.12; font-weight: 680; letter-spacing: -.018em; }
+.refs { list-style: none; margin: 25px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 36px; }
+.refs li { border-top: 1px solid var(--line); padding-top: 10px; font-size: 21px; line-height: 1.33; }
+.refs a { font-size: 18px; }
+[data-step] { opacity: 0; visibility: hidden; transform: translateY(7px); transition: opacity .30s ease, transform .32s ease; }
+[data-step].shown { opacity: 1; visibility: visible; transform: none; }
+svg [data-step] { transform: none; }
+.trace path.line { stroke-dasharray: var(--trace-length, 1800); stroke-dashoffset: var(--trace-length, 1800); }
+.trace.shown path.line { animation: trace .7s ease-out forwards; }
+@keyframes trace { to { stroke-dashoffset: 0; } }
+#controls { position: absolute; right: 33px; bottom: 21px; display: flex; align-items: center; gap: 8px; z-index: 2; }
+#controls button { border: 1px solid #aac2cb; background: #f7fafb; color: #14394a; min-width: 31px; height: 31px;
+  border-radius: 4px; font: inherit; font-weight: 600; cursor: pointer; }
+#controls button:disabled { opacity: .48; cursor: default; }
+#position { color: #14394a; background: #f7fafb; border-radius: 4px; min-width: 51px; text-align: center; padding: 4px 6px; font-size: 15px; }
+#progress { height: 4px; background: #60c1b5; position: absolute; bottom: 0; left: 0; z-index: 2; transition: width .26s ease; }
+#notes { position: absolute; inset: 300px 76px 69px; z-index: 4; padding: 24px 30px; background: #fffcf0; color: var(--ink);
+  border: 2px solid #d9b380; box-shadow: 0 10px 30px #092b3d38; overflow: auto; }
+#notes h2 { font-size: 29px; margin-bottom: 8px; }
+#notes p { font-size: 21px; white-space: pre-line; }
+#notes button { position: absolute; top: 16px; right: 18px; }
+.slide-note { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation-duration: .001ms !important; }
+  .trace.shown path.line { stroke-dashoffset: 0; }
+  .shown .sample-day { opacity: 1; }
+}
+
+        .vector-frame { width:1128px; height:522px; overflow:hidden; position:relative; }
+        .vector-frame .slide { position:absolute; display:block; inset:auto; left:-76px; top:-152px;
+          width:1280px; height:720px; background:transparent; font-family:"Aptos","Segoe UI",Arial,sans-serif;
+          color:var(--ink); }
+        .vector-frame .slide.dark { background:transparent;color:var(--ink); }
+        .vector-frame .source,.vector-frame .slide-note { display:none; }
+        .vector-frame .slide > h2,.vector-frame .slide > .kicker { visibility:hidden; }
+        .vector-frame .contributors { top:auto; bottom:60px; }
+        .vector-frame .contributors img { object-fit:cover; }
+        .vector-frame .slide > .takeaways { margin-top:42px; }
+      ]]></style><view id="stage-1" viewBox="0 522 1128 522"/>
+<view id="stage-2" viewBox="0 1044 1128 522"/>
+<foreignObject x="0" y="0" width="1128" height="522"><div xmlns="http://www.w3.org/1999/xhtml" class="vector-frame"><section xmlns="http://www.w3.org/1999/xhtml" class="slide active" aria-labelledby="t-auswertungswege">
+  <p class="kicker">Vom LC-HRMS-Datensatz zur Auswertung</p>
+  <h2>Drei Fragen an dieselben Messdaten</h2>
+  <div class="route-panel" data-chart="analysis-routes"><svg xmlns="http://www.w3.org/2000/svg" class="chart" viewBox="0 0 1128 380" role="img" aria-label="Drei Auswertungswege: Target mit Referenzstandards, Suspect mit Kandidatenliste und Non-Target mit chemischen Fingerabdrücken oder Datenbanksuche"><rect x="0" y="0" width="1128" height="118" fill="var(--blue-panel)" rx="8"/><rect x="0" y="0" width="6" height="118" fill="var(--blue)" rx="3"/><text x="23" y="42" class="chart-title" font-size="23">Target-Analyse</text><text x="23" y="74" font-size="16">Vordefinierte Analyten</text><g><g transform="translate(303 20)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round">
+    <rect x="5" y="0" width="20" height="7" rx="2" fill="var(--blue)"/>
+    <path d="M7 8v32a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4V8z" fill="var(--panel)"/>
+    <path d="M9 29c5-4 8 2 12-1v11q0 3-3 3h-6q-3 0-3-3z" fill="var(--blue)" opacity=".42" stroke="none"/>
+  </g><g transform="translate(339 20)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round">
+    <rect x="5" y="0" width="20" height="7" rx="2" fill="var(--blue)"/>
+    <path d="M7 8v32a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4V8z" fill="var(--panel)"/>
+    <path d="M9 29c5-4 8 2 12-1v11q0 3-3 3h-6q-3 0-3-3z" fill="var(--blue)" opacity=".42" stroke="none"/>
+  </g><g transform="translate(375 20)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round">
+    <rect x="5" y="0" width="20" height="7" rx="2" fill="var(--blue)"/>
+    <path d="M7 8v32a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4V8z" fill="var(--panel)"/>
+    <path d="M9 29c5-4 8 2 12-1v11q0 3-3 3h-6q-3 0-3-3z" fill="var(--blue)" opacity=".42" stroke="none"/>
+  </g><text x="353" y="90" text-anchor="middle" font-size="16" style="fill:var(--blue);font-weight:650">Referenzstandards</text><line x1="431" y1="43" x2="484" y2="43" stroke="var(--blue)" stroke-width="3"/><path d="M473.47,37.25 L484.00,43.00 L473.47,48.75" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="499" y="13" width="138" height="63" fill="var(--panel)" rx="5"/><line x1="510" y1="66" x2="627" y2="66" stroke="var(--line)" stroke-width="1"/><path d="M510.00,65.00 L512.80,65.00 L515.60,65.00 L518.40,64.99 L521.20,64.89 L524.00,64.16 L526.80,61.33 L529.60,56.07 L532.40,53.00 L535.20,54.41 L538.00,57.72 L540.80,61.10 L543.60,63.36 L546.40,64.28 L549.20,61.66 L552.00,51.48 L554.80,32.26 L557.60,21.00 L560.40,23.72 L563.20,30.90 L566.00,40.22 L568.80,49.14 L571.60,56.06 L574.40,60.58 L577.20,64.03 L580.00,64.57 L582.80,64.17 L585.60,60.97 L588.40,53.68 L591.20,49.00 L594.00,50.14 L596.80,53.06 L599.60,56.52 L602.40,58.88 L605.20,58.78 L608.00,56.68 L610.80,55.57 L613.60,57.15 L616.40,60.11 L619.20,62.75 L622.00,64.24 L624.80,64.81" data-series="spiked" fill="none" stroke="var(--amber)" stroke-width="2.6" stroke-dasharray="4 2" stroke-linecap="round" stroke-linejoin="round"/><path d="M510.00,65.00 L512.80,65.00 L515.60,65.00 L518.40,64.99 L521.20,64.89 L524.00,64.16 L526.80,61.33 L529.60,56.07 L532.40,53.00 L535.20,54.41 L538.00,57.72 L540.80,61.10 L543.60,63.36 L546.40,64.28 L549.20,63.33 L552.00,58.24 L554.80,48.63 L557.60,43.00 L560.40,44.36 L563.20,47.95 L566.00,52.61 L568.80,57.07 L571.60,60.53 L574.40,62.79 L577.20,64.03 L580.00,64.57 L582.80,64.17 L585.60,60.97 L588.40,53.68 L591.20,49.00 L594.00,50.14 L596.80,53.06 L599.60,56.52 L602.40,58.88 L605.20,58.78 L608.00,56.68 L610.80,55.57 L613.60,57.15 L616.40,60.11 L619.20,62.75 L622.00,64.24 L624.80,64.81" data-series="sample" fill="none" stroke="var(--blue)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="569" y="92" text-anchor="middle" font-size="16" style="fill:var(--blue);font-weight:650">Messsignal abgleichen</text><line x1="499" y1="106" x2="513" y2="106" stroke="var(--blue)" stroke-width="2.5"/><text x="519" y="110" font-size="13" class="chart-title">Probe</text><line x1="562" y1="106" x2="576" y2="106" stroke="var(--amber)" stroke-width="2.5" stroke-dasharray="4 2"/><text x="582" y="110" font-size="13" class="chart-title">aufgestockt</text><text x="670" y="42" class="chart-title" font-size="20">Gezielt nachweisen und quantifizieren</text><text x="670" y="70" font-size="17">Mit Referenzstandards und Kalibrierung</text></g><g data-step="1" class=""><rect x="0" y="129" width="1128" height="118" fill="var(--warm-panel)" rx="8"/><rect x="0" y="129" width="6" height="118" fill="var(--amber)" rx="3"/><text x="23" y="171" class="chart-title" font-size="23">Suspect-Screening</text><text x="23" y="203" font-size="16">Vordefinierte Kandidaten</text><rect x="309" y="148" width="63" height="59" fill="var(--panel)" rx="4" stroke="var(--amber)" stroke-width="2"/><path d="M317.00,161.00 L321.00,165.00 L327.00,158.00" fill="none" stroke="var(--amber)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="333" y1="162" x2="361" y2="162" stroke="var(--amber)" stroke-width="2"/><path d="M317.00,174.00 L321.00,178.00 L327.00,171.00" fill="none" stroke="var(--amber)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="333" y1="175" x2="361" y2="175" stroke="var(--amber)" stroke-width="2"/><path d="M317.00,187.00 L321.00,191.00 L327.00,184.00" fill="none" stroke="var(--amber)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="333" y1="188" x2="361" y2="188" stroke="var(--amber)" stroke-width="2"/><text x="340" y="224" text-anchor="middle" font-size="16" style="fill:var(--amber);font-weight:650">Suspect-Liste</text><line x1="431" y1="170" x2="484" y2="170" stroke="var(--amber)" stroke-width="3"/><path d="M473.47,164.25 L484.00,170.00 L473.47,175.75" fill="none" stroke="var(--amber)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="499" y="149" width="138" height="55" fill="var(--panel)" rx="5"/><line x1="510" y1="194" x2="627" y2="194" stroke="var(--line)" stroke-width="1"/><path d="M510.00,193.00 L512.80,193.00 L515.60,193.00 L518.40,192.99 L521.20,192.89 L524.00,192.16 L526.80,189.33 L529.60,184.07 L532.40,181.00 L535.20,182.41 L538.00,185.72 L540.80,189.10 L543.60,191.36 L546.40,192.28 L549.20,191.33 L552.00,186.24 L554.80,176.63 L557.60,171.00 L560.40,172.36 L563.20,175.95 L566.00,180.61 L568.80,185.07 L571.60,188.53 L574.40,190.79 L577.20,192.03 L580.00,192.51 L582.80,191.51 L585.60,185.23 L588.40,171.08 L591.20,162.00 L594.00,164.21 L596.80,169.90 L599.60,176.81 L602.40,182.29 L605.20,184.42 L608.00,183.63 L610.80,183.17 L613.60,185.01 L616.40,188.07 L619.20,190.74 L622.00,192.23 L624.80,192.81" fill="none" stroke="var(--amber)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="569" y="220" text-anchor="middle" font-size="16" style="fill:var(--amber);font-weight:650">Kandidaten suchen</text><text x="670" y="169" class="chart-title" font-size="20">Verdachtsliste in den Messdaten prüfen</text><text x="670" y="197" font-size="17">Ohne Standard zunächst qualitativ zuordnen</text></g><g data-step="2" class=""><rect x="0" y="258" width="1128" height="118" fill="var(--green-panel)" rx="8"/><rect x="0" y="258" width="6" height="118" fill="var(--teal)" rx="3"/><text x="23" y="300" class="chart-title" font-size="23">Non-Target-Screening</text><text x="23" y="332" font-size="16">Ohne vorab festgelegte Stoffliste</text><rect x="295" y="279" width="142" height="58" fill="var(--panel)" rx="5"/><path d="M307.00,305.00 L309.80,305.00 L312.60,305.00 L315.40,304.99 L318.20,304.89 L321.00,304.16 L323.80,301.33 L326.60,296.07 L329.40,293.00 L332.20,294.41 L335.00,297.72 L337.80,301.10 L340.60,303.36 L343.40,304.28 L346.20,303.33 L349.00,298.24 L351.80,288.63 L354.60,283.00 L357.40,284.36 L360.20,287.95 L363.00,292.61 L365.80,297.07 L368.60,300.53 L371.40,302.79 L374.20,304.03 L377.00,304.57 L379.80,304.17 L382.60,300.97 L385.40,293.68 L388.20,289.00 L391.00,290.14 L393.80,293.06 L396.60,296.52 L399.40,298.88 L402.20,298.78 L405.00,296.68 L407.80,295.57 L410.60,297.15 L413.40,300.11 L416.20,302.75 L419.00,304.24 L421.80,304.81" fill="none" stroke="var(--teal)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M307.00,326.00 L309.80,326.00 L312.60,326.00 L315.40,325.99 L318.20,325.89 L321.00,325.16 L323.80,322.33 L326.60,317.07 L329.40,314.00 L332.20,315.41 L335.00,318.72 L337.80,322.10 L340.60,324.36 L343.40,325.28 L346.20,324.33 L349.00,319.24 L351.80,309.63 L354.60,304.00 L357.40,305.36 L360.20,308.95 L363.00,313.61 L365.80,318.07 L368.60,321.53 L371.40,323.79 L374.20,325.03 L377.00,325.51 L379.80,324.51 L382.60,318.23 L385.40,304.08 L388.20,295.00 L391.00,297.21 L393.80,302.90 L396.60,309.81 L399.40,315.29 L402.20,317.42 L405.00,316.63 L407.80,316.17 L410.60,318.01 L413.40,321.07 L416.20,323.74 L419.00,325.23 L421.80,325.81" fill="none" stroke="var(--violet)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="366" y="360" text-anchor="middle" font-size="16" style="fill:var(--teal);font-weight:650">Proben vergleichen</text><text x="670" y="295" class="chart-title" font-size="20">Chemische Fingerabdrücke vergleichen</text><text x="670" y="323" font-size="17">Ähnlichkeiten, Auffälligkeiten und Muster finden</text></g><g data-step="2" class=""><path d="M523 293v31c0 15 67 15 67 0v-31" fill="var(--violet-panel)" stroke="var(--violet)" stroke-width="2"/><ellipse cx="556.5" cy="293" rx="33.5" ry="10" fill="var(--panel)" stroke="var(--violet)" stroke-width="2"/><path d="M523 309c0 15 67 15 67 0" fill="none" stroke="var(--violet)" stroke-width="2"/><text x="557" y="360" text-anchor="middle" font-size="16" style="fill:var(--violet);font-weight:650">Datenbanken abgleichen</text><text x="670" y="355" font-size="17">Oder aus Datenbanken Stoffkandidaten ableiten.</text></g></svg></div>
+
+
+</section></div></foreignObject>
+<foreignObject x="0" y="522" width="1128" height="522"><div xmlns="http://www.w3.org/1999/xhtml" class="vector-frame"><section xmlns="http://www.w3.org/1999/xhtml" class="slide active" aria-labelledby="t-auswertungswege">
+  <p class="kicker">Vom LC-HRMS-Datensatz zur Auswertung</p>
+  <h2>Drei Fragen an dieselben Messdaten</h2>
+  <div class="route-panel" data-chart="analysis-routes"><svg xmlns="http://www.w3.org/2000/svg" class="chart" viewBox="0 0 1128 380" role="img" aria-label="Drei Auswertungswege: Target mit Referenzstandards, Suspect mit Kandidatenliste und Non-Target mit chemischen Fingerabdrücken oder Datenbanksuche"><rect x="0" y="0" width="1128" height="118" fill="var(--blue-panel)" rx="8"/><rect x="0" y="0" width="6" height="118" fill="var(--blue)" rx="3"/><text x="23" y="42" class="chart-title" font-size="23">Target-Analyse</text><text x="23" y="74" font-size="16">Vordefinierte Analyten</text><g><g transform="translate(303 20)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round">
+    <rect x="5" y="0" width="20" height="7" rx="2" fill="var(--blue)"/>
+    <path d="M7 8v32a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4V8z" fill="var(--panel)"/>
+    <path d="M9 29c5-4 8 2 12-1v11q0 3-3 3h-6q-3 0-3-3z" fill="var(--blue)" opacity=".42" stroke="none"/>
+  </g><g transform="translate(339 20)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round">
+    <rect x="5" y="0" width="20" height="7" rx="2" fill="var(--blue)"/>
+    <path d="M7 8v32a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4V8z" fill="var(--panel)"/>
+    <path d="M9 29c5-4 8 2 12-1v11q0 3-3 3h-6q-3 0-3-3z" fill="var(--blue)" opacity=".42" stroke="none"/>
+  </g><g transform="translate(375 20)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round">
+    <rect x="5" y="0" width="20" height="7" rx="2" fill="var(--blue)"/>
+    <path d="M7 8v32a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4V8z" fill="var(--panel)"/>
+    <path d="M9 29c5-4 8 2 12-1v11q0 3-3 3h-6q-3 0-3-3z" fill="var(--blue)" opacity=".42" stroke="none"/>
+  </g><text x="353" y="90" text-anchor="middle" font-size="16" style="fill:var(--blue);font-weight:650">Referenzstandards</text><line x1="431" y1="43" x2="484" y2="43" stroke="var(--blue)" stroke-width="3"/><path d="M473.47,37.25 L484.00,43.00 L473.47,48.75" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="499" y="13" width="138" height="63" fill="var(--panel)" rx="5"/><line x1="510" y1="66" x2="627" y2="66" stroke="var(--line)" stroke-width="1"/><path d="M510.00,65.00 L512.80,65.00 L515.60,65.00 L518.40,64.99 L521.20,64.89 L524.00,64.16 L526.80,61.33 L529.60,56.07 L532.40,53.00 L535.20,54.41 L538.00,57.72 L540.80,61.10 L543.60,63.36 L546.40,64.28 L549.20,61.66 L552.00,51.48 L554.80,32.26 L557.60,21.00 L560.40,23.72 L563.20,30.90 L566.00,40.22 L568.80,49.14 L571.60,56.06 L574.40,60.58 L577.20,64.03 L580.00,64.57 L582.80,64.17 L585.60,60.97 L588.40,53.68 L591.20,49.00 L594.00,50.14 L596.80,53.06 L599.60,56.52 L602.40,58.88 L605.20,58.78 L608.00,56.68 L610.80,55.57 L613.60,57.15 L616.40,60.11 L619.20,62.75 L622.00,64.24 L624.80,64.81" data-series="spiked" fill="none" stroke="var(--amber)" stroke-width="2.6" stroke-dasharray="4 2" stroke-linecap="round" stroke-linejoin="round"/><path d="M510.00,65.00 L512.80,65.00 L515.60,65.00 L518.40,64.99 L521.20,64.89 L524.00,64.16 L526.80,61.33 L529.60,56.07 L532.40,53.00 L535.20,54.41 L538.00,57.72 L540.80,61.10 L543.60,63.36 L546.40,64.28 L549.20,63.33 L552.00,58.24 L554.80,48.63 L557.60,43.00 L560.40,44.36 L563.20,47.95 L566.00,52.61 L568.80,57.07 L571.60,60.53 L574.40,62.79 L577.20,64.03 L580.00,64.57 L582.80,64.17 L585.60,60.97 L588.40,53.68 L591.20,49.00 L594.00,50.14 L596.80,53.06 L599.60,56.52 L602.40,58.88 L605.20,58.78 L608.00,56.68 L610.80,55.57 L613.60,57.15 L616.40,60.11 L619.20,62.75 L622.00,64.24 L624.80,64.81" data-series="sample" fill="none" stroke="var(--blue)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="569" y="92" text-anchor="middle" font-size="16" style="fill:var(--blue);font-weight:650">Messsignal abgleichen</text><line x1="499" y1="106" x2="513" y2="106" stroke="var(--blue)" stroke-width="2.5"/><text x="519" y="110" font-size="13" class="chart-title">Probe</text><line x1="562" y1="106" x2="576" y2="106" stroke="var(--amber)" stroke-width="2.5" stroke-dasharray="4 2"/><text x="582" y="110" font-size="13" class="chart-title">aufgestockt</text><text x="670" y="42" class="chart-title" font-size="20">Gezielt nachweisen und quantifizieren</text><text x="670" y="70" font-size="17">Mit Referenzstandards und Kalibrierung</text></g><g data-step="1" class="shown"><rect x="0" y="129" width="1128" height="118" fill="var(--warm-panel)" rx="8"/><rect x="0" y="129" width="6" height="118" fill="var(--amber)" rx="3"/><text x="23" y="171" class="chart-title" font-size="23">Suspect-Screening</text><text x="23" y="203" font-size="16">Vordefinierte Kandidaten</text><rect x="309" y="148" width="63" height="59" fill="var(--panel)" rx="4" stroke="var(--amber)" stroke-width="2"/><path d="M317.00,161.00 L321.00,165.00 L327.00,158.00" fill="none" stroke="var(--amber)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="333" y1="162" x2="361" y2="162" stroke="var(--amber)" stroke-width="2"/><path d="M317.00,174.00 L321.00,178.00 L327.00,171.00" fill="none" stroke="var(--amber)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="333" y1="175" x2="361" y2="175" stroke="var(--amber)" stroke-width="2"/><path d="M317.00,187.00 L321.00,191.00 L327.00,184.00" fill="none" stroke="var(--amber)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="333" y1="188" x2="361" y2="188" stroke="var(--amber)" stroke-width="2"/><text x="340" y="224" text-anchor="middle" font-size="16" style="fill:var(--amber);font-weight:650">Suspect-Liste</text><line x1="431" y1="170" x2="484" y2="170" stroke="var(--amber)" stroke-width="3"/><path d="M473.47,164.25 L484.00,170.00 L473.47,175.75" fill="none" stroke="var(--amber)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="499" y="149" width="138" height="55" fill="var(--panel)" rx="5"/><line x1="510" y1="194" x2="627" y2="194" stroke="var(--line)" stroke-width="1"/><path d="M510.00,193.00 L512.80,193.00 L515.60,193.00 L518.40,192.99 L521.20,192.89 L524.00,192.16 L526.80,189.33 L529.60,184.07 L532.40,181.00 L535.20,182.41 L538.00,185.72 L540.80,189.10 L543.60,191.36 L546.40,192.28 L549.20,191.33 L552.00,186.24 L554.80,176.63 L557.60,171.00 L560.40,172.36 L563.20,175.95 L566.00,180.61 L568.80,185.07 L571.60,188.53 L574.40,190.79 L577.20,192.03 L580.00,192.51 L582.80,191.51 L585.60,185.23 L588.40,171.08 L591.20,162.00 L594.00,164.21 L596.80,169.90 L599.60,176.81 L602.40,182.29 L605.20,184.42 L608.00,183.63 L610.80,183.17 L613.60,185.01 L616.40,188.07 L619.20,190.74 L622.00,192.23 L624.80,192.81" fill="none" stroke="var(--amber)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="569" y="220" text-anchor="middle" font-size="16" style="fill:var(--amber);font-weight:650">Kandidaten suchen</text><text x="670" y="169" class="chart-title" font-size="20">Verdachtsliste in den Messdaten prüfen</text><text x="670" y="197" font-size="17">Ohne Standard zunächst qualitativ zuordnen</text></g><g data-step="2" class=""><rect x="0" y="258" width="1128" height="118" fill="var(--green-panel)" rx="8"/><rect x="0" y="258" width="6" height="118" fill="var(--teal)" rx="3"/><text x="23" y="300" class="chart-title" font-size="23">Non-Target-Screening</text><text x="23" y="332" font-size="16">Ohne vorab festgelegte Stoffliste</text><rect x="295" y="279" width="142" height="58" fill="var(--panel)" rx="5"/><path d="M307.00,305.00 L309.80,305.00 L312.60,305.00 L315.40,304.99 L318.20,304.89 L321.00,304.16 L323.80,301.33 L326.60,296.07 L329.40,293.00 L332.20,294.41 L335.00,297.72 L337.80,301.10 L340.60,303.36 L343.40,304.28 L346.20,303.33 L349.00,298.24 L351.80,288.63 L354.60,283.00 L357.40,284.36 L360.20,287.95 L363.00,292.61 L365.80,297.07 L368.60,300.53 L371.40,302.79 L374.20,304.03 L377.00,304.57 L379.80,304.17 L382.60,300.97 L385.40,293.68 L388.20,289.00 L391.00,290.14 L393.80,293.06 L396.60,296.52 L399.40,298.88 L402.20,298.78 L405.00,296.68 L407.80,295.57 L410.60,297.15 L413.40,300.11 L416.20,302.75 L419.00,304.24 L421.80,304.81" fill="none" stroke="var(--teal)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M307.00,326.00 L309.80,326.00 L312.60,326.00 L315.40,325.99 L318.20,325.89 L321.00,325.16 L323.80,322.33 L326.60,317.07 L329.40,314.00 L332.20,315.41 L335.00,318.72 L337.80,322.10 L340.60,324.36 L343.40,325.28 L346.20,324.33 L349.00,319.24 L351.80,309.63 L354.60,304.00 L357.40,305.36 L360.20,308.95 L363.00,313.61 L365.80,318.07 L368.60,321.53 L371.40,323.79 L374.20,325.03 L377.00,325.51 L379.80,324.51 L382.60,318.23 L385.40,304.08 L388.20,295.00 L391.00,297.21 L393.80,302.90 L396.60,309.81 L399.40,315.29 L402.20,317.42 L405.00,316.63 L407.80,316.17 L410.60,318.01 L413.40,321.07 L416.20,323.74 L419.00,325.23 L421.80,325.81" fill="none" stroke="var(--violet)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="366" y="360" text-anchor="middle" font-size="16" style="fill:var(--teal);font-weight:650">Proben vergleichen</text><text x="670" y="295" class="chart-title" font-size="20">Chemische Fingerabdrücke vergleichen</text><text x="670" y="323" font-size="17">Ähnlichkeiten, Auffälligkeiten und Muster finden</text></g><g data-step="2" class=""><path d="M523 293v31c0 15 67 15 67 0v-31" fill="var(--violet-panel)" stroke="var(--violet)" stroke-width="2"/><ellipse cx="556.5" cy="293" rx="33.5" ry="10" fill="var(--panel)" stroke="var(--violet)" stroke-width="2"/><path d="M523 309c0 15 67 15 67 0" fill="none" stroke="var(--violet)" stroke-width="2"/><text x="557" y="360" text-anchor="middle" font-size="16" style="fill:var(--violet);font-weight:650">Datenbanken abgleichen</text><text x="670" y="355" font-size="17">Oder aus Datenbanken Stoffkandidaten ableiten.</text></g></svg></div>
+
+
+</section></div></foreignObject>
+<foreignObject x="0" y="1044" width="1128" height="522"><div xmlns="http://www.w3.org/1999/xhtml" class="vector-frame"><section xmlns="http://www.w3.org/1999/xhtml" class="slide active" aria-labelledby="t-auswertungswege">
+  <p class="kicker">Vom LC-HRMS-Datensatz zur Auswertung</p>
+  <h2>Drei Fragen an dieselben Messdaten</h2>
+  <div class="route-panel" data-chart="analysis-routes"><svg xmlns="http://www.w3.org/2000/svg" class="chart" viewBox="0 0 1128 380" role="img" aria-label="Drei Auswertungswege: Target mit Referenzstandards, Suspect mit Kandidatenliste und Non-Target mit chemischen Fingerabdrücken oder Datenbanksuche"><rect x="0" y="0" width="1128" height="118" fill="var(--blue-panel)" rx="8"/><rect x="0" y="0" width="6" height="118" fill="var(--blue)" rx="3"/><text x="23" y="42" class="chart-title" font-size="23">Target-Analyse</text><text x="23" y="74" font-size="16">Vordefinierte Analyten</text><g><g transform="translate(303 20)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round">
+    <rect x="5" y="0" width="20" height="7" rx="2" fill="var(--blue)"/>
+    <path d="M7 8v32a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4V8z" fill="var(--panel)"/>
+    <path d="M9 29c5-4 8 2 12-1v11q0 3-3 3h-6q-3 0-3-3z" fill="var(--blue)" opacity=".42" stroke="none"/>
+  </g><g transform="translate(339 20)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round">
+    <rect x="5" y="0" width="20" height="7" rx="2" fill="var(--blue)"/>
+    <path d="M7 8v32a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4V8z" fill="var(--panel)"/>
+    <path d="M9 29c5-4 8 2 12-1v11q0 3-3 3h-6q-3 0-3-3z" fill="var(--blue)" opacity=".42" stroke="none"/>
+  </g><g transform="translate(375 20)" stroke="var(--blue)" stroke-width="2" stroke-linejoin="round">
+    <rect x="5" y="0" width="20" height="7" rx="2" fill="var(--blue)"/>
+    <path d="M7 8v32a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4V8z" fill="var(--panel)"/>
+    <path d="M9 29c5-4 8 2 12-1v11q0 3-3 3h-6q-3 0-3-3z" fill="var(--blue)" opacity=".42" stroke="none"/>
+  </g><text x="353" y="90" text-anchor="middle" font-size="16" style="fill:var(--blue);font-weight:650">Referenzstandards</text><line x1="431" y1="43" x2="484" y2="43" stroke="var(--blue)" stroke-width="3"/><path d="M473.47,37.25 L484.00,43.00 L473.47,48.75" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="499" y="13" width="138" height="63" fill="var(--panel)" rx="5"/><line x1="510" y1="66" x2="627" y2="66" stroke="var(--line)" stroke-width="1"/><path d="M510.00,65.00 L512.80,65.00 L515.60,65.00 L518.40,64.99 L521.20,64.89 L524.00,64.16 L526.80,61.33 L529.60,56.07 L532.40,53.00 L535.20,54.41 L538.00,57.72 L540.80,61.10 L543.60,63.36 L546.40,64.28 L549.20,61.66 L552.00,51.48 L554.80,32.26 L557.60,21.00 L560.40,23.72 L563.20,30.90 L566.00,40.22 L568.80,49.14 L571.60,56.06 L574.40,60.58 L577.20,64.03 L580.00,64.57 L582.80,64.17 L585.60,60.97 L588.40,53.68 L591.20,49.00 L594.00,50.14 L596.80,53.06 L599.60,56.52 L602.40,58.88 L605.20,58.78 L608.00,56.68 L610.80,55.57 L613.60,57.15 L616.40,60.11 L619.20,62.75 L622.00,64.24 L624.80,64.81" data-series="spiked" fill="none" stroke="var(--amber)" stroke-width="2.6" stroke-dasharray="4 2" stroke-linecap="round" stroke-linejoin="round"/><path d="M510.00,65.00 L512.80,65.00 L515.60,65.00 L518.40,64.99 L521.20,64.89 L524.00,64.16 L526.80,61.33 L529.60,56.07 L532.40,53.00 L535.20,54.41 L538.00,57.72 L540.80,61.10 L543.60,63.36 L546.40,64.28 L549.20,63.33 L552.00,58.24 L554.80,48.63 L557.60,43.00 L560.40,44.36 L563.20,47.95 L566.00,52.61 L568.80,57.07 L571.60,60.53 L574.40,62.79 L577.20,64.03 L580.00,64.57 L582.80,64.17 L585.60,60.97 L588.40,53.68 L591.20,49.00 L594.00,50.14 L596.80,53.06 L599.60,56.52 L602.40,58.88 L605.20,58.78 L608.00,56.68 L610.80,55.57 L613.60,57.15 L616.40,60.11 L619.20,62.75 L622.00,64.24 L624.80,64.81" data-series="sample" fill="none" stroke="var(--blue)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="569" y="92" text-anchor="middle" font-size="16" style="fill:var(--blue);font-weight:650">Messsignal abgleichen</text><line x1="499" y1="106" x2="513" y2="106" stroke="var(--blue)" stroke-width="2.5"/><text x="519" y="110" font-size="13" class="chart-title">Probe</text><line x1="562" y1="106" x2="576" y2="106" stroke="var(--amber)" stroke-width="2.5" stroke-dasharray="4 2"/><text x="582" y="110" font-size="13" class="chart-title">aufgestockt</text><text x="670" y="42" class="chart-title" font-size="20">Gezielt nachweisen und quantifizieren</text><text x="670" y="70" font-size="17">Mit Referenzstandards und Kalibrierung</text></g><g data-step="1" class="shown"><rect x="0" y="129" width="1128" height="118" fill="var(--warm-panel)" rx="8"/><rect x="0" y="129" width="6" height="118" fill="var(--amber)" rx="3"/><text x="23" y="171" class="chart-title" font-size="23">Suspect-Screening</text><text x="23" y="203" font-size="16">Vordefinierte Kandidaten</text><rect x="309" y="148" width="63" height="59" fill="var(--panel)" rx="4" stroke="var(--amber)" stroke-width="2"/><path d="M317.00,161.00 L321.00,165.00 L327.00,158.00" fill="none" stroke="var(--amber)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="333" y1="162" x2="361" y2="162" stroke="var(--amber)" stroke-width="2"/><path d="M317.00,174.00 L321.00,178.00 L327.00,171.00" fill="none" stroke="var(--amber)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="333" y1="175" x2="361" y2="175" stroke="var(--amber)" stroke-width="2"/><path d="M317.00,187.00 L321.00,191.00 L327.00,184.00" fill="none" stroke="var(--amber)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="333" y1="188" x2="361" y2="188" stroke="var(--amber)" stroke-width="2"/><text x="340" y="224" text-anchor="middle" font-size="16" style="fill:var(--amber);font-weight:650">Suspect-Liste</text><line x1="431" y1="170" x2="484" y2="170" stroke="var(--amber)" stroke-width="3"/><path d="M473.47,164.25 L484.00,170.00 L473.47,175.75" fill="none" stroke="var(--amber)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="499" y="149" width="138" height="55" fill="var(--panel)" rx="5"/><line x1="510" y1="194" x2="627" y2="194" stroke="var(--line)" stroke-width="1"/><path d="M510.00,193.00 L512.80,193.00 L515.60,193.00 L518.40,192.99 L521.20,192.89 L524.00,192.16 L526.80,189.33 L529.60,184.07 L532.40,181.00 L535.20,182.41 L538.00,185.72 L540.80,189.10 L543.60,191.36 L546.40,192.28 L549.20,191.33 L552.00,186.24 L554.80,176.63 L557.60,171.00 L560.40,172.36 L563.20,175.95 L566.00,180.61 L568.80,185.07 L571.60,188.53 L574.40,190.79 L577.20,192.03 L580.00,192.51 L582.80,191.51 L585.60,185.23 L588.40,171.08 L591.20,162.00 L594.00,164.21 L596.80,169.90 L599.60,176.81 L602.40,182.29 L605.20,184.42 L608.00,183.63 L610.80,183.17 L613.60,185.01 L616.40,188.07 L619.20,190.74 L622.00,192.23 L624.80,192.81" fill="none" stroke="var(--amber)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="569" y="220" text-anchor="middle" font-size="16" style="fill:var(--amber);font-weight:650">Kandidaten suchen</text><text x="670" y="169" class="chart-title" font-size="20">Verdachtsliste in den Messdaten prüfen</text><text x="670" y="197" font-size="17">Ohne Standard zunächst qualitativ zuordnen</text></g><g data-step="2" class="shown"><rect x="0" y="258" width="1128" height="118" fill="var(--green-panel)" rx="8"/><rect x="0" y="258" width="6" height="118" fill="var(--teal)" rx="3"/><text x="23" y="300" class="chart-title" font-size="23">Non-Target-Screening</text><text x="23" y="332" font-size="16">Ohne vorab festgelegte Stoffliste</text><rect x="295" y="279" width="142" height="58" fill="var(--panel)" rx="5"/><path d="M307.00,305.00 L309.80,305.00 L312.60,305.00 L315.40,304.99 L318.20,304.89 L321.00,304.16 L323.80,301.33 L326.60,296.07 L329.40,293.00 L332.20,294.41 L335.00,297.72 L337.80,301.10 L340.60,303.36 L343.40,304.28 L346.20,303.33 L349.00,298.24 L351.80,288.63 L354.60,283.00 L357.40,284.36 L360.20,287.95 L363.00,292.61 L365.80,297.07 L368.60,300.53 L371.40,302.79 L374.20,304.03 L377.00,304.57 L379.80,304.17 L382.60,300.97 L385.40,293.68 L388.20,289.00 L391.00,290.14 L393.80,293.06 L396.60,296.52 L399.40,298.88 L402.20,298.78 L405.00,296.68 L407.80,295.57 L410.60,297.15 L413.40,300.11 L416.20,302.75 L419.00,304.24 L421.80,304.81" fill="none" stroke="var(--teal)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M307.00,326.00 L309.80,326.00 L312.60,326.00 L315.40,325.99 L318.20,325.89 L321.00,325.16 L323.80,322.33 L326.60,317.07 L329.40,314.00 L332.20,315.41 L335.00,318.72 L337.80,322.10 L340.60,324.36 L343.40,325.28 L346.20,324.33 L349.00,319.24 L351.80,309.63 L354.60,304.00 L357.40,305.36 L360.20,308.95 L363.00,313.61 L365.80,318.07 L368.60,321.53 L371.40,323.79 L374.20,325.03 L377.00,325.51 L379.80,324.51 L382.60,318.23 L385.40,304.08 L388.20,295.00 L391.00,297.21 L393.80,302.90 L396.60,309.81 L399.40,315.29 L402.20,317.42 L405.00,316.63 L407.80,316.17 L410.60,318.01 L413.40,321.07 L416.20,323.74 L419.00,325.23 L421.80,325.81" fill="none" stroke="var(--violet)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="366" y="360" text-anchor="middle" font-size="16" style="fill:var(--teal);font-weight:650">Proben vergleichen</text><text x="670" y="295" class="chart-title" font-size="20">Chemische Fingerabdrücke vergleichen</text><text x="670" y="323" font-size="17">Ähnlichkeiten, Auffälligkeiten und Muster finden</text></g><g data-step="2" class="shown"><path d="M523 293v31c0 15 67 15 67 0v-31" fill="var(--violet-panel)" stroke="var(--violet)" stroke-width="2"/><ellipse cx="556.5" cy="293" rx="33.5" ry="10" fill="var(--panel)" stroke="var(--violet)" stroke-width="2"/><path d="M523 309c0 15 67 15 67 0" fill="none" stroke="var(--violet)" stroke-width="2"/><text x="557" y="360" text-anchor="middle" font-size="16" style="fill:var(--violet);font-weight:650">Datenbanken abgleichen</text><text x="670" y="355" font-size="17">Oder aus Datenbanken Stoffkandidaten ableiten.</text></g></svg></div>
+
+
+</section></div></foreignObject>
+</svg>
