@@ -54,6 +54,8 @@ class AssetReferences(HTMLParser):
         self.title = ""
         self.in_title = False
         self.scripts: list[str] = []
+        self.direct_path: str | None = None
+        self.noindex = False
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -64,6 +66,10 @@ class AssetReferences(HTMLParser):
             self.references.append(attrs["href"])
         if tag == "script" and "src" in attrs:
             self.scripts.append(attrs["src"])
+        if tag == "base" and attrs.get("data-pcd-direct-talk") == "true":
+            self.direct_path = attrs.get("href", "")
+        if tag == "meta" and attrs.get("name") == "robots" and attrs.get("content") == "noindex":
+            self.noindex = True
 
     def handle_endtag(self, tag):
         if tag == "title":
@@ -182,6 +188,12 @@ def validate_files(directory: Path, offering: str, base: str, public: Path) -> d
         raise ValueError("Entry shell does not use the authored offering title")
     if len(parser.scripts) != 1:
         raise ValueError("Static entry requires one compiled application module")
+    if parser.direct_path is not None and (
+        base != "./" or not parser.noindex or "presentationCollection" not in artifact
+        or len(artifact["sceneDocuments"]) != 1
+        or not re.fullmatch(r"/[a-z0-9]+(?:-[a-z0-9]+)*/", parser.direct_path)
+    ):
+        raise ValueError("Direct entry requires a single unlisted presentation with relative assets")
     for uri in parser.references:
         asset_path(directory, uri, index)
     bundle = asset_path(directory, parser.scripts[0], index)
@@ -221,7 +233,8 @@ def validate_files(directory: Path, offering: str, base: str, public: Path) -> d
             asset_path(directory, uri, module)
     files = inventory(directory)
     return {"schemaVersion": 1, "offeringId": offering, "base": base,
-            "datasetFingerprint": artifact["datasetFingerprint"], "entry": "overworld",
+            "datasetFingerprint": artifact["datasetFingerprint"],
+            "entry": "direct" if parser.direct_path is not None else "overworld",
             "bindings": artifact["sceneDocumentBindings"], "files": files}
 
 
@@ -240,7 +253,7 @@ def main():
     args = parser.parse_args()
     try:
         evidence = verify_existing(args.output.resolve(), ROOT / "apps/pitch/public")
-        print(f"Verified {len(evidence['files'])} files; entry=overworld; {evidence['datasetFingerprint']}")
+        print(f"Verified {len(evidence['files'])} files; entry={evidence['entry']}; {evidence['datasetFingerprint']}")
         return 0
     except (OSError, ValueError, KeyError, subprocess.CalledProcessError) as error:
         print(f"Static artifact validation failed: {error}", file=sys.stderr)
