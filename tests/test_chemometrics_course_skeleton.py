@@ -60,6 +60,7 @@ CHEMOMETRICS_ROWS = [
     (80, str(EX["unit-placement-chemometrics-anova"]), str(EX["learning-unit-chemometrics-anova"])),
     (90, str(EX["unit-placement-chemometrics-linear-regression"]), str(EX["learning-unit-linear-regression-foundations"])),
     (100, str(EX["unit-placement-chemometrics-regression-uncertainty"]), str(EX["l9-unit"])),
+    (110, str(EX["unit-placement-chemometrics-design-of-experiments-i"]), str(EX["l10-unit"])),
 ]
 
 SECTION_SPECS = [
@@ -119,7 +120,7 @@ SECTION_SPECS = [
         EX["offering-section-chemometrics-experimental-design"],
         "Experimental Design",
         "Downhill-simplex optimization and design of experiments including factorial, fractional and response-surface designs.",
-        (),
+        (EX["unit-placement-chemometrics-design-of-experiments-i"],),
     ),
 ]
 
@@ -203,7 +204,7 @@ class ChemometricsCourseSkeletonTests(unittest.TestCase):
         self.assertEqual(direct_placements, set(grouped))
         self.assertEqual(len(direct_placements), len(grouped))
         self.assertEqual(
-            [spec[1] for spec in SECTION_SPECS[4:]],
+            [spec[1] for spec in SECTION_SPECS[4:6]],
             [
                 section
                 for _position, section, _label, _description, placements in SECTION_SPECS
@@ -232,8 +233,8 @@ class ChemometricsCourseSkeletonTests(unittest.TestCase):
             [section["placementIds"] for section in document["sections"]],
         )
         self.assertEqual(
-            [[], [], []],
-            [section["placementIds"] for section in document["sections"][4:]],
+            [[], []],
+            [section["placementIds"] for section in document["sections"][4:6]],
         )
 
     def test_section_roadmap_does_not_create_future_learning_units_or_placements(self) -> None:

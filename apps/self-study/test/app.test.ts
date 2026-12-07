@@ -415,7 +415,10 @@ test("generated Chemometrics runtime exposes section-aware 1.1 regions with exac
     modeling.placementIds.map((id) => id.split("/").at(-1)),
     ["unit-placement-chemometrics-linear-regression", "unit-placement-chemometrics-regression-uncertainty"],
   );
-  assert.equal(documentValue.sections.filter((section) => section.placementIds.length === 0).length, 3);
+  const experimentalDesign = documentValue.sections.find(section => section.id.endsWith("/offering-section-chemometrics-experimental-design"));
+  assert.deepEqual(experimentalDesign?.placementIds.map(id => id.split("/").at(-1)),
+    ["unit-placement-chemometrics-design-of-experiments-i"]);
+  assert.equal(documentValue.sections.filter((section) => section.placementIds.length === 0).length, 2);
 });
 
 test("course-world projection stays generic and does not hardcode Chemometrics section labels", async () => {

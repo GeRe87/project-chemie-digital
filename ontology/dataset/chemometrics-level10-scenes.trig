@@ -241,6 +241,40 @@
         cd:narration "At fixed pH, first raise temperature at 10 minutes. Reduction goes from 60 to 68 percent. At 40 degrees, increasing time lowers it to 55 percent, so the sequence keeps the 68 percent setting. The crossed settings reveal 70 percent at 20 degrees and 30 minutes. The temperature effect is plus 8 points at 10 minutes and minus 15 points at 30 minutes. This is the interaction from ANOVA and regression. Cross the relevant settings to observe both effects. Tilt the design space to see the response as height: 70 percent at 20 °C and 30 min versus 68 percent at 40 °C and 10 min. The surface interpolates the four measured corners."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 
+    ex:l10-item-chemical-design-space-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-chemical-design-space .
+
+    ex:l10-item-chemical-design-space-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-chemical-design-space .
+
+    ex:l10-item-chemical-design-space-formula a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:FormulaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:latex" ;
+        cd:selectsResource ex:l10-formula-chemical-design-space ;
+        cd:revealAtStage 3 ;
+        cd:revealOn ex:l10-media-chemical-design-space .
+
+    ex:l10-scene-chemical-design-space a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-chemical-design-space-heading, ex:l10-item-chemical-design-space-media, ex:l10-item-chemical-design-space-formula ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:narration "First vary temperature at fixed time and pH. Then let reaction time vary and add a second input direction. Finally let pH vary so each setting has three input coordinates. The design space consists of feasible combinations of the factors, our independent variables. One reactor run at a chosen setting gives a measured response, here the percentage reduction in target-analyte concentration. Start with a temperature term. Add a time term and a temperature-time product if the temperature effect depends on time. Add a pH term and consider pairwise and three-way products. The model stays linear in its coefficients. With more factors, describe the pattern with sums. Where should we measure to fit that model?"@en ;
+        cd:teachingSceneType cd:ExplorationSlide .
+
     ex:l10-item-line-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
@@ -1428,6 +1462,230 @@
         cd:focusConcept ex:l10-topic ;
         cd:hasSceneItem ex:l10-item-build-four-factor-table-heading, ex:l10-item-build-four-factor-table-media, ex:l10-item-build-four-factor-table-reference-3, ex:l10-item-build-four-factor-table-reference-11, ex:l10-item-build-four-factor-table-reference-24 ;
         cd:hasSource ex:l10-source-3, ex:l10-source-11, ex:l10-source-24, ex:l10-source-teaching ;
-        cd:narration "Fill the four factor columns in standard order with alternating blocks of minus one and plus one of length one, two, four and eight. For factor j, the block length is two to the power j minus one. Adding a factor pairs every earlier row with both settings of the new factor. Record each measured reduction in the matching row of Y. Use linear regression to estimate the coefficients and prepend a column of ones to X. Its coefficient, the intercept b zero, contributes the same offset to every fitted response. The illustrative least-squares model predicts about 62.00 percent at coded settings 0.2454, minus 0.251, 0.4 and minus 0.5. Coefficient magnitude describes the size of change per coded unit; a full low-to-high change is twice the coefficient. The nominal t tests assume the additive model is adequate. One run per setting gives eleven residual degrees of freedom for the reduced model and zero pure-error degrees of freedom. Omitted interactions can contribute to the residuals."@en ;
+        cd:narration "Fill the four factor columns in standard order with alternating blocks of minus one and plus one of length one, two, four and eight. For factor j, the block length is two to the power j minus one. Adding a factor pairs every earlier row with both settings of the new factor. Record each measured reduction in the matching row of Y. Use linear regression to estimate the coefficients and prepend a column of ones to X. Its coefficient, the intercept b zero, contributes the same offset to every fitted response. The illustrative least-squares model predicts about 62.00 percent at coded settings 0.2454, minus 0.251, 0.4 and minus 0.5. Coefficient magnitude describes the size of change per coded unit; a full low-to-high change is twice the coefficient. The nominal t tests assume the additive model is adequate. Can we trust the residual mean square for these tests?"@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-mse-pure-error-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-mse-pure-error .
+
+    ex:l10-item-mse-pure-error-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-mse-pure-error .
+
+    ex:l10-item-mse-pure-error-reference-11 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-11 .
+
+    ex:l10-scene-mse-pure-error a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-mse-pure-error-heading, ex:l10-item-mse-pure-error-media, ex:l10-item-mse-pure-error-reference-11 ;
+        cd:hasSource ex:l10-source-11, ex:l10-source-teaching ;
+        cd:narration "Compare full two-level designs with one through four factors, one independent run at each corner. The main-effects model has zero, one, four or eleven residual degrees of freedom. For two, three or four factors, including every pairwise interaction leaves zero, one or five. In the four-factor design the remaining five contrasts can contain three-way or four-way effects. The MSE estimates the common error variance if the mean model is adequate and the errors satisfy the variance assumptions."@en ;
+        cd:teachingSceneType cd:ExplorationSlide .
+
+    ex:l10-item-centre-curvature-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-centre-curvature .
+
+    ex:l10-item-centre-curvature-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-centre-curvature .
+
+    ex:l10-item-centre-curvature-reference-11 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-11 .
+
+    ex:l10-item-centre-curvature-reference-12 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-12 .
+
+    ex:l10-scene-centre-curvature a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-centre-curvature-heading, ex:l10-item-centre-curvature-media, ex:l10-item-centre-curvature-reference-11, ex:l10-item-centre-curvature-reference-12 ;
+        cd:hasSource ex:l10-source-11, ex:l10-source-12, ex:l10-source-teaching ;
+        cd:narration "Straight and curved models can agree at every corner. At the two coded levels each square equals one, so its column duplicates the intercept. Separate coefficients require linearly independent columns. A residual MSE requires positive residual degrees of freedom. At the common centre all squares are zero. The first run of 62 percent is close to the corner prediction of 62.125 percent. Three independent centre reductions of 61, 62 and 63 percent give a pure-error mean square of one squared percentage point on two degrees of freedom. This initial estimate of repeatability is uncertain. On all 19 runs the additive residual MSE is about 27.48 squared percentage points, which can include model error."@en ;
+        cd:teachingSceneType cd:ExplorationSlide .
+
+    ex:l10-item-lack-of-fit-test-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-lack-of-fit-test .
+
+    ex:l10-item-lack-of-fit-test-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-lack-of-fit-test .
+
+    ex:l10-item-lack-of-fit-test-reference-11 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-11 .
+
+    ex:l10-scene-lack-of-fit-test a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-lack-of-fit-test-heading, ex:l10-item-lack-of-fit-test-media, ex:l10-item-lack-of-fit-test-reference-11 ;
+        cd:hasSource ex:l10-source-11, ex:l10-source-teaching ;
+        cd:narration "Start from the additive fit to all 19 runs. Remove 2.00 squared percentage points of pure error on two degrees of freedom from the total residual sum of squares of about 384.79 on 14 degrees of freedom. Lack of fit has about 382.79 on 12 degrees of freedom. Dividing by the respective degrees of freedom gives 1.00 and about 31.90 squared percentage points. The resulting F statistic is about 31.90 and the p-value is about 0.031. Under independent normal errors with common variance, the data show evidence of lack of fit. The additive prediction at the common centre is about 62.11 percent and the measured centre mean is 62.00 percent. Look at the corner residuals to investigate where the additive model fails."@en ;
+        cd:teachingSceneType cd:ExplorationSlide .
+
+    ex:l10-item-corner-interactions-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-corner-interactions .
+
+    ex:l10-item-corner-interactions-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-corner-interactions .
+
+    ex:l10-item-corner-interactions-reference-14 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-14 .
+
+    ex:l10-item-corner-interactions-reference-19 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-19 .
+
+    ex:l10-scene-corner-interactions a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-corner-interactions-heading, ex:l10-item-corner-interactions-media, ex:l10-item-corner-interactions-reference-14, ex:l10-item-corner-interactions-reference-19 ;
+        cd:hasSource ex:l10-source-14, ex:l10-source-19, ex:l10-source-teaching ;
+        cd:narration "Compare additive residuals for low and high X1 and X2 in two slices. The diagonal has the same positive signs in both slices. Fit all six pairs to the same 19 runs. The lack-of-fit p-value rises from about 0.031 to about 0.940. At the 5 percent level, only X1 by X2 passes its individual coefficient test. Remove the other pair terms one at a time and refit each time. Keep all four main effects and the X1 by X2 term. The final fit has a residual sum of squares of about 4.54 on 13 residual degrees of freedom. Its lack-of-fit p-value is about 0.959, so the test finds no evidence of lack of fit. This is a model selected on these data. New runs can check it independently."@en ;
+        cd:teachingSceneType cd:ExplorationSlide .
+
+    ex:l10-item-reactor-plan-to-model-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-reactor-plan-to-model .
+
+    ex:l10-item-reactor-plan-to-model-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-reactor-plan-to-model .
+
+    ex:l10-item-reactor-plan-to-model-reference-3 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-3 .
+
+    ex:l10-item-reactor-plan-to-model-reference-11 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-11 .
+
+    ex:l10-scene-reactor-plan-to-model a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-reactor-plan-to-model-heading, ex:l10-item-reactor-plan-to-model-media, ex:l10-item-reactor-plan-to-model-reference-3, ex:l10-item-reactor-plan-to-model-reference-11 ;
+        cd:hasSource ex:l10-source-3, ex:l10-source-11, ex:l10-source-teaching ;
+        cd:narration "List all sixteen corners and the product columns for two-, three- and four-factor combinations. Include three independent centre runs. Randomize all nineteen runs while keeping a stable setting ID for each row, then record the measured response beside its design settings. Fit and check the additive model. Try all six pairs and retain only the pair X1 by X2 after refitting and checking lack of fit. The final model retains the intercept and all four main effects."@en ;
+        cd:teachingSceneType cd:InterpretationSlide .
+
+    ex:l10-item-doe-first-summary-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l10-heading-doe-first-summary .
+
+    ex:l10-item-doe-first-summary-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-media-doe-first-summary .
+
+    ex:l10-item-doe-first-summary-reference-3 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-3 .
+
+    ex:l10-item-doe-first-summary-reference-12 a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-12 .
+
+    ex:l10-scene-doe-first-summary a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l10-topic ;
+        cd:hasSceneItem ex:l10-item-doe-first-summary-heading, ex:l10-item-doe-first-summary-media, ex:l10-item-doe-first-summary-reference-3, ex:l10-item-doe-first-summary-reference-12 ;
+        cd:hasSource ex:l10-source-3, ex:l10-source-12, ex:l10-source-teaching ;
+        cd:narration "Define the response, factors and feasible ranges. Choose two levels per factor and cross all combinations to form the full factorial. Keep standard order to identify settings, but randomize the run order. Include independent repeats for pure error and add a common centre when curvature matters. Fit and check the model, retain the main effects that support any chosen interactions and use independently collected observations to check its predictions when possible."@en ;
         cd:teachingSceneType cd:InterpretationSlide .
 }

@@ -26,43 +26,36 @@ authored symbol legends. Build the PDF from the same selection with LuaLaTeX.
 npm run script:pdf -- --runtime apps/pitch/public/authoring-level10-doe-i-runtime.json --out-dir .local/reactor-pdf
 ~~~
 
-## Visual sequence for a 90-minute lecture
+## Lecture sequence
 
-| Scenes | Visual family | Learner decision |
-| --- | --- | --- |
-| 1–5 | Reactor with sample and before/after concentration, ESI source with S/N trace, common process diagram | Identify a controllable factor and an observable response. |
-| 6–7 | Measurements on temperature axes, fitted line, residuals and slope walk | Describe what the line predicts at fixed time and pH. |
-| 8–10 | Response surfaces, matched time slices, pH factor cube | Identify a change in slice slope and a fixed-pH section. |
-| 11–14 | 5/25/125 grid, three preparations per condition, run budget and process map | Explain the cost of the grid and decide which model features matter. |
-| 15–20 | Line support, additive plane, fourth corner, centre and replicated cube | Separate estimability, model checks and precision. Compare 375 with 27 and, separately at fixed pH, 75 with 15. |
-| 21–25 | Aligned scales, point-to-row arrows, intercept and product columns, run timeline | Translate C3 into a model row and distinguish standard order from execution order. |
-| 26–33 | Repeated response dots, signed sums, model prediction, linked residuals and centre checks, effect intervals | Fit and test on twelve corner observations, then decide whether the interaction stays. |
-| 34–36 | Physical and coded scales, 7 K walk and three vertical prediction differences | State the predicted gain together with the time and pH. |
-| 37–40 | Matched endpoints with bent interiors, centre and full 3² model matrices, return to both instruments | Choose enough levels and independent runs to support the intended model. |
+| Scenes | Focus |
+| --- | --- |
+| 1–7 | Define the response at a reactor and an ESI source. Use the reactor to see what one-factor-at-a-time trials can miss. |
+| 8–10 | Build the design space, choose feasible ranges and move from corners to a two-level factorial table. |
+| 11–14 | Fit four main effects. Compare residual degrees of freedom, discuss why corner runs cannot resolve quadratic terms, and use three centre repeats to separate pure error for a lack-of-fit test. |
+| 15–17 | Inspect the residual pattern, test and simplify the interaction model, reconstruct the full run sheet and recap the experimental design workflow. |
 
-The slide layout follows Level 8's regression-plane view for coupled perspectives
-and Level 9's staged measurement and residual figures. It retains the shared
-title hierarchy, colour-coded SVGs, source footer, formula-and-symbol view,
-semantic scene order and script export. Stages reveal new marks, coordinates,
-predictions or matrix columns in-place. Wide matrix and process views also have
-a static reading view.
+The full-length English script follows the same topics in two sections. Its
+figures use the same staged SVGs as the slides. Wide tables can be panned in
+portrait while their slide-level explanation and references stay available.
 
-## Numerical verification
+## Data and verification
 
-Run python scripts/check_level10_doe.py with NumPy, SciPy and RDFLib. It starts
-from the authored dataset, solves least squares independently, checks the
-fitted tests and seven-kelvin predictions, and reads the rendered curvature
-matrix entries before checking their ranks.
+The active reactor example uses 16 independent corner runs and three
+independent centre runs. All 19 responses are illustrative and are recorded
+in the Level 10 data graph. The three centre runs estimate pure error as
+1 squared percentage point on two degrees of freedom.
 
-- The corner fit uses twelve observations. Coefficients in model order are
-  (60, 8, 10, 4), with SSE 72 pp² and MSE 9 pp² on eight residual df.
-- The three independent centre checks have reductions 57%, 60% and 63%.
-  They test the centre prediction of 60% separately from the corner fit.
-- At pH 7, a move from 30 to 37 °C changes predicted reduction by 2.8, 5.6
-  and 8.4 pp at 10, 20 and 30 min respectively.
-- The six-column second-order designs at the corners, with the common centre,
-  and with all nine combinations have ranks 4, 5 and 6.
+On all 19 runs the lack-of-fit p-values are about 0.031 for the additive
+model, 0.940 with all six pairwise interactions, and 0.959 after retaining
+only the X1 by X2 pair. The final coefficient of that pair is 4.875
+percentage points per coded product unit. All four main effects remain.
+
+Run `python scripts/check_level10_doe.py` with NumPy, SciPy and RDFLib to
+check the active numerical example and the supplementary three-factor
+worked example. The course build publishes Level 10 under Experimental Design
+with its authored thumbnail and from the same semantic script selection.
 
 [NIST full factorial designs](https://www.itl.nist.gov/div898/handbook/pri/section3/pri3331.htm) ·
-[NIST factor coding](https://www.itl.nist.gov/div898/handbook/pri/section3/pri32.htm) ·
+[NIST lack of fit](https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd446.htm) ·
 [Waters ESI source settings](https://support.waters.com/KB_Inst/Mass_Spectrometry/WKB267595_Xevo_TQ_Absolute_sensitivity_is_much_lower_than_expected)

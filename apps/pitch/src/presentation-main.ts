@@ -217,8 +217,11 @@ const isRegressionLecture = isRegressionUncertainty
   || documents.some(document => document.sourcePathId === "ex:path-level8-linear-regression");
 const hasOptInWideFigures = new URLSearchParams(window.location.search).get("viewport") === "native-portrait"
   && !!root.querySelector("figure[data-dense-svg]");
-const usesWideTeachingFigures = isRegressionLecture || hasTeachingParameter || hasOptInWideFigures;
-const usesScrollablePortrait = isRegressionUncertainty || hasTeachingParameter || hasOptInWideFigures;
+const hasWideFigureAndFooter = !!root.querySelector(
+  'section[data-composition="visual-stage"]:has(> [data-authored-footer]) figure[data-dense-svg]',
+);
+const usesWideTeachingFigures = isRegressionLecture || hasWideFigureAndFooter || hasTeachingParameter || hasOptInWideFigures;
+const usesScrollablePortrait = isRegressionUncertainty || hasWideFigureAndFooter || hasTeachingParameter || hasOptInWideFigures;
 const nativePortraitEnabled = appearance.profile.viewportPolicy === "native-portrait" || hasObservationExplorer || usesWideTeachingFigures;
 const nativePortraitQuery = `(max-width: ${usesWideTeachingFigures ? 900 : 700}px) and (orientation: portrait)`;
 const nativePortraitViewport = !slidesPdf && nativePortraitEnabled && window.matchMedia(nativePortraitQuery).matches;

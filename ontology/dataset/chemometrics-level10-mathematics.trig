@@ -5,6 +5,83 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://w3id.org/project-chemie-digital/graph/mathematics/level10-doe-i> {
+    ex:l10-formula-chemical-design-space a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "The prediction adds the intercept and main effects, and includes pairwise or higher-order products when the model calls for them."@en ;
+        dct:hasPart ex:l10-legend-chemical-design-space ;
+        cd:formulaLabel "Linear in the coefficients"@en ;
+        cd:hasSymbol ex:l10-symbol-chemical-design-space-1, ex:l10-symbol-chemical-design-space-2, ex:l10-symbol-chemical-design-space-3, ex:l10-symbol-chemical-design-space-4, ex:l10-symbol-chemical-design-space-5 ;
+        cd:latex "\\hat y=\\beta_0+\\sum_{i=1}^{k}\\beta_i x_i+\\sum_{1\\le i<j\\le k}\\beta_{ij}x_ix_j+\\cdots" .
+
+    ex:l10-legend-chemical-design-space a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-chemical-design-space-1, ex:l10-entry-chemical-design-space-2, ex:l10-entry-chemical-design-space-3, ex:l10-entry-chemical-design-space-4, ex:l10-entry-chemical-design-space-5 .
+
+    ex:l10-symbol-chemical-design-space-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Predicted concentration reduction, expressed as a percentage."@en ;
+        cd:mathNotation "\\hat y" ;
+        cd:symbol "\\hat y" .
+
+    ex:l10-entry-chemical-design-space-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-chemical-design-space-1 ;
+        skos:prefLabel "\\hat y"@en ;
+        cd:body "Predicted concentration reduction, expressed as a percentage."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-chemical-design-space-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Dimensionless coded factor settings. In the reactor example, x one is temperature, x two is reaction time and x three is pH."@en ;
+        cd:mathNotation "x_i,x_j" ;
+        cd:symbol "x_i,x_j" .
+
+    ex:l10-entry-chemical-design-space-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-chemical-design-space-2 ;
+        skos:prefLabel "x_i,x_j"@en ;
+        cd:body "Dimensionless coded factor settings. In the reactor example, x one is temperature, x two is reaction time and x three is pH."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-chemical-design-space-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Number of factors and their indices. The range i less than j counts each pair once."@en ;
+        cd:mathNotation "k,i,j" ;
+        cd:symbol "k,i,j" .
+
+    ex:l10-entry-chemical-design-space-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-chemical-design-space-3 ;
+        skos:prefLabel "k,i,j"@en ;
+        cd:body "Number of factors and their indices. The range i less than j counts each pair once."@en ;
+        cd:position 3 .
+
+    ex:l10-symbol-chemical-design-space-4 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Model coefficients for the intercept, each single factor and each pairwise product. The intercept predicts reduction in percent at zero codes. The other coefficients multiply dimensionless columns and contribute percentage points."@en ;
+        cd:mathNotation "\\beta_0,\\beta_i,\\beta_{ij}" ;
+        cd:symbol "\\beta_0,\\beta_i,\\beta_{ij}" .
+
+    ex:l10-entry-chemical-design-space-4 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-chemical-design-space-4 ;
+        skos:prefLabel "\\beta_0,\\beta_i,\\beta_{ij}"@en ;
+        cd:body "Model coefficients for the intercept, each single factor and each pairwise product. The intercept predicts reduction in percent at zero codes. The other coefficients multiply dimensionless columns and contribute percentage points."@en ;
+        cd:position 4 .
+
+    ex:l10-symbol-chemical-design-space-5 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Add the terms. The sums collect all main terms and all distinct pairs in this template. Multiplication forms each interaction column. The dots allow higher-order products, if included."@en ;
+        cd:mathNotation "+,\\sum,x_i x_j,\\ldots" ;
+        cd:symbol "+,\\sum,x_i x_j,\\ldots" .
+
+    ex:l10-entry-chemical-design-space-5 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-chemical-design-space-5 ;
+        skos:prefLabel "+,\\sum,x_i x_j,\\ldots"@en ;
+        cd:body "Add the terms. The sums collect all main terms and all distinct pairs in this template. Multiplication forms each interaction column. The dots allow higher-order products, if included."@en ;
+        cd:position 5 .
+
     ex:l10-formula-line a cd:MathExpression ;
         cd:authoredResource true ;
         cd:body "The fitted line starts at sixty percent at thirty degrees and changes by eight tenths of a point per kelvin."@en ;

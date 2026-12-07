@@ -175,7 +175,7 @@
 <path d="M43.40,167.65 L50.98,170.19" stroke="#a14518" stroke-width="2" fill="none" data-orbit-points="91.000,385.000,120.000 100.000,385.000,120.000" data-orbit-offset="0,0"/>
 <text x="35.61311498504884" y="175.06271056445647" font-size="16" text-anchor="end" fill="#a14518" font-weight="400" data-orbit-points="96.000,385.000,120.000" data-orbit-offset="-12,6">70</text>
 <text x="359.8478021244695" y="429.43841428145754" font-size="19" text-anchor="start" fill="#13677e" font-weight="700" data-orbit-points="493.000,385.000,0.000" data-orbit-offset="-22,46">Temperature (°C)</text>
-<text x="92.36803932787541" y="97.47110114198395" font-size="19" text-anchor="start" fill="#5c3a98" font-weight="700" data-orbit-points="60.000,68.000,0.000" data-orbit-offset="-96,-24">Time (min)</text>
+<text x="134.3680393278754" y="97.47110114198395" font-size="19" text-anchor="start" fill="#5c3a98" font-weight="700" data-orbit-points="60.000,68.000,0.000" data-orbit-offset="-54,-24">Time (min)</text>
 <text x="88.86626276800001" y="308.154500183445" font-size="17" text-anchor="middle" fill="#697883" font-weight="400" data-orbit-points="145.000,385.000,0.000" data-orbit-offset="0,23">20</text>
 <text x="378.4801982238204" y="405.30871411941143" font-size="17" text-anchor="middle" fill="#697883" font-weight="400" data-orbit-points="489.000,385.000,0.000" data-orbit-offset="0,23">40</text>
 <text x="79.5795007882057" y="263.01264792353686" font-size="17" text-anchor="start" fill="#5c3a98" font-weight="400" data-orbit-points="96.000,348.000,0.000" data-orbit-offset="12,8">10</text>

@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="6" data-teaching-stage-group="centre-curvature" data-teaching-stage-mode="exclusive">
+<title>A straight and a curved model can agree at all two-level settings. At every corner the squared factor code equals one and duplicates the intercept column. A centre run changes all squared codes to zero and gives one overall curvature comparison. Three independent runs at the same centre yield 61, 62 and 63 percent. Their average is close to the additive corner prediction. Their squared deviations from the centre mean sum to two squared percentage points on two pure-error degrees of freedom, so the first estimate of repeatability is uncertain. The pure-error mean square is one squared percentage point. Estimating coefficients separately requires linearly independent columns. A residual mean square requires degrees of freedom after fitting. Refitting the additive model on all 19 runs gives a residual MSE of about 27.48 on 14 degrees of freedom. The difference between these mean squares motivates the lack-of-fit calculation on the next slide.</title>
+<g data-svg-stage="0" display="none">
+<text x="48" y="46" font-size="29" text-anchor="start" fill="currentColor" font-weight="700">One factor through the centre</text>
+<text x="48" y="80" font-size="19" text-anchor="start" fill="currentColor" font-weight="400">Model slice · hold the other factors at their midlevels</text>
+<line x1="75" y1="116" x2="75" y2="392" stroke="#697883" stroke-width="2" />
+<line x1="75" y1="392" x2="505" y2="392" stroke="#697883" stroke-width="2" />
+<text x="48" y="107" font-size="19" text-anchor="start" fill="currentColor" font-weight="700">Reduction (%)</text>
+<text x="65" y="399" font-size="20" text-anchor="end" fill="currentColor" font-weight="400">55</text>
+<line x1="75" y1="392" x2="505" y2="392" stroke="#697883" stroke-width="1" />
+<text x="65" y="294" font-size="20" text-anchor="end" fill="currentColor" font-weight="400">60</text>
+<line x1="75" y1="287" x2="505" y2="287" stroke="#697883" stroke-width="1" />
+<text x="65" y="189" font-size="20" text-anchor="end" fill="currentColor" font-weight="400">65</text>
+<line x1="75" y1="182" x2="505" y2="182" stroke="#697883" stroke-width="1" />
+<text x="117" y="418" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">Low</text>
+<text x="283" y="418" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">Centre</text>
+<text x="449" y="418" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">High</text>
+<text x="283" y="451" font-size="23" text-anchor="middle" fill="#13677e" font-weight="700">Factor setting</text>
+<g data-stage-motion="measure-trace">
+<polyline points="117.0,329.0 449.0,155.8" fill="none" stroke="#13677e" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<polyline points="117.0,329.0 125.3,316.7 133.6,304.9 141.9,293.4 150.2,282.4 158.5,271.7 166.8,261.5 175.1,251.7 183.4,242.3 191.7,233.3 200.0,224.7 208.3,216.5 216.6,208.7 224.9,201.3 233.2,194.3 241.5,187.7 249.8,181.6 258.1,175.8 266.4,170.5 274.7,165.5 283.0,161.0 291.3,156.9 299.6,153.2 307.9,149.8 316.2,146.9 324.5,144.4 332.8,142.3 341.1,140.6 349.4,139.4 357.7,138.5 366.0,138.0 374.3,138.0 382.6,138.3 390.9,139.1 399.2,140.2 407.5,141.8 415.8,143.8 424.1,146.2 432.4,149.0 440.7,152.1 449.0,155.8" fill="none" stroke="#5c3a98" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+</g>
+<circle cx="117" cy="329.0" r="7" fill="none" stroke="#13677e" stroke-width="3"/>
+<circle cx="449" cy="155.75" r="7" fill="none" stroke="#13677e" stroke-width="3"/>
+<line x1="535" y1="72" x2="535" y2="437" stroke="#697883" stroke-width="1" />
+<text x="565" y="131" font-size="29" text-anchor="start" fill="currentColor" font-weight="700">One run at each corner</text>
+<text x="565" y="194" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">— Straight</text>
+<text x="565" y="242" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="700">— Curved</text>
+<text x="565" y="325" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">Both agree at low and high.</text>
+<text x="565" y="374" font-size="24" text-anchor="start" fill="#a14518" font-weight="700">Could the response bend inside?</text>
+</g>
+<g data-svg-stage="1" display="none">
+<text x="48" y="46" font-size="29" text-anchor="start" fill="currentColor" font-weight="700">One factor through the centre</text>
+<text x="48" y="80" font-size="19" text-anchor="start" fill="currentColor" font-weight="400">Model slice · hold the other factors at their midlevels</text>
+<line x1="75" y1="116" x2="75" y2="392" stroke="#697883" stroke-width="2" />
+<line x1="75" y1="392" x2="505" y2="392" stroke="#697883" stroke-width="2" />
+<text x="48" y="107" font-size="19" text-anchor="start" fill="currentColor" font-weight="700">Reduction (%)</text>
+<text x="65" y="399" font-size="20" text-anchor="end" fill="currentColor" font-weight="400">55</text>
+<line x1="75" y1="392" x2="505" y2="392" stroke="#697883" stroke-width="1" />
+<text x="65" y="294" font-size="20" text-anchor="end" fill="currentColor" font-weight="400">60</text>
+<line x1="75" y1="287" x2="505" y2="287" stroke="#697883" stroke-width="1" />
+<text x="65" y="189" font-size="20" text-anchor="end" fill="currentColor" font-weight="400">65</text>
+<line x1="75" y1="182" x2="505" y2="182" stroke="#697883" stroke-width="1" />
+<text x="117" y="418" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">Low</text>
+<text x="283" y="418" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">Centre</text>
+<text x="449" y="418" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">High</text>
+<text x="283" y="451" font-size="23" text-anchor="middle" fill="#13677e" font-weight="700">Factor setting</text>
+<polyline points="117.0,329.0 449.0,155.8" fill="none" stroke="#13677e" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<polyline points="117.0,329.0 125.3,316.7 133.6,304.9 141.9,293.4 150.2,282.4 158.5,271.7 166.8,261.5 175.1,251.7 183.4,242.3 191.7,233.3 200.0,224.7 208.3,216.5 216.6,208.7 224.9,201.3 233.2,194.3 241.5,187.7 249.8,181.6 258.1,175.8 266.4,170.5 274.7,165.5 283.0,161.0 291.3,156.9 299.6,153.2 307.9,149.8 316.2,146.9 324.5,144.4 332.8,142.3 341.1,140.6 349.4,139.4 357.7,138.5 366.0,138.0 374.3,138.0 382.6,138.3 390.9,139.1 399.2,140.2 407.5,141.8 415.8,143.8 424.1,146.2 432.4,149.0 440.7,152.1 449.0,155.8" fill="none" stroke="#5c3a98" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<circle cx="117" cy="329.0" r="7" fill="none" stroke="#13677e" stroke-width="3"/>
+<circle cx="449" cy="155.75" r="7" fill="none" stroke="#13677e" stroke-width="3"/>
+<line x1="535" y1="72" x2="535" y2="437" stroke="#697883" stroke-width="1" />
+<text x="563" y="108" font-size="26" text-anchor="start" fill="currentColor" font-weight="700">Why the corners miss curvature</text>
+<g data-stage-motion="stage-note">
+<text x="607.75" y="164" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="711.25" y="164" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">Factor</text>
+<text x="814.75" y="164" font-size="20" text-anchor="middle" fill="#13677e" font-weight="700">Intercept</text>
+<text x="918.25" y="164" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="700">Factor²</text>
+<line x1="556" y1="181" x2="970" y2="181" stroke="#697883" stroke-width="2" />
+<text x="607.75" y="212" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">Low</text>
+<text x="711.25" y="212" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="814.75" y="212" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="918.25" y="212" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<line x1="556" y1="224" x2="970" y2="224" stroke="#697883" stroke-width="1" />
+<text x="607.75" y="260" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">High</text>
+<text x="711.25" y="260" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="814.75" y="260" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="918.25" y="260" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+</g>
+<text x="565" y="329" font-size="25" text-anchor="start" fill="#a14518" font-weight="700">Same column at every corner.</text>
+<text x="565" y="373" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Intercept and quadratic coefficient</text>
+<text x="565" y="406" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">cannot be estimated separately.</text>
+</g>
+<g data-svg-stage="2" display="none">
+<g data-stage-motion="stage-note">
+<rect x="52" y="55" width="896" height="363" rx="15" fill="#b52838" fill-opacity=".10" stroke="#b52838" stroke-opacity=".55" stroke-width="2"/>
+<text x="82" y="106" font-size="35" text-anchor="start" fill="currentColor" font-weight="700">Two requirements for regression</text>
+<line x1="82" y1="127" x2="915" y2="127" stroke="#b52838" stroke-width="2" />
+<line x1="501" y1="155" x2="501" y2="390" stroke="#b52838" stroke-width="1.5" />
+<text x="82" y="170" font-size="26" text-anchor="start" fill="currentColor" font-weight="700">Separate the coefficients</text>
+<text x="527" y="170" font-size="26" text-anchor="start" fill="currentColor" font-weight="700">Leave room to estimate noise</text>
+<rect x="81" y="195" width="192" height="145" rx="15" fill="#b52838" fill-opacity=".10" stroke="#b52838" stroke-opacity=".55" stroke-width="2"/>
+<text x="177" y="225" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">× Duplicate</text>
+<text x="131" y="255" font-size="16" text-anchor="middle" fill="#13677e" font-weight="700">Intercept</text>
+<text x="221" y="255" font-size="16" text-anchor="middle" fill="#5c3a98" font-weight="700">Factor²</text>
+<line x1="177" y1="242" x2="177" y2="323" stroke="#b52838" stroke-width="1.4" />
+<text x="131" y="285" font-size="22" text-anchor="middle" fill="#13677e" font-weight="700">1</text>
+<text x="221" y="285" font-size="22" text-anchor="middle" fill="#5c3a98" font-weight="700">1</text>
+<text x="131" y="316" font-size="22" text-anchor="middle" fill="#13677e" font-weight="700">1</text>
+<text x="221" y="316" font-size="22" text-anchor="middle" fill="#5c3a98" font-weight="700">1</text>
+<rect x="285" y="195" width="192" height="145" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="381" y="225" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">✓ Independent</text>
+<text x="335" y="255" font-size="16" text-anchor="middle" fill="#13677e" font-weight="700">Intercept</text>
+<text x="425" y="255" font-size="16" text-anchor="middle" fill="#13677e" font-weight="700">Factor</text>
+<line x1="381" y1="242" x2="381" y2="323" stroke="#13677e" stroke-width="1.4" />
+<text x="335" y="285" font-size="22" text-anchor="middle" fill="#13677e" font-weight="700">1</text>
+<text x="425" y="285" font-size="22" text-anchor="middle" fill="#13677e" font-weight="700">−1</text>
+<text x="335" y="316" font-size="22" text-anchor="middle" fill="#13677e" font-weight="700">1</text>
+<text x="425" y="316" font-size="22" text-anchor="middle" fill="#13677e" font-weight="700">+1</text>
+<text x="82" y="362" font-size="20" text-anchor="start" fill="currentColor" font-weight="700">Required: linearly independent columns.</text>
+<text x="82" y="385" font-size="18" text-anchor="start" fill="currentColor" font-weight="400">For two columns, neither may be</text>
+<text x="82" y="406" font-size="18" text-anchor="start" fill="currentColor" font-weight="400">a scaled copy of the other.</text>
+<text x="527" y="211" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">4 runs</text>
+<circle cx="709" cy="204" r="10" fill="#697883" />
+<circle cx="757" cy="204" r="10" fill="#697883" />
+<circle cx="805" cy="204" r="10" fill="#697883" />
+<circle cx="853" cy="204" r="10" fill="#697883" />
+<line x1="781" y1="222" x2="781" y2="248" stroke="#697883" stroke-width="2" />
+<polygon points="781.0,248.0 786.0,236.0 776.0,236.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="697" y="259" width="24" height="24" rx="7" fill="#13677e" fill-opacity="0.6" stroke="#13677e" stroke-width="2"/>
+<rect x="745" y="259" width="24" height="24" rx="7" fill="#13677e" fill-opacity="0.6" stroke="#13677e" stroke-width="2"/>
+<rect x="793" y="259" width="24" height="24" rx="7" fill="#13677e" fill-opacity="0.6" stroke="#13677e" stroke-width="2"/>
+<rect x="841" y="259" width="24" height="24" rx="7" fill="#a14518" fill-opacity="0.62" stroke="#a14518" stroke-width="2"/>
+<polyline points="690.0,291.0 690.0,301.0 824.0,301.0 824.0,291.0" fill="none" stroke="#13677e" stroke-width="2" opacity="1" stroke-linejoin="round"/>
+<polyline points="835.0,291.0 835.0,301.0 871.0,301.0 871.0,291.0" fill="none" stroke="#a14518" stroke-width="2" opacity="1" stroke-linejoin="round"/>
+<text x="749" y="330" font-size="18" text-anchor="middle" fill="#13677e" font-weight="700">3 coefficients</text>
+<text x="873" y="330" font-size="18" text-anchor="middle" fill="#a14518" font-weight="700">1 residual df</text>
+<text x="527" y="386" font-size="21" text-anchor="start" fill="currentColor" font-weight="700">Residual MSE needs positive residual df.</text>
+</g>
+</g>
+<g data-svg-stage="3" display="none">
+<text x="48" y="46" font-size="29" text-anchor="start" fill="currentColor" font-weight="700">One factor through the centre</text>
+<text x="48" y="80" font-size="19" text-anchor="start" fill="currentColor" font-weight="400">Model slice · hold the other factors at their midlevels</text>
+<line x1="75" y1="116" x2="75" y2="392" stroke="#697883" stroke-width="2" />
+<line x1="75" y1="392" x2="505" y2="392" stroke="#697883" stroke-width="2" />
+<text x="48" y="107" font-size="19" text-anchor="start" fill="currentColor" font-weight="700">Reduction (%)</text>
+<text x="65" y="399" font-size="20" text-anchor="end" fill="currentColor" font-weight="400">55</text>
+<line x1="75" y1="392" x2="505" y2="392" stroke="#697883" stroke-width="1" />
+<text x="65" y="294" font-size="20" text-anchor="end" fill="currentColor" font-weight="400">60</text>
+<line x1="75" y1="287" x2="505" y2="287" stroke="#697883" stroke-width="1" />
+<text x="65" y="189" font-size="20" text-anchor="end" fill="currentColor" font-weight="400">65</text>
+<line x1="75" y1="182" x2="505" y2="182" stroke="#697883" stroke-width="1" />
+<text x="117" y="418" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">Low</text>
+<text x="283" y="418" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">Centre</text>
+<text x="449" y="418" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">High</text>
+<text x="283" y="451" font-size="23" text-anchor="middle" fill="#13677e" font-weight="700">Factor setting</text>
+<polyline points="117.0,329.0 449.0,155.8" fill="none" stroke="#13677e" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<polyline points="117.0,329.0 125.3,316.7 133.6,304.9 141.9,293.4 150.2,282.4 158.5,271.7 166.8,261.5 175.1,251.7 183.4,242.3 191.7,233.3 200.0,224.7 208.3,216.5 216.6,208.7 224.9,201.3 233.2,194.3 241.5,187.7 249.8,181.6 258.1,175.8 266.4,170.5 274.7,165.5 283.0,161.0 291.3,156.9 299.6,153.2 307.9,149.8 316.2,146.9 324.5,144.4 332.8,142.3 341.1,140.6 349.4,139.4 357.7,138.5 366.0,138.0 374.3,138.0 382.6,138.3 390.9,139.1 399.2,140.2 407.5,141.8 415.8,143.8 424.1,146.2 432.4,149.0 440.7,152.1 449.0,155.8" fill="none" stroke="#5c3a98" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<circle cx="117" cy="329.0" r="7" fill="none" stroke="#13677e" stroke-width="3"/>
+<circle cx="449" cy="155.75" r="7" fill="none" stroke="#13677e" stroke-width="3"/>
+<line x1="535" y1="72" x2="535" y2="437" stroke="#697883" stroke-width="1" />
+<text x="563" y="108" font-size="26" text-anchor="start" fill="currentColor" font-weight="700">Why the corners miss curvature</text>
+<g data-stage-motion="stage-note">
+<text x="607.75" y="164" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="711.25" y="164" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">Factor</text>
+<text x="814.75" y="164" font-size="20" text-anchor="middle" fill="#13677e" font-weight="700">Intercept</text>
+<text x="918.25" y="164" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="700">Factor²</text>
+<line x1="556" y1="181" x2="970" y2="181" stroke="#697883" stroke-width="2" />
+<text x="607.75" y="212" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">Low</text>
+<text x="711.25" y="212" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="814.75" y="212" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="918.25" y="212" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<line x1="556" y1="224" x2="970" y2="224" stroke="#697883" stroke-width="1" />
+<text x="607.75" y="260" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">High</text>
+<text x="711.25" y="260" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="814.75" y="260" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="918.25" y="260" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<line x1="556" y1="272" x2="970" y2="272" stroke="#697883" stroke-width="1" />
+<text x="607.75" y="308" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">Centre</text>
+<text x="711.25" y="308" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">0</text>
+<text x="814.75" y="308" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="918.25" y="308" font-size="20" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
+</g>
+<line x1="283" y1="242.375" x2="283" y2="245" stroke="#a14518" stroke-width="3" stroke-dasharray="4 4"/>
+<circle cx="283" cy="242.375" r="7" fill="none" stroke="#13677e" stroke-width="3"/>
+<circle cx="283" cy="245" r="8" fill="#a14518" />
+<g data-stage-motion="measure-focus">
+<circle cx="283" cy="245" r="12" fill="none" stroke="#a14518" stroke-width="3"/>
+</g>
+<text x="266" y="269.375" font-size="21" text-anchor="end" fill="#13677e" font-weight="700">62.125%</text>
+<text x="297" y="220" font-size="22" text-anchor="start" fill="#a14518" font-weight="700">62%</text>
+<text x="565" y="352" font-size="23" text-anchor="start" fill="#a14518" font-weight="700">One centre run checks for curvature.</text>
+<text x="565" y="393" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">At the centre, all squares change together.</text>
+<text x="565" y="424" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">How much would a fresh run vary?</text>
+</g>
+<g data-svg-stage="4" display="none">
+<text x="50" y="53" font-size="33" text-anchor="start" fill="currentColor" font-weight="700">Repeat the same centre setting</text>
+<text x="50" y="92" font-size="23" text-anchor="start" fill="currentColor" font-weight="400">All factors at their midlevels. Start a fresh run each time.</text>
+<line x1="87" y1="229" x2="520" y2="229" stroke="#697883" stroke-width="3" />
+<text x="304" y="313" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">Measured reduction (%)</text>
+<text x="302" y="169" font-size="24" text-anchor="middle" fill="#5c3a98" font-weight="700">Centre mean</text>
+<line x1="302" y1="181" x2="302" y2="215" stroke="#5c3a98" stroke-width="2" />
+<line x1="553" y1="125" x2="553" y2="381" stroke="#697883" stroke-width="1" />
+<g data-stage-motion="stage-note">
+<circle cx="149" cy="229" r="9" fill="#a14518" />
+<text x="149" y="264" font-size="25" text-anchor="middle" fill="currentColor" font-weight="700">61</text>
+</g>
+<circle cx="302" cy="229" r="9" fill="#a14518" />
+<text x="302" y="264" font-size="25" text-anchor="middle" fill="currentColor" font-weight="700">62</text>
+<g data-stage-motion="stage-note">
+<circle cx="455" cy="229" r="9" fill="#a14518" />
+<text x="455" y="264" font-size="25" text-anchor="middle" fill="currentColor" font-weight="700">63</text>
+</g>
+<text x="586" y="160" font-size="26" text-anchor="start" fill="currentColor" font-weight="700">Three independent centre runs</text>
+<text x="586" y="220" font-size="24" text-anchor="start" fill="currentColor" font-weight="400">Same settings, different results.</text>
+<text x="586" y="267" font-size="23" text-anchor="start" fill="#a14518" font-weight="700">First estimate of repeatability.</text>
+<text x="50" y="413" font-size="24" text-anchor="start" fill="#5c3a98" font-weight="700">Only two degrees of freedom, so the estimate is still uncertain.</text>
+</g>
+<g data-svg-stage="5" display="none">
+<text x="50" y="53" font-size="33" text-anchor="start" fill="currentColor" font-weight="700">Repeat the same centre setting</text>
+<text x="50" y="92" font-size="23" text-anchor="start" fill="currentColor" font-weight="400">All factors at their midlevels. Start a fresh run each time.</text>
+<line x1="87" y1="229" x2="520" y2="229" stroke="#697883" stroke-width="3" />
+<text x="304" y="313" font-size="24" text-anchor="middle" fill="currentColor" font-weight="400">Measured reduction (%)</text>
+<text x="302" y="169" font-size="24" text-anchor="middle" fill="#5c3a98" font-weight="700">Centre mean</text>
+<line x1="302" y1="181" x2="302" y2="215" stroke="#5c3a98" stroke-width="2" />
+<line x1="553" y1="125" x2="553" y2="381" stroke="#697883" stroke-width="1" />
+<circle cx="149" cy="229" r="9" fill="#a14518" />
+<text x="149" y="264" font-size="25" text-anchor="middle" fill="currentColor" font-weight="700">61</text>
+<circle cx="302" cy="229" r="9" fill="#a14518" />
+<text x="302" y="264" font-size="25" text-anchor="middle" fill="currentColor" font-weight="700">62</text>
+<circle cx="455" cy="229" r="9" fill="#a14518" />
+<text x="455" y="264" font-size="25" text-anchor="middle" fill="currentColor" font-weight="700">63</text>
+<g data-stage-motion="stage-note">
+<text x="620.625" y="143" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">Run</text>
+<text x="721.875" y="143" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">Value</text>
+<text x="823.125" y="143" font-size="20" text-anchor="middle" fill="#a14518" font-weight="700">Deviation</text>
+<text x="924.375" y="143" font-size="20" text-anchor="middle" fill="#13677e" font-weight="700">Square</text>
+<line x1="570" y1="160" x2="975" y2="160" stroke="#697883" stroke-width="2" />
+<text x="620.625" y="193" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="721.875" y="193" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">62%</text>
+<text x="823.125" y="193" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">0 pp</text>
+<text x="924.375" y="193" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">0 pp²</text>
+<line x1="570" y1="205" x2="975" y2="205" stroke="#697883" stroke-width="1" />
+<text x="620.625" y="243" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">2</text>
+<text x="721.875" y="243" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">61%</text>
+<text x="823.125" y="243" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">−1 pp</text>
+<text x="924.375" y="243" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1 pp²</text>
+<line x1="570" y1="255" x2="975" y2="255" stroke="#697883" stroke-width="1" />
+<text x="620.625" y="293" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">3</text>
+<text x="721.875" y="293" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">63%</text>
+<text x="823.125" y="293" font-size="20" text-anchor="middle" fill="#a14518" font-weight="400">+1 pp</text>
+<text x="924.375" y="293" font-size="20" text-anchor="middle" fill="#13677e" font-weight="400">1 pp²</text>
+</g>
+<text x="570" y="342" font-size="24" text-anchor="start" fill="#13677e" font-weight="700">Pure-error mean square</text>
+<text x="570" y="380" font-size="23" text-anchor="start" fill="#13677e" font-weight="700">2 pp² shared over 2 df gives 1 pp²</text>
+<text x="50" y="413" font-size="23" text-anchor="start" fill="currentColor" font-weight="400">This estimates variance at the centre, with only two degrees of freedom.</text>
+<text x="50" y="447" font-size="23" text-anchor="start" fill="#a14518" font-weight="700">Using it across the design assumes the same error variance everywhere.</text>
+</g>
+<g data-svg-stage="6">
+<text x="50" y="56" font-size="34" text-anchor="start" fill="currentColor" font-weight="700">What does the larger residual MSE tell us?</text>
+<rect x="51" y="97" width="429" height="225" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<rect x="515" y="97" width="434" height="225" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="73" y="143" font-size="27" text-anchor="start" fill="#13677e" font-weight="700">Pure-error mean square</text>
+<text x="73" y="192" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">Repeat values vs their setting mean</text>
+<text x="73" y="236" font-size="24" text-anchor="start" fill="currentColor" font-weight="400">2 pp² over 2 df</text>
+<text x="73" y="287" font-size="24" text-anchor="start" fill="#13677e" font-weight="700">1 pp²   ·   three centre runs</text>
+<text x="537" y="143" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="700">Residual MSE of the full dataset</text>
+<text x="537" y="192" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">All values vs the refitted model</text>
+<text x="537" y="236" font-size="24" text-anchor="start" fill="currentColor" font-weight="400">384.79 pp² over 14 df</text>
+<text x="537" y="287" font-size="24" text-anchor="start" fill="#5c3a98" font-weight="700">≈ 27.48 pp²   ·   all 19 runs</text>
+<text x="52" y="361" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">The model misses the setting means by more than repeat scatter suggests.</text>
+<text x="52" y="418" font-size="22" text-anchor="start" fill="#13677e" font-weight="400">How much of the residual sum of squares is left after removing pure error?</text>
+</g>
+</svg>

@@ -205,4 +205,162 @@
         skos:prefLabel "Synthetic reactor centre checks"@en ;
         cd:body "Independent holdout preparations at 30 °C, 20 min and pH 7. pairedValue is concentration reduction in percent. Excluded from the corner fit."@en ;
         cd:hasObservation ex:l10-centre-r1, ex:l10-centre-r2, ex:l10-centre-r3 .
+
+    ex:l10-four-factor-f1 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "F1"@en ;
+        cd:position 1 ;
+        cd:body "Coded factor settings, in X1 through X4 order: (-1, -1, -1, -1)."@en ;
+        cd:numericValue "1"^^xsd:decimal ;
+        cd:pairedValue "53"^^xsd:decimal .
+
+    ex:l10-four-factor-f2 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "F2"@en ;
+        cd:position 2 ;
+        cd:body "Coded factor settings, in X1 through X4 order: (1, -1, -1, -1)."@en ;
+        cd:numericValue "2"^^xsd:decimal ;
+        cd:pairedValue "52"^^xsd:decimal .
+
+    ex:l10-four-factor-f3 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "F3"@en ;
+        cd:position 3 ;
+        cd:body "Coded factor settings, in X1 through X4 order: (-1, 1, -1, -1)."@en ;
+        cd:numericValue "3"^^xsd:decimal ;
+        cd:pairedValue "53"^^xsd:decimal .
+
+    ex:l10-four-factor-f4 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "F4"@en ;
+        cd:position 4 ;
+        cd:body "Coded factor settings, in X1 through X4 order: (1, 1, -1, -1)."@en ;
+        cd:numericValue "4"^^xsd:decimal ;
+        cd:pairedValue "71"^^xsd:decimal .
+
+    ex:l10-four-factor-f5 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "F5"@en ;
+        cd:position 5 ;
+        cd:body "Coded factor settings, in X1 through X4 order: (-1, -1, 1, -1)."@en ;
+        cd:numericValue "5"^^xsd:decimal ;
+        cd:pairedValue "59"^^xsd:decimal .
+
+    ex:l10-four-factor-f6 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "F6"@en ;
+        cd:position 6 ;
+        cd:body "Coded factor settings, in X1 through X4 order: (1, -1, 1, -1)."@en ;
+        cd:numericValue "6"^^xsd:decimal ;
+        cd:pairedValue "57"^^xsd:decimal .
+
+    ex:l10-four-factor-f7 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "F7"@en ;
+        cd:position 7 ;
+        cd:body "Coded factor settings, in X1 through X4 order: (-1, 1, 1, -1)."@en ;
+        cd:numericValue "7"^^xsd:decimal ;
+        cd:pairedValue "59"^^xsd:decimal .
+
+    ex:l10-four-factor-f8 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "F8"@en ;
+        cd:position 8 ;
+        cd:body "Coded factor settings, in X1 through X4 order: (1, 1, 1, -1)."@en ;
+        cd:numericValue "8"^^xsd:decimal ;
+        cd:pairedValue "76"^^xsd:decimal .
+
+    ex:l10-four-factor-f9 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "F9"@en ;
+        cd:position 9 ;
+        cd:body "Coded factor settings, in X1 through X4 order: (-1, -1, -1, 1)."@en ;
+        cd:numericValue "9"^^xsd:decimal ;
+        cd:pairedValue "57"^^xsd:decimal .
+
+    ex:l10-four-factor-f10 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "F10"@en ;
+        cd:position 10 ;
+        cd:body "Coded factor settings, in X1 through X4 order: (1, -1, -1, 1)."@en ;
+        cd:numericValue "10"^^xsd:decimal ;
+        cd:pairedValue "55"^^xsd:decimal .
+
+    ex:l10-four-factor-f11 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "F11"@en ;
+        cd:position 11 ;
+        cd:body "Coded factor settings, in X1 through X4 order: (-1, 1, -1, 1)."@en ;
+        cd:numericValue "11"^^xsd:decimal ;
+        cd:pairedValue "57"^^xsd:decimal .
+
+    ex:l10-four-factor-f12 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "F12"@en ;
+        cd:position 12 ;
+        cd:body "Coded factor settings, in X1 through X4 order: (1, 1, -1, 1)."@en ;
+        cd:numericValue "12"^^xsd:decimal ;
+        cd:pairedValue "76"^^xsd:decimal .
+
+    ex:l10-four-factor-f13 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "F13"@en ;
+        cd:position 13 ;
+        cd:body "Coded factor settings, in X1 through X4 order: (-1, -1, 1, 1)."@en ;
+        cd:numericValue "13"^^xsd:decimal ;
+        cd:pairedValue "63"^^xsd:decimal .
+
+    ex:l10-four-factor-f14 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "F14"@en ;
+        cd:position 14 ;
+        cd:body "Coded factor settings, in X1 through X4 order: (1, -1, 1, 1)."@en ;
+        cd:numericValue "14"^^xsd:decimal ;
+        cd:pairedValue "62"^^xsd:decimal .
+
+    ex:l10-four-factor-f15 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "F15"@en ;
+        cd:position 15 ;
+        cd:body "Coded factor settings, in X1 through X4 order: (-1, 1, 1, 1)."@en ;
+        cd:numericValue "15"^^xsd:decimal ;
+        cd:pairedValue "63"^^xsd:decimal .
+
+    ex:l10-four-factor-f16 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "F16"@en ;
+        cd:position 16 ;
+        cd:body "Coded factor settings, in X1 through X4 order: (1, 1, 1, 1)."@en ;
+        cd:numericValue "16"^^xsd:decimal ;
+        cd:pairedValue "81"^^xsd:decimal .
+
+    ex:l10-four-factor-c1 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C1"@en ;
+        cd:position 17 ;
+        cd:body "Fresh centre preparation. All four coded factor settings are zero."@en ;
+        cd:numericValue "17"^^xsd:decimal ;
+        cd:pairedValue "62"^^xsd:decimal .
+
+    ex:l10-four-factor-c2 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C2"@en ;
+        cd:position 18 ;
+        cd:body "Fresh centre preparation. All four coded factor settings are zero."@en ;
+        cd:numericValue "17"^^xsd:decimal ;
+        cd:pairedValue "61"^^xsd:decimal .
+
+    ex:l10-four-factor-c3 a cd:Observation ;
+        cd:authoredResource true ;
+        skos:prefLabel "C3"@en ;
+        cd:position 19 ;
+        cd:body "Fresh centre preparation. All four coded factor settings are zero."@en ;
+        cd:numericValue "17"^^xsd:decimal ;
+        cd:pairedValue "63"^^xsd:decimal .
+
+    ex:l10-reactor-four-factor-reduction a cd:Dataset ;
+        cd:authoredResource true ;
+        skos:prefLabel "Four-factor reactor concentration reduction"@en ;
+        cd:body "Illustrative teaching dataset. The first 16 observations are distinct corner settings in standard order with X1 changing fastest. Observations 17–19 are independent common-centre preparations. numericValue identifies the setting. pairedValue is concentration reduction in percent."@en ;
+        cd:hasObservation ex:l10-four-factor-f1, ex:l10-four-factor-f2, ex:l10-four-factor-f3, ex:l10-four-factor-f4, ex:l10-four-factor-f5, ex:l10-four-factor-f6, ex:l10-four-factor-f7, ex:l10-four-factor-f8, ex:l10-four-factor-f9, ex:l10-four-factor-f10, ex:l10-four-factor-f11, ex:l10-four-factor-f12, ex:l10-four-factor-f13, ex:l10-four-factor-f14, ex:l10-four-factor-f15, ex:l10-four-factor-f16, ex:l10-four-factor-c1, ex:l10-four-factor-c2, ex:l10-four-factor-c3 .
 }

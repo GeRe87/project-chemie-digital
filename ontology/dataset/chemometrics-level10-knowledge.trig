@@ -114,6 +114,18 @@
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/ofat-path.svg"^^xsd:anyURI .
 
+    ex:l10-heading-chemical-design-space a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What is a chemical design space?"@en ;
+        cd:body "What is a chemical design space?"@en .
+
+    ex:l10-media-chemical-design-space a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Temperature alone spans a line of settings. Adding reaction time makes a region, and adding pH makes a volume. Each point is a feasible combination of controlled factors. A reactor run at a setting yields one measured response. Fit a mathematical model to measurements to predict the response at other settings."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/chemical-design-space.svg"^^xsd:anyURI .
+
     ex:l10-heading-line a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Start with one factor"@en ;
@@ -493,10 +505,82 @@
 
     ex:l10-media-build-four-factor-table a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Build the four factor columns, record the responses and add the intercept column. Fit an additive regression, use it for an interior prediction, compare the coded effects and inspect the assumptions behind the nominal t tests. With one run per corner the data provide no separate estimate of pure error."@en ;
+        cd:alternativeText "Build the four factor columns, record the responses and add the intercept column. Fit an additive regression, use it for an interior prediction, compare the coded effects and inspect the assumptions behind the nominal t tests. Ask whether the residual mean square is a sound basis for the standard errors."@en ;
         cd:hasSource ex:l10-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level10/build-four-factor-table.svg"^^xsd:anyURI .
+
+    ex:l10-heading-mse-pure-error a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Can we trust the MSE for coefficient tests?"@en ;
+        cd:body "Can we trust the MSE for coefficient tests?"@en .
+
+    ex:l10-media-mse-pure-error a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Residual degrees of freedom for one through four factors with one run at each corner. Fitting the main effects leaves zero, one, four or eleven degrees of freedom. Adding all pairs leaves zero, one or five degrees of freedom for two, three or four factors. Those five contrasts can contain higher-order interactions."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/mse-pure-error.svg"^^xsd:anyURI .
+
+    ex:l10-heading-centre-curvature a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Limits of the current design plan"@en ;
+        cd:body "Limits of the current design plan"@en .
+
+    ex:l10-media-centre-curvature a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "A straight and a curved model can agree at all two-level settings. At every corner the squared factor code equals one and duplicates the intercept column. A centre run changes all squared codes to zero and gives one overall curvature comparison. Three independent runs at the same centre yield 61, 62 and 63 percent. Their average is close to the additive corner prediction. Their squared deviations from the centre mean sum to two squared percentage points on two pure-error degrees of freedom, so the first estimate of repeatability is uncertain. The pure-error mean square is one squared percentage point. Estimating coefficients separately requires linearly independent columns. A residual mean square requires degrees of freedom after fitting. Refitting the additive model on all 19 runs gives a residual MSE of about 27.48 on 14 degrees of freedom. The difference between these mean squares motivates the lack-of-fit calculation on the next slide."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/centre-curvature.svg"^^xsd:anyURI .
+
+    ex:l10-heading-lack-of-fit-test a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "How do we test for lack of fit?"@en ;
+        cd:body "How do we test for lack of fit?"@en .
+
+    ex:l10-media-lack-of-fit-test a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "For the additive fit to all 19 runs, split the residual sum of squares of about 384.79 into 2.00 for pure error and about 382.79 for lack of fit. Split the 14 degrees of freedom into 2 and 12. Divide each sum of squares by its degrees of freedom to get 1.00 and about 31.90. Compare lack of fit with pure error using an F statistic of about 31.90 on 12 and 2 degrees of freedom. The p-value is about 0.031 under independent normal errors with common variance. The additive reactor model is insufficient under the test assumptions. For example, the model fitted to all 19 runs predicts about 62.11 percent at the centre, close to the measured centre mean of 62.00 percent. Look at corner residuals for possible interactions."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/lack-of-fit-test.svg"^^xsd:anyURI .
+
+    ex:l10-heading-corner-interactions a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What do the corner residuals reveal?"@en ;
+        cd:body "What do the corner residuals reveal?"@en .
+
+    ex:l10-media-corner-interactions a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Additive corner residuals show the same diagonal pattern across slices. Fitting six pairwise terms removes the evidence of lack of fit. Only X1 by X2 passes the individual t tests at five percent. Five weak terms are removed one at a time with a refit at each step. The final model retains four main effects and the strong pair, with a lack-of-fit p-value of about 0.959."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/corner-interactions.svg"^^xsd:anyURI .
+
+    ex:l10-heading-reactor-plan-to-model a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "From the full design plan to the final model"@en ;
+        cd:body "From the full design plan to the final model"@en .
+
+    ex:l10-media-reactor-plan-to-model a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Build the four-factor plan, retain the product columns, add three centre runs and randomize all 19 runs while preserving setting IDs. Enter the measured reduction for each run. Check the main-effects fit, add all six pairwise interactions, remove weak pairs one at a time and retain X1 by X2. The final lack-of-fit p-value is about 0.959."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/reactor-plan-to-model.svg"^^xsd:anyURI .
+
+    ex:l10-heading-doe-first-summary a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What did we learn in Design of Experiments I?"@en ;
+        cd:body "What did we learn in Design of Experiments I?"@en .
+
+    ex:l10-media-doe-first-summary a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "For a two-level full factorial, define a response and factor levels, cross all combinations, randomize and plan repeats, then fit, check and simplify the model. Corners estimate effects, a centre helps check curvature, and repeats estimate pure error."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/doe-first-summary.svg"^^xsd:anyURI .
 
     ex:l10-reference-24 a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -586,7 +670,7 @@
         dct:identifier "l10-reference-3" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri3331.htm> ;
         dct:title "Two-level full factorial designs"@en ;
-        cd:supportsResource ex:l10-reference-3, ex:l10-scene-count, ex:l10-scene-cross, ex:l10-scene-corners, ex:l10-scene-matrix, ex:l10-scene-fit, ex:l10-scene-factorial-space, ex:l10-scene-build-four-factor-table .
+        cd:supportsResource ex:l10-reference-3, ex:l10-scene-count, ex:l10-scene-cross, ex:l10-scene-corners, ex:l10-scene-matrix, ex:l10-scene-fit, ex:l10-scene-factorial-space, ex:l10-scene-build-four-factor-table, ex:l10-scene-reactor-plan-to-model, ex:l10-scene-doe-first-summary .
 
     ex:l10-reference-4 a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -676,7 +760,7 @@
         dct:identifier "l10-reference-11" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd446.htm> ;
         dct:title "Testing adequacy of the model"@en ;
-        cd:supportsResource ex:l10-reference-11, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-build-four-factor-table .
+        cd:supportsResource ex:l10-reference-11, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-build-four-factor-table, ex:l10-scene-mse-pure-error, ex:l10-scene-centre-curvature, ex:l10-scene-lack-of-fit-test, ex:l10-scene-reactor-plan-to-model .
 
     ex:l10-reference-12 a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -691,7 +775,7 @@
         dct:identifier "l10-reference-12" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri337.htm> ;
         dct:title "Adding center points"@en ;
-        cd:supportsResource ex:l10-reference-12, ex:l10-scene-centre-plan, ex:l10-scene-center .
+        cd:supportsResource ex:l10-reference-12, ex:l10-scene-centre-plan, ex:l10-scene-center, ex:l10-scene-centre-curvature, ex:l10-scene-doe-first-summary .
 
     ex:l10-reference-14 a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -706,7 +790,7 @@
         dct:identifier "l10-reference-14" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pri/section6/pri613.htm> ;
         dct:title "DOE interaction effects plot"@en ;
-        cd:supportsResource ex:l10-reference-14, ex:l10-scene-interaction, ex:l10-scene-conditional .
+        cd:supportsResource ex:l10-reference-14, ex:l10-scene-interaction, ex:l10-scene-conditional, ex:l10-scene-corner-interactions .
 
     ex:l10-reference-15 a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -781,7 +865,7 @@
         dct:identifier "l10-reference-19" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pri/section4/pri473.htm> ;
         dct:title "Model hierarchy"@en ;
-        cd:supportsResource ex:l10-reference-19, ex:l10-scene-nested, ex:l10-scene-hierarchy .
+        cd:supportsResource ex:l10-reference-19, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-corner-interactions .
 
     ex:l10-reference-20 a cd:MediaAsset ;
         cd:authoredResource true ;
@@ -818,5 +902,5 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l10-synthetic-reactor-v1" ;
         dct:title "Original synthetic reactor illustrations and measurements"@en ;
-        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-strategies, ex:l10-media-ofat-path, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-design-terms, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-cross, ex:l10-media-corner-models, ex:l10-media-centre-plan, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-media-design-boundary, ex:l10-media-factorial-space, ex:l10-media-build-four-factor-table, ex:l10-scene-opening, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-strategies, ex:l10-scene-ofat-path, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-design-terms, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit, ex:l10-scene-design-boundary, ex:l10-scene-factorial-space, ex:l10-scene-build-four-factor-table .
+        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-reactor-four-factor-reduction, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-strategies, ex:l10-media-ofat-path, ex:l10-media-chemical-design-space, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-design-terms, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-cross, ex:l10-media-corner-models, ex:l10-media-centre-plan, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-media-design-boundary, ex:l10-media-factorial-space, ex:l10-media-build-four-factor-table, ex:l10-media-mse-pure-error, ex:l10-media-centre-curvature, ex:l10-media-lack-of-fit-test, ex:l10-media-corner-interactions, ex:l10-media-reactor-plan-to-model, ex:l10-media-doe-first-summary, ex:l10-scene-opening, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-strategies, ex:l10-scene-ofat-path, ex:l10-scene-chemical-design-space, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-design-terms, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit, ex:l10-scene-design-boundary, ex:l10-scene-factorial-space, ex:l10-scene-build-four-factor-table, ex:l10-scene-mse-pure-error, ex:l10-scene-centre-curvature, ex:l10-scene-lack-of-fit-test, ex:l10-scene-corner-interactions, ex:l10-scene-reactor-plan-to-model, ex:l10-scene-doe-first-summary .
 }
