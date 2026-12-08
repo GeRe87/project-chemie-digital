@@ -33,8 +33,6 @@
       ex:offering-section-chemometrics-data-characterization,
       ex:offering-section-chemometrics-similarity-analysis,
       ex:offering-section-chemometrics-data-modeling,
-      ex:offering-section-chemometrics-signal-processing,
-      ex:offering-section-chemometrics-uncertainties,
       ex:offering-section-chemometrics-experimental-design .
 
   ex:offering-section-chemometrics-getting-started a cd:OfferingSection ;
@@ -64,18 +62,8 @@
     skos:prefLabel "Data Modeling"@en ;
     dct:description "Linear and non-linear regression, model diagnostics and machine-learning methods for prediction and classification."@en .
 
-  ex:offering-section-chemometrics-signal-processing a cd:OfferingSection ;
-    cd:position 50 ;
-    skos:prefLabel "Signal Processing"@en ;
-    dct:description "Normalization, smoothing and denoising with convolution, Savitzky-Golay methods, Fourier filtering and wavelet analysis."@en .
-
-  ex:offering-section-chemometrics-uncertainties a cd:OfferingSection ;
-    cd:position 60 ;
-    skos:prefLabel "Uncertainties"@en ;
-    dct:description "Measurement uncertainty, uncertainty propagation, errors and bias, outliers, bootstrap methods and classification-error concepts."@en .
-
   ex:offering-section-chemometrics-experimental-design a cd:OfferingSection ;
-    cd:position 70 ;
+    cd:position 50 ;
     skos:prefLabel "Experimental Design"@en ;
     dct:description "Downhill-simplex optimization and design of experiments including factorial, fractional and response-surface designs."@en .
 
