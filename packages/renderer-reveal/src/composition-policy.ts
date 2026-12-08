@@ -715,10 +715,9 @@ export function inferRevealCompositionPlan(scene: Scene): RevealCompositionPlan 
   let mainIndex = bodyPlacements.reduce((next, item) =>
     item.region === "main" ? Math.max(next, item.index + 1) : next, 0);
   const movedCount = bodyPlacements.filter(item => item.region === "footer").length;
-  const removedMainCount = plan.placements.filter(item => footerIds.has(item.blockId) && item.region === "main").length;
   return {
     ...plan,
-    mainCount: plan.mainCount - removedMainCount + movedCount,
+    mainCount: plan.mainCount + movedCount,
     placements: [
       ...bodyPlacements.map(item => item.region === "footer"
         ? { ...item, region: "main" as const, index: mainIndex++ }
