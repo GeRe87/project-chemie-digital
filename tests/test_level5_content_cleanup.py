@@ -19,6 +19,12 @@ def copy_edit_invariants(document):
             scene['accessibility']['label']='[authored explanatory heading]'
         scene['blocks']=[b for b in scene['blocks'] if b.get('id') not in teaching_cues]
         if 'readingOrder' in scene:scene['readingOrder']=[b for b in scene['readingOrder'] if b not in teaching_cues]
+        # These teaching cues are already excluded above. Their footer placement
+        # changes the presentation layout without changing the scientific content.
+        layout = scene.get('layout', {})
+        footer_ids = layout.get('footerBlockIds', [])
+        if footer_ids and set(footer_ids).issubset(teaching_cues):
+            scene.pop('layout')
         for block in scene['blocks']:
             if block['kind'] in ('chart','diagram','math'):
                 for key in ('label','description'):
