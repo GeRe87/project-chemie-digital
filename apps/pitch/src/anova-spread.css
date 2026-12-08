@@ -1,4 +1,30 @@
 .reveal .pcd-spread-lab { width: 100%; color: var(--pcd-foreground); }
+
+/* Preserve the portrait plot with scrollable statistics and a compact scene takeaway. */
+@media screen and (max-width: 700px) and (orientation: portrait) {
+  html:not(.print-pdf) body.pcd-native-mobile .reveal .pcd-spread-lab.pcd-visual-layout[data-visual-layout="split"] {
+    flex: none;
+    height: auto;
+    grid-template-rows: auto auto;
+  }
+  html:not(.print-pdf) body.pcd-native-mobile .reveal .pcd-spread-lab.pcd-visual-layout[data-visual-layout="split"] > .pcd-visual-layout-plot {
+    height: auto;
+    aspect-ratio: 480 / 285;
+  }
+  html:not(.print-pdf) body.pcd-native-mobile .reveal .pcd-spread-lab.pcd-visual-layout[data-visual-layout="split"] > .pcd-visual-layout-support {
+    max-block-size: 9rem;
+    overflow: auto;
+  }
+  html:not(.print-pdf) body.pcd-native-mobile .reveal .slides section[data-composition] > .pcd-spread-lab + .lead[data-composition-region="main"] {
+    box-sizing: border-box;
+    inline-size: 100%;
+    max-inline-size: none;
+    margin: 0;
+    font-size: clamp(16px, 4.35vw, 18px);
+    line-height: 1.25;
+  }
+}
+
 .reveal .pcd-spread-controls { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .65rem; }
 .reveal .pcd-spread-controls label { display:grid; gap:.25em; border-inline-start:4px solid; padding:.22em .5em; font-size:.7em; font-weight:700; }
 .reveal .pcd-spread-controls input { width:100%; }

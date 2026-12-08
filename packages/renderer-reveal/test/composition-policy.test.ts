@@ -1824,6 +1824,55 @@ test('one image and a takeaway use a full-width visual and footer, independent o
  assert.equal(plan.placements.find(p=>p.blockId==='answer')?.region,'footer');
 });
 
+test("explicit footer assignments replace inference for an image, question and staged answer", () => {
+  const image = mediaReference("experiment-image");
+  const question: SceneBlock = {
+    ...prose("question"), text: "Which experimental factor explains the change in yield?",
+    disclosure: { mode: "initial", order: 1 },
+  };
+  const answer: SceneBlock = {
+    ...prose("answer"), text: "Changing the temperature changes the reaction yield.",
+    disclosure: { mode: "progressive", order: 2, step: 1, triggerResourceId: image.source[0]!.resourceId },
+  };
+  const scene: Scene = {
+    id: "opaque:experiment-discussion", source: [],
+    blocks: [prose("heading", "introduce"), image, question, answer],
+    readingOrder: ["heading", image.id, question.id, answer.id],
+  };
+  const original = structuredClone(scene);
+  const layout = { footerBlockIds: [question.id, answer.id], source: [] };
+  const initial = inferRevealCompositionPlan({ ...scene, layout });
+  assert.deepEqual(initial, {
+    kind: "visual-stage", profile: "diagram", mainCount: 1,
+    placements: [
+      { blockId: "heading", region: "heading", index: 0 },
+      { blockId: image.id, region: "main", index: 0 },
+      { blockId: question.id, region: "footer", index: 0 },
+      { blockId: answer.id, region: "footer", index: 1 },
+    ],
+  });
+  const after = inferRevealCompositionPlan({
+    ...scene, layout: { ...layout, footerBlockIds: [question.id] },
+  });
+  assert.deepEqual(after, {
+    kind: "visual-stage", profile: "diagram", mainCount: 2,
+    placements: [
+      ...initial.placements.slice(0, 2),
+      { blockId: answer.id, region: "main", index: 1 },
+      { blockId: question.id, region: "footer", index: 0 },
+    ],
+  });
+  assert.equal(new Set(after.placements.map(item => `${item.region}:${item.index}`)).size, after.placements.length);
+  assert.deepEqual(inferRevealCompositionPlan(scene), initial);
+  assert.deepEqual(inferRevealCompositionPlan({
+    ...scene, layout: { ...layout, footerBlockIds: [answer.id, question.id] },
+  }).placements.slice(2), [
+    { blockId: answer.id, region: "footer", index: 0 },
+    { blockId: question.id, region: "footer", index: 1 },
+  ]);
+  assert.deepEqual(scene, original, "content, reading order and disclosure remain unchanged");
+});
+
 test('supporting illustration disclosures and reference footnotes leave primary composition unchanged',()=>{
  const scene:Scene={id:'opaque:lesson',source:[],blocks:[prose('h','introduce'),mediaReference('image'),prose('answer')],readingOrder:['h','image','answer']};
  const optional={...mediaReference('setup'),disclosure:{mode:'optional' as const,order:3}};

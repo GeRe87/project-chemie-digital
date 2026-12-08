@@ -696,7 +696,10 @@ export function inferRevealCompositionPlan(scene: Scene): RevealCompositionPlan 
 
   const footerIds = new Set(scene.layout.footerBlockIds);
   const blocks = orderedBlocks(scene).filter(block => !(block.kind === "media-reference" && block.mediaType === "text/html"));
-  const footer = blocks.filter(block => footerIds.has(block.id));
+  const blocksById = new Map(blocks.map(block => [block.id, block]));
+  const footer = scene.layout.footerBlockIds
+    .map(id => blocksById.get(id))
+    .filter((block): block is SceneBlock => block !== undefined);
   const content = blocks.filter(block => !footerIds.has(block.id));
   const heading = isHeading(content[0]) ? content[0] : undefined;
   const body = heading ? content.slice(1) : content;
@@ -708,8 +711,20 @@ export function inferRevealCompositionPlan(scene: Scene): RevealCompositionPlan 
         placements: [...placementsWithHeading(heading), placement(visual, "main", 0)] }
     : inferred;
   const bodyPlacements = plan.placements.filter(item => !footerIds.has(item.blockId));
-  const footerOffset = bodyPlacements.filter(item => item.region === "footer").length;
-  return { ...plan, placements: [...bodyPlacements, ...footer.map((block, index) => placement(block, "footer", index + footerOffset))] };
+  // An explicit footer list replaces inference; unselected statements stay in the body.
+  let mainIndex = bodyPlacements.reduce((next, item) =>
+    item.region === "main" ? Math.max(next, item.index + 1) : next, 0);
+  const movedCount = bodyPlacements.filter(item => item.region === "footer").length;
+  return {
+    ...plan,
+    mainCount: plan.mainCount + movedCount,
+    placements: [
+      ...bodyPlacements.map(item => item.region === "footer"
+        ? { ...item, region: "main" as const, index: mainIndex++ }
+        : item),
+      ...footer.map((block, index) => placement(block, "footer", index)),
+    ],
+  };
 }
 
 function inferBodyCompositionPlan(scene: Scene): RevealCompositionPlan {
