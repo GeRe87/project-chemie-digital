@@ -103,20 +103,6 @@ SECTION_SPECS = [
     ),
     (
         50,
-        EX["offering-section-chemometrics-signal-processing"],
-        "Signal Processing",
-        "Normalization, smoothing and denoising with convolution, Savitzky-Golay methods, Fourier filtering and wavelet analysis.",
-        (),
-    ),
-    (
-        60,
-        EX["offering-section-chemometrics-uncertainties"],
-        "Uncertainties",
-        "Measurement uncertainty, uncertainty propagation, errors and bias, outliers, bootstrap methods and classification-error concepts.",
-        (),
-    ),
-    (
-        70,
         EX["offering-section-chemometrics-experimental-design"],
         "Experimental Design",
         "Downhill-simplex optimization and design of experiments including factorial, fractional and response-surface designs.",
@@ -203,16 +189,8 @@ class ChemometricsCourseSkeletonTests(unittest.TestCase):
 
         self.assertEqual(direct_placements, set(grouped))
         self.assertEqual(len(direct_placements), len(grouped))
-        self.assertEqual(
-            [spec[1] for spec in SECTION_SPECS[4:6]],
-            [
-                section
-                for _position, section, _label, _description, placements in SECTION_SPECS
-                if not placements
-            ],
-        )
 
-    def test_section_enabled_runtime_preserves_exact_membership_and_empty_sections(self) -> None:
+    def test_section_enabled_runtime_preserves_exact_order_and_membership(self) -> None:
         fingerprint = f"sha256:{RDF_DATASET.dataset_fingerprint(self.dataset)}"
         document = project_teaching_offering_runtime_document(
             self.dataset,
@@ -231,10 +209,6 @@ class ChemometricsCourseSkeletonTests(unittest.TestCase):
                 for spec in SECTION_SPECS
             ],
             [section["placementIds"] for section in document["sections"]],
-        )
-        self.assertEqual(
-            [[], []],
-            [section["placementIds"] for section in document["sections"][4:6]],
         )
 
     def test_section_roadmap_does_not_create_future_learning_units_or_placements(self) -> None:

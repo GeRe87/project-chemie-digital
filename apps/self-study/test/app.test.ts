@@ -255,7 +255,6 @@ test("generated static-first shell contains all self-study leaf fallback content
   assert.match(index, /class="self-study-document"/);
   assert.match(index, /class="course-world"/);
   assert.match(index, /Course map/);
-  assert.match(index, /In preparation/);
   assert.match(index, /href="#course-document-/);
   for (const documentValue of artifact.sceneDocuments) {
     const plan = createSelfStudyRenderPlan(documentValue).plan!;
@@ -403,7 +402,7 @@ test("generated Chemometrics runtime exposes section-aware 1.1 regions with exac
   assert.equal(documentValue.version, "1.1");
   if (documentValue.version !== "1.1") throw new Error("expected section-aware TeachingOfferingRuntimeDocument");
 
-  assert.equal(documentValue.sections.length, 7);
+  assert.equal(documentValue.sections.length, 5);
   const grouped = documentValue.sections.flatMap((section) => section.placementIds);
   assert.deepEqual(
     [...grouped].sort(),
@@ -415,10 +414,10 @@ test("generated Chemometrics runtime exposes section-aware 1.1 regions with exac
     modeling.placementIds.map((id) => id.split("/").at(-1)),
     ["unit-placement-chemometrics-linear-regression", "unit-placement-chemometrics-regression-uncertainty"],
   );
-  const experimentalDesign = documentValue.sections.find(section => section.id.endsWith("/offering-section-chemometrics-experimental-design"));
-  assert.deepEqual(experimentalDesign?.placementIds.map(id => id.split("/").at(-1)),
+  const experimentalDesign = documentValue.sections[4];
+  assert.ok(experimentalDesign?.id.endsWith("/offering-section-chemometrics-experimental-design"));
+  assert.deepEqual(experimentalDesign.placementIds.map(id => id.split("/").at(-1)),
     ["unit-placement-chemometrics-design-of-experiments-i"]);
-  assert.equal(documentValue.sections.filter((section) => section.placementIds.length === 0).length, 2);
 });
 
 test("course-world projection stays generic and does not hardcode Chemometrics section labels", async () => {
