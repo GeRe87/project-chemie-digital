@@ -226,7 +226,7 @@ def verify_browser_layout(before, after, *, evidence, recheck, node=None):
                                "stage_count": None, "expects_figure": expects_figure(payload)}
                               for number, ((doc, scene), payload) in enumerate(sorted(selected.items()))
                               if doc == document]
-                    job = {"schema": 1, "url": url + "?level=" + quote(document, safe=""),
+                    job = {"schema": 1, "url": url + "?level=" + quote(document, safe="") + "&view=deck",
                            "scenes": scenes, "profiles": PROFILES}
                     job_path = evidence / ("job-%d.json" % index)
                     write(job_path, dev.packed(job))

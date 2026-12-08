@@ -101,6 +101,11 @@ function measure({ id, expectsFigure = true }) {
   const area = r => r.width * r.height;
   const shown = el => {
     for (let p = el; p; p = p.parentElement) {
+      // Closed details can retain descendant rectangles; only its first summary is visible.
+      if (p.tagName === 'DETAILS' && !p.open && p !== el) {
+        const summary = [...p.children].find(child => child.tagName === 'SUMMARY');
+        if (!summary || !summary.contains(el)) return false;
+      }
       const s = getComputedStyle(p);
       if (s.display === 'none' || s.visibility === 'hidden' || Number(s.opacity) === 0 || p.hidden
         || p.getAttribute('data-presentation-disclosure-visible') === 'false'
