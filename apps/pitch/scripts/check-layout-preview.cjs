@@ -10,6 +10,8 @@
  * false permits formula/text-only scenes, never missing measurable main content.
  * Real figures still require >=64x48 and >=90% visibility; teaching and footers
  * require >=90% visibility. Visible footer/main overlap fails. No CSS injection.
+ * Discovered stages also require visible scene images to decode within 10 seconds
+ * with positive intrinsic dimensions, including zero-area imgs in sized figures.
  * result.json retains {schema,ok,complete,job,browserVersion,cases,errors}, raw
  * rectangles and screenshots. Exit 0 only on complete green evidence. No ticket
  * or signature authorizes export; the Python operator binds actual evidence.
@@ -91,7 +93,7 @@ function stageState(id) {
     ready, terminal: ready && !remaining && hostsComplete };
 }
 
-function measure({ id, expectsFigure = true }) {
+async function measure({ id, expectsFigure = true, checkImages = false }) {
   const slide = [...document.querySelectorAll('section.present')].find(s => s.id === id);
   if (!slide) throw Error('Scene left during geometry measurement');
   const rect = r => ({ x: r.x, y: r.y, width: r.width, height: r.height });
@@ -99,7 +101,7 @@ function measure({ id, expectsFigure = true }) {
     width: Math.max(0, Math.min(a.x + a.width, b.x + b.width) - Math.max(a.x, b.x)),
     height: Math.max(0, Math.min(a.y + a.height, b.y + b.height) - Math.max(a.y, b.y)) });
   const area = r => r.width * r.height;
-  const shown = el => {
+  const shown = (el, requireArea = true) => {
     for (let p = el; p; p = p.parentElement) {
       // Closed details can retain descendant rectangles; only its first summary is visible.
       if (p.tagName === 'DETAILS' && !p.open && p !== el) {
@@ -111,7 +113,7 @@ function measure({ id, expectsFigure = true }) {
         || p.getAttribute('data-presentation-disclosure-visible') === 'false'
         || (p.classList.contains('fragment') && !p.classList.contains('visible'))) return false;
     }
-    return area(rect(el.getBoundingClientRect())) > 0;
+    return !requireArea || area(rect(el.getBoundingClientRect())) > 0;
   };
   let viewport = intersect({ x: 0, y: 0, width: innerWidth, height: innerHeight }, rect(slide.getBoundingClientRect()));
   const reveal = slide.closest('.reveal');
@@ -130,6 +132,49 @@ function measure({ id, expectsFigure = true }) {
   const formulas = [...slide.querySelectorAll('[data-component-kind="formula"], .math-block, .katex-display')]
     .filter(el => !inFooter(el) && shown(el));
   const teaching = [...new Set([...teachingRoots, ...formulas])];
+  let imageRecords;
+  if (checkImages) {
+    // Use the same disclosure/fragment visibility as geometry, not document.images.
+    // A broken img may have no rectangle while its measurable figure still does.
+    const requiredImages = () => [...slide.querySelectorAll('img')].filter(image =>
+      shown(image, false) && (shown(image) || figures.some(figure => figure.contains(image))));
+    const attempts = new WeakMap();
+    const deadline = Date.now() + 10000;
+    while (true) {
+      imageRecords = requiredImages().map(image => {
+        const source = image.currentSrc || image.src;
+        let attempt = attempts.get(image);
+        if (!attempt || attempt.source !== source
+          || (attempt.error && image.complete && image.naturalWidth > 0 && image.naturalHeight > 0)) {
+          attempt = { source, decoded: false, error: null };
+          attempts.set(image, attempt);
+          // Do not await an unbounded decode (notably for lazy/late requests).
+          // Poll until the shared deadline, also noticing responsive/src changes.
+          image.decode().then(() => { attempt.decoded = true; }, error => {
+            attempt.error = error.message || String(error);
+          });
+        }
+        const ready = attempt.decoded && image.complete
+          && image.naturalWidth > 0 && image.naturalHeight > 0;
+        return { source, resource_id: image.getAttribute('data-resource-id'),
+          complete: image.complete, natural_width: image.naturalWidth,
+          natural_height: image.naturalHeight, decoded: attempt.decoded, ready,
+          diagnostic: ready ? null : attempt.error || 'Image decode/intrinsic dimensions pending' };
+      });
+      if (imageRecords.every(image => image.ready)) break;
+      if (Date.now() >= deadline) {
+        imageRecords.filter(image => !image.ready).forEach(image => {
+          image.diagnostic = `Image readiness deadline exceeded: ${image.diagnostic}`;
+        });
+        break;
+      }
+      await new Promise(resolve => setTimeout(resolve, 50));
+    }
+    // Decode can change intrinsic layout: take the unchanged geometry measurement
+    // only after readiness settles, including its original figure/teaching rules.
+    return { ...await measure({ id, expectsFigure }),
+      images_ready: imageRecords.every(image => image.ready), images: imageRecords };
+  }
   function record(el) {
     const raw = rect(el.getBoundingClientRect());
     let visible = intersect(raw, viewport);
@@ -220,7 +265,9 @@ async function main() {
           await page.waitForFunction(id => document.querySelector('.reveal section.present')?.id === id,
             scene.runtime_scene_id);
           await page.evaluate(() => document.fonts.ready);
-          await page.evaluate(() => Promise.all([...document.images].map(image => image.decode().catch(() => {}))));
+          if (scene.stage_count !== null) {
+            await page.evaluate(() => Promise.all([...document.images].map(image => image.decode().catch(() => {}))));
+          }
           const initial = await page.evaluate(stageState, scene.runtime_scene_id);
           requireThat(initial.scene === scene.runtime_scene_id && initial.stage === 0, 'Initial stage zero unavailable');
           const discover = scene.stage_count === null;
@@ -242,10 +289,15 @@ async function main() {
             if (discover) requireThat(actual.ready && actual.fragmentStage === stage,
               'Stage is not backed by ready native Reveal markers');
             const geometry = await page.evaluate(measure, { id: scene.runtime_scene_id,
-              expectsFigure: scene.expects_figure ?? true });
+              expectsFigure: scene.expects_figure ?? true, checkImages: discover });
             const screenshot = `${profile}-${scene.scene_id}-${stage}.png`;
             await page.screenshot({ path: path.join(output, screenshot), fullPage: false });
             report.cases.push({ scene_id: scene.scene_id, profile, stage, ...geometry, actual, screenshot });
+            if (discover && !geometry.images_ready) {
+              report.errors.push({ kind: 'image-readiness', scene_id: scene.scene_id, profile, stage,
+                message: 'Required visible images failed decode or intrinsic dimensions',
+                images: geometry.images.filter(image => !image.ready) });
+            }
             save();
             if (discover && actual.terminal) break;
             requireThat(!discover || stage < stageLimit - 1, 'Native stage discovery limit reached before terminal');
