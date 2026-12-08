@@ -23,25 +23,20 @@ PowerShell 7, pinned Java/Fuseki and Node 22.12+. Invoke:
     --baseline-sha256 <sha256> --java <absolute-exe> --java-sha256 <sha256>
     --jar <absolute-jar> --jar-sha256 <sha256> --node <absolute-exe>
     --node-sha256 <sha256>
-Supply PCD_LAYOUT_REVIEW_KEY separately in startup environment as 64 hex digits;
-it is removed from the environment before launching children, never returned.
-Receipt may be created after preview, only at the fixed CLI path. The trusted
-operator privately runs an instrumented browser on the edited revision and signs
-only passing geometric evidence (this is not general browser infrastructure):
-  receipt = {review: {schema: 1, manifest_sha256: <raw manifest digest>,
-    cac_run_ref: <manifest ref>, source_head: <head>, source_tree: <tree>,
-    edited_revision: <full edited canonical NQ digest>, cases: [
-      {scene_id: <slug>, profile: <profile>, stage: <0-based integer>,
-       no_overlap: true, usable_figure: true}, ...]}, hmac_sha256: <hex>}
-Signature is HMAC-SHA256 with bytes.fromhex(key) over ASCII dev.packed(review)
-bytes (json.dumps(sort_keys=True, indent=2), default ensure_ascii=True, plus LF).
-All scene x profile x stage cases are required exactly once, with both booleans
-true. Missing, stale, unauthenticated or failing receipts refuse export.
+No review key or signed ticket is required or accepted as approval. The legacy
+--review-receipt path selects a private existing parent directory for retained
+fuseki-browser-*/evidence subdirectories; the file itself is not read or written.
+Install locked root node_modules/vite and host Playwright before export. After
+semantic validation, the trusted in-process browser gate builds the actual edited
+course and automatically verifies every affected published scene and native stage
+on desktop, tablet portrait and phone. Manifest scene counts remain preflight
+constraints, not browser coverage/approval. Failed evidence is retained and export
+is refused. review_receipt_sha256 now identifies actual browser evidence.json.
 
 MCP arguments remain exactly {scene_id, expected_revision}; no file/SPARQL input.
 set_footer performs the manifest-bound assign/remove once per process;
 remove_footer is a legacy alias only for a manifest-bound removal. Both return
-native preview. export_footer requires the signed receipt and returns owner,
+native preview. export_footer requires direct browser verification and returns owner,
 sha256 and trig_base64, never writes Product. Every response includes cac_run_ref
 and manifest_sha256. Restart discards the edit. Paired --reimport-trig and
 --reimport-sha256 authorize external exported bytes in a fresh read-only JVM;
@@ -56,8 +51,6 @@ sys.dont_write_bytecode = True
 import argparse
 import asyncio
 import base64
-import hashlib
-import hmac
 import os
 from pathlib import Path, PurePosixPath
 import re
@@ -126,9 +119,8 @@ class Pilot:
         dev.hexpin(args.tree, 40)
         dev.hexpin(args.baseline_sha256)
         self.inputs = {}
-        key = os.environ.pop("PCD_LAYOUT_REVIEW_KEY", "")
-        dev.require(re.fullmatch(r"[0-9a-fA-F]{64}", key) is not None, "Missing review key")
-        self.review_key = bytes.fromhex(key)
+        # Legacy launchers may still supply a key; it is no longer an approval.
+        os.environ.pop("PCD_LAYOUT_REVIEW_KEY", None)
         self.receipt_path = private_path(args.review_receipt, output)
         manifest_path = private_path(args.manifest, output)
         dev.require(manifest_path != self.receipt_path, "Receipt aliases manifest")
@@ -212,6 +204,7 @@ class Pilot:
                 owners.append(path)
         dev.require(owners == [self.owner], "Scene layout must have one tracked owner")
         baseline = rdf.assemble_dataset(trig_paths=self.paths)
+        self.base = baseline
         self.before = dev.canonical(baseline)
         dev.require(self.before == Path(args.baseline).read_bytes()
                     and dev.digest(self.before) == args.baseline_sha256, "Baseline mismatch")
@@ -255,12 +248,13 @@ class Pilot:
         return raw.replace(self.old_span, self.new_span, 1)
 
     def candidate_revision(self, raw):
-        candidate = self.output / "footer-owner.trig"
-        candidate.write_bytes(raw)
-        paths = tuple(candidate if path == self.owner else path for path in self.paths)
-        assembled = dev.canonical(rdf.assemble_dataset(trig_paths=paths))
-        dev.require(assembled == self.after, "Candidate is not the precise one-quad delta")
-        return assembled
+        with tempfile.TemporaryDirectory(prefix="footer-candidate-", dir=self.output) as temporary:
+            candidate = Path(temporary) / "candidate.trig"
+            candidate.write_bytes(raw)
+            paths = tuple(candidate if path == self.owner else path for path in self.paths)
+            assembled = dev.canonical(rdf.assemble_dataset(trig_paths=paths))
+            dev.require(assembled == self.after, "Candidate is not the precise one-quad delta")
+            return assembled
 
     def recheck(self):
         dev.require(not self.failed, "Pilot poisoned")
@@ -327,37 +321,16 @@ class Pilot:
         dev.require(value["scene_id"] == scene_id, "Invalid plan response")
         return value["plan"]
 
-    def review(self):
-        path = private_path(self.args.review_receipt, self.output)
-        dev.require(path == self.receipt_path and path.is_file(), "Missing fixed review receipt")
-        raw = path.read_bytes()
-        dev.require(len(raw) <= MAX_PAYLOAD, "Receipt too large")
-        receipt = dev.decoded(raw)
-        keys(receipt, {"review", "hmac_sha256"})
-        review = receipt["review"]
-        keys(review, {"schema", "manifest_sha256", "cac_run_ref", "source_head", "source_tree", "edited_revision", "cases"})
-        signature = dev.hexpin(receipt["hmac_sha256"])
-        expected = hmac.new(self.review_key, dev.packed(review), hashlib.sha256).hexdigest()
-        dev.require(hmac.compare_digest(signature, expected), "Unauthenticated review")
-        dev.require(type(review["schema"]) is int and review["schema"] == 1
-                    and review["manifest_sha256"] == self.manifest_digest
-                    and review["cac_run_ref"] == self.m["cac_run_ref"]
-                    and review["source_head"] == self.args.head and review["source_tree"] == self.args.tree
-                    and review["edited_revision"] == dev.digest(self.after), "Stale or wrong-scoped review")
-        expected_cases = {(scene, profile, stage) for scene, count in self.stages.items()
-                          for profile in self.m["profiles"] for stage in range(count)}
-        dev.require(type(review["cases"]) is list and len(review["cases"]) == len(expected_cases), "Incomplete cases")
-        seen = set()
-        for case in review["cases"]:
-            keys(case, {"scene_id", "profile", "stage", "no_overlap", "usable_figure"})
-            dev.require(type(case["scene_id"]) is str and type(case["profile"]) is str
-                        and type(case["stage"]) is int and case["no_overlap"] is True
-                        and case["usable_figure"] is True, "Failed geometric evidence")
-            identity = (case["scene_id"], case["profile"], case["stage"])
-            dev.require(identity in expected_cases and identity not in seen, "Unexpected or duplicate case")
-            seen.add(identity)
-        dev.require(seen == expected_cases, "Missing cases")
-        return dev.digest(raw)
+    def review(self, dataset):
+        from fuseki_browser_gate import verify_browser_layout
+        # Retained outside the pilot's disposable JVM scratch, even on failure.
+        # The old receipt CLI path now selects private evidence storage only.
+        parent = self.receipt_path.parent
+        dev.normalized(str(parent))
+        private = Path(tempfile.mkdtemp(prefix="fuseki-browser-", dir=parent))
+        self.browser_evidence = private / "evidence"
+        return verify_browser_layout(self.base, dataset, evidence=self.browser_evidence,
+                                     recheck=self.recheck, node=self.args.node)
 
     def binding(self):
         return {"cac_run_ref": self.m["cac_run_ref"], "manifest_sha256": self.manifest_digest}
@@ -374,12 +347,17 @@ class Pilot:
                 dev.require(not self.resumed and scene_id == self.m["scene_id"]
                             and self.server.label == "draft_open" and self.server.updates == 1
                             and self.current == self.after, "Export requires original edited session")
-                receipt_digest = self.review()
                 raw = self.footer_bytes()
                 canonical = self.candidate_revision(raw)
                 dataset = self.read(args["expected_revision"])
                 dev.require(dev.canonical(dataset) == canonical == self.after,
                             "Export differs from live one-quad edit")
+                self.document(dataset)
+                import validate_semantics
+                conforms, _, _report = validate_semantics.validate_dataset(dataset)
+                dev.require(conforms, "Semantic validation failed")
+                receipt_digest = self.review(dataset)
+                self.read(args["expected_revision"])
                 result = {
                     "schema": 1, **self.binding(), "scene_id": scene_id,
                     "revision": dev.digest(self.current), "review_receipt_sha256": receipt_digest,
@@ -388,7 +366,12 @@ class Pilot:
                 }
                 dev.require(len(dev.packed(result)) <= MAX_PAYLOAD, "Result too large")
                 self.read(result["revision"])
-                dev.require(self.review() == receipt_digest, "Review changed during export")
+                self.recheck()
+                dev.require(dev.digest((self.browser_evidence / "evidence.json").read_bytes()) == receipt_digest,
+                            "Browser evidence changed during export")
+                result["browser_evidence_path"] = str(self.browser_evidence)
+                result["deployment_purpose"] = "local edited-revision verification only"
+                dev.require(len(dev.packed(result)) <= MAX_PAYLOAD, "Result too large")
                 return result
             mutation = name in ("set_footer", "remove_footer")
             if mutation:

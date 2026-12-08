@@ -2511,8 +2511,10 @@ def build_offering_artifact(
     offering_id: str,
     *,
     snapshot_language: str,
+    dataset: Dataset | None = None,
 ) -> dict[str, Any]:
-    dataset = assemble_dataset()
+    if dataset is None:
+        dataset = assemble_dataset()
     fingerprint = dataset_fingerprint(dataset)
     fingerprint_identity = f"sha256:{fingerprint}"
     offering_document = project_teaching_offering_runtime_document(

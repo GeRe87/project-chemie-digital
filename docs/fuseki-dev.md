@@ -4,7 +4,7 @@
 single English language-tagged literal replacement**. It is not a repository
 control plane, installer, general editor, SPARQL console or publishing tool.
 The normal `scripts/fuseki_local.py` launcher remains read-only and unchanged.
-No RDF content or external service is changed by installing these three files.
+No RDF content or external service is changed by installing these tools.
 Python 3.11+ is required.
 
 ## Operator prerequisites and trust boundary
@@ -241,6 +241,63 @@ Only the child created by this process is terminated/killed. Cleanup requires
 its exit and the disappearance of the selected IPv4 listener, even after a
 partially failed start. A cleanup failure refuses the operation. Nothing
 survives as a supported daemon; no unrelated process is signalled.
+
+## Mandatory browser gate (both exports)
+
+`draft_export` and the layout pilot's `export_footer` run the trusted in-process
+`scripts/fuseki_browser_gate.py` after semantic/exact-delta validation and before
+publishing any TriG. No worker ticket, signature, arbitrary command, site URL or
+scene allowlist can authorize export. The pilot retains `--review-receipt` for CLI
+compatibility: only its existing private parent directory is used for evidence;
+no receipt file or `PCD_LAYOUT_REVIEW_KEY` is required. Its recognizable
+`review_receipt_sha256` now hashes actual `evidence.json`, not a manual approval.
+
+Operator prerequisites: a fresh isolated Python environment as above, Node 22.12+,
+locked **root** `node_modules/vite`, and the host's existing Playwright installation
+and browser environment. No downloads or checkout generation occur during export.
+Run the Python sidecar under an operator wall-clock timeout as well as the built-in
+180-second Vite, 240-second browser-job and 300-second Node subprocess bounds.
+
+The gate projects the Chemometrics offering from actual base/edited RDF objects,
+media-enriches both, compares scenes by `(documentId, sceneId)`, and verifies every
+affected scene, including shared payload changes, grouped by document/level.
+Deleted/rebound scenes are refused. A genuine nonvisual edit records zero affected
+scenes without launching a browser. Native forward stages must form complete
+contiguous `0..n` coverage (maximum 64); desktop is 1440×900, tablet **portrait**
+768×1024, phone 390×844. Legacy checker jobs with explicit counts remain exact and
+retain landscape tablet sizing. Projected formula/text-only scenes may have zero
+figures but must have measurable main content; nested formula blocks, real figures,
+footer intersections and visible clipping remain checked.
+
+The preview builds indexed, checked repository app sources using temporary Vite
+configuration (`publicDir:false`, course-build flag, temporary actual-artifact
+resolution), never a prebuilt site. An owned `127.0.0.1` thread serves only built
+bytes, generated course transport and safe versioned public assets, and closes in
+`finally`. This is **local edited-revision verification**, not deployment approval.
+
+Retain the private `browser-evidence/` under draft output, or the pilot's
+`fuseki-browser-*/evidence/` beside the legacy receipt path. Evidence includes source
+HEAD/tree, full RDF revision digests, selected scene payloads, transport manifest,
+served-byte hashes, jobs, boolean results, raw reports/screenshots and build logs.
+Failure retains diagnostics and refuses export before publication; transient TriG
+candidate staging is removed. Keep private storage ACL-restricted and inputs stable.
+
+Operator validation, performed separately from implementation:
+
+- Focused offline checks: `python -m unittest discover -s tests -p test_fuseki_dev.py`
+  and `node --check apps/pitch/scripts/check-layout-preview.cjs`; exercise both gate
+  call sites, shared changes, zero-visible changes, deletion/rebinding and refusal
+  without export artifacts using the trusted lab's focused tests.
+- Real control 1: a regular literal export affecting a published slide, with complete
+  desktop/tablet-portrait/phone native-stage evidence and clean source checkout.
+- Real control 2: one owned footer update/export, with the same direct verification,
+  exact one-quad diff and actual evidence digest (no signing ticket).
+- Real control 3: trusted external CSS overlap/clipping negative controls, including
+  a nested formula/text-only scene, must fail before output. No production fault flag.
+
+No focused checks, real controls, Java/browser runs or dependency/venv installations
+were executed by this implementation worker: the bound tools expose no configured
+validation/generator commands. These are operator obligations, not claimed passes.
 
 ## Tests and coordinator proof
 

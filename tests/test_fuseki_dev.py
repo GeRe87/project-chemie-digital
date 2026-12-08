@@ -210,7 +210,14 @@ class AdapterContracts(unittest.TestCase):
             workflow.export()
         workflow.output.mkdir()
         workflow.validated_sha = DEV.digest(workflow.expected_bytes)
-        result = workflow.export()
+        with patch("fuseki_browser_gate.verify_browser_layout", return_value="e" * 64) as browser:
+            result = workflow.export()
+        browser.assert_called_once_with(workflow.base, workflow.verified,
+                                        evidence=workflow.output / "browser-evidence",
+                                        recheck=workflow.recheck)
+        self.assertIs(workflow.base, browser.call_args.args[0])
+        self.assertIs(workflow.verified, browser.call_args.args[1])
+        self.assertEqual("e" * 64, result["browser_evidence_sha256"])
         patched = Path(result["export_path"]).read_bytes()
         self.assertEqual(self.original.replace(b"line", b"better\\nline", 1), patched)
         self.assertEqual(self.original, self.owner_path.read_bytes())
@@ -271,9 +278,46 @@ class AdapterContracts(unittest.TestCase):
         with patch.dict(sys.modules, {"validate_semantics": validator}):
             self.assertEqual("passed", workflow.execute("draft_validate", {})["shacl"])
         validator.validate_dataset.assert_called_once_with(workflow.verified)
-        self.assertEqual("passed", workflow.execute("draft_export", {})["status"])
-        with self.assertRaises(DEV.Refused):
-            workflow.execute("draft_export", {})
+        with patch("fuseki_browser_gate.verify_browser_layout", return_value="e" * 64) as browser:
+            result = workflow.execute("draft_export", {})
+            self.assertEqual("passed", result["status"])
+            with self.assertRaises(DEV.Refused):
+                workflow.execute("draft_export", {})
+        browser.assert_called_once_with(workflow.base, workflow.verified,
+                                        evidence=workflow.output / "browser-evidence",
+                                        recheck=workflow.recheck)
+        self.assertIs(workflow.base, browser.call_args.args[0])
+        self.assertIs(workflow.verified, browser.call_args.args[1])
+        self.assertEqual("e" * 64, result["browser_evidence_sha256"])
+
+    def test_browser_failure_blocks_export_after_successful_shacl(self):
+        workflow = self.resume(self.workflow())
+        workflow.output.mkdir()
+        workflow.verified, workflow.state = self.edited(workflow), "resumed"
+        validator = types.ModuleType("validate_semantics")
+        validator.__file__ = str(ROOT / "scripts/validate_semantics.py")
+        validator.validate_dataset = Mock(return_value=(True, None, "conforms"))
+        with patch.dict(sys.modules, {"validate_semantics": validator}):
+            self.assertEqual("passed", workflow.execute("draft_validate", {})["shacl"])
+        validator.validate_dataset.assert_called_once_with(workflow.verified)
+        validated_sha = workflow.validated_sha
+        self.assertEqual(DEV.digest(workflow.expected_bytes), validated_sha)
+        with patch("fuseki_browser_gate.verify_browser_layout",
+                   side_effect=DEV.Refused("browser layout failed")) as browser:
+            with self.assertRaisesRegex(DEV.Refused, "browser layout failed"):
+                workflow.execute("draft_export", {})
+        browser.assert_called_once_with(workflow.base, workflow.verified,
+                                        evidence=workflow.output / "browser-evidence",
+                                        recheck=workflow.recheck)
+        self.assertIs(workflow.base, browser.call_args.args[0])
+        self.assertIs(workflow.verified, browser.call_args.args[1])
+        self.assertEqual("failed", workflow.state)
+        self.assertEqual(validated_sha, workflow.validated_sha)
+        self.assertFalse((workflow.output / "export").exists())
+        self.assertFalse((workflow.output / "authored.diff").exists())
+        self.assertFalse((workflow.output / "draft_export.json").exists())
+        self.assertFalse(list(workflow.output.glob(".draft-stage-*")))
+        self.assertEqual(self.original, self.owner_path.read_bytes())
 
     def test_open_writes_receipt_only_after_owned_cleanup(self):
         workflow = self.workflow()
@@ -379,7 +423,14 @@ class AdapterContracts(unittest.TestCase):
         workflow.verified = DEV.copy_dataset(workflow.expected)
         workflow.validated_sha = DEV.digest(workflow.expected_bytes)
         workflow.output.mkdir()
-        workflow.export()
+        with patch("fuseki_browser_gate.verify_browser_layout", return_value="e" * 64) as browser:
+            result = workflow.export()
+        browser.assert_called_once_with(workflow.base, workflow.verified,
+                                        evidence=workflow.output / "browser-evidence",
+                                        recheck=workflow.recheck)
+        self.assertIs(workflow.base, browser.call_args.args[0])
+        self.assertIs(workflow.verified, browser.call_args.args[1])
+        self.assertEqual("e" * 64, result["browser_evidence_sha256"])
         values = workflow.base.graph(URIRef(G)).objects(URIRef(BASE + "resource/number"), URIRef(P))
         self.assertEqual(["09.80"], [str(value) for value in values])
         self.assertEqual(previous, DEV.rdflib.NORMALIZE_LITERALS)
