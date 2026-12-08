@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="observations" data-teaching-stage-mode="exclusive">
+<title>The three C2 runs share their coded settings. Their independently measured reductions are 44, 47 and 50 percent.</title>
+<g data-svg-stage="0" display="none">
+<polyline points="92.0,381.0 92.0,151.0" fill="none" stroke="#697883" stroke-width="1" opacity="0.55" stroke-linejoin="round"/>
+<polyline points="208.6,284.9 208.6,54.8" fill="none" stroke="#697883" stroke-width="1" opacity="0.55" stroke-linejoin="round"/>
+<polyline points="377.1,408.0 377.1,178.0" fill="none" stroke="#697883" stroke-width="1" opacity="0.55" stroke-linejoin="round"/>
+<polyline points="493.8,311.9 493.8,81.8" fill="none" stroke="#697883" stroke-width="1" opacity="0.55" stroke-linejoin="round"/>
+<polygon points="92.0,381.0 377.1,408.0 493.8,311.9 208.6,284.9" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="92.0" cy="381.0" r="8" fill="#13677e" />
+<circle cx="208.64000000000001" cy="284.88" r="8" fill="#13677e" />
+<polygon points="367.1,408.0 377.1,398.0 387.1,408.0 377.1,418.0" fill="#a14518" stroke="#a14518" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="493.76000000000005" cy="311.88" r="8" fill="#13677e" />
+<polygon points="92.0,151.0 377.1,178.0 493.8,81.8 208.6,54.8" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="92.0" cy="150.95999999999998" r="8" fill="#13677e" />
+<circle cx="208.64000000000001" cy="54.839999999999975" r="8" fill="#13677e" />
+<circle cx="377.12" cy="177.95999999999998" r="8" fill="#13677e" />
+<circle cx="493.76000000000005" cy="81.83999999999997" r="8" fill="#13677e" />
+<line x1="92.0" y1="381.0" x2="448.40000000000003" y2="414.75" stroke="#13677e" stroke-width="3" />
+<polygon points="448.4,414.8 436.9,408.6 436.0,418.6" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="457.40000000000003" y="414.75" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="92.0" y1="381.0" x2="237.8" y2="260.85" stroke="#a14518" stroke-width="3" />
+<polygon points="237.8,260.9 225.4,264.6 231.7,272.3" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="246.8" y="260.85" font-size="22" text-anchor="start" fill="#a14518" font-weight="700">t</text>
+<line x1="92.0" y1="381.0" x2="92.0" y2="100.35119999999995" stroke="#5c3a98" stroke-width="3" />
+<polygon points="92.0,100.4 87.0,112.4 97.0,112.4" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="101.0" y="100.35119999999995" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="700">pH</text>
+<text x="539.0" y="118" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">Run</text>
+<text x="637.0" y="118" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">xT</text>
+<text x="735.0" y="118" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">xt</text>
+<text x="833.0" y="118" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">xpH</text>
+<text x="931.0" y="118" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">R (%)</text>
+<line x1="490" y1="135" x2="980" y2="135" stroke="#697883" stroke-width="2" />
+<text x="539.0" y="176" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C2-R1</text>
+<text x="637.0" y="176" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="735.0" y="176" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="833.0" y="176" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="931.0" y="176" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">44</text>
+<text x="512" y="373" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">C2 · 40 °C · 10 min · pH 6</text>
+</g>
+<g data-svg-stage="1">
+<polyline points="92.0,381.0 92.0,151.0" fill="none" stroke="#697883" stroke-width="1" opacity="0.55" stroke-linejoin="round"/>
+<polyline points="208.6,284.9 208.6,54.8" fill="none" stroke="#697883" stroke-width="1" opacity="0.55" stroke-linejoin="round"/>
+<polyline points="377.1,408.0 377.1,178.0" fill="none" stroke="#697883" stroke-width="1" opacity="0.55" stroke-linejoin="round"/>
+<polyline points="493.8,311.9 493.8,81.8" fill="none" stroke="#697883" stroke-width="1" opacity="0.55" stroke-linejoin="round"/>
+<polygon points="92.0,381.0 377.1,408.0 493.8,311.9 208.6,284.9" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="92.0" cy="381.0" r="8" fill="#13677e" />
+<circle cx="208.64000000000001" cy="284.88" r="8" fill="#13677e" />
+<polygon points="367.1,408.0 377.1,398.0 387.1,408.0 377.1,418.0" fill="#a14518" stroke="#a14518" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="493.76000000000005" cy="311.88" r="8" fill="#13677e" />
+<polygon points="92.0,151.0 377.1,178.0 493.8,81.8 208.6,54.8" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="92.0" cy="150.95999999999998" r="8" fill="#13677e" />
+<circle cx="208.64000000000001" cy="54.839999999999975" r="8" fill="#13677e" />
+<circle cx="377.12" cy="177.95999999999998" r="8" fill="#13677e" />
+<circle cx="493.76000000000005" cy="81.83999999999997" r="8" fill="#13677e" />
+<line x1="92.0" y1="381.0" x2="448.40000000000003" y2="414.75" stroke="#13677e" stroke-width="3" />
+<polygon points="448.4,414.8 436.9,408.6 436.0,418.6" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="457.40000000000003" y="414.75" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="92.0" y1="381.0" x2="237.8" y2="260.85" stroke="#a14518" stroke-width="3" />
+<polygon points="237.8,260.9 225.4,264.6 231.7,272.3" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="246.8" y="260.85" font-size="22" text-anchor="start" fill="#a14518" font-weight="700">t</text>
+<line x1="92.0" y1="381.0" x2="92.0" y2="100.35119999999995" stroke="#5c3a98" stroke-width="3" />
+<polygon points="92.0,100.4 87.0,112.4 97.0,112.4" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="101.0" y="100.35119999999995" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="700">pH</text>
+<text x="539.0" y="118" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">Run</text>
+<text x="637.0" y="118" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">xT</text>
+<text x="735.0" y="118" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">xt</text>
+<text x="833.0" y="118" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">xpH</text>
+<text x="931.0" y="118" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">R (%)</text>
+<line x1="490" y1="135" x2="980" y2="135" stroke="#697883" stroke-width="2" />
+<text x="539.0" y="176" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C2-R1</text>
+<text x="637.0" y="176" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="735.0" y="176" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="833.0" y="176" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="931.0" y="176" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">44</text>
+<line x1="490" y1="188" x2="980" y2="188" stroke="#697883" stroke-width="1" />
+<text x="539.0" y="234" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C2-R2</text>
+<text x="637.0" y="234" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="735.0" y="234" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="833.0" y="234" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="931.0" y="234" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">47</text>
+<line x1="490" y1="246" x2="980" y2="246" stroke="#697883" stroke-width="1" />
+<text x="539.0" y="292" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C2-R3</text>
+<text x="637.0" y="292" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="735.0" y="292" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="833.0" y="292" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="931.0" y="292" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">50</text>
+<text x="512" y="373" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">C2 · 40 °C · 10 min · pH 6</text>
+</g>
+</svg>

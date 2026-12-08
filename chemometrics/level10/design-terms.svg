@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="3" data-teaching-stage-group="design-terms" data-teaching-stage-mode="exclusive">
+<title>Factors are the inputs we vary. The experimental design space is the region of allowed input combinations; a point marks a setting. A response is the output measured in a run. With one factor it can be plotted as a curve, with two as a surface, and with three using colour in the search volume or slices.</title>
+<g data-svg-stage="0" display="none">
+<rect x="30" y="29" width="425" height="114" rx="7" fill="#13677e" fill-opacity="0.08" stroke="#13677e" stroke-width="2"/>
+<text x="52" y="61" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">Factors</text>
+<text x="52" y="94" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Inputs we deliberately vary.</text>
+<text x="52" y="120" font-size="20" text-anchor="start" fill="#697883" font-weight="400">Temperature, reaction time, pH</text>
+<text x="540" y="101" font-size="23" text-anchor="start" fill="#13677e" font-weight="700">Temperature</text>
+<line x1="540" y1="123" x2="900" y2="123" stroke="#13677e" stroke-width="3" />
+<circle cx="540" cy="123" r="6" fill="#13677e" />
+<circle cx="900" cy="123" r="6" fill="#13677e" />
+<text x="540" y="153" font-size="19" text-anchor="start" fill="#697883" font-weight="400">Low</text>
+<text x="900" y="153" font-size="19" text-anchor="end" fill="#697883" font-weight="400">High</text>
+<text x="540" y="205" font-size="23" text-anchor="start" fill="#a14518" font-weight="700">Reaction time</text>
+<line x1="540" y1="227" x2="900" y2="227" stroke="#a14518" stroke-width="3" />
+<circle cx="540" cy="227" r="6" fill="#a14518" />
+<circle cx="900" cy="227" r="6" fill="#a14518" />
+<text x="540" y="257" font-size="19" text-anchor="start" fill="#697883" font-weight="400">Low</text>
+<text x="900" y="257" font-size="19" text-anchor="end" fill="#697883" font-weight="400">High</text>
+<text x="540" y="309" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">pH</text>
+<line x1="540" y1="331" x2="900" y2="331" stroke="#5c3a98" stroke-width="3" />
+<circle cx="540" cy="331" r="6" fill="#5c3a98" />
+<circle cx="900" cy="331" r="6" fill="#5c3a98" />
+<text x="540" y="361" font-size="19" text-anchor="start" fill="#697883" font-weight="400">Low</text>
+<text x="900" y="361" font-size="19" text-anchor="end" fill="#697883" font-weight="400">High</text>
+</g>
+<g data-svg-stage="1" display="none">
+<rect x="30" y="29" width="425" height="114" rx="7" fill="#13677e" fill-opacity="0.08" stroke="#13677e" stroke-width="2"/>
+<text x="52" y="61" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">Factors</text>
+<text x="52" y="94" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Inputs we deliberately vary.</text>
+<text x="52" y="120" font-size="20" text-anchor="start" fill="#697883" font-weight="400">Temperature, reaction time, pH</text>
+<rect x="30" y="163" width="425" height="114" rx="7" fill="#5c3a98" fill-opacity="0.08" stroke="#5c3a98" stroke-width="2"/>
+<text x="52" y="195" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="700">Experimental design space</text>
+<text x="52" y="228" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Region of allowed factor settings.</text>
+<text x="52" y="254" font-size="20" text-anchor="start" fill="#697883" font-weight="400">A dot marks a selected combination.</text>
+<polyline points="545.0,366.0 545.0,161.5" fill="none" stroke="#697883" stroke-width="1" opacity="0.55" stroke-linejoin="round"/>
+<polyline points="648.7,280.6 648.7,76.1" fill="none" stroke="#697883" stroke-width="1" opacity="0.55" stroke-linejoin="round"/>
+<polyline points="798.4,390.0 798.4,185.5" fill="none" stroke="#697883" stroke-width="1" opacity="0.55" stroke-linejoin="round"/>
+<polyline points="902.1,304.6 902.1,100.1" fill="none" stroke="#697883" stroke-width="1" opacity="0.55" stroke-linejoin="round"/>
+<polygon points="545.0,366.0 798.4,390.0 902.1,304.6 648.7,280.6" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="545.0" cy="366.0" r="8" fill="#13677e" />
+<circle cx="648.68" cy="280.56" r="8" fill="#13677e" />
+<circle cx="798.44" cy="390.0" r="8" fill="#13677e" />
+<circle cx="902.12" cy="304.56" r="8" fill="#13677e" />
+<polygon points="545.0,161.5 798.4,185.5 902.1,100.1 648.7,76.1" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="545.0" cy="161.52" r="8" fill="#13677e" />
+<circle cx="648.68" cy="76.07999999999998" r="8" fill="#13677e" />
+<circle cx="798.44" cy="185.52" r="8" fill="#13677e" />
+<circle cx="902.12" cy="100.07999999999998" r="8" fill="#13677e" />
+<line x1="545.0" y1="366.0" x2="861.8" y2="396.0" stroke="#13677e" stroke-width="3" />
+<polygon points="861.8,396.0 850.3,389.9 849.4,399.8" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="870.8" y="396.0" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="545.0" y1="366.0" x2="674.6" y2="259.2" stroke="#a14518" stroke-width="3" />
+<polygon points="674.6,259.2 662.2,263.0 668.5,270.7" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="683.6" y="259.2" font-size="22" text-anchor="start" fill="#a14518" font-weight="700">t</text>
+<line x1="545.0" y1="366.0" x2="545.0" y2="116.5344" stroke="#5c3a98" stroke-width="3" />
+<polygon points="545.0,116.5 540.0,128.5 550.0,128.5" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="554.0" y="116.5344" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="700">pH</text>
+<text x="555" y="435" font-size="20" text-anchor="start" fill="#697883" font-weight="400">Choose where in the space to run experiments.</text>
+</g>
+<g data-svg-stage="2" display="none">
+<rect x="30" y="29" width="425" height="114" rx="7" fill="#13677e" fill-opacity="0.08" stroke="#13677e" stroke-width="2"/>
+<text x="52" y="61" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">Factors</text>
+<text x="52" y="94" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Inputs we deliberately vary.</text>
+<text x="52" y="120" font-size="20" text-anchor="start" fill="#697883" font-weight="400">Temperature, reaction time, pH</text>
+<rect x="30" y="163" width="425" height="114" rx="7" fill="#5c3a98" fill-opacity="0.08" stroke="#5c3a98" stroke-width="2"/>
+<text x="52" y="195" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="700">Experimental design space</text>
+<text x="52" y="228" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Region of allowed factor settings.</text>
+<text x="52" y="254" font-size="20" text-anchor="start" fill="#697883" font-weight="400">A dot marks a selected combination.</text>
+<rect x="30" y="297" width="425" height="114" rx="7" fill="#a14518" fill-opacity="0.08" stroke="#a14518" stroke-width="2"/>
+<text x="52" y="329" font-size="25" text-anchor="start" fill="#a14518" font-weight="700">Response</text>
+<text x="52" y="362" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Output measured for a run.</text>
+<text x="52" y="388" font-size="20" text-anchor="start" fill="#697883" font-weight="400">Here: concentration reduction (%)</text>
+<polyline points="545.0,366.0 545.0,161.5" fill="none" stroke="#697883" stroke-width="1" opacity="0.55" stroke-linejoin="round"/>
+<polyline points="648.7,280.6 648.7,76.1" fill="none" stroke="#697883" stroke-width="1" opacity="0.55" stroke-linejoin="round"/>
+<polyline points="798.4,390.0 798.4,185.5" fill="none" stroke="#697883" stroke-width="1" opacity="0.55" stroke-linejoin="round"/>
+<polyline points="902.1,304.6 902.1,100.1" fill="none" stroke="#697883" stroke-width="1" opacity="0.55" stroke-linejoin="round"/>
+<polygon points="545.0,366.0 798.4,390.0 902.1,304.6 648.7,280.6" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="545.0" cy="366.0" r="8" fill="#13677e" />
+<circle cx="648.68" cy="280.56" r="8" fill="#13677e" />
+<circle cx="798.44" cy="390.0" r="8" fill="#13677e" />
+<circle cx="902.12" cy="304.56" r="8" fill="#13677e" />
+<polygon points="545.0,161.5 798.4,185.5 902.1,100.1 648.7,76.1" fill="#697883" stroke="#697883" fill-opacity="0.035" stroke-opacity=".75" stroke-width="2"/>
+<circle cx="545.0" cy="161.52" r="8" fill="#13677e" />
+<circle cx="648.68" cy="76.07999999999998" r="8" fill="#13677e" />
+<circle cx="798.44" cy="185.52" r="8" fill="#13677e" />
+<circle cx="902.12" cy="100.07999999999998" r="8" fill="#13677e" />
+<line x1="545.0" y1="366.0" x2="861.8" y2="396.0" stroke="#13677e" stroke-width="3" />
+<polygon points="861.8,396.0 850.3,389.9 849.4,399.8" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="870.8" y="396.0" font-size="22" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="545.0" y1="366.0" x2="674.6" y2="259.2" stroke="#a14518" stroke-width="3" />
+<polygon points="674.6,259.2 662.2,263.0 668.5,270.7" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="683.6" y="259.2" font-size="22" text-anchor="start" fill="#a14518" font-weight="700">t</text>
+<line x1="545.0" y1="366.0" x2="545.0" y2="116.5344" stroke="#5c3a98" stroke-width="3" />
+<polygon points="545.0,116.5 540.0,128.5 550.0,128.5" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="554.0" y="116.5344" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="700">pH</text>
+<polygon points="713.6,233.0 723.6,223.0 733.6,233.0 723.6,243.0" fill="#a14518" stroke="#a14518" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<g data-stage-motion="measure-focus">
+<circle cx="723.56" cy="233.04" r="13" fill="none" stroke="#a14518" stroke-width="3"/>
+</g>
+<line x1="737.56" y1="233.04" x2="773" y2="233.04" stroke="#a14518" stroke-width="2" />
+<text x="782" y="241.04" font-size="21" text-anchor="start" fill="#a14518" font-weight="700">One run</text>
+<text x="555" y="435" font-size="20" text-anchor="start" fill="#a14518" font-weight="700">Example result: 60% concentration reduction</text>
+</g>
+<g data-svg-stage="3">
+<rect x="30" y="29" width="425" height="114" rx="7" fill="#13677e" fill-opacity="0.08" stroke="#13677e" stroke-width="2"/>
+<text x="52" y="61" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">Factors</text>
+<text x="52" y="94" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Inputs we deliberately vary.</text>
+<text x="52" y="120" font-size="20" text-anchor="start" fill="#697883" font-weight="400">Temperature, reaction time, pH</text>
+<rect x="30" y="163" width="425" height="114" rx="7" fill="#5c3a98" fill-opacity="0.08" stroke="#5c3a98" stroke-width="2"/>
+<text x="52" y="195" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="700">Experimental design space</text>
+<text x="52" y="228" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Region of allowed factor settings.</text>
+<text x="52" y="254" font-size="20" text-anchor="start" fill="#697883" font-weight="400">A dot marks a selected combination.</text>
+<rect x="30" y="297" width="425" height="114" rx="7" fill="#a14518" fill-opacity="0.08" stroke="#a14518" stroke-width="2"/>
+<text x="52" y="329" font-size="25" text-anchor="start" fill="#a14518" font-weight="700">Response</text>
+<text x="52" y="362" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">Output measured for a run.</text>
+<text x="52" y="388" font-size="20" text-anchor="start" fill="#697883" font-weight="400">Here: concentration reduction (%)</text>
+<line x1="540" y1="127" x2="692" y2="127" stroke="#697883" stroke-width="2" />
+<polygon points="692.0,127.0 680.0,122.0 680.0,132.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<line x1="540" y1="127" x2="540" y2="54" stroke="#697883" stroke-width="2" />
+<polygon points="540.0,54.0 535.0,66.0 545.0,66.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<polyline points="550.0,111.0 575.0,105.0 600.0,93.0 630.0,73.0 660.0,68.0 685.0,71.0" fill="none" stroke="#13677e" stroke-width="3" opacity="1" stroke-linejoin="round"/>
+<polygon points="540.0,252.0 639.0,220.0 685.0,168.0 579.0,197.0" fill="#13677e" stroke="#13677e" fill-opacity="0.2" stroke-opacity=".75" stroke-width="2"/>
+<polyline points="554.0,234.0 655.0,204.0" fill="none" stroke="#13677e" stroke-width="1.3" opacity="1" stroke-linejoin="round"/>
+<polyline points="566.0,217.0 671.0,186.0" fill="none" stroke="#13677e" stroke-width="1.3" opacity="1" stroke-linejoin="round"/>
+<polyline points="574.0,241.0 616.0,187.0" fill="none" stroke="#13677e" stroke-width="1.3" opacity="1" stroke-linejoin="round"/>
+<polyline points="606.0,230.0 651.0,176.0" fill="none" stroke="#13677e" stroke-width="1.3" opacity="1" stroke-linejoin="round"/>
+<polyline points="545.0,324.0 641.0,332.0 641.0,410.0 545.0,402.0 545.0,324.0" fill="none" stroke="#697883" stroke-width="1.8" opacity="1" stroke-linejoin="round"/>
+<polyline points="589.0,301.0 685.0,309.0 685.0,387.0 589.0,379.0 589.0,301.0" fill="none" stroke="#697883" stroke-width="1.8" opacity="1" stroke-linejoin="round"/>
+<polyline points="545.0,324.0 589.0,301.0" fill="none" stroke="#697883" stroke-width="1.5" opacity="1" stroke-linejoin="round"/>
+<polyline points="641.0,332.0 685.0,309.0" fill="none" stroke="#697883" stroke-width="1.5" opacity="1" stroke-linejoin="round"/>
+<polyline points="641.0,410.0 685.0,387.0" fill="none" stroke="#697883" stroke-width="1.5" opacity="1" stroke-linejoin="round"/>
+<polyline points="545.0,402.0 589.0,379.0" fill="none" stroke="#697883" stroke-width="1.5" opacity="1" stroke-linejoin="round"/>
+<circle cx="545" cy="402" r="5" fill="#6845a6" />
+<circle cx="641" cy="410" r="5" fill="#317daf" />
+<circle cx="589" cy="379" r="5" fill="#4567b4" />
+<circle cx="685" cy="387" r="5" fill="#1e9b84" />
+<circle cx="545" cy="324" r="5" fill="#4d5fb1" />
+<circle cx="641" cy="332" r="5" fill="#298a9d" />
+<circle cx="589" cy="301" r="5" fill="#3080ac" />
+<circle cx="685" cy="309" r="5" fill="#d3a433" />
+<circle cx="617" cy="358" r="5" fill="#23948f" />
+<text x="715" y="76" font-size="23" text-anchor="start" fill="#13677e" font-weight="700">One factor</text>
+<text x="715" y="106" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Line or curve</text>
+<text x="715" y="195" font-size="23" text-anchor="start" fill="#13677e" font-weight="700">Two factors</text>
+<text x="715" y="225" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Response surface</text>
+<text x="715" y="320" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">Three factors</text>
+<text x="715" y="350" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Colour in a volume</text>
+<text x="715" y="377" font-size="21" text-anchor="start" fill="#697883" font-weight="400">or fixed-factor slices</text>
+</g>
+</svg>

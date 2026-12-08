@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="shape" data-teaching-stage-mode="exclusive">
+<title>At 20 minutes and pH 7, the straight and bent predictions share endpoints. Adding this temperature curvature also preserves all eight corner predictions of the three-factor model.</title>
+<g data-svg-stage="0" display="none">
+<line x1="130" y1="100" x2="130" y2="370" stroke="#697883" stroke-width="2" />
+<line x1="130" y1="370" x2="708" y2="370" stroke="#697883" stroke-width="2" />
+<text x="130" y="83" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Reduction (%)</text>
+<line x1="130" y1="370.0" x2="708" y2="370.0" stroke="#697883" stroke-width="1" />
+<text x="122" y="376.0" font-size="17" text-anchor="end" fill="#697883" font-weight="400">40</text>
+<line x1="130" y1="311.304347826087" x2="708" y2="311.304347826087" stroke="#697883" stroke-width="1" />
+<text x="122" y="317.304347826087" font-size="17" text-anchor="end" fill="#697883" font-weight="400">50</text>
+<line x1="130" y1="252.6086956521739" x2="708" y2="252.6086956521739" stroke="#697883" stroke-width="1" />
+<text x="122" y="258.6086956521739" font-size="17" text-anchor="end" fill="#697883" font-weight="400">60</text>
+<line x1="130" y1="193.91304347826087" x2="708" y2="193.91304347826087" stroke="#697883" stroke-width="1" />
+<text x="122" y="199.91304347826087" font-size="17" text-anchor="end" fill="#697883" font-weight="400">70</text>
+<line x1="130" y1="135.2173913043478" x2="708" y2="135.2173913043478" stroke="#697883" stroke-width="1" />
+<text x="122" y="141.2173913043478" font-size="17" text-anchor="end" fill="#697883" font-weight="400">80</text>
+<text x="130.0" y="396" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">20</text>
+<text x="419.0" y="396" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">30</text>
+<text x="708.0" y="396" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">40</text>
+<text x="419.0" y="427" font-size="22" text-anchor="middle" fill="currentColor" font-weight="400">Temperature (°C)</text>
+<line x1="130.0" y1="299.5652173913044" x2="708.0" y2="205.6521739130435" stroke="#13677e" stroke-width="4" />
+<circle cx="130.0" cy="299.5652173913044" r="8" fill="#13677e" />
+<circle cx="708.0" cy="205.6521739130435" r="8" fill="#13677e" />
+<text x="736" y="154" font-size="25" text-anchor="start" fill="#5c3a98" font-weight="700">20 min · pH 7</text>
+<text x="736" y="212" font-size="22" text-anchor="start" fill="#13677e" font-weight="400">Corner-based model</text>
+</g>
+<g data-svg-stage="1">
+<line x1="130" y1="100" x2="130" y2="370" stroke="#697883" stroke-width="2" />
+<line x1="130" y1="370" x2="708" y2="370" stroke="#697883" stroke-width="2" />
+<text x="130" y="83" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Reduction (%)</text>
+<line x1="130" y1="370.0" x2="708" y2="370.0" stroke="#697883" stroke-width="1" />
+<text x="122" y="376.0" font-size="17" text-anchor="end" fill="#697883" font-weight="400">40</text>
+<line x1="130" y1="311.304347826087" x2="708" y2="311.304347826087" stroke="#697883" stroke-width="1" />
+<text x="122" y="317.304347826087" font-size="17" text-anchor="end" fill="#697883" font-weight="400">50</text>
+<line x1="130" y1="252.6086956521739" x2="708" y2="252.6086956521739" stroke="#697883" stroke-width="1" />
+<text x="122" y="258.6086956521739" font-size="17" text-anchor="end" fill="#697883" font-weight="400">60</text>
+<line x1="130" y1="193.91304347826087" x2="708" y2="193.91304347826087" stroke="#697883" stroke-width="1" />
+<text x="122" y="199.91304347826087" font-size="17" text-anchor="end" fill="#697883" font-weight="400">70</text>
+<line x1="130" y1="135.2173913043478" x2="708" y2="135.2173913043478" stroke="#697883" stroke-width="1" />
+<text x="122" y="141.2173913043478" font-size="17" text-anchor="end" fill="#697883" font-weight="400">80</text>
+<text x="130.0" y="396" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">20</text>
+<text x="419.0" y="396" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">30</text>
+<text x="708.0" y="396" font-size="19" text-anchor="middle" fill="#697883" font-weight="400">40</text>
+<text x="419.0" y="427" font-size="22" text-anchor="middle" fill="currentColor" font-weight="400">Temperature (°C)</text>
+<line x1="130.0" y1="299.5652173913044" x2="708.0" y2="205.6521739130435" stroke="#13677e" stroke-width="4" />
+<circle cx="130.0" cy="299.5652173913044" r="8" fill="#13677e" />
+<circle cx="708.0" cy="205.6521739130435" r="8" fill="#13677e" />
+<polyline points="130.0,299.6 158.9,284.8 187.8,271.2 216.7,258.5 245.6,247.0 274.5,236.5 303.4,227.0 332.3,218.6 361.2,211.3 390.1,205.0 419.0,199.8 447.9,195.6 476.8,192.5 505.7,190.4 534.6,189.5 563.5,189.5 592.4,190.6 621.3,192.8 650.2,196.0 679.1,200.3 708.0,205.7" fill="none" stroke="#5c3a98" stroke-width="4" opacity="1" stroke-linejoin="round"/>
+<text x="736" y="154" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">Same endpoints</text>
+<text x="736" y="217" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">Different interior</text>
+<text x="500" y="454" font-size="21" text-anchor="middle" fill="#697883" font-weight="700">A pure squared term can bend the response while leaving all corners unchanged.</text>
+</g>
+</svg>

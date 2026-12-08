@@ -1,0 +1,5339 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="9" data-teaching-stage-group="reactor-plan-to-model" data-teaching-stage-mode="exclusive">
+<title>Build the four-factor plan, retain the product columns, add three centre runs and randomize all 19 runs while preserving setting IDs. Enter the measured reduction for each run. Check the main-effects fit, add all six pairwise interactions, remove weak pairs one at a time and retain X1 by X2. The final lack-of-fit p-value is about 0.959.</title>
+<g data-svg-stage="0" display="none">
+<text x="55" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">Run</text>
+<text x="101" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">ID</text>
+<text x="190" y="55" font-size="19" text-anchor="middle" fill="#13677e" font-weight="700">Main factors</text>
+<text x="649" y="55" font-size="14" text-anchor="middle" fill="#a14518" font-weight="700">Response</text>
+<text x="649" y="83" font-size="16" text-anchor="middle" fill="#a14518" font-weight="700">Y (%)</text>
+<text y="83" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">X₁</tspan>
+<tspan x="176">X₂</tspan>
+<tspan x="207">X₃</tspan>
+<tspan x="238">X₄</tspan>
+</text>
+<line x1="259" y1="39" x2="259" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="447" y1="39" x2="447" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="611" y1="39" x2="611" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="686" y1="39" x2="686" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="27" y1="92" x2="672" y2="92" stroke="#697883" stroke-width="1.3" />
+<text y="110" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">1</tspan>
+<tspan x="101">F1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<rect x="28" y="115" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="128" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">2</tspan>
+<tspan x="101">F2</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">3</tspan>
+<tspan x="101">F3</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<rect x="28" y="151" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="164" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">4</tspan>
+<tspan x="101">F4</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">5</tspan>
+<tspan x="101">F5</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<rect x="28" y="187" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="200" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">6</tspan>
+<tspan x="101">F6</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">7</tspan>
+<tspan x="101">F7</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<rect x="28" y="223" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="236" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">8</tspan>
+<tspan x="101">F8</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">9</tspan>
+<tspan x="101">F9</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<rect x="28" y="259" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="272" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">10</tspan>
+<tspan x="101">F10</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">11</tspan>
+<tspan x="101">F11</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<rect x="28" y="295" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="308" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">12</tspan>
+<tspan x="101">F12</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">13</tspan>
+<tspan x="101">F13</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<rect x="28" y="331" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="344" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">14</tspan>
+<tspan x="101">F14</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">15</tspan>
+<tspan x="101">F15</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<rect x="28" y="367" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="380" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">16</tspan>
+<tspan x="101">F16</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text x="708" y="146" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Set up the corner plan</text>
+<g data-stage-motion="stage-note">
+<text x="708" y="206" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">Four factors, two levels.</text>
+<text x="708" y="244" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">16 corner settings.</text>
+<text x="708" y="302" font-size="16" text-anchor="start" fill="#13677e" font-weight="700">Low = −1     High = +1</text>
+</g>
+</g>
+<g data-svg-stage="1" display="none">
+<text x="55" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">Run</text>
+<text x="101" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">ID</text>
+<text x="190" y="55" font-size="19" text-anchor="middle" fill="#13677e" font-weight="700">Main factors</text>
+<text x="649" y="55" font-size="14" text-anchor="middle" fill="#a14518" font-weight="700">Response</text>
+<text x="649" y="83" font-size="16" text-anchor="middle" fill="#a14518" font-weight="700">Y (%)</text>
+<text y="83" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">X₁</tspan>
+<tspan x="176">X₂</tspan>
+<tspan x="207">X₃</tspan>
+<tspan x="238">X₄</tspan>
+</text>
+<text x="354" y="52" font-size="18" text-anchor="middle" fill="#5c3a98" font-weight="700">Pairwise interactions</text>
+<text x="526" y="52" font-size="17" text-anchor="middle" fill="#697883" font-weight="700">Higher orders</text>
+<text y="83" text-anchor="middle" font-size="13" fill="#5c3a98">
+<tspan x="284">12</tspan>
+<tspan x="312">13</tspan>
+<tspan x="340">14</tspan>
+<tspan x="368">23</tspan>
+<tspan x="396">24</tspan>
+<tspan x="424">34</tspan>
+<tspan x="470">123</tspan>
+<tspan x="498">124</tspan>
+<tspan x="526">134</tspan>
+<tspan x="554">234</tspan>
+<tspan x="582">1234</tspan>
+</text>
+<line x1="259" y1="39" x2="259" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="447" y1="39" x2="447" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="611" y1="39" x2="611" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="686" y1="39" x2="686" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="27" y1="92" x2="672" y2="92" stroke="#697883" stroke-width="1.3" />
+<text y="110" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">1</tspan>
+<tspan x="101">F1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<rect x="28" y="115" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="128" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">2</tspan>
+<tspan x="101">F2</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">3</tspan>
+<tspan x="101">F3</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<rect x="28" y="151" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="164" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">4</tspan>
+<tspan x="101">F4</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">5</tspan>
+<tspan x="101">F5</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<rect x="28" y="187" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="200" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">6</tspan>
+<tspan x="101">F6</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">7</tspan>
+<tspan x="101">F7</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<rect x="28" y="223" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="236" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">8</tspan>
+<tspan x="101">F8</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">9</tspan>
+<tspan x="101">F9</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<rect x="28" y="259" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="272" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">10</tspan>
+<tspan x="101">F10</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">11</tspan>
+<tspan x="101">F11</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<rect x="28" y="295" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="308" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">12</tspan>
+<tspan x="101">F12</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">13</tspan>
+<tspan x="101">F13</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<rect x="28" y="331" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="344" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">14</tspan>
+<tspan x="101">F14</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">15</tspan>
+<tspan x="101">F15</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<rect x="28" y="367" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="380" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">16</tspan>
+<tspan x="101">F16</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text x="708" y="146" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Add product columns</text>
+<g data-stage-motion="stage-note">
+<text x="708" y="206" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">Column 12 multiplies X₁ and X₂.</text>
+<text x="708" y="244" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">Repeat for the other products.</text>
+<text x="708" y="302" font-size="16" text-anchor="start" fill="#13677e" font-weight="700">The response column is still empty.</text>
+</g>
+</g>
+<g data-svg-stage="2" display="none">
+<text x="55" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">Run</text>
+<text x="101" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">ID</text>
+<text x="190" y="55" font-size="19" text-anchor="middle" fill="#13677e" font-weight="700">Main factors</text>
+<text x="649" y="55" font-size="14" text-anchor="middle" fill="#a14518" font-weight="700">Response</text>
+<text x="649" y="83" font-size="16" text-anchor="middle" fill="#a14518" font-weight="700">Y (%)</text>
+<text y="83" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">X₁</tspan>
+<tspan x="176">X₂</tspan>
+<tspan x="207">X₃</tspan>
+<tspan x="238">X₄</tspan>
+</text>
+<text x="354" y="52" font-size="18" text-anchor="middle" fill="#5c3a98" font-weight="700">Pairwise interactions</text>
+<text x="526" y="52" font-size="17" text-anchor="middle" fill="#697883" font-weight="700">Higher orders</text>
+<text y="83" text-anchor="middle" font-size="13" fill="#5c3a98">
+<tspan x="284">12</tspan>
+<tspan x="312">13</tspan>
+<tspan x="340">14</tspan>
+<tspan x="368">23</tspan>
+<tspan x="396">24</tspan>
+<tspan x="424">34</tspan>
+<tspan x="470">123</tspan>
+<tspan x="498">124</tspan>
+<tspan x="526">134</tspan>
+<tspan x="554">234</tspan>
+<tspan x="582">1234</tspan>
+</text>
+<line x1="259" y1="39" x2="259" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="447" y1="39" x2="447" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="611" y1="39" x2="611" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="686" y1="39" x2="686" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="27" y1="92" x2="672" y2="92" stroke="#697883" stroke-width="1.3" />
+<text y="110" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">1</tspan>
+<tspan x="101">F1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<rect x="28" y="115" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="128" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">2</tspan>
+<tspan x="101">F2</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">3</tspan>
+<tspan x="101">F3</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<rect x="28" y="151" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="164" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">4</tspan>
+<tspan x="101">F4</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">5</tspan>
+<tspan x="101">F5</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<rect x="28" y="187" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="200" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">6</tspan>
+<tspan x="101">F6</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">7</tspan>
+<tspan x="101">F7</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<rect x="28" y="223" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="236" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">8</tspan>
+<tspan x="101">F8</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">9</tspan>
+<tspan x="101">F9</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<rect x="28" y="259" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="272" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">10</tspan>
+<tspan x="101">F10</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">11</tspan>
+<tspan x="101">F11</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<rect x="28" y="295" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="308" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">12</tspan>
+<tspan x="101">F12</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">13</tspan>
+<tspan x="101">F13</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<rect x="28" y="331" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="344" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">14</tspan>
+<tspan x="101">F14</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">15</tspan>
+<tspan x="101">F15</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<rect x="28" y="367" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="380" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">16</tspan>
+<tspan x="101">F16</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<rect x="28" y="385" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="398" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">17</tspan>
+<tspan x="101">C1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<rect x="28" y="403" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="416" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">18</tspan>
+<tspan x="101">C2</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<rect x="28" y="421" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="434" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">19</tspan>
+<tspan x="101">C3</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text x="708" y="146" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Add three centre runs</text>
+<g data-stage-motion="stage-note">
+<text x="708" y="206" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">C1, C2 and C3 are fresh runs</text>
+<text x="708" y="244" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">at the same centre setting.</text>
+<text x="708" y="302" font-size="16" text-anchor="start" fill="#13677e" font-weight="700">One centre setting; three runs.</text>
+</g>
+</g>
+<g data-svg-stage="3" display="none">
+<text x="55" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">Run</text>
+<text x="101" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">ID</text>
+<text x="190" y="55" font-size="19" text-anchor="middle" fill="#13677e" font-weight="700">Main factors</text>
+<text x="649" y="55" font-size="14" text-anchor="middle" fill="#a14518" font-weight="700">Response</text>
+<text x="649" y="83" font-size="16" text-anchor="middle" fill="#a14518" font-weight="700">Y (%)</text>
+<text y="83" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">X₁</tspan>
+<tspan x="176">X₂</tspan>
+<tspan x="207">X₃</tspan>
+<tspan x="238">X₄</tspan>
+</text>
+<text x="354" y="52" font-size="18" text-anchor="middle" fill="#5c3a98" font-weight="700">Pairwise interactions</text>
+<text x="526" y="52" font-size="17" text-anchor="middle" fill="#697883" font-weight="700">Higher orders</text>
+<text y="83" text-anchor="middle" font-size="13" fill="#5c3a98">
+<tspan x="284">12</tspan>
+<tspan x="312">13</tspan>
+<tspan x="340">14</tspan>
+<tspan x="368">23</tspan>
+<tspan x="396">24</tspan>
+<tspan x="424">34</tspan>
+<tspan x="470">123</tspan>
+<tspan x="498">124</tspan>
+<tspan x="526">134</tspan>
+<tspan x="554">234</tspan>
+<tspan x="582">1234</tspan>
+</text>
+<line x1="259" y1="39" x2="259" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="447" y1="39" x2="447" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="611" y1="39" x2="611" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="686" y1="39" x2="686" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="27" y1="92" x2="672" y2="92" stroke="#697883" stroke-width="1.3" />
+<g data-stage-motion="stage-note">
+<text y="110" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">1</tspan>
+<tspan x="101">F9</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<rect x="28" y="115" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="128" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">2</tspan>
+<tspan x="101">F15</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">3</tspan>
+<tspan x="101">F16</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<rect x="28" y="151" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="164" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">4</tspan>
+<tspan x="101">F11</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">5</tspan>
+<tspan x="101">F3</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<rect x="28" y="187" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="200" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">6</tspan>
+<tspan x="101">F13</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">7</tspan>
+<tspan x="101">F8</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<rect x="28" y="223" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="236" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">8</tspan>
+<tspan x="101">F10</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">9</tspan>
+<tspan x="101">F12</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<rect x="28" y="259" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="272" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">10</tspan>
+<tspan x="101">F2</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<rect x="28" y="277" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="290" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">11</tspan>
+<tspan x="101">C3</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<rect x="28" y="295" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="308" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">12</tspan>
+<tspan x="101">F1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">13</tspan>
+<tspan x="101">F5</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<rect x="28" y="331" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="344" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">14</tspan>
+<tspan x="101">C2</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">15</tspan>
+<tspan x="101">F7</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<rect x="28" y="367" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="380" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">16</tspan>
+<tspan x="101">F6</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">17</tspan>
+<tspan x="101">F4</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<rect x="28" y="403" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="416" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">18</tspan>
+<tspan x="101">C1</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">19</tspan>
+<tspan x="101">F14</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+</g>
+<text x="708" y="146" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Randomize the run order</text>
+<g data-stage-motion="stage-note">
+<text x="708" y="206" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">Shuffle all 19 runs, including C1–C3.</text>
+<text x="708" y="244" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">The run number changes.</text>
+<text x="708" y="302" font-size="16" text-anchor="start" fill="#13677e" font-weight="700">The setting ID stays attached.</text>
+</g>
+</g>
+<g data-svg-stage="4" display="none">
+<text x="55" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">Run</text>
+<text x="101" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">ID</text>
+<text x="190" y="55" font-size="19" text-anchor="middle" fill="#13677e" font-weight="700">Main factors</text>
+<text x="649" y="55" font-size="14" text-anchor="middle" fill="#a14518" font-weight="700">Response</text>
+<text x="649" y="83" font-size="16" text-anchor="middle" fill="#a14518" font-weight="700">Y (%)</text>
+<text y="83" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">X₁</tspan>
+<tspan x="176">X₂</tspan>
+<tspan x="207">X₃</tspan>
+<tspan x="238">X₄</tspan>
+</text>
+<text x="354" y="52" font-size="18" text-anchor="middle" fill="#5c3a98" font-weight="700">Pairwise interactions</text>
+<text x="526" y="52" font-size="17" text-anchor="middle" fill="#697883" font-weight="700">Higher orders</text>
+<text y="83" text-anchor="middle" font-size="13" fill="#5c3a98">
+<tspan x="284">12</tspan>
+<tspan x="312">13</tspan>
+<tspan x="340">14</tspan>
+<tspan x="368">23</tspan>
+<tspan x="396">24</tspan>
+<tspan x="424">34</tspan>
+<tspan x="470">123</tspan>
+<tspan x="498">124</tspan>
+<tspan x="526">134</tspan>
+<tspan x="554">234</tspan>
+<tspan x="582">1234</tspan>
+</text>
+<line x1="259" y1="39" x2="259" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="447" y1="39" x2="447" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="611" y1="39" x2="611" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="686" y1="39" x2="686" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="27" y1="92" x2="672" y2="92" stroke="#697883" stroke-width="1.3" />
+<text y="110" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">1</tspan>
+<tspan x="101">F9</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<rect x="28" y="115" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="128" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">2</tspan>
+<tspan x="101">F15</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">3</tspan>
+<tspan x="101">F16</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">81</tspan>
+</text>
+<rect x="28" y="151" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="164" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">4</tspan>
+<tspan x="101">F11</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">5</tspan>
+<tspan x="101">F3</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">53</tspan>
+</text>
+<rect x="28" y="187" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="200" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">6</tspan>
+<tspan x="101">F13</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">7</tspan>
+<tspan x="101">F8</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">76</tspan>
+</text>
+<rect x="28" y="223" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="236" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">8</tspan>
+<tspan x="101">F10</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">55</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">9</tspan>
+<tspan x="101">F12</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">76</tspan>
+</text>
+<rect x="28" y="259" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="272" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">10</tspan>
+<tspan x="101">F2</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">52</tspan>
+</text>
+<rect x="28" y="277" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="290" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">11</tspan>
+<tspan x="101">C3</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<rect x="28" y="295" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="308" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">12</tspan>
+<tspan x="101">F1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">53</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">13</tspan>
+<tspan x="101">F5</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">59</tspan>
+</text>
+<rect x="28" y="331" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="344" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">14</tspan>
+<tspan x="101">C2</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">61</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">15</tspan>
+<tspan x="101">F7</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">59</tspan>
+</text>
+<rect x="28" y="367" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="380" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">16</tspan>
+<tspan x="101">F6</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">17</tspan>
+<tspan x="101">F4</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">71</tspan>
+</text>
+<rect x="28" y="403" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="416" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">18</tspan>
+<tspan x="101">C1</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">62</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">19</tspan>
+<tspan x="101">F14</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">62</tspan>
+</text>
+<text x="708" y="146" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Enter the responses</text>
+<g data-stage-motion="stage-note">
+<text x="708" y="206" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">Write Y beside the setting that</text>
+<text x="708" y="244" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">produced the measurement.</text>
+<text x="708" y="302" font-size="16" text-anchor="start" fill="#13677e" font-weight="700">The ID keeps X and Y aligned.</text>
+</g>
+</g>
+<g data-svg-stage="5" display="none">
+<text x="55" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">Run</text>
+<text x="101" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">ID</text>
+<text x="190" y="55" font-size="19" text-anchor="middle" fill="#13677e" font-weight="700">Main factors</text>
+<text x="649" y="55" font-size="14" text-anchor="middle" fill="#a14518" font-weight="700">Response</text>
+<text x="649" y="83" font-size="16" text-anchor="middle" fill="#a14518" font-weight="700">Y (%)</text>
+<text y="83" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">X₁</tspan>
+<tspan x="176">X₂</tspan>
+<tspan x="207">X₃</tspan>
+<tspan x="238">X₄</tspan>
+</text>
+<text x="354" y="52" font-size="18" text-anchor="middle" fill="#5c3a98" font-weight="700">Pairwise interactions</text>
+<text x="526" y="52" font-size="17" text-anchor="middle" fill="#697883" font-weight="700">Higher orders</text>
+<text y="83" text-anchor="middle" font-size="13" fill="#5c3a98">
+<tspan x="284">12</tspan>
+<tspan x="312">13</tspan>
+<tspan x="340">14</tspan>
+<tspan x="368">23</tspan>
+<tspan x="396">24</tspan>
+<tspan x="424">34</tspan>
+<tspan x="470">123</tspan>
+<tspan x="498">124</tspan>
+<tspan x="526">134</tspan>
+<tspan x="554">234</tspan>
+<tspan x="582">1234</tspan>
+</text>
+<line x1="259" y1="39" x2="259" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="447" y1="39" x2="447" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="611" y1="39" x2="611" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="686" y1="39" x2="686" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="27" y1="92" x2="672" y2="92" stroke="#697883" stroke-width="1.3" />
+<text y="110" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">1</tspan>
+<tspan x="101">F9</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<rect x="28" y="115" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="128" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">2</tspan>
+<tspan x="101">F15</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">3</tspan>
+<tspan x="101">F16</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">81</tspan>
+</text>
+<rect x="28" y="151" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="164" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">4</tspan>
+<tspan x="101">F11</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">5</tspan>
+<tspan x="101">F3</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">53</tspan>
+</text>
+<rect x="28" y="187" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="200" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">6</tspan>
+<tspan x="101">F13</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">7</tspan>
+<tspan x="101">F8</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">76</tspan>
+</text>
+<rect x="28" y="223" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="236" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">8</tspan>
+<tspan x="101">F10</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">55</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">9</tspan>
+<tspan x="101">F12</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">76</tspan>
+</text>
+<rect x="28" y="259" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="272" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">10</tspan>
+<tspan x="101">F2</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">52</tspan>
+</text>
+<rect x="28" y="277" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="290" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">11</tspan>
+<tspan x="101">C3</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<rect x="28" y="295" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="308" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">12</tspan>
+<tspan x="101">F1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">53</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">13</tspan>
+<tspan x="101">F5</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">59</tspan>
+</text>
+<rect x="28" y="331" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="344" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">14</tspan>
+<tspan x="101">C2</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">61</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">15</tspan>
+<tspan x="101">F7</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">59</tspan>
+</text>
+<rect x="28" y="367" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="380" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">16</tspan>
+<tspan x="101">F6</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">17</tspan>
+<tspan x="101">F4</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">71</tspan>
+</text>
+<rect x="28" y="403" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="416" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">18</tspan>
+<tspan x="101">C1</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">62</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">19</tspan>
+<tspan x="101">F14</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#5c3a98">
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">62</tspan>
+</text>
+<text x="708" y="146" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Check the main-effects fit</text>
+<g data-stage-motion="stage-note">
+<text x="708" y="206" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">Fit an intercept and four main effects.</text>
+<text x="708" y="244" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">Lack-of-fit p ≈ 0.031.</text>
+<text x="708" y="302" font-size="16" text-anchor="start" fill="#13677e" font-weight="700">The model fails the check.</text>
+</g>
+</g>
+<g data-svg-stage="6" display="none">
+<text x="55" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">Run</text>
+<text x="101" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">ID</text>
+<text x="190" y="55" font-size="19" text-anchor="middle" fill="#13677e" font-weight="700">Main factors</text>
+<text x="649" y="55" font-size="14" text-anchor="middle" fill="#a14518" font-weight="700">Response</text>
+<text x="649" y="83" font-size="16" text-anchor="middle" fill="#a14518" font-weight="700">Y (%)</text>
+<text y="83" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">X₁</tspan>
+<tspan x="176">X₂</tspan>
+<tspan x="207">X₃</tspan>
+<tspan x="238">X₄</tspan>
+</text>
+<text x="354" y="52" font-size="18" text-anchor="middle" fill="#5c3a98" font-weight="700">Pairwise interactions</text>
+<text x="526" y="52" font-size="17" text-anchor="middle" fill="#697883" font-weight="700">Higher orders</text>
+<text y="83" text-anchor="middle" font-size="13" fill="#5c3a98">
+<tspan x="284">12</tspan>
+<tspan x="312">13</tspan>
+<tspan x="340">14</tspan>
+<tspan x="368">23</tspan>
+<tspan x="396">24</tspan>
+<tspan x="424">34</tspan>
+<tspan x="470">123</tspan>
+<tspan x="498">124</tspan>
+<tspan x="526">134</tspan>
+<tspan x="554">234</tspan>
+<tspan x="582">1234</tspan>
+</text>
+<line x1="259" y1="39" x2="259" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="447" y1="39" x2="447" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="611" y1="39" x2="611" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="686" y1="39" x2="686" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="27" y1="92" x2="672" y2="92" stroke="#697883" stroke-width="1.3" />
+<rect x="270" y="95" width="168" height="348" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text y="110" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">1</tspan>
+<tspan x="101">F9</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<rect x="28" y="115" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="128" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">2</tspan>
+<tspan x="101">F15</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">3</tspan>
+<tspan x="101">F16</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">81</tspan>
+</text>
+<rect x="28" y="151" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="164" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">4</tspan>
+<tspan x="101">F11</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">5</tspan>
+<tspan x="101">F3</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">53</tspan>
+</text>
+<rect x="28" y="187" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="200" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">6</tspan>
+<tspan x="101">F13</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">7</tspan>
+<tspan x="101">F8</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">76</tspan>
+</text>
+<rect x="28" y="223" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="236" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">8</tspan>
+<tspan x="101">F10</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">55</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">9</tspan>
+<tspan x="101">F12</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">76</tspan>
+</text>
+<rect x="28" y="259" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="272" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">10</tspan>
+<tspan x="101">F2</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">52</tspan>
+</text>
+<rect x="28" y="277" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="290" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">11</tspan>
+<tspan x="101">C3</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<rect x="28" y="295" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="308" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">12</tspan>
+<tspan x="101">F1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">53</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">13</tspan>
+<tspan x="101">F5</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">59</tspan>
+</text>
+<rect x="28" y="331" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="344" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">14</tspan>
+<tspan x="101">C2</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">61</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">15</tspan>
+<tspan x="101">F7</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">59</tspan>
+</text>
+<rect x="28" y="367" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="380" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">16</tspan>
+<tspan x="101">F6</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">17</tspan>
+<tspan x="101">F4</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">71</tspan>
+</text>
+<rect x="28" y="403" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="416" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">18</tspan>
+<tspan x="101">C1</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">62</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">19</tspan>
+<tspan x="101">F14</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">62</tspan>
+</text>
+<text x="708" y="146" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Fit all six pairs</text>
+<g data-stage-motion="stage-note">
+<text x="708" y="206" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">Keep main effects and add all pairs.</text>
+<text x="708" y="244" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">Lack-of-fit p ≈ 0.940.</text>
+<text x="708" y="302" font-size="16" text-anchor="start" fill="#13677e" font-weight="700">Only X₁ × X₂ has t-test p &lt; 0.001.</text>
+</g>
+</g>
+<g data-svg-stage="7" display="none">
+<text x="55" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">Run</text>
+<text x="101" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">ID</text>
+<text x="190" y="55" font-size="19" text-anchor="middle" fill="#13677e" font-weight="700">Main factors</text>
+<text x="649" y="55" font-size="14" text-anchor="middle" fill="#a14518" font-weight="700">Response</text>
+<text x="649" y="83" font-size="16" text-anchor="middle" fill="#a14518" font-weight="700">Y (%)</text>
+<text y="83" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">X₁</tspan>
+<tspan x="176">X₂</tspan>
+<tspan x="207">X₃</tspan>
+<tspan x="238">X₄</tspan>
+</text>
+<text x="354" y="52" font-size="18" text-anchor="middle" fill="#5c3a98" font-weight="700">Pairwise interactions</text>
+<text x="526" y="52" font-size="17" text-anchor="middle" fill="#697883" font-weight="700">Higher orders</text>
+<text y="83" text-anchor="middle" font-size="13" fill="#5c3a98">
+<tspan x="284">12</tspan>
+<tspan x="312">13</tspan>
+<tspan x="340">14</tspan>
+<tspan x="368">23</tspan>
+<tspan x="396">24</tspan>
+<tspan x="424">34</tspan>
+<tspan x="470">123</tspan>
+<tspan x="498">124</tspan>
+<tspan x="526">134</tspan>
+<tspan x="554">234</tspan>
+<tspan x="582">1234</tspan>
+</text>
+<line x1="259" y1="39" x2="259" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="447" y1="39" x2="447" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="611" y1="39" x2="611" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="686" y1="39" x2="686" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="27" y1="92" x2="672" y2="92" stroke="#697883" stroke-width="1.3" />
+<rect x="270" y="95" width="112" height="348" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text y="110" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">1</tspan>
+<tspan x="101">F9</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<rect x="28" y="115" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="128" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">2</tspan>
+<tspan x="101">F15</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">3</tspan>
+<tspan x="101">F16</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">81</tspan>
+</text>
+<rect x="28" y="151" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="164" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">4</tspan>
+<tspan x="101">F11</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">5</tspan>
+<tspan x="101">F3</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">53</tspan>
+</text>
+<rect x="28" y="187" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="200" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">6</tspan>
+<tspan x="101">F13</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">7</tspan>
+<tspan x="101">F8</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">76</tspan>
+</text>
+<rect x="28" y="223" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="236" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">8</tspan>
+<tspan x="101">F10</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">55</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">9</tspan>
+<tspan x="101">F12</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">76</tspan>
+</text>
+<rect x="28" y="259" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="272" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">10</tspan>
+<tspan x="101">F2</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">52</tspan>
+</text>
+<rect x="28" y="277" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="290" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">11</tspan>
+<tspan x="101">C3</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<rect x="28" y="295" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="308" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">12</tspan>
+<tspan x="101">F1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">53</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">13</tspan>
+<tspan x="101">F5</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">59</tspan>
+</text>
+<rect x="28" y="331" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="344" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">14</tspan>
+<tspan x="101">C2</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">61</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">15</tspan>
+<tspan x="101">F7</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">59</tspan>
+</text>
+<rect x="28" y="367" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="380" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">16</tspan>
+<tspan x="101">F6</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">17</tspan>
+<tspan x="101">F4</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">71</tspan>
+</text>
+<rect x="28" y="403" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="416" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">18</tspan>
+<tspan x="101">C1</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">62</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">19</tspan>
+<tspan x="101">F14</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">62</tspan>
+</text>
+<text x="708" y="146" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Remove two weak pairs</text>
+<g data-stage-motion="stage-note">
+<text x="708" y="206" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">Refit after removing 34, then 24.</text>
+<text x="708" y="244" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">Lack-of-fit p ≈ 0.950.</text>
+<text x="708" y="302" font-size="16" text-anchor="start" fill="#13677e" font-weight="700">No evidence of lack of fit.</text>
+</g>
+</g>
+<g data-svg-stage="8" display="none">
+<text x="55" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">Run</text>
+<text x="101" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">ID</text>
+<text x="190" y="55" font-size="19" text-anchor="middle" fill="#13677e" font-weight="700">Main factors</text>
+<text x="649" y="55" font-size="14" text-anchor="middle" fill="#a14518" font-weight="700">Response</text>
+<text x="649" y="83" font-size="16" text-anchor="middle" fill="#a14518" font-weight="700">Y (%)</text>
+<text y="83" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">X₁</tspan>
+<tspan x="176">X₂</tspan>
+<tspan x="207">X₃</tspan>
+<tspan x="238">X₄</tspan>
+</text>
+<text x="354" y="52" font-size="18" text-anchor="middle" fill="#5c3a98" font-weight="700">Pairwise interactions</text>
+<text x="526" y="52" font-size="17" text-anchor="middle" fill="#697883" font-weight="700">Higher orders</text>
+<text y="83" text-anchor="middle" font-size="13" fill="#5c3a98">
+<tspan x="284">12</tspan>
+<tspan x="312">13</tspan>
+<tspan x="340">14</tspan>
+<tspan x="368">23</tspan>
+<tspan x="396">24</tspan>
+<tspan x="424">34</tspan>
+<tspan x="470">123</tspan>
+<tspan x="498">124</tspan>
+<tspan x="526">134</tspan>
+<tspan x="554">234</tspan>
+<tspan x="582">1234</tspan>
+</text>
+<line x1="259" y1="39" x2="259" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="447" y1="39" x2="447" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="611" y1="39" x2="611" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="686" y1="39" x2="686" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="27" y1="92" x2="672" y2="92" stroke="#697883" stroke-width="1.3" />
+<rect x="270" y="95" width="28" height="348" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text y="110" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">1</tspan>
+<tspan x="101">F9</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<rect x="28" y="115" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="128" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">2</tspan>
+<tspan x="101">F15</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">3</tspan>
+<tspan x="101">F16</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">81</tspan>
+</text>
+<rect x="28" y="151" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="164" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">4</tspan>
+<tspan x="101">F11</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">5</tspan>
+<tspan x="101">F3</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">53</tspan>
+</text>
+<rect x="28" y="187" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="200" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">6</tspan>
+<tspan x="101">F13</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">7</tspan>
+<tspan x="101">F8</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">76</tspan>
+</text>
+<rect x="28" y="223" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="236" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">8</tspan>
+<tspan x="101">F10</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">55</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">9</tspan>
+<tspan x="101">F12</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">76</tspan>
+</text>
+<rect x="28" y="259" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="272" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">10</tspan>
+<tspan x="101">F2</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">52</tspan>
+</text>
+<rect x="28" y="277" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="290" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">11</tspan>
+<tspan x="101">C3</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<rect x="28" y="295" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="308" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">12</tspan>
+<tspan x="101">F1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">53</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">13</tspan>
+<tspan x="101">F5</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">59</tspan>
+</text>
+<rect x="28" y="331" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="344" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">14</tspan>
+<tspan x="101">C2</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">61</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">15</tspan>
+<tspan x="101">F7</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">59</tspan>
+</text>
+<rect x="28" y="367" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="380" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">16</tspan>
+<tspan x="101">F6</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">17</tspan>
+<tspan x="101">F4</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">71</tspan>
+</text>
+<rect x="28" y="403" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="416" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">18</tspan>
+<tspan x="101">C1</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">62</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">19</tspan>
+<tspan x="101">F14</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">62</tspan>
+</text>
+<text x="708" y="146" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Remove three more pairs</text>
+<g data-stage-motion="stage-note">
+<text x="708" y="206" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">Remove 23, 14 and 13 one at a time.</text>
+<text x="708" y="244" font-size="16" text-anchor="start" fill="currentColor" font-weight="400">Refit and check after each removal.</text>
+<text x="708" y="302" font-size="16" text-anchor="start" fill="#13677e" font-weight="700">Lack-of-fit p ≈ 0.959.</text>
+</g>
+</g>
+<g data-svg-stage="9">
+<text x="55" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">Run</text>
+<text x="101" y="58" font-size="17" text-anchor="middle" fill="currentColor" font-weight="700">ID</text>
+<text x="190" y="55" font-size="19" text-anchor="middle" fill="#13677e" font-weight="700">Main factors</text>
+<text x="649" y="55" font-size="14" text-anchor="middle" fill="#a14518" font-weight="700">Response</text>
+<text x="649" y="83" font-size="16" text-anchor="middle" fill="#a14518" font-weight="700">Y (%)</text>
+<text y="83" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">X₁</tspan>
+<tspan x="176">X₂</tspan>
+<tspan x="207">X₃</tspan>
+<tspan x="238">X₄</tspan>
+</text>
+<text x="354" y="52" font-size="18" text-anchor="middle" fill="#5c3a98" font-weight="700">Pairwise interactions</text>
+<text x="526" y="52" font-size="17" text-anchor="middle" fill="#697883" font-weight="700">Higher orders</text>
+<text y="83" text-anchor="middle" font-size="13" fill="#5c3a98">
+<tspan x="284">12</tspan>
+<tspan x="312">13</tspan>
+<tspan x="340">14</tspan>
+<tspan x="368">23</tspan>
+<tspan x="396">24</tspan>
+<tspan x="424">34</tspan>
+<tspan x="470">123</tspan>
+<tspan x="498">124</tspan>
+<tspan x="526">134</tspan>
+<tspan x="554">234</tspan>
+<tspan x="582">1234</tspan>
+</text>
+<line x1="259" y1="39" x2="259" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="447" y1="39" x2="447" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="611" y1="39" x2="611" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="686" y1="39" x2="686" y2="450" stroke="#697883" stroke-width="1.3" />
+<line x1="27" y1="92" x2="672" y2="92" stroke="#697883" stroke-width="1.3" />
+<rect x="270" y="95" width="28" height="348" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text y="110" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">1</tspan>
+<tspan x="101">F9</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="110" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<rect x="28" y="115" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="128" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">2</tspan>
+<tspan x="101">F15</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="128" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">3</tspan>
+<tspan x="101">F16</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="146" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">81</tspan>
+</text>
+<rect x="28" y="151" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="164" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">4</tspan>
+<tspan x="101">F11</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="164" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">5</tspan>
+<tspan x="101">F3</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="182" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">53</tspan>
+</text>
+<rect x="28" y="187" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="200" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">6</tspan>
+<tspan x="101">F13</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="200" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">7</tspan>
+<tspan x="101">F8</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="218" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">76</tspan>
+</text>
+<rect x="28" y="223" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="236" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">8</tspan>
+<tspan x="101">F10</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="236" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">55</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">9</tspan>
+<tspan x="101">F12</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="254" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">76</tspan>
+</text>
+<rect x="28" y="259" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="272" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">10</tspan>
+<tspan x="101">F2</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="272" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">52</tspan>
+</text>
+<rect x="28" y="277" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="290" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">11</tspan>
+<tspan x="101">C3</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="290" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">63</tspan>
+</text>
+<rect x="28" y="295" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="308" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">12</tspan>
+<tspan x="101">F1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="308" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">53</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">13</tspan>
+<tspan x="101">F5</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">+1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="326" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">59</tspan>
+</text>
+<rect x="28" y="331" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="344" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">14</tspan>
+<tspan x="101">C2</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="344" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">61</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">15</tspan>
+<tspan x="101">F7</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">−1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">−1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">+1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="362" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">59</tspan>
+</text>
+<rect x="28" y="367" width="644" height="17" rx="3" fill="#697883" fill-opacity=".09"/>
+<text y="380" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">16</tspan>
+<tspan x="101">F6</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">+1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">+1</tspan>
+<tspan x="424">−1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">+1</tspan>
+<tspan x="526">−1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="380" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">57</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">17</tspan>
+<tspan x="101">F4</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">+1</tspan>
+<tspan x="207">−1</tspan>
+<tspan x="238">−1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">+1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">−1</tspan>
+<tspan x="340">−1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">+1</tspan>
+<tspan x="582">+1</tspan>
+</text>
+<text y="398" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">71</tspan>
+</text>
+<rect x="28" y="403" width="644" height="17" rx="3" fill="#a14518" fill-opacity=".09"/>
+<text y="416" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="55">18</tspan>
+<tspan x="101">C1</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">0</tspan>
+<tspan x="176">0</tspan>
+<tspan x="207">0</tspan>
+<tspan x="238">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">0</tspan>
+<tspan x="340">0</tspan>
+<tspan x="368">0</tspan>
+<tspan x="396">0</tspan>
+<tspan x="424">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">0</tspan>
+<tspan x="498">0</tspan>
+<tspan x="526">0</tspan>
+<tspan x="554">0</tspan>
+<tspan x="582">0</tspan>
+</text>
+<text y="416" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">62</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="currentColor">
+<tspan x="55">19</tspan>
+<tspan x="101">F14</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#13677e">
+<tspan x="145">+1</tspan>
+<tspan x="176">−1</tspan>
+<tspan x="207">+1</tspan>
+<tspan x="238">+1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#5c3a98">
+<tspan x="284">−1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="312">+1</tspan>
+<tspan x="340">+1</tspan>
+<tspan x="368">−1</tspan>
+<tspan x="396">−1</tspan>
+<tspan x="424">+1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#697883">
+<tspan x="470">−1</tspan>
+<tspan x="498">−1</tspan>
+<tspan x="526">+1</tspan>
+<tspan x="554">−1</tspan>
+<tspan x="582">−1</tspan>
+</text>
+<text y="434" text-anchor="middle" font-size="15" fill="#a14518">
+<tspan x="649">62</tspan>
+</text>
+<text x="708" y="146" font-size="22" text-anchor="start" fill="currentColor" font-weight="700">Keep one interaction</text>
+<g data-stage-motion="stage-note">
+<rect x="707" y="171" width="270" height="173" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="722" y="207" font-size="17" text-anchor="start" fill="#13677e" font-weight="700">Predicted reduction ŷ (%)</text>
+<text x="722" y="236" font-size="17" text-anchor="start" fill="currentColor" font-weight="400">62.105 + 4.125X₁ + 4.875X₂</text>
+<text x="722" y="271" font-size="17" text-anchor="start" fill="currentColor" font-weight="400">+ 2.875X₃ + 2.125X₄</text>
+<text x="722" y="307" font-size="19" text-anchor="start" fill="#5c3a98" font-weight="700">+ 4.875X₁X₂</text>
+<text x="708" y="382" font-size="20" text-anchor="start" fill="#13677e" font-weight="700">Final lack-of-fit p ≈ 0.959.</text>
+<text x="708" y="422" font-size="19" text-anchor="start" fill="currentColor" font-weight="400">No evidence of lack of fit.</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Design of Experiments laboratory island</title>
+  <desc id="desc">A floating laboratory island with a stirred reactor and a monitor showing a factorial design cube.</desc>
+  <path d="M75 332 218 459 477 522 729 456 887 331 493 429Z" fill="#32596b"/>
+  <path d="m218 459 158-49 101 112 102-115 150 49-252 66Z" fill="#477787"/>
+  <ellipse cx="481" cy="320" rx="411" ry="108" fill="#80c4b8"/>
+  <path d="M90 351q392 163 781-3" fill="none" stroke="#367f87" stroke-width="12"/>
+  <ellipse cx="478" cy="357" rx="282" ry="27" fill="#3c8586" opacity=".45"/>
+  <path d="M592 308h114l30 50H563Z" fill="#354a62"/>
+  <rect x="443" y="67" width="398" height="255" rx="25" fill="#d9eae9" stroke="#294760" stroke-width="9"/>
+  <rect x="465" y="88" width="354" height="211" rx="13" fill="#243f58"/>
+  <g fill="none" stroke="#8edaca" stroke-width="5" stroke-linejoin="round">
+    <path d="M541 165h129v99H541Zm0 0 63-53h129v99l-63 53m0-99 63-53m0 99H604l-63 53m63-152v99"/>
+  </g>
+  <g fill="#ffc177" stroke="#253f58" stroke-width="2">
+    <circle cx="541" cy="165" r="8"/><circle cx="670" cy="165" r="8"/><circle cx="670" cy="264" r="8"/><circle cx="541" cy="264" r="8"/>
+    <circle cx="604" cy="112" r="8"/><circle cx="733" cy="112" r="8"/><circle cx="733" cy="211" r="8"/><circle cx="604" cy="211" r="8"/>
+  </g>
+  <circle cx="637" cy="189" r="10" fill="#cfadff" stroke="#243f58" stroke-width="3"/>
+  <path d="M146 181v114c0 26 21 45 47 45h115c26 0 47-19 47-45V181Z" fill="#e1f3f2" stroke="#294760" stroke-width="8"/>
+  <path d="M155 243q46-14 91 0t100 0v48c0 23-19 40-42 40H197c-24 0-42-17-42-40Z" fill="#62b8c5"/>
+  <path d="M250 115v172m-31-12 30 16 31-16m-145-95h229" fill="none" stroke="#2b4c60" stroke-width="9" stroke-linecap="round"/>
+  <rect x="216" y="82" width="68" height="54" rx="11" fill="#d9eae9" stroke="#294760" stroke-width="8"/>
+  <path d="M352 224h34q22 0 22 22v31m-219-96v76" fill="none" stroke="#30576b" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#ffca82">
+    <circle cx="206" cy="267" r="8"/><circle cx="308" cy="266" r="7"/><circle cx="294" cy="306" r="7"/><circle cx="230" cy="312" r="8"/>
+  </g>
+  <rect x="126" y="330" width="253" height="43" rx="12" fill="#294760"/>
+  <path d="M158 351h157m22 0h8" stroke="#ffc177" stroke-width="7" stroke-linecap="round"/>
+  <path d="M226 410h74m-19 22h52m304-21h82" fill="none" stroke="#c5e8df" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,298 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}
+\usepackage{amsmath,amssymb}
+\usepackage{unicode-math}
+\setmathfont{Latin Modern Math}
+\usepackage{longtable,array,fvextra,adjustbox,needspace}
+\usepackage{pgfplots}
+\usepackage{pdflscape}
+\pgfplotsset{compat=1.18}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,unicode=true]{hyperref}
+\usepackage{xurl}
+\newcounter{listing}
+\newcounter{scripttable}
+\newcounter{source}
+\definecolor{pcd1}{HTML}{005A78}
+\definecolor{pcd2}{HTML}{6B2CB1}
+\definecolor{pcd3}{HTML}{447766}
+\definecolor{pcd4}{HTML}{9A3E20}
+\definecolor{pcd5}{HTML}{756000}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.65em}
+\setlength{\emergencystretch}{3em}
+\begin{document}
+\hypersetup{pdftitle={Design of Experiments I · Full factorial designs},pdfsubject={Authored thematic script},pdfcreator={Project Chemie Digital LaTeX exporter}}
+\title{Design of Experiments I \ensuremath{\cdot} Full factorial designs}
+\author{}
+\date{}
+\maketitle
+\tableofcontents
+\clearpage
+\section{Plan a process investigation}
+The reactor turns a process question into a measurement. Take a start sample, then operate the stirrer and heater at the chosen settings. Take a second sample at the planned end time. At a consistent reference volume, the ratio of final to initial target-analyte concentration gives the fraction remaining. Subtraction from one gives the fraction removed. In \hyperref[material-468d31e584cb46dd7f2486c7fcdd7f2f9fc0565e8be11c53ddb69bba008e0bd9]{Fig.~\ref*{material-468d31e584cb46dd7f2486c7fcdd7f2f9fc0565e8be11c53ddb69bba008e0bd9}}, the concentration drops from 100 to 40 µmol/L, a 60\% reduction. Loss of this analyte alone does not establish mineralization or lower toxicity.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-468d31e584cb46dd7f2486c7fcdd7f2f9fc0565e8be11c53ddb69bba008e0bd9}
+\noindent\textbf{Fig.~\ref*{material-468d31e584cb46dd7f2486c7fcdd7f2f9fc0565e8be11c53ddb69bba008e0bd9}.} The reactor runs with chosen temperature, pH and end time. A start sample measures 100 micromoles per litre and an end sample measures 40. At consistent volume that is a 60 percent reduction in target-analyte concentration.\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-787f74a286d288109e3cec08eb2f991f653151157eda7fa05cd429c32d03a377.pdf}\end{center}
+
+\medskip
+
+Temperature, reaction time and pH are factors. The levels are settings chosen within each factor. Prepare one independent reactor for each end time and each repeat, and record its sample concentration. Multiple samples from one preparation do not establish variance between independent runs.
+
+
+The same distinction between inputs, process and response applies at the ion source in \hyperref[material-b8c77480d41560832c6be5b9562abf327e269c5e5a9a3519db9cf858771755cd]{Fig.~\ref*{material-b8c77480d41560832c6be5b9562abf327e269c5e5a9a3519db9cf858771755cd}}. Spray voltage acts at the capillary, and desolvation temperature acts where droplets dry. Here the response is signal-to-noise for a specified ion at fixed concentration and instrument settings. It is not a calibration slope. Settings and responses are instrument-specific, but the planning question is the same.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-b8c77480d41560832c6be5b9562abf327e269c5e5a9a3519db9cf858771755cd}
+\noindent\textbf{Fig.~\ref*{material-b8c77480d41560832c6be5b9562abf327e269c5e5a9a3519db9cf858771755cd}.} A high voltage creates charged droplets at the capillary tip. Heated drying gas promotes solvent evaporation, leaving smaller droplets from which gas-phase ions form. The analyser selects ions by mass-to-charge ratio, and the detector records signal-to-noise for the target ion at fixed concentration.\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-40086b76fff755b888fcdb4bcc0aae95b77749f6b73af2d51873ed62f81ce605.pdf}\end{center}
+
+\medskip
+
+\hyperref[material-b144708cc6c9a48a2807709fff964e2ea5b54d4339759cf66a7251d72bd76814]{Fig.~\ref*{material-b144708cc6c9a48a2807709fff964e2ea5b54d4339759cf66a7251d72bd76814}} separates changing one factor at a time from exploring input combinations. A predefined design of experiments uses planned comparisons to estimate effects. Iterative optimization such as the Nelder–Mead downhill simplex chooses successive settings based on the responses already observed. The rest of this lecture focuses on why OFAT can miss an interaction and how to set up a factorial plan.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-b144708cc6c9a48a2807709fff964e2ea5b54d4339759cf66a7251d72bd76814}
+\noindent\textbf{Fig.~\ref*{material-b144708cc6c9a48a2807709fff964e2ea5b54d4339759cf66a7251d72bd76814}.} Compare changing one factor at a time with choosing joint settings. A predefined factorial design selects runs in advance. Iterative optimization such as Nelder–Mead chooses new settings using observed outcomes. This lecture focuses on OFAT and predefined DOE.\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-ca2dcaff498c9f90efcdd9fd6883b89e1a05928d44a10ec57719da13206f04a5.pdf}\end{center}
+
+\medskip
+
+In \hyperref[material-edbf99367786a170b151710a37f899d74ef3fd0d87d8d85490a38652cbb8948a]{Fig.~\ref*{material-edbf99367786a170b151710a37f899d74ef3fd0d87d8d85490a38652cbb8948a}}, the illustrative starting condition gives 60\% reduction at 20 °C and 10 min. Increasing temperature gives 68\%. At 40 °C, increasing time lowers the response to 55\%, so the sequential path keeps the 68\% condition. Crossing the two levels of both factors reveals a fourth setting at 20 °C and 30 min with 70\%. The temperature effect reverses from +8 pp at 10 min to \ensuremath{-}15 pp at 30 min. This is the same interaction idea used in two-way ANOVA and in a regression product term. The comparison needs measurements at the relevant combinations; it can leave other points in the continuous design space unmeasured. In the final view, height represents reduction. The surface interpolates between the four measured corners for illustration.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-edbf99367786a170b151710a37f899d74ef3fd0d87d8d85490a38652cbb8948a}
+\noindent\textbf{Fig.~\ref*{material-edbf99367786a170b151710a37f899d74ef3fd0d87d8d85490a38652cbb8948a}.} One-factor-at-a-time optimization from 20 degrees and 10 minutes keeps 40 degrees and 10 minutes at 68 percent. The crossed settings reveal 70 percent at 20 degrees and 30 minutes. The temperature effect reverses from plus 8 to minus 15 percentage points between the two times. The final view lifts the four measurements into an illustrative interpolated response surface.\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-d61164e82d34608e0dac0e80b06da1f0dd37db7347b03687f116125c0de59a6a.pdf}\end{center}
+
+\medskip
+
+\hyperref[material-e3ebf3021651ab64e9b9aeee19c1a9a2204d79823c6a7d0b460d6c0ff792600e]{Fig.~\ref*{material-e3ebf3021651ab64e9b9aeee19c1a9a2204d79823c6a7d0b460d6c0ff792600e}} abstracts the reactor settings into an input space. With time and pH fixed, the allowed temperatures form a line segment. Letting time vary gives a region of temperature–time pairs at fixed pH. Letting pH vary adds a third coordinate, so the feasible settings occupy a volume in this example. With more factors, each setting is a list of input coordinates. The box is an illustration of ranges that can be combined freely. Chemical or operating constraints may exclude parts of it. The factors are the independent variables, and concentration reduction is the measured response at a setting. With one factor, start with a baseline and a temperature term. With two, add a reaction-time term and, if its effect depends on temperature, a product of the two codes. With three, add the pH term and consider pairwise or three-way products. \hyperref[material-76cc7e49518cc26471e4888c509af14303071a59ae09ef1756107a0cccedc255]{Eq.~\ref*{material-76cc7e49518cc26471e4888c509af14303071a59ae09ef1756107a0cccedc255}} generalises the pattern. All the coefficients enter linearly, even when their columns contain products. The model fitted to measurements predicts the response at other settings. The next section asks which settings to measure.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-e3ebf3021651ab64e9b9aeee19c1a9a2204d79823c6a7d0b460d6c0ff792600e}
+\noindent\textbf{Fig.~\ref*{material-e3ebf3021651ab64e9b9aeee19c1a9a2204d79823c6a7d0b460d6c0ff792600e}.} Temperature alone spans a line of settings. Adding reaction time makes a region, and adding pH makes a volume. Each point is a feasible combination of controlled factors. A reactor run at a setting yields one measured response. Fit a mathematical model to measurements to predict the response at other settings.\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-f7108ee0bfa60a985154ab8cf7b3eda606ebdb5f65a83ffbefe4de5b2bc08847.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-76cc7e49518cc26471e4888c509af14303071a59ae09ef1756107a0cccedc255}
+\noindent\textbf{Eq.~\ref*{material-76cc7e49518cc26471e4888c509af14303071a59ae09ef1756107a0cccedc255}.} Linear in the coefficients\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle \hat y=\beta_0+\sum_{i=1}^{k}\beta_i x_i+\sum_{1\le i<j\le k}\beta_{ij}x_ix_j+\cdots$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{\(+,\sum,x_i x_j,\ldots\)} Add the terms. The sums collect all main terms and all distinct pairs in this template. Multiplication forms each interaction column. The dots allow higher-order products, if included.
+
+\par\noindent\textbf{\(\beta_0,\beta_i,\beta_{ij}\)} Model coefficients for the intercept, each single factor and each pairwise product. The intercept predicts reduction in percent at zero codes. The other coefficients multiply dimensionless columns and contribute percentage points.
+
+\par\noindent\textbf{\(\hat y\)} Predicted concentration reduction, expressed as a percentage.
+
+\par\noindent\textbf{\(k,i,j\)} Number of factors and their indices. The range i less than j counts each pair once.
+
+\par\noindent\textbf{\(x_i,x_j\)} Dimensionless coded factor settings. In the reactor example, x one is temperature, x two is reaction time and x three is pH.
+
+\end{minipage}\par
+\medskip
+
+\textbf{References}
+
+
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}
+\item \hyperref[material-02044218b9e8359bd1971e9969deb8003ae822ca697aa8d0975353f3c570cb72]{Source~\ref*{material-02044218b9e8359bd1971e9969deb8003ae822ca697aa8d0975353f3c570cb72}}
+\item \hyperref[material-ed3662bfec6da3df8f45eab5427390dbfa8aa6d89603d4e98ac69dd202f60faf]{Source~\ref*{material-ed3662bfec6da3df8f45eab5427390dbfa8aa6d89603d4e98ac69dd202f60faf}}
+\item \hyperref[material-8fb75832e3dedc421bf3415cc1a2a1ca3f1a1007610857077204e827cd429964]{Source~\ref*{material-8fb75832e3dedc421bf3415cc1a2a1ca3f1a1007610857077204e827cd429964}}
+\item \hyperref[material-ba451afeb02c359b476985a11895ff44d55abb60800d08ab94dfb7385ea89ec7]{Source~\ref*{material-ba451afeb02c359b476985a11895ff44d55abb60800d08ab94dfb7385ea89ec7}}
+\end{itemize}
+
+
+\par\noindent\refstepcounter{source}\label{material-02044218b9e8359bd1971e9969deb8003ae822ca697aa8d0975353f3c570cb72}\textbf{Source~\ref*{material-02044218b9e8359bd1971e9969deb8003ae822ca697aa8d0975353f3c570cb72}.} \href{https://www.itl.nist.gov/div898/handbook/pri/section1/pri11.htm}{NIST/SEMATECH: Introduction to experimental design}\par
+
+\par\noindent\refstepcounter{source}\label{material-ed3662bfec6da3df8f45eab5427390dbfa8aa6d89603d4e98ac69dd202f60faf}\textbf{Source~\ref*{material-ed3662bfec6da3df8f45eab5427390dbfa8aa6d89603d4e98ac69dd202f60faf}.} \href{https://support.waters.com/KB\_Inst/Mass\_Spectrometry/WKB267595\_Xevo\_TQ\_Absolute\_sensitivity\_is\_much\_lower\_than\_expected}{Waters: Xevo TQ source settings}\par
+
+\par\noindent\refstepcounter{source}\label{material-8fb75832e3dedc421bf3415cc1a2a1ca3f1a1007610857077204e827cd429964}\textbf{Source~\ref*{material-8fb75832e3dedc421bf3415cc1a2a1ca3f1a1007610857077204e827cd429964}.} \href{https://doi.org/10.1093/comjnl/7.4.308}{Nelder and Mead: Nelder–Mead simplex method}\par
+
+\par\noindent\refstepcounter{source}\label{material-ba451afeb02c359b476985a11895ff44d55abb60800d08ab94dfb7385ea89ec7}\textbf{Source~\ref*{material-ba451afeb02c359b476985a11895ff44d55abb60800d08ab94dfb7385ea89ec7}.} \href{https://www.itl.nist.gov/div898/handbook/pri/section2/pri212.htm}{NIST/SEMATECH: One variable at a time}\par
+
+\section{Plan the experimental design space}
+The OFAT example showed that a path through a few settings can miss an interaction. In \hyperref[material-d526cef9c1a5d390b7357061038c5d90ab55534736b9fc8dcb659e0f1eae4bb8]{Fig.~\ref*{material-d526cef9c1a5d390b7357061038c5d90ab55534736b9fc8dcb659e0f1eae4bb8}}, we first choose the feasible operating ranges of the factors. Take the low and high setting of each factor and cross them to cover the corners of a box-shaped design space. A fitted model predicts the response at combinations inside those ranges. The prediction relies on the model form. The orange diamond marks an unmeasured setting inside the box.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-d526cef9c1a5d390b7357061038c5d90ab55534736b9fc8dcb659e0f1eae4bb8}
+\noindent\textbf{Fig.~\ref*{material-d526cef9c1a5d390b7357061038c5d90ab55534736b9fc8dcb659e0f1eae4bb8}.} Choose feasible low and high temperature and time settings, cross the extremes, and use the measured corner responses to predict at an unmeasured setting inside the design space.\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-ed18245d52ad81d161adaac81e5b3f3a47fc557e44de90892a1d5953f66b59b4.pdf}\end{center}
+
+\medskip
+
+\hyperref[material-2c540f31b411889cfbcca5ae7eb6a2ab7b5b018c6e48847f93f93e4af377bdcd]{Fig.~\ref*{material-2c540f31b411889cfbcca5ae7eb6a2ab7b5b018c6e48847f93f93e4af377bdcd}} starts with two temperatures. The endpoint responses define a straight interpolation when time and pH are fixed. Crossing temperature with two times produces four corners. A model with the temperature-time interaction gives a surface over the rectangle, with reduction plotted as height. Adding low and high pH gives eight corners in a three-dimensional volume of settings. The response is still a single value at each setting, so use colour or slices to display it.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-2c540f31b411889cfbcca5ae7eb6a2ab7b5b018c6e48847f93f93e4af377bdcd}
+\noindent\textbf{Fig.~\ref*{material-2c540f31b411889cfbcca5ae7eb6a2ab7b5b018c6e48847f93f93e4af377bdcd}.} A two-level design grows from a line with two endpoints to a rectangle with four corners and a volume with eight corners. A moving pH slice shows how the response changes inside that volume. The corresponding coded factor tables are two by one, four by two, eight by three and sixteen by four. With k factors at l common levels, the design table has l to the power k rows and k columns.\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-956d3dc097d290040aa7432f5b2edd92eb443c18ac7bb62c315e32ee20be5980.pdf}\end{center}
+
+\medskip
+
+NIST standard order labels the factor columns X\ensuremath{{}_1} to X\ensuremath{{}_k} and codes low as \ensuremath{-}1 and high as +1. One factor gives a 2 \ensuremath{\times} 1 design table, two give 4 \ensuremath{\times} 2, three give 8 \ensuremath{\times} 3, and four give 16 \ensuremath{\times} 4. The rows list combinations and the columns list factors. The order describes the table, independent of the order in which the runs are carried out.
+
+
+Write k for the number of factors. If every factor has the same number of levels, raise that number to the power k to count the rows of the full factorial table. The table has k factor columns. If the level counts differ, multiply the individual counts. Two levels per factor give two to the power k combinations. This is also the number of runs when each combination is used once. Replication increases the run count.
+
+
+In \hyperref[material-3ed870db948d686d7f5484a6e0a16024ee027d2760d261d697a84866db25c31d]{Fig.~\ref*{material-3ed870db948d686d7f5484a6e0a16024ee027d2760d261d697a84866db25c31d}}, fill the first column by alternating \ensuremath{-}1 and +1 in every row. Each next column doubles the block length. In column j, write 2 raised to the power j\ensuremath{-}1 copies of \ensuremath{-}1, then the same number of +1, and repeat until the column is full. For four factors the block lengths are 1, 2, 4 and 8. Adding a new column pairs every earlier combination with both levels of the new factor. After four columns, X contains every one of the 16 combinations exactly once.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-3ed870db948d686d7f5484a6e0a16024ee027d2760d261d697a84866db25c31d}
+\noindent\textbf{Fig.~\ref*{material-3ed870db948d686d7f5484a6e0a16024ee027d2760d261d697a84866db25c31d}.} Build the four factor columns, record the responses and add the intercept column. Fit an additive regression, use it for an interior prediction, compare the coded effects and inspect the assumptions behind the nominal t tests. Ask whether the residual mean square is a sound basis for the standard errors.\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-94ece7f8893a707ccd578afe0ee8d950fcbfbf934719defe5e8aec4abd4d1ec3.pdf}\end{center}
+
+\medskip
+
+Next, enter one observed concentration reduction per row of Y in the same example. The numbers are illustrative. The entries of Y follow the design-table row IDs. Linear regression estimates coefficients from these paired inputs and responses. Add a column of ones to the left of the four factor columns to include the intercept b\ensuremath{{}_0}, which gives the same offset to every fitted response. The expanded design matrix has 16 rows and 5 columns. Multiplying X by the column of coefficients b gives the fitted response vector. This first model uses the intercept and the four main effects. The orthogonal columns give X\ensuremath{{}^{\mathsf T}}X = 16I\ensuremath{{}_5} and the least-squares estimates (62.125, 4.125, 4.875, 2.875, 2.125). In scalar form, ŷ = 62.125 + 4.125X\ensuremath{{}_1} + 4.875X\ensuremath{{}_2} + 2.875X\ensuremath{{}_3} + 2.125X\ensuremath{{}_4}. Substituting (0.2454, \ensuremath{-}0.251, 0.4, \ensuremath{-}0.5) gives 62.00115\%, approximately 62.00\%. This is an interpolation under the fitted additive model.
+
+
+Each coefficient measures the predicted change in percentage points per one coded unit of that factor, with the other factors held fixed. The sign gives the direction and the magnitude gives the size on the common coded scale. Moving from low (\ensuremath{-}1) to high (+1) spans two coded units, so the four low-to-high changes are +8.25, +9.75, +5.75 and +4.25 percentage points. For a slope in physical units, account for the original low-to-high interval of that factor. The conversion is developed later.
+
+
+The residual sum of squares is 382.75 pp\ensuremath{{}^2}. The additive fit has 16 \ensuremath{-} 5 = 11 residual degrees of freedom and MSE \ensuremath{\approx} 34.80 pp\ensuremath{{}^2}. The estimated coefficient covariance is Ĉ = MSE (X\ensuremath{{}^{\mathsf T}}X)\ensuremath{{}^-}\ensuremath{{}^1} \ensuremath{\approx} 2.175I\ensuremath{{}_5} pp\ensuremath{{}^2}, so each coefficient has nominal standard error 1.475 pp. The four main-effect p-values for a two-sided t test on 11 degrees of freedom are about 0.0174, 0.00701, 0.0772 and 0.177. These p-values assume the additive mean model and independent, normally distributed errors with common variance. The lack-of-fit check below shows why these nominal results should not guide model interpretation here.
+
+
+There is one observation at each of the 16 settings, so pure error has 16 \ensuremath{-} 16 = 0 degrees of freedom. The 11 residual degrees of freedom of the additive model also correspond to the 11 omitted interaction contrasts. The residual sum of squares may therefore contain interaction effects as well as random variation. With all interactions included, the 16-parameter model fits the 16 observations exactly and leaves zero residual degrees of freedom.
+
+
+\hyperref[material-805bc70bf213e9b30f3d4d47a940a84bf3d31043ce80baa7473c1d8a2f5f7759]{Fig.~\ref*{material-805bc70bf213e9b30f3d4d47a940a84bf3d31043ce80baa7473c1d8a2f5f7759}} compares the residual degrees of freedom for one through four factors. Two runs at two temperatures determine a line and leave zero residual degrees of freedom. A two-factor design with four corner runs and three additive coefficients leaves one residual degree of freedom. Its single residual contrast can capture both a temperature-by-time interaction and experimental noise. Adding the interaction uses a fourth coefficient and leaves zero residual degrees of freedom.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-805bc70bf213e9b30f3d4d47a940a84bf3d31043ce80baa7473c1d8a2f5f7759}
+\noindent\textbf{Fig.~\ref*{material-805bc70bf213e9b30f3d4d47a940a84bf3d31043ce80baa7473c1d8a2f5f7759}.} Residual degrees of freedom for one through four factors with one run at each corner. Fitting the main effects leaves zero, one, four or eleven degrees of freedom. Adding all pairs leaves zero, one or five degrees of freedom for two, three or four factors. Those five contrasts can contain higher-order interactions.\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-81cea494a02ed352d1e541f82b59990c05d2541b1489644d16a13b11ea0e663c.pdf}\end{center}
+
+\medskip
+
+The Level 9 covariance calculation multiplies the inverse cross-product of the design matrix by an estimate of the common error variance. Its diagonal gives the estimated variances of the coefficients, their square roots give the standard errors, and these enter the t statistics. The residual MSE estimates the common error variance when the mean model is adequate and the errors are uncorrelated with common variance. When an interaction is omitted here, the residual MSE also captures its systematic contribution. Plugging this MSE into the covariance calculation can therefore give misleading coefficient variances and t tests. Positive residual degrees of freedom allow the arithmetic and do not establish this assumption. The usual exact small-sample t tests also assume normally distributed errors. The count changes as the design grows. With three factors and eight corner runs, the intercept and three main effects leave four residual degrees of freedom. Adding the three pairwise interactions leaves one, corresponding to the three-way interaction contrast. With four factors and 16 corner runs, the intercept, four main effects and six pairwise interactions leave five residual degrees of freedom. These correspond to four three-way contrasts and one four-way contrast. If those higher-order effects are negligible, the five contrasts can support a model-based estimate of error variance. The unreplicated design cannot separately estimate pure error to check lack of fit. A pure-error estimate instead comes from independent repeats at the same settings. A single centre run supplies a curvature comparison and adds no pure-error degrees of freedom.
+
+
+\hyperref[material-b6386192e952370768c27b6d7eed55bfab002c0620958602f2389a6086174095]{Fig.~\ref*{material-b6386192e952370768c27b6d7eed55bfab002c0620958602f2389a6086174095}} starts from the limits of the current plan. One run at each corner leaves the interior response unchecked and gives no pure-error estimate from repeats. At the corners a factor code is minus one or plus one and its square is always one, exactly the value in the intercept column. A squared term and the intercept cannot be estimated separately from those rows. Individual coefficient estimates require linearly independent design columns. Even columns that look different can be linearly dependent if one is a linear combination of others. For a full-rank model, a residual MSE also requires more runs than coefficients. The straight and curved models in the figure share their low and high predictions. At the common centre every squared code is zero. Compare the observed centre response with the corner model's prediction of 62.125\%. Because all squares change together, this comparison gives one overall curvature contrast and does not identify a particular quadratic coefficient.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-b6386192e952370768c27b6d7eed55bfab002c0620958602f2389a6086174095}
+\noindent\textbf{Fig.~\ref*{material-b6386192e952370768c27b6d7eed55bfab002c0620958602f2389a6086174095}.} A straight and a curved model can agree at all two-level settings. At every corner the squared factor code equals one and duplicates the intercept column. A centre run changes all squared codes to zero and gives one overall curvature comparison. Three independent runs at the same centre yield 61, 62 and 63 percent. Their average is close to the additive corner prediction. Their squared deviations from the centre mean sum to two squared percentage points on two pure-error degrees of freedom, so the first estimate of repeatability is uncertain. The pure-error mean square is one squared percentage point. Estimating coefficients separately requires linearly independent columns. A residual mean square requires degrees of freedom after fitting. Refitting the additive model on all 19 runs gives a residual MSE of about 27.48 on 14 degrees of freedom. The difference between these mean squares motivates the lack-of-fit calculation on the next slide.\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-856c94f50562d3d5791214dca0b65a6c96a82675bfed061f9acef04866a61f0f.pdf}\end{center}
+
+\medskip
+
+Three illustrative independent centre reductions in run order, 62\%, 61\% and 63\%, average 62\%. That is close to the additive corner prediction of 62.125\%. To estimate pure error, compare each centre run with its own setting mean. The gaps are 0, \ensuremath{-}1 and +1 percentage point and their squared sum is 2 pp\ensuremath{{}^2}. Estimating the centre mean leaves two pure-error degrees of freedom, so the pure-error mean square is 1 pp\ensuremath{{}^2}. This provides a separate estimate of experimental variance at the centre. If the error variance is common across the design, it can also estimate the variance used to scale the coefficient covariance for a suitable full-rank model. This first estimate of repeatability is still uncertain with only two degrees of freedom. Repeating other settings would let us compare repeatability across the design.
+
+
+For comparison, refit the five-coefficient additive model to all 19 runs. The residual sum of squares is about 384.79 pp\ensuremath{{}^2} and the residual MSE is about 27.48 pp\ensuremath{{}^2} on 14 degrees of freedom. The total residual sum of squares includes pure error and the lack-of-fit sum of squares. Lack of fit sums squared gaps between setting means and fitted values, weighted by the number of runs at each setting.
+
+
+\hyperref[material-5217ff9d9a546f357b5a9f7598077bee28c6ed6544509dda0115eb5a6d0b4715]{Fig.~\ref*{material-5217ff9d9a546f357b5a9f7598077bee28c6ed6544509dda0115eb5a6d0b4715}} follows the calculation. Remove the 2.00 pp\ensuremath{{}^2} of pure error and its two degrees of freedom. This leaves 382.79 pp\ensuremath{{}^2} on 12 degrees of freedom for lack of fit. The lack-of-fit mean square is 31.90 pp\ensuremath{{}^2}. Dividing by the pure-error mean square of 1.00 pp\ensuremath{{}^2} gives F \ensuremath{\approx} 31.90 on 12 and 2 degrees of freedom, with p \ensuremath{\approx} 0.031. Under independent normal errors with common variance, this is evidence against the additive model. Its centre prediction after refitting all 19 runs, about 62.11\%, is close to the observed centre mean of 62.00\%. This suggests inspecting the corners before trying a curvature term.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-5217ff9d9a546f357b5a9f7598077bee28c6ed6544509dda0115eb5a6d0b4715}
+\noindent\textbf{Fig.~\ref*{material-5217ff9d9a546f357b5a9f7598077bee28c6ed6544509dda0115eb5a6d0b4715}.} For the additive fit to all 19 runs, split the residual sum of squares of about 384.79 into 2.00 for pure error and about 382.79 for lack of fit. Split the 14 degrees of freedom into 2 and 12. Divide each sum of squares by its degrees of freedom to get 1.00 and about 31.90. Compare lack of fit with pure error using an F statistic of about 31.90 on 12 and 2 degrees of freedom. The p-value is about 0.031 under independent normal errors with common variance. The additive reactor model is insufficient under the test assumptions. For example, the model fitted to all 19 runs predicts about 62.11 percent at the centre, close to the measured centre mean of 62.00 percent. Look at corner residuals for possible interactions.\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-a0d48b1a30f7a59c7a1d8c7fbbdd3061dd48b0bafc1ee3c359e26e8b8ac80e97.pdf}\end{center}
+
+\medskip
+
+\hyperref[material-12b4ce589c6df972a1901f27934468f58bef6d2dd32ea3e835d48a7a192878b4]{Fig.~\ref*{material-12b4ce589c6df972a1901f27934468f58bef6d2dd32ea3e835d48a7a192878b4}} groups the signed additive residuals by X\ensuremath{{}_1} and X\ensuremath{{}_2} at low X\ensuremath{{}_4}. At both levels of X\ensuremath{{}_3}, the same-sign settings for X\ensuremath{{}_1} and X\ensuremath{{}_2} tend to have positive residuals and opposite-sign settings have negative residuals. The product X\ensuremath{{}_1}X\ensuremath{{}_2} has that same pattern. Fit all six pairs while retaining the four main effects. The residual sum of squares drops to about 3.29 pp\ensuremath{{}^2} on eight residual degrees of freedom. Pure error is unchanged. The lack-of-fit test gives p \ensuremath{\approx} 0.940, so there is no evidence of lack of fit for this model.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-12b4ce589c6df972a1901f27934468f58bef6d2dd32ea3e835d48a7a192878b4}
+\noindent\textbf{Fig.~\ref*{material-12b4ce589c6df972a1901f27934468f58bef6d2dd32ea3e835d48a7a192878b4}.} Additive corner residuals show the same diagonal pattern across slices. Fitting six pairwise terms removes the evidence of lack of fit. Only X1 by X2 passes the individual t tests at five percent. Five weak terms are removed one at a time with a refit at each step. The final model retains four main effects and the strong pair, with a lack-of-fit p-value of about 0.959.\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-74d4961151da499b38ea85cc08146bbb380f04ee89b202e057a11a63e18f761b.pdf}\end{center}
+
+\medskip
+
+The pair coefficient for X\ensuremath{{}_1}X\ensuremath{{}_2} is 4.875, with an individual p-value smaller than 0.001. The five other pair coefficients have p \ensuremath{\approx} 0.458 in the six-pair model. Remove them one at a time, checking the refitted coefficient tests at each step. In this example the weaker terms tie, so their removal order is immaterial. The final model has an intercept, all four main effects and one pairwise interaction. Its residual sum of squares is 4.54 pp\ensuremath{{}^2} on 13 residual degrees of freedom. The lack-of-fit test gives F \ensuremath{\approx} 0.231 on 11 and 2 degrees of freedom, with p \ensuremath{\approx} 0.959. The reduced model retains the detected interaction and shows no evidence of lack of fit. These are exploratory checks on the data used to choose the model. New runs can check its predictions independently.
+
+
+In the reduced model, moving X\ensuremath{{}_1} from low to high changes the predicted reduction by \ensuremath{-}1.50 percentage points at low X\ensuremath{{}_2} and +18.00 percentage points at high X\ensuremath{{}_2}. The main-effects model alone would predict the same +8.25 percentage point change at either level. These effects refer to the coded factor ranges.
+
+
+\hyperref[material-2f36ac2bb07d3b480495b12716c7655f2bc4128062fb531d00374f5b41c2a04f]{Fig.~\ref*{material-2f36ac2bb07d3b480495b12716c7655f2bc4128062fb531d00374f5b41c2a04f}} puts the whole example into one run sheet. The four factor-code columns record the chosen settings. The interaction block shows the products through fourth order, which can be built before observing a response. These columns describe available contrasts. The fitted candidate uses the six pairwise columns with the four main effects and an intercept. Add three independent centre runs, shuffle all 19 runs, and record each response against its stable run ID. The displayed shuffle is one reproducible example of random run order. Separate coding and response columns keep the fit aligned to the actual settings. The lack-of-fit p-values for the main-effects model, all six pairs, and the final one-pair model are about 0.031, 0.940 and 0.959, respectively. All three are calculated on the same observations.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-2f36ac2bb07d3b480495b12716c7655f2bc4128062fb531d00374f5b41c2a04f}
+\noindent\textbf{Fig.~\ref*{material-2f36ac2bb07d3b480495b12716c7655f2bc4128062fb531d00374f5b41c2a04f}.} Build the four-factor plan, retain the product columns, add three centre runs and randomize all 19 runs while preserving setting IDs. Enter the measured reduction for each run. Check the main-effects fit, add all six pairwise interactions, remove weak pairs one at a time and retain X1 by X2. The final lack-of-fit p-value is about 0.959.\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-514009a3b50d6a11a2ceee52f3ab20f6e3bc273af32304b1b4e51a85fb7333ba.pdf}\end{center}
+
+\medskip
+
+\hyperref[material-55253513e8448abd7043782ce2394722fb62055412325a20222647e4e20bdaf0]{Fig.~\ref*{material-55253513e8448abd7043782ce2394722fb62055412325a20222647e4e20bdaf0}} brings the design steps together. Start with a response and a scientific question, choose feasible low and high settings, and list every combination. Keep standard order to identify the rows, and randomize the order in which you run them. Add a common centre to check for curvature when the factors permit it, and use independent repeats to estimate pure error. Fit the regression, check the residuals and lack of fit, and simplify while retaining the main effects of any interactions in the model. Independent confirmation runs can then assess predictions at settings relevant to the scientific question.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-55253513e8448abd7043782ce2394722fb62055412325a20222647e4e20bdaf0}
+\noindent\textbf{Fig.~\ref*{material-55253513e8448abd7043782ce2394722fb62055412325a20222647e4e20bdaf0}.} For a two-level full factorial, define a response and factor levels, cross all combinations, randomize and plan repeats, then fit, check and simplify the model. Corners estimate effects, a centre helps check curvature, and repeats estimate pure error.\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-ba12a952c1d0b0d45636bc290a2ce37206030da881d9fd5a111c088c16e960d1.pdf}\end{center}
+
+\medskip
+
+\textbf{References}
+
+
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}
+\item \hyperref[material-c1130821233f32369ac7455ee66476eff14600e2a36b5c90107110ed2c655681]{Source~\ref*{material-c1130821233f32369ac7455ee66476eff14600e2a36b5c90107110ed2c655681}}
+\item \hyperref[material-d7807a5b357221200d4b511670b5a0f23d802e6c63c924f60a1f6d382bc6ffb2]{Source~\ref*{material-d7807a5b357221200d4b511670b5a0f23d802e6c63c924f60a1f6d382bc6ffb2}}
+\item \hyperref[material-0dbfc51746eccb5bfdad1799ed3c034c927e1bcc6049fb270a34bb17cc188675]{Source~\ref*{material-0dbfc51746eccb5bfdad1799ed3c034c927e1bcc6049fb270a34bb17cc188675}}
+\item \hyperref[material-8e933476048652817f95c500f2fb24027c7812771d3983f4c790e7900d9dcceb]{Source~\ref*{material-8e933476048652817f95c500f2fb24027c7812771d3983f4c790e7900d9dcceb}}
+\item \hyperref[material-79e9962a1990d7a5cbb53aa85610581ff3f45654147f105c2eb73aa8f6e471b9]{Source~\ref*{material-79e9962a1990d7a5cbb53aa85610581ff3f45654147f105c2eb73aa8f6e471b9}}
+\item \hyperref[material-355309b76210e7e6edf9f43902464f47c06660f1dd1403c81ccfee87726899dd]{Source~\ref*{material-355309b76210e7e6edf9f43902464f47c06660f1dd1403c81ccfee87726899dd}}
+\item \hyperref[material-e87801753bc2cc7637b9904c0f0ee83d27d2156cabff51d6133d137bff35f10e]{Source~\ref*{material-e87801753bc2cc7637b9904c0f0ee83d27d2156cabff51d6133d137bff35f10e}}
+\item \hyperref[material-7987b4bb6cffdd63675074659d5ca40a308924c16c3649b7362e81ba96938d04]{Source~\ref*{material-7987b4bb6cffdd63675074659d5ca40a308924c16c3649b7362e81ba96938d04}}
+\end{itemize}
+
+
+\par\noindent\refstepcounter{source}\label{material-c1130821233f32369ac7455ee66476eff14600e2a36b5c90107110ed2c655681}\textbf{Source~\ref*{material-c1130821233f32369ac7455ee66476eff14600e2a36b5c90107110ed2c655681}.} \href{https://www.itl.nist.gov/div898/handbook/pri/section3/pri3331.htm}{NIST/SEMATECH: Two-level full factorial designs}\par
+
+\par\noindent\refstepcounter{source}\label{material-d7807a5b357221200d4b511670b5a0f23d802e6c63c924f60a1f6d382bc6ffb2}\textbf{Source~\ref*{material-d7807a5b357221200d4b511670b5a0f23d802e6c63c924f60a1f6d382bc6ffb2}.} \href{https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd446.htm}{NIST/SEMATECH: Testing adequacy of the model}\par
+
+\par\noindent\refstepcounter{source}\label{material-0dbfc51746eccb5bfdad1799ed3c034c927e1bcc6049fb270a34bb17cc188675}\textbf{Source~\ref*{material-0dbfc51746eccb5bfdad1799ed3c034c927e1bcc6049fb270a34bb17cc188675}.} \href{https://www.itl.nist.gov/div898/handbook/pri/section3/pri337.htm}{NIST/SEMATECH: Adding center points}\par
+
+\par\noindent\refstepcounter{source}\label{material-8e933476048652817f95c500f2fb24027c7812771d3983f4c790e7900d9dcceb}\textbf{Source~\ref*{material-8e933476048652817f95c500f2fb24027c7812771d3983f4c790e7900d9dcceb}.} \href{https://www.itl.nist.gov/div898/handbook/pri/section6/pri613.htm}{NIST/SEMATECH: DOE interaction effects plot}\par
+
+\par\noindent\refstepcounter{source}\label{material-79e9962a1990d7a5cbb53aa85610581ff3f45654147f105c2eb73aa8f6e471b9}\textbf{Source~\ref*{material-79e9962a1990d7a5cbb53aa85610581ff3f45654147f105c2eb73aa8f6e471b9}.} \href{https://www.itl.nist.gov/div898/handbook/pri/section4/pri473.htm}{NIST/SEMATECH: Model hierarchy}\par
+
+\par\noindent\refstepcounter{source}\label{material-355309b76210e7e6edf9f43902464f47c06660f1dd1403c81ccfee87726899dd}\textbf{Source~\ref*{material-355309b76210e7e6edf9f43902464f47c06660f1dd1403c81ccfee87726899dd}.} \href{https://www.itl.nist.gov/div898/handbook/pri/section3/pri333.htm}{NIST/SEMATECH: Full factorial designs}\par
+
+\par\noindent\refstepcounter{source}\label{material-e87801753bc2cc7637b9904c0f0ee83d27d2156cabff51d6133d137bff35f10e}\textbf{Source~\ref*{material-e87801753bc2cc7637b9904c0f0ee83d27d2156cabff51d6133d137bff35f10e}.} \href{https://www.itl.nist.gov/div898/software/dataplot/designs.htm}{NIST/SEMATECH: Number of levels per factor}\par
+
+\par\noindent\refstepcounter{source}\label{material-7987b4bb6cffdd63675074659d5ca40a308924c16c3649b7362e81ba96938d04}\textbf{Source~\ref*{material-7987b4bb6cffdd63675074659d5ca40a308924c16c3649b7362e81ba96938d04}.} \href{https://www.itl.nist.gov/div898/handbook/pri/section6/pri615.htm}{NIST/SEMATECH: Main effects and regression coefficients}\par
+
+\end{document}

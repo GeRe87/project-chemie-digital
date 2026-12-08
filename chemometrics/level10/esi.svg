@@ -1,0 +1,445 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="3" data-teaching-stage-group="esi" data-teaching-stage-mode="exclusive">
+<title>A high voltage creates charged droplets at the capillary tip. Heated drying gas promotes solvent evaporation, leaving smaller droplets from which gas-phase ions form. The analyser selects ions by mass-to-charge ratio, and the detector records signal-to-noise for the target ion at fixed concentration.</title>
+<g data-svg-stage="0" display="none">
+<line x1="50" y1="226" x2="170" y2="226" stroke="#13677e" stroke-width="8" />
+<text x="58" y="191" font-size="24" text-anchor="start" fill="#13677e" font-weight="400">Liquid feed</text>
+<polygon points="170.0,212.0 315.0,212.0 344.0,226.0 315.0,240.0 170.0,240.0 170.0,212.0" fill="#697883" stroke="#697883" fill-opacity="0.16" stroke-opacity=".75" stroke-width="2"/>
+<text x="175" y="159" font-size="25" text-anchor="start" fill="currentColor" font-weight="700">Spray capillary</text>
+<line x1="235" y1="169" x2="235" y2="212" stroke="#697883" stroke-width="2" />
+<text x="167" y="310" font-size="25" text-anchor="start" fill="#13677e" font-weight="400">Spray voltage</text>
+<line x1="237" y1="285" x2="263" y2="244" stroke="#13677e" stroke-width="3" />
+<polygon points="263.0,244.0 252.4,251.5 260.8,256.8" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<polyline points="348.0,164.0 582.0,193.0 582.0,257.0 348.0,286.0" fill="none" stroke="#697883" stroke-width="2" opacity="1" stroke-linejoin="round"/>
+<line x1="562" y1="226" x2="642" y2="226" stroke="#5c3a98" stroke-width="4" />
+<polygon points="642.0,226.0 630.0,221.0 630.0,231.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="572" y="291" font-size="21" text-anchor="start" fill="#5c3a98" font-weight="400">Ion transfer</text>
+<rect x="646" y="196" width="91" height="61" rx="7" fill="#697883" fill-opacity="0.16" stroke="#697883" stroke-width="2"/>
+<line x1="738" y1="225" x2="780" y2="225" stroke="#697883" stroke-width="3" />
+<polygon points="780.0,225.0 768.0,220.0 768.0,230.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="622" y="155" font-size="23" text-anchor="start" fill="#697883" font-weight="400">Analyser</text>
+<text x="622" y="183" font-size="19" text-anchor="start" fill="#697883" font-weight="400">Select by m/z</text>
+<text x="784" y="127" font-size="24" text-anchor="start" fill="#5c3a98" font-weight="700">Target ion</text>
+<line x1="782" y1="337" x2="975" y2="337" stroke="#697883" stroke-width="2" />
+<line x1="782" y1="337" x2="782" y2="165" stroke="#697883" stroke-width="2" />
+<g data-stage-motion="feed" opacity="0">
+<circle cx="53" cy="226" r="2" fill="#ffffff" />
+<circle cx="66" cy="226" r="2" fill="#ffffff" />
+<circle cx="79" cy="226" r="2" fill="#ffffff" />
+<circle cx="92" cy="226" r="2" fill="#ffffff" />
+<circle cx="105" cy="226" r="2" fill="#ffffff" />
+<circle cx="118" cy="226" r="2" fill="#ffffff" />
+<circle cx="131" cy="226" r="2" fill="#ffffff" />
+<circle cx="144" cy="226" r="2" fill="#ffffff" />
+</g>
+<text x="792" y="378" font-size="20" text-anchor="start" fill="#697883" font-weight="400">Signal at detector</text>
+<text x="500" y="459" font-size="24" text-anchor="middle" fill="#13677e" font-weight="700">Keep the target ion and concentration fixed.</text>
+</g>
+<g data-svg-stage="1" display="none">
+<line x1="50" y1="226" x2="170" y2="226" stroke="#13677e" stroke-width="8" />
+<text x="58" y="191" font-size="24" text-anchor="start" fill="#13677e" font-weight="400">Liquid feed</text>
+<polygon points="170.0,212.0 315.0,212.0 344.0,226.0 315.0,240.0 170.0,240.0 170.0,212.0" fill="#697883" stroke="#697883" fill-opacity="0.16" stroke-opacity=".75" stroke-width="2"/>
+<text x="175" y="159" font-size="25" text-anchor="start" fill="currentColor" font-weight="700">Spray capillary</text>
+<line x1="235" y1="169" x2="235" y2="212" stroke="#697883" stroke-width="2" />
+<text x="167" y="310" font-size="25" text-anchor="start" fill="#13677e" font-weight="400">Spray voltage</text>
+<line x1="237" y1="285" x2="263" y2="244" stroke="#13677e" stroke-width="3" />
+<polygon points="263.0,244.0 252.4,251.5 260.8,256.8" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<polyline points="348.0,164.0 582.0,193.0 582.0,257.0 348.0,286.0" fill="none" stroke="#697883" stroke-width="2" opacity="1" stroke-linejoin="round"/>
+<text x="371" y="141" font-size="20" text-anchor="start" fill="#13677e" font-weight="700">Charged droplets</text>
+<line x1="562" y1="226" x2="642" y2="226" stroke="#5c3a98" stroke-width="4" />
+<polygon points="642.0,226.0 630.0,221.0 630.0,231.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="572" y="291" font-size="21" text-anchor="start" fill="#5c3a98" font-weight="400">Ion transfer</text>
+<rect x="646" y="196" width="91" height="61" rx="7" fill="#697883" fill-opacity="0.16" stroke="#697883" stroke-width="2"/>
+<line x1="738" y1="225" x2="780" y2="225" stroke="#697883" stroke-width="3" />
+<polygon points="780.0,225.0 768.0,220.0 768.0,230.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="622" y="155" font-size="23" text-anchor="start" fill="#697883" font-weight="400">Analyser</text>
+<text x="622" y="183" font-size="19" text-anchor="start" fill="#697883" font-weight="400">Select by m/z</text>
+<text x="784" y="127" font-size="24" text-anchor="start" fill="#5c3a98" font-weight="700">Target ion</text>
+<line x1="782" y1="337" x2="975" y2="337" stroke="#697883" stroke-width="2" />
+<line x1="782" y1="337" x2="782" y2="165" stroke="#697883" stroke-width="2" />
+<g data-stage-motion="feed" opacity="0">
+<circle cx="53" cy="226" r="2" fill="#ffffff" />
+<circle cx="66" cy="226" r="2" fill="#ffffff" />
+<circle cx="79" cy="226" r="2" fill="#ffffff" />
+<circle cx="92" cy="226" r="2" fill="#ffffff" />
+<circle cx="105" cy="226" r="2" fill="#ffffff" />
+<circle cx="118" cy="226" r="2" fill="#ffffff" />
+<circle cx="131" cy="226" r="2" fill="#ffffff" />
+<circle cx="144" cy="226" r="2" fill="#ffffff" />
+</g>
+<g>
+<g data-stage-motion="spray" opacity="0">
+<circle cx="345" cy="215" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="220" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="spray" opacity="0">
+<circle cx="345" cy="226" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="231" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="spray" opacity="0">
+<circle cx="345" cy="237" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="242" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="spray" opacity="0">
+<circle cx="345" cy="215" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="220" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="spray" opacity="0">
+<circle cx="345" cy="226" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="231" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="spray" opacity="0">
+<circle cx="345" cy="237" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="242" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="spray" opacity="0">
+<circle cx="345" cy="215" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="220" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="spray" opacity="0">
+<circle cx="345" cy="226" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="231" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="spray" opacity="0">
+<circle cx="345" cy="237" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="242" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+</g>
+<text x="792" y="378" font-size="20" text-anchor="start" fill="#697883" font-weight="400">Signal at detector</text>
+<text x="500" y="459" font-size="24" text-anchor="middle" fill="#13677e" font-weight="700">High voltage forms a continuous spray of charged droplets.</text>
+</g>
+<g data-svg-stage="2" display="none">
+<line x1="50" y1="226" x2="170" y2="226" stroke="#13677e" stroke-width="8" />
+<text x="58" y="191" font-size="24" text-anchor="start" fill="#13677e" font-weight="400">Liquid feed</text>
+<polygon points="170.0,212.0 315.0,212.0 344.0,226.0 315.0,240.0 170.0,240.0 170.0,212.0" fill="#697883" stroke="#697883" fill-opacity="0.16" stroke-opacity=".75" stroke-width="2"/>
+<text x="175" y="159" font-size="25" text-anchor="start" fill="currentColor" font-weight="700">Spray capillary</text>
+<line x1="235" y1="169" x2="235" y2="212" stroke="#697883" stroke-width="2" />
+<text x="167" y="310" font-size="25" text-anchor="start" fill="#13677e" font-weight="400">Spray voltage</text>
+<line x1="237" y1="285" x2="263" y2="244" stroke="#13677e" stroke-width="3" />
+<polygon points="263.0,244.0 252.4,251.5 260.8,256.8" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<polyline points="348.0,164.0 582.0,193.0 582.0,257.0 348.0,286.0" fill="none" stroke="#697883" stroke-width="2" opacity="1" stroke-linejoin="round"/>
+<text x="371" y="141" font-size="20" text-anchor="start" fill="#13677e" font-weight="700">Charged droplets</text>
+<text x="393" y="99" font-size="23" text-anchor="start" fill="#a14518" font-weight="700">Heated drying gas</text>
+<line x1="480" y1="108" x2="480" y2="180" stroke="#a14518" stroke-width="3" />
+<polygon points="480.0,180.0 485.0,168.0 475.0,168.0" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="380" y="318" font-size="20" text-anchor="start" fill="#a14518" font-weight="700">Solvent evaporates</text>
+<line x1="562" y1="226" x2="642" y2="226" stroke="#5c3a98" stroke-width="4" />
+<polygon points="642.0,226.0 630.0,221.0 630.0,231.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="572" y="291" font-size="21" text-anchor="start" fill="#5c3a98" font-weight="400">Gas-phase ions</text>
+<rect x="646" y="196" width="91" height="61" rx="7" fill="#697883" fill-opacity="0.16" stroke="#697883" stroke-width="2"/>
+<line x1="738" y1="225" x2="780" y2="225" stroke="#697883" stroke-width="3" />
+<polygon points="780.0,225.0 768.0,220.0 768.0,230.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="622" y="155" font-size="23" text-anchor="start" fill="#697883" font-weight="400">Analyser</text>
+<text x="622" y="183" font-size="19" text-anchor="start" fill="#697883" font-weight="400">Select by m/z</text>
+<text x="784" y="127" font-size="24" text-anchor="start" fill="#5c3a98" font-weight="700">Target ion</text>
+<line x1="782" y1="337" x2="975" y2="337" stroke="#697883" stroke-width="2" />
+<line x1="782" y1="337" x2="782" y2="165" stroke="#697883" stroke-width="2" />
+<g data-stage-motion="feed" opacity="0">
+<circle cx="53" cy="226" r="2" fill="#ffffff" />
+<circle cx="66" cy="226" r="2" fill="#ffffff" />
+<circle cx="79" cy="226" r="2" fill="#ffffff" />
+<circle cx="92" cy="226" r="2" fill="#ffffff" />
+<circle cx="105" cy="226" r="2" fill="#ffffff" />
+<circle cx="118" cy="226" r="2" fill="#ffffff" />
+<circle cx="131" cy="226" r="2" fill="#ffffff" />
+<circle cx="144" cy="226" r="2" fill="#ffffff" />
+</g>
+<g>
+<g data-stage-motion="evaporate" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="215" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="220" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="201" x2="336" y2="192" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="200" x2="350" y2="190" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,215.0 345.0,209.0 351.0,215.0 345.0,221.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="210" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+<g data-stage-motion="evaporate" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="226" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="231" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="212" x2="336" y2="203" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="211" x2="350" y2="201" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,226.0 345.0,220.0 351.0,226.0 345.0,232.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="221" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+<g data-stage-motion="evaporate" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="237" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="242" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="223" x2="336" y2="214" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="222" x2="350" y2="212" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,237.0 345.0,231.0 351.0,237.0 345.0,243.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="232" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+<g data-stage-motion="evaporate" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="215" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="220" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="201" x2="336" y2="192" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="200" x2="350" y2="190" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,215.0 345.0,209.0 351.0,215.0 345.0,221.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="210" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+<g data-stage-motion="evaporate" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="226" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="231" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="212" x2="336" y2="203" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="211" x2="350" y2="201" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,226.0 345.0,220.0 351.0,226.0 345.0,232.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="221" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+<g data-stage-motion="evaporate" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="237" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="242" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="223" x2="336" y2="214" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="222" x2="350" y2="212" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,237.0 345.0,231.0 351.0,237.0 345.0,243.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="232" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+<g data-stage-motion="evaporate" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="215" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="220" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="201" x2="336" y2="192" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="200" x2="350" y2="190" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,215.0 345.0,209.0 351.0,215.0 345.0,221.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="210" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+<g data-stage-motion="evaporate" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="226" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="231" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="212" x2="336" y2="203" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="211" x2="350" y2="201" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,226.0 345.0,220.0 351.0,226.0 345.0,232.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="221" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+<g data-stage-motion="evaporate" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="237" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="242" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="223" x2="336" y2="214" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="222" x2="350" y2="212" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,237.0 345.0,231.0 351.0,237.0 345.0,243.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="232" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+</g>
+<text x="792" y="378" font-size="20" text-anchor="start" fill="#697883" font-weight="400">Signal at detector</text>
+<text x="500" y="459" font-size="24" text-anchor="middle" fill="#a14518" font-weight="700">As solvent evaporates, droplets shrink and gas-phase ions form.</text>
+</g>
+<g data-svg-stage="3">
+<line x1="50" y1="226" x2="170" y2="226" stroke="#13677e" stroke-width="8" />
+<text x="58" y="191" font-size="24" text-anchor="start" fill="#13677e" font-weight="400">Liquid feed</text>
+<polygon points="170.0,212.0 315.0,212.0 344.0,226.0 315.0,240.0 170.0,240.0 170.0,212.0" fill="#697883" stroke="#697883" fill-opacity="0.16" stroke-opacity=".75" stroke-width="2"/>
+<text x="175" y="159" font-size="25" text-anchor="start" fill="currentColor" font-weight="700">Spray capillary</text>
+<line x1="235" y1="169" x2="235" y2="212" stroke="#697883" stroke-width="2" />
+<text x="167" y="310" font-size="25" text-anchor="start" fill="#13677e" font-weight="400">Spray voltage</text>
+<line x1="237" y1="285" x2="263" y2="244" stroke="#13677e" stroke-width="3" />
+<polygon points="263.0,244.0 252.4,251.5 260.8,256.8" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<polyline points="348.0,164.0 582.0,193.0 582.0,257.0 348.0,286.0" fill="none" stroke="#697883" stroke-width="2" opacity="1" stroke-linejoin="round"/>
+<text x="371" y="141" font-size="20" text-anchor="start" fill="#13677e" font-weight="700">Charged droplets</text>
+<text x="393" y="99" font-size="23" text-anchor="start" fill="#a14518" font-weight="700">Heated drying gas</text>
+<line x1="480" y1="108" x2="480" y2="180" stroke="#a14518" stroke-width="3" />
+<polygon points="480.0,180.0 485.0,168.0 475.0,168.0" fill="#a14518" stroke="#a14518" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="380" y="318" font-size="20" text-anchor="start" fill="#a14518" font-weight="700">Solvent evaporates</text>
+<line x1="562" y1="226" x2="642" y2="226" stroke="#5c3a98" stroke-width="4" />
+<polygon points="642.0,226.0 630.0,221.0 630.0,231.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="572" y="291" font-size="21" text-anchor="start" fill="#5c3a98" font-weight="400">Gas-phase ions</text>
+<rect x="646" y="196" width="91" height="61" rx="7" fill="#697883" fill-opacity="0.16" stroke="#697883" stroke-width="2"/>
+<line x1="738" y1="225" x2="780" y2="225" stroke="#697883" stroke-width="3" />
+<polygon points="780.0,225.0 768.0,220.0 768.0,230.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="622" y="155" font-size="23" text-anchor="start" fill="#697883" font-weight="400">Analyser</text>
+<text x="622" y="183" font-size="19" text-anchor="start" fill="#697883" font-weight="400">Select by m/z</text>
+<text x="784" y="127" font-size="24" text-anchor="start" fill="#5c3a98" font-weight="700">Target ion</text>
+<line x1="782" y1="337" x2="975" y2="337" stroke="#697883" stroke-width="2" />
+<line x1="782" y1="337" x2="782" y2="165" stroke="#697883" stroke-width="2" />
+<g data-stage-motion="feed" opacity="0">
+<circle cx="53" cy="226" r="2" fill="#ffffff" />
+<circle cx="66" cy="226" r="2" fill="#ffffff" />
+<circle cx="79" cy="226" r="2" fill="#ffffff" />
+<circle cx="92" cy="226" r="2" fill="#ffffff" />
+<circle cx="105" cy="226" r="2" fill="#ffffff" />
+<circle cx="118" cy="226" r="2" fill="#ffffff" />
+<circle cx="131" cy="226" r="2" fill="#ffffff" />
+<circle cx="144" cy="226" r="2" fill="#ffffff" />
+</g>
+<g>
+<g data-stage-motion="transfer" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="215" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="220" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="201" x2="336" y2="192" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="200" x2="350" y2="190" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,215.0 345.0,209.0 351.0,215.0 345.0,221.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="210" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+<g data-stage-motion="transfer" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="226" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="231" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="212" x2="336" y2="203" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="211" x2="350" y2="201" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,226.0 345.0,220.0 351.0,226.0 345.0,232.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="221" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+<g data-stage-motion="transfer" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="237" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="242" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="223" x2="336" y2="214" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="222" x2="350" y2="212" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,237.0 345.0,231.0 351.0,237.0 345.0,243.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="232" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+<g data-stage-motion="transfer" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="215" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="220" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="201" x2="336" y2="192" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="200" x2="350" y2="190" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,215.0 345.0,209.0 351.0,215.0 345.0,221.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="210" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+<g data-stage-motion="transfer" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="226" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="231" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="212" x2="336" y2="203" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="211" x2="350" y2="201" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,226.0 345.0,220.0 351.0,226.0 345.0,232.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="221" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+<g data-stage-motion="transfer" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="237" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="242" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="223" x2="336" y2="214" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="222" x2="350" y2="212" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,237.0 345.0,231.0 351.0,237.0 345.0,243.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="232" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+<g data-stage-motion="transfer" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="215" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="220" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="201" x2="336" y2="192" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="200" x2="350" y2="190" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,215.0 345.0,209.0 351.0,215.0 345.0,221.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="210" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+<g data-stage-motion="transfer" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="226" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="231" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="212" x2="336" y2="203" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="211" x2="350" y2="201" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,226.0 345.0,220.0 351.0,226.0 345.0,232.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="221" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+<g data-stage-motion="transfer" opacity="0">
+<g data-stage-motion="esi-drop">
+<circle cx="345" cy="237" r="10" fill="none" stroke="#13677e" stroke-width="3"/>
+<text x="345" y="242" font-size="15" text-anchor="middle" fill="#13677e" font-weight="700">+</text>
+</g>
+<g data-stage-motion="esi-vapor" opacity="0">
+<line x1="343" y1="223" x2="336" y2="214" stroke="#a14518" stroke-width="2" />
+<line x1="351" y1="222" x2="350" y2="212" stroke="#a14518" stroke-width="2" />
+</g>
+<g data-stage-motion="esi-ion" opacity="0">
+<polygon points="339.0,237.0 345.0,231.0 351.0,237.0 345.0,243.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.8" stroke-opacity=".75" stroke-width="2"/>
+<text x="354" y="232" font-size="13" text-anchor="start" fill="#5c3a98" font-weight="700">+</text>
+</g>
+</g>
+</g>
+<polyline points="784.0,303.0 791.0,309.9 798.0,296.0 805.0,303.1 812.0,309.8 819.0,296.0 826.0,303.3 833.0,309.8 840.0,295.9 847.0,303.4 854.0,309.7 861.0,295.8 868.0,303.5 875.0,165.0 882.0,295.8 889.0,303.7 896.0,309.5 903.0,295.7 910.0,303.8 917.0,309.5 924.0,295.7 931.0,303.9 938.0,309.4 945.0,295.6 952.0,304.1 959.0,309.3 966.0,295.6 973.0,304.2" fill="none" stroke="#5c3a98" stroke-width="3" opacity="1" stroke-linejoin="round"/>
+<text x="792" y="369" font-size="21" text-anchor="start" fill="#5c3a98" font-weight="400">Signal + noise</text>
+<text x="500" y="459" font-size="24" text-anchor="middle" fill="#5c3a98" font-weight="700">Ions pass through the analyser. The detector records their signal.</text>
+</g>
+</svg>

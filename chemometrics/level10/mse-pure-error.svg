@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif">
+<title>Residual degrees of freedom for one through four factors with one run at each corner. Fitting the main effects leaves zero, one, four or eleven degrees of freedom. Adding all pairs leaves zero, one or five degrees of freedom for two, three or four factors. Those five contrasts can contain higher-order interactions.</title>
+<text x="51" y="53" font-size="32" text-anchor="start" fill="currentColor" font-weight="700">How much information is left after fitting?</text>
+<rect x="63" y="294" width="874" height="44" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="171.5" y="113" font-size="23" text-anchor="middle" fill="currentColor" font-weight="700">Factors</text>
+<text x="390.5" y="113" font-size="23" text-anchor="middle" fill="currentColor" font-weight="700">Corner runs</text>
+<text x="609.5" y="113" font-size="23" text-anchor="middle" fill="#13677e" font-weight="700">Main effects*</text>
+<text x="828.5" y="113" font-size="23" text-anchor="middle" fill="#5c3a98" font-weight="700">Main + all pairs*</text>
+<line x1="62" y1="130" x2="938" y2="130" stroke="#697883" stroke-width="2" />
+<text x="171.5" y="165" font-size="23" text-anchor="middle" fill="currentColor" font-weight="400">1</text>
+<text x="390.5" y="165" font-size="23" text-anchor="middle" fill="currentColor" font-weight="400">2</text>
+<text x="609.5" y="165" font-size="23" text-anchor="middle" fill="#13677e" font-weight="400">2 coeffs · 0 df</text>
+<text x="828.5" y="165" font-size="23" text-anchor="middle" fill="#5c3a98" font-weight="400">—</text>
+<line x1="62" y1="177" x2="938" y2="177" stroke="#697883" stroke-width="1" />
+<text x="171.5" y="217" font-size="23" text-anchor="middle" fill="currentColor" font-weight="400">2</text>
+<text x="390.5" y="217" font-size="23" text-anchor="middle" fill="currentColor" font-weight="400">4</text>
+<text x="609.5" y="217" font-size="23" text-anchor="middle" fill="#13677e" font-weight="400">3 coeffs · 1 df</text>
+<text x="828.5" y="217" font-size="23" text-anchor="middle" fill="#5c3a98" font-weight="400">4 coeffs · 0 df</text>
+<line x1="62" y1="229" x2="938" y2="229" stroke="#697883" stroke-width="1" />
+<text x="171.5" y="269" font-size="23" text-anchor="middle" fill="currentColor" font-weight="400">3</text>
+<text x="390.5" y="269" font-size="23" text-anchor="middle" fill="currentColor" font-weight="400">8</text>
+<text x="609.5" y="269" font-size="23" text-anchor="middle" fill="#13677e" font-weight="400">4 coeffs · 4 df</text>
+<text x="828.5" y="269" font-size="23" text-anchor="middle" fill="#5c3a98" font-weight="400">7 coeffs · 1 df</text>
+<line x1="62" y1="281" x2="938" y2="281" stroke="#697883" stroke-width="1" />
+<text x="171.5" y="321" font-size="23" text-anchor="middle" fill="currentColor" font-weight="400">4</text>
+<text x="390.5" y="321" font-size="23" text-anchor="middle" fill="currentColor" font-weight="400">16</text>
+<text x="609.5" y="321" font-size="23" text-anchor="middle" fill="#13677e" font-weight="400">5 coeffs · 11 df</text>
+<text x="828.5" y="321" font-size="23" text-anchor="middle" fill="#5c3a98" font-weight="400">11 coeffs · 5 df</text>
+<text x="53" y="356" font-size="20" text-anchor="start" fill="currentColor" font-weight="400">* Both models include an intercept. df = residual degrees of freedom.</text>
+<text x="53" y="409" font-size="24" text-anchor="start" fill="#5c3a98" font-weight="700">At four factors, five df remain after fitting all six pairs.</text>
+<text x="53" y="445" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">Those five contrasts can still contain three- or four-way effects.</text>
+</svg>

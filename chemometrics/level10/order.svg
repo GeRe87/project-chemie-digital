@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="order" data-teaching-stage-mode="exclusive">
+<title>Randomize twenty-four corner runs and interleave three held-out centre checks. Each run uses a fresh reactor preparation.</title>
+<g data-svg-stage="0" display="none">
+<text x="500" y="58" font-size="27" text-anchor="middle" fill="#13677e" font-weight="700">Standard order · fixed condition IDs</text>
+<rect x="19" y="106" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="62" y="135" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C1-R1</text>
+<line x1="107" y1="128" x2="126" y2="128" stroke="#697883" stroke-width="2" />
+<polygon points="126.0,128.0 114.0,123.0 114.0,133.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="128" y="106" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="171" y="135" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C1-R2</text>
+<line x1="216" y1="128" x2="235" y2="128" stroke="#697883" stroke-width="2" />
+<polygon points="235.0,128.0 223.0,123.0 223.0,133.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="237" y="106" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="280" y="135" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C1-R3</text>
+<line x1="325" y1="128" x2="344" y2="128" stroke="#697883" stroke-width="2" />
+<polygon points="344.0,128.0 332.0,123.0 332.0,133.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="346" y="106" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="389" y="135" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C2-R1</text>
+<line x1="434" y1="128" x2="453" y2="128" stroke="#697883" stroke-width="2" />
+<polygon points="453.0,128.0 441.0,123.0 441.0,133.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="455" y="106" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="498" y="135" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C2-R2</text>
+<line x1="543" y1="128" x2="562" y2="128" stroke="#697883" stroke-width="2" />
+<polygon points="562.0,128.0 550.0,123.0 550.0,133.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="564" y="106" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="607" y="135" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C2-R3</text>
+<line x1="652" y1="128" x2="671" y2="128" stroke="#697883" stroke-width="2" />
+<polygon points="671.0,128.0 659.0,123.0 659.0,133.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="673" y="106" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="716" y="135" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C3-R1</text>
+<line x1="761" y1="128" x2="780" y2="128" stroke="#697883" stroke-width="2" />
+<polygon points="780.0,128.0 768.0,123.0 768.0,133.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="782" y="106" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="825" y="135" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C3-R2</text>
+<line x1="870" y1="128" x2="889" y2="128" stroke="#697883" stroke-width="2" />
+<polygon points="889.0,128.0 877.0,123.0 877.0,133.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="891" y="106" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="934" y="135" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C3-R3</text>
+<rect x="19" y="212" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="62" y="241" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C4-R1</text>
+<line x1="107" y1="234" x2="126" y2="234" stroke="#697883" stroke-width="2" />
+<polygon points="126.0,234.0 114.0,229.0 114.0,239.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="128" y="212" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="171" y="241" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C4-R2</text>
+<line x1="216" y1="234" x2="235" y2="234" stroke="#697883" stroke-width="2" />
+<polygon points="235.0,234.0 223.0,229.0 223.0,239.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="237" y="212" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="280" y="241" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C4-R3</text>
+<line x1="325" y1="234" x2="344" y2="234" stroke="#697883" stroke-width="2" />
+<polygon points="344.0,234.0 332.0,229.0 332.0,239.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="346" y="212" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="389" y="241" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C5-R1</text>
+<line x1="434" y1="234" x2="453" y2="234" stroke="#697883" stroke-width="2" />
+<polygon points="453.0,234.0 441.0,229.0 441.0,239.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="455" y="212" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="498" y="241" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C5-R2</text>
+<line x1="543" y1="234" x2="562" y2="234" stroke="#697883" stroke-width="2" />
+<polygon points="562.0,234.0 550.0,229.0 550.0,239.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="564" y="212" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="607" y="241" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C5-R3</text>
+<line x1="652" y1="234" x2="671" y2="234" stroke="#697883" stroke-width="2" />
+<polygon points="671.0,234.0 659.0,229.0 659.0,239.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="673" y="212" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="716" y="241" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C6-R1</text>
+<line x1="761" y1="234" x2="780" y2="234" stroke="#697883" stroke-width="2" />
+<polygon points="780.0,234.0 768.0,229.0 768.0,239.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="782" y="212" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="825" y="241" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C6-R2</text>
+<line x1="870" y1="234" x2="889" y2="234" stroke="#697883" stroke-width="2" />
+<polygon points="889.0,234.0 877.0,229.0 877.0,239.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="891" y="212" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="934" y="241" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C6-R3</text>
+<rect x="19" y="318" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="62" y="347" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C7-R1</text>
+<line x1="107" y1="340" x2="126" y2="340" stroke="#697883" stroke-width="2" />
+<polygon points="126.0,340.0 114.0,335.0 114.0,345.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="128" y="318" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="171" y="347" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C7-R2</text>
+<line x1="216" y1="340" x2="235" y2="340" stroke="#697883" stroke-width="2" />
+<polygon points="235.0,340.0 223.0,335.0 223.0,345.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="237" y="318" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="280" y="347" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C7-R3</text>
+<line x1="325" y1="340" x2="344" y2="340" stroke="#697883" stroke-width="2" />
+<polygon points="344.0,340.0 332.0,335.0 332.0,345.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="346" y="318" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="389" y="347" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C8-R1</text>
+<line x1="434" y1="340" x2="453" y2="340" stroke="#697883" stroke-width="2" />
+<polygon points="453.0,340.0 441.0,335.0 441.0,345.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="455" y="318" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="498" y="347" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C8-R2</text>
+<line x1="543" y1="340" x2="562" y2="340" stroke="#697883" stroke-width="2" />
+<polygon points="562.0,340.0 550.0,335.0 550.0,345.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="564" y="318" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="607" y="347" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C8-R3</text>
+</g>
+<g data-svg-stage="1">
+<text x="500" y="58" font-size="27" text-anchor="middle" fill="#5c3a98" font-weight="700">Execution order · centre checks interleaved</text>
+<rect x="19" y="106" width="86" height="44" rx="7" fill="#5c3a98" fill-opacity="0.1" stroke="#5c3a98" stroke-width="2"/>
+<text x="62" y="135" font-size="17" text-anchor="middle" fill="#5c3a98" font-weight="700">M-R1</text>
+<line x1="107" y1="128" x2="126" y2="128" stroke="#697883" stroke-width="2" />
+<polygon points="126.0,128.0 114.0,123.0 114.0,133.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="128" y="106" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="171" y="135" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C8-R2</text>
+<line x1="216" y1="128" x2="235" y2="128" stroke="#697883" stroke-width="2" />
+<polygon points="235.0,128.0 223.0,123.0 223.0,133.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="237" y="106" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="280" y="135" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C2-R1</text>
+<line x1="325" y1="128" x2="344" y2="128" stroke="#697883" stroke-width="2" />
+<polygon points="344.0,128.0 332.0,123.0 332.0,133.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="346" y="106" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="389" y="135" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C7-R3</text>
+<line x1="434" y1="128" x2="453" y2="128" stroke="#697883" stroke-width="2" />
+<polygon points="453.0,128.0 441.0,123.0 441.0,133.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="455" y="106" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="498" y="135" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C3-R1</text>
+<line x1="543" y1="128" x2="562" y2="128" stroke="#697883" stroke-width="2" />
+<polygon points="562.0,128.0 550.0,123.0 550.0,133.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="564" y="106" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="607" y="135" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C6-R3</text>
+<line x1="652" y1="128" x2="671" y2="128" stroke="#697883" stroke-width="2" />
+<polygon points="671.0,128.0 659.0,123.0 659.0,133.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="673" y="106" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="716" y="135" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C1-R1</text>
+<line x1="761" y1="128" x2="780" y2="128" stroke="#697883" stroke-width="2" />
+<polygon points="780.0,128.0 768.0,123.0 768.0,133.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="782" y="106" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="825" y="135" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C3-R3</text>
+<line x1="870" y1="128" x2="889" y2="128" stroke="#697883" stroke-width="2" />
+<polygon points="889.0,128.0 877.0,123.0 877.0,133.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="891" y="106" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="934" y="135" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C8-R1</text>
+<rect x="19" y="212" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="62" y="241" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C7-R2</text>
+<line x1="107" y1="234" x2="126" y2="234" stroke="#697883" stroke-width="2" />
+<polygon points="126.0,234.0 114.0,229.0 114.0,239.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="128" y="212" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="171" y="241" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C2-R3</text>
+<line x1="216" y1="234" x2="235" y2="234" stroke="#697883" stroke-width="2" />
+<polygon points="235.0,234.0 223.0,229.0 223.0,239.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="237" y="212" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="280" y="241" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C5-R2</text>
+<line x1="325" y1="234" x2="344" y2="234" stroke="#697883" stroke-width="2" />
+<polygon points="344.0,234.0 332.0,229.0 332.0,239.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="346" y="212" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="389" y="241" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C5-R3</text>
+<line x1="434" y1="234" x2="453" y2="234" stroke="#697883" stroke-width="2" />
+<polygon points="453.0,234.0 441.0,229.0 441.0,239.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="455" y="212" width="86" height="44" rx="7" fill="#5c3a98" fill-opacity="0.1" stroke="#5c3a98" stroke-width="2"/>
+<text x="498" y="241" font-size="17" text-anchor="middle" fill="#5c3a98" font-weight="700">M-R2</text>
+<line x1="543" y1="234" x2="562" y2="234" stroke="#697883" stroke-width="2" />
+<polygon points="562.0,234.0 550.0,229.0 550.0,239.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="564" y="212" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="607" y="241" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C8-R3</text>
+<line x1="652" y1="234" x2="671" y2="234" stroke="#697883" stroke-width="2" />
+<polygon points="671.0,234.0 659.0,229.0 659.0,239.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="673" y="212" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="716" y="241" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C1-R3</text>
+<line x1="761" y1="234" x2="780" y2="234" stroke="#697883" stroke-width="2" />
+<polygon points="780.0,234.0 768.0,229.0 768.0,239.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="782" y="212" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="825" y="241" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C6-R2</text>
+<line x1="870" y1="234" x2="889" y2="234" stroke="#697883" stroke-width="2" />
+<polygon points="889.0,234.0 877.0,229.0 877.0,239.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="891" y="212" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="934" y="241" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C7-R1</text>
+<rect x="19" y="318" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="62" y="347" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C5-R1</text>
+<line x1="107" y1="340" x2="126" y2="340" stroke="#697883" stroke-width="2" />
+<polygon points="126.0,340.0 114.0,335.0 114.0,345.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="128" y="318" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="171" y="347" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C6-R1</text>
+<line x1="216" y1="340" x2="235" y2="340" stroke="#697883" stroke-width="2" />
+<polygon points="235.0,340.0 223.0,335.0 223.0,345.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="237" y="318" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="280" y="347" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C4-R1</text>
+<line x1="325" y1="340" x2="344" y2="340" stroke="#697883" stroke-width="2" />
+<polygon points="344.0,340.0 332.0,335.0 332.0,345.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="346" y="318" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="389" y="347" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C4-R2</text>
+<line x1="434" y1="340" x2="453" y2="340" stroke="#697883" stroke-width="2" />
+<polygon points="453.0,340.0 441.0,335.0 441.0,345.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="455" y="318" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="498" y="347" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C1-R2</text>
+<line x1="543" y1="340" x2="562" y2="340" stroke="#697883" stroke-width="2" />
+<polygon points="562.0,340.0 550.0,335.0 550.0,345.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="564" y="318" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="607" y="347" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C4-R3</text>
+<line x1="652" y1="340" x2="671" y2="340" stroke="#697883" stroke-width="2" />
+<polygon points="671.0,340.0 659.0,335.0 659.0,345.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="673" y="318" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="716" y="347" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C2-R2</text>
+<line x1="761" y1="340" x2="780" y2="340" stroke="#697883" stroke-width="2" />
+<polygon points="780.0,340.0 768.0,335.0 768.0,345.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="782" y="318" width="86" height="44" rx="7" fill="#13677e" fill-opacity="0.1" stroke="#13677e" stroke-width="2"/>
+<text x="825" y="347" font-size="17" text-anchor="middle" fill="#13677e" font-weight="700">C3-R2</text>
+<line x1="870" y1="340" x2="889" y2="340" stroke="#697883" stroke-width="2" />
+<polygon points="889.0,340.0 877.0,335.0 877.0,345.0" fill="#697883" stroke="#697883" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="891" y="318" width="86" height="44" rx="7" fill="#5c3a98" fill-opacity="0.1" stroke="#5c3a98" stroke-width="2"/>
+<text x="934" y="347" font-size="17" text-anchor="middle" fill="#5c3a98" font-weight="700">M-R3</text>
+<text x="500" y="456" font-size="23" text-anchor="middle" fill="#5c3a98" font-weight="700">Each run starts with a fresh reactor preparation</text>
+</g>
+</svg>

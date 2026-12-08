@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="center" data-teaching-stage-mode="exclusive">
+<title>All three square columns equal one at the corners and all become zero at the centre. The centre separates one overall contrast while the three square columns remain identical.</title>
+<g data-svg-stage="0" display="none">
+<text x="145.5" y="92" font-size="25" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="322.5" y="92" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">1</text>
+<text x="499.5" y="92" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">xT²</text>
+<text x="676.5" y="92" font-size="25" text-anchor="middle" fill="#a14518" font-weight="700">xt²</text>
+<text x="853.5" y="92" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">xpH²</text>
+<line x1="57" y1="109" x2="942" y2="109" stroke="#697883" stroke-width="2" />
+<text x="145.5" y="149" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Each corner</text>
+<text x="322.5" y="149" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="149" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="676.5" y="149" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="853.5" y="149" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<text x="500" y="386" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">Three identical square columns at the corners</text>
+</g>
+<g data-svg-stage="1">
+<text x="145.5" y="92" font-size="25" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="322.5" y="92" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">1</text>
+<text x="499.5" y="92" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">xT²</text>
+<text x="676.5" y="92" font-size="25" text-anchor="middle" fill="#a14518" font-weight="700">xt²</text>
+<text x="853.5" y="92" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">xpH²</text>
+<line x1="57" y1="109" x2="942" y2="109" stroke="#697883" stroke-width="2" />
+<text x="145.5" y="149" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Each corner</text>
+<text x="322.5" y="149" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="149" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="676.5" y="149" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="853.5" y="149" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<line x1="57" y1="161" x2="942" y2="161" stroke="#697883" stroke-width="1" />
+<text x="145.5" y="206" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Centre</text>
+<text x="322.5" y="206" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="206" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
+<text x="676.5" y="206" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
+<text x="853.5" y="206" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
+<text x="500" y="386" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">All three squares drop together at the centre</text>
+<text x="500" y="433" font-size="23" text-anchor="middle" fill="#13677e" font-weight="700">The centre supports one overall curvature contrast</text>
+</g>
+</svg>
