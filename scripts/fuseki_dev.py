@@ -657,6 +657,11 @@ class Workflow:
             rebuilt = rdf.assemble_dataset(trig_paths=paths)
             self.verify(rebuilt)
             require(digest(canonical(rebuilt)) == self.validated_sha, "Candidate differs from validated live RDF")
+            from fuseki_browser_gate import verify_browser_layout
+            evidence_sha = verify_browser_layout(
+                self.base, self.verified, evidence=self.output / "browser-evidence",
+                recheck=self.recheck)
+            self.verify(self.verified)
             self.recheck()
             normalized(str(candidate))
             candidate.parent.mkdir(parents=True, exist_ok=False)
@@ -665,7 +670,9 @@ class Workflow:
                                          fromfile="a/" + self.c["source_file"], tofile="b/" + self.c["source_file"]))
         self.write(self.output / "authored.diff", diff.encode("utf-8"))
         return {"export_path": str(candidate), "source_sha256": digest(patched),
-                "diff_path": str(self.output / "authored.diff"), "dataset_sha256": self.validated_sha}
+                "diff_path": str(self.output / "authored.diff"), "dataset_sha256": self.validated_sha,
+                "browser_evidence_sha256": evidence_sha,
+                "deployment_purpose": "local edited-revision verification only"}
 
 
 async def serve(workflow):

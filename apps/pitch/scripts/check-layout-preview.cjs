@@ -1,26 +1,18 @@
 #!/usr/bin/env node
-/* Trusted, unsigned CAC geometry evidence; never creates a review receipt.
- * Invoke: node apps/pitch/scripts/check-layout-preview.cjs job.json output-dir
- * job (exact keys): {schema:1, url:"http://127.0.0.1:PORT/authoring.html?...",
- *   scenes:[{scene_id:"receipt-slug", runtime_scene_id:"ex:slug--scene",
- *            stage_count:3}], profiles:["desktop","tablet","phone"]}
- * Scene IDs and stage counts come from the operator's normalized manifest/runtime.
- * Only localhost HTTP(S), Chromium (default) or PLAYWRIGHT_BROWSER=edge. Reuses
- * repository browser-tools / Playwright; no DOM/CSS injection or browser key.
- * Fixed CSS viewports: desktop 1440x900, tablet 1024x768, phone 390x844.
- * output-dir/result.json = {schema,ok,complete,job,browserVersion,cases,errors}.
- * cases contain receipt-shaped scene_id/profile/stage/no_overlap/usable_figure,
- * plus screenshot and rectangles {viewport,footers,figures,teaching,overlaps}.
- * Every measured element includes raw and clipped visible rectangles. Intersect
- * only within the visible scene/reveal viewport and overflow-clipping ancestors;
- * intentional inner horizontal scroll is not treated as figure overflow.
- * usable_figure requires a visible figure, at least 64x48 CSS pixels, with >=90%
- * of its relevant viewport visible. Visible main teaching blocks must likewise
- * be >=90% visible. Footer clipping fails no_overlap as well as intersection.
- * errors are input/navigation/stage/runtime failures, not geometry failures.
- * Exit 0 only for complete green evidence; 1 for red geometry or errors. The
- * trusted operator must bind evidence to the edited revision and sign only a
- * complete green matrix using the Python pilot's unchanged HMAC contract.
+/* Trusted local geometry evidence, invoked by fuseki_browser_gate.py:
+ * node apps/pitch/scripts/check-layout-preview.cjs job.json output-dir
+ * job = {schema:1,url:<local preview>,profiles:["desktop","tablet","phone"],
+ *   scenes:[{scene_id:<slug>,runtime_scene_id:<native id>,stage_count:3}]}
+ * Explicit legacy counts remain exact (1..11). stage_count:null discovers the
+ * complete native Reveal sequence, capped at 64 stages; its tablet is portrait
+ * 768x1024 (legacy 1024x768). Desktop 1440x900, phone 390x844 are unchanged.
+ * Optional expects_figure:boolean comes from trusted projected scene content;
+ * false permits formula/text-only scenes, never missing measurable main content.
+ * Real figures still require >=64x48 and >=90% visibility; teaching and footers
+ * require >=90% visibility. Visible footer/main overlap fails. No CSS injection.
+ * result.json retains {schema,ok,complete,job,browserVersion,cases,errors}, raw
+ * rectangles and screenshots. Exit 0 only on complete green evidence. No ticket
+ * or signature authorizes export; the Python operator binds actual evidence.
  */
 'use strict';
 const fs = require('node:fs');
@@ -54,11 +46,14 @@ function readJob(file) {
   requireThat(Array.isArray(job.scenes) && job.scenes.length > 0, 'Missing scenes');
   const names = new Set(), runtime = new Set();
   for (const scene of job.scenes) {
-    keys(scene, ['scene_id', 'runtime_scene_id', 'stage_count']);
+    keys(scene, ['scene_id', 'runtime_scene_id', 'stage_count',
+      ...(Object.hasOwn(scene, 'expects_figure') ? ['expects_figure'] : [])]);
+    requireThat(!Object.hasOwn(scene, 'expects_figure') || typeof scene.expects_figure === 'boolean',
+      'Invalid projected figure expectation');
     requireThat(typeof scene.scene_id === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(scene.scene_id)
       && typeof scene.runtime_scene_id === 'string' && scene.runtime_scene_id.length > 0
       && scene.runtime_scene_id.length <= 512 && !/[\s\x00-\x1f]/.test(scene.runtime_scene_id)
-      && Number.isInteger(scene.stage_count) && scene.stage_count >= 1 && scene.stage_count <= 11
+      && (scene.stage_count === null || (Number.isInteger(scene.stage_count) && scene.stage_count >= 1 && scene.stage_count <= 11))
       && !names.has(scene.scene_id) && !runtime.has(scene.runtime_scene_id), 'Invalid or duplicate scene');
     names.add(scene.scene_id); runtime.add(scene.runtime_scene_id);
   }
@@ -83,11 +78,20 @@ function stageState(id) {
   const presentationSteps = svgFigures.filter(f => f.hasAttribute('data-presentation-step'))
     .map(f => Number(f.dataset.presentationStep));
   if ([...svgStages, ...presentationSteps].some(s => !Number.isInteger(s) || s < 0)) throw Error('Invalid authored SVG stage');
+  const hosts = [...slide.querySelectorAll('[data-presentation-step-count]')];
+  const counts = hosts.map(h => Number(h.dataset.presentationStepCount));
+  if (counts.some(n => !Number.isInteger(n) || n < 0)) throw Error('Invalid native step count');
+  const remaining = fragments.some(f => !f.classList.contains('visible'));
+  const hostsComplete = hosts.every((h, i) => Number(h.dataset.presentationStep ?? 0) >= counts[i]);
+  const ready = !!slide.closest('.reveal.ready');
+  // The actual Reveal fragments are the forward-navigation sequence. A stalled
+  // click cannot be mistaken for terminal while a native fragment/host remains.
   return { scene: slide.id, stage: Math.max(fragmentStage, 0, ...svgStages, ...presentationSteps),
-    fragmentStage, svgStages, presentationSteps };
+    fragmentStage, svgStages, presentationSteps, nativeStageCount: indices.length + 1,
+    ready, terminal: ready && !remaining && hostsComplete };
 }
 
-function measure(id) {
+function measure({ id, expectsFigure = true }) {
   const slide = [...document.querySelectorAll('section.present')].find(s => s.id === id);
   if (!slide) throw Error('Scene left during geometry measurement');
   const rect = r => ({ x: r.x, y: r.y, width: r.width, height: r.height });
@@ -111,13 +115,16 @@ function measure(id) {
   const uniqueRoots = elements => elements.filter(el => !elements.some(other => other !== el && other.contains(el)));
   const footers = uniqueRoots([...slide.querySelectorAll(footerSelector)]).filter(shown);
   const inFooter = el => !!el.closest(footerSelector);
-  const mainSelector = '[data-composition-region-container="main"], [data-composition-region="main"]';
-  // Native plots may lack a main wrapper; other figures must be in the main region.
-  const figures = uniqueRoots([...slide.querySelectorAll('figure, [data-block-kind="diagram"], [data-block-kind="visual"], .flow-diagram, .pcd-visual-layout-plot, svg')]
-    .filter(el => (el.matches('.pcd-visual-layout-plot') || el.closest(mainSelector)) && !inFooter(el)
-      && !(el.matches('svg') && el.closest('[aria-hidden="true"]')) && shown(el)));
-  const teaching = uniqueRoots([...slide.querySelectorAll('[data-teaching-content-role], [data-composition-region-container]:not([data-composition-region-container="footer"]) > [data-resource-id], [data-composition-region="main"]')]
+  // Native figure/components, never free-standing SVG teaching/category icons.
+  const figures = uniqueRoots([...slide.querySelectorAll('figure, [data-component-kind="visual"], .flow-diagram, .pcd-visual-layout-plot')]
+    .filter(el => !inFooter(el) && !el.closest('[aria-hidden="true"], [data-teaching-category]')
+      && shown(el)));
+  const teachingRoots = uniqueRoots([...slide.querySelectorAll('[data-teaching-content-role], [data-composition-region-container]:not([data-composition-region-container="footer"]) > [data-resource-id], [data-composition-region="main"], [data-component-kind="text"], [data-component-kind="info-surface"], [data-component-kind="data-surface"]')]
     .filter(el => !inFooter(el) && shown(el) && !figures.some(f => f === el || f.contains(el))));
+  // Measure nested formula components independently of a large group wrapper.
+  const formulas = [...slide.querySelectorAll('[data-component-kind="formula"], .math-block, .katex-display')]
+    .filter(el => !inFooter(el) && shown(el));
+  const teaching = [...new Set([...teachingRoots, ...formulas])];
   function record(el) {
     const raw = rect(el.getBoundingClientRect());
     let visible = intersect(raw, viewport);
@@ -145,7 +152,7 @@ function measure(id) {
   }));
   return {
     no_overlap: overlaps.length === 0 && footerRecords.every(r => r.visible_fraction >= 0.9),
-    usable_figure: figureRecords.length > 0
+    usable_figure: (expectsFigure ? figureRecords.length > 0 : teachingRecords.length > 0 || figureRecords.length > 0)
       && figureRecords.every(r => r.visible.width >= 64 && r.visible.height >= 48 && r.visible_fraction >= 0.9)
       && teachingRecords.every(r => r.visible_fraction >= 0.9),
     rectangles: { viewport, footers: footerRecords, figures: figureRecords, teaching: teachingRecords, overlaps },
@@ -155,6 +162,10 @@ function measure(id) {
 async function main() {
   const report = { schema: 1, ok: false, complete: false, job: null, browserVersion: null, cases: [], errors: [] };
   let browser, output;
+  const deadline = setTimeout(() => {
+    report.errors.push({ kind: 'runtime', message: 'Browser job deadline exceeded' });
+    if (browser) void browser.close().catch(() => {});
+  }, 240000);
   const save = () => {
     const text = JSON.stringify(report, null, 2) + '\n';
     if (output) fs.writeFileSync(path.join(output, 'result.json'), text);
@@ -172,14 +183,26 @@ async function main() {
     report.browserVersion = browser.version();
     for (const profile of report.job.profiles) {
       for (const scene of report.job.scenes) {
-        const context = await browser.newContext({ viewport: PROFILES[profile], reducedMotion: 'reduce' });
+        const viewport = scene.stage_count === null && profile === 'tablet'
+          ? { width: 768, height: 1024 } : PROFILES[profile];
+        const context = await browser.newContext({ viewport, reducedMotion: 'reduce' });
         const page = await context.newPage();
         page.setDefaultTimeout(10000);
         page.on('pageerror', error => report.errors.push({ kind: 'runtime', scene_id: scene.scene_id, profile, message: error.message }));
+        if (scene.stage_count === null) {
+          page.on('response', response => {
+            if (response.status() >= 400) report.errors.push({ kind: 'runtime', scene_id: scene.scene_id,
+              profile, message: `Preview asset HTTP ${response.status()}: ${response.url()}` });
+          });
+          page.on('requestfailed', request => report.errors.push({ kind: 'runtime', scene_id: scene.scene_id,
+            profile, message: `Preview request failed: ${request.url()}` }));
+        }
         // Preview is local; do not let an accidental remote redirect run code.
         await context.route('**/*', route => {
           const url = new URL(route.request().url());
-          if (['http:', 'https:'].includes(url.protocol) && !['localhost', '127.0.0.1', '[::1]'].includes(url.hostname)) {
+          if (['http:', 'https:'].includes(url.protocol)
+            && (!['localhost', '127.0.0.1', '[::1]'].includes(url.hostname)
+              || (scene.stage_count === null && url.origin !== new URL(report.job.url).origin))) {
             report.errors.push({ kind: 'navigation', message: 'Non-local request refused' });
             return route.abort();
           }
@@ -195,7 +218,9 @@ async function main() {
           await page.evaluate(() => Promise.all([...document.images].map(image => image.decode().catch(() => {}))));
           const initial = await page.evaluate(stageState, scene.runtime_scene_id);
           requireThat(initial.scene === scene.runtime_scene_id && initial.stage === 0, 'Initial stage zero unavailable');
-          for (let stage = 0; stage < scene.stage_count; stage++) {
+          const discover = scene.stage_count === null;
+          const stageLimit = discover ? 64 : scene.stage_count;
+          for (let stage = 0; stage < stageLimit; stage++) {
             if (stage) await page.keyboard.press('ArrowRight');
             const deadline = Date.now() + 10000;
             while (true) {
@@ -209,29 +234,45 @@ async function main() {
             await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
             const actual = await page.evaluate(stageState, scene.runtime_scene_id);
             requireThat(actual.stage === stage, 'Unexpected native stage');
-            const geometry = await page.evaluate(measure, scene.runtime_scene_id);
+            if (discover) requireThat(actual.ready && actual.fragmentStage === stage,
+              'Stage is not backed by ready native Reveal markers');
+            const geometry = await page.evaluate(measure, { id: scene.runtime_scene_id,
+              expectsFigure: scene.expects_figure ?? true });
             const screenshot = `${profile}-${scene.scene_id}-${stage}.png`;
             await page.screenshot({ path: path.join(output, screenshot), fullPage: false });
             report.cases.push({ scene_id: scene.scene_id, profile, stage, ...geometry, actual, screenshot });
             save();
+            if (discover && actual.terminal) break;
+            requireThat(!discover || stage < stageLimit - 1, 'Native stage discovery limit reached before terminal');
           }
-          // Probe the next native move: a new stage in this scene is unexpected.
-          await page.keyboard.press('ArrowRight');
-          await page.waitForTimeout(500);
-          const after = await page.evaluate(stageState, scene.runtime_scene_id);
-          requireThat(after.scene !== scene.runtime_scene_id || after.stage === scene.stage_count - 1,
-            'Unexpected additional native stage');
+          if (!discover) {
+            // Legacy explicit counts remain exact, including the forward probe.
+            await page.keyboard.press('ArrowRight');
+            await page.waitForTimeout(500);
+            const after = await page.evaluate(stageState, scene.runtime_scene_id);
+            requireThat(after.scene !== scene.runtime_scene_id
+              || (after.stage === scene.stage_count - 1 && after.terminal),
+              'Unexpected additional native stage or missed forward command');
+          }
         } catch (error) {
           report.errors.push({ kind: 'stage-or-navigation', scene_id: scene.scene_id, profile, message: error.message });
         } finally { await context.close(); }
       }
     }
-    const expected = report.job.scenes.reduce((n, s) => n + s.stage_count, 0) * report.job.profiles.length;
-    report.complete = report.errors.length === 0 && report.cases.length === expected;
+    report.complete = report.errors.length === 0 && report.job.scenes.every(scene => {
+      const groups = report.job.profiles.map(profile => report.cases.filter(c =>
+        c.scene_id === scene.scene_id && c.profile === profile));
+      return groups.every(cases => cases.length > 0 && cases.every((c, i) => c.stage === i)
+        && (scene.stage_count === null
+          ? cases.at(-1).actual.terminal && cases.length === cases.at(-1).actual.nativeStageCount
+          : cases.length === scene.stage_count))
+        && groups.every(cases => cases.length === groups[0].length);
+    });
     report.ok = report.complete && report.cases.every(c => c.no_overlap && c.usable_figure);
   } catch (error) {
     report.errors.push({ kind: 'input-or-runner', message: error.message });
   } finally {
+    clearTimeout(deadline);
     if (browser) await browser.close().catch(error => {
       report.ok = report.complete = false;
       report.errors.push({ kind: 'runtime', message: error.message });
