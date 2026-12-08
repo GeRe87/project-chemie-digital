@@ -69,14 +69,16 @@ def affected_scenes(before, after):
 
 def expects_figure(scene):
     # Derived exclusively from the projected semantic payload; not a job bypass.
-    # Supporting logos/media must not turn a text/formula scene into a plot job.
+    # Supporting emphasis still permits a visible figure; links/audio do not.
     visual = {"diagram", "chart"}
     def walk(value):
         if isinstance(value, dict):
+            if value.get("disclosure", {}).get("mode", "initial") != "initial":
+                return False
             if value.get("kind") in visual:
                 return True
-            if value.get("kind") == "media-reference" and value.get("emphasis") != "supporting":
-                return True
+            if value.get("kind") == "media-reference":
+                return value.get("mediaType", "").startswith(("image/", "video/"))
             return any(walk(child) for child in value.values())
         return isinstance(value, list) and any(walk(child) for child in value)
     return walk(scene)
