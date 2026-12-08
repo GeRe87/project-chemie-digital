@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="3" data-teaching-stage-group="fit" data-teaching-stage-mode="exclusive">
+<title>The high-temperature observations total 816 and the low-temperature observations 624. Their difference is 192. Dividing by 24 gives the coefficient 8. Orthogonality gives the same division for each of the eight columns.</title>
+<g data-svg-stage="0" display="none">
+<text x="155.0" y="66" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="383.0" y="66" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">xT</text>
+<text x="611.0" y="66" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">Three observations (%)</text>
+<text x="839.0" y="66" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">Total</text>
+<line x1="41" y1="83" x2="953" y2="83" stroke="#697883" stroke-width="2" />
+<text x="155.0" y="102" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
+<text x="383.0" y="102" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="611.0" y="102" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">40 + 43 + 46</text>
+<text x="839.0" y="102" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">129</text>
+<line x1="41" y1="114" x2="953" y2="114" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="138" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
+<text x="383.0" y="138" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="611.0" y="138" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">44 + 47 + 50</text>
+<text x="839.0" y="138" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">141</text>
+<line x1="41" y1="150" x2="953" y2="150" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="174" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
+<text x="383.0" y="174" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="611.0" y="174" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">52 + 55 + 58</text>
+<text x="839.0" y="174" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">165</text>
+<line x1="41" y1="186" x2="953" y2="186" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="210" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
+<text x="383.0" y="210" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="611.0" y="210" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">72 + 75 + 78</text>
+<text x="839.0" y="210" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">225</text>
+<line x1="41" y1="222" x2="953" y2="222" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="246" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C5</text>
+<text x="383.0" y="246" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="611.0" y="246" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">46 + 49 + 52</text>
+<text x="839.0" y="246" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">147</text>
+<line x1="41" y1="258" x2="953" y2="258" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="282" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C6</text>
+<text x="383.0" y="282" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="611.0" y="282" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">58 + 61 + 64</text>
+<text x="839.0" y="282" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">183</text>
+<line x1="41" y1="294" x2="953" y2="294" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="318" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C7</text>
+<text x="383.0" y="318" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="611.0" y="318" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">58 + 61 + 64</text>
+<text x="839.0" y="318" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">183</text>
+<line x1="41" y1="330" x2="953" y2="330" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="354" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C8</text>
+<text x="383.0" y="354" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="611.0" y="354" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">86 + 89 + 92</text>
+<text x="839.0" y="354" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">267</text>
+</g>
+<g data-svg-stage="1" display="none">
+<text x="155.0" y="66" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="383.0" y="66" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">xT</text>
+<text x="611.0" y="66" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">Three observations (%)</text>
+<text x="839.0" y="66" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">Total</text>
+<line x1="41" y1="83" x2="953" y2="83" stroke="#697883" stroke-width="2" />
+<text x="155.0" y="102" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
+<text x="383.0" y="102" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="611.0" y="102" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">40 + 43 + 46</text>
+<text x="839.0" y="102" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">129</text>
+<line x1="41" y1="114" x2="953" y2="114" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="138" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
+<text x="383.0" y="138" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="611.0" y="138" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">44 + 47 + 50</text>
+<text x="839.0" y="138" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">141</text>
+<line x1="41" y1="150" x2="953" y2="150" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="174" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
+<text x="383.0" y="174" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="611.0" y="174" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">52 + 55 + 58</text>
+<text x="839.0" y="174" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">165</text>
+<line x1="41" y1="186" x2="953" y2="186" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="210" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
+<text x="383.0" y="210" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="611.0" y="210" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">72 + 75 + 78</text>
+<text x="839.0" y="210" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">225</text>
+<line x1="41" y1="222" x2="953" y2="222" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="246" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C5</text>
+<text x="383.0" y="246" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="611.0" y="246" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">46 + 49 + 52</text>
+<text x="839.0" y="246" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">147</text>
+<line x1="41" y1="258" x2="953" y2="258" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="282" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C6</text>
+<text x="383.0" y="282" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="611.0" y="282" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">58 + 61 + 64</text>
+<text x="839.0" y="282" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">183</text>
+<line x1="41" y1="294" x2="953" y2="294" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="318" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C7</text>
+<text x="383.0" y="318" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="611.0" y="318" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">58 + 61 + 64</text>
+<text x="839.0" y="318" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">183</text>
+<line x1="41" y1="330" x2="953" y2="330" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="354" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C8</text>
+<text x="383.0" y="354" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="611.0" y="354" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">86 + 89 + 92</text>
+<text x="839.0" y="354" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">267</text>
+<text x="500" y="423" font-size="23" text-anchor="middle" fill="#13677e" font-weight="700">High temperature totals 816 · low temperature totals 624</text>
+</g>
+<g data-svg-stage="2" display="none">
+<text x="155.0" y="66" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="383.0" y="66" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">xT</text>
+<text x="611.0" y="66" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">Three observations (%)</text>
+<text x="839.0" y="66" font-size="21" text-anchor="middle" fill="currentColor" font-weight="700">Total</text>
+<line x1="41" y1="83" x2="953" y2="83" stroke="#697883" stroke-width="2" />
+<text x="155.0" y="102" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
+<text x="383.0" y="102" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="611.0" y="102" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">40 + 43 + 46</text>
+<text x="839.0" y="102" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">129</text>
+<line x1="41" y1="114" x2="953" y2="114" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="138" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
+<text x="383.0" y="138" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="611.0" y="138" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">44 + 47 + 50</text>
+<text x="839.0" y="138" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">141</text>
+<line x1="41" y1="150" x2="953" y2="150" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="174" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
+<text x="383.0" y="174" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="611.0" y="174" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">52 + 55 + 58</text>
+<text x="839.0" y="174" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">165</text>
+<line x1="41" y1="186" x2="953" y2="186" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="210" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
+<text x="383.0" y="210" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="611.0" y="210" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">72 + 75 + 78</text>
+<text x="839.0" y="210" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">225</text>
+<line x1="41" y1="222" x2="953" y2="222" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="246" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C5</text>
+<text x="383.0" y="246" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="611.0" y="246" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">46 + 49 + 52</text>
+<text x="839.0" y="246" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">147</text>
+<line x1="41" y1="258" x2="953" y2="258" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="282" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C6</text>
+<text x="383.0" y="282" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="611.0" y="282" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">58 + 61 + 64</text>
+<text x="839.0" y="282" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">183</text>
+<line x1="41" y1="294" x2="953" y2="294" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="318" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C7</text>
+<text x="383.0" y="318" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="611.0" y="318" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">58 + 61 + 64</text>
+<text x="839.0" y="318" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">183</text>
+<line x1="41" y1="330" x2="953" y2="330" stroke="#697883" stroke-width="1" />
+<text x="155.0" y="354" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">C8</text>
+<text x="383.0" y="354" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="611.0" y="354" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">86 + 89 + 92</text>
+<text x="839.0" y="354" font-size="21" text-anchor="middle" fill="currentColor" font-weight="400">267</text>
+<text x="500" y="423" font-size="25" text-anchor="middle" fill="#a14518" font-weight="700">816 − 624 = 192     →     192 ÷ 24 = 8 pp per code unit</text>
+</g>
+<g data-svg-stage="3">
+<text x="196.0" y="65" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">Term</text>
+<text x="500.0" y="65" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">Signed total</text>
+<text x="804.0" y="65" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">Coefficient</text>
+<line x1="44" y1="82" x2="956" y2="82" stroke="#697883" stroke-width="2" />
+<text x="196.0" y="105" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">Intercept</text>
+<text x="500.0" y="105" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">1440</text>
+<text x="804.0" y="105" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">60</text>
+<line x1="44" y1="117" x2="956" y2="117" stroke="#697883" stroke-width="1" />
+<text x="196.0" y="145" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">Temperature</text>
+<text x="500.0" y="145" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">192</text>
+<text x="804.0" y="145" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">8</text>
+<line x1="44" y1="157" x2="956" y2="157" stroke="#697883" stroke-width="1" />
+<text x="196.0" y="185" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">Time</text>
+<text x="500.0" y="185" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">240</text>
+<text x="804.0" y="185" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">10</text>
+<line x1="44" y1="197" x2="956" y2="197" stroke="#697883" stroke-width="1" />
+<text x="196.0" y="225" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">pH</text>
+<text x="500.0" y="225" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">120</text>
+<text x="804.0" y="225" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">5</text>
+<line x1="44" y1="237" x2="956" y2="237" stroke="#697883" stroke-width="1" />
+<text x="196.0" y="265" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">T × t</text>
+<text x="500.0" y="265" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">96</text>
+<text x="804.0" y="265" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">4</text>
+<line x1="44" y1="277" x2="956" y2="277" stroke="#697883" stroke-width="1" />
+<text x="196.0" y="305" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">T × pH</text>
+<text x="500.0" y="305" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">48</text>
+<text x="804.0" y="305" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">2</text>
+<line x1="44" y1="317" x2="956" y2="317" stroke="#697883" stroke-width="1" />
+<text x="196.0" y="345" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">t × pH</text>
+<text x="500.0" y="345" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">0</text>
+<text x="804.0" y="345" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">0</text>
+<line x1="44" y1="357" x2="956" y2="357" stroke="#697883" stroke-width="1" />
+<text x="196.0" y="385" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">T × t × pH</text>
+<text x="500.0" y="385" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">0</text>
+<text x="804.0" y="385" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">0</text>
+<text x="500" y="460" font-size="24" text-anchor="middle" fill="#13677e" font-weight="700">24 observations · 8 model columns</text>
+</g>
+</svg>

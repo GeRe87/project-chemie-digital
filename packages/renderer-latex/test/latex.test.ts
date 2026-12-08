@@ -32,6 +32,10 @@ test('authored HTTPS reading references stay links rather than SVG assets in LaT
   assert(!scriptMedia(revised).some(block=>block.id==='reading-reference'));
   const tex=renderLatexScript(revised);
   assert.match(tex,/\\href\{https:\/\/www\.itl\.nist\.gov\/div898\/handbook\/eda\/section3\/eda353\.htm\}\{NIST reading\}/u);
+  assert.match(tex,/\\refstepcounter\{source\}[^\n]*NIST reading/u);
+  assert.equal((tex.match(/\\Needspace\{10cm\}/gu)??[]).length,
+    (renderLatexScript(script).match(/\\Needspace\{10cm\}/gu)??[]).length-1);
+  assert.equal(resolveScriptMaterialNumbers(revised).find(entry=>entry.material.id===material.id)?.category,'source');
   material.blocks[0].uri='https://example.org/}\\input{secret}';
   assert.throws(()=>renderLatexScript(revised),/safe HTTPS/u);
 });

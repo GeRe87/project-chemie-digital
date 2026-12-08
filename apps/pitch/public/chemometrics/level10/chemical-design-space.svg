@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="3" data-teaching-stage-group="chemical-design-space" data-teaching-stage-mode="exclusive">
+<title>Temperature alone spans a line of settings. Adding reaction time makes a region, and adding pH makes a volume. Each point is a feasible combination of controlled factors. A reactor run at a setting yields one measured response. Fit a mathematical model to measurements to predict the response at other settings.</title>
+<g data-svg-stage="0" display="none">
+<text x="48" y="47" font-size="34" text-anchor="start" fill="currentColor" font-weight="700">One factor</text>
+<text x="48" y="87" font-size="26" text-anchor="start" fill="currentColor" font-weight="400">Time and pH stay fixed.</text>
+<line x1="92" y1="322" x2="424" y2="322" stroke="#13677e" stroke-width="4" />
+<polygon points="424.0,322.0 412.0,317.0 412.0,327.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="235" y="364" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">Temperature</text>
+<g data-stage-motion="measure-focus">
+<circle cx="248" cy="322" r="13" fill="none" stroke="#a14518" stroke-width="3"/>
+</g>
+<circle cx="248" cy="322" r="9" fill="#a14518" />
+<text x="48" y="435" font-size="25" text-anchor="start" fill="currentColor" font-weight="700">Design space = feasible settings</text>
+<line x1="535" y1="42" x2="535" y2="434" stroke="#697883" stroke-width="1" />
+<g data-stage-motion="stage-note">
+<text x="565" y="78" font-size="27" text-anchor="start" fill="#13677e" font-weight="700">Factors we set</text>
+<text x="565" y="112" font-size="24" text-anchor="start" fill="currentColor" font-weight="400">x₁ Temperature</text>
+<text x="565" y="171" font-size="27" text-anchor="start" fill="currentColor" font-weight="700">Main-effects model</text>
+<text x="565" y="216" font-size="30" text-anchor="start" fill="#13677e" font-weight="700">ŷ = β₀ + β₁x₁</text>
+<text x="565" y="390" font-size="23" text-anchor="start" fill="#a14518" font-weight="700">ŷ Predicted reduction (%)</text>
+<text x="565" y="426" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">β₀ Baseline · other β Model weights</text>
+</g>
+</g>
+<g data-svg-stage="1" display="none">
+<text x="48" y="47" font-size="34" text-anchor="start" fill="currentColor" font-weight="700">Two factors</text>
+<text x="48" y="87" font-size="26" text-anchor="start" fill="currentColor" font-weight="400">Time varies too. pH stays fixed.</text>
+<g data-stage-motion="stage-note">
+<polygon points="92.0,322.0 386.0,322.0 488.0,245.0 194.0,245.0" fill="#13677e" stroke="#13677e" fill-opacity="0.14" stroke-opacity=".75" stroke-width="2"/>
+</g>
+<line x1="92" y1="322" x2="424" y2="322" stroke="#13677e" stroke-width="4" />
+<polygon points="424.0,322.0 412.0,317.0 412.0,327.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="235" y="364" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">Temperature</text>
+<line x1="92" y1="322" x2="194" y2="245" stroke="#5c3a98" stroke-width="4" />
+<polygon points="194.0,245.0 181.4,248.2 187.4,256.2" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="79" y="278" font-size="24" text-anchor="end" fill="#5c3a98" font-weight="700">Time</text>
+<g data-stage-motion="measure-focus">
+<circle cx="267" cy="290" r="13" fill="none" stroke="#a14518" stroke-width="3"/>
+</g>
+<circle cx="267" cy="290" r="9" fill="#a14518" />
+<text x="48" y="435" font-size="25" text-anchor="start" fill="currentColor" font-weight="700">Design space = feasible settings</text>
+<line x1="535" y1="42" x2="535" y2="434" stroke="#697883" stroke-width="1" />
+<g data-stage-motion="stage-note">
+<text x="565" y="78" font-size="27" text-anchor="start" fill="#13677e" font-weight="700">Factors we set</text>
+<text x="565" y="112" font-size="24" text-anchor="start" fill="currentColor" font-weight="400">x₁ Temperature · x₂ Time</text>
+<text x="565" y="171" font-size="27" text-anchor="start" fill="currentColor" font-weight="700">Main-effects model</text>
+<text x="565" y="216" font-size="30" text-anchor="start" fill="#13677e" font-weight="700">ŷ = β₀ + β₁x₁ + β₂x₂</text>
+<text x="565" y="263" font-size="30" text-anchor="start" fill="#5c3a98" font-weight="700">+ β₁₂x₁x₂</text>
+<text x="565" y="297" font-size="23" text-anchor="start" fill="currentColor" font-weight="400">If the temperature effect</text>
+<text x="565" y="327" font-size="23" text-anchor="start" fill="currentColor" font-weight="400">depends on reaction time</text>
+<text x="565" y="390" font-size="23" text-anchor="start" fill="#a14518" font-weight="700">ŷ Predicted reduction (%)</text>
+<text x="565" y="426" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">β₀ Baseline · other β Model weights</text>
+</g>
+</g>
+<g data-svg-stage="2" display="none">
+<text x="48" y="47" font-size="34" text-anchor="start" fill="currentColor" font-weight="700">Three factors</text>
+<text x="48" y="87" font-size="26" text-anchor="start" fill="currentColor" font-weight="400">pH adds a third input direction.</text>
+<polygon points="92.0,322.0 386.0,322.0 488.0,245.0 194.0,245.0" fill="#13677e" stroke="#13677e" fill-opacity="0.14" stroke-opacity=".75" stroke-width="2"/>
+<g data-stage-motion="stage-note">
+<polygon points="92.0,322.0 194.0,245.0 194.0,144.0 92.0,221.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.15" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="386.0,322.0 488.0,245.0 488.0,144.0 386.0,221.0" fill="#13677e" stroke="#13677e" fill-opacity="0.19" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="92.0,221.0 386.0,221.0 488.0,144.0 194.0,144.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.14" stroke-opacity=".75" stroke-width="2"/>
+<line x1="92" y1="322" x2="92" y2="221" stroke="#5c3a98" stroke-width="3" />
+<text x="55" y="215" font-size="24" text-anchor="middle" fill="#5c3a98" font-weight="700">pH</text>
+</g>
+<line x1="92" y1="322" x2="424" y2="322" stroke="#13677e" stroke-width="4" />
+<polygon points="424.0,322.0 412.0,317.0 412.0,327.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="235" y="364" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">Temperature</text>
+<line x1="92" y1="322" x2="194" y2="245" stroke="#5c3a98" stroke-width="4" />
+<polygon points="194.0,245.0 181.4,248.2 187.4,256.2" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="79" y="278" font-size="24" text-anchor="end" fill="#5c3a98" font-weight="700">Time</text>
+<g data-stage-motion="measure-focus">
+<circle cx="267" cy="234" r="13" fill="none" stroke="#a14518" stroke-width="3"/>
+</g>
+<circle cx="267" cy="234" r="9" fill="#a14518" />
+<text x="48" y="435" font-size="25" text-anchor="start" fill="currentColor" font-weight="700">Design space = feasible settings</text>
+<line x1="535" y1="42" x2="535" y2="434" stroke="#697883" stroke-width="1" />
+<g data-stage-motion="stage-note">
+<text x="565" y="78" font-size="27" text-anchor="start" fill="#13677e" font-weight="700">Factors we set</text>
+<text x="565" y="112" font-size="24" text-anchor="start" fill="currentColor" font-weight="400">x₁ Temperature · x₂ Time · x₃ pH</text>
+<text x="565" y="171" font-size="27" text-anchor="start" fill="currentColor" font-weight="700">Main-effects model</text>
+<text x="565" y="216" font-size="30" text-anchor="start" fill="#13677e" font-weight="700">ŷ = β₀ + β₁x₁ + β₂x₂ + β₃x₃</text>
+<text x="565" y="263" font-size="27" text-anchor="start" fill="#5c3a98" font-weight="700">+ β₁₂x₁x₂ + β₁₃x₁x₃ + β₂₃x₂x₃</text>
+<text x="565" y="301" font-size="27" text-anchor="start" fill="#5c3a98" font-weight="700">+ β₁₂₃x₁x₂x₃</text>
+<text x="565" y="337" font-size="23" text-anchor="start" fill="currentColor" font-weight="400">Possible pair and three-way terms</text>
+<text x="565" y="390" font-size="23" text-anchor="start" fill="#a14518" font-weight="700">ŷ Predicted reduction (%)</text>
+<text x="565" y="426" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">β₀ Baseline · other β Model weights</text>
+</g>
+</g>
+<g data-svg-stage="3">
+<text x="48" y="47" font-size="34" text-anchor="start" fill="currentColor" font-weight="700">Any number of factors</text>
+<text x="48" y="87" font-size="26" text-anchor="start" fill="currentColor" font-weight="400">A setting lists one value per factor.</text>
+<polygon points="92.0,322.0 386.0,322.0 488.0,245.0 194.0,245.0" fill="#13677e" stroke="#13677e" fill-opacity="0.14" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="92.0,322.0 194.0,245.0 194.0,144.0 92.0,221.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.15" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="386.0,322.0 488.0,245.0 488.0,144.0 386.0,221.0" fill="#13677e" stroke="#13677e" fill-opacity="0.19" stroke-opacity=".75" stroke-width="2"/>
+<polygon points="92.0,221.0 386.0,221.0 488.0,144.0 194.0,144.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="0.14" stroke-opacity=".75" stroke-width="2"/>
+<line x1="92" y1="322" x2="92" y2="221" stroke="#5c3a98" stroke-width="3" />
+<text x="55" y="215" font-size="24" text-anchor="middle" fill="#5c3a98" font-weight="700">pH</text>
+<line x1="92" y1="322" x2="424" y2="322" stroke="#13677e" stroke-width="4" />
+<polygon points="424.0,322.0 412.0,317.0 412.0,327.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="235" y="364" font-size="26" text-anchor="middle" fill="#13677e" font-weight="700">Temperature</text>
+<line x1="92" y1="322" x2="194" y2="245" stroke="#5c3a98" stroke-width="4" />
+<polygon points="194.0,245.0 181.4,248.2 187.4,256.2" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="79" y="278" font-size="24" text-anchor="end" fill="#5c3a98" font-weight="700">Time</text>
+<g data-stage-motion="measure-focus">
+<circle cx="267" cy="234" r="13" fill="none" stroke="#a14518" stroke-width="3"/>
+</g>
+<circle cx="267" cy="234" r="9" fill="#a14518" />
+<text x="48" y="435" font-size="25" text-anchor="start" fill="currentColor" font-weight="700">Design space = feasible settings</text>
+<line x1="535" y1="42" x2="535" y2="434" stroke="#697883" stroke-width="1" />
+<g data-stage-motion="stage-note">
+<text x="565" y="77" font-size="28" text-anchor="start" fill="currentColor" font-weight="700">Linear in the coefficients</text>
+<text x="565" y="136" font-size="30" text-anchor="start" fill="currentColor" font-weight="700">ŷ = β₀</text>
+<text x="565" y="188" font-size="30" text-anchor="start" fill="#13677e" font-weight="700">+ ∑ βᵢxᵢ</text>
+<text x="764" y="185" font-size="23" text-anchor="start" fill="#13677e" font-weight="400">Main effects</text>
+<text x="565" y="239" font-size="30" text-anchor="start" fill="#5c3a98" font-weight="700">+ ∑ βᵢⱼxᵢxⱼ</text>
+<text x="764" y="236" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="400">Distinct pairs</text>
+<text x="565" y="290" font-size="30" text-anchor="start" fill="#5c3a98" font-weight="700">+ …</text>
+<text x="764" y="287" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="400">Higher orders</text>
+<text x="565" y="351" font-size="23" text-anchor="start" fill="currentColor" font-weight="400">Fit β to measured reductions.</text>
+<text x="565" y="412" font-size="26" text-anchor="start" fill="currentColor" font-weight="700">Where should we measure?</text>
+</g>
+</g>
+</svg>

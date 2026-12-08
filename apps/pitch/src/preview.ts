@@ -677,6 +677,17 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
     }
 
     const compositionRegions = new Map<string, MinimalElement>();
+    const authoredFooterPlacement = scene.layout
+      ? composition.placements.find(placement => placement.region === "footer")
+      : undefined;
+    const hasReferences = scene.blocks.some(block => block.kind === "media-reference" && block.mediaType === "text/html");
+    let referenceRail: MinimalElement | undefined;
+    const createReferenceRail = (parent: MinimalElement): MinimalElement => {
+      const rail = dom.createElement("footer");
+      rail.className = "scene-references";
+      parent.appendChild(rail);
+      return rail;
+    };
     const definitionPairs = resolveDefinitionFormulaPairs(scene);
     const formulaUnits = resolveFormulaLegendUnits(scene);
     const formulaUnitByStart = new Map(formulaUnits.map(unit => [unit[0]!.id, unit]));
@@ -688,20 +699,25 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
     const embeddedFormulaIds = new Set(definitionPairs?.map(pair => pair.formula.id));
     let definitionCollection: MinimalElement | undefined;
     const compositionParent = (placement: RevealCompositionPlacement | undefined): MinimalElement => {
-      if (!placement || !shouldWrapRevealCompositionPlacement(composition, placement)) {
-        return section;
-      }
+      if (!placement) return section;
+      const isAuthoredFooter = Boolean(scene.layout && placement.region === "footer");
+      if (!isAuthoredFooter && !shouldWrapRevealCompositionPlacement(composition, placement)) return section;
       let region = compositionRegions.get(placement.region);
       if (!region) {
         region = dom.createElement("div");
         region.className = "pcd-composition-region";
         region.setAttribute("data-composition-region-container", placement.region);
         compositionRegions.set(placement.region, region);
-        section.appendChild(region);
+        if (isAuthoredFooter && scene.layout) {
+          region.setAttribute("data-authored-footer", "");
+          sourceAttributes(region, scene.layout.source);
+          if (hasReferences) referenceRail = createReferenceRail(region);
+        } else {
+          section.appendChild(region);
+        }
       }
       return region;
     };
-    let referenceRail: MinimalElement | undefined;
     let optionalContent: MinimalElement | undefined;
     let formulaSupportParent: MinimalElement | undefined;
     const optionalParent = (block:SceneBlock): MinimalElement => {
@@ -753,11 +769,8 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
         continue;
       }
       if (block.kind === "media-reference" && block.mediaType === "text/html") {
-        if (!referenceRail) {
-          referenceRail = dom.createElement("footer");
-          referenceRail.className = "scene-references";
-          section.appendChild(referenceRail);
-        }
+        if (!referenceRail && authoredFooterPlacement) compositionParent(authoredFooterPlacement);
+        referenceRail ??= createReferenceRail(section);
         appendBlock(referenceRail, dom, block, headingId);
         continue;
       }
@@ -815,7 +828,9 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
         badge.innerHTML = '<svg viewBox="0 0 120 34" aria-hidden="true"><path d="M14 10h11a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H14a2 2 0 0 1-2-2V12a2 2 0 0 1 2-2Zm2 0V8h7v2m-6 8 2 2 4-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="34" y="23" fill="currentColor" font-size="19" font-weight="700">Use case</text></svg>';
         rendered.appendChild(badge);
       }
-      if (blockId === lectureTakeawayId) rendered?.setAttribute("data-lecture-takeaway", "");
+      if (scene.layout ? scene.layout.footerBlockIds.includes(blockId) : blockId === lectureTakeawayId) {
+        rendered?.setAttribute("data-lecture-takeaway", "");
+      }
       if (formula && rendered) {
         definitionCollection = rendered;
         sourceAttributes(rendered, definitionPairs!.flatMap(pair => pair.card.source));
@@ -823,6 +838,8 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
         rendered.setAttribute("data-source-block-ids", definitionPairs!.map(pair => pair.card.id).join(" "));
       }
     }
+    const authoredFooter = scene.layout ? compositionRegions.get("footer") : undefined;
+    if (authoredFooter) section.appendChild(authoredFooter);
     if (semanticGraphCompanion) {
       const graphHost = dom.createElement("div");
       graphHost.className = "d3-scene-knowledge-host";

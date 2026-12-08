@@ -150,6 +150,27 @@ apps/pitch/src/generated/canonical-runtime.json
 
 A no-op draft therefore compiles to the same semantic `SceneDocument` as the canonical Dataset.
 
+### Place teaching statements in a slide footer
+
+To place teaching statements below the main content, add `cd:footerItem`
+statements in the named layout graph that matches the selected path graph. For example, use
+`graph/layout/level10-doe-i` for `graph/paths/level10-doe-i`.
+
+```trig
+<https://w3id.org/project-chemie-digital/graph/layout/level10-doe-i> {
+  ex:l10-scene-title cd:footerItem ex:l10-item-title-question, ex:l10-item-title-answer .
+}
+```
+
+Each object is an existing `StatementRole` item selected by the scene. The
+scene items supply order and reveal stages. The path supplies didactic roles,
+and the selected resources supply text. For an In essence box, assign
+`cd:teachingTakeaway` to the resource on the path step. Use `cd:answerResource`
+for a bound answer. The renderer keeps references above the footer items and
+uses the same footer for a single box or several staged boxes. A teaching
+statement that belongs next to the visual can keep its existing position.
+Slides without a declared footer use their inferred composition.
+
 ## 5. Prepare a review-only promotion bundle
 
 For a conforming, non-stale candidate:

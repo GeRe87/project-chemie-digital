@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="units" data-teaching-stage-mode="exclusive">
+<title>The same displacement spans ten kelvin and one code unit. At 20 minutes and pH 7, ten kelvin raises the prediction by eight percentage points and twenty kelvin raises it by sixteen.</title>
+<g data-svg-stage="0" display="none">
+<text x="46" y="181" font-size="28" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="248" y1="173" x2="803" y2="173" stroke="#13677e" stroke-width="4" />
+<line x1="264" y1="163" x2="264" y2="183" stroke="#13677e" stroke-width="3" />
+<text x="264" y="150" font-size="24" text-anchor="middle" fill="#13677e" font-weight="700">20 °C</text>
+<text x="264" y="212" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">−1</text>
+<line x1="520" y1="163" x2="520" y2="183" stroke="#13677e" stroke-width="3" />
+<text x="520" y="150" font-size="24" text-anchor="middle" fill="#13677e" font-weight="700">30 °C</text>
+<text x="520" y="212" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">0</text>
+<line x1="776" y1="163" x2="776" y2="183" stroke="#13677e" stroke-width="3" />
+<text x="776" y="150" font-size="24" text-anchor="middle" fill="#13677e" font-weight="700">40 °C</text>
+<text x="776" y="212" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">+1</text>
+<line x1="520" y1="249" x2="776" y2="249" stroke="#13677e" stroke-width="3" />
+<polygon points="776.0,249.0 764.0,244.0 764.0,254.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="650" y="292" font-size="27" text-anchor="middle" fill="#13677e" font-weight="400">10 K ↔ 1 code unit</text>
+</g>
+<g data-svg-stage="1">
+<text x="500" y="77" font-size="28" text-anchor="middle" fill="#5c3a98" font-weight="700">At t = 20 min, pH = 7</text>
+<text x="46" y="181" font-size="28" text-anchor="start" fill="#13677e" font-weight="700">T</text>
+<line x1="248" y1="173" x2="803" y2="173" stroke="#13677e" stroke-width="4" />
+<line x1="264" y1="163" x2="264" y2="183" stroke="#13677e" stroke-width="3" />
+<text x="264" y="150" font-size="24" text-anchor="middle" fill="#13677e" font-weight="700">20 °C</text>
+<text x="264" y="212" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">−1</text>
+<line x1="520" y1="163" x2="520" y2="183" stroke="#13677e" stroke-width="3" />
+<text x="520" y="150" font-size="24" text-anchor="middle" fill="#13677e" font-weight="700">30 °C</text>
+<text x="520" y="212" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">0</text>
+<line x1="776" y1="163" x2="776" y2="183" stroke="#13677e" stroke-width="3" />
+<text x="776" y="150" font-size="24" text-anchor="middle" fill="#13677e" font-weight="700">40 °C</text>
+<text x="776" y="212" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">+1</text>
+<line x1="520" y1="249" x2="776" y2="249" stroke="#13677e" stroke-width="3" />
+<polygon points="776.0,249.0 764.0,244.0 764.0,254.0" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="650" y="292" font-size="27" text-anchor="middle" fill="#13677e" font-weight="400">10 K ↔ 1 code unit ↔ +8 pp</text>
+<line x1="264" y1="355" x2="776" y2="355" stroke="#5c3a98" stroke-width="3" />
+<polygon points="776.0,355.0 764.0,350.0 764.0,360.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<text x="520" y="405" font-size="27" text-anchor="middle" fill="#5c3a98" font-weight="400">20 K ↔ 2 code units ↔ +16 pp</text>
+</g>
+</svg>

@@ -691,6 +691,28 @@ function inferEvidencePracticeGrid(body: readonly SceneBlock[], heading: SceneBl
  * relation evidence; resource equality is used only to resolve that evidence.
  */
 export function inferRevealCompositionPlan(scene: Scene): RevealCompositionPlan {
+  const inferred = inferBodyCompositionPlan(scene);
+  if (!scene.layout) return inferred;
+
+  const footerIds = new Set(scene.layout.footerBlockIds);
+  const blocks = orderedBlocks(scene).filter(block => !(block.kind === "media-reference" && block.mediaType === "text/html"));
+  const footer = blocks.filter(block => footerIds.has(block.id));
+  const content = blocks.filter(block => !footerIds.has(block.id));
+  const heading = isHeading(content[0]) ? content[0] : undefined;
+  const body = heading ? content.slice(1) : content;
+  const visual = body[0];
+  const singleVisual = body.length === 1 && visual && (visual.kind === "diagram" || visual.kind === "chart"
+    || (visual.kind === "media-reference" && visual.mediaType?.startsWith("image/")));
+  const plan: RevealCompositionPlan = singleVisual && inferred.kind !== "visual-stage"
+    ? { kind: "visual-stage", profile: "diagram", mainCount: 1,
+        placements: [...placementsWithHeading(heading), placement(visual, "main", 0)] }
+    : inferred;
+  const bodyPlacements = plan.placements.filter(item => !footerIds.has(item.blockId));
+  const footerOffset = bodyPlacements.filter(item => item.region === "footer").length;
+  return { ...plan, placements: [...bodyPlacements, ...footer.map((block, index) => placement(block, "footer", index + footerOffset))] };
+}
+
+function inferBodyCompositionPlan(scene: Scene): RevealCompositionPlan {
   const blocks = orderedBlocks(scene).filter(block=>block.disclosure?.mode!=="optional"&&!(block.kind==="media-reference"&&block.mediaType==="text/html"));
   if (blocks.length === 0) return { kind: "stack", placements: [], mainCount: 0 };
 

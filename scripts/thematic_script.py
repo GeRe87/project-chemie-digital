@@ -80,7 +80,21 @@ def compile_thematic_scripts(dataset, documents, bindings):
             if question:
                 if target:
                     answer_step = next(iter(target))
-                    if positions.get(answer_step, -1) <= index or step_objects(answer_step, CD.answersGuidingQuestion) != question:
+                    if answer_step == step:
+                        answers = step_objects(step, CD.answerResource)
+                        scenes = step_objects(step, CD.usesScene)
+                        disclosures = {
+                            (str(absolute(source['resourceId'])), block.get('disclosure', {}).get('mode'))
+                            for scene in scenes
+                            for block in walk_script_blocks(scenes_by_resource.get(str(scene), {}).get('blocks', []))
+                            for source in block.get('source', [])
+                        }
+                        if (len(scenes) != 1 or len(answers) != 1 or answers == question
+                            or step_objects(step, CD.answersGuidingQuestion) != question
+                            or (str(next(iter(question))), 'initial') not in disclosures
+                            or (str(next(iter(answers))), 'progressive') not in disclosures):
+                            raise ValueError('A same-step answer requires an initial question and staged answer on the same scene')
+                    elif positions.get(answer_step, -1) <= index or step_objects(answer_step, CD.answersGuidingQuestion) != question:
                         raise ValueError('Explicit answer step must follow its guiding question in the same selected path')
                 elif len(question)!=1 or index+1>=len(steps) or step_objects(steps[index+1],CD.answersGuidingQuestion)!=question:
                     raise ValueError('Guiding question must be answered in the immediately following selected path step')

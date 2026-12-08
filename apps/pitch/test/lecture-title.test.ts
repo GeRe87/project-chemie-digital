@@ -43,6 +43,15 @@ test("generated lecture title uses the shared heading-only layout without a cour
     constructor(tagName:string){this.tagName=tagName;}
     get ownerDocument(){return {createElement:(tag:string)=>new Element(tag)};}
     setAttribute(name:string,value:string){this.attributes.set(name,value);}
+    querySelector(selector:string){
+      if(selector===':scope > [data-teaching-category="cd:TitleSlide"]'){
+        return this.children.find(node=>node.dataset.teachingCategory==='cd:TitleSlide');
+      }
+      if(selector==='[data-composition-region="heading"]'){
+        return this.children.find(node=>node.dataset.compositionRegion==='heading');
+      }
+      return undefined;
+    }
     append(...nodes:Element[]){for(const node of nodes){node.parent=this;this.children.push(node);}}
     before(node:Element){node.parent=this.parent;this.parent!.children.splice(this.parent!.children.indexOf(this),0,node);}
     remove(){if(this.parent)this.parent.children=this.parent.children.filter(node=>node!==this);}
@@ -60,4 +69,13 @@ test("generated lecture title uses the shared heading-only layout without a cour
   assert.equal(cover.children[0]!.textContent,"Quantiles & Statistical Moments");
   assert.equal(root.children[1],first);
   unmount();assert.deepEqual(root.children,[first]);
+  const marker=new Element("span"),heading=new Element("h2");
+  marker.dataset.teachingCategory="cd:TitleSlide";
+  heading.dataset.compositionRegion="heading";
+  heading.textContent=title.title;
+  first.append(heading,marker);
+  const unmountAuthored=prependLectureTitle(root as unknown as HTMLElement,document,title);
+  assert.deepEqual(root.children,[first],"the authored cover already has the exact lecture title");
+  unmountAuthored();
+  assert.deepEqual(root.children,[first]);
 });

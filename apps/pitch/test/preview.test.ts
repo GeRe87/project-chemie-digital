@@ -20,6 +20,54 @@ class FakeElement implements MinimalElement {
   setAttribute(name: string, value: string): void { this.attributes.set(name, value); }
 }
 
+test("authored footer keeps references before one or several teaching statements", () => {
+  const source = [{ resourceId: "urn:source" }];
+  const heading = { id: "heading", kind: "prose", text: "Experiment", source, intent: { kind: "introduce" } } as const;
+  const image = { id: "image", kind: "media-reference", mediaType: "image/svg+xml", uri: "/figure.svg", alternativeText: "Diagram", source } as const;
+  const reference = { id: "reference", kind: "media-reference", mediaType: "text/html", uri: "https://example.org/ref", alternativeText: "Reference", source } as const;
+  const question = { id: "question", kind: "prose", text: "What changes?", source, intent: { kind: "explain" } } as const;
+  const answer = { ...question, id: "answer", text: "The signal increases.",
+    disclosure: { mode: "progressive", order: 4, step: 3, triggerResourceId: "urn:source" } } as const;
+  for (const footerBlocks of [[question], [question, answer]]) {
+    const root = new FakeElement();
+    const blocks = [heading, image, ...footerBlocks, reference];
+    const layout = { footerBlockIds: footerBlocks.map(block => block.id), source };
+    mountSceneDocuments({ root, createElement: () => new FakeElement() }, [{
+      version: "1.14", id: "doc", sourcePathId: "urn:path",
+      scenes: [{ id: "scene", source, layout, blocks, readingOrder: blocks.map(block => block.id) }],
+    }]);
+    const footer = root.children[0]!.children.find(child => child.attributes.has("data-authored-footer"))!;
+    assert.equal(footer.children[0]!.className, "scene-references");
+    assert.deepEqual(footer.children.slice(1).map(child => child.textContent), footerBlocks.map(block => block.text));
+    assert.equal(footer.children.length, footerBlocks.length + 1);
+    if (footerBlocks.length === 2) {
+      assert.equal(footer.children[2]!.attributes.get("data-presentation-disclosure-step"), "3");
+    }
+  }
+});
+
+test("authored footer keeps a formula and visual in the existing composition", () => {
+  const source = [{ resourceId: "urn:source" }];
+  const blocks = [
+    { id: "heading", kind: "prose", text: "Result", source, intent: { kind: "introduce" } },
+    { id: "image", kind: "media-reference", mediaType: "image/svg+xml", uri: "/figure.svg", alternativeText: "Diagram", source },
+    { id: "formula", kind: "math", expression: "x", spokenText: "x", source },
+    { id: "takeaway", kind: "prose", text: "The result increases.", source, intent: { kind: "explain" } },
+  ] as const;
+  const scene = { id: "scene", source, blocks, readingOrder: blocks.map(block => block.id) };
+  const doc = { version: "1.14", id: "doc", sourcePathId: "urn:path" } as const;
+  const render = (layout?: { footerBlockIds: string[]; source: typeof source }) => {
+    const root = new FakeElement();
+    mountSceneDocuments({ root, createElement: () => new FakeElement() }, [{ ...doc, scenes: [{ ...scene, layout }] }]);
+    return root.children[0]!;
+  };
+  const original = render();
+  const authored = render({ footerBlockIds: ["takeaway"], source });
+  assert.equal(authored.attributes.get("data-composition-profile"), original.attributes.get("data-composition-profile"));
+  assert.equal(authored.attributes.get("data-composition-main-count"), original.attributes.get("data-composition-main-count"));
+  assert.equal(authored.children.at(-1)?.children[0]?.textContent, "The result increases.");
+});
+
 test("symbol legends start collapsed under one keyboard-native Symbols control", () => {
   const source=[{resourceId:"urn:symbol",relationPath:"cd:presentationDefinition"}];
   const block={id:"legend",kind:"definition-list" as const,source,entries:[{id:"z",symbol:true,expression:"z",term:"standardized value",description:"- z: concrete standardized value.\n- Unitless; not a probability.",explanation:"Longer authored context, kept separately.",source}]};

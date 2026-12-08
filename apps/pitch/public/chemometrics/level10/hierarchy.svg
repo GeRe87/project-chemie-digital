@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif">
+<title>The individual intervals point to temperature by time and temperature by pH. If these terms are retained, their parent main effects stay in the model.</title>
+<text x="133" y="128" font-size="29" text-anchor="start" fill="#13677e" font-weight="700">Temperature × time</text>
+<text x="133" y="279" font-size="29" text-anchor="start" fill="#5c3a98" font-weight="700">Temperature × pH</text>
+<line x1="473" y1="120" x2="566" y2="156" stroke="#13677e" stroke-width="3" />
+<polygon points="566.0,156.0 556.6,147.0 553.0,156.3" fill="#13677e" stroke="#13677e" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<line x1="472" y1="271" x2="567" y2="231" stroke="#5c3a98" stroke-width="3" />
+<polygon points="567.0,231.0 554.0,231.0 557.9,240.3" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="574" y="121" width="373" height="129" rx="7" fill="#697883" fill-opacity="0.08" stroke="#697883" stroke-width="2"/>
+<text x="598" y="170" font-size="26" text-anchor="start" fill="currentColor" font-weight="700">Keep their parent terms</text>
+<text x="598" y="216" font-size="22" text-anchor="start" fill="#697883" font-weight="400">Temperature, time and pH</text>
+<text x="500" y="438" font-size="24" text-anchor="middle" fill="#13677e" font-weight="700">The joint F test says at least one interaction matters.</text>
+</svg>

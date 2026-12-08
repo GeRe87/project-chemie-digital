@@ -198,6 +198,11 @@ function derivationLatex(section:MathematicalDerivationSection):string {
     displayMath(step.to.expression)).join('\n')+'\n\\paragraph{Symbols}\n'+
     section.legend.map(legendEntryLatex).join('\n');
 }
+function webSourceLink(uri: string, title: string): string {
+  if (!/^https:\/\/[^\s<>"\\{}\x00-\x20]+$/u.test(uri)) throw new Error('LaTeX references require a safe HTTPS URL');
+  return `\\href{${latexText(uri)}}{${latexText(title)}}`;
+}
+
 function blockLatex(block:SceneBlock):string {
   switch(block.kind){
     case 'math':
@@ -209,8 +214,7 @@ function blockLatex(block:SceneBlock):string {
     case 'table':return table(block);
     case 'media-reference':
       if(block.mediaType==='text/html'){
-        if(!/^https:\/\/[^\s<>"\\{}\x00-\x20]+$/u.test(block.uri))throw new Error('LaTeX references require a safe HTTPS URL');
-        return `\\noindent\\href{${latexText(block.uri)}}{${latexText(block.alternativeText)}}\\par\n\\nolinkurl{${latexText(block.uri)}}\\par\n`;
+        return `\\noindent${webSourceLink(block.uri,block.alternativeText)}\\par\n\\nolinkurl{${latexText(block.uri)}}\\par\n`;
       }
       return `\\begin{center}\\includegraphics[width=\\linewidth,height=.62\\textheight,keepaspectratio]{${latexMediaFilename(block)}}\\end{center}\n`;
     case 'diagram':{
@@ -317,7 +321,7 @@ export function renderLatexScript(script:ThematicScript):string {
   if(script.version!=='1.1')throw new Error('LaTeX export requires captioned script 1.1');
   const numbered=resolveScriptMaterialNumbers(script);
   const byId=new Map(numbered.map(entry=>[entry.material.id!,entry]));
-  const names=script.language.startsWith('de')?{figure:'Abb.',equation:'Gl.',table:'Tabelle',listing:'Listing'}:{figure:'Fig.',equation:'Eq.',table:'Table',listing:'Listing'};
+  const names=script.language.startsWith('de')?{figure:'Abb.',equation:'Gl.',table:'Tabelle',listing:'Listing',source:'Quelle'}:{figure:'Fig.',equation:'Eq.',table:'Table',listing:'Listing',source:'Source'};
   const reference=(id:string)=>{
     const entry=byId.get(id);if(!entry)throw new Error('Unresolved LaTeX script reference');
     const label=latexLabel(id);return `\\hyperref[${label}]{${names[entry.category]}~\\ref*{${label}}}`;
@@ -340,6 +344,7 @@ export function renderLatexScript(script:ThematicScript):string {
 \usepackage{xurl}
 \newcounter{listing}
 \newcounter{scripttable}
+\newcounter{source}
 \definecolor{pcd1}{HTML}{005A78}
 \definecolor{pcd2}{HTML}{6B2CB1}
 \definecolor{pcd3}{HTML}{447766}
@@ -355,6 +360,11 @@ export function renderLatexScript(script:ThematicScript):string {
         if(item.kind==='prose')return prose(item.body,reference)+'\n\n';
         const material=item.material;
         const entry=byId.get(material.id!)!;const label=latexLabel(material.id!);
+        if(entry.category==='source'){
+          const block=material.blocks[0]!;
+          if(block.kind!=='media-reference')throw new Error('Expected a web source');
+          return `\\par\\noindent\\refstepcounter{source}\\label{${label}}\\textbf{${names.source}~\\ref*{${label}}.} ${webSourceLink(block.uri,block.alternativeText)}\\par\n`;
+        }
         const landscape=material.blocks.some(b=>b.kind==='chart'&&b.chartType==='observations'&&b.view==='moments');
         const longEquation=entry.category==='equation'&&material.blocks.some(b=>b.kind==='math'&&b.derivation);
         // A samepage environment still permits breaks between paragraphs of a
@@ -368,6 +378,6 @@ export function renderLatexScript(script:ThematicScript):string {
             ?`\\par\\noindent\\textbf{${script.language.startsWith('de')?'Symbole':'Symbols'}}\n\n`+
               block.entries.map(legendEntryLatex).join('\n\n')+'\n'
             :blockLatex(block)).join('\n')+(entry.category==='equation'&&!longEquation?'\n\\end{minipage}\\par':'')+'\n\\medskip\n'+(landscape?'\\end{landscape}\n':'');
-      }).join('\n')).join('\n\\clearpage\n')+
+      }).join('\n')).join(numbered.some(entry=>entry.category==='source')?'\n':'\n\\clearpage\n')+
     '\n\\end{document}\n';
 }

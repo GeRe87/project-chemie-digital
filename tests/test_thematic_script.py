@@ -6,6 +6,37 @@ from rdflib.namespace import DCTERMS
 from level5_test_support import rdf_dataset, runtime, EX, CD, BASE
 from thematic_script import compile_thematic_scripts
 
+class SameStepGuidingQuestionTests(unittest.TestCase):
+    def test_requires_an_initial_question_and_a_staged_answer(self):
+        dataset = Dataset()
+        graph = dataset.graph(URIRef(BASE + 'paths/question-fixture'))
+        path, step, scene = EX.path, EX.step, EX.scene
+        question, answer = EX.question, EX.answer
+        for triple in [
+            (path, CD.hasStep, step),
+            (step, CD.position, Literal(1)),
+            (step, CD.usesScene, scene),
+            (step, CD.guidingQuestion, question),
+            (step, CD.guidingQuestionAnswerStep, step),
+            (step, CD.answersGuidingQuestion, question),
+            (step, CD.answerResource, answer),
+            (scene, CD.hasSceneItem, EX.questionItem),
+            (scene, CD.hasSceneItem, EX.answerItem),
+            (EX.questionItem, CD.selectsResource, question),
+            (EX.answerItem, CD.selectsResource, answer),
+        ]:
+            graph.add(triple)
+        binding = dict(pathId=str(path), pathGraphId=str(graph.identifier), sceneDocumentId='test')
+        question_block = dict(source=[dict(resourceId='ex:question')], disclosure=dict(mode='initial'))
+        answer_block = dict(source=[dict(resourceId='ex:answer')], disclosure=dict(mode='progressive'))
+        document = dict(id='test', scenes=[dict(id='ex:scene--scene', blocks=[question_block, answer_block])])
+
+        self.assertEqual([], compile_thematic_scripts(dataset, [document], [binding]))
+        answer_block['disclosure']['mode'] = 'initial'
+        with self.assertRaisesRegex(ValueError, 'same-step answer requires'):
+            compile_thematic_scripts(dataset, [document], [binding])
+
+
 class ThematicScriptTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

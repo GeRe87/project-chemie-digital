@@ -1,0 +1,825 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/mathematics/level10-doe-i> {
+    ex:l10-formula-chemical-design-space a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "The prediction adds the intercept and main effects, and includes pairwise or higher-order products when the model calls for them."@en ;
+        dct:hasPart ex:l10-legend-chemical-design-space ;
+        cd:formulaLabel "Linear in the coefficients"@en ;
+        cd:hasSymbol ex:l10-symbol-chemical-design-space-1, ex:l10-symbol-chemical-design-space-2, ex:l10-symbol-chemical-design-space-3, ex:l10-symbol-chemical-design-space-4, ex:l10-symbol-chemical-design-space-5 ;
+        cd:latex "\\hat y=\\beta_0+\\sum_{i=1}^{k}\\beta_i x_i+\\sum_{1\\le i<j\\le k}\\beta_{ij}x_ix_j+\\cdots" .
+
+    ex:l10-legend-chemical-design-space a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-chemical-design-space-1, ex:l10-entry-chemical-design-space-2, ex:l10-entry-chemical-design-space-3, ex:l10-entry-chemical-design-space-4, ex:l10-entry-chemical-design-space-5 .
+
+    ex:l10-symbol-chemical-design-space-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Predicted concentration reduction, expressed as a percentage."@en ;
+        cd:mathNotation "\\hat y" ;
+        cd:symbol "\\hat y" .
+
+    ex:l10-entry-chemical-design-space-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-chemical-design-space-1 ;
+        skos:prefLabel "\\hat y"@en ;
+        cd:body "Predicted concentration reduction, expressed as a percentage."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-chemical-design-space-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Dimensionless coded factor settings. In the reactor example, x one is temperature, x two is reaction time and x three is pH."@en ;
+        cd:mathNotation "x_i,x_j" ;
+        cd:symbol "x_i,x_j" .
+
+    ex:l10-entry-chemical-design-space-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-chemical-design-space-2 ;
+        skos:prefLabel "x_i,x_j"@en ;
+        cd:body "Dimensionless coded factor settings. In the reactor example, x one is temperature, x two is reaction time and x three is pH."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-chemical-design-space-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Number of factors and their indices. The range i less than j counts each pair once."@en ;
+        cd:mathNotation "k,i,j" ;
+        cd:symbol "k,i,j" .
+
+    ex:l10-entry-chemical-design-space-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-chemical-design-space-3 ;
+        skos:prefLabel "k,i,j"@en ;
+        cd:body "Number of factors and their indices. The range i less than j counts each pair once."@en ;
+        cd:position 3 .
+
+    ex:l10-symbol-chemical-design-space-4 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Model coefficients for the intercept, each single factor and each pairwise product. The intercept predicts reduction in percent at zero codes. The other coefficients multiply dimensionless columns and contribute percentage points."@en ;
+        cd:mathNotation "\\beta_0,\\beta_i,\\beta_{ij}" ;
+        cd:symbol "\\beta_0,\\beta_i,\\beta_{ij}" .
+
+    ex:l10-entry-chemical-design-space-4 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-chemical-design-space-4 ;
+        skos:prefLabel "\\beta_0,\\beta_i,\\beta_{ij}"@en ;
+        cd:body "Model coefficients for the intercept, each single factor and each pairwise product. The intercept predicts reduction in percent at zero codes. The other coefficients multiply dimensionless columns and contribute percentage points."@en ;
+        cd:position 4 .
+
+    ex:l10-symbol-chemical-design-space-5 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Add the terms. The sums collect all main terms and all distinct pairs in this template. Multiplication forms each interaction column. The dots allow higher-order products, if included."@en ;
+        cd:mathNotation "+,\\sum,x_i x_j,\\ldots" ;
+        cd:symbol "+,\\sum,x_i x_j,\\ldots" .
+
+    ex:l10-entry-chemical-design-space-5 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-chemical-design-space-5 ;
+        skos:prefLabel "+,\\sum,x_i x_j,\\ldots"@en ;
+        cd:body "Add the terms. The sums collect all main terms and all distinct pairs in this template. Multiplication forms each interaction column. The dots allow higher-order products, if included."@en ;
+        cd:position 5 .
+
+    ex:l10-formula-line a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "The fitted line starts at sixty percent at thirty degrees and changes by eight tenths of a point per kelvin."@en ;
+        dct:hasPart ex:l10-legend-line ;
+        cd:formulaLabel "A fitted response on the middle-time slice"@en ;
+        cd:hasSymbol ex:l10-symbol-line-1, ex:l10-symbol-line-2, ex:l10-symbol-line-3 ;
+        cd:latex "\\widehat R=60+0.8(T-30)" .
+
+    ex:l10-legend-line a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-line-1, ex:l10-entry-line-2, ex:l10-entry-line-3 .
+
+    ex:l10-symbol-line-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Fitted concentration reduction in percent at 20 min and pH 7."@en ;
+        cd:mathNotation "\\widehat R" ;
+        cd:symbol "\\widehat R" .
+
+    ex:l10-entry-line-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-line-1 ;
+        skos:prefLabel "\\widehat R"@en ;
+        cd:body "Fitted concentration reduction in percent at 20 min and pH 7."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-line-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Temperature entered numerically in degrees Celsius. T minus 30 is the temperature difference in kelvin."@en ;
+        cd:mathNotation "T" ;
+        cd:symbol "T" .
+
+    ex:l10-entry-line-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-line-2 ;
+        skos:prefLabel "T"@en ;
+        cd:body "Temperature entered numerically in degrees Celsius. T minus 30 is the temperature difference in kelvin."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-line-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Fitted baseline of 60 percent at 30 degrees and slope 0.8 percentage points per kelvin."@en ;
+        cd:mathNotation "60,0.8" ;
+        cd:symbol "60,0.8" .
+
+    ex:l10-entry-line-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-line-3 ;
+        skos:prefLabel "60,0.8"@en ;
+        cd:body "Fitted baseline of 60 percent at 30 degrees and slope 0.8 percentage points per kelvin."@en ;
+        cd:position 3 .
+
+    ex:l10-formula-interaction a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "The response adds a baseline, both main effects and their coded product."@en ;
+        dct:hasPart ex:l10-legend-interaction ;
+        cd:formulaLabel "A product term changes a slice slope"@en ;
+        cd:hasSymbol ex:l10-symbol-interaction-1, ex:l10-symbol-interaction-2, ex:l10-symbol-interaction-3 ;
+        cd:latex "\\widehat R=b_0+b_Tx_T+b_tx_t+b_{Tt}x_Tx_t" .
+
+    ex:l10-legend-interaction a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-interaction-1, ex:l10-entry-interaction-2, ex:l10-entry-interaction-3 .
+
+    ex:l10-symbol-interaction-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Fitted reduction as percent."@en ;
+        cd:mathNotation "\\widehat R" ;
+        cd:symbol "\\widehat R" .
+
+    ex:l10-entry-interaction-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-interaction-1 ;
+        skos:prefLabel "\\widehat R"@en ;
+        cd:body "Fitted reduction as percent."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-interaction-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Dimensionless codes for the temperature and time settings. Subscripts T and t distinguish the controlled factors."@en ;
+        cd:mathNotation "x_T,x_t" ;
+        cd:symbol "x_T,x_t" .
+
+    ex:l10-entry-interaction-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-interaction-2 ;
+        skos:prefLabel "x_T,x_t"@en ;
+        cd:body "Dimensionless codes for the temperature and time settings. Subscripts T and t distinguish the controlled factors."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-interaction-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Estimated baseline in percent and the temperature, time and product coefficients in percentage points per unit of the corresponding model column."@en ;
+        cd:mathNotation "b_0,b_T,b_t,b_{Tt}" ;
+        cd:symbol "b_0,b_T,b_t,b_{Tt}" .
+
+    ex:l10-entry-interaction-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-interaction-3 ;
+        skos:prefLabel "b_0,b_T,b_t,b_{Tt}"@en ;
+        cd:body "Estimated baseline in percent and the temperature, time and product coefficients in percentage points per unit of the corresponding model column."@en ;
+        cd:position 3 .
+
+    ex:l10-formula-centre-plan a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Take one run at each low-high combination, then add three independent runs at the common centre."@en ;
+        dct:hasPart ex:l10-legend-centre-plan ;
+        cd:formulaLabel "Run allocation for a two-level factorial"@en ;
+        cd:hasSymbol ex:l10-symbol-centre-plan-1, ex:l10-symbol-centre-plan-2, ex:l10-symbol-centre-plan-3, ex:l10-symbol-centre-plan-4 ;
+        cd:latex "n=2^k+3" .
+
+    ex:l10-legend-centre-plan a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-centre-plan-1, ex:l10-entry-centre-plan-2, ex:l10-entry-centre-plan-3, ex:l10-entry-centre-plan-4 .
+
+    ex:l10-symbol-centre-plan-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Total number of independent experimental runs."@en ;
+        cd:mathNotation "n" ;
+        cd:symbol "n" .
+
+    ex:l10-entry-centre-plan-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-centre-plan-1 ;
+        skos:prefLabel "n"@en ;
+        cd:body "Total number of independent experimental runs."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-centre-plan-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Number of factors crossed at two levels each."@en ;
+        cd:mathNotation "k" ;
+        cd:symbol "k" .
+
+    ex:l10-entry-centre-plan-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-centre-plan-2 ;
+        skos:prefLabel "k"@en ;
+        cd:body "Number of factors crossed at two levels each."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-centre-plan-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Two levels per factor, low and high. The power counts all distinct combinations."@en ;
+        cd:mathNotation "2" ;
+        cd:symbol "2" .
+
+    ex:l10-entry-centre-plan-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-centre-plan-3 ;
+        skos:prefLabel "2"@en ;
+        cd:body "Two levels per factor, low and high. The power counts all distinct combinations."@en ;
+        cd:position 3 .
+
+    ex:l10-symbol-centre-plan-4 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "The chosen number of independent runs at the same centre setting. The plus sign adds them to the corner runs."@en ;
+        cd:mathNotation "3" ;
+        cd:symbol "3" .
+
+    ex:l10-entry-centre-plan-4 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-centre-plan-4 ;
+        skos:prefLabel "3"@en ;
+        cd:body "The chosen number of independent runs at the same centre setting. The plus sign adds them to the corner runs."@en ;
+        cd:position 4 .
+
+    ex:l10-formula-coding a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Subtract the midpoint and divide by half the range."@en ;
+        dct:hasPart ex:l10-legend-coding ;
+        cd:formulaLabel "Code each setting by its half-span"@en ;
+        cd:hasSymbol ex:l10-symbol-coding-1, ex:l10-symbol-coding-2, ex:l10-symbol-coding-3 ;
+        cd:latex "x_j=\\frac{z_j-z_{j,0}}{d_j},\\qquad d_j=\\frac{z_{j,+}-z_{j,-}}{2}" .
+
+    ex:l10-legend-coding a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-coding-1, ex:l10-entry-coding-2, ex:l10-entry-coding-3 .
+
+    ex:l10-symbol-coding-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Selects the factor: temperature, time or pH."@en ;
+        cd:mathNotation "j" ;
+        cd:symbol "j" .
+
+    ex:l10-entry-coding-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-coding-1 ;
+        skos:prefLabel "j"@en ;
+        cd:body "Selects the factor: temperature, time or pH."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-coding-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Setting, midpoint, high and low values of the factor. Differences use K, min or pH units."@en ;
+        cd:mathNotation "z_j,z_{j,0},z_{j,+},z_{j,-}" ;
+        cd:symbol "z_j,z_{j,0},z_{j,+},z_{j,-}" .
+
+    ex:l10-entry-coding-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-coding-2 ;
+        skos:prefLabel "z_j,z_{j,0},z_{j,+},z_{j,-}"@en ;
+        cd:body "Setting, midpoint, high and low values of the factor. Differences use K, min or pH units."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-coding-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Half-span of the factor and corresponding dimensionless code. The divisor two takes half the range."@en ;
+        cd:mathNotation "d_j,x_j" ;
+        cd:symbol "d_j,x_j" .
+
+    ex:l10-entry-coding-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-coding-3 ;
+        skos:prefLabel "d_j,x_j"@en ;
+        cd:body "Half-span of the factor and corresponding dimensionless code. The divisor two takes half the range."@en ;
+        cd:position 3 .
+
+    ex:l10-formula-matrix a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Read the eight rows in standard order. Multiply the corresponding codes to form each interaction column."@en ;
+        dct:hasPart ex:l10-legend-matrix ;
+        cd:formulaLabel "Model matrix at the eight corners"@en ;
+        cd:hasSymbol ex:l10-symbol-matrix-1, ex:l10-symbol-matrix-2 ;
+        cd:latex "X_8=\\begin{pmatrix}1 & -1 & -1 & -1 & 1 & 1 & 1 & -1\\\\1 & 1 & -1 & -1 & -1 & -1 & 1 & 1\\\\1 & -1 & 1 & -1 & -1 & 1 & -1 & 1\\\\1 & 1 & 1 & -1 & 1 & -1 & -1 & -1\\\\1 & -1 & -1 & 1 & 1 & -1 & -1 & 1\\\\1 & 1 & -1 & 1 & -1 & 1 & -1 & -1\\\\1 & -1 & 1 & 1 & -1 & -1 & 1 & -1\\\\1 & 1 & 1 & 1 & 1 & 1 & 1 & 1\\end{pmatrix}" .
+
+    ex:l10-legend-matrix a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-matrix-1, ex:l10-entry-matrix-2 .
+
+    ex:l10-symbol-matrix-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Eight model rows C1 to C8. The first column is one in every row. Then come the three codes, their three pairwise products and the product of all three. Every corner row is used for three independent observations in the fit."@en ;
+        cd:mathNotation "X_8" ;
+        cd:symbol "X_8" .
+
+    ex:l10-entry-matrix-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-matrix-1 ;
+        skos:prefLabel "X_8"@en ;
+        cd:body "Eight model rows C1 to C8. The first column is one in every row. Then come the three codes, their three pairwise products and the product of all three. Every corner row is used for three independent observations in the fit."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-matrix-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Dimensionless codes for temperature, time and pH. Low is −1, midpoint is 0 and high is +1."@en ;
+        cd:mathNotation "x_T,x_t,x_{\\mathrm{pH}}" ;
+        cd:symbol "x_T,x_t,x_{\\mathrm{pH}}" .
+
+    ex:l10-entry-matrix-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-matrix-2 ;
+        skos:prefLabel "x_T,x_t,x_{\\mathrm{pH}}"@en ;
+        cd:body "Dimensionless codes for temperature, time and pH. Low is −1, midpoint is 0 and high is +1."@en ;
+        cd:position 2 .
+
+    ex:l10-formula-fit a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "The eight balanced columns have zero pairwise dot products and squared lengths of twenty-four. Divide each signed response total by twenty-four."@en ;
+        dct:hasPart ex:l10-legend-fit ;
+        cd:formulaLabel "Normal equation on the balanced corner design"@en ;
+        cd:hasSymbol ex:l10-symbol-fit-1, ex:l10-symbol-fit-2, ex:l10-symbol-fit-3 ;
+        cd:latex "X^{\\mathsf T}X=24I_8,\\qquad b=(X^{\\mathsf T}X)^{-1}X^{\\mathsf T}y" .
+
+    ex:l10-legend-fit a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-fit-1, ex:l10-entry-fit-2, ex:l10-entry-fit-3 .
+
+    ex:l10-symbol-fit-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "24 by 8 design matrix, its transpose and the eight-dimensional identity matrix. Inversion of the product scales by 1/24."@en ;
+        cd:mathNotation "X,X^{\\mathsf T},I_8" ;
+        cd:symbol "X,X^{\\mathsf T},I_8" .
+
+    ex:l10-entry-fit-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-fit-1 ;
+        skos:prefLabel "X,X^{\\mathsf T},I_8"@en ;
+        cd:body "24 by 8 design matrix, its transpose and the eight-dimensional identity matrix. Inversion of the product scales by 1/24."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-fit-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Column of 24 observed reductions in percent and column of eight coefficient estimates."@en ;
+        cd:mathNotation "y,b" ;
+        cd:symbol "y,b" .
+
+    ex:l10-entry-fit-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-fit-2 ;
+        skos:prefLabel "y,b"@en ;
+        cd:body "Column of 24 observed reductions in percent and column of eight coefficient estimates."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-fit-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Number of independent observations in the fit; the centre checks are held out."@en ;
+        cd:mathNotation "24" ;
+        cd:symbol "24" .
+
+    ex:l10-entry-fit-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-fit-3 ;
+        skos:prefLabel "24"@en ;
+        cd:body "Number of independent observations in the fit; the centre checks are held out."@en ;
+        cd:position 3 .
+
+    ex:l10-formula-prediction a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "The full fit also estimated the time by pH and three-way terms as zero. Evaluate this expression at all three C2 codes to get forty-seven percent."@en ;
+        dct:hasPart ex:l10-legend-prediction ;
+        cd:formulaLabel "Fitted reactor model in coded variables"@en ;
+        cd:hasSymbol ex:l10-symbol-prediction-1, ex:l10-symbol-prediction-2, ex:l10-symbol-prediction-3 ;
+        cd:latex "\\begin{aligned}\\widehat R={}&60+8x_T+10x_t+5x_{\\mathrm{pH}}\\\\&+4x_Tx_t+2x_Tx_{\\mathrm{pH}}\\end{aligned}" .
+
+    ex:l10-legend-prediction a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-prediction-1, ex:l10-entry-prediction-2, ex:l10-entry-prediction-3 .
+
+    ex:l10-symbol-prediction-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Fitted concentration reduction in percent. The intercept of 60 is the prediction at the common centre."@en ;
+        cd:mathNotation "\\widehat R" ;
+        cd:symbol "\\widehat R" .
+
+    ex:l10-entry-prediction-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-prediction-1 ;
+        skos:prefLabel "\\widehat R"@en ;
+        cd:body "Fitted concentration reduction in percent. The intercept of 60 is the prediction at the common centre."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-prediction-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Estimated coefficients in percentage points per unit change of their respective main-effect or product column."@en ;
+        cd:mathNotation "8,10,5,4,2" ;
+        cd:symbol "8,10,5,4,2" .
+
+    ex:l10-entry-prediction-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-prediction-2 ;
+        skos:prefLabel "8,10,5,4,2"@en ;
+        cd:body "Estimated coefficients in percentage points per unit change of their respective main-effect or product column."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-prediction-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Dimensionless codes for temperature, time and pH. Low is −1, midpoint is 0 and high is +1."@en ;
+        cd:mathNotation "x_T,x_t,x_{\\mathrm{pH}}" ;
+        cd:symbol "x_T,x_t,x_{\\mathrm{pH}}" .
+
+    ex:l10-entry-prediction-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-prediction-3 ;
+        skos:prefLabel "x_T,x_t,x_{\\mathrm{pH}}"@en ;
+        cd:body "Dimensionless codes for temperature, time and pH. Low is −1, midpoint is 0 and high is +1."@en ;
+        cd:position 3 .
+
+    ex:l10-formula-residuals a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Subtract fitted responses, square and sum residuals, and divide by residual degrees of freedom."@en ;
+        dct:hasPart ex:l10-legend-residuals ;
+        cd:formulaLabel "Residuals and the corner mean square"@en ;
+        cd:hasSymbol ex:l10-symbol-residuals-1, ex:l10-symbol-residuals-2, ex:l10-symbol-residuals-3, ex:l10-symbol-residuals-4 ;
+        cd:latex "e=y-Xb,\\qquad \\mathrm{SSE}=e^{\\mathsf T}e,\\qquad \\mathrm{MSE}=\\frac{\\mathrm{SSE}}{n-p}" .
+
+    ex:l10-legend-residuals a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-residuals-1, ex:l10-entry-residuals-2, ex:l10-entry-residuals-3, ex:l10-entry-residuals-4 .
+
+    ex:l10-symbol-residuals-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Residual column in pp, observed reductions and model predictions in percent."@en ;
+        cd:mathNotation "e,y,Xb" ;
+        cd:symbol "e,y,Xb" .
+
+    ex:l10-entry-residuals-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-residuals-1 ;
+        skos:prefLabel "e,y,Xb"@en ;
+        cd:body "Residual column in pp, observed reductions and model predictions in percent."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-residuals-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Residual sum of squares and mean square, both in squared percentage points."@en ;
+        cd:mathNotation "\\mathrm{SSE},\\mathrm{MSE}" ;
+        cd:symbol "\\mathrm{SSE},\\mathrm{MSE}" .
+
+    ex:l10-entry-residuals-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-residuals-2 ;
+        skos:prefLabel "\\mathrm{SSE},\\mathrm{MSE}"@en ;
+        cd:body "Residual sum of squares and mean square, both in squared percentage points."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-residuals-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "24 independent fit observations and eight parameters. There are 16 residual degrees of freedom."@en ;
+        cd:mathNotation "n,p" ;
+        cd:symbol "n,p" .
+
+    ex:l10-entry-residuals-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-residuals-3 ;
+        skos:prefLabel "n,p"@en ;
+        cd:body "24 independent fit observations and eight parameters. There are 16 residual degrees of freedom."@en ;
+        cd:position 3 .
+
+    ex:l10-symbol-residuals-4 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Dot product with itself, the sum of squared residuals."@en ;
+        cd:mathNotation "e^{\\mathsf T}e" ;
+        cd:symbol "e^{\\mathsf T}e" .
+
+    ex:l10-entry-residuals-4 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-residuals-4 ;
+        skos:prefLabel "e^{\\mathsf T}e"@en ;
+        cd:body "Dot product with itself, the sum of squared residuals."@en ;
+        cd:position 4 .
+
+    ex:l10-formula-intervals a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "The covariance diagonal gives the individual coefficient variances. Factorial effects double the corresponding coded coefficients."@en ;
+        dct:hasPart ex:l10-legend-intervals ;
+        cd:formulaLabel "Estimated coefficient covariance and signed effects"@en ;
+        cd:hasSymbol ex:l10-symbol-intervals-1, ex:l10-symbol-intervals-2, ex:l10-symbol-intervals-3, ex:l10-symbol-intervals-4 ;
+        cd:latex "\\widehat{\\mathrm{Cov}}(b)=\\mathrm{MSE}(X^{\\mathsf T}X)^{-1},\\qquad \\widehat E_j=2b_j" .
+
+    ex:l10-legend-intervals a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-intervals-1, ex:l10-entry-intervals-2, ex:l10-entry-intervals-3, ex:l10-entry-intervals-4 .
+
+    ex:l10-symbol-intervals-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Estimated coefficient covariance and residual mean square in pp squared. The balanced fit gives diagonal entries 9/24."@en ;
+        cd:mathNotation "\\widehat{\\mathrm{Cov}}(b),\\mathrm{MSE}" ;
+        cd:symbol "\\widehat{\\mathrm{Cov}}(b),\\mathrm{MSE}" .
+
+    ex:l10-entry-intervals-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-intervals-1 ;
+        skos:prefLabel "\\widehat{\\mathrm{Cov}}(b),\\mathrm{MSE}"@en ;
+        cd:body "Estimated coefficient covariance and residual mean square in pp squared. The balanced fit gives diagonal entries 9/24."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-intervals-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Corner design matrix and its transpose."@en ;
+        cd:mathNotation "X,X^{\\mathsf T}" ;
+        cd:symbol "X,X^{\\mathsf T}" .
+
+    ex:l10-entry-intervals-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-intervals-2 ;
+        skos:prefLabel "X,X^{\\mathsf T}"@en ;
+        cd:body "Corner design matrix and its transpose."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-intervals-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Signed factorial effect and its estimated coefficient, in pp for the dimensionless coded columns."@en ;
+        cd:mathNotation "\\widehat E_j,b_j" ;
+        cd:symbol "\\widehat E_j,b_j" .
+
+    ex:l10-entry-intervals-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-intervals-3 ;
+        skos:prefLabel "\\widehat E_j,b_j"@en ;
+        cd:body "Signed factorial effect and its estimated coefficient, in pp for the dimensionless coded columns."@en ;
+        cd:position 3 .
+
+    ex:l10-symbol-intervals-4 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Selects one of the seven non-intercept columns. The individual intervals use 16 residual degrees of freedom."@en ;
+        cd:mathNotation "j" ;
+        cd:symbol "j" .
+
+    ex:l10-entry-intervals-4 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-intervals-4 ;
+        skos:prefLabel "j"@en ;
+        cd:body "Selects one of the seven non-intercept columns. The individual intervals use 16 residual degrees of freedom."@en ;
+        cd:position 4 .
+
+    ex:l10-formula-nested a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Compare the gain per added term with the residual mean square of the full model."@en ;
+        dct:hasPart ex:l10-legend-nested ;
+        cd:formulaLabel "Partial F comparison for the interaction terms"@en ;
+        cd:hasSymbol ex:l10-symbol-nested-1, ex:l10-symbol-nested-2, ex:l10-symbol-nested-3 ;
+        cd:latex "F=\\frac{(\\mathrm{SSE}_R-\\mathrm{SSE}_F)/(p_F-p_R)}{\\mathrm{SSE}_F/(n-p_F)}" .
+
+    ex:l10-legend-nested a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-nested-1, ex:l10-entry-nested-2, ex:l10-entry-nested-3 .
+
+    ex:l10-symbol-nested-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Partial F statistic for the four interaction coefficients jointly. Reference degrees of freedom are 4 and 16."@en ;
+        cd:mathNotation "F" ;
+        cd:symbol "F" .
+
+    ex:l10-entry-nested-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-nested-1 ;
+        skos:prefLabel "F"@en ;
+        cd:body "Partial F statistic for the four interaction coefficients jointly. Reference degrees of freedom are 4 and 16."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-nested-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Residual sums of squares in pp squared: 624 for main effects and 144 for the full interaction model."@en ;
+        cd:mathNotation "\\mathrm{SSE}_R,\\mathrm{SSE}_F" ;
+        cd:symbol "\\mathrm{SSE}_R,\\mathrm{SSE}_F" .
+
+    ex:l10-entry-nested-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-nested-2 ;
+        skos:prefLabel "\\mathrm{SSE}_R,\\mathrm{SSE}_F"@en ;
+        cd:body "Residual sums of squares in pp squared: 624 for main effects and 144 for the full interaction model."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-nested-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Parameter counts of 4 and 8 and shared observation count 24."@en ;
+        cd:mathNotation "p_R,p_F,n" ;
+        cd:symbol "p_R,p_F,n" .
+
+    ex:l10-entry-nested-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-nested-3 ;
+        skos:prefLabel "p_R,p_F,n"@en ;
+        cd:body "Parameter counts of 4 and 8 and shared observation count 24."@en ;
+        cd:position 3 .
+
+    ex:l10-formula-units a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "Use deviations from the centre for all three factors. Set time and pH to their centre values to read the temperature slope there."@en ;
+        dct:hasPart ex:l10-legend-units ;
+        cd:formulaLabel "Fitted model in centred physical units"@en ;
+        cd:hasSymbol ex:l10-symbol-units-1, ex:l10-symbol-units-2, ex:l10-symbol-units-3, ex:l10-symbol-units-4 ;
+        cd:latex "\\begin{aligned}\\widehat R={}&60+0.8(T-30)+1.0(t-20)+5(h-7)\\\\&+0.04(T-30)(t-20)+0.2(T-30)(h-7)\\end{aligned}" .
+
+    ex:l10-legend-units a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-units-1, ex:l10-entry-units-2, ex:l10-entry-units-3, ex:l10-entry-units-4 .
+
+    ex:l10-symbol-units-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Predicted concentration reduction in percent; 60 is the response at the common centre."@en ;
+        cd:mathNotation "\\widehat R" ;
+        cd:symbol "\\widehat R" .
+
+    ex:l10-entry-units-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-units-1 ;
+        skos:prefLabel "\\widehat R"@en ;
+        cd:body "Predicted concentration reduction in percent; 60 is the response at the common centre."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-units-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Temperature in degrees Celsius, time in minutes and pH. Subtract 30 degrees Celsius, 20 minutes and pH 7 to centre the factors."@en ;
+        cd:mathNotation "T,t,h" ;
+        cd:symbol "T,t,h" .
+
+    ex:l10-entry-units-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-units-2 ;
+        skos:prefLabel "T,t,h"@en ;
+        cd:body "Temperature in degrees Celsius, time in minutes and pH. Subtract 30 degrees Celsius, 20 minutes and pH 7 to centre the factors."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-units-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Main terms in pp per K, pp per min and pp per pH unit."@en ;
+        cd:mathNotation "0.8,1.0,5" ;
+        cd:symbol "0.8,1.0,5" .
+
+    ex:l10-entry-units-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-units-3 ;
+        skos:prefLabel "0.8,1.0,5"@en ;
+        cd:body "Main terms in pp per K, pp per min and pp per pH unit."@en ;
+        cd:position 3 .
+
+    ex:l10-symbol-units-4 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Product terms in pp per K-minute and pp per K per pH unit."@en ;
+        cd:mathNotation "0.04,0.2" ;
+        cd:symbol "0.04,0.2" .
+
+    ex:l10-entry-units-4 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-units-4 ;
+        skos:prefLabel "0.04,0.2"@en ;
+        cd:body "Product terms in pp per K-minute and pp per K per pH unit."@en ;
+        cd:position 4 .
+
+    ex:l10-formula-delta a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "The seven-kelvin change spans point seven temperature code units. The other factor codes set the local slope."@en ;
+        dct:hasPart ex:l10-legend-delta ;
+        cd:formulaLabel "Temperature change at fixed time and pH"@en ;
+        cd:hasSymbol ex:l10-symbol-delta-1, ex:l10-symbol-delta-2, ex:l10-symbol-delta-3, ex:l10-symbol-delta-4 ;
+        cd:latex "\\delta=\\frac{7}{10}=0.7,\\qquad \\Delta\\widehat R=0.7(8+4x_t+2x_{\\mathrm{pH}})" .
+
+    ex:l10-legend-delta a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-delta-1, ex:l10-entry-delta-2, ex:l10-entry-delta-3, ex:l10-entry-delta-4 .
+
+    ex:l10-symbol-delta-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Change in temperature code and corresponding fitted response change in percentage points."@en ;
+        cd:mathNotation "\\delta,\\Delta\\widehat R" ;
+        cd:symbol "\\delta,\\Delta\\widehat R" .
+
+    ex:l10-entry-delta-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-delta-1 ;
+        skos:prefLabel "\\delta,\\Delta\\widehat R"@en ;
+        cd:body "Change in temperature code and corresponding fitted response change in percentage points."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-delta-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Temperature change and coding half-span, in kelvin."@en ;
+        cd:mathNotation "7,10" ;
+        cd:symbol "7,10" .
+
+    ex:l10-entry-delta-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-delta-2 ;
+        skos:prefLabel "7,10"@en ;
+        cd:body "Temperature change and coding half-span, in kelvin."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-delta-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Fitted temperature main coefficient and its interactions with time and pH, in pp per corresponding code-column unit."@en ;
+        cd:mathNotation "8,4,2" ;
+        cd:symbol "8,4,2" .
+
+    ex:l10-entry-delta-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-delta-3 ;
+        skos:prefLabel "8,4,2"@en ;
+        cd:body "Fitted temperature main coefficient and its interactions with time and pH, in pp per corresponding code-column unit."@en ;
+        cd:position 3 .
+
+    ex:l10-symbol-delta-4 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Dimensionless codes for temperature, time and pH. Low is −1, midpoint is 0 and high is +1."@en ;
+        cd:mathNotation "x_T,x_t,x_{\\mathrm{pH}}" ;
+        cd:symbol "x_T,x_t,x_{\\mathrm{pH}}" .
+
+    ex:l10-entry-delta-4 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-delta-4 ;
+        skos:prefLabel "x_T,x_t,x_{\\mathrm{pH}}"@en ;
+        cd:body "Dimensionless codes for temperature, time and pH. Low is −1, midpoint is 0 and high is +1."@en ;
+        cd:position 4 .
+
+    ex:l10-formula-center a cd:MathExpression ;
+        cd:authoredResource true ;
+        cd:body "The standard second-order model adds three pure square terms to the main effects and pairwise interactions."@en ;
+        dct:hasPart ex:l10-legend-center ;
+        cd:formulaLabel "Pure quadratic terms in a second-order model"@en ;
+        cd:hasSymbol ex:l10-symbol-center-1, ex:l10-symbol-center-2, ex:l10-symbol-center-3, ex:l10-symbol-center-4, ex:l10-symbol-center-5 ;
+        cd:latex "\\begin{aligned}\\widehat R_{\\mathrm{quad}}={}&b_0+b_Tx_T+b_tx_t+b_Hx_{\\mathrm{pH}}\\\\&+b_{Tt}x_Tx_t+b_{TH}x_Tx_{\\mathrm{pH}}+b_{tH}x_tx_{\\mathrm{pH}}\\\\&+b_{TT}x_T^2+b_{tt}x_t^2+b_{HH}x_{\\mathrm{pH}}^2\\end{aligned}" .
+
+    ex:l10-legend-center a cd:DefinitionList ;
+        cd:authoredResource true ;
+        cd:hasDefinitionListEntry ex:l10-entry-center-1, ex:l10-entry-center-2, ex:l10-entry-center-3, ex:l10-entry-center-4, ex:l10-entry-center-5 .
+
+    ex:l10-symbol-center-1 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Fitted concentration reduction in percent under the second-order model."@en ;
+        cd:mathNotation "\\widehat R_{\\mathrm{quad}}" ;
+        cd:symbol "\\widehat R_{\\mathrm{quad}}" .
+
+    ex:l10-entry-center-1 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-center-1 ;
+        skos:prefLabel "\\widehat R_{\\mathrm{quad}}"@en ;
+        cd:body "Fitted concentration reduction in percent under the second-order model."@en ;
+        cd:position 1 .
+
+    ex:l10-symbol-center-2 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Baseline in percent and main coefficients in pp per dimensionless code unit. H refers to pH."@en ;
+        cd:mathNotation "b_0,b_T,b_t,b_H" ;
+        cd:symbol "b_0,b_T,b_t,b_H" .
+
+    ex:l10-entry-center-2 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-center-2 ;
+        skos:prefLabel "b_0,b_T,b_t,b_H"@en ;
+        cd:body "Baseline in percent and main coefficients in pp per dimensionless code unit. H refers to pH."@en ;
+        cd:position 2 .
+
+    ex:l10-symbol-center-3 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Pairwise interaction coefficients in pp per unit of the product column."@en ;
+        cd:mathNotation "b_{Tt},b_{TH},b_{tH}" ;
+        cd:symbol "b_{Tt},b_{TH},b_{tH}" .
+
+    ex:l10-entry-center-3 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-center-3 ;
+        skos:prefLabel "b_{Tt},b_{TH},b_{tH}"@en ;
+        cd:body "Pairwise interaction coefficients in pp per unit of the product column."@en ;
+        cd:position 3 .
+
+    ex:l10-symbol-center-4 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Pure quadratic coefficients in pp per squared-code unit."@en ;
+        cd:mathNotation "b_{TT},b_{tt},b_{HH}" ;
+        cd:symbol "b_{TT},b_{tt},b_{HH}" .
+
+    ex:l10-entry-center-4 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-center-4 ;
+        skos:prefLabel "b_{TT},b_{tt},b_{HH}"@en ;
+        cd:body "Pure quadratic coefficients in pp per squared-code unit."@en ;
+        cd:position 4 .
+
+    ex:l10-symbol-center-5 a cd:MathSymbol ;
+        cd:authoredResource true ;
+        cd:body "Dimensionless codes for temperature, time and pH. Low is −1, midpoint is 0 and high is +1."@en ;
+        cd:mathNotation "x_T,x_t,x_{\\mathrm{pH}}" ;
+        cd:symbol "x_T,x_t,x_{\\mathrm{pH}}" .
+
+    ex:l10-entry-center-5 a cd:DefinitionListEntry ;
+        cd:authoredResource true ;
+        dct:references ex:l10-symbol-center-5 ;
+        skos:prefLabel "x_T,x_t,x_{\\mathrm{pH}}"@en ;
+        cd:body "Dimensionless codes for temperature, time and pH. Low is −1, midpoint is 0 and high is +1."@en ;
+        cd:position 5 .
+}

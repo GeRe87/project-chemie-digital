@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-group="three" data-teaching-stage-mode="exclusive">
+<title>Midlevel settings for one factor at a time create distinct patterns in the three square columns. Eight corners, the centre and these three face settings identify all ten columns of the quadratic model.</title>
+<g data-svg-stage="0" display="none">
+<text x="145.5" y="92" font-size="25" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="322.5" y="92" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">1</text>
+<text x="499.5" y="92" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">xT²</text>
+<text x="676.5" y="92" font-size="25" text-anchor="middle" fill="#a14518" font-weight="700">xt²</text>
+<text x="853.5" y="92" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">xpH²</text>
+<line x1="57" y1="109" x2="942" y2="109" stroke="#697883" stroke-width="2" />
+<text x="145.5" y="149" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Each corner</text>
+<text x="322.5" y="149" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="149" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="676.5" y="149" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="853.5" y="149" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<line x1="57" y1="161" x2="942" y2="161" stroke="#697883" stroke-width="1" />
+<text x="145.5" y="206" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Centre</text>
+<text x="322.5" y="206" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="206" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
+<text x="676.5" y="206" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
+<text x="853.5" y="206" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
+<text x="500" y="439" font-size="24" text-anchor="middle" fill="#5c3a98" font-weight="700">Where could we set just one factor to its midpoint?</text>
+</g>
+<g data-svg-stage="1" display="none">
+<text x="145.5" y="92" font-size="25" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="322.5" y="92" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">1</text>
+<text x="499.5" y="92" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">xT²</text>
+<text x="676.5" y="92" font-size="25" text-anchor="middle" fill="#a14518" font-weight="700">xt²</text>
+<text x="853.5" y="92" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">xpH²</text>
+<line x1="57" y1="109" x2="942" y2="109" stroke="#697883" stroke-width="2" />
+<text x="145.5" y="149" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Each corner</text>
+<text x="322.5" y="149" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="149" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="676.5" y="149" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="853.5" y="149" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<line x1="57" y1="161" x2="942" y2="161" stroke="#697883" stroke-width="1" />
+<text x="145.5" y="206" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Centre</text>
+<text x="322.5" y="206" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="206" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
+<text x="676.5" y="206" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
+<text x="853.5" y="206" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
+<line x1="57" y1="218" x2="942" y2="218" stroke="#697883" stroke-width="1" />
+<text x="145.5" y="263" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Temperature midlevel</text>
+<text x="322.5" y="263" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="263" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
+<text x="676.5" y="263" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="853.5" y="263" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<text x="500" y="439" font-size="24" text-anchor="middle" fill="#5c3a98" font-weight="700">Only the temperature square is zero at this new setting</text>
+</g>
+<g data-svg-stage="2">
+<text x="145.5" y="92" font-size="25" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="322.5" y="92" font-size="25" text-anchor="middle" fill="#697883" font-weight="700">1</text>
+<text x="499.5" y="92" font-size="25" text-anchor="middle" fill="#13677e" font-weight="700">xT²</text>
+<text x="676.5" y="92" font-size="25" text-anchor="middle" fill="#a14518" font-weight="700">xt²</text>
+<text x="853.5" y="92" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="700">xpH²</text>
+<line x1="57" y1="109" x2="942" y2="109" stroke="#697883" stroke-width="2" />
+<text x="145.5" y="149" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Each corner</text>
+<text x="322.5" y="149" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="149" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="676.5" y="149" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="853.5" y="149" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<line x1="57" y1="161" x2="942" y2="161" stroke="#697883" stroke-width="1" />
+<text x="145.5" y="206" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Centre</text>
+<text x="322.5" y="206" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="206" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
+<text x="676.5" y="206" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
+<text x="853.5" y="206" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
+<line x1="57" y1="218" x2="942" y2="218" stroke="#697883" stroke-width="1" />
+<text x="145.5" y="263" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Temperature midlevel</text>
+<text x="322.5" y="263" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="263" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">0</text>
+<text x="676.5" y="263" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="853.5" y="263" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<line x1="57" y1="275" x2="942" y2="275" stroke="#697883" stroke-width="1" />
+<text x="145.5" y="320" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">Time midlevel</text>
+<text x="322.5" y="320" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="320" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="676.5" y="320" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">0</text>
+<text x="853.5" y="320" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">1</text>
+<line x1="57" y1="332" x2="942" y2="332" stroke="#697883" stroke-width="1" />
+<text x="145.5" y="377" font-size="25" text-anchor="middle" fill="currentColor" font-weight="400">pH midlevel</text>
+<text x="322.5" y="377" font-size="25" text-anchor="middle" fill="#697883" font-weight="400">1</text>
+<text x="499.5" y="377" font-size="25" text-anchor="middle" fill="#13677e" font-weight="400">1</text>
+<text x="676.5" y="377" font-size="25" text-anchor="middle" fill="#a14518" font-weight="400">1</text>
+<text x="853.5" y="377" font-size="25" text-anchor="middle" fill="#5c3a98" font-weight="400">0</text>
+<text x="500" y="439" font-size="24" text-anchor="middle" fill="#5c3a98" font-weight="700">Different settings separate all three squared terms</text>
+</g>
+</svg>

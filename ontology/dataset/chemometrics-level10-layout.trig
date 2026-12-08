@@ -1,0 +1,7 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+
+<https://w3id.org/project-chemie-digital/graph/layout/level10-doe-i> {
+  ex:l10-scene-title cd:footerItem ex:l10-item-title-question, ex:l10-item-title-answer .
+  ex:l10-scene-esi cd:footerItem ex:l10-item-esi-question, ex:l10-item-esi-answer .
+}

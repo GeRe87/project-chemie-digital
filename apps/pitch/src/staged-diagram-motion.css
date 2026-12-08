@@ -1,0 +1,195 @@
+/* Staged diagrams keep their final artwork when motion is disabled or printed. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  html:not(.print-pdf) .reveal section.present [data-svg-stage][aria-hidden="false"] {
+    [data-stage-motion="stir"] {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pcd-stir 540ms ease-in-out infinite;
+    }
+
+    [data-stage-motion="liquid"] > path { animation: pcd-liquid 2.8s ease-in-out infinite alternate; }
+
+    [data-stage-motion="particle"] {
+      animation: pcd-particle 2.8s ease-in-out infinite;
+    }
+
+    [data-stage-motion="particle"]:nth-child(3n + 2) { animation-delay: -.9s; }
+    [data-stage-motion="particle"]:nth-child(3n + 3) { animation-delay: -1.8s; }
+    [data-stage-motion="feed"] { animation: pcd-feed 1.6s linear infinite; }
+
+    [data-stage-motion="measure-focus"] {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pcd-measure-focus 1.65s ease-out infinite;
+    }
+
+    [data-stage-motion="measure-trace"] > :is(line, polyline) {
+      animation: pcd-measure-trace 900ms ease-out;
+      stroke-dasharray: 550;
+    }
+
+    [data-stage-motion="factor-column"] {
+      transform-box: fill-box;
+      animation: pcd-factor-column 760ms ease-in-out both;
+    }
+
+    [data-stage-motion="stage-note"] { animation: pcd-stage-note 460ms ease-out both; }
+
+    [data-stage-motion="slice-sweep"] {
+      transform-box: fill-box;
+      animation: pcd-slice-sweep 8s ease-in-out -2s infinite;
+    }
+
+    [data-stage-motion="slice-low"] {
+      animation: pcd-slice-low 8s ease-in-out -2s infinite;
+    }
+
+    [data-stage-motion="slice-high"] {
+      animation: pcd-slice-high 8s ease-in-out -2s infinite;
+    }
+
+    [data-stage-motion="warm"] { animation: pcd-warm 1.4s ease-out infinite; }
+
+    [data-stage-motion="clock"] {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pcd-clock 4.8s linear infinite;
+    }
+
+    [data-stage-motion="deplete"] { animation: pcd-deplete 4.8s linear infinite; }
+    [data-stage-motion="sample"] { animation: pcd-sample 2.4s ease-in infinite; }
+    :is([data-stage-motion="spray"], [data-stage-motion="evaporate"], [data-stage-motion="transfer"]) {
+      animation-duration: 3.6s;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+      animation-delay: var(--esi-phase, 0s);
+
+      /* Even spacing keeps the stream moving across the loop boundary. */
+      &:nth-child(2) { --esi-phase: -.4s; }
+      &:nth-child(3) { --esi-phase: -.8s; }
+      &:nth-child(4) { --esi-phase: -1.2s; }
+      &:nth-child(5) { --esi-phase: -1.6s; }
+      &:nth-child(6) { --esi-phase: -2s; }
+      &:nth-child(7) { --esi-phase: -2.4s; }
+      &:nth-child(8) { --esi-phase: -2.8s; }
+      &:nth-child(9) { --esi-phase: -3.2s; }
+    }
+
+    [data-stage-motion="spray"] { animation-name: pcd-spray; }
+    [data-stage-motion="evaporate"] { animation-name: pcd-evaporate; }
+    [data-stage-motion="transfer"] { animation-name: pcd-transfer; }
+
+    :is([data-stage-motion="esi-drop"], [data-stage-motion="esi-vapor"], [data-stage-motion="esi-ion"]) {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation-duration: 3.6s;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+      animation-delay: var(--esi-phase, 0s);
+    }
+
+    [data-stage-motion="esi-drop"] { animation-name: pcd-esi-drop; }
+    [data-stage-motion="esi-vapor"] { animation-name: pcd-esi-vapor; }
+    [data-stage-motion="esi-ion"] { animation-name: pcd-esi-ion; }
+  }
+}
+
+@keyframes pcd-liquid {
+  50% { d: path("M192 237 Q240 251 290 237 T394 237 T499 237 L499 343 Q499 373 457 373 L232 373 Q192 373 192 343 Z"); }
+  to { d: path("M192 237 Q240 232 290 237 T394 237 T499 237 L499 343 Q499 373 457 373 L232 373 Q192 373 192 343 Z"); }
+}
+@keyframes pcd-particle {
+  0%, 100% { transform: translate(-5px, 0); }
+  25% { transform: translate(0, -6px); }
+  50% { transform: translate(7px, 0); }
+  75% { transform: translate(0, 5px); }
+}
+@keyframes pcd-feed {
+  from { opacity: .9; transform: translateX(0); }
+  to { opacity: .9; transform: translateX(13px); }
+}
+@keyframes pcd-stir { 50% { transform: scaleX(-.2); } }
+@keyframes pcd-warm {
+  from { opacity: 0; transform: translateY(10px); }
+  45% { opacity: 1; }
+  to { opacity: 0; transform: translateY(-17px); }
+}
+@keyframes pcd-clock {
+  0%, 12% { transform: rotate(-220deg); }
+  76%, 100% { transform: rotate(0deg); }
+}
+@keyframes pcd-deplete {
+  0%, 15% { opacity: 1; }
+  76%, 100% { opacity: 0; }
+}
+@keyframes pcd-sample {
+  0% { opacity: 0; transform: translate(-13px, -6px); }
+  20%, 75% { opacity: 1; }
+  100% { opacity: 0; transform: translate(-14px, 72px); }
+}
+@keyframes pcd-spray {
+  0% { opacity: 0; transform: translateX(0); }
+  8%, 83% { opacity: 1; }
+  100% { opacity: 0; transform: translateX(177px); }
+}
+@keyframes pcd-evaporate {
+  0% { opacity: 0; transform: translateX(0); }
+  6%, 91% { opacity: 1; }
+  60% { transform: translateX(196px); }
+  100% { opacity: 0; transform: translateX(252px); }
+}
+@keyframes pcd-transfer {
+  0% { opacity: 0; transform: translateX(0); }
+  6%, 96% { opacity: 1; }
+  60% { transform: translateX(196px); }
+  100% { opacity: 0; transform: translateX(429px); }
+}
+@keyframes pcd-esi-drop {
+  0%, 16% { opacity: 1; transform: scale(1); }
+  52% { opacity: 1; transform: scale(.42); }
+  60%, 100% { opacity: 0; transform: scale(.3); }
+}
+@keyframes pcd-esi-vapor {
+  0%, 19% { opacity: 0; transform: translateY(3px); }
+  28%, 42% { opacity: 1; }
+  55%, 100% { opacity: 0; transform: translateY(-13px); }
+}
+@keyframes pcd-esi-ion {
+  0%, 52% { opacity: 0; }
+  60%, 100% { opacity: 1; }
+}
+
+@keyframes pcd-measure-focus {
+  0% { opacity: .8; transform: scale(.85); }
+  75%, 100% { opacity: 0; transform: scale(1.65); }
+}
+@keyframes pcd-measure-trace {
+  from { stroke-dashoffset: 550; }
+  to { stroke-dashoffset: 0; }
+}
+
+
+@keyframes pcd-slice-sweep {
+  0%, 100% { transform: translateY(-88%); }
+  50% { transform: translateY(88%); }
+}
+
+@keyframes pcd-slice-low {
+  0%, 25%, 75%, 100% { opacity: 0; }
+  50% { opacity: 1; }
+}
+
+@keyframes pcd-slice-high {
+  0%, 100% { opacity: 1; }
+  25%, 50%, 75% { opacity: 0; }
+}
+
+@keyframes pcd-factor-column {
+  from { clip-path: inset(0 0 100%); }
+  to { clip-path: inset(0); }
+}
+
+@keyframes pcd-stage-note {
+  0%, 24% { opacity: 0; transform: translateY(7px); }
+  to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,29 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix cdm: <https://w3id.org/project-chemie-digital/meta/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+<https://w3id.org/project-chemie-digital/graph/schema/scene-footer-layout> {
+  cd:footerItem a rdf:Property, cdm:RelationDescriptor ;
+    rdfs:domain cd:SceneDefinition ; rdfs:range cd:SceneItem ;
+    rdfs:comment "Places an existing statement item in the footer for the matching path's layout graph."@en .
+}
+<https://w3id.org/project-chemie-digital/graph/shapes/scene-footer-layout> {
+  cd:SceneFooterLayoutShape a sh:NodeShape ; sh:targetSubjectsOf cd:footerItem ;
+    sh:class cd:SceneDefinition ;
+    sh:property [
+      sh:path cd:footerItem ; sh:nodeKind sh:IRI ; sh:class cd:SceneItem ;
+      sh:node [ sh:property [ sh:path cd:communicativeRole ; sh:hasValue cd:StatementRole ] ]
+    ] ;
+    sh:sparql [
+      sh:message "The footer item must be selected by the same scene." ;
+      sh:select """
+        PREFIX cd: <https://w3id.org/project-chemie-digital/ontology/>
+        SELECT $this ?value WHERE {
+          $this cd:footerItem ?value .
+          FILTER NOT EXISTS { $this cd:hasSceneItem ?value }
+        }
+      """
+    ] .
+}

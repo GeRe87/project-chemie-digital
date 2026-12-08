@@ -1,0 +1,135 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+
+<https://w3id.org/project-chemie-digital/graph/layout/level5-review-complete> {
+  ex:pc-n09 cd:footerItem ex:l5-interval-question-item .
+  ex:pc-n10 cd:footerItem ex:l5-quantile-answer-item .
+  ex:rv-n32 cd:footerItem ex:ic-spread-answer-item .
+}
+
+<https://w3id.org/project-chemie-digital/graph/layout/level6-statistical-tests> {
+  ex:l6s-lake-comic cd:footerItem ex:l6s-lake-note .
+  ex:l6-scene21 cd:footerItem ex:l6-i21r .
+  ex:l6-scene50 cd:footerItem ex:l6r-gcrit-r .
+}
+
+<https://w3id.org/project-chemie-digital/graph/layout/level7-anova-intro-review> {
+  ex:l7-scene01 cd:footerItem ex:l7-intro-item-01-3 .
+  ex:l7-scene02 cd:footerItem ex:l7-intro-item-02-4 .
+  ex:l7-scene-spread-lab cd:footerItem ex:l7-spread-lab-observation-item, ex:l7-spread-lab-takeaway-item .
+  ex:l7-scene03 cd:footerItem ex:l7-intro-item-03-4 .
+  ex:l7-scene-pair-perspectives cd:footerItem ex:l7-perspectives-item-3 .
+  ex:l7-scene04 cd:footerItem ex:l7-intro-item-04-4 .
+  ex:l7-scene05 cd:footerItem ex:l7-setup-takeaway-item .
+  ex:l7-scene08 cd:footerItem ex:l7-intro-item-08-4 .
+  ex:l7-scene09 cd:footerItem ex:l7-intro-item-09-4 .
+  ex:l7-scene10 cd:footerItem ex:l7-intro-item-10-4 .
+  ex:l7-scene11 cd:footerItem ex:l7-intro-item-11-4 .
+  ex:l7-scene12 cd:footerItem ex:l7-intro-item-12-4 .
+  ex:l7-scene18 cd:footerItem ex:l7-next-18-item-3 .
+  ex:l7-scene21 cd:footerItem ex:l7-next-21-item-3 .
+  ex:l7-scene22-question cd:footerItem ex:l7-teaching-22-question-3 .
+  ex:l7-scene22 cd:footerItem ex:l7-next-22-item-4 .
+  ex:l7-scene23 cd:footerItem ex:l7-next-23-item-3 .
+  ex:l7-scene-operator-assignment cd:footerItem ex:l7-operator-assignment-item-3 .
+  ex:l7-scene-operator-compare cd:footerItem ex:l7-operator-compare-item-3 .
+  ex:l7-scene-chapter-two-way cd:footerItem ex:l7-scene-chapter-two-way-item-2 .
+  ex:l7-scene30 cd:footerItem ex:l7-next-30-item-3 .
+  ex:l7-scene32 cd:footerItem ex:l7-next-32-item-3 .
+  ex:l7-scene-additive-averages cd:footerItem ex:l7-additive-averages-takeaway-item .
+  ex:l7-scene34 cd:footerItem ex:l7-next-34-item-3 .
+  ex:l7-scene36-additive cd:footerItem ex:l7-additive-table-item-3 .
+  ex:l7-scene-treatment-observations cd:footerItem ex:l7-treatment-observations-item-3 .
+  ex:l7-scene-treatment-one-way cd:footerItem ex:l7-treatment-one-way-item-3 .
+  ex:l7-scene-treatment-design cd:footerItem ex:l7-treatment-design-item-3 .
+  ex:l7-scene-treatment-two-way cd:footerItem ex:l7-treatment-two-way-item-3 .
+  ex:l7-scene-four-tables cd:footerItem ex:l7-four-tables-item-3 .
+  ex:l7-scene-compare-patterns cd:footerItem ex:l7-compare-patterns-item-3 .
+  ex:l7-scene-interaction-meaning cd:footerItem ex:l7-interaction-meaning-item-3 .
+  ex:l7-scene-interaction-model cd:footerItem ex:l7-interaction-model-item-4 .
+  ex:l7-scene-interaction-worked cd:footerItem ex:l7-interaction-worked-item-3 .
+  ex:l7-scene-interaction-test cd:footerItem ex:l7-interaction-test-item-3 .
+  ex:l7-scene-chapter-post-hoc cd:footerItem ex:l7-scene-chapter-post-hoc-item-2 .
+  ex:l7-scene-post-hoc-opener cd:footerItem ex:l7-post-hoc-opener-item-3 .
+  ex:l7-scene-post-hoc-rule cd:footerItem ex:l7-post-hoc-rule-item-3 .
+  ex:l7-scene-post-hoc-cutoff cd:footerItem ex:l7-post-hoc-cutoff-item-3 .
+  ex:l7-scene-post-hoc-spe cd:footerItem ex:l7-post-hoc-spe-item-3 .
+}
+
+<https://w3id.org/project-chemie-digital/graph/layout/level8-linear-regression> {
+  ex:l8-scene-02 cd:footerItem ex:l8-item-02-3, ex:l8-item-02-4 .
+  ex:l8-scene-estimate-line-coefficients cd:footerItem ex:l8-item-estimate-line-3 .
+  ex:l8-scene-04 cd:footerItem ex:l8-item-04-4 .
+  ex:l8-scene-07 cd:footerItem ex:l8-item-07-4 .
+  ex:l8-scene-09 cd:footerItem ex:l8-item-09-4 .
+  ex:l8-scene-10 cd:footerItem ex:l8-item-10-4 .
+  ex:l8-scene-12 cd:footerItem ex:l8-item-12-3 .
+  ex:l8-scene-13 cd:footerItem ex:l8-item-13-3 .
+  ex:l8-scene-14 cd:footerItem ex:l8-item-14-3 .
+  ex:l8-scene-15 cd:footerItem ex:l8-item-15-3 .
+  ex:l8-scene-16 cd:footerItem ex:l8-item-16-3 .
+  ex:l8-scene-17 cd:footerItem ex:l8-item-17-4 .
+  ex:l8-scene-18 cd:footerItem ex:l8-item-18-3 .
+  ex:l8-scene-19 cd:footerItem ex:l8-item-19-4 .
+  ex:l8-column-squares-scene cd:footerItem ex:l8-column-squares-item-3 .
+  ex:l8-scene-20 cd:footerItem ex:l8-item-20-4 .
+  ex:l8-transpose-rules-scene cd:footerItem ex:l8-transpose-rules-item-3 .
+  ex:l8-scene-21 cd:footerItem ex:l8-item-21-4 .
+  ex:l8-scene-22 cd:footerItem ex:l8-item-22-4 .
+  ex:l8-scene-24 cd:footerItem ex:l8-item-24-4 .
+  ex:l8-scene-34 cd:footerItem ex:l8-item-34-3 .
+  ex:l8-scene-32 cd:footerItem ex:l8-item-32-3 .
+  ex:l8-least-squares-solution-scene cd:footerItem ex:l8-least-squares-solution-item-3 .
+  ex:l8-basis-linear-scene cd:footerItem ex:l8-basis-linear-item-3 .
+  ex:l8-basis-square-scene cd:footerItem ex:l8-basis-square-item-3 .
+  ex:l8-basis-quadratic-scene cd:footerItem ex:l8-basis-quadratic-item-3 .
+  ex:l8-basis-hyperbolic-scene cd:footerItem ex:l8-basis-hyperbolic-item-3 .
+  ex:l8-basis-exp-scene cd:footerItem ex:l8-basis-exp-item-3 .
+  ex:l8-basis-log-scene cd:footerItem ex:l8-basis-log-item-3 .
+  ex:l8-basis-reciprocal-scene cd:footerItem ex:l8-basis-reciprocal-item-3 .
+  ex:l8-basis-sqrt-scene cd:footerItem ex:l8-basis-sqrt-item-3 .
+  ex:l8-basis-mixed-scene cd:footerItem ex:l8-basis-mixed-item-3 .
+  ex:l8-basis-column-limit-scene cd:footerItem ex:l8-basis-column-limit-item-3 .
+  ex:l8-basis-eight-rows-scene cd:footerItem ex:l8-basis-eight-rows-item-3 .
+  ex:l8-fixed-basis-coefficients-scene cd:footerItem ex:l8-fixed-basis-coefficients-item-3 .
+  ex:l8-gram-design-scene cd:footerItem ex:l8-gram-design-item-3 .
+  ex:l8-gram-rule-scene cd:footerItem ex:l8-gram-rule-item-3 .
+  ex:l8-gram-worked-scene cd:footerItem ex:l8-gram-worked-item-3 .
+  ex:l8-xty-worked-scene cd:footerItem ex:l8-xty-worked-item-3 .
+  ex:l8-inverse-remaining-scene cd:footerItem ex:l8-inverse-remaining-item-3 .
+  ex:l8-inverse-methods-scene cd:footerItem ex:l8-inverse-methods-item-3 .
+  ex:l8-drift-fit-scene cd:footerItem ex:l8-drift-fit-item-3 .
+  ex:l8-drift-prediction-scene cd:footerItem ex:l8-drift-prediction-item-3 .
+  ex:l8-log-decay-transform-scene cd:footerItem ex:l8-log-decay-transform-item-3 .
+  ex:l8-multiple-regression-coefficients-scene cd:footerItem ex:l8-multiple-regression-coefficients-item-3 .
+  ex:l8-anova-recovery-coefficients-scene cd:footerItem ex:l8-anova-recovery-coefficients-item-3 .
+}
+
+<https://w3id.org/project-chemie-digital/graph/layout/level9-linear-regression-uncertainty> {
+  ex:l9-scene-model-scenario cd:footerItem ex:l9-item-model-scenario-3 .
+  ex:l9-scene-nested cd:footerItem ex:l9-item-nested-3 .
+  ex:l9-scene-global cd:footerItem ex:l9-item-global-3 .
+  ex:l9-scene-anova-table cd:footerItem ex:l9-item-anova-table-3 .
+  ex:l9-scene-partial-context cd:footerItem ex:l9-item-partial-context-3 .
+  ex:l9-scene-heating cd:footerItem ex:l9-item-heating-3 .
+  ex:l9-scene-heating-borderline cd:footerItem ex:l9-item-heating-borderline-3 .
+  ex:l9-scene-coeff-context cd:footerItem ex:l9-item-coeff-context-3 .
+  ex:l9-scene-question cd:footerItem ex:l9-item-question-3 .
+  ex:l9-scene-measure-at-fixed-time cd:footerItem ex:l9-item-measure-at-fixed-time-3 .
+  ex:l9-scene-fit-same-run cd:footerItem ex:l9-item-fit-same-run-4 .
+  ex:l9-scene-error-into-fit cd:footerItem ex:l9-item-error-into-fit-3 .
+  ex:l9-scene-unknown-covariance cd:footerItem ex:l9-item-unknown-covariance-3 .
+  ex:l9-scene-gauss-markov cd:footerItem ex:l9-item-gauss-markov-3 .
+  ex:l9-scene-collapse cd:footerItem ex:l9-item-collapse-4 .
+  ex:l9-scene-cov-entries cd:footerItem ex:l9-item-cov-entries-3 .
+  ex:l9-scene-test-one cd:footerItem ex:l9-item-test-one-3 .
+  ex:l9-scene-test-heating cd:footerItem ex:l9-item-test-heating-3 .
+  ex:l9-scene-choose cd:footerItem ex:l9-item-choose-3 .
+  ex:l9-scene-build-strategy cd:footerItem ex:l9-item-build-strategy-3 .
+  ex:l9-scene-ci-matrix cd:footerItem ex:l9-item-ci-matrix-3 .
+  ex:l9-scene-propagate cd:footerItem ex:l9-item-propagate-3 .
+  ex:l9-scene-bands cd:footerItem ex:l9-item-bands-3 .
+  ex:l9-scene-vectorize cd:footerItem ex:l9-item-vectorize-3 .
+  ex:l9-scene-intervals cd:footerItem ex:l9-item-intervals-3 .
+  ex:l9-scene-holdout cd:footerItem ex:l9-item-holdout-2 .
+}

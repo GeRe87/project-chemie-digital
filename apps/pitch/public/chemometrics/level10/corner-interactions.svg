@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="8" data-teaching-stage-group="corner-interactions" data-teaching-stage-mode="exclusive">
+<title>Additive corner residuals show the same diagonal pattern across slices. Fitting six pairwise terms removes the evidence of lack of fit. Only X1 by X2 passes the individual t tests at five percent. Five weak terms are removed one at a time with a refit at each step. The final model retains four main effects and the strong pair, with a lack-of-fit p-value of about 0.959.</title>
+<g data-svg-stage="0" display="none">
+<text x="50" y="52" font-size="33" text-anchor="start" fill="currentColor" font-weight="700">Look for patterns in the corner residuals</text>
+<text x="50" y="91" font-size="23" text-anchor="start" fill="currentColor" font-weight="400">Hold X₄ low. Compare the same two factors at low and high X₃.</text>
+<rect x="50" y="113" width="435" height="278" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="71" y="148" font-size="25" text-anchor="start" fill="currentColor" font-weight="700">X₃ low</text>
+<text x="261" y="199" font-size="22" text-anchor="middle" fill="#13677e" font-weight="700">X₁ low</text>
+<text x="387" y="199" font-size="22" text-anchor="middle" fill="#13677e" font-weight="700">X₁ high</text>
+<text x="78" y="252" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="700">X₂ low</text>
+<g data-stage-motion="stage-note">
+<rect x="211" y="219" width="100" height="47" rx="7" fill="#a14518" fill-opacity="0.18" stroke="#a14518" stroke-width="2"/>
+<text x="261" y="250" font-size="23" text-anchor="middle" fill="#a14518" font-weight="700">+4.89</text>
+</g>
+<g data-stage-motion="stage-note">
+<rect x="337" y="219" width="100" height="47" rx="7" fill="#13677e" fill-opacity="0.18" stroke="#13677e" stroke-width="2"/>
+<text x="387" y="250" font-size="23" text-anchor="middle" fill="#13677e" font-weight="700">−4.36</text>
+</g>
+<text x="78" y="324" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="700">X₂ high</text>
+<g data-stage-motion="stage-note">
+<rect x="211" y="291" width="100" height="47" rx="7" fill="#13677e" fill-opacity="0.18" stroke="#13677e" stroke-width="2"/>
+<text x="261" y="322" font-size="23" text-anchor="middle" fill="#13677e" font-weight="700">−4.86</text>
+</g>
+<g data-stage-motion="stage-note">
+<rect x="337" y="291" width="100" height="47" rx="7" fill="#a14518" fill-opacity="0.18" stroke="#a14518" stroke-width="2"/>
+<text x="387" y="322" font-size="23" text-anchor="middle" fill="#a14518" font-weight="700">+4.89</text>
+</g>
+<rect x="515" y="113" width="435" height="278" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="536" y="148" font-size="25" text-anchor="start" fill="currentColor" font-weight="700">X₃ high</text>
+<text x="726" y="199" font-size="22" text-anchor="middle" fill="#13677e" font-weight="700">X₁ low</text>
+<text x="852" y="199" font-size="22" text-anchor="middle" fill="#13677e" font-weight="700">X₁ high</text>
+<text x="543" y="252" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="700">X₂ low</text>
+<g data-stage-motion="stage-note">
+<rect x="676" y="219" width="100" height="47" rx="7" fill="#a14518" fill-opacity="0.18" stroke="#a14518" stroke-width="2"/>
+<text x="726" y="250" font-size="23" text-anchor="middle" fill="#a14518" font-weight="700">+5.14</text>
+</g>
+<g data-stage-motion="stage-note">
+<rect x="802" y="219" width="100" height="47" rx="7" fill="#13677e" fill-opacity="0.18" stroke="#13677e" stroke-width="2"/>
+<text x="852" y="250" font-size="23" text-anchor="middle" fill="#13677e" font-weight="700">−5.11</text>
+</g>
+<text x="543" y="324" font-size="22" text-anchor="start" fill="#5c3a98" font-weight="700">X₂ high</text>
+<g data-stage-motion="stage-note">
+<rect x="676" y="291" width="100" height="47" rx="7" fill="#13677e" fill-opacity="0.18" stroke="#13677e" stroke-width="2"/>
+<text x="726" y="322" font-size="23" text-anchor="middle" fill="#13677e" font-weight="700">−4.61</text>
+</g>
+<g data-stage-motion="stage-note">
+<rect x="802" y="291" width="100" height="47" rx="7" fill="#a14518" fill-opacity="0.18" stroke="#a14518" stroke-width="2"/>
+<text x="852" y="322" font-size="23" text-anchor="middle" fill="#a14518" font-weight="700">+4.14</text>
+</g>
+<text x="50" y="425" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">Observed minus additive fit, in percentage points.</text>
+<text x="50" y="458" font-size="23" text-anchor="start" fill="#a14518" font-weight="700">Same signs on the diagonal in both slices. Try X₁ × X₂.</text>
+</g>
+<g data-svg-stage="1" display="none">
+<text x="50" y="56" font-size="34" text-anchor="start" fill="currentColor" font-weight="700">Fit all six pairwise interactions</text>
+<text x="50" y="97" font-size="23" text-anchor="start" fill="currentColor" font-weight="400">Use the same 19 observations and keep all four main effects.</text>
+<g data-stage-motion="stage-note">
+<rect x="52" y="131" width="430" height="245" rx="15" fill="#a14518" fill-opacity=".10" stroke="#a14518" stroke-opacity=".55" stroke-width="2"/>
+<text x="75" y="177" font-size="25" text-anchor="start" fill="#a14518" font-weight="700">Main effects</text>
+<text x="75" y="224" font-size="24" text-anchor="start" fill="currentColor" font-weight="400">Residual SS: 384.79 pp²</text>
+<text x="75" y="266" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">Lack of fit: F ≈ 31.90  ·  12, 2 df</text>
+<text x="75" y="318" font-size="30" text-anchor="start" fill="#a14518" font-weight="700">p ≈ 0.031</text>
+</g>
+<g data-stage-motion="stage-note">
+<rect x="517" y="131" width="430" height="245" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="540" y="177" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">Main effects + all six pairs</text>
+<text x="540" y="224" font-size="24" text-anchor="start" fill="currentColor" font-weight="400">Residual SS: 3.29 pp²</text>
+<text x="540" y="266" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">Lack of fit: F ≈ 0.21  ·  6, 2 df</text>
+<text x="540" y="318" font-size="30" text-anchor="start" fill="#13677e" font-weight="700">p ≈ 0.940</text>
+</g>
+<text x="50" y="436" font-size="24" text-anchor="start" fill="#13677e" font-weight="700">With all pairs, the test finds no evidence of lack of fit.</text>
+</g>
+<g data-svg-stage="2" display="none">
+<text x="50" y="52" font-size="33" text-anchor="start" fill="currentColor" font-weight="700">Which pairwise terms should we keep?</text>
+<rect x="52" y="93" width="278" height="91" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="72" y="128" font-size="23" text-anchor="start" fill="#13677e" font-weight="700">X₁ × X₂</text>
+<text x="72" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p &lt; 0.001</text>
+<rect x="52" y="205" width="278" height="91" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="72" y="240" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">X₂ × X₃</text>
+<text x="72" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p = 0.458</text>
+<rect x="351" y="93" width="278" height="91" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="371" y="128" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">X₁ × X₃</text>
+<text x="371" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p = 0.458</text>
+<rect x="351" y="205" width="278" height="91" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="371" y="240" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">X₂ × X₄</text>
+<text x="371" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p = 0.458</text>
+<rect x="650" y="93" width="278" height="91" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="670" y="128" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">X₁ × X₄</text>
+<text x="670" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p = 0.458</text>
+<rect x="650" y="205" width="278" height="91" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="670" y="240" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">X₃ × X₄</text>
+<text x="670" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p = 0.458</text>
+<text x="50" y="359" font-size="26" text-anchor="start" fill="#13677e" font-weight="700">Only X₁ × X₂ passes the individual 5% t tests.</text>
+<text x="50" y="414" font-size="23" text-anchor="start" fill="currentColor" font-weight="400">Refit after each removal and keep the main effects.</text>
+</g>
+<g data-svg-stage="3" display="none">
+<text x="50" y="52" font-size="33" text-anchor="start" fill="currentColor" font-weight="700">Remove one weak interaction and refit</text>
+<rect x="52" y="93" width="278" height="91" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="72" y="128" font-size="23" text-anchor="start" fill="#13677e" font-weight="700">X₁ × X₂</text>
+<text x="72" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p &lt; 0.001</text>
+<rect x="52" y="205" width="278" height="91" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="72" y="240" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">X₂ × X₃</text>
+<text x="72" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p = 0.446</text>
+<rect x="351" y="93" width="278" height="91" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="371" y="128" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">X₁ × X₃</text>
+<text x="371" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p = 0.446</text>
+<rect x="351" y="205" width="278" height="91" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="371" y="240" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">X₂ × X₄</text>
+<text x="371" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p = 0.446</text>
+<rect x="650" y="93" width="278" height="91" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="670" y="128" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">X₁ × X₄</text>
+<text x="670" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p = 0.446</text>
+<g data-stage-motion="stage-note">
+<rect x="650" y="205" width="278" height="91" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="670" y="240" font-size="23" text-anchor="start" fill="#697883" font-weight="700">X₃ × X₄</text>
+<text x="670" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Removed</text>
+</g>
+<text x="50" y="359" font-size="25" text-anchor="start" fill="currentColor" font-weight="700">Removed X₃ × X₄. Refit the remaining terms.</text>
+<text x="50" y="410" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">Updated lack-of-fit p ≈ 0.946</text>
+<text x="50" y="448" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">Keep X₁ × X₂ and its main effects.</text>
+</g>
+<g data-svg-stage="4" display="none">
+<text x="50" y="52" font-size="33" text-anchor="start" fill="currentColor" font-weight="700">Remove one weak interaction and refit</text>
+<rect x="52" y="93" width="278" height="91" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="72" y="128" font-size="23" text-anchor="start" fill="#13677e" font-weight="700">X₁ × X₂</text>
+<text x="72" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p &lt; 0.001</text>
+<rect x="52" y="205" width="278" height="91" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="72" y="240" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">X₂ × X₃</text>
+<text x="72" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p = 0.436</text>
+<rect x="351" y="93" width="278" height="91" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="371" y="128" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">X₁ × X₃</text>
+<text x="371" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p = 0.436</text>
+<g data-stage-motion="stage-note">
+<rect x="351" y="205" width="278" height="91" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="371" y="240" font-size="23" text-anchor="start" fill="#697883" font-weight="700">X₂ × X₄</text>
+<text x="371" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Removed</text>
+</g>
+<rect x="650" y="93" width="278" height="91" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="670" y="128" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">X₁ × X₄</text>
+<text x="670" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p = 0.436</text>
+<rect x="650" y="205" width="278" height="91" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="670" y="240" font-size="23" text-anchor="start" fill="#697883" font-weight="700">X₃ × X₄</text>
+<text x="670" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Removed</text>
+<text x="50" y="359" font-size="25" text-anchor="start" fill="currentColor" font-weight="700">Removed X₂ × X₄. Refit the remaining terms.</text>
+<text x="50" y="410" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">Updated lack-of-fit p ≈ 0.950</text>
+<text x="50" y="448" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">Keep X₁ × X₂ and its main effects.</text>
+</g>
+<g data-svg-stage="5" display="none">
+<text x="50" y="52" font-size="33" text-anchor="start" fill="currentColor" font-weight="700">Remove one weak interaction and refit</text>
+<rect x="52" y="93" width="278" height="91" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="72" y="128" font-size="23" text-anchor="start" fill="#13677e" font-weight="700">X₁ × X₂</text>
+<text x="72" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p &lt; 0.001</text>
+<g data-stage-motion="stage-note">
+<rect x="52" y="205" width="278" height="91" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="72" y="240" font-size="23" text-anchor="start" fill="#697883" font-weight="700">X₂ × X₃</text>
+<text x="72" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Removed</text>
+</g>
+<rect x="351" y="93" width="278" height="91" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="371" y="128" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">X₁ × X₃</text>
+<text x="371" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p = 0.427</text>
+<rect x="351" y="205" width="278" height="91" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="371" y="240" font-size="23" text-anchor="start" fill="#697883" font-weight="700">X₂ × X₄</text>
+<text x="371" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Removed</text>
+<rect x="650" y="93" width="278" height="91" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="670" y="128" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">X₁ × X₄</text>
+<text x="670" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p = 0.427</text>
+<rect x="650" y="205" width="278" height="91" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="670" y="240" font-size="23" text-anchor="start" fill="#697883" font-weight="700">X₃ × X₄</text>
+<text x="670" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Removed</text>
+<text x="50" y="359" font-size="25" text-anchor="start" fill="currentColor" font-weight="700">Removed X₂ × X₃. Refit the remaining terms.</text>
+<text x="50" y="410" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">Updated lack-of-fit p ≈ 0.954</text>
+<text x="50" y="448" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">Keep X₁ × X₂ and its main effects.</text>
+</g>
+<g data-svg-stage="6" display="none">
+<text x="50" y="52" font-size="33" text-anchor="start" fill="currentColor" font-weight="700">Remove one weak interaction and refit</text>
+<rect x="52" y="93" width="278" height="91" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="72" y="128" font-size="23" text-anchor="start" fill="#13677e" font-weight="700">X₁ × X₂</text>
+<text x="72" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p &lt; 0.001</text>
+<rect x="52" y="205" width="278" height="91" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="72" y="240" font-size="23" text-anchor="start" fill="#697883" font-weight="700">X₂ × X₃</text>
+<text x="72" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Removed</text>
+<rect x="351" y="93" width="278" height="91" rx="15" fill="#5c3a98" fill-opacity=".10" stroke="#5c3a98" stroke-opacity=".55" stroke-width="2"/>
+<text x="371" y="128" font-size="23" text-anchor="start" fill="#5c3a98" font-weight="700">X₁ × X₃</text>
+<text x="371" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p = 0.419</text>
+<rect x="351" y="205" width="278" height="91" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="371" y="240" font-size="23" text-anchor="start" fill="#697883" font-weight="700">X₂ × X₄</text>
+<text x="371" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Removed</text>
+<g data-stage-motion="stage-note">
+<rect x="650" y="93" width="278" height="91" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="670" y="128" font-size="23" text-anchor="start" fill="#697883" font-weight="700">X₁ × X₄</text>
+<text x="670" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Removed</text>
+</g>
+<rect x="650" y="205" width="278" height="91" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="670" y="240" font-size="23" text-anchor="start" fill="#697883" font-weight="700">X₃ × X₄</text>
+<text x="670" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Removed</text>
+<text x="50" y="359" font-size="25" text-anchor="start" fill="currentColor" font-weight="700">Removed X₁ × X₄. Refit the remaining terms.</text>
+<text x="50" y="410" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">Updated lack-of-fit p ≈ 0.957</text>
+<text x="50" y="448" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">Keep X₁ × X₂ and its main effects.</text>
+</g>
+<g data-svg-stage="7" display="none">
+<text x="50" y="52" font-size="33" text-anchor="start" fill="currentColor" font-weight="700">Remove one weak interaction and refit</text>
+<rect x="52" y="93" width="278" height="91" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="72" y="128" font-size="23" text-anchor="start" fill="#13677e" font-weight="700">X₁ × X₂</text>
+<text x="72" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">p &lt; 0.001</text>
+<rect x="52" y="205" width="278" height="91" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="72" y="240" font-size="23" text-anchor="start" fill="#697883" font-weight="700">X₂ × X₃</text>
+<text x="72" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Removed</text>
+<g data-stage-motion="stage-note">
+<rect x="351" y="93" width="278" height="91" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="371" y="128" font-size="23" text-anchor="start" fill="#697883" font-weight="700">X₁ × X₃</text>
+<text x="371" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Removed</text>
+</g>
+<rect x="351" y="205" width="278" height="91" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="371" y="240" font-size="23" text-anchor="start" fill="#697883" font-weight="700">X₂ × X₄</text>
+<text x="371" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Removed</text>
+<rect x="650" y="93" width="278" height="91" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="670" y="128" font-size="23" text-anchor="start" fill="#697883" font-weight="700">X₁ × X₄</text>
+<text x="670" y="160" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Removed</text>
+<rect x="650" y="205" width="278" height="91" rx="15" fill="#697883" fill-opacity=".10" stroke="#697883" stroke-opacity=".55" stroke-width="2"/>
+<text x="670" y="240" font-size="23" text-anchor="start" fill="#697883" font-weight="700">X₃ × X₄</text>
+<text x="670" y="272" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Removed</text>
+<text x="50" y="359" font-size="25" text-anchor="start" fill="currentColor" font-weight="700">Removed X₁ × X₃. Refit the remaining terms.</text>
+<text x="50" y="410" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">Updated lack-of-fit p ≈ 0.959</text>
+<text x="50" y="448" font-size="22" text-anchor="start" fill="currentColor" font-weight="400">Keep X₁ × X₂ and its main effects.</text>
+</g>
+<g data-svg-stage="8">
+<text x="50" y="55" font-size="32" text-anchor="start" fill="currentColor" font-weight="700">Keep the four main effects and X₁ × X₂</text>
+<rect x="51" y="99" width="898" height="76" rx="15" fill="#13677e" fill-opacity=".10" stroke="#13677e" stroke-opacity=".55" stroke-width="2"/>
+<text x="500" y="145" font-size="27" text-anchor="middle" fill="#13677e" font-weight="700">Reduced fit · intercept, four main effects, one pair</text>
+<text x="52" y="213" font-size="24" text-anchor="start" fill="#13677e" font-weight="700">X₁ × X₂ coefficient: +4.875 percentage points</text>
+<text x="52" y="257" font-size="24" text-anchor="start" fill="currentColor" font-weight="400">Residual SS: 4.54 pp² on 13 residual df</text>
+<text x="52" y="297" font-size="25" text-anchor="start" fill="currentColor" font-weight="400">Lack of fit: F ≈ 0.23  ·  11, 2 df  ·  p ≈ 0.959</text>
+<g data-stage-motion="stage-note">
+<text x="52" y="340" font-size="28" text-anchor="start" fill="#13677e" font-weight="700">No evidence of lack of fit for the reduced model.</text>
+<text x="52" y="405" font-size="23" text-anchor="start" fill="currentColor" font-weight="400">The fewer terms make the fitted model easier to interpret.</text>
+<text x="52" y="443" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">This model was selected on these data and can be checked in new runs.</text>
+</g>
+</g>
+</svg>

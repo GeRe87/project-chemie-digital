@@ -41,6 +41,7 @@ PITCH_INDEX = ROOT / "apps" / "pitch" / "index.html"
 CD = "https://w3id.org/project-chemie-digital/ontology/"
 EX = "https://w3id.org/project-chemie-digital/resource/"
 SCHEMA = "https://schema.org/"
+FOOTER_ITEM = URIRef(CD + "footerItem")
 
 DEFAULT_OFFERING_ID = f"{EX}teaching-offering-digital-chemistry"
 DEFAULT_PLACEMENT_ID = f"{EX}unit-placement-standard-deviation"
@@ -88,7 +89,8 @@ def one(dataset: Dataset, subject: URIRef, predicate: URIRef, *, required: bool 
 
 
 def graph_ids(dataset: Dataset, subject: URIRef) -> list[str]:
-    return sorted({str(graph) for _s, _p, _o, graph in quads(dataset, subject, None)})
+    return sorted({str(graph) for _s, predicate, _o, graph in quads(dataset, subject, None)
+                   if predicate != FOOTER_ITEM})
 
 
 def literal(dataset: Dataset, subject: URIRef, predicate: URIRef, language: str | None = None) -> str | None:
@@ -1718,6 +1720,10 @@ def compile_scene_document(dataset: Dataset, selected_path: CoursePathReference)
     if positions != list(range(1, len(steps) + 1)):
         raise ValueError("Path positions must be unique and contiguous")
 
+    path_graph_prefix = "https://w3id.org/project-chemie-digital/graph/paths/"
+    layout_graph_id = URIRef("https://w3id.org/project-chemie-digital/graph/layout/"
+                             + selected_path.path_graph_id.removeprefix(path_graph_prefix))
+    layout_graph = dataset.graph(layout_graph_id) if selected_path.path_graph_id.startswith(path_graph_prefix) else None
     document_version = "1.0"
     scenes: list[dict[str, Any]] = []
     item_occurrences: dict[URIRef, int] = {}
@@ -1741,6 +1747,10 @@ def compile_scene_document(dataset: Dataset, selected_path: CoursePathReference)
                 raise ValueError("Scene topic label must contain 1 to 80 characters")
             topic_payload = {"label": topic_label, "source": [source_reference(dataset, scene_id, "dct:subject"), source_reference(dataset, topic, topic_label_path)]}
         items = scene_items_for_step(dataset, step, scene_id)
+        footer_items = set(layout_graph.objects(scene_id, FOOTER_ITEM)) if layout_graph is not None else set()
+        if footer_items.difference(items):
+            raise ValueError(f"{scene_id}: layout footer refers to an item outside the selected scene")
+        footer_ids = []
         blocks: list[dict[str, Any]] = []
         selected_blocks: list[tuple[URIRef, dict[str, Any]]] = []
         for item in items:
@@ -2228,6 +2238,10 @@ def compile_scene_document(dataset: Dataset, selected_path: CoursePathReference)
                     document_version = promote_document_version(document_version, "1.4")
             if isinstance(selected, URIRef):
                 selected_blocks.append((selected, block))
+            if item in footer_items:
+                if role != "StatementRole" or one(dataset, item, iri(CD, "optionalMaterial"), required=False) == Literal(True):
+                    raise ValueError(f"{scene_id}: footer items must be selected teaching statements")
+                footer_ids.append(block_id)
             reveal_stage = one(dataset, item, iri(CD, "revealAtStage"), required=False)
             reveal_on = one(dataset, item, iri(CD, "revealOn"), required=False)
             optional_code = one(dataset, item, iri(CD, "optionalCode"), required=False)
@@ -2365,6 +2379,11 @@ def compile_scene_document(dataset: Dataset, selected_path: CoursePathReference)
             for i, b in enumerate(blocks):
                 if "disclosure" in b:
                     b["disclosure"]["order"] = i
+        footer_layout = {
+            "footerBlockIds": footer_ids,
+            "source": [{"resourceId": scene_compact, "relationPath": "cd:footerItem",
+                        "provenanceIds": [str(layout_graph_id)]}],
+        } if footer_ids else None
         first_block = blocks[0]
         accessibility_label = (
             first_block.get("text")
@@ -2376,6 +2395,7 @@ def compile_scene_document(dataset: Dataset, selected_path: CoursePathReference)
         scenes.append({
             "id": f"{scene_compact}--scene",
             **({"topic": topic_payload} if topic_payload else {}),
+            **({"layout": footer_layout} if footer_layout else {}),
             "source": [source_reference(dataset, scene_id), source_reference(dataset, focus)],
             "blocks": blocks,
             "readingOrder": [block["id"] for block in blocks],

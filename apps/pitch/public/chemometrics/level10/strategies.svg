@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-group="strategies" data-teaching-stage-mode="exclusive">
+<title>Compare changing one factor at a time with choosing joint settings. A predefined factorial design selects runs in advance. Iterative optimization such as Nelder–Mead chooses new settings using observed outcomes. This lecture focuses on OFAT and predefined DOE.</title>
+<g data-svg-stage="0" display="none">
+<rect x="46" y="27" width="408" height="108" rx="7" fill="#13677e" fill-opacity="0.09" stroke="#13677e" stroke-width="2"/>
+<rect x="546" y="27" width="407" height="108" rx="7" fill="#5c3a98" fill-opacity="0.1" stroke="#5c3a98" stroke-width="2"/>
+<text x="68" y="65" font-size="28" text-anchor="start" fill="#13677e" font-weight="700">One factor at a time</text>
+<text x="68" y="103" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Change one input; hold the rest fixed.</text>
+<text x="569" y="65" font-size="28" text-anchor="start" fill="#5c3a98" font-weight="700">Multiple factors at a time</text>
+<text x="569" y="103" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Choose combinations of input settings.</text>
+</g>
+<g data-svg-stage="1" display="none">
+<rect x="46" y="27" width="408" height="108" rx="7" fill="#13677e" fill-opacity="0.09" stroke="#13677e" stroke-width="2"/>
+<rect x="546" y="27" width="407" height="108" rx="7" fill="#5c3a98" fill-opacity="0.1" stroke="#5c3a98" stroke-width="2"/>
+<text x="68" y="65" font-size="28" text-anchor="start" fill="#13677e" font-weight="700">One factor at a time</text>
+<text x="68" y="103" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Change one input; hold the rest fixed.</text>
+<text x="569" y="65" font-size="28" text-anchor="start" fill="#5c3a98" font-weight="700">Multiple factors at a time</text>
+<text x="569" y="103" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Choose combinations of input settings.</text>
+<polyline points="749.0,135.0 749.0,167.0 749.0,181.0 508.0,181.0" fill="none" stroke="#5c3a98" stroke-width="2" opacity="1" stroke-linejoin="round"/>
+<line x1="508" y1="181" x2="508" y2="214" stroke="#5c3a98" stroke-width="2" />
+<polygon points="508.0,214.0 513.0,202.0 503.0,202.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<line x1="749" y1="181" x2="822" y2="214" stroke="#5c3a98" stroke-width="2" />
+<polygon points="822.0,214.0 813.1,204.5 809.0,213.6" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="350" y="220" width="300" height="142" rx="7" fill="#13677e" fill-opacity="0.09" stroke="#13677e" stroke-width="2"/>
+<rect x="669" y="220" width="284" height="142" rx="7" fill="#a14518" fill-opacity="0.08" stroke="#a14518" stroke-width="2"/>
+<text x="372" y="255" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">Predefined plan</text>
+<text x="372" y="289" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Design of experiments</text>
+<text x="372" y="328" font-size="18" text-anchor="start" fill="#697883" font-weight="400">Choose runs before measuring.</text>
+<text x="691" y="255" font-size="23" text-anchor="start" fill="#a14518" font-weight="700">Iterative optimization</text>
+<text x="691" y="289" font-size="17" text-anchor="start" fill="currentColor" font-weight="400">Downhill simplex (Nelder–Mead)</text>
+<text x="691" y="328" font-size="17" text-anchor="start" fill="#697883" font-weight="400">Use results to choose new runs.</text>
+</g>
+<g data-svg-stage="2">
+<rect x="46" y="27" width="408" height="108" rx="7" fill="#13677e" fill-opacity="0.09" stroke="#13677e" stroke-width="2"/>
+<rect x="546" y="27" width="407" height="108" rx="7" fill="#5c3a98" fill-opacity="0.1" stroke="#5c3a98" stroke-width="2"/>
+<text x="68" y="65" font-size="28" text-anchor="start" fill="#13677e" font-weight="700">One factor at a time</text>
+<text x="68" y="103" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Change one input; hold the rest fixed.</text>
+<text x="569" y="65" font-size="28" text-anchor="start" fill="#5c3a98" font-weight="700">Multiple factors at a time</text>
+<text x="569" y="103" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Choose combinations of input settings.</text>
+<polyline points="749.0,135.0 749.0,167.0 749.0,181.0 508.0,181.0" fill="none" stroke="#5c3a98" stroke-width="2" opacity="1" stroke-linejoin="round"/>
+<line x1="508" y1="181" x2="508" y2="214" stroke="#5c3a98" stroke-width="2" />
+<polygon points="508.0,214.0 513.0,202.0 503.0,202.0" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<line x1="749" y1="181" x2="822" y2="214" stroke="#5c3a98" stroke-width="2" />
+<polygon points="822.0,214.0 813.1,204.5 809.0,213.6" fill="#5c3a98" stroke="#5c3a98" fill-opacity="1" stroke-opacity=".75" stroke-width="2"/>
+<rect x="350" y="220" width="300" height="142" rx="7" fill="#13677e" fill-opacity="0.09" stroke="#13677e" stroke-width="2"/>
+<rect x="669" y="220" width="284" height="142" rx="7" fill="#a14518" fill-opacity="0.08" stroke="#a14518" stroke-width="2"/>
+<text x="372" y="255" font-size="25" text-anchor="start" fill="#13677e" font-weight="700">Predefined plan</text>
+<text x="372" y="289" font-size="21" text-anchor="start" fill="currentColor" font-weight="400">Design of experiments</text>
+<text x="372" y="328" font-size="18" text-anchor="start" fill="#697883" font-weight="400">Choose runs before measuring.</text>
+<text x="691" y="255" font-size="23" text-anchor="start" fill="#a14518" font-weight="700">Iterative optimization</text>
+<text x="691" y="289" font-size="17" text-anchor="start" fill="currentColor" font-weight="400">Downhill simplex (Nelder–Mead)</text>
+<text x="691" y="328" font-size="17" text-anchor="start" fill="#697883" font-weight="400">Use results to choose new runs.</text>
+<text x="500" y="434" font-size="23" text-anchor="middle" fill="currentColor" font-weight="700">Here we compare OFAT with DOE and build a factorial plan.</text>
+</g>
+</svg>

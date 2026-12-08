@@ -226,3 +226,24 @@
     flex:none;height:auto;min-height:230px;
   }
 }
+
+
+@media screen and (orientation: portrait) {
+  html:not(.print-pdf) body.pcd-native-mobile .reveal .slides
+    section[data-composition="visual-stage"]:has(> [data-authored-footer])
+    > [data-composition-region-container="main"]:has(> .media-reference[data-dense-svg="true"]) {
+    min-block-size: 0;
+  }
+  html:not(.print-pdf) body.pcd-native-mobile .reveal .slides
+    section[data-composition="visual-stage"]:has(> [data-authored-footer])
+    > [data-composition-region-container="main"] > .media-reference[data-dense-svg="true"] {
+    max-block-size: 100% !important;
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+  html:not(.print-pdf) body.pcd-native-mobile .reveal .slides
+    section[data-composition="visual-stage"]:has(> [data-authored-footer])
+    > [data-composition-region-container="main"] > .media-reference[data-dense-svg="true"]::before {
+    content: "Scroll for the full diagram";
+  }
+}

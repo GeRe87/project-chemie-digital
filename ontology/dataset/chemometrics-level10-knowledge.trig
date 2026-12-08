@@ -1,0 +1,906 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/knowledge/level10-doe-i> {
+    ex:l10-definition a cd:Definition ;
+        cd:authoredResource true ;
+        skos:prefLabel "Design of experiments"@en ;
+        cd:body "Choose experimental units, controlled factor settings and their allocation to estimate effects and assess experimental variation."@en ;
+        cd:hasSource ex:l10-source-1 .
+
+    ex:l10-topic a cd:Concept ;
+        cd:authoredResource true ;
+        skos:prefLabel "Design of Experiments I"@en ;
+        cd:body "Plan and analyse a full factorial experiment with independent replication."@en ;
+        cd:hasDefinition ex:l10-definition .
+
+    ex:l10-heading-opening a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Design of Experiments I"@en ;
+        cd:body "Design of Experiments I"@en .
+
+    ex:l10-heading-title a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Degradation of micropollutants"@en ;
+        cd:body "Degradation of micropollutants"@en .
+
+    ex:l10-media-title a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "The reactor runs with chosen temperature, pH and end time. A start sample measures 100 micromoles per litre and an end sample measures 40. At consistent volume that is a 60 percent reduction in target-analyte concentration."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/title.svg"^^xsd:anyURI .
+
+    ex:l10-question-title a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Guiding question"@en ;
+        cd:body "How much analyte does the reactor remove?"@en .
+
+    ex:l10-answer-title a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Answer"@en ;
+        cd:body "In this run, the target-analyte concentration fell by 60%."@en .
+
+    ex:l10-heading-esi a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Electrospray ionization in mass spectrometry"@en ;
+        cd:body "Electrospray ionization in mass spectrometry"@en .
+
+    ex:l10-media-esi a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "A high voltage creates charged droplets at the capillary tip. Heated drying gas promotes solvent evaporation, leaving smaller droplets from which gas-phase ions form. The analyser selects ions by mass-to-charge ratio, and the detector records signal-to-noise for the target ion at fixed concentration."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/esi.svg"^^xsd:anyURI .
+
+    ex:l10-question-esi a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Guiding question"@en ;
+        cd:body "How can we tell whether the spray settings improve detection?"@en .
+
+    ex:l10-answer-esi a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Answer"@en ;
+        cd:body "Compare the target ion’s signal-to-noise ratio at a fixed analyte concentration."@en .
+
+    ex:l10-heading-process a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What do the processes have in common?"@en ;
+        cd:body "What do the processes have in common?"@en .
+
+    ex:l10-media-process a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Both the reactor and the electrospray source have controllable inputs, a physical process, and an observed response."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/process.svg"^^xsd:anyURI .
+
+    ex:l10-heading-questions a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What do we want to learn?"@en ;
+        cd:body "What do we want to learn?"@en .
+
+    ex:l10-media-questions a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "At the reactor ask how much reduction is achievable, what a temperature increase changes, and whether time changes that effect."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/questions.svg"^^xsd:anyURI .
+
+    ex:l10-heading-strategies a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "How can we explore several factors?"@en ;
+        cd:body "How can we explore several factors?"@en .
+
+    ex:l10-media-strategies a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Compare changing one factor at a time with choosing joint settings. A predefined factorial design selects runs in advance. Iterative optimization such as Nelder–Mead chooses new settings using observed outcomes. This lecture focuses on OFAT and predefined DOE."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/strategies.svg"^^xsd:anyURI .
+
+    ex:l10-heading-ofat-path a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What can one factor at a time miss?"@en ;
+        cd:body "What can one factor at a time miss?"@en .
+
+    ex:l10-media-ofat-path a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "One-factor-at-a-time optimization from 20 degrees and 10 minutes keeps 40 degrees and 10 minutes at 68 percent. The crossed settings reveal 70 percent at 20 degrees and 30 minutes. The temperature effect reverses from plus 8 to minus 15 percentage points between the two times. The final view lifts the four measurements into an illustrative interpolated response surface."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/ofat-path.svg"^^xsd:anyURI .
+
+    ex:l10-heading-chemical-design-space a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What is a chemical design space?"@en ;
+        cd:body "What is a chemical design space?"@en .
+
+    ex:l10-media-chemical-design-space a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Temperature alone spans a line of settings. Adding reaction time makes a region, and adding pH makes a volume. Each point is a feasible combination of controlled factors. A reactor run at a setting yields one measured response. Fit a mathematical model to measurements to predict the response at other settings."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/chemical-design-space.svg"^^xsd:anyURI .
+
+    ex:l10-heading-line a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Start with one factor"@en ;
+        cd:body "Start with one factor"@en .
+
+    ex:l10-media-line a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Five independent runs vary temperature at fixed time and pH. The fitted line changes eight percentage points per ten kelvin. Vertical residuals connect predictions and measurements."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/line.svg"^^xsd:anyURI .
+
+    ex:l10-heading-interaction a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What if reaction time also matters?"@en ;
+        cd:body "What if reaction time also matters?"@en .
+
+    ex:l10-media-interaction a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Start with a temperature line at 20 minutes. Adding a time effect gives a plane with parallel temperature slices. With an interaction, the temperature slopes differ with reaction time. All slices use the same axes."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/interaction.svg"^^xsd:anyURI .
+
+    ex:l10-heading-cube a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "And if pH changes too?"@en ;
+        cd:body "And if pH changes too?"@en .
+
+    ex:l10-media-cube a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "A grid of five levels each for temperature, time and pH gives 125 settings. The highlighted middle layer fixes pH at 7. A colour bar maps illustrative concentration reductions from 40 to 85 percent."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/cube.svg"^^xsd:anyURI .
+
+    ex:l10-heading-design-terms a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What are factors, design space and response?"@en ;
+        cd:body "What are factors, design space and response?"@en .
+
+    ex:l10-media-design-terms a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Factors are the inputs we vary. The experimental design space is the region of allowed input combinations; a point marks a setting. A response is the output measured in a run. With one factor it can be plotted as a curve, with two as a surface, and with three using colour in the search volume or slices."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/design-terms.svg"^^xsd:anyURI .
+
+    ex:l10-heading-count a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Five settings for each factor?"@en ;
+        cd:body "Five settings for each factor?"@en .
+
+    ex:l10-media-count a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Cross five temperatures, five times and five pH levels to get 125 conditions. At one selected condition, three fresh reactor preparations illustrate independent repeats. Applying the same plan to all settings gives 375 runs."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/count.svg"^^xsd:anyURI .
+
+    ex:l10-heading-budget a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Where should we repeat measurements?"@en ;
+        cd:body "Where should we repeat measurements?"@en .
+
+    ex:l10-media-budget a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "With one factor, compare two allocations of independent runs. Six endpoint runs estimate scatter, and a seventh run at the midpoint supports a quadratic fit. With three runs at the midpoint and one at each endpoint, the same quadratic estimate uses five runs. Its confidence band is wider near the endpoints."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/budget.svg"^^xsd:anyURI .
+
+    ex:l10-heading-cross a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "How do two levels per factor build the design?"@en ;
+        cd:body "How do two levels per factor build the design?"@en .
+
+    ex:l10-media-cross a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Choose two levels per factor. Adding each factor doubles the number of corners: two temperatures, four temperature-time settings, then eight temperature-time-pH settings."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/cross.svg"^^xsd:anyURI .
+
+    ex:l10-heading-corner-models a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Which terms can the eight corners estimate?"@en ;
+        cd:body "Which terms can the eight corners estimate?"@en .
+
+    ex:l10-media-corner-models a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "The eight corner runs support an intercept and three main effects, then three pairwise interactions, then one three-way interaction. The models use four, seven and eight coefficients, leaving four, one and zero residual degrees of freedom respectively."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/corner-models.svg"^^xsd:anyURI .
+
+    ex:l10-heading-centre-plan a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What do three centre runs add?"@en ;
+        cd:body "What do three centre runs add?"@en .
+
+    ex:l10-media-centre-plan a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "One run at each corner leaves no residual degrees of freedom in the full interaction model. An extra centre setting lets us compare the centre and corner means. Three independent runs at the centre give two pure-error degrees of freedom. The 11-run plan supports one overall curvature contrast."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/centre-plan.svg"^^xsd:anyURI .
+
+    ex:l10-heading-coding a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Real settings and coded settings"@en ;
+        cd:body "Real settings and coded settings"@en .
+
+    ex:l10-media-coding a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "The low, middle and high settings for each of the three factors map to minus one, zero and plus one."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/coding.svg"^^xsd:anyURI .
+
+    ex:l10-heading-corners a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "How does a corner become a row?"@en ;
+        cd:body "How does a corner become a row?"@en .
+
+    ex:l10-media-corners a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Temperature varies fastest in standard order, then time, then pH. C2 is 40 degrees, 10 minutes and pH 6, with codes plus one, minus one and minus one."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/corners.svg"^^xsd:anyURI .
+
+    ex:l10-heading-intercept a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Which column describes the common baseline?"@en ;
+        cd:body "Which column describes the common baseline?"@en .
+
+    ex:l10-media-intercept a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "The same eight settings each receive a one in the intercept column."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/intercept.svg"^^xsd:anyURI .
+
+    ex:l10-heading-matrix a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "How do interactions enter the design matrix?"@en ;
+        cd:body "How do interactions enter the design matrix?"@en .
+
+    ex:l10-media-matrix a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Products of the three codes add three pairwise columns and one three-way interaction column. The eight settings remain unchanged."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/matrix.svg"^^xsd:anyURI .
+
+    ex:l10-heading-order a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Plan order is not run order"@en ;
+        cd:body "Plan order is not run order"@en .
+
+    ex:l10-media-order a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Randomize twenty-four corner runs and interleave three held-out centre checks. Each run uses a fresh reactor preparation."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/order.svg"^^xsd:anyURI .
+
+    ex:l10-heading-observations a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Now collect the response"@en ;
+        cd:body "Now collect the response"@en .
+
+    ex:l10-media-observations a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "The three C2 runs share their coded settings. Their independently measured reductions are 44, 47 and 50 percent."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/observations.svg"^^xsd:anyURI .
+
+    ex:l10-heading-fit a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "How do 24 measurements give a coefficient?"@en ;
+        cd:body "How do 24 measurements give a coefficient?"@en .
+
+    ex:l10-media-fit a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "The high-temperature observations total 816 and the low-temperature observations 624. Their difference is 192. Dividing by 24 gives the coefficient 8. Orthogonality gives the same division for each of the eight columns."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/fit.svg"^^xsd:anyURI .
+
+    ex:l10-heading-prediction a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Where does a prediction sit on the surface?"@en ;
+        cd:body "Where does a prediction sit on the surface?"@en .
+
+    ex:l10-media-prediction a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "The three-factor model predicts 47 percent at C2, a point on the fixed-pH 6 model slice."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/prediction.svg"^^xsd:anyURI .
+
+    ex:l10-heading-residuals a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "How far are measurements from the fit?"@en ;
+        cd:body "How far are measurements from the fit?"@en .
+
+    ex:l10-media-residuals a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "C2-R1 has a residual of minus three percentage points. The twenty-four corner runs give a sum of squares of 144 and mean square of 9 on sixteen error degrees of freedom."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/residuals.svg"^^xsd:anyURI .
+
+    ex:l10-heading-diagnostics a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Does the model describe the interior?"@en ;
+        cd:body "Does the model describe the interior?"@en .
+
+    ex:l10-media-diagnostics a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "The residual plot includes all eight settings; points with identical fits and residuals overlap. The three centre checks are held out and average 60 percent, matching the model at the common centre."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/diagnostics.svg"^^xsd:anyURI .
+
+    ex:l10-heading-intervals a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Which effects are supported by these runs?"@en ;
+        cd:body "Which effects are supported by these runs?"@en .
+
+    ex:l10-media-intervals a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Seven factorial effects are estimated. Temperature, time, pH, temperature by time, and temperature by pH have individual intervals excluding zero. Time by pH and the three-way interaction include zero."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/intervals.svg"^^xsd:anyURI .
+
+    ex:l10-heading-nested a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Can we remove all the interactions?"@en ;
+        cd:body "Can we remove all the interactions?"@en .
+
+    ex:l10-media-nested a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "The main-effects and full interaction models fit the same twenty-four observations. Removing all four interaction terms increases SSE from 144 to 624. The partial F test supports including at least one interaction."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/nested.svg"^^xsd:anyURI .
+
+    ex:l10-heading-hierarchy a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Which terms belong with the interactions?"@en ;
+        cd:body "Which terms belong with the interactions?"@en .
+
+    ex:l10-media-hierarchy a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "The individual intervals point to temperature by time and temperature by pH. If these terms are retained, their parent main effects stay in the model."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/hierarchy.svg"^^xsd:anyURI .
+
+    ex:l10-heading-units a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What does one coded unit mean in the lab?"@en ;
+        cd:body "What does one coded unit mean in the lab?"@en .
+
+    ex:l10-media-units a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "The same displacement spans ten kelvin and one code unit. At 20 minutes and pH 7, ten kelvin raises the prediction by eight percentage points and twenty kelvin raises it by sixteen."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/units.svg"^^xsd:anyURI .
+
+    ex:l10-heading-delta a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What happens if temperature rises by 7 K?"@en ;
+        cd:body "What happens if temperature rises by 7 K?"@en .
+
+    ex:l10-media-delta a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "At 20 minutes and pH 7, moving from 30 to 37 degrees moves code zero to 0.7. Predicted reduction rises from 60.0 to 65.6 percent."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/delta.svg"^^xsd:anyURI .
+
+    ex:l10-heading-conditional a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Does the same 7 K always have the same effect?"@en ;
+        cd:body "Does the same 7 K always have the same effect?"@en .
+
+    ex:l10-media-conditional a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "A seven-kelvin increase changes the fitted reduction by 4.2, 5.6 and 7.0 percentage points at pH 6, 7 and 8 when time is held at 20 minutes. Across all slices the gain depends on both time and pH."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/conditional.svg"^^xsd:anyURI .
+
+    ex:l10-heading-shape a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Could the process bend between the endpoints?"@en ;
+        cd:body "Could the process bend between the endpoints?"@en .
+
+    ex:l10-media-shape a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "At 20 minutes and pH 7, the straight and bent predictions share endpoints. Adding this temperature curvature also preserves all eight corner predictions of the three-factor model."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/shape.svg"^^xsd:anyURI .
+
+    ex:l10-heading-center a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Can one centre separate three curvatures?"@en ;
+        cd:body "Can one centre separate three curvatures?"@en .
+
+    ex:l10-media-center a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "All three square columns equal one at the corners and all become zero at the centre. The centre separates one overall contrast while the three square columns remain identical."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/center.svg"^^xsd:anyURI .
+
+    ex:l10-heading-three a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What do the intermediate levels add?"@en ;
+        cd:body "What do the intermediate levels add?"@en .
+
+    ex:l10-media-three a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Midlevel settings for one factor at a time create distinct patterns in the three square columns. Eight corners, the centre and these three face settings identify all ten columns of the quadratic model."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/three.svg"^^xsd:anyURI .
+
+    ex:l10-heading-exit a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Which measurements could support your claim?"@en ;
+        cd:body "Which measurements could support your claim?"@en .
+
+    ex:l10-media-exit a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Return to both instruments: choose settings and independent runs that support the intended prediction and model. Keep response definitions specific to each instrument."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/exit.svg"^^xsd:anyURI .
+
+    ex:l10-heading-design-boundary a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "How do we map the experimental design space?"@en ;
+        cd:body "How do we map the experimental design space?"@en .
+
+    ex:l10-media-design-boundary a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Choose feasible low and high temperature and time settings, cross the extremes, and use the measured corner responses to predict at an unmeasured setting inside the design space."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/design-boundary.svg"^^xsd:anyURI .
+
+    ex:l10-heading-factorial-space a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "From corners to a factorial design table"@en ;
+        cd:body "From corners to a factorial design table"@en .
+
+    ex:l10-media-factorial-space a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "A two-level design grows from a line with two endpoints to a rectangle with four corners and a volume with eight corners. A moving pH slice shows how the response changes inside that volume. The corresponding coded factor tables are two by one, four by two, eight by three and sixteen by four. With k factors at l common levels, the design table has l to the power k rows and k columns."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/factorial-space.svg"^^xsd:anyURI .
+
+    ex:l10-heading-build-four-factor-table a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "From design table to regression"@en ;
+        cd:body "From design table to regression"@en .
+
+    ex:l10-media-build-four-factor-table a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Build the four factor columns, record the responses and add the intercept column. Fit an additive regression, use it for an interior prediction, compare the coded effects and inspect the assumptions behind the nominal t tests. Ask whether the residual mean square is a sound basis for the standard errors."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/build-four-factor-table.svg"^^xsd:anyURI .
+
+    ex:l10-heading-mse-pure-error a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Can we trust the MSE for coefficient tests?"@en ;
+        cd:body "Can we trust the MSE for coefficient tests?"@en .
+
+    ex:l10-media-mse-pure-error a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Residual degrees of freedom for one through four factors with one run at each corner. Fitting the main effects leaves zero, one, four or eleven degrees of freedom. Adding all pairs leaves zero, one or five degrees of freedom for two, three or four factors. Those five contrasts can contain higher-order interactions."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/mse-pure-error.svg"^^xsd:anyURI .
+
+    ex:l10-heading-centre-curvature a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Limits of the current design plan"@en ;
+        cd:body "Limits of the current design plan"@en .
+
+    ex:l10-media-centre-curvature a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "A straight and a curved model can agree at all two-level settings. At every corner the squared factor code equals one and duplicates the intercept column. A centre run changes all squared codes to zero and gives one overall curvature comparison. Three independent runs at the same centre yield 61, 62 and 63 percent. Their average is close to the additive corner prediction. Their squared deviations from the centre mean sum to two squared percentage points on two pure-error degrees of freedom, so the first estimate of repeatability is uncertain. The pure-error mean square is one squared percentage point. Estimating coefficients separately requires linearly independent columns. A residual mean square requires degrees of freedom after fitting. Refitting the additive model on all 19 runs gives a residual MSE of about 27.48 on 14 degrees of freedom. The difference between these mean squares motivates the lack-of-fit calculation on the next slide."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/centre-curvature.svg"^^xsd:anyURI .
+
+    ex:l10-heading-lack-of-fit-test a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "How do we test for lack of fit?"@en ;
+        cd:body "How do we test for lack of fit?"@en .
+
+    ex:l10-media-lack-of-fit-test a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "For the additive fit to all 19 runs, split the residual sum of squares of about 384.79 into 2.00 for pure error and about 382.79 for lack of fit. Split the 14 degrees of freedom into 2 and 12. Divide each sum of squares by its degrees of freedom to get 1.00 and about 31.90. Compare lack of fit with pure error using an F statistic of about 31.90 on 12 and 2 degrees of freedom. The p-value is about 0.031 under independent normal errors with common variance. The additive reactor model is insufficient under the test assumptions. For example, the model fitted to all 19 runs predicts about 62.11 percent at the centre, close to the measured centre mean of 62.00 percent. Look at corner residuals for possible interactions."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/lack-of-fit-test.svg"^^xsd:anyURI .
+
+    ex:l10-heading-corner-interactions a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What do the corner residuals reveal?"@en ;
+        cd:body "What do the corner residuals reveal?"@en .
+
+    ex:l10-media-corner-interactions a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Additive corner residuals show the same diagonal pattern across slices. Fitting six pairwise terms removes the evidence of lack of fit. Only X1 by X2 passes the individual t tests at five percent. Five weak terms are removed one at a time with a refit at each step. The final model retains four main effects and the strong pair, with a lack-of-fit p-value of about 0.959."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/corner-interactions.svg"^^xsd:anyURI .
+
+    ex:l10-heading-reactor-plan-to-model a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "From the full design plan to the final model"@en ;
+        cd:body "From the full design plan to the final model"@en .
+
+    ex:l10-media-reactor-plan-to-model a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Build the four-factor plan, retain the product columns, add three centre runs and randomize all 19 runs while preserving setting IDs. Enter the measured reduction for each run. Check the main-effects fit, add all six pairwise interactions, remove weak pairs one at a time and retain X1 by X2. The final lack-of-fit p-value is about 0.959."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/reactor-plan-to-model.svg"^^xsd:anyURI .
+
+    ex:l10-heading-doe-first-summary a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What did we learn in Design of Experiments I?"@en ;
+        cd:body "What did we learn in Design of Experiments I?"@en .
+
+    ex:l10-media-doe-first-summary a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "For a two-level full factorial, define a response and factor levels, cross all combinations, randomize and plan repeats, then fit, check and simplify the model. Corners estimate effects, a centre helps check curvature, and repeats estimate pure error."@en ;
+        cd:hasSource ex:l10-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level10/doe-first-summary.svg"^^xsd:anyURI .
+
+    ex:l10-reference-24 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Main effects and regression coefficients"@en ;
+        cd:hasSource ex:l10-source-24 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section6/pri615.htm"^^xsd:anyURI .
+
+    ex:l10-source-24 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-24" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section6/pri615.htm> ;
+        dct:title "Main effects and regression coefficients"@en ;
+        cd:supportsResource ex:l10-reference-24, ex:l10-scene-build-four-factor-table .
+
+    ex:l10-reference-22 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Full factorial designs"@en ;
+        cd:hasSource ex:l10-source-22 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section3/pri333.htm"^^xsd:anyURI .
+
+    ex:l10-source-22 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-22" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri333.htm> ;
+        dct:title "Full factorial designs"@en ;
+        cd:supportsResource ex:l10-reference-22, ex:l10-scene-design-boundary .
+
+    ex:l10-reference-23 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Number of levels per factor"@en ;
+        cd:hasSource ex:l10-source-23 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/software/dataplot/designs.htm"^^xsd:anyURI .
+
+    ex:l10-source-23 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-23" ;
+        dct:source <https://www.itl.nist.gov/div898/software/dataplot/designs.htm> ;
+        dct:title "Number of levels per factor"@en ;
+        cd:supportsResource ex:l10-reference-23, ex:l10-scene-factorial-space .
+
+    ex:l10-reference-1 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Introduction to experimental design"@en ;
+        cd:hasSource ex:l10-source-1 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section1/pri11.htm"^^xsd:anyURI .
+
+    ex:l10-source-1 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-1" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section1/pri11.htm> ;
+        dct:title "Introduction to experimental design"@en ;
+        cd:supportsResource ex:l10-reference-1, ex:l10-definition, ex:l10-scene-title, ex:l10-scene-process, ex:l10-scene-design-terms, ex:l10-scene-exit .
+
+    ex:l10-reference-2 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Choice and coding of factors"@en ;
+        cd:hasSource ex:l10-source-2 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section3/pri32.htm"^^xsd:anyURI .
+
+    ex:l10-source-2 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-2" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri32.htm> ;
+        dct:title "Choice and coding of factors"@en ;
+        cd:supportsResource ex:l10-reference-2, ex:l10-scene-budget, ex:l10-scene-corner-models, ex:l10-scene-coding, ex:l10-scene-intercept .
+
+    ex:l10-reference-3 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Two-level full factorial designs"@en ;
+        cd:hasSource ex:l10-source-3 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section3/pri3331.htm"^^xsd:anyURI .
+
+    ex:l10-source-3 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-3" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri3331.htm> ;
+        dct:title "Two-level full factorial designs"@en ;
+        cd:supportsResource ex:l10-reference-3, ex:l10-scene-count, ex:l10-scene-cross, ex:l10-scene-corners, ex:l10-scene-matrix, ex:l10-scene-fit, ex:l10-scene-factorial-space, ex:l10-scene-build-four-factor-table, ex:l10-scene-reactor-plan-to-model, ex:l10-scene-doe-first-summary .
+
+    ex:l10-reference-4 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Full factorial example"@en ;
+        cd:hasSource ex:l10-source-4 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section3/pri3332.htm"^^xsd:anyURI .
+
+    ex:l10-source-4 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-4" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri3332.htm> ;
+        dct:title "Full factorial example"@en ;
+        cd:supportsResource ex:l10-reference-4, ex:l10-scene-count, ex:l10-scene-order .
+
+    ex:l10-reference-5 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: How to model DOE data"@en ;
+        cd:hasSource ex:l10-source-5 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section4/pri43.htm"^^xsd:anyURI .
+
+    ex:l10-source-5 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-5" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section4/pri43.htm> ;
+        dct:title "How to model DOE data"@en ;
+        cd:supportsResource ex:l10-reference-5, ex:l10-scene-interaction .
+
+    ex:l10-reference-6 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Statistical significance of effects"@en ;
+        cd:hasSource ex:l10-source-6 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section5/pri5971.htm"^^xsd:anyURI .
+
+    ex:l10-source-6 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-6" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section5/pri5971.htm> ;
+        dct:title "Statistical significance of effects"@en ;
+        cd:supportsResource ex:l10-reference-6, ex:l10-scene-intervals .
+
+    ex:l10-reference-9 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Response surface designs"@en ;
+        cd:hasSource ex:l10-source-9 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section3/pri336.htm"^^xsd:anyURI .
+
+    ex:l10-source-9 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-9" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri336.htm> ;
+        dct:title "Response surface designs"@en ;
+        cd:supportsResource ex:l10-reference-9, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three .
+
+    ex:l10-reference-10 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Three-level factorial designs"@en ;
+        cd:hasSource ex:l10-source-10 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section3/pri339.htm"^^xsd:anyURI .
+
+    ex:l10-source-10 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-10" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri339.htm> ;
+        dct:title "Three-level factorial designs"@en ;
+        cd:supportsResource ex:l10-reference-10, ex:l10-scene-three .
+
+    ex:l10-reference-11 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Testing adequacy of the model"@en ;
+        cd:hasSource ex:l10-source-11 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd446.htm"^^xsd:anyURI .
+
+    ex:l10-source-11 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-11" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd446.htm> ;
+        dct:title "Testing adequacy of the model"@en ;
+        cd:supportsResource ex:l10-reference-11, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-build-four-factor-table, ex:l10-scene-mse-pure-error, ex:l10-scene-centre-curvature, ex:l10-scene-lack-of-fit-test, ex:l10-scene-reactor-plan-to-model .
+
+    ex:l10-reference-12 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Adding center points"@en ;
+        cd:hasSource ex:l10-source-12 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section3/pri337.htm"^^xsd:anyURI .
+
+    ex:l10-source-12 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-12" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri337.htm> ;
+        dct:title "Adding center points"@en ;
+        cd:supportsResource ex:l10-reference-12, ex:l10-scene-centre-plan, ex:l10-scene-center, ex:l10-scene-centre-curvature, ex:l10-scene-doe-first-summary .
+
+    ex:l10-reference-14 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: DOE interaction effects plot"@en ;
+        cd:hasSource ex:l10-source-14 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section6/pri613.htm"^^xsd:anyURI .
+
+    ex:l10-source-14 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-14" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section6/pri613.htm> ;
+        dct:title "DOE interaction effects plot"@en ;
+        cd:supportsResource ex:l10-reference-14, ex:l10-scene-interaction, ex:l10-scene-conditional, ex:l10-scene-corner-interactions .
+
+    ex:l10-reference-15 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Penn State: The general linear F test"@en ;
+        cd:hasSource ex:l10-source-15 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://online.stat.psu.edu/stat501/Lesson06"^^xsd:anyURI .
+
+    ex:l10-source-15 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "Penn State" ;
+        dct:identifier "l10-reference-15" ;
+        dct:source <https://online.stat.psu.edu/stat501/Lesson06> ;
+        dct:title "The general linear F test"@en ;
+        cd:supportsResource ex:l10-reference-15, ex:l10-scene-nested .
+
+    ex:l10-reference-16 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Use the model for prediction"@en ;
+        cd:hasSource ex:l10-source-16 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section5/pri5997.htm"^^xsd:anyURI .
+
+    ex:l10-source-16 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-16" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section5/pri5997.htm> ;
+        dct:title "Use the model for prediction"@en ;
+        cd:supportsResource ex:l10-reference-16, ex:l10-scene-prediction .
+
+    ex:l10-reference-17 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Waters: Xevo TQ source settings"@en ;
+        cd:hasSource ex:l10-source-17 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://support.waters.com/KB_Inst/Mass_Spectrometry/WKB267595_Xevo_TQ_Absolute_sensitivity_is_much_lower_than_expected"^^xsd:anyURI .
+
+    ex:l10-source-17 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "Waters" ;
+        dct:identifier "l10-reference-17" ;
+        dct:source <https://support.waters.com/KB_Inst/Mass_Spectrometry/WKB267595_Xevo_TQ_Absolute_sensitivity_is_much_lower_than_expected> ;
+        dct:title "Xevo TQ source settings"@en ;
+        cd:supportsResource ex:l10-reference-17, ex:l10-scene-esi .
+
+    ex:l10-reference-18 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Interpret coded coefficients"@en ;
+        cd:hasSource ex:l10-source-18 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section5/pri5996.htm"^^xsd:anyURI .
+
+    ex:l10-source-18 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-18" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section5/pri5996.htm> ;
+        dct:title "Interpret coded coefficients"@en ;
+        cd:supportsResource ex:l10-reference-18, ex:l10-scene-units, ex:l10-scene-delta .
+
+    ex:l10-reference-19 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Model hierarchy"@en ;
+        cd:hasSource ex:l10-source-19 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section4/pri473.htm"^^xsd:anyURI .
+
+    ex:l10-source-19 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-19" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section4/pri473.htm> ;
+        dct:title "Model hierarchy"@en ;
+        cd:supportsResource ex:l10-reference-19, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-corner-interactions .
+
+    ex:l10-reference-20 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Nelder and Mead: Nelder–Mead simplex method"@en ;
+        cd:hasSource ex:l10-source-20 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://doi.org/10.1093/comjnl/7.4.308"^^xsd:anyURI .
+
+    ex:l10-source-20 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "Nelder and Mead" ;
+        dct:identifier "l10-reference-20" ;
+        dct:source <https://doi.org/10.1093/comjnl/7.4.308> ;
+        dct:title "Nelder–Mead simplex method"@en ;
+        cd:supportsResource ex:l10-reference-20, ex:l10-scene-strategies .
+
+    ex:l10-reference-21 a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: One variable at a time"@en ;
+        cd:hasSource ex:l10-source-21 ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section2/pri212.htm"^^xsd:anyURI .
+
+    ex:l10-source-21 a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l10-reference-21" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section2/pri212.htm> ;
+        dct:title "One variable at a time"@en ;
+        cd:supportsResource ex:l10-reference-21, ex:l10-scene-ofat-path .
+
+    ex:l10-source-teaching a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "Project Chemie Digital" ;
+        dct:identifier "l10-synthetic-reactor-v1" ;
+        dct:title "Original synthetic reactor illustrations and measurements"@en ;
+        cd:supportsResource ex:l10-reactor-corners, ex:l10-reactor-centre, ex:l10-reactor-four-factor-reduction, ex:l10-media-title, ex:l10-media-esi, ex:l10-media-process, ex:l10-media-questions, ex:l10-media-strategies, ex:l10-media-ofat-path, ex:l10-media-chemical-design-space, ex:l10-media-line, ex:l10-media-interaction, ex:l10-media-cube, ex:l10-media-design-terms, ex:l10-media-count, ex:l10-media-budget, ex:l10-media-cross, ex:l10-media-corner-models, ex:l10-media-centre-plan, ex:l10-media-coding, ex:l10-media-corners, ex:l10-media-intercept, ex:l10-media-matrix, ex:l10-media-order, ex:l10-media-observations, ex:l10-media-fit, ex:l10-media-prediction, ex:l10-media-residuals, ex:l10-media-diagnostics, ex:l10-media-intervals, ex:l10-media-nested, ex:l10-media-hierarchy, ex:l10-media-units, ex:l10-media-delta, ex:l10-media-conditional, ex:l10-media-shape, ex:l10-media-center, ex:l10-media-three, ex:l10-media-exit, ex:l10-media-design-boundary, ex:l10-media-factorial-space, ex:l10-media-build-four-factor-table, ex:l10-media-mse-pure-error, ex:l10-media-centre-curvature, ex:l10-media-lack-of-fit-test, ex:l10-media-corner-interactions, ex:l10-media-reactor-plan-to-model, ex:l10-media-doe-first-summary, ex:l10-scene-opening, ex:l10-scene-title, ex:l10-scene-esi, ex:l10-scene-process, ex:l10-scene-questions, ex:l10-scene-strategies, ex:l10-scene-ofat-path, ex:l10-scene-chemical-design-space, ex:l10-scene-line, ex:l10-scene-interaction, ex:l10-scene-cube, ex:l10-scene-design-terms, ex:l10-scene-count, ex:l10-scene-budget, ex:l10-scene-cross, ex:l10-scene-corner-models, ex:l10-scene-centre-plan, ex:l10-scene-coding, ex:l10-scene-corners, ex:l10-scene-intercept, ex:l10-scene-matrix, ex:l10-scene-order, ex:l10-scene-observations, ex:l10-scene-fit, ex:l10-scene-prediction, ex:l10-scene-residuals, ex:l10-scene-diagnostics, ex:l10-scene-intervals, ex:l10-scene-nested, ex:l10-scene-hierarchy, ex:l10-scene-units, ex:l10-scene-delta, ex:l10-scene-conditional, ex:l10-scene-shape, ex:l10-scene-center, ex:l10-scene-three, ex:l10-scene-exit, ex:l10-scene-design-boundary, ex:l10-scene-factorial-space, ex:l10-scene-build-four-factor-table, ex:l10-scene-mse-pure-error, ex:l10-scene-centre-curvature, ex:l10-scene-lack-of-fit-test, ex:l10-scene-corner-interactions, ex:l10-scene-reactor-plan-to-model, ex:l10-scene-doe-first-summary .
+}

@@ -1,0 +1,323 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-group="matrix" data-teaching-stage-mode="exclusive">
+<title>Products of the three codes add three pairwise columns and one three-way interaction column. The eight settings remain unchanged.</title>
+<g data-svg-stage="0" display="none">
+<text x="95.55555555555556" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="196.66666666666666" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">1</text>
+<text x="297.77777777777777" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">xT</text>
+<text x="398.8888888888889" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">xt</text>
+<text x="500.0" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">xpH</text>
+<text x="601.1111111111111" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">
+</text>
+<text x="702.2222222222222" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">
+</text>
+<text x="803.3333333333334" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">
+</text>
+<text x="904.4444444444445" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">
+</text>
+<line x1="45" y1="90" x2="955" y2="90" stroke="#697883" stroke-width="2" />
+<text x="95.55555555555556" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
+<text x="196.66666666666666" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="398.8888888888889" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="500.0" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="601.1111111111111" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="702.2222222222222" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="803.3333333333334" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="904.4444444444445" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<line x1="45" y1="126" x2="955" y2="126" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
+<text x="196.66666666666666" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="398.8888888888889" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="500.0" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="601.1111111111111" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="702.2222222222222" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="803.3333333333334" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="904.4444444444445" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<line x1="45" y1="167" x2="955" y2="167" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
+<text x="196.66666666666666" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="398.8888888888889" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="500.0" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="601.1111111111111" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="702.2222222222222" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="803.3333333333334" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="904.4444444444445" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<line x1="45" y1="208" x2="955" y2="208" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
+<text x="196.66666666666666" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="398.8888888888889" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="500.0" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="601.1111111111111" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="702.2222222222222" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="803.3333333333334" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="904.4444444444445" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<line x1="45" y1="249" x2="955" y2="249" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C5</text>
+<text x="196.66666666666666" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="398.8888888888889" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="500.0" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="601.1111111111111" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="702.2222222222222" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="803.3333333333334" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="904.4444444444445" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<line x1="45" y1="290" x2="955" y2="290" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C6</text>
+<text x="196.66666666666666" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="398.8888888888889" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="500.0" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="601.1111111111111" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="702.2222222222222" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="803.3333333333334" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="904.4444444444445" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<line x1="45" y1="331" x2="955" y2="331" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C7</text>
+<text x="196.66666666666666" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="398.8888888888889" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="500.0" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="601.1111111111111" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="702.2222222222222" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="803.3333333333334" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="904.4444444444445" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<line x1="45" y1="372" x2="955" y2="372" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C8</text>
+<text x="196.66666666666666" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="398.8888888888889" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="500.0" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="601.1111111111111" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="702.2222222222222" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="803.3333333333334" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="904.4444444444445" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+</g>
+<g data-svg-stage="1" display="none">
+<text x="95.55555555555556" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="196.66666666666666" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">1</text>
+<text x="297.77777777777777" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">xT</text>
+<text x="398.8888888888889" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">xt</text>
+<text x="500.0" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">xpH</text>
+<text x="601.1111111111111" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">xT·xt</text>
+<text x="702.2222222222222" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">xT·xpH</text>
+<text x="803.3333333333334" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">xt·xpH</text>
+<text x="904.4444444444445" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">
+</text>
+<line x1="45" y1="90" x2="955" y2="90" stroke="#697883" stroke-width="2" />
+<text x="95.55555555555556" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
+<text x="196.66666666666666" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="398.8888888888889" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="500.0" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="601.1111111111111" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="702.2222222222222" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="803.3333333333334" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="904.4444444444445" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<line x1="45" y1="126" x2="955" y2="126" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
+<text x="196.66666666666666" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="398.8888888888889" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="500.0" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="601.1111111111111" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="702.2222222222222" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="803.3333333333334" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="904.4444444444445" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<line x1="45" y1="167" x2="955" y2="167" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
+<text x="196.66666666666666" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="398.8888888888889" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="500.0" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="601.1111111111111" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="702.2222222222222" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="803.3333333333334" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="904.4444444444445" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<line x1="45" y1="208" x2="955" y2="208" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
+<text x="196.66666666666666" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="398.8888888888889" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="500.0" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="601.1111111111111" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="702.2222222222222" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="803.3333333333334" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="904.4444444444445" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<line x1="45" y1="249" x2="955" y2="249" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C5</text>
+<text x="196.66666666666666" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="398.8888888888889" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="500.0" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="601.1111111111111" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="702.2222222222222" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="803.3333333333334" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="904.4444444444445" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<line x1="45" y1="290" x2="955" y2="290" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C6</text>
+<text x="196.66666666666666" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="398.8888888888889" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="500.0" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="601.1111111111111" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="702.2222222222222" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="803.3333333333334" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="904.4444444444445" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<line x1="45" y1="331" x2="955" y2="331" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C7</text>
+<text x="196.66666666666666" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="398.8888888888889" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="500.0" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="601.1111111111111" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="702.2222222222222" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="803.3333333333334" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="904.4444444444445" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<line x1="45" y1="372" x2="955" y2="372" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C8</text>
+<text x="196.66666666666666" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="398.8888888888889" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="500.0" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="601.1111111111111" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="702.2222222222222" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="803.3333333333334" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="904.4444444444445" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">
+</text>
+<text x="500" y="466" font-size="23" text-anchor="middle" fill="#5c3a98" font-weight="700">Multiply two codes for each pairwise interaction</text>
+</g>
+<g data-svg-stage="2">
+<text x="95.55555555555556" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">Setting</text>
+<text x="196.66666666666666" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">1</text>
+<text x="297.77777777777777" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">xT</text>
+<text x="398.8888888888889" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">xt</text>
+<text x="500.0" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">xpH</text>
+<text x="601.1111111111111" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">xT·xt</text>
+<text x="702.2222222222222" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">xT·xpH</text>
+<text x="803.3333333333334" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">xt·xpH</text>
+<text x="904.4444444444445" y="73" font-size="20" text-anchor="middle" fill="currentColor" font-weight="700">xT·xt·xpH</text>
+<line x1="45" y1="90" x2="955" y2="90" stroke="#697883" stroke-width="2" />
+<text x="95.55555555555556" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C1</text>
+<text x="196.66666666666666" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="398.8888888888889" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="500.0" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="601.1111111111111" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="702.2222222222222" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="803.3333333333334" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="904.4444444444445" y="114" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<line x1="45" y1="126" x2="955" y2="126" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C2</text>
+<text x="196.66666666666666" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="398.8888888888889" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="500.0" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="601.1111111111111" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="702.2222222222222" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="803.3333333333334" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="904.4444444444445" y="155" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<line x1="45" y1="167" x2="955" y2="167" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C3</text>
+<text x="196.66666666666666" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="398.8888888888889" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="500.0" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="601.1111111111111" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="702.2222222222222" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="803.3333333333334" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="904.4444444444445" y="196" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<line x1="45" y1="208" x2="955" y2="208" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C4</text>
+<text x="196.66666666666666" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="398.8888888888889" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="500.0" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="601.1111111111111" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="702.2222222222222" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="803.3333333333334" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="904.4444444444445" y="237" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<line x1="45" y1="249" x2="955" y2="249" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C5</text>
+<text x="196.66666666666666" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="398.8888888888889" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="500.0" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="601.1111111111111" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="702.2222222222222" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="803.3333333333334" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="904.4444444444445" y="278" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<line x1="45" y1="290" x2="955" y2="290" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C6</text>
+<text x="196.66666666666666" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="398.8888888888889" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="500.0" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="601.1111111111111" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="702.2222222222222" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="803.3333333333334" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="904.4444444444445" y="319" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<line x1="45" y1="331" x2="955" y2="331" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C7</text>
+<text x="196.66666666666666" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="398.8888888888889" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="500.0" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="601.1111111111111" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="702.2222222222222" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<text x="803.3333333333334" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="904.4444444444445" y="360" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">−1</text>
+<line x1="45" y1="372" x2="955" y2="372" stroke="#697883" stroke-width="1" />
+<text x="95.55555555555556" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">C8</text>
+<text x="196.66666666666666" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="297.77777777777777" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="398.8888888888889" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="500.0" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="601.1111111111111" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="702.2222222222222" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="803.3333333333334" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="904.4444444444445" y="401" font-size="20" text-anchor="middle" fill="currentColor" font-weight="400">+1</text>
+<text x="500" y="466" font-size="23" text-anchor="middle" fill="#5c3a98" font-weight="700">Multiply all three codes for the three-way interaction</text>
+</g>
+</svg>

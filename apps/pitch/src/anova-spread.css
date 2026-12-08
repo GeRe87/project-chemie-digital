@@ -37,16 +37,8 @@ html:not(.print-pdf) .reveal figure:not([data-pair-revealed="true"]) [data-pair-
   opacity: .86;
 }
 
-figure[data-svg-stage-active] [data-svg-stage] { display: none; }
-figure[data-svg-stage-active="0"] [data-svg-stage="0"],
-figure[data-svg-stage-active="1"] [data-svg-stage="1"],
-figure[data-svg-stage-active="2"] [data-svg-stage="2"],
-figure[data-svg-stage-active="3"] [data-svg-stage="3"],
-figure[data-svg-stage-active="4"] [data-svg-stage="4"] { display: inline; }
-
-figure[data-svg-stage-mode="cumulative"]:is([data-svg-stage-active="2"], [data-svg-stage-active="3"]) [data-svg-stage="1"],
-figure[data-svg-stage-mode="cumulative"][data-svg-stage-active="3"] [data-svg-stage="2"],
-figure[data-svg-stage-mode="cumulative"][data-svg-stage-active="4"] :is([data-svg-stage="1"], [data-svg-stage="2"], [data-svg-stage="3"]) { display: inline; }
+figure[data-svg-stage-active] [data-svg-stage][aria-hidden="true"] { display: none; }
+figure[data-svg-stage-active] [data-svg-stage][aria-hidden="false"] { display: inline; }
 
 body[data-presentation-theme="dark"] .reveal figure[data-media-uri="/chemometrics/anova-two-to-three-groups.svg"] {
   --anova-bridge-a: #64cce8;

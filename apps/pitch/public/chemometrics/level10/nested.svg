@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-group="nested" data-teaching-stage-mode="exclusive">
+<title>The main-effects and full interaction models fit the same twenty-four observations. Removing all four interaction terms increases SSE from 144 to 624. The partial F test supports including at least one interaction.</title>
+<g data-svg-stage="0" display="none">
+<text x="116" y="111" font-size="30" text-anchor="start" fill="#13677e" font-weight="700">Main effects</text>
+<rect x="116" y="138" width="585" height="42" rx="7" fill="#13677e" fill-opacity="0.16" stroke="#13677e" stroke-width="2"/>
+<text x="724" y="170" font-size="26" text-anchor="start" fill="#13677e" font-weight="400">624 pp²</text>
+<text x="116" y="249" font-size="30" text-anchor="start" fill="#5c3a98" font-weight="700">All interactions</text>
+<rect x="116" y="276" width="135" height="42" rx="7" fill="#5c3a98" fill-opacity="0.16" stroke="#5c3a98" stroke-width="2"/>
+<text x="274" y="308" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">144 pp²</text>
+</g>
+<g data-svg-stage="1">
+<text x="116" y="111" font-size="30" text-anchor="start" fill="#13677e" font-weight="700">Main effects</text>
+<rect x="116" y="138" width="585" height="42" rx="7" fill="#13677e" fill-opacity="0.16" stroke="#13677e" stroke-width="2"/>
+<text x="724" y="170" font-size="26" text-anchor="start" fill="#13677e" font-weight="400">624 pp²</text>
+<text x="116" y="249" font-size="30" text-anchor="start" fill="#5c3a98" font-weight="700">All interactions</text>
+<rect x="116" y="276" width="135" height="42" rx="7" fill="#5c3a98" fill-opacity="0.16" stroke="#5c3a98" stroke-width="2"/>
+<text x="274" y="308" font-size="26" text-anchor="start" fill="#5c3a98" font-weight="400">144 pp²</text>
+<text x="116" y="396" font-size="30" text-anchor="start" fill="#a14518" font-weight="700">F(4,16) = 13.33    ·    p ≈ 0.000058</text>
+</g>
+</svg>
