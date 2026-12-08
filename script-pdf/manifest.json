@@ -7,8 +7,8 @@
       "pathId": "https://w3id.org/project-chemie-digital/resource/path-chemometrics-introduction",
       "pathGraphId": "https://w3id.org/project-chemie-digital/graph/paths/chemometrics-introduction",
       "sourceKey": "621d8a1565ec39cc529fb81f540ba62f849f4472cb206adae6e8568093bdafba",
-      "pdf": "006483935b3a9b83a3b9919d8954768e8762c4ed1971247a28de42468d1d5025.pdf",
-      "pdfSha256": "006483935b3a9b83a3b9919d8954768e8762c4ed1971247a28de42468d1d5025",
+      "pdf": "9cbcba7631e1ce09206bc0587a2cb61164fbc2340e96d361dd7950d985bb3876.pdf",
+      "pdfSha256": "9cbcba7631e1ce09206bc0587a2cb61164fbc2340e96d361dd7950d985bb3876",
       "latex": "3cf797d379313c5ec72adc90d9b3c4432388581d1f0d47eed30c35621732e3e0.tex",
       "latexSha256": "3cf797d379313c5ec72adc90d9b3c4432388581d1f0d47eed30c35621732e3e0"
     },
@@ -17,8 +17,8 @@
       "pathId": "https://w3id.org/project-chemie-digital/resource/path-chemometrics-random-variables-lecture",
       "pathGraphId": "https://w3id.org/project-chemie-digital/graph/paths/chemometrics-random-variables-lecture",
       "sourceKey": "b20491f31266c66f40704370e9a939c30375d3fd2cdcaadca420660f2cf5d5aa",
-      "pdf": "f8623f2e45dd78f078574f1d6d9a1426a9d0a2e79392180eae54964926f74ccb.pdf",
-      "pdfSha256": "f8623f2e45dd78f078574f1d6d9a1426a9d0a2e79392180eae54964926f74ccb",
+      "pdf": "3fe9edb60ee537367b0f2bcbbccbf096b380957cb3fe2be6961dbf4fd8b644ac.pdf",
+      "pdfSha256": "3fe9edb60ee537367b0f2bcbbccbf096b380957cb3fe2be6961dbf4fd8b644ac",
       "latex": "6b31f928722e45e290cfbfe38bb4f66a0f5e9d34a73b1060ae9338cc97ea496a.tex",
       "latexSha256": "6b31f928722e45e290cfbfe38bb4f66a0f5e9d34a73b1060ae9338cc97ea496a",
       "assets": [
@@ -26,25 +26,25 @@
           "uri": "/chemometrics/uvvis-dilution-series.svg",
           "integrity": "sha256-a5209e515f67817691a2dc7e3121c3ba85f1b6a93452d7a6e7e30152aefab170",
           "file": "asset-a5209e515f67817691a2dc7e3121c3ba85f1b6a93452d7a6e7e30152aefab170.pdf",
-          "sha256": "2fb66afd4d07ccb2a97f3775ae25b9e7ba280dd64b4965abca2369768a218624"
+          "sha256": "d4fb01163a638fe06d0b9f61092dffd63bcdd8a6f5817e03d64748a5ff2381ed"
         },
         {
           "uri": "/chemometrics/lake-sampling-sites.svg",
           "integrity": "sha256-2a75bf13857ba370175b9288a5171e7305319314f6dcc03614519242cd6376a0",
           "file": "asset-2a75bf13857ba370175b9288a5171e7305319314f6dcc03614519242cd6376a0.pdf",
-          "sha256": "4226b2365087902896b491fe5ac3593b5fb90a335f735d2daaa489d41b047eb5"
+          "sha256": "48e2a287e23fb137d608a4261be692a5cce6b531fee599bc402335254f558c50"
         }
       ],
-      "bundle": "7580fd0e76f275e46d416cffc5d5e75fb769671d787ce6806264c645b363be0b.zip",
-      "bundleSha256": "7580fd0e76f275e46d416cffc5d5e75fb769671d787ce6806264c645b363be0b"
+      "bundle": "c63f5cd92ad3d1d86129aa7bd4db3877e9a7dae829b4ccf9c6d5f3edf3bed5b1.zip",
+      "bundleSha256": "c63f5cd92ad3d1d86129aa7bd4db3877e9a7dae829b4ccf9c6d5f3edf3bed5b1"
     },
     {
       "scriptId": "https://w3id.org/project-chemie-digital/resource/l10-script",
       "pathId": "https://w3id.org/project-chemie-digital/resource/l10-path",
       "pathGraphId": "https://w3id.org/project-chemie-digital/graph/paths/level10-doe-i",
       "sourceKey": "cb416a0adc25832aca3d8be4d5854844a55ebb201fccaae0e9e6b44f0288560e",
-      "pdf": "9bdbc2290fec5911cb65bd4fe53fd7d74edf614abff19c3b1cef4d1a2c26eb44.pdf",
-      "pdfSha256": "9bdbc2290fec5911cb65bd4fe53fd7d74edf614abff19c3b1cef4d1a2c26eb44",
+      "pdf": "b4865208e74b166f2e957a19d6d62fd516319fc332b7e34606957a4727596b16.pdf",
+      "pdfSha256": "b4865208e74b166f2e957a19d6d62fd516319fc332b7e34606957a4727596b16",
       "latex": "db4616d3845803770d8a8598e386b7c282609bd0eb70f11b7b61d4dc63533e54.tex",
       "latexSha256": "db4616d3845803770d8a8598e386b7c282609bd0eb70f11b7b61d4dc63533e54",
       "assets": [
@@ -52,97 +52,97 @@
           "uri": "/chemometrics/level10/title.svg",
           "integrity": "sha256-787f74a286d288109e3cec08eb2f991f653151157eda7fa05cd429c32d03a377",
           "file": "asset-787f74a286d288109e3cec08eb2f991f653151157eda7fa05cd429c32d03a377.pdf",
-          "sha256": "740f351957db0f3f870937d7bebc7a7d57e8d781553836da32955a4882638657"
+          "sha256": "eaf4eb1e79e5ca8661fe3e9da8e21e28467f0d9157e237f72507a784c3d08885"
         },
         {
           "uri": "/chemometrics/level10/esi.svg",
           "integrity": "sha256-40086b76fff755b888fcdb4bcc0aae95b77749f6b73af2d51873ed62f81ce605",
           "file": "asset-40086b76fff755b888fcdb4bcc0aae95b77749f6b73af2d51873ed62f81ce605.pdf",
-          "sha256": "0ab5f27f63260ad69a4c0ec2bf3e00d6e1675584af439c654dfc94f4a19ab1db"
+          "sha256": "2a0b18749117cc4f98aa9881c6f6357429df1f10b0493cce5404626a98571c60"
         },
         {
           "uri": "/chemometrics/level10/strategies.svg",
           "integrity": "sha256-ca2dcaff498c9f90efcdd9fd6883b89e1a05928d44a10ec57719da13206f04a5",
           "file": "asset-ca2dcaff498c9f90efcdd9fd6883b89e1a05928d44a10ec57719da13206f04a5.pdf",
-          "sha256": "2450ff48e808d0cd50b773d68c27bf5af266367a11a3dfaf191a198c1128d197"
+          "sha256": "e7c19ac9a4f23af23b8fabfb09cec1a49f1ca675386b1eb75dc2a51af89a451f"
         },
         {
           "uri": "/chemometrics/level10/ofat-path.svg",
           "integrity": "sha256-d61164e82d34608e0dac0e80b06da1f0dd37db7347b03687f116125c0de59a6a",
           "file": "asset-d61164e82d34608e0dac0e80b06da1f0dd37db7347b03687f116125c0de59a6a.pdf",
-          "sha256": "5c66e0b800c7c630f756b05f84704a3b02d3f9b656a95f096afed698842bda4f"
+          "sha256": "085912e053c80c22a6d45362e71584f68da1fc92269b73a7cc940257c16f116b"
         },
         {
           "uri": "/chemometrics/level10/chemical-design-space.svg",
           "integrity": "sha256-f7108ee0bfa60a985154ab8cf7b3eda606ebdb5f65a83ffbefe4de5b2bc08847",
           "file": "asset-f7108ee0bfa60a985154ab8cf7b3eda606ebdb5f65a83ffbefe4de5b2bc08847.pdf",
-          "sha256": "4300a324db91ca6858df04f9fde9f6eae284825db2614170b24058966da9d93f"
+          "sha256": "b52cddfdf11d02ea73bbd92b63e5c9f9ac76535a194aea5a623974ee017e2c89"
         },
         {
           "uri": "/chemometrics/level10/design-boundary.svg",
           "integrity": "sha256-ed18245d52ad81d161adaac81e5b3f3a47fc557e44de90892a1d5953f66b59b4",
           "file": "asset-ed18245d52ad81d161adaac81e5b3f3a47fc557e44de90892a1d5953f66b59b4.pdf",
-          "sha256": "6238c0ef71d2736e5e7782b433b3423cd563eb49536dc9d1be11fc95058ea189"
+          "sha256": "2903a4351d12ced0980f4f1179275b267a84e3723d99a5efb97742b24c382542"
         },
         {
           "uri": "/chemometrics/level10/factorial-space.svg",
           "integrity": "sha256-956d3dc097d290040aa7432f5b2edd92eb443c18ac7bb62c315e32ee20be5980",
           "file": "asset-956d3dc097d290040aa7432f5b2edd92eb443c18ac7bb62c315e32ee20be5980.pdf",
-          "sha256": "97fe085ce5c412aa91babc441ef2f007daea0fc1c36382308aad0752942d8dcf"
+          "sha256": "929e26903150aaaa0f63fa5c307d16e3133147e09ea15b80ab92a4dae7727750"
         },
         {
           "uri": "/chemometrics/level10/build-four-factor-table.svg",
           "integrity": "sha256-94ece7f8893a707ccd578afe0ee8d950fcbfbf934719defe5e8aec4abd4d1ec3",
           "file": "asset-94ece7f8893a707ccd578afe0ee8d950fcbfbf934719defe5e8aec4abd4d1ec3.pdf",
-          "sha256": "68c7524764d3080700d2721fa0f07a5472d1c86d2fc73ca2a3bf09ffec945093"
+          "sha256": "c4dcef56e37688457bd9e529e5c6eaef04ea7b70cebe02d686324cd661a19a73"
         },
         {
           "uri": "/chemometrics/level10/mse-pure-error.svg",
           "integrity": "sha256-81cea494a02ed352d1e541f82b59990c05d2541b1489644d16a13b11ea0e663c",
           "file": "asset-81cea494a02ed352d1e541f82b59990c05d2541b1489644d16a13b11ea0e663c.pdf",
-          "sha256": "2b45d552046cb8def9c6d7f2edbc92b3cfbb8de1cd9fa9cdf284ce02f97b5248"
+          "sha256": "28feb68f46652cb3a0d52b85eead39e084bc35e83833db8224d55b47a8a10d5d"
         },
         {
           "uri": "/chemometrics/level10/centre-curvature.svg",
           "integrity": "sha256-856c94f50562d3d5791214dca0b65a6c96a82675bfed061f9acef04866a61f0f",
           "file": "asset-856c94f50562d3d5791214dca0b65a6c96a82675bfed061f9acef04866a61f0f.pdf",
-          "sha256": "9fc68b67c358c428f158b2bbe29902aeb5e4664df56d20e3f894b7f0dc675094"
+          "sha256": "e1ef728f150f9b7f44e4dfbd24d162ab7d60c7b8b88e7c97a0e594765bf4bd2b"
         },
         {
           "uri": "/chemometrics/level10/lack-of-fit-test.svg",
           "integrity": "sha256-a0d48b1a30f7a59c7a1d8c7fbbdd3061dd48b0bafc1ee3c359e26e8b8ac80e97",
           "file": "asset-a0d48b1a30f7a59c7a1d8c7fbbdd3061dd48b0bafc1ee3c359e26e8b8ac80e97.pdf",
-          "sha256": "363620dc5d853ecc632576785a80bfc29bee506d8afea5f99a6a116e3cb06a2a"
+          "sha256": "b14a4018fb5cf1befb49f9a4ec4df3f30657084617d158933aad08055d76599a"
         },
         {
           "uri": "/chemometrics/level10/corner-interactions.svg",
           "integrity": "sha256-74d4961151da499b38ea85cc08146bbb380f04ee89b202e057a11a63e18f761b",
           "file": "asset-74d4961151da499b38ea85cc08146bbb380f04ee89b202e057a11a63e18f761b.pdf",
-          "sha256": "02dcc760a6238d956358b5f8cd2233a16b4bd891fcb13660b58217b140f18da2"
+          "sha256": "37b62737a47b8d3f335b4fb01f7fecdba06397f36890408ede5c15f7046d0859"
         },
         {
           "uri": "/chemometrics/level10/reactor-plan-to-model.svg",
           "integrity": "sha256-514009a3b50d6a11a2ceee52f3ab20f6e3bc273af32304b1b4e51a85fb7333ba",
           "file": "asset-514009a3b50d6a11a2ceee52f3ab20f6e3bc273af32304b1b4e51a85fb7333ba.pdf",
-          "sha256": "353fdee8fe0f05f7e326f3b77c6c218a3f781d35ac85c065c7f92f759d29e7e6"
+          "sha256": "e2953423a3284159f77f79c3f4f41dbec2960e248ab295dd6ef34a0d9582aa32"
         },
         {
           "uri": "/chemometrics/level10/doe-first-summary.svg",
           "integrity": "sha256-ba12a952c1d0b0d45636bc290a2ce37206030da881d9fd5a111c088c16e960d1",
           "file": "asset-ba12a952c1d0b0d45636bc290a2ce37206030da881d9fd5a111c088c16e960d1.pdf",
-          "sha256": "f2ef2a670c55862c17ec77cdf4aee46e100604619e825d2b066879a37c9f3641"
+          "sha256": "167dc2f61705132285fd1a500a8dd7a79c197f771e4c7415fe33a9d61958cad7"
         }
       ],
-      "bundle": "1dd8118f31389ff58658a72a11db9a2b21d69443eb57da54ce2ac925209ac029.zip",
-      "bundleSha256": "1dd8118f31389ff58658a72a11db9a2b21d69443eb57da54ce2ac925209ac029"
+      "bundle": "8aba46d941a72afbb874656277391c4fcd1eaa473c7def059db27d9c263e66ca.zip",
+      "bundleSha256": "8aba46d941a72afbb874656277391c4fcd1eaa473c7def059db27d9c263e66ca"
     },
     {
       "scriptId": "https://w3id.org/project-chemie-digital/resource/l2-thematic-script",
       "pathId": "https://w3id.org/project-chemie-digital/resource/path-chemometrics-mean-values-lecture",
       "pathGraphId": "https://w3id.org/project-chemie-digital/graph/paths/chemometrics-mean-values-lecture",
       "sourceKey": "6231d286e1b18db57422f6f5a7e1e58fe99b23d7fe2557f0c2c9cf435786a3d1",
-      "pdf": "c79f40b9bd4e2b7585519d3a17c139708763b68037ade575aba0c01cc3a241a6.pdf",
-      "pdfSha256": "c79f40b9bd4e2b7585519d3a17c139708763b68037ade575aba0c01cc3a241a6",
+      "pdf": "4935309175a38a857ac02d56afd3a43807643e2cb97451f10bdc94e0a93cf094.pdf",
+      "pdfSha256": "4935309175a38a857ac02d56afd3a43807643e2cb97451f10bdc94e0a93cf094",
       "latex": "293dd8928a7c12a36b992ca1ef1c921f56e1e8e5f3ea7e30478f73ebb70d7ea9.tex",
       "latexSha256": "293dd8928a7c12a36b992ca1ef1c921f56e1e8e5f3ea7e30478f73ebb70d7ea9",
       "assets": [
@@ -150,73 +150,73 @@
           "uri": "/chemometrics/mean-values-five-dice.svg",
           "integrity": "sha256-64ab58f85d47ad2d024ea31a39d8f31e6b7ff02c203fc42ffeb32c19c3098cc3",
           "file": "asset-64ab58f85d47ad2d024ea31a39d8f31e6b7ff02c203fc42ffeb32c19c3098cc3.pdf",
-          "sha256": "6eab7c43ccfd3f53043e4e69a7612fc78d8da3d642aac70e6e527ea8df4f431a"
+          "sha256": "e0e980d9b621c3f6ee67b0b0e900f018f733326bc2f9ed5ba79e6f62c354c216"
         },
         {
           "uri": "/chemometrics/mean-values-replicates.svg",
           "integrity": "sha256-a522ba5866e05023bdda645a1d76cae8e335582abd6e3b8713c57a39b5a4d480",
           "file": "asset-a522ba5866e05023bdda645a1d76cae8e335582abd6e3b8713c57a39b5a4d480.pdf",
-          "sha256": "bc1d5289dfa57ce528ea684c15f82d785bbd3de3246d1a1ec85394caacb7956e"
+          "sha256": "d26783421d5ea6fc132b78842a11919550ca0ddfe0250e3b43c9967ffa42543b"
         },
         {
           "uri": "/chemometrics/mean-values-sensors.svg",
           "integrity": "sha256-4051d2bcca6940c919d22df739e5d5578788874029314d73b26b5e4c8716e54c",
           "file": "asset-4051d2bcca6940c919d22df739e5d5578788874029314d73b26b5e4c8716e54c.pdf",
-          "sha256": "6157ed12472b3c05d061e44a9247af5eaced41f74985e08236a47100bb6a6d27"
+          "sha256": "317081e1252241ce9ff900d77d3e238e6f50a52cafdf8bcd3bf883a96ca5e26a"
         },
         {
           "uri": "/chemometrics/mean-values-loads.svg",
           "integrity": "sha256-cae70876c2c3f0cb4d9709958bbd97fe38df060aaf30a8f52746625e9d89c317",
           "file": "asset-cae70876c2c3f0cb4d9709958bbd97fe38df060aaf30a8f52746625e9d89c317.pdf",
-          "sha256": "d5dd932a46e96729667616df7a9b31b364227134d32ed8ea126fd1bf62086644"
+          "sha256": "5b272fd466fa27abd9717134ff9db41cfb89c2e3d958af831b5391cc8ccde49c"
         },
         {
           "uri": "/chemometrics/mean-values-cell-growth.svg",
           "integrity": "sha256-f053a2c6bc32993462d38c9c10b43eb9d192effaddad353ffdff4a8c576bc308",
           "file": "asset-f053a2c6bc32993462d38c9c10b43eb9d192effaddad353ffdff4a8c576bc308.pdf",
-          "sha256": "e3c047f7daf41f04018977ce8d207243373ee52984bf32206fcc89eddd38219c"
+          "sha256": "39c920c94b82d7ea7c744f87284852875a671df6aa839dc1fd34b9b49ab7f9bc"
         },
         {
           "uri": "/chemometrics/mean-values-microplastics.svg",
           "integrity": "sha256-a7418c275fd3a038dfbd12e8bda1505097dd7b6767c0f2accfa6e4d932424bc1",
           "file": "asset-a7418c275fd3a038dfbd12e8bda1505097dd7b6767c0f2accfa6e4d932424bc1.pdf",
-          "sha256": "1ebb6da207355e1b847dfa813aa3a75c78c09cdc002852ae2e7e00d1711703b3"
+          "sha256": "9f2a55cc546a75124134ff25a374780599ed085e8aa649bad9ea0b94404ccc75"
         },
         {
           "uri": "/chemometrics/mean-values-sites.svg",
           "integrity": "sha256-c4e285ca4f3a7e03a829f68d45bc45fa4c63d3e014e324b10e90da6790b8ed21",
           "file": "asset-c4e285ca4f3a7e03a829f68d45bc45fa4c63d3e014e324b10e90da6790b8ed21.pdf",
-          "sha256": "a03f9c55007c1f36311353fb63cb67dc992d49cd7e8a2ff494e13f95ee43b954"
+          "sha256": "1cfa4567172fdc07e59c7035735ec14793827270cd2dfd59b457c4826d05dc51"
         },
         {
           "uri": "/chemometrics/mean-values-journey.svg",
           "integrity": "sha256-0e8824d1f61cb72ce5a2b1c73de4a56ef69edaebfc243ab3d76e0b3be77ca2ab",
           "file": "asset-0e8824d1f61cb72ce5a2b1c73de4a56ef69edaebfc243ab3d76e0b3be77ca2ab.pdf",
-          "sha256": "1e24b7f8950103f8f3f1bb3174cb7a83ebeb6190f975d470c091ec985cd3c134"
+          "sha256": "6e0d313d0b592cf8aaf628523417423d3b1f61503816dd0289dcf16325b3c376"
         },
         {
           "uri": "/chemometrics/mean-values-pumping.svg",
           "integrity": "sha256-150749bc53deb322d32b1ddd5b55aaed2a40b437a3b0daf9a81f1f00041ef0ba",
           "file": "asset-150749bc53deb322d32b1ddd5b55aaed2a40b437a3b0daf9a81f1f00041ef0ba.pdf",
-          "sha256": "1f10965b1cec2e64a1dc790900530dae28685b7a158714ccee5dfd0caca07570"
+          "sha256": "41c580a86ddb23f16ea79f4d4aae77cdf05f187185c0c3e996cbffd44ac2f627"
         },
         {
           "uri": "/chemometrics/mean-values-reactors.svg",
           "integrity": "sha256-729abddd37ee0afcdfce9b5b29d099bf073e4373a1bf26a1dda0c2963ade4ed2",
           "file": "asset-729abddd37ee0afcdfce9b5b29d099bf073e4373a1bf26a1dda0c2963ade4ed2.pdf",
-          "sha256": "2c3c1d3f9040b8d0f883113a15379eac06ca15d775e28aad3cbfc7e7b59ceec9"
+          "sha256": "95e32f2ccba32d8b4ecb73c992017ec7fc3d3cb6410a53fe2f0b7da89c0ed40e"
         }
       ],
-      "bundle": "6106466cf90e29f8201bd006217c081a8dd04101c234004788ca17317327b1e3.zip",
-      "bundleSha256": "6106466cf90e29f8201bd006217c081a8dd04101c234004788ca17317327b1e3"
+      "bundle": "59173d35c61f78f8a906dc9c76510c3274ae9eef24ed6418fa8850692693629b.zip",
+      "bundleSha256": "59173d35c61f78f8a906dc9c76510c3274ae9eef24ed6418fa8850692693629b"
     },
     {
       "scriptId": "https://w3id.org/project-chemie-digital/resource/l3-thematic-script",
       "pathId": "https://w3id.org/project-chemie-digital/resource/path-chemometrics-variance-dispersion-lecture",
       "pathGraphId": "https://w3id.org/project-chemie-digital/graph/paths/chemometrics-variance-dispersion-lecture",
       "sourceKey": "df85e948f6692218f2c91562d1071b9ee36879d5f503ddfcced6dd120590380f",
-      "pdf": "9bcebf4fde83abe7f3be2c9c3ceabef2a04fa590d878dc974e18cf771a7e71c5.pdf",
-      "pdfSha256": "9bcebf4fde83abe7f3be2c9c3ceabef2a04fa590d878dc974e18cf771a7e71c5",
+      "pdf": "4990f0c524e56abe3e31aa37198d768a2b34c946b2cf3713c5c5eb1c057c2fcd.pdf",
+      "pdfSha256": "4990f0c524e56abe3e31aa37198d768a2b34c946b2cf3713c5c5eb1c057c2fcd",
       "latex": "ca559aff579d182f1a3c9705a7910941c82220c38dcd1cf6ad730e6c0c7949c4.tex",
       "latexSha256": "ca559aff579d182f1a3c9705a7910941c82220c38dcd1cf6ad730e6c0c7949c4",
       "assets": [
@@ -224,19 +224,19 @@
           "uri": "/chemometrics/precision-targets.svg",
           "integrity": "sha256-b25c81a888b498d3a1bb40b5fc0c7ec755ad370d7c95eb40cb00b949f4954c0d",
           "file": "asset-b25c81a888b498d3a1bb40b5fc0c7ec755ad370d7c95eb40cb00b949f4954c0d.pdf",
-          "sha256": "1096b2bb26f6b4c85e8db573a444eba57a38dfb7dd6f7baaf3e9a0c2c5617e7c"
+          "sha256": "477deb3a6b8ea4829fcb0810c835f10733cc2900b073aea6d1b746b3445a2ec6"
         }
       ],
-      "bundle": "a7f4b1241b6f24205580542c2afbc3e5bb4ff6c247fca0c2922e2300cee07da9.zip",
-      "bundleSha256": "a7f4b1241b6f24205580542c2afbc3e5bb4ff6c247fca0c2922e2300cee07da9"
+      "bundle": "319e542362bf996b45393a7b4df9fe598b886479120c5fdf466519270afaa10e.zip",
+      "bundleSha256": "319e542362bf996b45393a7b4df9fe598b886479120c5fdf466519270afaa10e"
     },
     {
       "scriptId": "https://w3id.org/project-chemie-digital/resource/l4-thematic-script",
       "pathId": "https://w3id.org/project-chemie-digital/resource/path-chemometrics-level4-distribution-shape-lecture",
       "pathGraphId": "https://w3id.org/project-chemie-digital/graph/paths/chemometrics-level4-distribution-shape-lecture",
       "sourceKey": "1f10a1e35c6f114697d3b593f2a63c06f063eb79e93cbb6a73df956d7ec2de97",
-      "pdf": "6f5975501dab2f7787a14ce75762ce6d045034712540964369d05c4ed24697e4.pdf",
-      "pdfSha256": "6f5975501dab2f7787a14ce75762ce6d045034712540964369d05c4ed24697e4",
+      "pdf": "a63dca6bb1639159f42096a8c8c827469c2233296664f1785581fe56b0d26419.pdf",
+      "pdfSha256": "a63dca6bb1639159f42096a8c8c827469c2233296664f1785581fe56b0d26419",
       "latex": "cfeb654570d81ca0f8ef0f97b55fff278a514aa557de9805a520cb162ccb55fd.tex",
       "latexSha256": "cfeb654570d81ca0f8ef0f97b55fff278a514aa557de9805a520cb162ccb55fd"
     },
@@ -245,8 +245,8 @@
       "pathId": "https://w3id.org/project-chemie-digital/resource/path-level5-review-complete",
       "pathGraphId": "https://w3id.org/project-chemie-digital/graph/paths/level5-review-complete",
       "sourceKey": "8b72b5789782b91c6c79d62575e77ae3f676ecf9cd109f1d3283fdbe32d987a4",
-      "pdf": "91699ba68c4d4e1658f182f00841a65b4a2d37cc4a1f57f1707e3390375dc5b4.pdf",
-      "pdfSha256": "91699ba68c4d4e1658f182f00841a65b4a2d37cc4a1f57f1707e3390375dc5b4",
+      "pdf": "44ad7a04909ff4ef968ad473b990e5be41a9bf6c2724922c8fd8071a2b3704cd.pdf",
+      "pdfSha256": "44ad7a04909ff4ef968ad473b990e5be41a9bf6c2724922c8fd8071a2b3704cd",
       "latex": "4e25052e9799c8d2fd7302f5e17d9d392ac135e1a730f4ae163655ef18937418.tex",
       "latexSha256": "4e25052e9799c8d2fd7302f5e17d9d392ac135e1a730f4ae163655ef18937418",
       "assets": [
@@ -254,67 +254,67 @@
           "uri": "/chemometrics/level5-normal-ic-process.svg",
           "integrity": "sha256-0cc342ea605aee79c8556fa2b3817d01cc7465bf21d1296851745cb86cade512",
           "file": "asset-0cc342ea605aee79c8556fa2b3817d01cc7465bf21d1296851745cb86cade512.pdf",
-          "sha256": "e2ba415b1d93f6f3a71e5e13389b7418b0b3970cd2108f732cadde5e5806afaa"
+          "sha256": "c6ce5499126a221c79ac4b8f75356a6a5838e40beb0822c1b4df8b395bba358b"
         },
         {
           "uri": "/chemometrics/level5-lognormal-workup-process.svg",
           "integrity": "sha256-9206e28aaf26629c4eb4c90287cb0f3db4204154ff7a4b0cf83a9fd2ee1c08bb",
           "file": "asset-9206e28aaf26629c4eb4c90287cb0f3db4204154ff7a4b0cf83a9fd2ee1c08bb.pdf",
-          "sha256": "516874a704160b2017d1d81f69c6c889a23a853aca933197c3dbfd7dd29aa21b"
+          "sha256": "8af17e8b6aaff19dc1cfeee6ca5fd121370cfa57e3138950fde87d689d89dca5"
         },
         {
           "uri": "/chemometrics/level5-lognormal-ratio-scales.svg",
           "integrity": "sha256-07814e21579950f68111f64302262d5e5875029c871cc2e9d74c84d2dd9bf1b7",
           "file": "asset-07814e21579950f68111f64302262d5e5875029c871cc2e9d74c84d2dd9bf1b7.pdf",
-          "sha256": "191ca70e2b37f3ed3399ab2092b3a56441471e55770728e3bfd10db78f6db2af"
+          "sha256": "bc3b0c0f32bf98b30ed6c2f6b3379a1895306c8f9412fcdc14935f6ee94cf6bf"
         },
         {
           "uri": "/chemometrics/level5-ic-precision-process.svg",
           "integrity": "sha256-fe7fbddf4d0cf15fc5504eafbf73b96fae9d5a70fcc7935302e267e245f1d49b",
           "file": "asset-fe7fbddf4d0cf15fc5504eafbf73b96fae9d5a70fcc7935302e267e245f1d49b.pdf",
-          "sha256": "9a5fe103fc607773a7fdbdb52b7e5c9f6301597c65d1506399ffa19aafb0e03e"
+          "sha256": "056c77ad9dba1b0f2401b129a653fb0cf720059845cf50d376a235321d1bc31a"
         },
         {
           "uri": "/chemometrics/level5-normal-to-square.svg",
           "integrity": "sha256-9a0592e99342b4d07e7d761cf7c524c9515dedfe7c03fa0a086b80429fa7b1db",
           "file": "asset-9a0592e99342b4d07e7d761cf7c524c9515dedfe7c03fa0a086b80429fa7b1db.pdf",
-          "sha256": "adac3cd2d19ff38b6ca069d233ab27935ae1946eace2c1692bd55f768a51a5b5"
+          "sha256": "e9324a2fe92dade8f7d658865928eb5ef0d67a775f707beb6e07a72363489b00"
         },
         {
           "uri": "/chemometrics/level5-ic-residual-squares.svg",
           "integrity": "sha256-47077ffefde7ac725875e98a2e41abc1b198da9a385281c42b53f4a85d1469e6",
           "file": "asset-47077ffefde7ac725875e98a2e41abc1b198da9a385281c42b53f4a85d1469e6.pdf",
-          "sha256": "fac41cf7c99836428b11c3d4941928c8325fc4ac4bdd6051711c51798ce6c71f"
+          "sha256": "48eaef8bfc4b70f17606b878bacc031ebe46accdd3119d1662cfbaa6dec9ad7c"
         },
         {
           "uri": "/chemometrics/level5-ic-chi5-tail.svg",
           "integrity": "sha256-ad2f61e47cd9b9e7018700712a3b5114a6a4e2d060e40dab617bef75d89889c7",
           "file": "asset-ad2f61e47cd9b9e7018700712a3b5114a6a4e2d060e40dab617bef75d89889c7.pdf",
-          "sha256": "524bb41abd5efd84aee513369392300124a159e8f0a31090ac191bf7bb7b427f"
+          "sha256": "6b475d1cbf9330a03464702c56f9775b4d75d3f5cfe905427afdd8f7ded5de02"
         },
         {
           "uri": "/chemometrics/level5-qq-pair.svg",
           "integrity": "sha256-3b8c7baa119f11ed825a16da69914ae87139c6beb9489e7e2144ab77a4e0c68a",
           "file": "asset-3b8c7baa119f11ed825a16da69914ae87139c6beb9489e7e2144ab77a4e0c68a.pdf",
-          "sha256": "f91fa5c9fe359a4d9c80fd0771cb91dc194c509a6f2a0f844994b4ac1cf26eea"
+          "sha256": "300e4c8c23674d1c9fbb1920bd2b041dca8d252d1afca516e5dd1c93a68f5aa3"
         },
         {
           "uri": "/chemometrics/level5-ks-overlay-pair.svg",
           "integrity": "sha256-a2c0f45cc43cbc4c80b3722ce78baa9f0c5932cae8fb9a1424e3560cd26ee691",
           "file": "asset-a2c0f45cc43cbc4c80b3722ce78baa9f0c5932cae8fb9a1424e3560cd26ee691.pdf",
-          "sha256": "7e3433e9e6bc219249b7a290cee3aefd3bb6be4e008882dd46397ad041b30447"
+          "sha256": "38853d26f7822f7647d25f1d7e7fb528d7510a4c0330677e37001f772adcb025"
         }
       ],
-      "bundle": "cdec20c3e291ec178fd58526d07b49860a7e2eabd2677c93b9ad4787dc246823.zip",
-      "bundleSha256": "cdec20c3e291ec178fd58526d07b49860a7e2eabd2677c93b9ad4787dc246823"
+      "bundle": "53c61e5f7ba615868143170c2440a745946ad6175226399f48e492068db0133a.zip",
+      "bundleSha256": "53c61e5f7ba615868143170c2440a745946ad6175226399f48e492068db0133a"
     },
     {
       "scriptId": "https://w3id.org/project-chemie-digital/resource/l6-thematic-script",
       "pathId": "https://w3id.org/project-chemie-digital/resource/path-level6-statistical-tests",
       "pathGraphId": "https://w3id.org/project-chemie-digital/graph/paths/level6-statistical-tests",
       "sourceKey": "8fff57ea06ba19973654df0f6120948343648202585c48ff7ec7bd843c4dab74",
-      "pdf": "093038124484d49e88cdca62f3b2998cdb7ecd915211d151fd7851bd072ac948.pdf",
-      "pdfSha256": "093038124484d49e88cdca62f3b2998cdb7ecd915211d151fd7851bd072ac948",
+      "pdf": "799b569a9aee70fb61304eb20311f6dbb18e0e95f29cac1fbc1ab0293f9cc872.pdf",
+      "pdfSha256": "799b569a9aee70fb61304eb20311f6dbb18e0e95f29cac1fbc1ab0293f9cc872",
       "latex": "0608563f5f7f20444d7b3fbb510fd562ebacf08d7c62a46bda765c5ab55a83be.tex",
       "latexSha256": "0608563f5f7f20444d7b3fbb510fd562ebacf08d7c62a46bda765c5ab55a83be",
       "assets": [
@@ -322,169 +322,169 @@
           "uri": "/chemometrics/level6-questions.svg",
           "integrity": "sha256-cd2017053013061809c7e3db5df92d736160b44efd0c7546c59a871d6d33326c",
           "file": "asset-cd2017053013061809c7e3db5df92d736160b44efd0c7546c59a871d6d33326c.pdf",
-          "sha256": "be2fc3ebcdacb1218a72a9134dc81592235b1642deca7bf15a1fdaca7e07a03c"
+          "sha256": "fbb8312ca6ef8e2970eccd2118a3092f06e23afe25464802664e6e06da4e64ee"
         },
         {
           "uri": "/chemometrics/level6-hypothesis-flow.svg",
           "integrity": "sha256-144f0ec10ab8d85085060a681fabf0e4b7cda13b19cab8b2d0b7d458d6cb81d1",
           "file": "asset-144f0ec10ab8d85085060a681fabf0e4b7cda13b19cab8b2d0b7d458d6cb81d1.pdf",
-          "sha256": "29275012567798160ed225054d8abad13f0331a16e80faa41d6503af3b432770"
+          "sha256": "6ee2809e5ae8ca16ac39b91f70eb162166664f5f1dd26baaa496932c02163056"
         },
         {
           "uri": "/chemometrics/level6-decision-trees.svg",
           "integrity": "sha256-9ac35a329339c8291078ed73710922dbfeeda962f97343b2b69626fa2d82eced",
           "file": "asset-9ac35a329339c8291078ed73710922dbfeeda962f97343b2b69626fa2d82eced.pdf",
-          "sha256": "7b34008626c0be7b5ac500dc528e6aaa4fea6d1c4ea0a65779410e11e5a35983"
+          "sha256": "93308aad78771b83fdc9931fddaf3ca0cedf6c0e6b6f3c8685782c377431ce6e"
         },
         {
           "uri": "/chemometrics/level6-frozen-lake.svg",
           "integrity": "sha256-0b4d28f85e3d24be1f0c9391ce9cbfd62c74334b9f69ad8b09e9328b7673faa2",
           "file": "asset-0b4d28f85e3d24be1f0c9391ce9cbfd62c74334b9f69ad8b09e9328b7673faa2.pdf",
-          "sha256": "237b41ba3618ad90ad7920b6d1693545630be401c14b092bbce86b5cd13f876a"
+          "sha256": "ea184505947b2fbe2662ded2ec290e0671e8248148405177cb5d8de848752636"
         },
         {
           "uri": "/chemometrics/level6-lake-comic.svg",
           "integrity": "sha256-cb7cf8c9a0a857b14a583a8950499269cddd94d2f6397323c5dd72dc2a5f9377",
           "file": "asset-cb7cf8c9a0a857b14a583a8950499269cddd94d2f6397323c5dd72dc2a5f9377.pdf",
-          "sha256": "618ef71625c8c70f47dc6047da273d91ef4cda1de67f3ff91f5c461ccdbe79f6"
+          "sha256": "6fa655908d00837231a3595b8776540eb6a05a85d4fc5e663f4b0eed93114ec7"
         },
         {
           "uri": "/chemometrics/level6-df.svg",
           "integrity": "sha256-e507bcd750dd4993c0e1d4f40fc8a6c5122cf3ebfb7e7a09d5048d7662e13d70",
           "file": "asset-e507bcd750dd4993c0e1d4f40fc8a6c5122cf3ebfb7e7a09d5048d7662e13d70.pdf",
-          "sha256": "020c2595ea6602b1bc1a7185b065ab8183d0ac96ab7f0084ee063ea5dce01ecd"
+          "sha256": "44c24cbcfbf59dae17d20eb95f52a14bd9d36af9f00550ae80a0a126203f123f"
         },
         {
           "uri": "/chemometrics/level6-tail-logic.svg",
           "integrity": "sha256-9eca6bda914a5639ffc03987013288c848019b49bc53f5f7acf19e1a82a87932",
           "file": "asset-9eca6bda914a5639ffc03987013288c848019b49bc53f5f7acf19e1a82a87932.pdf",
-          "sha256": "df60eb9a6eafe229b368a6f3fa2d873282532efc2c9be9642159d4ab86443ad3"
+          "sha256": "e584784c58ae92f5f08f8df6a3119cfd7bf6b829ebe01749368da45b75ffb010"
         },
         {
           "uri": "/chemometrics/level6-t-comparisons.svg",
           "integrity": "sha256-01e377c7975932da6df21decd90e021fcfa6b0e1750f727addc2d9acacfda1be",
           "file": "asset-01e377c7975932da6df21decd90e021fcfa6b0e1750f727addc2d9acacfda1be.pdf",
-          "sha256": "fa0872912d2d97165196d31ccfe1302abb88b52f96606e2d86fc35f85998e54a"
+          "sha256": "00433dbbec93e9cc76e52e6a436c05893e7562b8bd1394f79d92f20585036346"
         },
         {
           "uri": "/chemometrics/level6-design.svg",
           "integrity": "sha256-9c056a0663e3a3945889a5d9463b664f6e6d814bce3591c657b47bad14949316",
           "file": "asset-9c056a0663e3a3945889a5d9463b664f6e6d814bce3591c657b47bad14949316.pdf",
-          "sha256": "759979fffd409c17526dede882740ad6a82cc8145e933f23196a3323feace597"
+          "sha256": "2eebdfce8ac5e94fc27b00e6137f997aabd704e859faedf14bf88423d15128ad"
         },
         {
           "uri": "/chemometrics/level6-river-independent.svg",
           "integrity": "sha256-8f1b31cfa25592f1598e3b26ec56d22e1a2a98c1aa4667e6f0229030d1542e86",
           "file": "asset-8f1b31cfa25592f1598e3b26ec56d22e1a2a98c1aa4667e6f0229030d1542e86.pdf",
-          "sha256": "97cd43fed95acd7fc429744831ad49ce8cbba5615ba219da15bb09f6be7a8407"
+          "sha256": "f9d46a4b5c60e2ba25da33c3564e7c37a39b71a8560ca7340285135dec79c086"
         },
         {
           "uri": "/chemometrics/level6-batch-oxidation.svg",
           "integrity": "sha256-2dce5afa75a218fc40f70b1a678f008d7baad0233d714033ae97b1b654210c0f",
           "file": "asset-2dce5afa75a218fc40f70b1a678f008d7baad0233d714033ae97b1b654210c0f.pdf",
-          "sha256": "1c84468e40109b7135b65a3b6f9c4a21e2c5bfded8b270d2cf8c9a86c8ee6c14"
+          "sha256": "1951598af49e13a7b4cde70a3e053c8798e68ddb5939d184a3e96b2ba7874e6d"
         },
         {
           "uri": "/chemometrics/level6-nir-hplc.svg",
           "integrity": "sha256-58e962ea7e43635a75d4588b1232c4c448884981824a2bffd01cecc47bf6b58e",
           "file": "asset-58e962ea7e43635a75d4588b1232c4c448884981824a2bffd01cecc47bf6b58e.pdf",
-          "sha256": "01fe24cf35434e51483256abfe756ecdeff911037426374ba0ee3494d26b8012"
+          "sha256": "9cbd19df85e9d6162e6656d5d7e14439c7fab7a0b0093752d8eb5dbfb02c4470"
         },
         {
           "uri": "/chemometrics/level6-three-analytes.svg",
           "integrity": "sha256-85d7c3c41cdabac79b71fc1d2c1f08a2dcc388d871e9acc3706f2195acfa86dd",
           "file": "asset-85d7c3c41cdabac79b71fc1d2c1f08a2dcc388d871e9acc3706f2195acfa86dd.pdf",
-          "sha256": "c44022a85aa31c5267c3b88396c4cf1364fdd1aeb5b801b40568afd723a2cb06"
+          "sha256": "601e7feaa36d157510059c1f2f68cde5ed1b7896933b9f478afd857c3948c3c8"
         },
         {
           "uri": "/chemometrics/level6-f-section.svg",
           "integrity": "sha256-55811421fd4887084032b96669836d3d3eca48e7eff827cc8a50fd6b75e950fa",
           "file": "asset-55811421fd4887084032b96669836d3d3eca48e7eff827cc8a50fd6b75e950fa.pdf",
-          "sha256": "9fcf2926838b127c8a6692b5552cd55d0046a0ec9c1f27f0ebd6a988ca82b207"
+          "sha256": "b8e5a8c988b7d156abe833e180897e3621cb8090b83d6c187c9e21bfbec17cf3"
         },
         {
           "uri": "/chemometrics/level6-precision-study.svg",
           "integrity": "sha256-9097bdd00a77b41e20c7de6a18dc6effc0ba248bc04cc1b4b03a8ab0604e2a60",
           "file": "asset-9097bdd00a77b41e20c7de6a18dc6effc0ba248bc04cc1b4b03a8ab0604e2a60.pdf",
-          "sha256": "a44a5940711a442911ec3ad23069d8401b13242f4129528eefb9564090595cde"
+          "sha256": "40bd2a4667f7d9847db882f6145b4f8901c6ea11d85bf3208b959afa92e150b8"
         },
         {
           "uri": "/chemometrics/level6-calibration-models.svg",
           "integrity": "sha256-2d4e551db30b71aa41feae3b7b2a329cb424c03c335bddf1a130ec2a07a18737",
           "file": "asset-2d4e551db30b71aa41feae3b7b2a329cb424c03c335bddf1a130ec2a07a18737.pdf",
-          "sha256": "36acbef2da1e8e3d63214c2673c7f12e0d144f33e6730506ebdfe872c8783703"
+          "sha256": "f6cd693bb04e10f5ccd27e338aac0c25a1c1b3ec0717b7367d583fc6ea3fc1ce"
         },
         {
           "uri": "/chemometrics/level6-calibration-gain.svg",
           "integrity": "sha256-b47cef0ded8c3bf7ec676f46c775038f19076a95da082a1a53caa65653f3ec5d",
           "file": "asset-b47cef0ded8c3bf7ec676f46c775038f19076a95da082a1a53caa65653f3ec5d.pdf",
-          "sha256": "0ef75b4ecc1b723eb8eecbc5b6694b6e59b83c414de4a89e638a76f9070c4baa"
+          "sha256": "16ff920018f7fcc0eb3860c5e4c6471385efaab669658e5880e6f444f88f5a7b"
         },
         {
           "uri": "/chemometrics/level6-chi-questions.svg",
           "integrity": "sha256-e1d87f058a651e4c6e9c15fa7516ac361e7a443f3b968162957bcb5d45aff062",
           "file": "asset-e1d87f058a651e4c6e9c15fa7516ac361e7a443f3b968162957bcb5d45aff062.pdf",
-          "sha256": "53145a22c07fc604f4dbb67f1c5459e7d51ba27b5453f0ba302f4cd28fd40b84"
+          "sha256": "56a4357492f41fd918bb34ee478119f30e65f4eb0302d3aac66a65c8e7b7f576"
         },
         {
           "uri": "/chemometrics/level6-known-variance.svg",
           "integrity": "sha256-ed75b7df7cb9939ba2258ffcee3aa30b925e683eebdf6ed668d167cfd51498ef",
           "file": "asset-ed75b7df7cb9939ba2258ffcee3aa30b925e683eebdf6ed668d167cfd51498ef.pdf",
-          "sha256": "7181ea67716379014b0cb00e526d83acbdf69d0e6e96b9224d153c3305941b02"
+          "sha256": "4ee57f4cc2557cd67b711e7f4f52f5276ed4d111b020ca2212475a92f5514e15"
         },
         {
           "uri": "/chemometrics/level6-particle-counts.svg",
           "integrity": "sha256-ce6a441e1d6212f5bc704f629a7c304b1a3f5b5e57aa5d08b36071d8b85a5400",
           "file": "asset-ce6a441e1d6212f5bc704f629a7c304b1a3f5b5e57aa5d08b36071d8b85a5400.pdf",
-          "sha256": "44b17ff533fbe3d31df239142ff8410b5fac4929814e51ce638987472925e690"
+          "sha256": "4aa2cd19960a821d1672e881282c25546a7d4991b4949fed98dbf7e7c8bbb78e"
         },
         {
           "uri": "/chemometrics/level6-vessel-counts.svg",
           "integrity": "sha256-3132be17081420a931496ecf8996b862f38d56d5e148eab3d7d34cc65ce3fd22",
           "file": "asset-3132be17081420a931496ecf8996b862f38d56d5e148eab3d7d34cc65ce3fd22.pdf",
-          "sha256": "11a7ab9865562b36afda94fe9d5faf5fbbbf4980661dcbbbefb3f603d66c6394"
+          "sha256": "d4021eb71119dbb10981eb6f06d478bb1035b7a04c3b71a1f58bce5cc0c541ea"
         },
         {
           "uri": "/chemometrics/level6-independence-setup.svg",
           "integrity": "sha256-0312139fbcefa829794ade7188de7c8150929058f0119cc1fd22ee8c72bef7a7",
           "file": "asset-0312139fbcefa829794ade7188de7c8150929058f0119cc1fd22ee8c72bef7a7.pdf",
-          "sha256": "704376deb076af72f3e613e8b46e674cd26f9b9c97ba12560d5e2bcc932f72d1"
+          "sha256": "7a6f117ac5f5b0070a28f968912a81c926253026b546d5a8f1f474b7a565e5a8"
         },
         {
           "uri": "/chemometrics/level6-rank-order.svg",
           "integrity": "sha256-2c9f39df86173899e72156b0625f01aa9617389d14426b69c50c42a47db842ff",
           "file": "asset-2c9f39df86173899e72156b0625f01aa9617389d14426b69c50c42a47db842ff.pdf",
-          "sha256": "9736f77afcae519b64b4e131b09a7cc036573fea2cc29e275479e14ab7daa4af"
+          "sha256": "68a3f32aaa76a4c81f218493fc6cc9004197377b586fc00845b12b480937ad90"
         },
         {
           "uri": "/chemometrics/level6-cliff-grid.svg",
           "integrity": "sha256-3148ae626760e13847da576a990e7120c80411b7f46bec592d44479d52dac709",
           "file": "asset-3148ae626760e13847da576a990e7120c80411b7f46bec592d44479d52dac709.pdf",
-          "sha256": "abf49997881c824d4e2926d97abb6c5f07b0bbc894bfea588fd20d0cb5c5e091"
+          "sha256": "1bfbe227c40b5d723f08e634af4604b64a5ad6d1eb1213716a206880833b5165"
         },
         {
           "uri": "/chemometrics/level6-signed-ranks.svg",
           "integrity": "sha256-71cb715e84c6cf7bd7e2b176c557bebda12b5340a37220b4deb7d4b1a8f0839a",
           "file": "asset-71cb715e84c6cf7bd7e2b176c557bebda12b5340a37220b4deb7d4b1a8f0839a.pdf",
-          "sha256": "e39b1a6fb3480df2598df61c75b2d16e7d0e7f30ff8c1050ad770a72c6dc3942"
+          "sha256": "d68507679ef84db42a6255edbee7c477c637e590bc5e383c424f716008a887d2"
         },
         {
           "uri": "/chemometrics/level6-outlier-investigation.svg",
           "integrity": "sha256-ed1ae487685ac7485b6b237c171fcbfc56edb57f8d7d619a25fb42c914745940",
           "file": "asset-ed1ae487685ac7485b6b237c171fcbfc56edb57f8d7d619a25fb42c914745940.pdf",
-          "sha256": "ae2689975d48a708a68b08aa6040814b2448832b1970caa8b6a7725d55db5425"
+          "sha256": "e0cbeaedeb2df2908d332011dda6f5b09762a47c19e7082409db1138ca2f647c"
         }
       ],
-      "bundle": "c5a415fb0cff19a4ab146fa24e2c0f88f894ff3c4aab53ac41d4fbb337a8017e.zip",
-      "bundleSha256": "c5a415fb0cff19a4ab146fa24e2c0f88f894ff3c4aab53ac41d4fbb337a8017e"
+      "bundle": "f42d9a00b3d50ce0b242de4f098fb864c3c6e34721fbfc183a159481e27533dc.zip",
+      "bundleSha256": "f42d9a00b3d50ce0b242de4f098fb864c3c6e34721fbfc183a159481e27533dc"
     },
     {
       "scriptId": "https://w3id.org/project-chemie-digital/resource/l7-thematic-script",
       "pathId": "https://w3id.org/project-chemie-digital/resource/path-level7-anova-intro-review",
       "pathGraphId": "https://w3id.org/project-chemie-digital/graph/paths/level7-anova-intro-review",
       "sourceKey": "530b4e376b8c3093a8d085475fbcc71792c73c80c30b6694a05bd0dc16850eee",
-      "pdf": "d27638d5d16c57b274810bee8e8b3f5792a4a1ad0e0880597bb069059108e197.pdf",
-      "pdfSha256": "d27638d5d16c57b274810bee8e8b3f5792a4a1ad0e0880597bb069059108e197",
+      "pdf": "2ebd83d8dbda6b9ff9486f5fdaeb0f132ef2890d7db0f583c9dfecb2940651a1.pdf",
+      "pdfSha256": "2ebd83d8dbda6b9ff9486f5fdaeb0f132ef2890d7db0f583c9dfecb2940651a1",
       "latex": "fe24005c2b7862c29b639793b303629c93e41749df90a016ae1e3c58f6a72e29.tex",
       "latexSha256": "fe24005c2b7862c29b639793b303629c93e41749df90a016ae1e3c58f6a72e29",
       "assets": [
@@ -492,55 +492,55 @@
           "uri": "/chemometrics/anova-two-to-three-groups.svg",
           "integrity": "sha256-528710b91a651eb504368663af3a8178b4853315da976179567bba1821f71c59",
           "file": "asset-528710b91a651eb504368663af3a8178b4853315da976179567bba1821f71c59.pdf",
-          "sha256": "a86c7723172766a82f02a7f1fcfa5a5bb12e1e1eac80335fdfce22bc8f222706"
+          "sha256": "5a485cbb1d05d1694fdb9afcccf26cd441c01a2c5fd80f4065802a9803a21a64"
         },
         {
           "uri": "/chemometrics/level7-anova-read-table.svg",
           "integrity": "sha256-5a2f81d817a52e9462e77105a5314ead41efe1f56b9752ae168febc463e38673",
           "file": "asset-5a2f81d817a52e9462e77105a5314ead41efe1f56b9752ae168febc463e38673.pdf",
-          "sha256": "c02a37899218ba531c5ea8ac9acbd33bb69043b90ecc14b8d4ffd80656358681"
+          "sha256": "5e5545a43ac74b0aaea693b38b89759c0f2c27969a4aaa19df931d1b909f0245"
         },
         {
           "uri": "/chemometrics/level7-anova-operator-grouping.svg",
           "integrity": "sha256-ba2e59c548030e1e81742038ca0b9487b19caa62baea5b94da72ffdefc1adabf",
           "file": "asset-ba2e59c548030e1e81742038ca0b9487b19caa62baea5b94da72ffdefc1adabf.pdf",
-          "sha256": "30dc1c5a5dc1c1a18d144514026f1a76fd610654725c2e72aa4149d779b238cf"
+          "sha256": "8f80ce4918019c84b19ed2cbd587fd448b20fd8b932cb8295a59e4fc3f760d8f"
         },
         {
           "uri": "/chemometrics/level7-anova-additive-averages.svg",
           "integrity": "sha256-c5d886850b5d42ce460fb50a8b6e67ab1aebc1824d8f6107417bd5ebf0844d7d",
           "file": "asset-c5d886850b5d42ce460fb50a8b6e67ab1aebc1824d8f6107417bd5ebf0844d7d.pdf",
-          "sha256": "d759b33566290a390adbf584f47f697c2977b341cb3795f9511d8db1fc8b5841"
+          "sha256": "a4ea0415a3e2367a04b0b9832b2258f6042a2bb2b0bb1f5b98aba197d5f58d62"
         },
         {
           "uri": "/chemometrics/level7-anova-four-tables.svg",
           "integrity": "sha256-909099160e3b5502936eeb00da8dd782c51792ce8897f46f4dd7120b53d8ff68",
           "file": "asset-909099160e3b5502936eeb00da8dd782c51792ce8897f46f4dd7120b53d8ff68.pdf",
-          "sha256": "b1408aa5a808eec6c5ee25b977f0cb02d8f03d6142fb38936c2b9c23c5c5961d"
+          "sha256": "356c8bc25a4344385614364aaaf94ac9a65ed2a9411fe304917f1eddbb9d47ee"
         },
         {
           "uri": "/chemometrics/level7-anova-interaction-test.svg",
           "integrity": "sha256-d0ca8ca84cab5e4f495d45e78edc62e1e80646fac384c274dd04b1cbdd186d9a",
           "file": "asset-d0ca8ca84cab5e4f495d45e78edc62e1e80646fac384c274dd04b1cbdd186d9a.pdf",
-          "sha256": "c26c50c7b07866275382ec59ba092fa7add35f080c0a0266f7036ff8e4f0d117"
+          "sha256": "770b0a81103d914772c92f47469a34123968d733ef27ab6ea59e991359da1861"
         },
         {
           "uri": "/chemometrics/level7-anova-post-hoc-spe.svg",
           "integrity": "sha256-28666b5c79c06303a332ba955d913b56648243d9cadbb075064ffd50acf439f4",
           "file": "asset-28666b5c79c06303a332ba955d913b56648243d9cadbb075064ffd50acf439f4.pdf",
-          "sha256": "fbf42eed94902ce5b9def239d85900b899908562aaf43a85bde1ec59981fc20d"
+          "sha256": "f78a12d3a5b8b89424d2519635c46a9bd17c03578cd00405cb8b127bd0eab651"
         }
       ],
-      "bundle": "b1285e804fcdefdd4601daf7bdeeab9ac1fc414c77efbd5ae6070a837152cde0.zip",
-      "bundleSha256": "b1285e804fcdefdd4601daf7bdeeab9ac1fc414c77efbd5ae6070a837152cde0"
+      "bundle": "a7fe7611504c5601962929ed0e9f2cddd07adff48eddec94caa9e3dad19a0793.zip",
+      "bundleSha256": "a7fe7611504c5601962929ed0e9f2cddd07adff48eddec94caa9e3dad19a0793"
     },
     {
       "scriptId": "https://w3id.org/project-chemie-digital/resource/l8-thematic-script",
       "pathId": "https://w3id.org/project-chemie-digital/resource/path-level8-linear-regression",
       "pathGraphId": "https://w3id.org/project-chemie-digital/graph/paths/level8-linear-regression",
       "sourceKey": "356ed7b43b91653595bdef01e55249723a471b8ce00febbee8c987623c5e9748",
-      "pdf": "b20dd721c41a7551fab054fdf5bc2a5014fce86ea77f3630693a48b24e418312.pdf",
-      "pdfSha256": "b20dd721c41a7551fab054fdf5bc2a5014fce86ea77f3630693a48b24e418312",
+      "pdf": "04cce97821a15a4ebbad058796a90e96f547c10bd25b86a61aa79ef7622fc174.pdf",
+      "pdfSha256": "04cce97821a15a4ebbad058796a90e96f547c10bd25b86a61aa79ef7622fc174",
       "latex": "3a5266d79f030941edcaef17b6ad2c031797c91a7a8ef906a115fbee80b19cd0.tex",
       "latexSha256": "3a5266d79f030941edcaef17b6ad2c031797c91a7a8ef906a115fbee80b19cd0",
       "assets": [
@@ -548,181 +548,181 @@
           "uri": "/chemometrics/level8/detector-drift-use-case.svg",
           "integrity": "sha256-22eba6f57c5d2df1fc31c83d3bd1a52ab695d8cc1103a46db4517b31498bae76",
           "file": "asset-22eba6f57c5d2df1fc31c83d3bd1a52ab695d8cc1103a46db4517b31498bae76.pdf",
-          "sha256": "9392541618002ccc52b176488e31d049ad823ac9002c3f1e785adf1a64bc7800"
+          "sha256": "57a1cac9b8a6244cb5d2985c7d8e8b2e297b876255dccece0948c920b2087824"
         },
         {
           "uri": "/chemometrics/level8/estimate-line-coefficients.svg",
           "integrity": "sha256-393695d5cf6205fa9cfb9afb288ecd6ebb4cb60a4c53ce268ff0a14cf21ac935",
           "file": "asset-393695d5cf6205fa9cfb9afb288ecd6ebb4cb60a4c53ce268ff0a14cf21ac935.pdf",
-          "sha256": "7639430b36d621a928c0cfa104fc4e4897242b0832ac4dec2178aa2e78648c17"
+          "sha256": "d3d45db14ca9aa11ced5ee734584544b105614f6cdee0828391042a04e6d14eb"
         },
         {
           "uri": "/chemometrics/level8/compare-residual-scores.svg",
           "integrity": "sha256-972f224ecf0b04263109bfd00b3d001b4e607e1f3541e9cee01bc74203330a4c",
           "file": "asset-972f224ecf0b04263109bfd00b3d001b4e607e1f3541e9cee01bc74203330a4c.pdf",
-          "sha256": "99a7cc9a141698826b11687196918fee998ad004e1ca075fb954863cb6596785"
+          "sha256": "1cf3df6dc147b430a6042d05257be693132ce60fcc9864bb07c81fe8cdac6812"
         },
         {
           "uri": "/chemometrics/level8/basis-linear.svg",
           "integrity": "sha256-94393b4b1316b32bc82f82d35ebd3446cdea9ce3b9766903242f470416179861",
           "file": "asset-94393b4b1316b32bc82f82d35ebd3446cdea9ce3b9766903242f470416179861.pdf",
-          "sha256": "932097c03feed22d4f5c0accd82e56ee9562bab0b12ba23aa1539f68d0c9e891"
+          "sha256": "484b21349910b6b768eedc93f7a34761570b10182938d49f94742076ee25f53d"
         },
         {
           "uri": "/chemometrics/level8/basis-square.svg",
           "integrity": "sha256-e3fb289f405785a9b9f9166c95fb12ad97731894bf34293b763360569568dabf",
           "file": "asset-e3fb289f405785a9b9f9166c95fb12ad97731894bf34293b763360569568dabf.pdf",
-          "sha256": "85da46109df764519d6963bd25627017787ec4f79710204c397218ea72b86630"
+          "sha256": "031ff832405ae7fd057a986c7e39ff789038ba4c737cf17d68a644b648bdb5c7"
         },
         {
           "uri": "/chemometrics/level8/basis-quadratic.svg",
           "integrity": "sha256-ece8745c84b355466ad617cd639695f589206a658f94a25cc641358b1d0b0d43",
           "file": "asset-ece8745c84b355466ad617cd639695f589206a658f94a25cc641358b1d0b0d43.pdf",
-          "sha256": "3bdf2288892f159639f678e0350776046e46addf18b6304a0b031149e483c2c4"
+          "sha256": "7084be1a6f33553aabcd80294b6fb6e6c2bce27a2376bc8b914b7c3c8982734d"
         },
         {
           "uri": "/chemometrics/level8/basis-hyperbolic.svg",
           "integrity": "sha256-167550b772fe81af3353b23fcdf55150b94396f3dd4933edab6bf4988848fac1",
           "file": "asset-167550b772fe81af3353b23fcdf55150b94396f3dd4933edab6bf4988848fac1.pdf",
-          "sha256": "250a96b19d9f768b62606d6348022646eae4005d22c88bc9312e8907c017e315"
+          "sha256": "a832f8f38a88b8a38bb5609673ae1fb631130a5d9d9f75674cadb7a47a54409c"
         },
         {
           "uri": "/chemometrics/level8/basis-exp.svg",
           "integrity": "sha256-3c71bec8642e2dc676d333f7a93b9260a4d0b82962a296d34239e5887d8b57d9",
           "file": "asset-3c71bec8642e2dc676d333f7a93b9260a4d0b82962a296d34239e5887d8b57d9.pdf",
-          "sha256": "c7256b0a2f41ed8c0769fc54ac403c3e5bf152d78f66f6c3ff21dc7400c03ce6"
+          "sha256": "6a534d1f0765832e8e221b10df670367aec2eb82c2a7d42786282f74bc431d05"
         },
         {
           "uri": "/chemometrics/level8/basis-log.svg",
           "integrity": "sha256-d53baf1792ca6628d55eefd31ac24a38034e872b477e53b69da9898aa7e6a374",
           "file": "asset-d53baf1792ca6628d55eefd31ac24a38034e872b477e53b69da9898aa7e6a374.pdf",
-          "sha256": "e42f9e6b58c53fdef998efff2a4a90eb3160f7ea456ae859b17df637e39ada21"
+          "sha256": "1a1abdd814d8b73d97a26c57035944762a86fc686b95639328db278b398e879e"
         },
         {
           "uri": "/chemometrics/level8/basis-reciprocal.svg",
           "integrity": "sha256-5d150f543965c8f576b9b95fb564004529dc23a38c84ee510774030b8416dbe6",
           "file": "asset-5d150f543965c8f576b9b95fb564004529dc23a38c84ee510774030b8416dbe6.pdf",
-          "sha256": "c027f02f82a2bcb7bb715d91b0e4315622d42ecde1d4b59f01adb4cddbf36f9e"
+          "sha256": "dd626abb6b0c1bcfba811ad0c1626e4bbab0c73fdbe984ae27eb5c4caa4fcea8"
         },
         {
           "uri": "/chemometrics/level8/basis-sqrt.svg",
           "integrity": "sha256-05fe86c84936be18a7c0637f29f9da9f4499b8641dd558b2499df684a9c1bf7d",
           "file": "asset-05fe86c84936be18a7c0637f29f9da9f4499b8641dd558b2499df684a9c1bf7d.pdf",
-          "sha256": "a36a38b486ac85bba0eb8d03c60bdc026a13ac06ec63cadd8f74ec963ba920a6"
+          "sha256": "5bcd4fdb782057eb93a6b26d547a7c9d5b945d2a887abff0a0265c49a72ec95d"
         },
         {
           "uri": "/chemometrics/level8/basis-mixed.svg",
           "integrity": "sha256-79dec64c45ee4c4655653cd30ac90741350b9bb84095615aaee08cc3d2dc3160",
           "file": "asset-79dec64c45ee4c4655653cd30ac90741350b9bb84095615aaee08cc3d2dc3160.pdf",
-          "sha256": "0043daa96c81601940e3da2668d81a31b89277b2e18e79b32d7a3ca8ee304f5c"
+          "sha256": "425d8732287f3cbce888747562da12ae9cead95ea2eafbdeac41f50db52d4f17"
         },
         {
           "uri": "/chemometrics/level8/basis-eight-rows.svg",
           "integrity": "sha256-2f7a00a8f14dafd2e8d8a4f47fa4c780c85faffc32824c5618fca0f9fdf5473a",
           "file": "asset-2f7a00a8f14dafd2e8d8a4f47fa4c780c85faffc32824c5618fca0f9fdf5473a.pdf",
-          "sha256": "bba4936eacc648933a8ad8f02aa02fcb2de3597b6e0fc10224391341aa06fce1"
+          "sha256": "a819427e3d6d15c264718ee8674059fda4640696bfadea4b74a814b86e735b50"
         },
         {
           "uri": "/chemometrics/level8/gram-design-curve.svg",
           "integrity": "sha256-0b8a5ebca75e11387ad05c49c133396efc9bb0fe838a12cc984f4a1c31e46381",
           "file": "asset-0b8a5ebca75e11387ad05c49c133396efc9bb0fe838a12cc984f4a1c31e46381.pdf",
-          "sha256": "9440320b61c75797a30e583e0dde77a742188ee2e14ba14844f64d4e8c66b6c8"
+          "sha256": "86487c17a9a52b949a082924e360f6042461b1bab3cb6eebb9bd735210929aa4"
         },
         {
           "uri": "/chemometrics/level8/inverse-methods.svg",
           "integrity": "sha256-6eb85961665035502cf467fdb7020e2480fd5c0a3a60de477f61f2368d4a2022",
           "file": "asset-6eb85961665035502cf467fdb7020e2480fd5c0a3a60de477f61f2368d4a2022.pdf",
-          "sha256": "02bc32adebd91a180c2e36936e3881ab04a4000a8a9767e4aa8a4ca92a03970d"
+          "sha256": "4069ec72214b68f7556b66f9c1bf6db6f4fe9aa0c79a2c8ff50122308ae5f3bb"
         },
         {
           "uri": "/chemometrics/level8/drift-fit-products.svg",
           "integrity": "sha256-2d09585dfcc263e0ca412581e0bdb6c1a1836fa2d7237f32e70cc6a84f0b68df",
           "file": "asset-2d09585dfcc263e0ca412581e0bdb6c1a1836fa2d7237f32e70cc6a84f0b68df.pdf",
-          "sha256": "3b2d0cf06b0629ce30863b6b4e53961e3ca0eadc6c44581b21cae896df474010"
+          "sha256": "b4bde0d81b62650b809cb47d07208cf58a620321a939d0c5da473f35e51e16c9"
         },
         {
           "uri": "/chemometrics/level8/drift-prediction.svg",
           "integrity": "sha256-db1596c6de085c793e156b02c8b4f8cda98189fc5afcd11c5d505fbdbdf75fea",
           "file": "asset-db1596c6de085c793e156b02c8b4f8cda98189fc5afcd11c5d505fbdbdf75fea.pdf",
-          "sha256": "2624ade009a8be6d15f96eb9b776e061e573313fc395586b2bfea6e00060b31d"
+          "sha256": "dea7a82b82093e926249e7ad495ab286715797dd5cdbc2f6ee9c73fb59ead82f"
         },
         {
           "uri": "/chemometrics/level8/heating-straight-check.svg",
           "integrity": "sha256-a70237929e1d57612378d0a81e82b5da6a32f77ec34acaccfd1d69441e950d3c",
           "file": "asset-a70237929e1d57612378d0a81e82b5da6a32f77ec34acaccfd1d69441e950d3c.pdf",
-          "sha256": "ea91100229c1f8928ce5dac679a635f5467bde789b2d052f1c1505f15d881ed1"
+          "sha256": "a56ad4664f79d2fa99f407a05e4a9b0df850a6dcd45490a5d16bacc8700d6bc2"
         },
         {
           "uri": "/chemometrics/level8/heating-quadratic-fit.svg",
           "integrity": "sha256-18b461f47684c0d9ebbeaefaef2925b5b59fce6ea9bc6c6868b6914f94f97cb1",
           "file": "asset-18b461f47684c0d9ebbeaefaef2925b5b59fce6ea9bc6c6868b6914f94f97cb1.pdf",
-          "sha256": "ea6012269a5cdd6dd0cc48f7778ed834adfdf4dff1b47bfb218c0d1f9034a531"
+          "sha256": "5e51fb0587e222210e761cd66efa17fd38cb23152fc8c382dc0a2fe39e7fbd25"
         },
         {
           "uri": "/chemometrics/level8/log-decay-observations.svg",
           "integrity": "sha256-621b47d93428899f3b5c03cfcfe3ced0973d5b394ee1285a95faee2ed8c77837",
           "file": "asset-621b47d93428899f3b5c03cfcfe3ced0973d5b394ee1285a95faee2ed8c77837.pdf",
-          "sha256": "2934ab15ecfa11855512d1b204128028ed5211fdc7970214f1c1dc9a5f3a7327"
+          "sha256": "0b6ca1bd20d0629a6a6f5b9ca800bf1bd9104c00060e75ab17c1b814fc5b6b08"
         },
         {
           "uri": "/chemometrics/level8/log-decay-fit.svg",
           "integrity": "sha256-3e210f568f53cca750954ab0f2f23e6a396c8a94831737f147658795cc003638",
           "file": "asset-3e210f568f53cca750954ab0f2f23e6a396c8a94831737f147658795cc003638.pdf",
-          "sha256": "b4eae8f813cdd15e0aff57529dde995aa23185e658793584e75fa03f2319c358"
+          "sha256": "4a68033da1271372ed197d76009beb620de3ea6217a2ca754c6a960c1c66f8c9"
         },
         {
           "uri": "/chemometrics/level8/multiple-regression-design.svg",
           "integrity": "sha256-8ab41cb3bf40ef4585da0da87a02aa5ef658aff05a187843a097addf960c539f",
           "file": "asset-8ab41cb3bf40ef4585da0da87a02aa5ef658aff05a187843a097addf960c539f.pdf",
-          "sha256": "af4b2a1bcfa4af57f413bba7dadaf7fe9a316cc73b30ae232c36835698b66b1c"
+          "sha256": "cfbfaf12a0ef778abae0ccc73790152cfa426e12a6d0f2a46921da162a864035"
         },
         {
           "uri": "/chemometrics/level8/multiple-regression-products.svg",
           "integrity": "sha256-cc7886e8a20843b4267fb30d898b935d360331852fb35cec649867a6cf22e5a2",
           "file": "asset-cc7886e8a20843b4267fb30d898b935d360331852fb35cec649867a6cf22e5a2.pdf",
-          "sha256": "37f30c684e41bb0aa76ca406458c59ced26661d28b69f102ae8efb3d667f366c"
+          "sha256": "e4f9972f31ff2e130868c1bf23ebabbf214fec048922094164b38a5a091568b9"
         },
         {
           "uri": "/chemometrics/level8/multiple-regression-plane.svg",
           "integrity": "sha256-a622fdaf624cd167fb9129e176695b20f0efb5be89b04a0da51940a375eddd13",
           "file": "asset-a622fdaf624cd167fb9129e176695b20f0efb5be89b04a0da51940a375eddd13.pdf",
-          "sha256": "8117ccef810a6f8a4d3da3e636d6cd7cf05d9c5f86f87cd90908e0fa3ec00a26"
+          "sha256": "ec6403f5cc96df995fbb954f3899b217a2166d83931a2ad20988035f0bb8fc9f"
         },
         {
           "uri": "/chemometrics/level8/multiple-regression-fit.svg",
           "integrity": "sha256-44ae25bb54d3fa34b44db343a4a28cadae83a0199fa6be52dac7aaebdb90fd40",
           "file": "asset-44ae25bb54d3fa34b44db343a4a28cadae83a0199fa6be52dac7aaebdb90fd40.pdf",
-          "sha256": "cb57ef4bdf0d26b66acf3b71715dd0dae92de82e20ca49027e2a44ce8afba486"
+          "sha256": "3ac9c56a64ed79874e4ac0a38cc00ef5dfc915356c352072a57bf0b171bd661c"
         },
         {
           "uri": "/chemometrics/level8/anova-recovery-design.svg",
           "integrity": "sha256-b99d9f256355f39516e227eddbef87699846017a06c2714d792604326a1cfbab",
           "file": "asset-b99d9f256355f39516e227eddbef87699846017a06c2714d792604326a1cfbab.pdf",
-          "sha256": "f8b391fa25db6758b0eab8731660c592290c4cf890007012c50ba6215afa0eca"
+          "sha256": "a45c00fdf5e101e6d1c85f9f441e524723f7fcd9868a27e896444bb234060c90"
         },
         {
           "uri": "/chemometrics/level8/anova-recovery-products.svg",
           "integrity": "sha256-d5e84c6745bf5ca0b8ce1c7bb7db685a5fc6026364dd9979917379f09a26b227",
           "file": "asset-d5e84c6745bf5ca0b8ce1c7bb7db685a5fc6026364dd9979917379f09a26b227.pdf",
-          "sha256": "1a5bd99c3201c6f512d4641b813be16a55558beaa8c63110b2eb6ccf78458ac8"
+          "sha256": "0bdfad409ab621e263323d4a324b1f26f499198e24d102d6b3894439549900ec"
         },
         {
           "uri": "/chemometrics/level8/anova-recovery-fit.svg",
           "integrity": "sha256-ef25715287c4993133b486bd616230be3bb9d5d0c8a972288b2482486d037940",
           "file": "asset-ef25715287c4993133b486bd616230be3bb9d5d0c8a972288b2482486d037940.pdf",
-          "sha256": "6dcc94d3c8e720d696013aa05d5715a35d2ad7d06f53d5a28ed6e8e16416f3c8"
+          "sha256": "9a762e6cfe36e98bef73e102ff07c8200939259849c5439ed751bd6d78966c06"
         }
       ],
-      "bundle": "8e692d90b91eaff1ac9ee08c7cd445e7d6a1f9ee4f79df7c03d2e9b1f82bf2f9.zip",
-      "bundleSha256": "8e692d90b91eaff1ac9ee08c7cd445e7d6a1f9ee4f79df7c03d2e9b1f82bf2f9"
+      "bundle": "91cd1ee531e4c1b69c7a24ccdb9a31bb127d7db874257fe293db3cdd49ce2906.zip",
+      "bundleSha256": "91cd1ee531e4c1b69c7a24ccdb9a31bb127d7db874257fe293db3cdd49ce2906"
     },
     {
       "scriptId": "https://w3id.org/project-chemie-digital/resource/l9-thematic-script",
       "pathId": "https://w3id.org/project-chemie-digital/resource/l9-path",
       "pathGraphId": "https://w3id.org/project-chemie-digital/graph/paths/level9-linear-regression-uncertainty",
       "sourceKey": "181fcdfc721ee5e237008ba72c4dee1d83fb6e8923132664689fb5a1b58dbe60",
-      "pdf": "7d114a893b7905ae1379c0160b2782db123dfa741801c9ef90c92af8dec66422.pdf",
-      "pdfSha256": "7d114a893b7905ae1379c0160b2782db123dfa741801c9ef90c92af8dec66422",
+      "pdf": "0c9f7d1470f2993449b9254aa8eb7b44914fd0396b3075a955dd5aca12ce92ae.pdf",
+      "pdfSha256": "0c9f7d1470f2993449b9254aa8eb7b44914fd0396b3075a955dd5aca12ce92ae",
       "latex": "756ecbef196d52e150303546992bf91be05cc0b5fc1a1f1117297127a79b9a7f.tex",
       "latexSha256": "756ecbef196d52e150303546992bf91be05cc0b5fc1a1f1117297127a79b9a7f",
       "assets": [
@@ -730,161 +730,161 @@
           "uri": "/chemometrics/level9/regression-ii-intro.svg",
           "integrity": "sha256-b9481a5d2990df8f49aaba2538b12414ff01bbfb42c7bf8dc7f1155cdd7bc341",
           "file": "asset-b9481a5d2990df8f49aaba2538b12414ff01bbfb42c7bf8dc7f1155cdd7bc341.pdf",
-          "sha256": "c9d81d7f2ce077a85ab6cb9350541c0eec5ab4d30df2a9bb6e71b8c76279baae"
+          "sha256": "b4d4f98e1224758aee8ff842c41d63dc10e5a336d174cb69bbd91e03b79dafac"
         },
         {
           "uri": "/chemometrics/level9/model-test-scenario.svg",
           "integrity": "sha256-97a07e04dd7e6f058c401c3e2f8a79ab39407b2c153e0acae774eae13a43574c",
           "file": "asset-97a07e04dd7e6f058c401c3e2f8a79ab39407b2c153e0acae774eae13a43574c.pdf",
-          "sha256": "8a7b451a841cca09af4d6f2b5c7c4e9a106572c5d7bc4f467d29c9a37552d9f8"
+          "sha256": "cc2f1e2007b84ae9d529e6cbb7313a2e7ce03cd63b7ecb4c4992f5905ed98039"
         },
         {
           "uri": "/chemometrics/level9/nested-drift-models.svg",
           "integrity": "sha256-87f8fc6c508d81bb9c0156e9d90408399c35e587adfbf67c47e8b394c91a9f63",
           "file": "asset-87f8fc6c508d81bb9c0156e9d90408399c35e587adfbf67c47e8b394c91a9f63.pdf",
-          "sha256": "87d6453f807540f2db12ea89e6a922f89556f8f219e3edc6100e84a3ad3a92ea"
+          "sha256": "a23da46c48c04a83366de596868fe815464e4722bf58c73aebc54ebdb761d6f2"
         },
         {
           "uri": "/chemometrics/level9/nested-drift-f-test.svg",
           "integrity": "sha256-1e3e4f0fa1b97dc53c61ee4ab9181f0a1bce0f478f7c11a2bdedc7070b0da4da",
           "file": "asset-1e3e4f0fa1b97dc53c61ee4ab9181f0a1bce0f478f7c11a2bdedc7070b0da4da.pdf",
-          "sha256": "1a894d21446163c25f401848cbe24eec665052e933e4809eecad56217d163b8d"
+          "sha256": "c97b0463da0cfc8b482853f311bc913c740b77e4b81fe7799f0bccbcd4af1545"
         },
         {
           "uri": "/chemometrics/level9/nested-recovery-means.svg",
           "integrity": "sha256-fa8bfc14d76cb0fb36916cc2ed022905ae40c412b2b8e8f14e669504a7ec96f8",
           "file": "asset-fa8bfc14d76cb0fb36916cc2ed022905ae40c412b2b8e8f14e669504a7ec96f8.pdf",
-          "sha256": "29c71a7f93bbe718a85302bfebd7cbe2d1804ecbfb2e04f17611b89a0e76f521"
+          "sha256": "67c8cf23b4f5d801bd18a7133a67e8e30ae27f1b48af965c63a737e4339be9db"
         },
         {
           "uri": "/chemometrics/level9/anova-recovery-all-samples.svg",
           "integrity": "sha256-423daede5c69f6d81352cf7d67396c3edfd1acc1ba232c11f0f81537f138fd38",
           "file": "asset-423daede5c69f6d81352cf7d67396c3edfd1acc1ba232c11f0f81537f138fd38.pdf",
-          "sha256": "e6d91e7c262dfdc1475b295407bb8a3d62cccc48c3216d1762b6ca15911cb061"
+          "sha256": "403ea1190193ec626f8101fcd49bebfae690566071be9de1c57ea3f22b959c75"
         },
         {
           "uri": "/chemometrics/level9/partial-model-scenario.svg",
           "integrity": "sha256-a3c4103439e3a739e25e12b2ad6d5b57c45b25596a06493a865d27513346524d",
           "file": "asset-a3c4103439e3a739e25e12b2ad6d5b57c45b25596a06493a865d27513346524d.pdf",
-          "sha256": "d73a9424889b820ff21171a6c7f79fc8e9966f17ad7778b98293d20f3bb86ace"
+          "sha256": "e2e77079ca31df59ff2c78c79e7db950bcec72b9279d41467d3e4d1148b36ca7"
         },
         {
           "uri": "/chemometrics/level9/nested-heating-fits.svg",
           "integrity": "sha256-6a5625d150f8008c762a56f1bf337f109c9d6dc813c1a126858b34d36ed35da1",
           "file": "asset-6a5625d150f8008c762a56f1bf337f109c9d6dc813c1a126858b34d36ed35da1.pdf",
-          "sha256": "2db22c35a708499761d7a2048e0f6e7f406b66226bf111f967d47da543c9a363"
+          "sha256": "0ec7f55f409186ec67f8e361bc328ccbc2e811d537f455b1c1587f3a8a73dd10"
         },
         {
           "uri": "/chemometrics/level9/nested-heating-borderline.svg",
           "integrity": "sha256-b25747e70544e89c6b58221808b1989c8103c42569907a7a669c471f79a8bcc9",
           "file": "asset-b25747e70544e89c6b58221808b1989c8103c42569907a7a669c471f79a8bcc9.pdf",
-          "sha256": "1cee6fd3bd55200b671cad7646c764dd42e0c4ec152a86adaf12f710cbc77819"
+          "sha256": "a7a3541e77cc54caf5789f6435a53558af9fbac267225ae777c1a99fa7fd041a"
         },
         {
           "uri": "/chemometrics/level9/f-test-recap.svg",
           "integrity": "sha256-3ad9ed36059547b89911967d3d20f29235317ac4ebcffe89fae11c243340b786",
           "file": "asset-3ad9ed36059547b89911967d3d20f29235317ac4ebcffe89fae11c243340b786.pdf",
-          "sha256": "1621641721576c6f5effe264a4c9597bc20d68e5c3a18ccfcd88a522b600e782"
+          "sha256": "01d77a95f83d3720e7e0fe88b8d66af44cafb392033ddab2aadb3825821e2339"
         },
         {
           "uri": "/chemometrics/level9/coefficient-test-scenario.svg",
           "integrity": "sha256-5ca687e47c4f6eeb6e8eb47da335244bed5ac27ea0d0f388327281c1043ad44e",
           "file": "asset-5ca687e47c4f6eeb6e8eb47da335244bed5ac27ea0d0f388327281c1043ad44e.pdf",
-          "sha256": "6a1b2c9c174d1287c8ec3b7d89a15a7dcb6b35424823610285c850d79be69baa"
+          "sha256": "320c5b68347807a9ea7d8ba94c1fb98ac2d68ca7ab5fe54624550237f4153402"
         },
         {
           "uri": "/chemometrics/level9/drift-repeated-runs.svg",
           "integrity": "sha256-a7260265d40dcce563ee89488209355f9160afcb4097823d91a7b2643f785313",
           "file": "asset-a7260265d40dcce563ee89488209355f9160afcb4097823d91a7b2643f785313.pdf",
-          "sha256": "b58f0b922650c6a954dc1b834f2730270a7b851345cae39b8c760cad0818b3c0"
+          "sha256": "1193c4933a89955af4b3084a5ec7b331ec0d4df663857292f4197e50bbd6749e"
         },
         {
           "uri": "/chemometrics/level9/repeat-fit-lines.svg",
           "integrity": "sha256-5a59fc4f7fe511d506fd7025a2f610c6a661ad115cc8225813627072406bb402",
           "file": "asset-5a59fc4f7fe511d506fd7025a2f610c6a661ad115cc8225813627072406bb402.pdf",
-          "sha256": "9aeb7a87cab3b40493efd7453e3ea7b1641f3876a5bcbc151c3caeac02d1c582"
+          "sha256": "4655fad66a72122b809a176445d05913184f653284fe15ff8f6b9a15ecff9863"
         },
         {
           "uri": "/chemometrics/level9/repeat-coefficient-histograms.svg",
           "integrity": "sha256-c07e4d63a9c9dc6372efe34c82741e11c487373ed242756cb7b6da84b909d17e",
           "file": "asset-c07e4d63a9c9dc6372efe34c82741e11c487373ed242756cb7b6da84b909d17e.pdf",
-          "sha256": "382cc2fc111177aeff93ecdd926292ce3f7b6eaec99731a75acc41cef63f68c2"
+          "sha256": "ae53f832d6d669cb022b86e6dfdad70f106cbe6f5a2269a85e1ac59a6b9fda31"
         },
         {
           "uri": "/chemometrics/level9/error-covariance-from-repeats.svg",
           "integrity": "sha256-7f850e55ce8c6abe810e765da8616076ab86e7994110be7c2ad082f6d075634a",
           "file": "asset-7f850e55ce8c6abe810e765da8616076ab86e7994110be7c2ad082f6d075634a.pdf",
-          "sha256": "b72642137adc1953aa19b1567e1798579d8653453b86d74e6b5ecfff576a0321"
+          "sha256": "b70e3da55b3ee62f3f50fe9b48a2eaf1fb676f06b74c4e00ebf92c2be0f91dbd"
         },
         {
           "uri": "/chemometrics/level9/error-covariance-five-times.svg",
           "integrity": "sha256-a1f0f6115fd99b4e00bd1143c970c6d0087f351fae4277c982db68e96e4415e0",
           "file": "asset-a1f0f6115fd99b4e00bd1143c970c6d0087f351fae4277c982db68e96e4415e0.pdf",
-          "sha256": "7c2df1662f16c23ce7f04c471d821d4bd5f808b4ece729d4015dd15cd1fb573d"
+          "sha256": "cabe569bc0a49bee13a864343653a8b8c7fbb9a303921f40661b93a6003308e9"
         },
         {
           "uri": "/chemometrics/level9/covariance-collapse.svg",
           "integrity": "sha256-cf911ff5cb8cffa253cad62b0876b258ca8f43e672fb7da886f55fbc57dcbf94",
           "file": "asset-cf911ff5cb8cffa253cad62b0876b258ca8f43e672fb7da886f55fbc57dcbf94.pdf",
-          "sha256": "aa48205fbb530ea53ef9faed50599176d45b01c398066a063b4a445b2cdfe297"
+          "sha256": "f3e3c27030d22ccd4f488fd1623896ecdd883f34056f80a1df745795d7700179"
         },
         {
           "uri": "/chemometrics/level9/coefficient-tests-heating.svg",
           "integrity": "sha256-194f596dcf6ecf415c4dc243f2c8997db46ba4755fbc74a80736a9c15e22da2a",
           "file": "asset-194f596dcf6ecf415c4dc243f2c8997db46ba4755fbc74a80736a9c15e22da2a.pdf",
-          "sha256": "cf1852af0e240c27baa3320f977a33695cd80fb8a8e9a47c27207b228c3bd5b1"
+          "sha256": "a3df295aaf8fe7e3b80e8c33927fe76ac39c6c36e2d9b38cfd7dfcdac80508db"
         },
         {
           "uri": "/chemometrics/level9/choose-regression-tests.svg",
           "integrity": "sha256-f158e985865977907e121d8461201e89d7a331f0550783472e293d8d7114108a",
           "file": "asset-f158e985865977907e121d8461201e89d7a331f0550783472e293d8d7114108a.pdf",
-          "sha256": "a421fc1069023da8bcd2a098b92c823fc2bdc266204221559c2c56ddfc658e22"
+          "sha256": "dfa66679ba0a2d6ea10de9b63794d530c293417c4612f08ce2087f0a591dda0f"
         },
         {
           "uri": "/chemometrics/level9/model-building-strategy.svg",
           "integrity": "sha256-6958d66710a339c9c5b8f00f93c596f5388ac404934ef512e9000edb1c7cc607",
           "file": "asset-6958d66710a339c9c5b8f00f93c596f5388ac404934ef512e9000edb1c7cc607.pdf",
-          "sha256": "b61649ed094d305904b49f56f258562b35be1b9e61da616972abcc73c00dac8b"
+          "sha256": "0db7afd4a14f0e9deabc13c013cc5e8ebd25f6faafa0624af09a532a760d827c"
         },
         {
           "uri": "/chemometrics/level9/interval-full-matrix.svg",
           "integrity": "sha256-7337741d472f455024fce35567ac85893e261a32385c76fe37bda67dad34a061",
           "file": "asset-7337741d472f455024fce35567ac85893e261a32385c76fe37bda67dad34a061.pdf",
-          "sha256": "773a8e25ae1ddd0f7702e20688ef1c87a4ba21eba85106b7e99a73563832ce7a"
+          "sha256": "2138a608ca07db4e20f9d294512c0419eda5b6c749410243197d325c6039f9ad"
         },
         {
           "uri": "/chemometrics/level9/interval-targets.svg",
           "integrity": "sha256-adcbd2e991336293459afe603a5ba3f4243c9c5f535f76b8b6e2802c0b4b2013",
           "file": "asset-adcbd2e991336293459afe603a5ba3f4243c9c5f535f76b8b6e2802c0b4b2013.pdf",
-          "sha256": "ebbbee049f75999c1643bb2ca030d06509bc3fc761c140b2d1e7d85ec630eed8"
+          "sha256": "4e300e9eecb70736501639cc1bdd1f135e8654ad03b6c054ac3150fc8292c75a"
         },
         {
           "uri": "/chemometrics/level9/drift-intervals.svg",
           "integrity": "sha256-e6fda50b3a8f791408fba58c232289f4114184772485e141851a37e6483c8fd0",
           "file": "asset-e6fda50b3a8f791408fba58c232289f4114184772485e141851a37e6483c8fd0.pdf",
-          "sha256": "e81db39df9a9ca8bdf2f6739e3fd6931e6b2e81e5886ea6c37130e7380351729"
+          "sha256": "586c825985bc41394ee1d2e7906a9ca629c9f590c91b9fa1104ea3c0004800a8"
         },
         {
           "uri": "/chemometrics/level9/interval-grid.svg",
           "integrity": "sha256-cb659239ba489922cd8e04323c6ff6d71ab1a901a1b8612988328d6c545c9c20",
           "file": "asset-cb659239ba489922cd8e04323c6ff6d71ab1a901a1b8612988328d6c545c9c20.pdf",
-          "sha256": "18c3ca965fc25807665e630f1a9d81a2e00b2a3584976a67604ecf6927d08454"
+          "sha256": "62f40729038a35fd46aef89909ce9ca54598254ffa6724b21f6deee71d5a95dd"
         },
         {
           "uri": "/chemometrics/level9/interval-worked.svg",
           "integrity": "sha256-cff3bb9d4382de89c3e78639c29b36381c6ce10c12575e759b4e41bf92b0e948",
           "file": "asset-cff3bb9d4382de89c3e78639c29b36381c6ce10c12575e759b4e41bf92b0e948.pdf",
-          "sha256": "1b1d9609d5bd5f3dc28f9379a0190f4bd5d448873475737fa1021e8d6bb3a504"
+          "sha256": "7850e2f5bb766bd57f812f31d47f3fc755ded1b40f38cc6fc8e876812e965ce0"
         },
         {
           "uri": "/chemometrics/level9/holdout-prediction-error.svg",
           "integrity": "sha256-487c190cc9a76849a451c33218a0885461ae8e8969e18e75755ece6c8c4b441d",
           "file": "asset-487c190cc9a76849a451c33218a0885461ae8e8969e18e75755ece6c8c4b441d.pdf",
-          "sha256": "2aaac2ce41ca4c5759c7a95aa2d27d1ded8b3551f33aaa684f612841e63866ed"
+          "sha256": "60eb2f5d2ee778e9feab120cc0624f9910871ed2b86f2669b8be4d25178d67de"
         }
       ],
-      "bundle": "c2716ac0ed7ca0cfe10691aedbd7016322a167f3300dd8333e329b4b4df21bed.zip",
-      "bundleSha256": "c2716ac0ed7ca0cfe10691aedbd7016322a167f3300dd8333e329b4b4df21bed"
+      "bundle": "ba876a2281079b3147900e7cfc3bc4646e6ad2d36aae6bb87e9024a4dec6c819.zip",
+      "bundleSha256": "ba876a2281079b3147900e7cfc3bc4646e6ad2d36aae6bb87e9024a4dec6c819"
     }
   ]
 }
