@@ -120,7 +120,7 @@ async function measure({ id, expectsFigure = true, checkImages = false }) {
   if (reveal) viewport = intersect(viewport, rect(reveal.getBoundingClientRect()));
   const footerSelector = '.pcd-slide-footer, [data-composition-region-container="footer"], [data-composition-region="footer"]';
   const uniqueRoots = elements => elements.filter(el => !elements.some(other => other !== el && other.contains(el)));
-  const footers = uniqueRoots([...slide.querySelectorAll(footerSelector)]).filter(shown);
+  const footers = uniqueRoots([...slide.querySelectorAll(footerSelector)]).filter(el => shown(el));
   const inFooter = el => !!el.closest(footerSelector);
   // Native figure/components, never free-standing SVG teaching/category icons.
   const figures = uniqueRoots([...slide.querySelectorAll('figure, [data-component-kind="visual"], .flow-diagram, .pcd-visual-layout-plot')]
