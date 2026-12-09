@@ -73,7 +73,7 @@
 
     ex:l11-media-cube a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Temperature, reaction time and pH define a cube with eight low and high combinations. Keeping one face fixes pH. Selecting alternate corners instead leaves two low and two high settings for each factor. Four unmeasured corners remain visible as crosses."@en ;
+        cd:alternativeText "We show three factors because their design space fits on a cube. The same design idea extends to four or more factors. Temperature, reaction time and pH define this cube with eight low and high combinations. Keeping one face fixes pH. Selecting alternate corners instead leaves two low and two high settings for each factor. Four unmeasured corners remain visible as crosses."@en ;
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/cube.svg"^^xsd:anyURI .

@@ -10,7 +10,7 @@ candidate settings grows while the available run budget shrinks.
 | --- | --- |
 | Design of Experiments II | Recall what the temperature–time interaction changed in DOE I. |
 | Nineteen runs for one reactor | Compare the €24,000 budget with 16 corner runs plus three independent centre runs at €2,000 and one reactor day each. |
-| Which four corners would you keep? | Begin with the full three-factor cube, test a face, then keep alternating corners and count the levels. |
+| Which four corners would you keep? | Use three factors to draw the full design as a cube. Test a face, then keep alternating corners. Carry the idea to four or more factors in a design table. |
 | What did the four runs actually tell us? | Move the slider to vary the hypothetical temperature and time–pH contributions to the same eight-point contrast. |
 | Can the four-factor plan fit the budget? | Return to the reactor and compare an eight-corner half fraction plus three centres with the full campaign. |
 

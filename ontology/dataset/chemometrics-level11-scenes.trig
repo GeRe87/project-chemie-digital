@@ -118,7 +118,7 @@
         cd:focusConcept ex:l11-topic ;
         cd:hasSceneItem ex:l11-item-cube-heading, ex:l11-item-cube-media, ex:l11-item-cube-reference, ex:l11-item-cube-question, ex:l11-item-cube-answer ;
         cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
-        cd:narration "Set oxidant dose aside at a fixed value for this demonstration. Point to all eight corners of the full temperature, time and pH design. Try retaining the lower pH face. It varies temperature and time, while pH never changes. Return to the full cube and select one of the two alternating sets. Each factor still varies at both levels."@en ;
+        cd:narration "Hold the oxidant dose fixed so that the three remaining factors fit on a cube. The same idea extends to four or more factors, which we can list in a design table. Point to all eight corners of the full temperature, time and pH design. Try retaining the lower pH face. It varies temperature and time, while pH never changes. Return to the full cube and select one of the two alternating sets. Each factor still varies at both levels."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
     ex:l11-item-fraction-heading a cd:SceneItem ;
