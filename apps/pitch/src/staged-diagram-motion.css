@@ -1,6 +1,6 @@
 /* Staged diagrams keep their final artwork when motion is disabled or printed. */
 @media screen and (prefers-reduced-motion: no-preference) {
-  html:not(.print-pdf) .reveal section.present [data-svg-stage][aria-hidden="false"] {
+  html:not(.print-pdf) .reveal section.present :is([data-svg-stage][aria-hidden="false"], svg.teaching-svg:not([data-teaching-stage-count])) {
     [data-stage-motion="stir"] {
       transform-box: fill-box;
       transform-origin: center;
