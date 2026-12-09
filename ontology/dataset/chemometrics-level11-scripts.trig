@@ -17,14 +17,20 @@
         cd:position 2 ;
         cd:scriptResource ex:l11-media-plan .
 
+    ex:l11-material-balance a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Does balancing temperature improve its estimate?"@en ;
+        cd:position 3 ;
+        cd:scriptResource ex:l11-media-balance .
+
     ex:l11-section-opening a cd:ScriptSection ;
         cd:authoredResource true ;
         dct:title "Screening with a run budget"@en ;
         cd:position 1 ;
-        dct:references ex:l11-material-budget, ex:l11-material-plan ;
-        cd:hasScriptMaterial ex:l11-material-budget, ex:l11-material-plan ;
-        cd:relatedScene ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan ;
-        cd:body "In DOE I, temperature and reaction time interacted. The reactor study now varies temperature (A), reaction time (B), pH (C) and oxidant dose (D). Each independent run costs €2,000 and occupies one reactor day in this example. Sixteen corner runs plus three independent centre runs cost €38,000, beyond the €24,000 budget. [[ref:ex:l11-material-budget]] shows the cost.\n\n[[ref:ex:l11-material-plan]] lists every low and high combination at the corners of the four-factor design. We use this full plan as a baseline for deciding which runs to keep. Before removing runs, ask what the resulting model should be able to estimate and where it should predict. Standard order identifies runs. Randomization determines the execution order when operational constraints permit."@en .
+        dct:references ex:l11-material-budget, ex:l11-material-plan, ex:l11-material-balance ;
+        cd:hasScriptMaterial ex:l11-material-budget, ex:l11-material-plan, ex:l11-material-balance ;
+        cd:relatedScene ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance ;
+        cd:body "In DOE I, temperature and reaction time interacted. The reactor study now varies temperature (A), reaction time (B), pH (C) and oxidant dose (D). Each independent run costs €2,000 and occupies one reactor day in this example. Sixteen corner runs plus three independent centre runs cost €38,000, beyond the €24,000 budget. [[ref:ex:l11-material-budget]] shows the cost.\n\n[[ref:ex:l11-material-plan]] lists every low and high combination at the corners of the four-factor design. We use this full plan as a baseline for deciding which runs to keep. Before removing runs, ask what the resulting model should be able to estimate and where it should predict. Standard order identifies runs. Randomization determines the execution order when operational constraints permit.\n\n[[ref:ex:l11-material-balance]] changes allocation before we change the number of runs. Both plans retain the same 16 combinations of B, C and D, with each of their eight settings appearing twice. The balanced plan pairs one low and one high temperature run at each setting. In the 12-low/4-high plan, four settings still pair the two temperatures. The other four get two independent low-temperature runs. Use an intercept and the four main effects in both models. Assume an adequate main-effects model and independent errors with the same variance.\n\nThe balanced temperature coefficient has standard error 0.250 times the run standard deviation. Changing the allocation to 12 low and 4 high raises it to 0.289 times that standard deviation, about 15.5% more. These are design-based standard errors for a common noise level. Separate measured campaigns also give separate, variable estimates of the run standard deviation.\n\nThe sweep runs from one high-temperature run to fifteen. It chooses the high runs in complementary B–C–D pairs where possible. Odd high counts leave one unpaired run, so temperature and the other factors are slightly coupled. The dashed curve shows the lower bound for these run counts if the additional factors were orthogonal to the temperature column. For the balanced coded plan the column sum is zero and the temperature coefficient is estimated most precisely. Both all-low and all-high plans have an unidentifiable temperature coefficient.\n\nFor a continuous factor, the analogous design idea is to spread measurements on both sides of a useful centre, over a range appropriate to the experiment and the model. Predictor spread and how it relates to the other columns affect slope precision. Subtracting the sample mean from a column improves the interpretation of the intercept. With an intercept in the model, this recoding alone leaves the slope and its standard error unchanged."@en .
 
     ex:l11-script a cd:ThematicScript ;
         cd:authoredResource true ;

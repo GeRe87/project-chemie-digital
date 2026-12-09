@@ -37,7 +37,7 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l11-original-reactor-screening" ;
         dct:title "Original reactor screening illustrations and hypothetical contrasts"@en ;
-        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-media-budget, ex:l11-media-plan .
+        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-media-budget, ex:l11-media-plan, ex:l11-media-balance .
 
     ex:l11-heading-opening a cd:Interpretation ;
         cd:authoredResource true ;
@@ -77,4 +77,26 @@
         cd:authoredResource true ;
         skos:prefLabel "Guiding question"@en ;
         cd:body "Can we run fewer measurements? What would we give up?"@en .
+
+    ex:l11-heading-balance a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Does balancing temperature improve its estimate?"@en ;
+        cd:body "Does balancing temperature improve its estimate?"@en .
+
+    ex:l11-question-balance a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Guiding question"@en ;
+        cd:body "With 16 runs, how does the allocation affect the temperature coefficient?"@en .
+
+    ex:l11-answer-balance a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Answer"@en ;
+        cd:body "Split runs evenly between −1 and +1 to improve precision. For continuous factors, spread settings around a useful centre."@en .
+
+    ex:l11-media-balance a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Two 16-run reactor plans hold B, C and D settings fixed and change the allocation to low and high temperature. Eight per level give standard error 0.250 times run standard deviation. Twelve low and four high give 0.289, a 15.5 percent increase. Sweeping all allocations gives minimum uncertainty at column sum zero."@en ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/balance.svg"^^xsd:anyURI .
 }

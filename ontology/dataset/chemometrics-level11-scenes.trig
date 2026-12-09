@@ -100,4 +100,54 @@
         cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
         cd:narration "Show all sixteen corner settings at once in standard order. Low and high are coded as −1 and +1. Ask which measurements could be dropped and what we would lose in the fitted model or in its predictions. Keep the question open."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-balance-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-balance .
+
+    ex:l11-item-balance-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-media-balance .
+
+    ex:l11-item-balance-reference a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-3 .
+
+    ex:l11-item-balance-question a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-question-balance .
+
+    ex:l11-item-balance-answer a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 5 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-answer-balance ;
+        cd:revealAtStage 4 ;
+        cd:revealOn ex:l11-media-balance .
+
+    ex:l11-scene-balance a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-balance-heading, ex:l11-item-balance-media, ex:l11-item-balance-reference, ex:l11-item-balance-question, ex:l11-item-balance-answer ;
+        cd:hasSource ex:l11-source-teaching, ex:l10-source-3 ;
+        cd:narration "Use the same sixteen B, C and D settings in both plans. Fit an intercept and four main effects. Compare eight runs at each temperature with twelve low and four high. The latter plan repeats four low-temperature settings and skips their high-temperature counterparts. Assume the same independent run noise in both plans. Reveal the standard error for A, then plot all allocations with at least one run at each temperature. The minimum occurs at equal counts. The same allocation idea suggests spreading continuous settings around a meaningful centre. Centring an existing column changes the intercept and can help interpretation. It leaves the slope and its standard error unchanged when the model includes an intercept."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
 }
