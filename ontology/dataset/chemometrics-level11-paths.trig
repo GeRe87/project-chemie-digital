@@ -14,12 +14,8 @@
     ex:l11-step-budget a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 2 ;
-        cd:usesResource ex:l11-heading-budget, ex:l11-media-budget, ex:l10-reference-3, ex:l11-question-budget, ex:l11-answer-budget ;
-        cd:usesScene ex:l11-scene-budget ;
-        cd:guidingQuestion ex:l11-question-budget ;
-        cd:guidingQuestionAnswerStep ex:l11-step-budget ;
-        cd:answersGuidingQuestion ex:l11-question-budget ;
-        cd:answerResource ex:l11-answer-budget .
+        cd:usesResource ex:l11-heading-budget, ex:l11-media-budget, ex:l10-reference-3, ex:l11-question-budget ;
+        cd:usesScene ex:l11-scene-budget .
 
     ex:l11-step-plan a cd:PathStep ;
         cd:authoredResource true ;

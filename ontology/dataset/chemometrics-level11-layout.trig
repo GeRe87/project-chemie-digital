@@ -5,7 +5,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://w3id.org/project-chemie-digital/graph/layout/level11-doe-ii> {
-    ex:l11-scene-budget cd:footerItem ex:l11-item-budget-question, ex:l11-item-budget-answer .
+    ex:l11-scene-budget cd:footerItem ex:l11-item-budget-question .
 
     ex:l11-scene-plan cd:footerItem ex:l11-item-plan-question .
 

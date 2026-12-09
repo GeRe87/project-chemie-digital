@@ -61,11 +61,6 @@
         skos:prefLabel "Guiding question"@en ;
         cd:body "The project has €24,000 for reactor runs. Can we afford the DOE I plan?"@en .
 
-    ex:l11-answer-budget a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Answer"@en ;
-        cd:body "The 16 corner runs and three centre runs cost €38,000. We can afford 12 runs."@en .
-
     ex:l11-heading-plan a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "The full four-factor reactor plan"@en ;

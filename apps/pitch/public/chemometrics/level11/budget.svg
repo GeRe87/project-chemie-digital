@@ -1,15 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 466" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-mode="exclusive">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 484" font-family="Arial, sans-serif">
 <title>A micropollutant treatment reactor tests temperature, reaction time, pH and oxidant dose. Each independent run uses one day on one reactor and costs €2,000. Sixteen corner runs cost €32,000. Three centre runs bring the total to €38,000, above the €24,000 budget.</title>
-<g data-svg-stage="0" display="none">
   <text x="39" y="53" text-anchor="start" font-size="34" fill="currentColor" font-weight="650">Micropollutant treatment</text>
   <rect x="97" y="115" width="126" height="185" rx="24" fill="none" stroke="#247986"/>
   <rect x="103" y="201" width="114" height="94" rx="7" fill="#d4eeec" stroke="none"/>
   <line x1="117" y1="123" x2="206" y2="123" stroke="#247986" stroke-width="5" stroke-linecap="round" opacity="1"/>
   <line x1="160" y1="94" x2="160" y2="262" stroke="#247986" stroke-width="5" stroke-linecap="round" opacity="1"/>
-  <g data-stage-motion="stir">
+  <g>
     <line x1="126" y1="263" x2="193" y2="263" stroke="#247986" stroke-width="8" stroke-linecap="round" opacity="1"/>
   </g>
-  <g data-stage-motion="particle">
+  <g>
     <circle cx="128" cy="223" r="6" fill="#247986" stroke="none" stroke-width="1"/>
     <circle cx="179" cy="235" r="5" fill="#247986" stroke="none" stroke-width="1"/>
     <circle cx="203" cy="213" r="4" fill="#247986" stroke="none" stroke-width="1"/>
@@ -20,55 +19,7 @@
   <text x="282" y="198" text-anchor="start" font-size="30" fill="currentColor" font-weight="650">€2,000 per independent run</text>
   <text x="282" y="232" text-anchor="start" font-size="25" fill="currentColor" font-weight="400">One reactor day per run</text>
   <line x1="282" y1="261" x2="726" y2="261" stroke="#a9b5b8" stroke-width="1" stroke-linecap="round" opacity="1"/>
-  <text x="282" y="311" text-anchor="start" font-size="26" fill="currentColor" font-weight="400">Available budget</text>
-  <text x="282" y="361" text-anchor="start" font-size="45" fill="currentColor" font-weight="650">€24,000</text>
-</g>
-<g data-svg-stage="1" display="none">
-  <text x="39" y="53" text-anchor="start" font-size="34" fill="currentColor" font-weight="650">Micropollutant treatment</text>
-  <rect x="97" y="115" width="126" height="185" rx="24" fill="none" stroke="#247986"/>
-  <rect x="103" y="201" width="114" height="94" rx="7" fill="#d4eeec" stroke="none"/>
-  <line x1="117" y1="123" x2="206" y2="123" stroke="#247986" stroke-width="5" stroke-linecap="round" opacity="1"/>
-  <line x1="160" y1="94" x2="160" y2="262" stroke="#247986" stroke-width="5" stroke-linecap="round" opacity="1"/>
-  <g data-stage-motion="stir">
-    <line x1="126" y1="263" x2="193" y2="263" stroke="#247986" stroke-width="8" stroke-linecap="round" opacity="1"/>
-  </g>
-  <g data-stage-motion="particle">
-    <circle cx="128" cy="223" r="6" fill="#247986" stroke="none" stroke-width="1"/>
-    <circle cx="179" cy="235" r="5" fill="#247986" stroke="none" stroke-width="1"/>
-    <circle cx="203" cy="213" r="4" fill="#247986" stroke="none" stroke-width="1"/>
-  </g>
-  <text x="161" y="338" text-anchor="middle" font-size="25" fill="currentColor" font-weight="650">One reactor</text>
-  <text x="282" y="112" text-anchor="start" font-size="29" fill="currentColor" font-weight="650">Four adjustable settings</text>
-  <text x="282" y="151" text-anchor="start" font-size="23" fill="currentColor" font-weight="400">Temperature · time · pH · oxidant dose</text>
-  <text x="282" y="198" text-anchor="start" font-size="30" fill="currentColor" font-weight="650">€2,000 per independent run</text>
-  <text x="282" y="232" text-anchor="start" font-size="25" fill="currentColor" font-weight="400">One reactor day per run</text>
-  <line x1="282" y1="261" x2="726" y2="261" stroke="#a9b5b8" stroke-width="1" stroke-linecap="round" opacity="1"/>
-  <g data-stage-motion="factor-column">
-    <text x="282" y="305" text-anchor="start" font-size="26" fill="currentColor" font-weight="650">16 corner runs</text>
-    <text x="726" y="305" text-anchor="end" font-size="30" fill="currentColor" font-weight="650">€32,000</text>
-  </g>
-</g>
-<g data-svg-stage="2">
-  <text x="39" y="53" text-anchor="start" font-size="34" fill="currentColor" font-weight="650">Micropollutant treatment</text>
-  <rect x="97" y="115" width="126" height="185" rx="24" fill="none" stroke="#247986"/>
-  <rect x="103" y="201" width="114" height="94" rx="7" fill="#d4eeec" stroke="none"/>
-  <line x1="117" y1="123" x2="206" y2="123" stroke="#247986" stroke-width="5" stroke-linecap="round" opacity="1"/>
-  <line x1="160" y1="94" x2="160" y2="262" stroke="#247986" stroke-width="5" stroke-linecap="round" opacity="1"/>
-  <g data-stage-motion="stir">
-    <line x1="126" y1="263" x2="193" y2="263" stroke="#247986" stroke-width="8" stroke-linecap="round" opacity="1"/>
-  </g>
-  <g data-stage-motion="particle">
-    <circle cx="128" cy="223" r="6" fill="#247986" stroke="none" stroke-width="1"/>
-    <circle cx="179" cy="235" r="5" fill="#247986" stroke="none" stroke-width="1"/>
-    <circle cx="203" cy="213" r="4" fill="#247986" stroke="none" stroke-width="1"/>
-  </g>
-  <text x="161" y="338" text-anchor="middle" font-size="25" fill="currentColor" font-weight="650">One reactor</text>
-  <text x="282" y="112" text-anchor="start" font-size="29" fill="currentColor" font-weight="650">Four adjustable settings</text>
-  <text x="282" y="151" text-anchor="start" font-size="23" fill="currentColor" font-weight="400">Temperature · time · pH · oxidant dose</text>
-  <text x="282" y="198" text-anchor="start" font-size="30" fill="currentColor" font-weight="650">€2,000 per independent run</text>
-  <text x="282" y="232" text-anchor="start" font-size="25" fill="currentColor" font-weight="400">One reactor day per run</text>
-  <line x1="282" y1="261" x2="726" y2="261" stroke="#a9b5b8" stroke-width="1" stroke-linecap="round" opacity="1"/>
-  <g data-stage-motion="factor-column">
+  <g>
     <text x="282" y="305" text-anchor="start" font-size="26" fill="currentColor" font-weight="650">16 corner runs</text>
     <text x="726" y="305" text-anchor="end" font-size="30" fill="currentColor" font-weight="650">€32,000</text>
   </g>
@@ -77,5 +28,6 @@
   <line x1="282" y1="365" x2="726" y2="365" stroke="#a9b5b8" stroke-width="1" stroke-linecap="round" opacity="1"/>
   <text x="282" y="415" text-anchor="start" font-size="29" fill="currentColor" font-weight="650">19 reactor days</text>
   <text x="726" y="415" text-anchor="end" font-size="44" fill="currentColor" font-weight="650">€38,000</text>
-</g>
+  <text x="282" y="457" font-size="26" fill="currentColor">Available budget</text>
+  <text x="726" y="457" text-anchor="end" font-size="30" fill="currentColor" font-weight="650">€24,000</text>
 </svg>
