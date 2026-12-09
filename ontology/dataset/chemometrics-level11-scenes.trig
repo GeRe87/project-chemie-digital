@@ -1,0 +1,173 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/scenes/level11-doe-ii> {
+    ex:l11-item-opening-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-opening .
+
+    ex:l11-scene-opening a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-opening-heading ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:narration "In DOE I we crossed the factor settings and found a temperature–time interaction. Now we have more candidate factors and fewer reactor runs to spend."@en ;
+        cd:teachingSceneType cd:TitleSlide .
+
+    ex:l11-item-budget-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-budget .
+
+    ex:l11-item-budget-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-media-budget .
+
+    ex:l11-item-budget-reference a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l10-reference-3 .
+
+    ex:l11-item-budget-question a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-question-budget .
+
+    ex:l11-item-budget-answer a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 5 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-answer-budget ;
+        cd:revealAtStage 2 ;
+        cd:revealOn ex:l11-media-budget .
+
+    ex:l11-scene-budget a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-budget-heading, ex:l11-item-budget-media, ex:l11-item-budget-reference, ex:l11-item-budget-question, ex:l11-item-budget-answer ;
+        cd:hasSource ex:l11-source-teaching, ex:l10-source-3 ;
+        cd:narration "The response stays the percentage reduction in target-analyte concentration. Use the same reactor and consider mixing speed, initial analyte concentration and dissolved iron concentration as additional candidates, then compare the two-level full factorial with a budget of twelve runs."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-fraction-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-fraction .
+
+    ex:l11-item-fraction-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-media-fraction .
+
+    ex:l11-item-fraction-reference a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-reference-fraction .
+
+    ex:l11-item-fraction-question a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-question-fraction .
+
+    ex:l11-item-fraction-answer a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 5 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-answer-fraction ;
+        cd:revealAtStage 2 ;
+        cd:revealOn ex:l11-media-fraction .
+
+    ex:l11-scene-fraction a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-fraction-heading, ex:l11-item-fraction-media, ex:l11-item-fraction-reference, ex:l11-item-fraction-question, ex:l11-item-fraction-answer ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
+        cd:narration "First isolate the design principle using four factors from the reactor. Both signs of D are possible for every combination of A, B and C. Setting the sign in D equal to the sign of the A–B–C product keeps one member of each pair."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-alias-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-alias .
+
+    ex:l11-item-alias-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-media-alias .
+
+    ex:l11-item-alias-reference a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-reference-fraction .
+
+    ex:l11-item-alias-question a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-question-alias .
+
+    ex:l11-item-alias-answer a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 5 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-answer-alias ;
+        cd:revealAtStage 1 ;
+        cd:revealOn ex:l11-media-alias .
+
+    ex:l11-scene-alias a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-alias-heading, ex:l11-item-alias-media, ex:l11-item-alias-reference, ex:l11-item-alias-question, ex:l11-item-alias-answer ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
+        cd:narration "In the selected fraction D is the product of A, B and C, so the B–C–D product equals A in every row. Use the slider to vary the hypothetical share of the observed eight percentage point contrast attributed to temperature. Every displayed split gives the same contrast. The slider is a teaching control, not an estimate."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+}

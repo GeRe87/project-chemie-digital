@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-mode="exclusive">
+<title>Eight rows enumerate every sign combination of A, B and C. Two columns list D low and D high for every row. The selected cell in each row is D high when the product is positive and D low when it is negative.</title>
+<g data-svg-stage="0" display="none">
+<text x="33" y="50" text-anchor="start" font-size="29" fill="currentColor" font-weight="650" >List all combinations of A, B and C</text>
+<text x="190" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >A</text>
+<text x="280" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >B</text>
+<text x="370" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >C</text>
+<text x="52" y="141" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >1</text>
+<text x="190" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="280" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="370" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="52" y="172" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >2</text>
+<text x="190" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="280" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="370" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="52" y="203" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >3</text>
+<text x="190" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="280" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="370" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="52" y="234" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >4</text>
+<text x="190" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="280" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="370" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="52" y="265" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >5</text>
+<text x="190" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="280" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="370" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="52" y="296" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >6</text>
+<text x="190" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="280" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="370" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="52" y="327" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >7</text>
+<text x="190" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="280" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="370" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="52" y="358" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >8</text>
+<text x="190" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="280" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="370" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<g data-stage-note="true" data-stage-motion="stage-note"><text x="32" y="424" text-anchor="start" font-size="23" fill="currentColor" font-weight="650" >8 combinations before choosing D</text></g>
+</g>
+<g data-svg-stage="1" display="none">
+<text x="33" y="50" text-anchor="start" font-size="29" fill="currentColor" font-weight="650" >Each row has two possible settings for D</text>
+<text x="190" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >A</text>
+<text x="280" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >B</text>
+<text x="370" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >C</text>
+<text x="490" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >D low</text>
+<text x="624" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >D high</text>
+<text x="52" y="141" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >1</text>
+<text x="190" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="280" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="370" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<rect x="447" y="119" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
+<text x="490" y="141" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
+<rect x="581" y="119" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
+<text x="624" y="141" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
+<text x="52" y="172" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >2</text>
+<text x="190" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="280" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="370" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<rect x="447" y="150" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
+<text x="490" y="172" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
+<rect x="581" y="150" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
+<text x="624" y="172" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
+<text x="52" y="203" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >3</text>
+<text x="190" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="280" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="370" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<rect x="447" y="181" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
+<text x="490" y="203" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
+<rect x="581" y="181" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
+<text x="624" y="203" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
+<text x="52" y="234" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >4</text>
+<text x="190" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="280" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="370" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<rect x="447" y="212" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
+<text x="490" y="234" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
+<rect x="581" y="212" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
+<text x="624" y="234" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
+<text x="52" y="265" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >5</text>
+<text x="190" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="280" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="370" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<rect x="447" y="243" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
+<text x="490" y="265" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
+<rect x="581" y="243" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
+<text x="624" y="265" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
+<text x="52" y="296" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >6</text>
+<text x="190" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="280" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="370" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<rect x="447" y="274" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
+<text x="490" y="296" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
+<rect x="581" y="274" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
+<text x="624" y="296" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
+<text x="52" y="327" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >7</text>
+<text x="190" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="280" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="370" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<rect x="447" y="305" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
+<text x="490" y="327" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
+<rect x="581" y="305" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
+<text x="624" y="327" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
+<text x="52" y="358" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >8</text>
+<text x="190" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="280" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="370" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<rect x="447" y="336" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
+<text x="490" y="358" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
+<rect x="581" y="336" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
+<text x="624" y="358" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
+<g data-stage-note="true" data-stage-motion="stage-note"><text x="32" y="424" text-anchor="start" font-size="23" fill="currentColor" font-weight="650" >16 possible runs</text></g>
+</g>
+<g data-svg-stage="2">
+<text x="33" y="50" text-anchor="start" font-size="29" fill="currentColor" font-weight="650" >Keep the D sign given by A × B × C</text>
+<text x="190" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >A</text>
+<text x="280" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >B</text>
+<text x="370" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >C</text>
+<text x="490" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >D low</text>
+<text x="624" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >D high</text>
+<text x="52" y="141" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >1</text>
+<text x="190" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="280" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="370" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<rect x="447" y="119" width="86" height="28" rx="7" fill="#d4eeec" stroke="#a9b5b8" />
+<text x="490" y="141" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
+<text x="624" y="141" text-anchor="middle" font-size="21" fill="#a9b5b8" font-weight="400" >·</text>
+<text x="52" y="172" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >2</text>
+<text x="190" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="280" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="370" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="490" y="172" text-anchor="middle" font-size="21" fill="#a9b5b8" font-weight="400" >·</text>
+<rect x="581" y="150" width="86" height="28" rx="7" fill="#d4eeec" stroke="#a9b5b8" />
+<text x="624" y="172" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
+<text x="52" y="203" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >3</text>
+<text x="190" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="280" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="370" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="490" y="203" text-anchor="middle" font-size="21" fill="#a9b5b8" font-weight="400" >·</text>
+<rect x="581" y="181" width="86" height="28" rx="7" fill="#d4eeec" stroke="#a9b5b8" />
+<text x="624" y="203" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
+<text x="52" y="234" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >4</text>
+<text x="190" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="280" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="370" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<rect x="447" y="212" width="86" height="28" rx="7" fill="#d4eeec" stroke="#a9b5b8" />
+<text x="490" y="234" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
+<text x="624" y="234" text-anchor="middle" font-size="21" fill="#a9b5b8" font-weight="400" >·</text>
+<text x="52" y="265" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >5</text>
+<text x="190" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="280" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="370" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="490" y="265" text-anchor="middle" font-size="21" fill="#a9b5b8" font-weight="400" >·</text>
+<rect x="581" y="243" width="86" height="28" rx="7" fill="#d4eeec" stroke="#a9b5b8" />
+<text x="624" y="265" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
+<text x="52" y="296" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >6</text>
+<text x="190" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="280" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<text x="370" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<rect x="447" y="274" width="86" height="28" rx="7" fill="#d4eeec" stroke="#a9b5b8" />
+<text x="490" y="296" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
+<text x="624" y="296" text-anchor="middle" font-size="21" fill="#a9b5b8" font-weight="400" >·</text>
+<text x="52" y="327" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >7</text>
+<text x="190" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="280" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="370" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
+<rect x="447" y="305" width="86" height="28" rx="7" fill="#d4eeec" stroke="#a9b5b8" />
+<text x="490" y="327" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
+<text x="624" y="327" text-anchor="middle" font-size="21" fill="#a9b5b8" font-weight="400" >·</text>
+<text x="52" y="358" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >8</text>
+<text x="190" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="280" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="370" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
+<text x="490" y="358" text-anchor="middle" font-size="21" fill="#a9b5b8" font-weight="400" >·</text>
+<rect x="581" y="336" width="86" height="28" rx="7" fill="#d4eeec" stroke="#a9b5b8" />
+<text x="624" y="358" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
+<g data-stage-note="true" data-stage-motion="stage-note"><text x="32" y="424" text-anchor="start" font-size="23" fill="currentColor" font-weight="650" >8 selected runs · four low and four high settings for each factor</text></g>
+</g>
+</svg>

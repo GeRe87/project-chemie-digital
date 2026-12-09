@@ -1,0 +1,13 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/layout/level11-doe-ii> {
+    ex:l11-scene-budget cd:footerItem ex:l11-item-budget-question, ex:l11-item-budget-answer .
+
+    ex:l11-scene-fraction cd:footerItem ex:l11-item-fraction-question, ex:l11-item-fraction-answer .
+
+    ex:l11-scene-alias cd:footerItem ex:l11-item-alias-question, ex:l11-item-alias-answer .
+}

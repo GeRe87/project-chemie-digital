@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-parameter="0,8,6,1" data-parameter-label="Temperature contribution (percentage points)">
+<title>Two bars split an observed contrast of eight percentage points between A and B × C × D. The initial split is six and two. The slider changes the split while their sum stays eight.</title>
+<text x="30" y="53" text-anchor="start" font-size="33" fill="currentColor" font-weight="650" >Two explanations for one observed contrast</text>
+<g data-svg-stage="0" display="none"><text x="30" y="99" text-anchor="start" font-size="25" fill="currentColor" font-weight="400" >Move the slider to redistribute the same 8 pp.</text></g>
+<g data-svg-stage="1"><text x="30" y="99" font-size="25" fill="currentColor">The combined contrast stays fixed.</text></g>
+<rect x="94" y="147" width="572" height="230" rx="7" fill="none" stroke="#a9b5b8" />
+<line x1="120" y1="330" x2="640" y2="330" stroke="#a9b5b8" stroke-width="2"/>
+<line x1="252" y1="330" x2="252" y2="210" stroke="#247986" stroke-width="78" data-parameter-binding="y2:330:-20"/>
+<line x1="508" y1="330" x2="508" y2="290" stroke="#7857a0" stroke-width="78" data-parameter-binding="y2:170:20"/>
+<text x="252" y="180" text-anchor="middle" font-size="40" fill="#247986" font-weight="650" data-parameter-binding="text:0:1" data-parameter-result="Temperature contribution in percentage points:">6</text>
+<text x="508" y="180" text-anchor="middle" font-size="40" fill="#7857a0" font-weight="650" data-parameter-binding="text:8:-1" data-parameter-result="Interaction contribution in percentage points:">2</text>
+<text x="252" y="368" text-anchor="middle" font-size="24" fill="#247986" font-weight="650" >A · Temperature</text>
+<text x="508" y="368" text-anchor="middle" font-size="24" fill="#7857a0" font-weight="650" >B × C × D</text>
+<text x="380" y="421" text-anchor="middle" font-size="25" fill="currentColor" font-weight="650" >Combined contrast  ·  8 percentage points</text>
+</svg>

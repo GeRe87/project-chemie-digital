@@ -1,0 +1,112 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/knowledge/level11-doe-ii> {
+    ex:l11-definition a cd:Definition ;
+        cd:authoredResource true ;
+        skos:prefLabel "Sequential experimental design"@en ;
+        cd:body "Use the results of one group of designed experiments to choose the next group."@en ;
+        cd:hasSource ex:l11-source-fraction .
+
+    ex:l11-topic a cd:Concept ;
+        cd:authoredResource true ;
+        skos:prefLabel "Design of Experiments II"@en ;
+        cd:body "Screen candidate settings within a budget, then design follow-up runs to investigate effects and locate a useful operating region."@en ;
+        cd:hasDefinition ex:l11-definition .
+
+    ex:l11-reference-fraction a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Fractional factorial design specifications and design resolution"@en ;
+        cd:hasSource ex:l11-source-fraction ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section3/pri3344.htm"^^xsd:anyURI .
+
+    ex:l11-source-fraction a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l11-nist-fraction" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri3344.htm> ;
+        dct:title "Fractional factorial design specifications and design resolution"@en ;
+        cd:supportsResource ex:l11-definition, ex:l11-reference-fraction, ex:l11-scene-fraction, ex:l11-scene-alias .
+
+    ex:l11-source-teaching a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "Project Chemie Digital" ;
+        dct:identifier "l11-original-reactor-screening" ;
+        dct:title "Original reactor screening illustrations and hypothetical contrasts"@en ;
+        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-fraction, ex:l11-scene-alias, ex:l11-media-budget, ex:l11-media-fraction, ex:l11-media-alias .
+
+    ex:l11-heading-opening a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Design of Experiments II"@en ;
+        cd:body "Design of Experiments II"@en .
+
+    ex:l11-heading-budget a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Can we screen seven reactor factors in 12 runs?"@en ;
+        cd:body "Can we screen seven reactor factors in 12 runs?"@en .
+
+    ex:l11-media-budget a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Four two-level factors need 16 combinations. A fifth doubles that to 32. Seven yield 128 combinations. The available budget is 12 runs."@en ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/budget.svg"^^xsd:anyURI .
+
+    ex:l11-question-budget a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Guiding question"@en ;
+        cd:body "How many runs would it take to cross every low and high setting?"@en .
+
+    ex:l11-answer-budget a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Answer"@en ;
+        cd:body "Seven factors need 128 runs before any repeats. With 12 runs, the first goal is screening."@en .
+
+    ex:l11-heading-fraction a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "How can we choose half the runs on purpose?"@en ;
+        cd:body "How can we choose half the runs on purpose?"@en .
+
+    ex:l11-media-fraction a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Eight rows enumerate every sign combination of A, B and C. Two columns list D low and D high for every row. The selected cell in each row is D high when the product is positive and D low when it is negative."@en ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/fraction.svg"^^xsd:anyURI .
+
+    ex:l11-question-fraction a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Guiding question"@en ;
+        cd:body "Which eight runs still vary all four factors?"@en .
+
+    ex:l11-answer-fraction a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Answer"@en ;
+        cd:body "Keep all eight combinations of A, B and C. Use the product of their signs to choose D."@en .
+
+    ex:l11-heading-alias a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Which effect did the half fraction measure?"@en ;
+        cd:body "Which effect did the half fraction measure?"@en .
+
+    ex:l11-media-alias a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Two bars split an observed contrast of eight percentage points between A and B × C × D. The initial split is six and two. The slider changes the split while their sum stays eight."@en ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/alias.svg"^^xsd:anyURI .
+
+    ex:l11-question-alias a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Guiding question"@en ;
+        cd:body "Can the eight runs distinguish a temperature effect from the B × C × D interaction?"@en .
+
+    ex:l11-answer-alias a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Answer"@en ;
+        cd:body "No. The two columns are identical, so these runs estimate their combined effect. The other half separates them."@en .
+}

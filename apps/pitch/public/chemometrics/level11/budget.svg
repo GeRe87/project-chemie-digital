@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-mode="exclusive">
+<title>Four two-level factors need 16 combinations. A fifth doubles that to 32. Seven yield 128 combinations. The available budget is 12 runs.</title>
+<g data-svg-stage="0" display="none">
+<text x="28" y="58" text-anchor="start" font-size="30" fill="currentColor" font-weight="650" >Start with four reactor factors</text>
+<text x="28" y="115" text-anchor="start" font-size="36" fill="#247986" font-weight="650" >4 factors</text>
+<text x="732" y="115" text-anchor="end" font-size="36" fill="#247986" font-weight="650" >16 runs</text>
+<g data-stage-motion="factor-column"><rect x="29" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="72" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="115" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="158" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="201" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="244" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="287" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="330" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="373" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="416" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="459" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="502" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="545" y="149" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="588" y="149" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="631" y="149" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="674" y="149" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" /></g>
+<g data-stage-note="true" data-stage-motion="stage-note"><text x="28" y="388" text-anchor="start" font-size="31" fill="currentColor" font-weight="650" >12-run budget  ·  1 tile = 1 run</text><text x="28" y="429" text-anchor="start" font-size="25" fill="currentColor" font-weight="400" >Temperature · time · pH · oxidant dose</text></g>
+</g>
+<g data-svg-stage="1" display="none">
+<text x="28" y="58" text-anchor="start" font-size="30" fill="currentColor" font-weight="650" >One more factor doubles the plan</text>
+<text x="28" y="115" text-anchor="start" font-size="36" fill="#247986" font-weight="650" >5 factors</text>
+<text x="732" y="115" text-anchor="end" font-size="36" fill="#247986" font-weight="650" >32 runs</text>
+<g data-stage-motion="factor-column"><rect x="29" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="72" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="115" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="158" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="201" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="244" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="287" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="330" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="373" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="416" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="459" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="502" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="545" y="149" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="588" y="149" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="631" y="149" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="674" y="149" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="29" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="72" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="115" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="158" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="201" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="244" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="287" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="330" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="373" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="416" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="459" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="502" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="545" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="588" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="631" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="674" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" /></g>
+<g data-stage-note="true" data-stage-motion="stage-note"><text x="28" y="388" text-anchor="start" font-size="31" fill="currentColor" font-weight="650" >12-run budget  ·  1 tile = 1 run</text><text x="28" y="429" text-anchor="start" font-size="25" fill="currentColor" font-weight="400" >Add mixing speed</text></g>
+</g>
+<g data-svg-stage="2">
+<text x="28" y="58" text-anchor="start" font-size="30" fill="currentColor" font-weight="650" >Seven candidates, twelve available runs</text>
+<text x="28" y="115" text-anchor="start" font-size="36" fill="#247986" font-weight="650" >7 factors</text>
+<text x="732" y="115" text-anchor="end" font-size="36" fill="#247986" font-weight="650" >128 runs</text>
+<g data-stage-motion="factor-column"><rect x="29" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="72" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="115" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="158" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="201" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="244" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="287" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="330" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="373" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="416" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="459" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="502" y="149" width="34" height="17" rx="7" fill="#247986" stroke="none" />
+<rect x="545" y="149" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="588" y="149" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="631" y="149" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="674" y="149" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="29" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="72" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="115" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="158" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="201" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="244" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="287" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="330" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="373" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="416" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="459" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="502" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="545" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="588" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="631" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="674" y="174" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="29" y="199" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="72" y="199" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="115" y="199" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="158" y="199" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="201" y="199" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="244" y="199" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="287" y="199" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="330" y="199" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="373" y="199" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="416" y="199" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="459" y="199" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="502" y="199" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="545" y="199" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="588" y="199" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="631" y="199" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="674" y="199" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="29" y="224" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="72" y="224" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="115" y="224" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="158" y="224" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="201" y="224" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="244" y="224" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="287" y="224" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="330" y="224" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="373" y="224" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="416" y="224" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="459" y="224" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="502" y="224" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="545" y="224" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="588" y="224" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="631" y="224" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="674" y="224" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="29" y="249" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="72" y="249" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="115" y="249" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="158" y="249" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="201" y="249" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="244" y="249" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="287" y="249" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="330" y="249" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="373" y="249" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="416" y="249" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="459" y="249" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="502" y="249" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="545" y="249" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="588" y="249" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="631" y="249" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="674" y="249" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="29" y="274" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="72" y="274" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="115" y="274" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="158" y="274" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="201" y="274" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="244" y="274" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="287" y="274" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="330" y="274" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="373" y="274" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="416" y="274" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="459" y="274" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="502" y="274" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="545" y="274" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="588" y="274" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="631" y="274" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="674" y="274" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="29" y="299" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="72" y="299" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="115" y="299" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="158" y="299" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="201" y="299" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="244" y="299" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="287" y="299" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="330" y="299" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="373" y="299" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="416" y="299" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="459" y="299" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="502" y="299" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="545" y="299" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="588" y="299" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="631" y="299" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="674" y="299" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="29" y="324" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="72" y="324" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="115" y="324" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="158" y="324" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="201" y="324" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="244" y="324" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="287" y="324" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="330" y="324" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="373" y="324" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="416" y="324" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="459" y="324" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="502" y="324" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="545" y="324" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="588" y="324" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="631" y="324" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" />
+<rect x="674" y="324" width="34" height="17" rx="7" fill="#a9b5b8" stroke="none" /></g>
+<g data-stage-note="true" data-stage-motion="stage-note"><text x="28" y="388" text-anchor="start" font-size="31" fill="currentColor" font-weight="650" >12-run budget  ·  1 tile = 1 run</text><text x="28" y="429" text-anchor="start" font-size="25" fill="currentColor" font-weight="400" >Add starting concentration and iron concentration</text></g>
+</g>
+</svg>
