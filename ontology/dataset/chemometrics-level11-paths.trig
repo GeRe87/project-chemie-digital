@@ -23,59 +23,13 @@
         cd:usesResource ex:l11-heading-plan, ex:l11-media-plan, ex:l11-reference-fraction, ex:l11-question-plan ;
         cd:usesScene ex:l11-scene-plan .
 
-    ex:l11-step-balance a cd:PathStep ;
-        cd:authoredResource true ;
-        cd:position 4 ;
-        cd:usesResource ex:l11-heading-balance, ex:l11-media-balance, ex:l11-reference-fraction, ex:l11-question-balance, ex:l11-answer-balance ;
-        cd:usesScene ex:l11-scene-balance ;
-        cd:guidingQuestion ex:l11-question-balance ;
-        cd:guidingQuestionAnswerStep ex:l11-step-balance ;
-        cd:answersGuidingQuestion ex:l11-question-balance ;
-        cd:answerResource ex:l11-answer-balance .
-
-    ex:l11-step-orthogonal a cd:PathStep ;
-        cd:authoredResource true ;
-        cd:position 6 ;
-        cd:usesResource ex:l11-heading-orthogonal, ex:l11-media-orthogonal, ex:l11-reference-fraction, ex:l11-question-orthogonal, ex:l11-answer-orthogonal ;
-        cd:usesScene ex:l11-scene-orthogonal ;
-        cd:guidingQuestion ex:l11-question-orthogonal ;
-        cd:guidingQuestionAnswerStep ex:l11-step-orthogonal ;
-        cd:answersGuidingQuestion ex:l11-question-orthogonal ;
-        cd:answerResource ex:l11-answer-orthogonal .
-
-    ex:l11-step-identifiable a cd:PathStep ;
-        cd:authoredResource true ;
-        cd:position 5 ;
-        cd:usesResource ex:l11-heading-identifiable, ex:l11-media-identifiable, ex:l11-reference-fraction, ex:l11-question-identifiable, ex:l11-answer-identifiable ;
-        cd:usesScene ex:l11-scene-identifiable ;
-        cd:guidingQuestion ex:l11-question-identifiable ;
-        cd:guidingQuestionAnswerStep ex:l11-step-identifiable ;
-        cd:answersGuidingQuestion ex:l11-question-identifiable ;
-        cd:answerResource ex:l11-answer-identifiable .
-
-    ex:l11-step-challenge a cd:PathStep ;
-        cd:authoredResource true ;
-        cd:position 7 ;
-        cd:usesResource ex:l11-heading-challenge, ex:l11-media-challenge, ex:l11-reference-fraction, ex:l11-question-challenge ;
-        cd:usesScene ex:l11-scene-challenge .
-
-    ex:l11-step-fraction a cd:PathStep ;
-        cd:authoredResource true ;
-        cd:position 8 ;
-        cd:usesResource ex:l11-heading-fraction, ex:l11-media-fraction, ex:l11-reference-fraction, ex:l11-question-fraction, ex:l11-answer-fraction ;
-        cd:usesScene ex:l11-scene-fraction ;
-        cd:guidingQuestion ex:l11-question-fraction ;
-        cd:guidingQuestionAnswerStep ex:l11-step-fraction ;
-        cd:answersGuidingQuestion ex:l11-question-fraction ;
-        cd:answerResource ex:l11-answer-fraction .
-
     ex:l11-path a cd:LearningPath ;
         cd:authoredResource true ;
         dct:language "en" ;
         skos:prefLabel "Design of Experiments II"@en ;
         cd:forLearningUnit ex:l11-unit ;
         cd:forTopic ex:l11-topic ;
-        cd:hasStep ex:l11-step-opening, ex:l11-step-budget, ex:l11-step-plan, ex:l11-step-balance, ex:l11-step-identifiable, ex:l11-step-orthogonal, ex:l11-step-challenge, ex:l11-step-fraction .
+        cd:hasStep ex:l11-step-opening, ex:l11-step-budget, ex:l11-step-plan .
 }
 
 <https://w3id.org/project-chemie-digital/graph/specifications/course-scale> {

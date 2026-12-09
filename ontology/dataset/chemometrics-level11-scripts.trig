@@ -17,44 +17,14 @@
         cd:position 2 ;
         cd:scriptResource ex:l11-media-plan .
 
-    ex:l11-material-balance a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Can we predict at the low temperature?"@en ;
-        cd:position 3 ;
-        cd:scriptResource ex:l11-media-balance .
-
-    ex:l11-material-orthogonal a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Can we estimate the temperature effect precisely?"@en ;
-        cd:position 5 ;
-        cd:scriptResource ex:l11-media-orthogonal .
-
-    ex:l11-material-identifiable a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Which factor changed the response?"@en ;
-        cd:position 4 ;
-        cd:scriptResource ex:l11-media-identifiable .
-
-    ex:l11-material-challenge a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Build an eight-run screening plan"@en ;
-        cd:position 6 ;
-        cd:scriptResource ex:l11-media-challenge .
-
-    ex:l11-material-fraction a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Which eight runs solve the screening challenge?"@en ;
-        cd:position 7 ;
-        cd:scriptResource ex:l11-media-fraction .
-
     ex:l11-section-opening a cd:ScriptSection ;
         cd:authoredResource true ;
         dct:title "Screening with a run budget"@en ;
         cd:position 1 ;
-        dct:references ex:l11-material-budget, ex:l11-material-plan, ex:l11-material-balance, ex:l11-material-identifiable, ex:l11-material-orthogonal, ex:l11-material-challenge, ex:l11-material-fraction ;
-        cd:hasScriptMaterial ex:l11-material-budget, ex:l11-material-plan, ex:l11-material-balance, ex:l11-material-identifiable, ex:l11-material-orthogonal, ex:l11-material-challenge, ex:l11-material-fraction ;
-        cd:relatedScene ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-scene-identifiable, ex:l11-scene-orthogonal, ex:l11-scene-challenge, ex:l11-scene-fraction ;
-        cd:body "In DOE I, temperature and reaction time interacted. The reactor study now varies temperature (A), reaction time (B), pH (C) and oxidant dose (D). Each independent run costs €2,000 and occupies one reactor day in this example. Sixteen corner runs plus three independent centre runs cost €38,000, beyond the €24,000 budget. [[ref:ex:l11-material-budget]] shows the cost.\n\n[[ref:ex:l11-material-plan]] lists every low and high combination at the corners of the four-factor design. We use this full plan as a baseline for deciding which runs to keep. Before removing runs, ask what the resulting model should be able to estimate and where it should predict. Standard order identifies runs. Randomization determines the execution order when operational constraints permit.\n\n[[ref:ex:l11-material-balance]] starts with four high-temperature runs at 54% reduction. A flat model and a rising model agree at high temperature. Their predictions at low temperature are 54% and 46%. Observing 46% at low temperature identifies the rising line in this noiseless example. Its intercept is 50% and its temperature coefficient is four percentage points per coded unit. With four independent runs in total and common response variance, one low and three high runs yield a slope standard error of 0.58 times the response standard deviation. Two runs at each level reduce it to 0.50 times that standard deviation. Both allocations let us fit the intercept and slope. The balanced allocation estimates both endpoint responses equally precisely. The coded temperature column sums to zero, which is the design-table signature of this balance.\n\n[[ref:ex:l11-material-identifiable]] now lets temperature and time vary. If they always move together, slopes of four and two and slopes of two and four both predict 44% at the low–short setting and 56% at the high–long setting. At high temperature and short time the models predict 52% and 48%. The measurements determine only the sum of the slopes. To estimate the intercept and both slopes separately, use a design whose three columns are linearly independent. Inspect interaction columns the same way when the model includes them.\n\n[[ref:ex:l11-material-orthogonal]] compares evenly spread and clustered crossed plans with eight runs. Both cover all four combinations. The example uses underlying responses 44%, 48%, 52% and 56% for low–short, low–long, high–short and high–long. Fitting temperature and time together gives coefficients of four and two in both noiseless designs. A model fitted to temperature alone in the clustered plan yields a coefficient of five and predicts 55% for high temperature and short time, compared with 52% from the joint model. A and B have product sum +4 in this plan. In the evenly spread plan their product sum is zero, so time does not shift the temperature-only coefficient. A model used to predict individual combinations still needs time. With independent errors of common variance, the joint temperature slope has about a 15% larger standard error in the clustered plan. Orthogonality describes what we gained by spreading the settings, while full rank is what lets us estimate the terms at all.\n\nIn [[ref:ex:l11-material-challenge]], select eight rows from the full design. The screening target is zero main-effect column sums, zero main-versus-main and main-versus-pair dot products, and rank five for the intercept and four main effects. Pairwise interactions can remain aliased with each other. Check the diagnostics after each change. These criteria support screening main effects when three-factor interactions are negligible.\n\n[[ref:ex:l11-material-fraction]] reveals one solution. Keep D with the sign of the A–B–C product (ABCD positive). All four main effects are clear of two-factor interactions, but any main effect shares a column with a three-factor interaction. Among two-factor interactions, AB shares with CD, AC with BD and AD with BC. The complementary fraction also meets the screening target and reverses the relative signs within those alias pairs. Eight corner runs plus three independent centre runs cost €22,000. The centre runs help assess repeatability and overall curvature. Both columns in a two-factor alias pair are zero at the centre, so those extra rows leave the alias intact."@en .
+        dct:references ex:l11-material-budget, ex:l11-material-plan ;
+        cd:hasScriptMaterial ex:l11-material-budget, ex:l11-material-plan ;
+        cd:relatedScene ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan ;
+        cd:body "In DOE I, temperature and reaction time interacted. The reactor study now varies temperature (A), reaction time (B), pH (C) and oxidant dose (D). Each independent run costs €2,000 and occupies one reactor day in this example. Sixteen corner runs plus three independent centre runs cost €38,000, beyond the €24,000 budget. [[ref:ex:l11-material-budget]] shows the cost.\n\n[[ref:ex:l11-material-plan]] lists every low and high combination at the corners of the four-factor design. We use this full plan as a baseline for deciding which runs to keep. Before removing runs, ask what the resulting model should be able to estimate and where it should predict. Standard order identifies runs. Randomization determines the execution order when operational constraints permit."@en .
 
     ex:l11-script a cd:ThematicScript ;
         cd:authoredResource true ;

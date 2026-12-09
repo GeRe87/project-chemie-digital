@@ -30,14 +30,14 @@
         dct:identifier "l11-nist-fraction" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri3344.htm> ;
         dct:title "Fractional factorial design specifications and design resolution"@en ;
-        cd:supportsResource ex:l11-definition, ex:l11-reference-fraction, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-scene-orthogonal, ex:l11-scene-identifiable, ex:l11-scene-challenge, ex:l11-scene-fraction .
+        cd:supportsResource ex:l11-definition, ex:l11-reference-fraction, ex:l11-scene-plan .
 
     ex:l11-source-teaching a cd:Source ;
         cd:authoredResource true ;
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l11-original-reactor-screening" ;
         dct:title "Original reactor screening illustrations and hypothetical contrasts"@en ;
-        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-scene-orthogonal, ex:l11-scene-identifiable, ex:l11-scene-challenge, ex:l11-scene-fraction, ex:l11-media-budget, ex:l11-media-plan, ex:l11-media-balance, ex:l11-media-orthogonal, ex:l11-media-identifiable, ex:l11-media-challenge, ex:l11-media-fraction .
+        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-media-budget, ex:l11-media-plan .
 
     ex:l11-heading-opening a cd:Interpretation ;
         cd:authoredResource true ;
@@ -77,110 +77,4 @@
         cd:authoredResource true ;
         skos:prefLabel "Guiding question"@en ;
         cd:body "Can we run fewer measurements? What would we give up?"@en .
-
-    ex:l11-heading-balance a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Can we predict at the low temperature?"@en ;
-        cd:body "Can we predict at the low temperature?"@en .
-
-    ex:l11-media-balance a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "At high temperature the observed reduction is 54%. A flat model and a rising model agree there but predict 54% and 46% at low temperature. Measuring low distinguishes the lines. With four runs and common measurement noise, two runs per level give a smaller slope standard error than one low and three high."@en ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/balance.svg"^^xsd:anyURI .
-
-    ex:l11-question-balance a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Guiding question"@en ;
-        cd:body "Four runs were all at high temperature. What can we predict at low temperature?"@en .
-
-    ex:l11-answer-balance a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Answer"@en ;
-        cd:body "Measure both settings to identify the slope. With equal run counts, the slope is estimated more precisely."@en .
-
-    ex:l11-heading-orthogonal a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Can we estimate the temperature effect precisely?"@en ;
-        cd:body "Can we estimate the temperature effect precisely?"@en .
-
-    ex:l11-media-orthogonal a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "Both eight-run plans have all four temperature and time settings. Even allocation yields a raw temperature slope of four percentage points and clustered allocation yields five. Including both terms gives four for temperature and two for time in both noiseless examples. With common error variance, the temperature coefficient standard error is smaller in the evenly allocated plan."@en ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/orthogonal.svg"^^xsd:anyURI .
-
-    ex:l11-question-orthogonal a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Guiding question"@en ;
-        cd:body "We can fit both coefficients. Does it matter how many runs we spend on each combination?"@en .
-
-    ex:l11-answer-orthogonal a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Answer"@en ;
-        cd:body "Evenly spread runs disentangle the coefficients and improve precision. Joint fitting still works when the columns overlap but remain independent."@en .
-
-    ex:l11-heading-identifiable a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Which factor changed the response?"@en ;
-        cd:body "Which factor changed the response?"@en .
-
-    ex:l11-media-identifiable a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "At low temperature and short time the reduction is 44%. At high temperature and long time it is 56%. A model with temperature coefficient four and time coefficient two, and a model with the coefficients exchanged, agree on those measurements but predict 52% and 48% at high temperature and short time."@en ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/identifiable.svg"^^xsd:anyURI .
-
-    ex:l11-question-identifiable a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Guiding question"@en ;
-        cd:body "Temperature and time always move together. What happens if we change just temperature?"@en .
-
-    ex:l11-answer-identifiable a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Answer"@en ;
-        cd:body "The same data support both predictions. Crossed settings let us separate the slopes."@en .
-
-    ex:l11-heading-challenge a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Build an eight-run screening plan"@en ;
-        cd:body "Build an eight-run screening plan"@en .
-
-    ex:l11-media-challenge a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "Interactive full-factorial run sheet. Keep eight rows while maintaining zero column sums, orthogonal main effects, full main-effects rank and no contamination of main effects by two-factor terms."@en ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/challenge.svg"^^xsd:anyURI .
-
-    ex:l11-question-challenge a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Guiding question"@en ;
-        cd:body "Which eight rows satisfy the screening rules?"@en .
-
-    ex:l11-heading-fraction a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Which eight runs solve the screening challenge?"@en ;
-        cd:body "Which eight runs solve the screening challenge?"@en .
-
-    ex:l11-media-fraction a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "A resolution IV half fraction: all eight standard-order combinations of temperature, time and pH, with the oxidant dose code set to the product of those three signs. AB and CD coincide, as do AC and BD, and AD and BC. Eight corners plus three centre runs cost €22,000."@en ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/fraction.svg"^^xsd:anyURI .
-
-    ex:l11-question-fraction a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Guiding question"@en ;
-        cd:body "What does this half fraction preserve, and what does it merge?"@en .
-
-    ex:l11-answer-fraction a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Answer"@en ;
-        cd:body "Main effects stay separate from two-factor terms. Eight corners and three centre runs cost €22,000."@en .
-
 }

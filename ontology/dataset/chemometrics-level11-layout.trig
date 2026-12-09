@@ -8,15 +8,4 @@
     ex:l11-scene-budget cd:footerItem ex:l11-item-budget-question .
 
     ex:l11-scene-plan cd:footerItem ex:l11-item-plan-question .
-
-    ex:l11-scene-balance cd:footerItem ex:l11-item-balance-question, ex:l11-item-balance-answer .
-
-    ex:l11-scene-orthogonal cd:footerItem ex:l11-item-orthogonal-question, ex:l11-item-orthogonal-answer .
-
-    ex:l11-scene-identifiable cd:footerItem ex:l11-item-identifiable-question, ex:l11-item-identifiable-answer .
-
-    ex:l11-scene-challenge cd:footerItem ex:l11-item-challenge-question .
-
-    ex:l11-scene-fraction cd:footerItem ex:l11-item-fraction-question, ex:l11-item-fraction-answer .
-
 }
