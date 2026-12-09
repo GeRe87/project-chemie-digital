@@ -9,7 +9,7 @@ The reactor study asks whether a smaller design can still answer the screening q
 | Design of Experiments II | Recall the temperature–time interaction from DOE I. |
 | Full DOE vs. Available Resources | Compare the full campaign with the available budget. |
 | The full four-factor reactor plan | Inspect the complete ±1 table. Discuss what fewer runs could cost the model. |
-| Does balancing temperature improve its estimate? | Change run allocation at fixed cost and compare the standard error of the temperature coefficient. |
+| What changes when we flip a temperature setting? | Flip temperature in selected rows, replace their measurements and refit. Compare design uncertainty with omitted-term bias. |
 
 ## Local preview
 

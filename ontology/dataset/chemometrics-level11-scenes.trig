@@ -140,7 +140,7 @@
         cd:position 5 ;
         cd:selectionPath "cd:body" ;
         cd:selectsResource ex:l11-answer-balance ;
-        cd:revealAtStage 4 ;
+        cd:revealAtStage 5 ;
         cd:revealOn ex:l11-media-balance .
 
     ex:l11-scene-balance a cd:SceneDefinition ;
@@ -148,6 +148,6 @@
         cd:focusConcept ex:l11-topic ;
         cd:hasSceneItem ex:l11-item-balance-heading, ex:l11-item-balance-media, ex:l11-item-balance-reference, ex:l11-item-balance-question, ex:l11-item-balance-answer ;
         cd:hasSource ex:l11-source-teaching, ex:l10-source-3 ;
-        cd:narration "Use the same sixteen B, C and D settings in both plans. Fit an intercept and four main effects. Compare eight runs at each temperature with twelve low and four high. The latter plan repeats four low-temperature settings and skips their high-temperature counterparts. Assume the same independent run noise in both plans. Reveal the standard error for A, then plot all allocations with at least one run at each temperature. The minimum occurs at equal counts. The same allocation idea suggests spreading continuous settings around a meaningful centre. Centring an existing column changes the intercept and can help interpretation. It leaves the slope and its standard error unchanged when the model includes an intercept."@en ;
+        cd:narration "Start with the sixteen rows and fit the intercept, A through D, and B × C. The simulated reactor really has a reaction-time by pH interaction. Change A from low to high in run 1 and replace its response with a new simulated measurement. Repeat with runs 3 and 7, then 9, 11 and 15. Keep the other responses. Refit all six coefficients each time and compare the residual MSE and slope standard errors. At the end, compare the design-based standard error and expected bias at a fixed run standard deviation of two percentage points. OLS remains unbiased for this correctly specified model. In this example the uneven allocation lets the omitted B × C term shift the fitted temperature coefficient when we fit main effects alone."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 }

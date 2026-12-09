@@ -1,259 +1,672 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="Arial, sans-serif" data-teaching-stage-count="4" data-teaching-stage-mode="exclusive">
-<title>Two 16-run reactor plans hold B, C and D settings fixed and change the allocation to low and high temperature. Eight per level give standard error 0.250 times run standard deviation. Twelve low and four high give 0.289, a 15.5 percent increase. Sweeping all allocations gives minimum uncertainty at column sum zero.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 536" font-family="Arial, sans-serif" data-teaching-stage-count="5" data-teaching-stage-mode="exclusive">
+<title>A 16-run reactor table and refitted results are shown for zero, one, three and six cumulative changes from low to high temperature. Runs 1, then 3 and 7, then 9, 11 and 15 receive new measurements. The full model's estimated temperature standard errors are 0.33, 0.36, 0.38 and 0.75 percentage points. At the final design the expected bias is zero in the full model and four points when time by pH is omitted.</title>
 <g data-svg-stage="0" display="none">
-  <text x="28" y="47" text-anchor="start" font-size="34" fill="currentColor" font-weight="650">Two plans, sixteen runs each</text>
-  <text x="28" y="90" text-anchor="start" font-size="24" fill="currentColor" font-weight="400">A is temperature. B, C and D stay fixed row by row.</text>
-  <text x="28" y="151" text-anchor="start" font-size="29" fill="currentColor" font-weight="650">Plan 1 · equal allocation</text>
-  <rect x="28" y="170" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-  <rect x="71" y="170" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-  <rect x="114" y="170" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-  <rect x="157" y="170" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-  <rect x="200" y="170" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-  <rect x="243" y="170" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-  <rect x="286" y="170" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-  <rect x="329" y="170" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-  <rect x="372" y="170" width="34" height="32" rx="5" fill="#9275be" opacity="1"/>
-  <rect x="415" y="170" width="34" height="32" rx="5" fill="#9275be" opacity="1"/>
-  <rect x="458" y="170" width="34" height="32" rx="5" fill="#9275be" opacity="1"/>
-  <rect x="501" y="170" width="34" height="32" rx="5" fill="#9275be" opacity="1"/>
-  <rect x="544" y="170" width="34" height="32" rx="5" fill="#9275be" opacity="1"/>
-  <rect x="587" y="170" width="34" height="32" rx="5" fill="#9275be" opacity="1"/>
-  <rect x="630" y="170" width="34" height="32" rx="5" fill="#9275be" opacity="1"/>
-  <rect x="673" y="170" width="34" height="32" rx="5" fill="#9275be" opacity="1"/>
-  <text x="28" y="241" text-anchor="start" font-size="29" fill="currentColor" font-weight="650">Plan 2 · fewer high-temperature runs</text>
-  <g data-stage-motion="factor-column"><rect x="28" y="260" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-<rect x="71" y="260" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-<rect x="114" y="260" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-<rect x="157" y="260" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-<rect x="200" y="260" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-<rect x="243" y="260" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-<rect x="286" y="260" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-<rect x="329" y="260" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-<rect x="372" y="260" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-<rect x="415" y="260" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-<rect x="458" y="260" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-<rect x="501" y="260" width="34" height="32" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-<rect x="544" y="260" width="34" height="32" rx="5" fill="#9275be" opacity="1"/>
-<rect x="587" y="260" width="34" height="32" rx="5" fill="#9275be" opacity="1"/>
-<rect x="630" y="260" width="34" height="32" rx="5" fill="#9275be" opacity="1"/>
-<rect x="673" y="260" width="34" height="32" rx="5" fill="#9275be" opacity="1"/></g>
-  <rect x="28" y="333" width="27" height="23" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-  <text x="67" y="352" text-anchor="start" font-size="23" fill="currentColor" font-weight="400">Low (−1)</text>
-  <rect x="225" y="333" width="27" height="23" rx="5" fill="#9275be" opacity="1"/>
-  <text x="264" y="352" text-anchor="start" font-size="23" fill="currentColor" font-weight="400">High (+1)</text>
-  <text x="28" y="423" text-anchor="start" font-size="24" fill="currentColor" font-weight="650">Which plan estimates the temperature slope more precisely?</text>
+  <text x="24" y="38" text-anchor="start" font-size="31" fill="currentColor" font-weight="650">Fit the full plan</text>
+  <text x="736" y="38" text-anchor="end" font-size="21" fill="currentColor">Simulated data</text>
+  <text x="24" y="73" text-anchor="start" font-size="24" fill="currentColor" font-weight="400">8 low · 8 high</text>
+  <text x="54" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Run</text>
+  <text x="109" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
+  <text x="157" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">B</text>
+  <text x="205" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">C</text>
+  <text x="253" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">D</text>
+  <text x="320" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Y %</text>
+  <line x1="24" y1="120" x2="371" y2="120" stroke="#a9b5b8" stroke-width="2"/>
+  <rect x="24" y="124" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="54" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
+  <text x="109" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="157" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="205" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="253" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">55.3</text>
+  <text x="54" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">2</text>
+  <text x="109" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="205" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="253" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">62.7</text>
+  <rect x="24" y="182" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="54" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">3</text>
+  <text x="109" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="157" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="205" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="253" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">52.3</text>
+  <text x="54" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">4</text>
+  <text x="109" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="205" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="253" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">59.2</text>
+  <rect x="24" y="240" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="54" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">5</text>
+  <text x="109" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="157" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="205" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="253" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">47.9</text>
+  <text x="54" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">6</text>
+  <text x="109" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="205" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="253" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">57.7</text>
+  <rect x="24" y="298" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="54" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">7</text>
+  <text x="109" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="157" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="205" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="253" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">67.6</text>
+  <text x="54" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">8</text>
+  <text x="109" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="205" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="253" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">74.9</text>
+  <text x="424" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Run</text>
+  <text x="479" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
+  <text x="527" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">B</text>
+  <text x="575" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">C</text>
+  <text x="623" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">D</text>
+  <text x="690" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Y %</text>
+  <line x1="394" y1="120" x2="741" y2="120" stroke="#a9b5b8" stroke-width="2"/>
+  <rect x="394" y="124" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="424" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">9</text>
+  <text x="479" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="527" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="575" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="623" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">55.6</text>
+  <text x="424" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">10</text>
+  <text x="479" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="527" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="575" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="623" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">62.5</text>
+  <rect x="394" y="182" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="424" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">11</text>
+  <text x="479" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="527" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="575" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="623" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">51.8</text>
+  <text x="424" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">12</text>
+  <text x="479" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="527" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="575" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="623" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">61.1</text>
+  <rect x="394" y="240" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="424" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">13</text>
+  <text x="479" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="527" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="575" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="623" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">46.3</text>
+  <text x="424" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">14</text>
+  <text x="479" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="527" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="575" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="623" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">58.6</text>
+  <rect x="394" y="298" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="424" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">15</text>
+  <text x="479" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="527" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="575" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="623" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">64.5</text>
+  <text x="424" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">16</text>
+  <text x="479" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="527" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="575" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="623" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">73.5</text>
+  <text x="24" y="386" text-anchor="start" font-size="26" fill="var(--pcd-accent)" font-weight="650">Fit with B × C</text>
+  <text x="298" y="386" text-anchor="start" font-size="24" fill="currentColor" font-weight="650">MSE 1.72 pp²</text>
+  <text x="548" y="386" text-anchor="start" font-size="24" fill="currentColor" font-weight="650">A sum 0</text>
+  <text x="26" y="421" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">Intercept  59.47 ± 0.33</text>
+  <text x="272" y="421" text-anchor="start" font-size="21" fill="var(--pcd-accent)" font-weight="650">A  4.31 ± 0.33</text>
+  <text x="518" y="421" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">B  3.64 ± 0.33</text>
+  <text x="26" y="458" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">C  1.91 ± 0.33</text>
+  <text x="272" y="458" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">D  -0.23 ± 0.33</text>
+  <text x="518" y="458" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">B × C  5.11 ± 0.33</text>
+  <text x="24" y="508" text-anchor="start" font-size="25" fill="#9275be" font-weight="650">A without B × C: 4.31 pp</text>
+  <text x="424" y="508" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">Coefficients in pp · estimate ± SE</text>
 </g>
 <g data-svg-stage="1" display="none">
-  <text x="25" y="38" text-anchor="start" font-size="34" fill="currentColor" font-weight="650">Keep the other factor settings fixed</text>
-  <text x="25" y="73" text-anchor="start" font-size="24" fill="currentColor" font-weight="400">Counts at each B–C–D combination</text>
-  <text x="377" y="114" text-anchor="middle" font-size="28" fill="var(--pcd-accent)" font-weight="650">Plan 1</text>
-  <text x="617" y="114" text-anchor="middle" font-size="28" fill="#9275be" font-weight="650">Plan 2</text>
-  <text x="95" y="150" text-anchor="middle" font-size="22" fill="currentColor" font-weight="650">B</text>
-  <text x="165" y="150" text-anchor="middle" font-size="22" fill="currentColor" font-weight="650">C</text>
-  <text x="235" y="150" text-anchor="middle" font-size="22" fill="currentColor" font-weight="650">D</text>
-  <text x="326" y="150" text-anchor="middle" font-size="22" fill="currentColor" font-weight="650">A low</text>
-  <text x="427" y="150" text-anchor="middle" font-size="22" fill="currentColor" font-weight="650">A high</text>
-  <text x="565" y="150" text-anchor="middle" font-size="22" fill="currentColor" font-weight="650">A low</text>
-  <text x="670" y="150" text-anchor="middle" font-size="22" fill="currentColor" font-weight="650">A high</text>
-  <line x1="32" y1="158" x2="725" y2="158" stroke="#a9b5b8" stroke-width="2"/>
-  <rect x="32" y="168" width="695" height="26" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
-  <text x="95" y="188" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−</text>
-  <text x="165" y="188" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−</text>
-  <text x="235" y="188" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−</text>
-  <text x="326" y="188" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="427" y="188" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="565" y="188" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="670" y="188" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="95" y="215" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−</text>
-  <text x="165" y="215" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−</text>
-  <text x="235" y="215" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+</text>
-  <text x="326" y="215" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="427" y="215" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="565" y="215" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="670" y="215" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <rect x="32" y="222" width="695" height="26" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
-  <rect x="513" y="222" width="209" height="26" rx="5" fill="#9275be" opacity="0.18"/>
-  <text x="95" y="242" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−</text>
-  <text x="165" y="242" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+</text>
-  <text x="235" y="242" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−</text>
-  <text x="326" y="242" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="427" y="242" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="565" y="242" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">2</text>
-  <text x="670" y="242" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">0</text>
-  <rect x="513" y="249" width="209" height="26" rx="5" fill="#9275be" opacity="0.18"/>
-  <text x="95" y="269" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−</text>
-  <text x="165" y="269" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+</text>
-  <text x="235" y="269" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+</text>
-  <text x="326" y="269" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="427" y="269" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="565" y="269" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">2</text>
-  <text x="670" y="269" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">0</text>
-  <rect x="32" y="276" width="695" height="26" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
-  <rect x="513" y="276" width="209" height="26" rx="5" fill="#9275be" opacity="0.18"/>
-  <text x="95" y="296" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+</text>
-  <text x="165" y="296" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−</text>
-  <text x="235" y="296" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−</text>
-  <text x="326" y="296" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="427" y="296" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="565" y="296" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">2</text>
-  <text x="670" y="296" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">0</text>
-  <rect x="513" y="303" width="209" height="26" rx="5" fill="#9275be" opacity="0.18"/>
-  <text x="95" y="323" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+</text>
-  <text x="165" y="323" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−</text>
-  <text x="235" y="323" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+</text>
-  <text x="326" y="323" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="427" y="323" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="565" y="323" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">2</text>
-  <text x="670" y="323" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">0</text>
-  <rect x="32" y="330" width="695" height="26" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
-  <text x="95" y="350" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+</text>
-  <text x="165" y="350" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+</text>
-  <text x="235" y="350" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−</text>
-  <text x="326" y="350" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="427" y="350" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="565" y="350" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="670" y="350" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="95" y="377" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+</text>
-  <text x="165" y="377" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+</text>
-  <text x="235" y="377" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+</text>
-  <text x="326" y="377" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="427" y="377" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="565" y="377" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <text x="670" y="377" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
-  <line x1="32" y1="389" x2="725" y2="389" stroke="#a9b5b8" stroke-width="2"/>
-  <text x="326" y="421" text-anchor="middle" font-size="26" fill="currentColor" font-weight="650">8</text>
-  <text x="427" y="421" text-anchor="middle" font-size="26" fill="currentColor" font-weight="650">8</text>
-  <text x="565" y="421" text-anchor="middle" font-size="26" fill="currentColor" font-weight="650">12</text>
-  <text x="670" y="421" text-anchor="middle" font-size="26" fill="currentColor" font-weight="650">4</text>
-  <text x="38" y="421" text-anchor="start" font-size="25" fill="currentColor" font-weight="650">Total</text>
+  <text x="24" y="38" text-anchor="start" font-size="31" fill="currentColor" font-weight="650">Flip A in one run</text>
+  <text x="736" y="38" text-anchor="end" font-size="21" fill="currentColor">Simulated data</text>
+  <text x="24" y="73" text-anchor="start" font-size="24" fill="currentColor" font-weight="400">7 low · 9 high · new measurement in run 1</text>
+  <text x="54" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Run</text>
+  <text x="109" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
+  <text x="157" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">B</text>
+  <text x="205" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">C</text>
+  <text x="253" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">D</text>
+  <text x="320" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Y %</text>
+  <line x1="24" y1="120" x2="371" y2="120" stroke="#a9b5b8" stroke-width="2"/>
+  <rect x="24" y="124" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <g data-stage-motion="factor-column"><rect x="85" y="124" width="48" height="27" rx="5" fill="#9275be" opacity="0.33"/>
+<rect x="288" y="124" width="64" height="27" rx="5" fill="#9275be" opacity="0.33"/></g>
+  <text x="54" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
+  <text x="109" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="650">+1</text>
+  <text x="157" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="205" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="253" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="650">61.9</text>
+  <text x="54" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">2</text>
+  <text x="109" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="205" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="253" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">62.7</text>
+  <rect x="24" y="182" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="54" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">3</text>
+  <text x="109" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="157" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="205" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="253" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">52.3</text>
+  <text x="54" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">4</text>
+  <text x="109" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="205" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="253" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">59.2</text>
+  <rect x="24" y="240" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="54" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">5</text>
+  <text x="109" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="157" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="205" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="253" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">47.9</text>
+  <text x="54" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">6</text>
+  <text x="109" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="205" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="253" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">57.7</text>
+  <rect x="24" y="298" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="54" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">7</text>
+  <text x="109" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="157" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="205" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="253" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">67.6</text>
+  <text x="54" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">8</text>
+  <text x="109" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="205" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="253" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">74.9</text>
+  <text x="424" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Run</text>
+  <text x="479" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
+  <text x="527" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">B</text>
+  <text x="575" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">C</text>
+  <text x="623" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">D</text>
+  <text x="690" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Y %</text>
+  <line x1="394" y1="120" x2="741" y2="120" stroke="#a9b5b8" stroke-width="2"/>
+  <rect x="394" y="124" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="424" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">9</text>
+  <text x="479" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="527" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="575" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="623" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">55.6</text>
+  <text x="424" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">10</text>
+  <text x="479" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="527" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="575" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="623" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">62.5</text>
+  <rect x="394" y="182" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="424" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">11</text>
+  <text x="479" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="527" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="575" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="623" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">51.8</text>
+  <text x="424" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">12</text>
+  <text x="479" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="527" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="575" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="623" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">61.1</text>
+  <rect x="394" y="240" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="424" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">13</text>
+  <text x="479" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="527" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="575" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="623" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">46.3</text>
+  <text x="424" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">14</text>
+  <text x="479" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="527" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="575" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="623" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">58.6</text>
+  <rect x="394" y="298" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="424" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">15</text>
+  <text x="479" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="527" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="575" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="623" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">64.5</text>
+  <text x="424" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">16</text>
+  <text x="479" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="527" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="575" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="623" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">73.5</text>
+  <text x="24" y="386" text-anchor="start" font-size="26" fill="var(--pcd-accent)" font-weight="650">Fit with B × C</text>
+  <text x="298" y="386" text-anchor="start" font-size="24" fill="currentColor" font-weight="650">MSE 1.85 pp²</text>
+  <text x="548" y="386" text-anchor="start" font-size="24" fill="currentColor" font-weight="650">A sum +2</text>
+  <text x="26" y="421" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">Intercept  59.34 ± 0.34</text>
+  <text x="272" y="421" text-anchor="start" font-size="21" fill="var(--pcd-accent)" font-weight="650">A  4.30 ± 0.35</text>
+  <text x="518" y="421" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">B  3.77 ± 0.34</text>
+  <text x="26" y="458" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">C  2.03 ± 0.34</text>
+  <text x="272" y="458" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">D  -0.11 ± 0.34</text>
+  <text x="518" y="458" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">B × C  4.98 ± 0.34</text>
+  <text x="24" y="508" text-anchor="start" font-size="25" fill="#9275be" font-weight="650">A without B × C: 4.97 pp</text>
+  <text x="424" y="508" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">Coefficients in pp · estimate ± SE</text>
 </g>
 <g data-svg-stage="2" display="none">
-  <text x="28" y="49" text-anchor="start" font-size="32" fill="currentColor" font-weight="650">Compare the coefficient’s standard error</text>
-  <text x="28" y="90" text-anchor="start" font-size="24" fill="currentColor" font-weight="400">Same measurement noise and same main-effects model</text>
-  <text x="28" y="154" text-anchor="start" font-size="28" fill="currentColor" font-weight="650">8 low + 8 high</text>
-  <rect x="28" y="174" width="420" height="37" rx="5" fill="var(--pcd-accent)" opacity="1"/>
-  <text x="470" y="204" text-anchor="start" font-size="28" fill="var(--pcd-accent)" font-weight="650">0.250 × run SD</text>
-  <text x="28" y="274" text-anchor="start" font-size="28" fill="currentColor" font-weight="650">12 low + 4 high</text>
-  <g data-stage-motion="factor-column"><rect x="28" y="293" width="485" height="37" rx="5" fill="#9275be" opacity="1"/>
-<text x="535" y="322" text-anchor="start" font-size="27" fill="#9275be" font-weight="650">0.289 × run SD</text></g>
-  <text x="28" y="413" text-anchor="start" font-size="25" fill="currentColor" font-weight="650">15.5% more uncertainty in the temperature slope</text>
+  <text x="24" y="38" text-anchor="start" font-size="31" fill="currentColor" font-weight="650">Flip A in two more runs</text>
+  <text x="736" y="38" text-anchor="end" font-size="21" fill="currentColor">Simulated data</text>
+  <text x="24" y="73" text-anchor="start" font-size="24" fill="currentColor" font-weight="400">5 low · 11 high · new measurements in runs 3 and 7</text>
+  <text x="54" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Run</text>
+  <text x="109" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
+  <text x="157" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">B</text>
+  <text x="205" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">C</text>
+  <text x="253" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">D</text>
+  <text x="320" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Y %</text>
+  <line x1="24" y1="120" x2="371" y2="120" stroke="#a9b5b8" stroke-width="2"/>
+  <rect x="24" y="124" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <rect x="85" y="124" width="48" height="27" rx="5" fill="#9275be" opacity="0.33"/>
+  <rect x="288" y="124" width="64" height="27" rx="5" fill="#9275be" opacity="0.33"/>
+  <text x="54" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
+  <text x="109" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="205" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="253" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">61.9</text>
+  <text x="54" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">2</text>
+  <text x="109" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="205" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="253" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">62.7</text>
+  <rect x="24" y="182" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <g data-stage-motion="factor-column"><rect x="85" y="182" width="48" height="27" rx="5" fill="#9275be" opacity="0.33"/>
+<rect x="288" y="182" width="64" height="27" rx="5" fill="#9275be" opacity="0.33"/></g>
+  <text x="54" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">3</text>
+  <text x="109" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="650">+1</text>
+  <text x="157" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="205" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="253" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="650">59.8</text>
+  <text x="54" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">4</text>
+  <text x="109" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="205" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="253" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">59.2</text>
+  <rect x="24" y="240" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="54" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">5</text>
+  <text x="109" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="157" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="205" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="253" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">47.9</text>
+  <text x="54" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">6</text>
+  <text x="109" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="205" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="253" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">57.7</text>
+  <rect x="24" y="298" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <g data-stage-motion="factor-column"><rect x="85" y="298" width="48" height="27" rx="5" fill="#9275be" opacity="0.33"/>
+<rect x="288" y="298" width="64" height="27" rx="5" fill="#9275be" opacity="0.33"/></g>
+  <text x="54" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">7</text>
+  <text x="109" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="650">+1</text>
+  <text x="157" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="205" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="253" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="650">71.7</text>
+  <text x="54" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">8</text>
+  <text x="109" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="205" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="253" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">74.9</text>
+  <text x="424" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Run</text>
+  <text x="479" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
+  <text x="527" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">B</text>
+  <text x="575" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">C</text>
+  <text x="623" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">D</text>
+  <text x="690" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Y %</text>
+  <line x1="394" y1="120" x2="741" y2="120" stroke="#a9b5b8" stroke-width="2"/>
+  <rect x="394" y="124" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="424" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">9</text>
+  <text x="479" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="527" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="575" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="623" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">55.6</text>
+  <text x="424" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">10</text>
+  <text x="479" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="527" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="575" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="623" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">62.5</text>
+  <rect x="394" y="182" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="424" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">11</text>
+  <text x="479" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="527" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="575" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="623" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">51.8</text>
+  <text x="424" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">12</text>
+  <text x="479" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="527" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="575" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="623" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">61.1</text>
+  <rect x="394" y="240" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="424" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">13</text>
+  <text x="479" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="527" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="575" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="623" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">46.3</text>
+  <text x="424" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">14</text>
+  <text x="479" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="527" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="575" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="623" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">58.6</text>
+  <rect x="394" y="298" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="424" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">15</text>
+  <text x="479" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="527" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="575" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="623" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">64.5</text>
+  <text x="424" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">16</text>
+  <text x="479" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="527" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="575" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="623" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">73.5</text>
+  <text x="24" y="386" text-anchor="start" font-size="26" fill="var(--pcd-accent)" font-weight="650">Fit with B × C</text>
+  <text x="298" y="386" text-anchor="start" font-size="24" fill="currentColor" font-weight="650">MSE 1.57 pp²</text>
+  <text x="548" y="386" text-anchor="start" font-size="24" fill="currentColor" font-weight="650">A sum +6</text>
+  <text x="26" y="421" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">Intercept  58.87 ± 0.34</text>
+  <text x="272" y="421" text-anchor="start" font-size="21" fill="var(--pcd-accent)" font-weight="650">A  4.62 ± 0.38</text>
+  <text x="518" y="421" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">B  3.38 ± 0.32</text>
+  <text x="26" y="458" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">C  1.86 ± 0.32</text>
+  <text x="272" y="458" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">D  0.36 ± 0.34</text>
+  <text x="518" y="458" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">B × C  4.73 ± 0.32</text>
+  <text x="24" y="508" text-anchor="start" font-size="25" fill="#9275be" font-weight="650">A without B × C: 5.48 pp</text>
+  <text x="424" y="508" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">Coefficients in pp · estimate ± SE</text>
 </g>
 <g data-svg-stage="3" display="none">
-  <text x="25" y="44" text-anchor="start" font-size="32" fill="currentColor" font-weight="650">Sweep all fifteen allocations</text>
-  <text x="25" y="83" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">Slope standard error ÷ run SD</text>
-  <line x1="83" y1="332.0" x2="708" y2="332.0" stroke="#a9b5b8" stroke-width="1"/>
-  <text x="70" y="338.0" text-anchor="end" font-size="19" fill="currentColor" font-weight="400">0.2</text>
-  <line x1="83" y1="277.25" x2="708" y2="277.25" stroke="#a9b5b8" stroke-width="1"/>
-  <text x="70" y="283.25" text-anchor="end" font-size="19" fill="currentColor" font-weight="400">0.3</text>
-  <line x1="83" y1="222.5" x2="708" y2="222.5" stroke="#a9b5b8" stroke-width="1"/>
-  <text x="70" y="228.5" text-anchor="end" font-size="19" fill="currentColor" font-weight="400">0.4</text>
-  <line x1="83" y1="167.75" x2="708" y2="167.75" stroke="#a9b5b8" stroke-width="1"/>
-  <text x="70" y="173.75" text-anchor="end" font-size="19" fill="currentColor" font-weight="400">0.5</text>
-  <line x1="83" y1="113.00000000000003" x2="708" y2="113.00000000000003" stroke="#a9b5b8" stroke-width="1"/>
-  <text x="70" y="119.00000000000003" text-anchor="end" font-size="19" fill="currentColor" font-weight="400">0.6</text>
-  <line x1="83" y1="113" x2="83" y2="332" stroke="#a9b5b8" stroke-width="2"/>
-  <line x1="83" y1="332" x2="708" y2="332" stroke="#a9b5b8" stroke-width="2"/>
-  <text x="83.0" y="362" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">−14</text>
-  <text x="216.92857142857142" y="362" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">−8</text>
-  <text x="395.5" y="362" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">0</text>
-  <text x="574.0714285714286" y="362" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">8</text>
-  <text x="708.0" y="362" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">14</text>
-  <text x="395.5" y="394" text-anchor="middle" font-size="23" fill="currentColor" font-weight="400">Temperature column sum</text>
-  <polyline points="83.00,158.77 94.16,186.49 105.32,206.71" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="127.64,234.56 138.80,244.63 149.96,253.01" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="172.29,266.16 183.45,271.39 194.61,275.95" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="216.93,283.45 228.09,286.55 239.25,289.28" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="261.57,293.85 272.73,295.74 283.89,297.41" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="306.21,300.14 317.38,301.23 328.54,302.15" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="350.86,303.54 362.02,304.02 373.18,304.36" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="395.50,304.62 406.66,304.56 417.82,304.36" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="440.14,303.54 451.30,302.92 462.46,302.15" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="484.79,300.14 495.95,298.87 507.11,297.41" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="529.43,293.85 540.59,291.71 551.75,289.28" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="574.07,283.45 585.23,279.94 596.39,275.95" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="618.71,266.16 629.88,260.10 641.04,253.01" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="663.36,234.56 674.52,222.23 685.68,206.71" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <g data-stage-motion="factor-column"><circle cx="83.0" cy="125.40072761867987" r="6" fill="var(--pcd-accent)"/>
-<circle cx="127.64285714285714" cy="234.56445102744811" r="6" fill="var(--pcd-accent)"/>
-<circle cx="172.28571428571428" cy="259.0" r="6" fill="var(--pcd-accent)"/>
-<circle cx="216.92857142857142" cy="283.45036380933993" r="6" fill="var(--pcd-accent)"/>
-<circle cx="261.57142857142856" cy="289.65082128334353" r="6" fill="var(--pcd-accent)"/>
-<circle cx="306.2142857142857" cy="300.1361078634293" r="6" fill="var(--pcd-accent)"/>
-<circle cx="350.85714285714283" cy="300.1361078634293" r="6" fill="var(--pcd-accent)"/>
-<circle cx="395.5" cy="304.625" r="6" fill="var(--pcd-accent)"/>
-<circle cx="440.14285714285717" cy="300.1361078634293" r="6" fill="var(--pcd-accent)"/>
-<circle cx="484.7857142857143" cy="300.1361078634293" r="6" fill="var(--pcd-accent)"/>
-<circle cx="529.4285714285714" cy="289.65082128334353" r="6" fill="var(--pcd-accent)"/>
-<circle cx="574.0714285714286" cy="283.45036380933993" r="6" fill="var(--pcd-accent)"/>
-<circle cx="618.7142857142857" cy="259.0" r="6" fill="var(--pcd-accent)"/>
-<circle cx="663.3571428571429" cy="234.56445102744811" r="6" fill="var(--pcd-accent)"/>
-<circle cx="708.0" cy="125.40072761867987" r="6" fill="var(--pcd-accent)"/></g>
-  <circle cx="395.5" cy="304.625" r="10" fill="var(--pcd-accent)"/>
-  <text x="395.5" y="280" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">8 / 8</text>
-  <text x="216.93" y="260" text-anchor="middle" font-size="20" fill="var(--pcd-accent)" font-weight="650">12 / 4</text>
-  <circle cx="90" cy="438" r="5" fill="var(--pcd-accent)"/>
-  <text x="107" y="445" text-anchor="start" font-size="20" fill="currentColor" font-weight="400">Four-factor plan</text>
-  <line x1="351" y1="439" x2="368" y2="439" stroke="#9275be" stroke-width="3"/>
-  <line x1="374" y1="439" x2="391" y2="439" stroke="#9275be" stroke-width="3"/>
-  <text x="405" y="445" text-anchor="start" font-size="19" fill="currentColor" font-weight="400">Lower bound without coupling to B, C, D</text>
+  <text x="24" y="38" text-anchor="start" font-size="31" fill="currentColor" font-weight="650">Flip A in three more runs</text>
+  <text x="736" y="38" text-anchor="end" font-size="21" fill="currentColor">Simulated data</text>
+  <text x="24" y="73" text-anchor="start" font-size="24" fill="currentColor" font-weight="400">2 low · 14 high · new measurements in runs 9, 11 and 15</text>
+  <text x="54" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Run</text>
+  <text x="109" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
+  <text x="157" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">B</text>
+  <text x="205" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">C</text>
+  <text x="253" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">D</text>
+  <text x="320" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Y %</text>
+  <line x1="24" y1="120" x2="371" y2="120" stroke="#a9b5b8" stroke-width="2"/>
+  <rect x="24" y="124" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <rect x="85" y="124" width="48" height="27" rx="5" fill="#9275be" opacity="0.33"/>
+  <rect x="288" y="124" width="64" height="27" rx="5" fill="#9275be" opacity="0.33"/>
+  <text x="54" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">1</text>
+  <text x="109" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="205" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="253" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">61.9</text>
+  <text x="54" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">2</text>
+  <text x="109" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="205" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="253" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">62.7</text>
+  <rect x="24" y="182" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <rect x="85" y="182" width="48" height="27" rx="5" fill="#9275be" opacity="0.33"/>
+  <rect x="288" y="182" width="64" height="27" rx="5" fill="#9275be" opacity="0.33"/>
+  <text x="54" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">3</text>
+  <text x="109" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="205" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="253" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">59.8</text>
+  <text x="54" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">4</text>
+  <text x="109" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="205" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="253" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">59.2</text>
+  <rect x="24" y="240" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="54" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">5</text>
+  <text x="109" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="157" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="205" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="253" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">47.9</text>
+  <text x="54" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">6</text>
+  <text x="109" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="205" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="253" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">57.7</text>
+  <rect x="24" y="298" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <rect x="85" y="298" width="48" height="27" rx="5" fill="#9275be" opacity="0.33"/>
+  <rect x="288" y="298" width="64" height="27" rx="5" fill="#9275be" opacity="0.33"/>
+  <text x="54" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">7</text>
+  <text x="109" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="205" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="253" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">71.7</text>
+  <text x="54" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">8</text>
+  <text x="109" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="157" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="205" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="253" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="320" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">74.9</text>
+  <text x="424" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Run</text>
+  <text x="479" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
+  <text x="527" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">B</text>
+  <text x="575" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">C</text>
+  <text x="623" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">D</text>
+  <text x="690" y="111" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Y %</text>
+  <line x1="394" y1="120" x2="741" y2="120" stroke="#a9b5b8" stroke-width="2"/>
+  <rect x="394" y="124" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <g data-stage-motion="factor-column"><rect x="455" y="124" width="48" height="27" rx="5" fill="#9275be" opacity="0.33"/>
+<rect x="658" y="124" width="64" height="27" rx="5" fill="#9275be" opacity="0.33"/></g>
+  <text x="424" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">9</text>
+  <text x="479" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="650">+1</text>
+  <text x="527" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="575" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="623" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="146" text-anchor="middle" font-size="21" fill="currentColor" font-weight="650">66.8</text>
+  <text x="424" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">10</text>
+  <text x="479" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="527" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="575" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="623" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="175" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">62.5</text>
+  <rect x="394" y="182" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <g data-stage-motion="factor-column"><rect x="455" y="182" width="48" height="27" rx="5" fill="#9275be" opacity="0.33"/>
+<rect x="658" y="182" width="64" height="27" rx="5" fill="#9275be" opacity="0.33"/></g>
+  <text x="424" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">11</text>
+  <text x="479" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="650">+1</text>
+  <text x="527" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="575" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="623" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="204" text-anchor="middle" font-size="21" fill="currentColor" font-weight="650">59.5</text>
+  <text x="424" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">12</text>
+  <text x="479" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="527" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="575" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="623" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="233" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">61.1</text>
+  <rect x="394" y="240" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <text x="424" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">13</text>
+  <text x="479" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="527" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="575" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="623" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="262" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">46.3</text>
+  <text x="424" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">14</text>
+  <text x="479" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="527" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">−1</text>
+  <text x="575" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="623" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="291" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">58.6</text>
+  <rect x="394" y="298" width="347" height="27" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
+  <g data-stage-motion="factor-column"><rect x="455" y="298" width="48" height="27" rx="5" fill="#9275be" opacity="0.33"/>
+<rect x="658" y="298" width="64" height="27" rx="5" fill="#9275be" opacity="0.33"/></g>
+  <text x="424" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">15</text>
+  <text x="479" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="650">+1</text>
+  <text x="527" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="575" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="623" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="320" text-anchor="middle" font-size="21" fill="currentColor" font-weight="650">73.0</text>
+  <text x="424" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">16</text>
+  <text x="479" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="527" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="575" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="623" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">+1</text>
+  <text x="690" y="349" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">73.5</text>
+  <text x="24" y="386" text-anchor="start" font-size="26" fill="var(--pcd-accent)" font-weight="650">Fit with B × C</text>
+  <text x="298" y="386" text-anchor="start" font-size="24" fill="currentColor" font-weight="650">MSE 2.22 pp²</text>
+  <text x="548" y="386" text-anchor="start" font-size="24" fill="currentColor" font-weight="650">A sum +12</text>
+  <text x="26" y="421" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">Intercept  58.18 ± 0.67</text>
+  <text x="272" y="421" text-anchor="start" font-size="21" fill="var(--pcd-accent)" font-weight="650">A  5.53 ± 0.75</text>
+  <text x="518" y="421" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">B  2.89 ± 0.42</text>
+  <text x="26" y="458" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">C  2.01 ± 0.42</text>
+  <text x="272" y="458" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">D  0.34 ± 0.37</text>
+  <text x="518" y="458" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">B × C  4.68 ± 0.42</text>
+  <text x="24" y="508" text-anchor="start" font-size="25" fill="#9275be" font-weight="650">A without B × C: 9.27 pp</text>
+  <text x="424" y="508" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">Coefficients in pp · estimate ± SE</text>
 </g>
-<g data-svg-stage="4">
-  <text x="25" y="44" text-anchor="start" font-size="32" fill="currentColor" font-weight="650">The minimum is at a zero column sum</text>
-  <text x="25" y="83" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">Slope standard error ÷ run SD</text>
-  <line x1="83" y1="332.0" x2="708" y2="332.0" stroke="#a9b5b8" stroke-width="1"/>
-  <text x="70" y="338.0" text-anchor="end" font-size="19" fill="currentColor" font-weight="400">0.2</text>
-  <line x1="83" y1="277.25" x2="708" y2="277.25" stroke="#a9b5b8" stroke-width="1"/>
-  <text x="70" y="283.25" text-anchor="end" font-size="19" fill="currentColor" font-weight="400">0.3</text>
-  <line x1="83" y1="222.5" x2="708" y2="222.5" stroke="#a9b5b8" stroke-width="1"/>
-  <text x="70" y="228.5" text-anchor="end" font-size="19" fill="currentColor" font-weight="400">0.4</text>
-  <line x1="83" y1="167.75" x2="708" y2="167.75" stroke="#a9b5b8" stroke-width="1"/>
-  <text x="70" y="173.75" text-anchor="end" font-size="19" fill="currentColor" font-weight="400">0.5</text>
-  <line x1="83" y1="113.00000000000003" x2="708" y2="113.00000000000003" stroke="#a9b5b8" stroke-width="1"/>
-  <text x="70" y="119.00000000000003" text-anchor="end" font-size="19" fill="currentColor" font-weight="400">0.6</text>
-  <line x1="83" y1="113" x2="83" y2="332" stroke="#a9b5b8" stroke-width="2"/>
-  <line x1="83" y1="332" x2="708" y2="332" stroke="#a9b5b8" stroke-width="2"/>
-  <text x="83.0" y="362" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">−14</text>
-  <text x="216.92857142857142" y="362" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">−8</text>
-  <text x="395.5" y="362" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">0</text>
-  <text x="574.0714285714286" y="362" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">8</text>
-  <text x="708.0" y="362" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">14</text>
-  <text x="395.5" y="394" text-anchor="middle" font-size="23" fill="currentColor" font-weight="400">Temperature column sum</text>
-  <polyline points="83.00,158.77 94.16,186.49 105.32,206.71" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="127.64,234.56 138.80,244.63 149.96,253.01" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="172.29,266.16 183.45,271.39 194.61,275.95" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="216.93,283.45 228.09,286.55 239.25,289.28" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="261.57,293.85 272.73,295.74 283.89,297.41" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="306.21,300.14 317.38,301.23 328.54,302.15" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="350.86,303.54 362.02,304.02 373.18,304.36" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="395.50,304.62 406.66,304.56 417.82,304.36" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="440.14,303.54 451.30,302.92 462.46,302.15" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="484.79,300.14 495.95,298.87 507.11,297.41" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="529.43,293.85 540.59,291.71 551.75,289.28" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="574.07,283.45 585.23,279.94 596.39,275.95" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="618.71,266.16 629.88,260.10 641.04,253.01" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <polyline points="663.36,234.56 674.52,222.23 685.68,206.71" fill="none" stroke="#9275be" stroke-width="3" opacity="1"/>
-  <circle cx="83.0" cy="125.40072761867987" r="6" fill="var(--pcd-accent)"/>
-  <circle cx="127.64285714285714" cy="234.56445102744811" r="6" fill="var(--pcd-accent)"/>
-  <circle cx="172.28571428571428" cy="259.0" r="6" fill="var(--pcd-accent)"/>
-  <circle cx="216.92857142857142" cy="283.45036380933993" r="6" fill="var(--pcd-accent)"/>
-  <circle cx="261.57142857142856" cy="289.65082128334353" r="6" fill="var(--pcd-accent)"/>
-  <circle cx="306.2142857142857" cy="300.1361078634293" r="6" fill="var(--pcd-accent)"/>
-  <circle cx="350.85714285714283" cy="300.1361078634293" r="6" fill="var(--pcd-accent)"/>
-  <circle cx="395.5" cy="304.625" r="6" fill="var(--pcd-accent)"/>
-  <circle cx="440.14285714285717" cy="300.1361078634293" r="6" fill="var(--pcd-accent)"/>
-  <circle cx="484.7857142857143" cy="300.1361078634293" r="6" fill="var(--pcd-accent)"/>
-  <circle cx="529.4285714285714" cy="289.65082128334353" r="6" fill="var(--pcd-accent)"/>
-  <circle cx="574.0714285714286" cy="283.45036380933993" r="6" fill="var(--pcd-accent)"/>
-  <circle cx="618.7142857142857" cy="259.0" r="6" fill="var(--pcd-accent)"/>
-  <circle cx="663.3571428571429" cy="234.56445102744811" r="6" fill="var(--pcd-accent)"/>
-  <circle cx="708.0" cy="125.40072761867987" r="6" fill="var(--pcd-accent)"/>
-  <circle cx="395.5" cy="304.625" r="10" fill="var(--pcd-accent)"/>
-  <text x="395.5" y="280" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">8 / 8</text>
-  <text x="216.93" y="260" text-anchor="middle" font-size="20" fill="var(--pcd-accent)" font-weight="650">12 / 4</text>
-  <circle cx="90" cy="438" r="5" fill="var(--pcd-accent)"/>
-  <text x="107" y="445" text-anchor="start" font-size="20" fill="currentColor" font-weight="400">Four-factor plan</text>
-  <line x1="351" y1="439" x2="368" y2="439" stroke="#9275be" stroke-width="3"/>
-  <line x1="374" y1="439" x2="391" y2="439" stroke="#9275be" stroke-width="3"/>
-  <text x="405" y="445" text-anchor="start" font-size="19" fill="currentColor" font-weight="400">Lower bound without coupling to B, C, D</text>
+<g data-svg-stage="4" display="none">
+  <text x="24" y="42" text-anchor="start" font-size="32" fill="currentColor" font-weight="650">Separate uncertainty from bias</text>
+  <text x="24" y="79" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">Repeated campaigns · true temperature coefficient 4 pp · run SD 2 pp</text>
+  <text x="25" y="118" text-anchor="start" font-size="25" fill="currentColor" font-weight="650">Standard error of A (pp)</text>
+  <text x="397" y="118" text-anchor="start" font-size="25" fill="currentColor" font-weight="650">Expected bias of A (pp)</text>
+  <line x1="78" y1="373.0" x2="345" y2="373.0" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="68" y="379.0" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">0</text>
+  <line x1="78" y1="299.66666666666663" x2="345" y2="299.66666666666663" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="68" y="305.66666666666663" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">0.4</text>
+  <line x1="78" y1="226.33333333333331" x2="345" y2="226.33333333333331" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="68" y="232.33333333333331" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">0.8</text>
+  <line x1="78" y1="153.0" x2="345" y2="153.0" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="68" y="159.0" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">1.2</text>
+  <line x1="78" y1="153" x2="78" y2="373" stroke="#a9b5b8" stroke-width="2"/>
+  <line x1="78" y1="373" x2="345" y2="373" stroke="#a9b5b8" stroke-width="2"/>
+  <text x="78.0" y="400" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">0</text>
+  <text x="122.5" y="400" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">2</text>
+  <text x="211.5" y="400" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">6</text>
+  <text x="345.0" y="400" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">12</text>
+  <text x="211.5" y="434" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">A column sum</text>
+  <line x1="453" y1="373.0" x2="720" y2="373.0" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="443" y="379.0" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">0</text>
+  <line x1="453" y1="323.0" x2="720" y2="323.0" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="443" y="329.0" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">1</text>
+  <line x1="453" y1="273.0" x2="720" y2="273.0" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="443" y="279.0" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">2</text>
+  <line x1="453" y1="223.0" x2="720" y2="223.0" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="443" y="229.0" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">3</text>
+  <line x1="453" y1="173.0" x2="720" y2="173.0" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="443" y="179.0" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">4</text>
+  <line x1="453" y1="153" x2="453" y2="373" stroke="#a9b5b8" stroke-width="2"/>
+  <line x1="453" y1="373" x2="720" y2="373" stroke="#a9b5b8" stroke-width="2"/>
+  <text x="453.0" y="400" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">0</text>
+  <text x="497.5" y="400" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">2</text>
+  <text x="586.5" y="400" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">6</text>
+  <text x="720.0" y="400" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">12</text>
+  <text x="586.5" y="434" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">A column sum</text>
+  <g data-stage-motion="factor-column"><polyline points="78.00,281.33 122.50,277.53 211.50,261.17 345.00,189.67" fill="none" stroke="var(--pcd-accent)" stroke-width="4"/>
+<circle cx="78.0" cy="281.3333333333333" r="6" fill="var(--pcd-accent)"/>
+<circle cx="122.5" cy="277.5281319473958" r="6" fill="var(--pcd-accent)"/>
+<circle cx="211.5" cy="261.1677150894232" r="6" fill="var(--pcd-accent)"/>
+<circle cx="345.0" cy="189.66666666666666" r="6" fill="var(--pcd-accent)"/></g>
+  <g data-stage-motion="factor-column"><polyline points="453.00,373.00 497.50,339.67 586.50,327.55 720.00,173.00" fill="none" stroke="#9275be" stroke-width="4"/>
+<circle cx="453.0" cy="373.0" r="6" fill="#9275be"/>
+<circle cx="497.5" cy="339.6666666666667" r="6" fill="#9275be"/>
+<circle cx="586.5" cy="327.5454545454545" r="6" fill="#9275be"/>
+<circle cx="720.0" cy="172.99999999999994" r="6" fill="#9275be"/></g>
+  <line x1="453.0" y1="373" x2="720.0" y2="373" stroke="var(--pcd-accent)" stroke-width="4"/>
+  <circle cx="453.0" cy="373" r="5" fill="var(--pcd-accent)"/>
+  <circle cx="497.5" cy="373" r="5" fill="var(--pcd-accent)"/>
+  <circle cx="586.5" cy="373" r="5" fill="var(--pcd-accent)"/>
+  <circle cx="720.0" cy="373" r="5" fill="var(--pcd-accent)"/>
+  <text x="89" y="475" text-anchor="start" font-size="22" fill="var(--pcd-accent)" font-weight="650">With B × C</text>
+  <text x="408" y="475" text-anchor="start" font-size="22" fill="var(--pcd-accent)" font-weight="650">With B × C</text>
+  <text x="552" y="475" text-anchor="start" font-size="22" fill="#9275be" font-weight="650">Without B × C</text>
+</g>
+<g data-svg-stage="5">
+  <text x="24" y="42" text-anchor="start" font-size="32" fill="currentColor" font-weight="650">Separate uncertainty from bias</text>
+  <text x="24" y="79" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">Repeated campaigns · true temperature coefficient 4 pp · run SD 2 pp</text>
+  <text x="25" y="118" text-anchor="start" font-size="25" fill="currentColor" font-weight="650">Standard error of A (pp)</text>
+  <text x="397" y="118" text-anchor="start" font-size="25" fill="currentColor" font-weight="650">Expected bias of A (pp)</text>
+  <line x1="78" y1="373.0" x2="345" y2="373.0" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="68" y="379.0" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">0</text>
+  <line x1="78" y1="299.66666666666663" x2="345" y2="299.66666666666663" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="68" y="305.66666666666663" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">0.4</text>
+  <line x1="78" y1="226.33333333333331" x2="345" y2="226.33333333333331" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="68" y="232.33333333333331" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">0.8</text>
+  <line x1="78" y1="153.0" x2="345" y2="153.0" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="68" y="159.0" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">1.2</text>
+  <line x1="78" y1="153" x2="78" y2="373" stroke="#a9b5b8" stroke-width="2"/>
+  <line x1="78" y1="373" x2="345" y2="373" stroke="#a9b5b8" stroke-width="2"/>
+  <text x="78.0" y="400" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">0</text>
+  <text x="122.5" y="400" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">2</text>
+  <text x="211.5" y="400" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">6</text>
+  <text x="345.0" y="400" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">12</text>
+  <text x="211.5" y="434" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">A column sum</text>
+  <line x1="453" y1="373.0" x2="720" y2="373.0" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="443" y="379.0" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">0</text>
+  <line x1="453" y1="323.0" x2="720" y2="323.0" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="443" y="329.0" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">1</text>
+  <line x1="453" y1="273.0" x2="720" y2="273.0" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="443" y="279.0" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">2</text>
+  <line x1="453" y1="223.0" x2="720" y2="223.0" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="443" y="229.0" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">3</text>
+  <line x1="453" y1="173.0" x2="720" y2="173.0" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="443" y="179.0" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">4</text>
+  <line x1="453" y1="153" x2="453" y2="373" stroke="#a9b5b8" stroke-width="2"/>
+  <line x1="453" y1="373" x2="720" y2="373" stroke="#a9b5b8" stroke-width="2"/>
+  <text x="453.0" y="400" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">0</text>
+  <text x="497.5" y="400" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">2</text>
+  <text x="586.5" y="400" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">6</text>
+  <text x="720.0" y="400" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">12</text>
+  <text x="586.5" y="434" text-anchor="middle" font-size="21" fill="currentColor" font-weight="400">A column sum</text>
+  <polyline points="78.00,281.33 122.50,277.53 211.50,261.17 345.00,189.67" fill="none" stroke="var(--pcd-accent)" stroke-width="4"/>
+  <circle cx="78.0" cy="281.3333333333333" r="6" fill="var(--pcd-accent)"/>
+  <circle cx="122.5" cy="277.5281319473958" r="6" fill="var(--pcd-accent)"/>
+  <circle cx="211.5" cy="261.1677150894232" r="6" fill="var(--pcd-accent)"/>
+  <circle cx="345.0" cy="189.66666666666666" r="6" fill="var(--pcd-accent)"/>
+  <polyline points="453.00,373.00 497.50,339.67 586.50,327.55 720.00,173.00" fill="none" stroke="#9275be" stroke-width="4"/>
+  <circle cx="453.0" cy="373.0" r="6" fill="#9275be"/>
+  <circle cx="497.5" cy="339.6666666666667" r="6" fill="#9275be"/>
+  <circle cx="586.5" cy="327.5454545454545" r="6" fill="#9275be"/>
+  <circle cx="720.0" cy="172.99999999999994" r="6" fill="#9275be"/>
+  <line x1="453.0" y1="373" x2="720.0" y2="373" stroke="var(--pcd-accent)" stroke-width="4"/>
+  <circle cx="453.0" cy="373" r="5" fill="var(--pcd-accent)"/>
+  <circle cx="497.5" cy="373" r="5" fill="var(--pcd-accent)"/>
+  <circle cx="586.5" cy="373" r="5" fill="var(--pcd-accent)"/>
+  <circle cx="720.0" cy="373" r="5" fill="var(--pcd-accent)"/>
+  <text x="89" y="475" text-anchor="start" font-size="22" fill="var(--pcd-accent)" font-weight="650">With B × C</text>
+  <text x="408" y="475" text-anchor="start" font-size="22" fill="var(--pcd-accent)" font-weight="650">With B × C</text>
+  <text x="552" y="475" text-anchor="start" font-size="22" fill="#9275be" font-weight="650">Without B × C</text>
+  <text x="24" y="513" text-anchor="start" font-size="22" fill="currentColor" font-weight="650">Uneven plans give less precise estimates in this example.</text>
 </g>
 </svg>
