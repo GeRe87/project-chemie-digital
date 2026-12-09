@@ -1,18 +1,19 @@
 # Level 11 · Design of Experiments II
 
-The reactor from DOE I provides a continuous example. Keep the response as the
-percentage reduction in target-analyte concentration. In DOE II the number of
-candidate settings grows while the available run budget shrinks.
+The reactor study asks whether a smaller design can still answer the screening question.
 
 ## Opening sequence
 
 | Scene | Learner action |
 | --- | --- |
-| Design of Experiments II | Recall what the temperature–time interaction changed in DOE I. |
-| Nineteen runs for one reactor | Compare the €24,000 budget with 16 corner runs plus three independent centre runs at €2,000 and one reactor day each. |
-| Which four corners would you keep? | Use three factors to draw the full design as a cube. Test a face, then keep alternating corners. Carry the idea to four or more factors in a design table. |
-| What did the four runs actually tell us? | Move the slider to vary the hypothetical temperature and time–pH contributions to the same eight-point contrast. |
-| Can the four-factor plan fit the budget? | Return to the reactor and compare an eight-corner half fraction plus three centres with the full campaign. |
+| Design of Experiments II | Recall the temperature–time interaction from DOE I. |
+| Nineteen runs for one reactor | Compare the full campaign with the available budget. |
+| How do we build the full run sheet? | Build the −1/+1 columns in standard order. |
+| What does a zero column sum buy us? | Compare equal and unequal level counts and their average responses. |
+| Can both columns be balanced and still get in each other’s way? | Multiply A and B row by row. Compare a clean 8-point contrast with a mixed 10-point contrast. |
+| When can the model separate two effects? | Follow two coefficient assignments to the same predictions. |
+| Build an eight-run screening plan | Toggle rows and inspect the live design diagnostics. |
+| Which eight runs solve the screening challenge? | Reveal a resolution IV fraction and discuss its interaction aliases. |
 
 ## Lecture outline
 

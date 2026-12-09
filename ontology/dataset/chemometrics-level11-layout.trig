@@ -7,9 +7,16 @@
 <https://w3id.org/project-chemie-digital/graph/layout/level11-doe-ii> {
     ex:l11-scene-budget cd:footerItem ex:l11-item-budget-question, ex:l11-item-budget-answer .
 
-    ex:l11-scene-cube cd:footerItem ex:l11-item-cube-question, ex:l11-item-cube-answer .
+    ex:l11-scene-plan cd:footerItem ex:l11-item-plan-question, ex:l11-item-plan-answer .
+
+    ex:l11-scene-balance cd:footerItem ex:l11-item-balance-question, ex:l11-item-balance-answer .
+
+    ex:l11-scene-orthogonal cd:footerItem ex:l11-item-orthogonal-question, ex:l11-item-orthogonal-answer .
+
+    ex:l11-scene-identifiable cd:footerItem ex:l11-item-identifiable-question, ex:l11-item-identifiable-answer .
+
+    ex:l11-scene-challenge cd:footerItem ex:l11-item-challenge-question .
 
     ex:l11-scene-fraction cd:footerItem ex:l11-item-fraction-question, ex:l11-item-fraction-answer .
 
-    ex:l11-scene-alias cd:footerItem ex:l11-item-alias-question, ex:l11-item-alias-answer .
 }

@@ -1,180 +1,169 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-mode="exclusive">
-<title>All eight combinations of temperature, time and pH appear in the table. The oxidant dose is chosen low or high according to the product of those three signs. The eight corner runs plus three centre runs cost €22,000 in the reactor example.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 446" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-mode="exclusive">
+<title>A resolution IV half fraction: all eight standard-order combinations of temperature, time and pH, with the oxidant dose code set to the product of those three signs. AB and CD coincide, as do AC and BD, and AD and BC. Eight corners plus three centre runs cost €22,000.</title>
 <g data-svg-stage="0" display="none">
-<text x="33" y="50" text-anchor="start" font-size="29" fill="currentColor" font-weight="650" >Cross temperature, time and pH</text>
-<text x="190" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >A</text>
-<text x="280" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >B</text>
-<text x="370" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >C</text>
-<text x="52" y="141" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >1</text>
-<text x="190" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="280" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="370" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="52" y="172" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >2</text>
-<text x="190" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="280" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="370" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="52" y="203" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >3</text>
-<text x="190" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="280" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="370" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="52" y="234" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >4</text>
-<text x="190" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="280" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="370" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="52" y="265" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >5</text>
-<text x="190" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="280" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="370" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="52" y="296" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >6</text>
-<text x="190" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="280" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="370" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="52" y="327" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >7</text>
-<text x="190" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="280" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="370" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="52" y="358" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >8</text>
-<text x="190" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="280" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="370" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<g data-stage-note="true" data-stage-motion="stage-note"><text x="32" y="424" text-anchor="start" font-size="23" fill="currentColor" font-weight="650" >8 combinations before choosing D</text></g>
+<text x="24" y="43" text-anchor="start" font-size="32" fill="currentColor" font-weight="650">Start from eight A, B and C combinations</text>
+<text x="24" y="86" text-anchor="start" font-size="24" fill="currentColor" font-weight="400">A Temperature   B Time   C pH   D Oxidant dose</text>
+<text x="61.0" y="137" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Run</text>
+<text x="135.0" y="137" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
+<text x="209.0" y="137" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">B</text>
+<text x="283.0" y="137" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">C</text>
+<text x="357.0" y="137" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">D</text>
+<line x1="24" y1="146" x2="394" y2="146" stroke="#a9b5b8" stroke-width="2"/>
+<rect x="24" y="152" width="370" height="33" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="61.0" y="171" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">?</text>
+<text x="135.0" y="171" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="209.0" y="171" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="283.0" y="171" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="61.0" y="205" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">?</text>
+<text x="135.0" y="205" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="209.0" y="205" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="283.0" y="205" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<rect x="24" y="220" width="370" height="33" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="61.0" y="239" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">?</text>
+<text x="135.0" y="239" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="209.0" y="239" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="283.0" y="239" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="61.0" y="273" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">?</text>
+<text x="135.0" y="273" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="209.0" y="273" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="283.0" y="273" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<rect x="24" y="288" width="370" height="33" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="61.0" y="307" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">?</text>
+<text x="135.0" y="307" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="209.0" y="307" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="283.0" y="307" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="61.0" y="341" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">?</text>
+<text x="135.0" y="341" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="209.0" y="341" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="283.0" y="341" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<rect x="24" y="356" width="370" height="33" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="61.0" y="375" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">?</text>
+<text x="135.0" y="375" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="209.0" y="375" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="283.0" y="375" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="61.0" y="409" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">?</text>
+<text x="135.0" y="409" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="209.0" y="409" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="283.0" y="409" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="423" y="184" text-anchor="start" font-size="26" fill="currentColor" font-weight="650">Two choices for D</text>
+<text x="423" y="225" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">Both signs are available</text>
+<text x="423" y="256" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">in the full run sheet.</text>
 </g>
 <g data-svg-stage="1" display="none">
-<text x="33" y="50" text-anchor="start" font-size="29" fill="currentColor" font-weight="650" >Each row has two possible oxidant doses</text>
-<text x="190" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >A</text>
-<text x="280" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >B</text>
-<text x="370" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >C</text>
-<text x="490" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >D low</text>
-<text x="624" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >D high</text>
-<text x="52" y="141" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >1</text>
-<text x="190" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="280" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="370" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<rect x="447" y="119" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
-<text x="490" y="141" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
-<rect x="581" y="119" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
-<text x="624" y="141" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
-<text x="52" y="172" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >2</text>
-<text x="190" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="280" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="370" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<rect x="447" y="150" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
-<text x="490" y="172" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
-<rect x="581" y="150" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
-<text x="624" y="172" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
-<text x="52" y="203" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >3</text>
-<text x="190" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="280" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="370" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<rect x="447" y="181" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
-<text x="490" y="203" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
-<rect x="581" y="181" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
-<text x="624" y="203" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
-<text x="52" y="234" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >4</text>
-<text x="190" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="280" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="370" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<rect x="447" y="212" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
-<text x="490" y="234" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
-<rect x="581" y="212" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
-<text x="624" y="234" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
-<text x="52" y="265" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >5</text>
-<text x="190" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="280" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="370" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<rect x="447" y="243" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
-<text x="490" y="265" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
-<rect x="581" y="243" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
-<text x="624" y="265" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
-<text x="52" y="296" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >6</text>
-<text x="190" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="280" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="370" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<rect x="447" y="274" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
-<text x="490" y="296" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
-<rect x="581" y="274" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
-<text x="624" y="296" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
-<text x="52" y="327" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >7</text>
-<text x="190" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="280" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="370" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<rect x="447" y="305" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
-<text x="490" y="327" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
-<rect x="581" y="305" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
-<text x="624" y="327" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
-<text x="52" y="358" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >8</text>
-<text x="190" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="280" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="370" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<rect x="447" y="336" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
-<text x="490" y="358" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
-<rect x="581" y="336" width="86" height="28" rx="7" fill="none" stroke="#a9b5b8" />
-<text x="624" y="358" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
-<g data-stage-note="true" data-stage-motion="stage-note"><text x="32" y="424" text-anchor="start" font-size="23" fill="currentColor" font-weight="650" >16 possible runs</text></g>
+<text x="24" y="43" text-anchor="start" font-size="32" fill="currentColor" font-weight="650">Choose the D sign from A × B × C</text>
+<text x="24" y="86" text-anchor="start" font-size="24" fill="currentColor" font-weight="400">A Temperature   B Time   C pH   D Oxidant dose</text>
+<text x="61.0" y="137" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Run</text>
+<text x="135.0" y="137" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
+<text x="209.0" y="137" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">B</text>
+<text x="283.0" y="137" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">C</text>
+<text x="357.0" y="137" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">D</text>
+<line x1="24" y1="146" x2="394" y2="146" stroke="#a9b5b8" stroke-width="2"/>
+<rect x="24" y="152" width="370" height="33" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="61.0" y="171" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">1</text>
+<text x="135.0" y="171" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="209.0" y="171" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="283.0" y="171" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="357.0" y="171" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="61.0" y="205" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">10</text>
+<text x="135.0" y="205" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="209.0" y="205" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="283.0" y="205" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="357.0" y="205" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<rect x="24" y="220" width="370" height="33" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="61.0" y="239" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">11</text>
+<text x="135.0" y="239" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="209.0" y="239" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="283.0" y="239" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="357.0" y="239" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="61.0" y="273" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">4</text>
+<text x="135.0" y="273" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="209.0" y="273" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="283.0" y="273" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="357.0" y="273" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<rect x="24" y="288" width="370" height="33" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="61.0" y="307" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">13</text>
+<text x="135.0" y="307" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="209.0" y="307" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="283.0" y="307" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="357.0" y="307" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="61.0" y="341" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">6</text>
+<text x="135.0" y="341" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="209.0" y="341" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="283.0" y="341" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="357.0" y="341" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<rect x="24" y="356" width="370" height="33" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="61.0" y="375" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">7</text>
+<text x="135.0" y="375" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="209.0" y="375" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="283.0" y="375" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="357.0" y="375" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="61.0" y="409" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">16</text>
+<text x="135.0" y="409" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="209.0" y="409" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="283.0" y="409" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="357.0" y="409" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="423" y="184" text-anchor="start" font-size="26" fill="currentColor" font-weight="650">One D per row</text>
+<text x="423" y="225" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">The Run column keeps its</text>
+<text x="423" y="256" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">original full-plan numbers.</text>
 </g>
 <g data-svg-stage="2">
-<text x="33" y="50" text-anchor="start" font-size="29" fill="currentColor" font-weight="650" >Choose the dose using A × B × C</text>
-<text x="190" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >A</text>
-<text x="280" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >B</text>
-<text x="370" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >C</text>
-<text x="490" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >D low</text>
-<text x="624" y="102" text-anchor="middle" font-size="26" fill="#247986" font-weight="650" >D high</text>
-<text x="52" y="141" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >1</text>
-<text x="190" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="280" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="370" y="141" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<rect x="447" y="119" width="86" height="28" rx="7" fill="#d4eeec" stroke="#a9b5b8" />
-<text x="490" y="141" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
-<text x="624" y="141" text-anchor="middle" font-size="21" fill="#a9b5b8" font-weight="400" >·</text>
-<text x="52" y="172" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >2</text>
-<text x="190" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="280" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="370" y="172" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="490" y="172" text-anchor="middle" font-size="21" fill="#a9b5b8" font-weight="400" >·</text>
-<rect x="581" y="150" width="86" height="28" rx="7" fill="#d4eeec" stroke="#a9b5b8" />
-<text x="624" y="172" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
-<text x="52" y="203" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >3</text>
-<text x="190" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="280" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="370" y="203" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="490" y="203" text-anchor="middle" font-size="21" fill="#a9b5b8" font-weight="400" >·</text>
-<rect x="581" y="181" width="86" height="28" rx="7" fill="#d4eeec" stroke="#a9b5b8" />
-<text x="624" y="203" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
-<text x="52" y="234" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >4</text>
-<text x="190" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="280" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="370" y="234" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<rect x="447" y="212" width="86" height="28" rx="7" fill="#d4eeec" stroke="#a9b5b8" />
-<text x="490" y="234" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
-<text x="624" y="234" text-anchor="middle" font-size="21" fill="#a9b5b8" font-weight="400" >·</text>
-<text x="52" y="265" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >5</text>
-<text x="190" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="280" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="370" y="265" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="490" y="265" text-anchor="middle" font-size="21" fill="#a9b5b8" font-weight="400" >·</text>
-<rect x="581" y="243" width="86" height="28" rx="7" fill="#d4eeec" stroke="#a9b5b8" />
-<text x="624" y="265" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
-<text x="52" y="296" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >6</text>
-<text x="190" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="280" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<text x="370" y="296" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<rect x="447" y="274" width="86" height="28" rx="7" fill="#d4eeec" stroke="#a9b5b8" />
-<text x="490" y="296" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
-<text x="624" y="296" text-anchor="middle" font-size="21" fill="#a9b5b8" font-weight="400" >·</text>
-<text x="52" y="327" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >7</text>
-<text x="190" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="280" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="370" y="327" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >−</text>
-<rect x="447" y="305" width="86" height="28" rx="7" fill="#d4eeec" stroke="#a9b5b8" />
-<text x="490" y="327" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >−</text>
-<text x="624" y="327" text-anchor="middle" font-size="21" fill="#a9b5b8" font-weight="400" >·</text>
-<text x="52" y="358" text-anchor="start" font-size="20" fill="#247986" font-weight="400" >8</text>
-<text x="190" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="280" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="370" y="358" text-anchor="middle" font-size="24" fill="currentColor" font-weight="400" >+</text>
-<text x="490" y="358" text-anchor="middle" font-size="21" fill="#a9b5b8" font-weight="400" >·</text>
-<rect x="581" y="336" width="86" height="28" rx="7" fill="#d4eeec" stroke="#a9b5b8" />
-<text x="624" y="358" text-anchor="middle" font-size="23" fill="#247986" font-weight="400" >+</text>
-<g data-stage-note="true" data-stage-motion="stage-note"><text x="32" y="424" text-anchor="start" font-size="23" fill="currentColor" font-weight="650" >8 corner runs + 3 centre runs = 11 runs</text></g>
+<text x="24" y="43" text-anchor="start" font-size="32" fill="currentColor" font-weight="650">Resolution IV half fraction</text>
+<text x="24" y="86" text-anchor="start" font-size="24" fill="currentColor" font-weight="400">A Temperature   B Time   C pH   D Oxidant dose</text>
+<text x="61.0" y="137" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Run</text>
+<text x="135.0" y="137" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
+<text x="209.0" y="137" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">B</text>
+<text x="283.0" y="137" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">C</text>
+<text x="357.0" y="137" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">D</text>
+<line x1="24" y1="146" x2="394" y2="146" stroke="#a9b5b8" stroke-width="2"/>
+<rect x="24" y="152" width="370" height="33" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="61.0" y="171" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">1</text>
+<text x="135.0" y="171" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="209.0" y="171" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="283.0" y="171" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="357.0" y="171" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="61.0" y="205" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">10</text>
+<text x="135.0" y="205" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="209.0" y="205" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="283.0" y="205" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="357.0" y="205" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<rect x="24" y="220" width="370" height="33" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="61.0" y="239" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">11</text>
+<text x="135.0" y="239" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="209.0" y="239" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="283.0" y="239" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="357.0" y="239" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="61.0" y="273" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">4</text>
+<text x="135.0" y="273" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="209.0" y="273" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="283.0" y="273" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="357.0" y="273" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<rect x="24" y="288" width="370" height="33" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="61.0" y="307" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">13</text>
+<text x="135.0" y="307" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="209.0" y="307" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="283.0" y="307" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="357.0" y="307" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="61.0" y="341" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">6</text>
+<text x="135.0" y="341" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="209.0" y="341" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="283.0" y="341" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="357.0" y="341" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<rect x="24" y="356" width="370" height="33" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="61.0" y="375" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">7</text>
+<text x="135.0" y="375" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="209.0" y="375" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="283.0" y="375" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="357.0" y="375" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="61.0" y="409" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">16</text>
+<text x="135.0" y="409" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="209.0" y="409" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="283.0" y="409" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="357.0" y="409" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="423" y="170" text-anchor="start" font-size="26" fill="currentColor" font-weight="650">Two-factor aliases</text>
+<text x="423" y="218" text-anchor="start" font-size="25" fill="currentColor" font-weight="400">AB = CD</text>
+<text x="423" y="255" text-anchor="start" font-size="25" fill="currentColor" font-weight="400">AC = BD</text>
+<text x="423" y="292" text-anchor="start" font-size="25" fill="currentColor" font-weight="400">AD = BC</text>
+<text x="423" y="370" text-anchor="start" font-size="23" fill="currentColor" font-weight="650">8 corners + 3 centres</text>
+<text x="423" y="412" text-anchor="start" font-size="31" fill="var(--pcd-accent)" font-weight="650">€22,000</text>
 </g>
 </svg>

@@ -30,14 +30,14 @@
         dct:identifier "l11-nist-fraction" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri3344.htm> ;
         dct:title "Fractional factorial design specifications and design resolution"@en ;
-        cd:supportsResource ex:l11-definition, ex:l11-reference-fraction, ex:l11-scene-cube, ex:l11-scene-fraction, ex:l11-scene-alias .
+        cd:supportsResource ex:l11-definition, ex:l11-reference-fraction, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-scene-orthogonal, ex:l11-scene-identifiable, ex:l11-scene-challenge, ex:l11-scene-fraction .
 
     ex:l11-source-teaching a cd:Source ;
         cd:authoredResource true ;
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l11-original-reactor-screening" ;
         dct:title "Original reactor screening illustrations and hypothetical contrasts"@en ;
-        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-cube, ex:l11-scene-fraction, ex:l11-scene-alias, ex:l11-media-budget, ex:l11-media-cube, ex:l11-media-fraction, ex:l11-media-alias .
+        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-scene-orthogonal, ex:l11-scene-identifiable, ex:l11-scene-challenge, ex:l11-scene-fraction, ex:l11-media-budget, ex:l11-media-plan, ex:l11-media-balance, ex:l11-media-orthogonal, ex:l11-media-identifiable, ex:l11-media-challenge, ex:l11-media-fraction .
 
     ex:l11-heading-opening a cd:Interpretation ;
         cd:authoredResource true ;
@@ -66,36 +66,119 @@
         skos:prefLabel "Answer"@en ;
         cd:body "The 16 corner runs and three centre runs cost €38,000. We can afford 12 runs."@en .
 
-    ex:l11-heading-cube a cd:Interpretation ;
+    ex:l11-heading-plan a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "Which four corners would you keep?"@en ;
-        cd:body "Which four corners would you keep?"@en .
+        skos:prefLabel "How do we build the full run sheet?"@en ;
+        cd:body "How do we build the full run sheet?"@en .
 
-    ex:l11-media-cube a cd:MediaAsset ;
+    ex:l11-media-plan a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "We show three factors because their design space fits on a cube. The same design idea extends to four or more factors. Temperature, reaction time and pH define this cube with eight low and high combinations. Keeping one face fixes pH. Selecting alternate corners instead leaves two low and two high settings for each factor. Four unmeasured corners remain visible as crosses."@en ;
+        cd:alternativeText "The 16 standard-order runs are shown in two eight-row blocks. The A through D columns are revealed in order. Their signs alternate every one, two, four and eight rows."@en ;
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/cube.svg"^^xsd:anyURI .
+        cd:uri "/chemometrics/level11/plan.svg"^^xsd:anyURI .
 
-    ex:l11-question-cube a cd:Interpretation ;
+    ex:l11-question-plan a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Guiding question"@en ;
-        cd:body "Can we keep just four runs and still test both levels of every factor?"@en .
+        cd:body "How can the table cover every low and high setting once?"@en .
 
-    ex:l11-answer-cube a cd:Interpretation ;
+    ex:l11-answer-plan a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Answer"@en ;
-        cd:body "Yes. Keep alternating corners. Every factor appears twice at its low level and twice at its high level."@en .
+        cd:body "Alternate A each run, B every two, C every four and D every eight."@en .
+
+    ex:l11-heading-balance a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What does a zero column sum buy us?"@en ;
+        cd:body "What does a zero column sum buy us?"@en .
+
+    ex:l11-media-balance a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "A balanced four-run example has two low and two high temperature runs, column sum zero and average reduction 50%. With three high runs and one low run the sum is +2 and the average moves to 52%."@en ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/balance.svg"^^xsd:anyURI .
+
+    ex:l11-question-balance a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Guiding question"@en ;
+        cd:body "What changes if we run high temperature three times and low temperature once?"@en .
+
+    ex:l11-answer-balance a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Answer"@en ;
+        cd:body "Balance puts the average response at the midpoint of the two level means."@en .
+
+    ex:l11-heading-orthogonal a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Can both columns be balanced and still get in each other’s way?"@en ;
+        cd:body "Can both columns be balanced and still get in each other’s way?"@en .
+
+    ex:l11-media-orthogonal a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Both A–B designs have balanced columns. The even plan uses pair counts 2, 2, 2, 2 and dot product zero; the uneven plan uses 3, 1, 1, 3 and dot product four. With responses 44%, 48%, 52% and 56%, the raw A contrast is eight and ten points respectively."@en ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/orthogonal.svg"^^xsd:anyURI .
+
+    ex:l11-question-orthogonal a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Guiding question"@en ;
+        cd:body "If A and B each sum to zero, can we read the effect of A on its own?"@en .
+
+    ex:l11-answer-orthogonal a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Answer"@en ;
+        cd:body "Check the products row by row. A zero sum separates the two main-effect contrasts."@en .
+
+    ex:l11-heading-identifiable a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "When can the model separate two effects?"@en ;
+        cd:body "When can the model separate two effects?"@en .
+
+    ex:l11-media-identifiable a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "A and B both have the signs −1, −1, +1, +1. Two coefficient assignments give the same four predictions. Their product column contains only ones and is also identical to the intercept."@en ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/identifiable.svg"^^xsd:anyURI .
+
+    ex:l11-question-identifiable a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Guiding question"@en ;
+        cd:body "If A and B are always changed together, can we estimate their effects separately?"@en .
+
+    ex:l11-answer-identifiable a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Answer"@en ;
+        cd:body "The fitted model can estimate their combined effect. Separate effects need independent columns."@en .
+
+    ex:l11-heading-challenge a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Build an eight-run screening plan"@en ;
+        cd:body "Build an eight-run screening plan"@en .
+
+    ex:l11-media-challenge a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Interactive full-factorial run sheet. Keep eight rows while maintaining zero column sums, orthogonal main effects, full main-effects rank and no contamination of main effects by two-factor terms."@en ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/challenge.svg"^^xsd:anyURI .
+
+    ex:l11-question-challenge a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Guiding question"@en ;
+        cd:body "Which eight rows satisfy the screening rules?"@en .
 
     ex:l11-heading-fraction a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "Can the four-factor plan fit the budget?"@en ;
-        cd:body "Can the four-factor plan fit the budget?"@en .
+        skos:prefLabel "Which eight runs solve the screening challenge?"@en ;
+        cd:body "Which eight runs solve the screening challenge?"@en .
 
     ex:l11-media-fraction a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "All eight combinations of temperature, time and pH appear in the table. The oxidant dose is chosen low or high according to the product of those three signs. The eight corner runs plus three centre runs cost €22,000 in the reactor example."@en ;
+        cd:alternativeText "A resolution IV half fraction: all eight standard-order combinations of temperature, time and pH, with the oxidant dose code set to the product of those three signs. AB and CD coincide, as do AC and BD, and AD and BC. Eight corners plus three centre runs cost €22,000."@en ;
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/fraction.svg"^^xsd:anyURI .
@@ -103,32 +186,11 @@
     ex:l11-question-fraction a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Guiding question"@en ;
-        cd:body "What would eight corner runs and three centre runs cost?"@en .
+        cd:body "What does this half fraction preserve, and what does it merge?"@en .
 
     ex:l11-answer-fraction a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Answer"@en ;
-        cd:body "Eleven runs cost €22,000. Main effects stay separate from two-factor interactions, but pairs of interactions share a contrast."@en .
+        cd:body "Main effects stay separate from two-factor terms. Eight corners and three centre runs cost €22,000."@en .
 
-    ex:l11-heading-alias a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "What did the four runs actually tell us?"@en ;
-        cd:body "What did the four runs actually tell us?"@en .
-
-    ex:l11-media-alias a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "Two bars split an illustrative eight-percentage-point contrast between temperature and time × pH. The initial contributions are six and two. The slider changes the contributions while their sum stays eight."@en ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/alias.svg"^^xsd:anyURI .
-
-    ex:l11-question-alias a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Guiding question"@en ;
-        cd:body "Can these runs separate temperature from the time × pH interaction?"@en .
-
-    ex:l11-answer-alias a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Answer"@en ;
-        cd:body "The two effects share a contrast. Varying all three factors is possible, but separating their effects takes more runs."@en .
 }

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 438" font-family="Arial, sans-serif" data-teaching-stage-count="2" data-teaching-stage-mode="exclusive">
+<title>A balanced four-run example has two low and two high temperature runs, column sum zero and average reduction 50%. With three high runs and one low run the sum is +2 and the average moves to 52%.</title>
+<g data-svg-stage="0" display="none">
+<text x="24" y="47" text-anchor="start" font-size="31" fill="currentColor" font-weight="650">Change the allocation, keep the same response</text>
+<text x="24" y="90" text-anchor="start" font-size="24" fill="currentColor" font-weight="400">Temperature only. Low gives 46% and high gives 54%.</text>
+<text x="24" y="139" text-anchor="start" font-size="29" fill="var(--pcd-accent)" font-weight="650">Two runs at each level</text>
+<text x="102.0" y="183" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
+<text x="258.0" y="183" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Reduction</text>
+<line x1="24" y1="192" x2="336" y2="192" stroke="#a9b5b8" stroke-width="2"/>
+<rect x="24" y="198" width="312" height="35" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="102.0" y="219" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="258.0" y="219" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">46%</text>
+<text x="102.0" y="255" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="258.0" y="255" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">46%</text>
+<rect x="24" y="270" width="312" height="35" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="102.0" y="291" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="258.0" y="291" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">54%</text>
+<text x="102.0" y="327" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="258.0" y="327" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">54%</text>
+</g>
+<g data-svg-stage="1" display="none">
+<text x="24" y="47" text-anchor="start" font-size="31" fill="currentColor" font-weight="650">Change the allocation, keep the same response</text>
+<text x="24" y="90" text-anchor="start" font-size="24" fill="currentColor" font-weight="400">Temperature only. Low gives 46% and high gives 54%.</text>
+<text x="24" y="139" text-anchor="start" font-size="29" fill="var(--pcd-accent)" font-weight="650">Two runs at each level</text>
+<text x="102.0" y="183" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
+<text x="258.0" y="183" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Reduction</text>
+<line x1="24" y1="192" x2="336" y2="192" stroke="#a9b5b8" stroke-width="2"/>
+<rect x="24" y="198" width="312" height="35" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="102.0" y="219" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="258.0" y="219" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">46%</text>
+<text x="102.0" y="255" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="258.0" y="255" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">46%</text>
+<rect x="24" y="270" width="312" height="35" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="102.0" y="291" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="258.0" y="291" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">54%</text>
+<text x="102.0" y="327" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="258.0" y="327" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">54%</text>
+<text x="405" y="139" text-anchor="start" font-size="29" fill="#9275be" font-weight="650">Three runs at high level</text>
+<text x="483.0" y="183" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
+<text x="639.0" y="183" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Reduction</text>
+<line x1="405" y1="192" x2="717" y2="192" stroke="#a9b5b8" stroke-width="2"/>
+<rect x="405" y="198" width="312" height="35" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="483.0" y="219" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="639.0" y="219" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">46%</text>
+<text x="483.0" y="255" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="639.0" y="255" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">54%</text>
+<rect x="405" y="270" width="312" height="35" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="483.0" y="291" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="639.0" y="291" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">54%</text>
+<text x="483.0" y="327" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="639.0" y="327" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">54%</text>
+</g>
+<g data-svg-stage="2">
+<text x="24" y="47" text-anchor="start" font-size="31" fill="currentColor" font-weight="650">Change the allocation, keep the same response</text>
+<text x="24" y="90" text-anchor="start" font-size="24" fill="currentColor" font-weight="400">Temperature only. Low gives 46% and high gives 54%.</text>
+<text x="24" y="139" text-anchor="start" font-size="29" fill="var(--pcd-accent)" font-weight="650">Two runs at each level</text>
+<text x="102.0" y="183" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
+<text x="258.0" y="183" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Reduction</text>
+<line x1="24" y1="192" x2="336" y2="192" stroke="#a9b5b8" stroke-width="2"/>
+<rect x="24" y="198" width="312" height="35" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="102.0" y="219" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="258.0" y="219" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">46%</text>
+<text x="102.0" y="255" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="258.0" y="255" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">46%</text>
+<rect x="24" y="270" width="312" height="35" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="102.0" y="291" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="258.0" y="291" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">54%</text>
+<text x="102.0" y="327" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="258.0" y="327" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">54%</text>
+<text x="405" y="139" text-anchor="start" font-size="29" fill="#9275be" font-weight="650">Three runs at high level</text>
+<text x="483.0" y="183" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
+<text x="639.0" y="183" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Reduction</text>
+<line x1="405" y1="192" x2="717" y2="192" stroke="#a9b5b8" stroke-width="2"/>
+<rect x="405" y="198" width="312" height="35" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="483.0" y="219" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">−1</text>
+<text x="639.0" y="219" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">46%</text>
+<text x="483.0" y="255" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="639.0" y="255" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">54%</text>
+<rect x="405" y="270" width="312" height="35" rx="7" fill="var(--pcd-accent)" opacity="0.08"/>
+<text x="483.0" y="291" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="639.0" y="291" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">54%</text>
+<text x="483.0" y="327" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">+1</text>
+<text x="639.0" y="327" text-anchor="middle" font-size="22" fill="currentColor" font-weight="400">54%</text>
+<text x="24" y="393" text-anchor="start" font-size="30" fill="var(--pcd-accent)" font-weight="650">Sum 0 · mean 50%</text>
+<text x="405" y="393" text-anchor="start" font-size="30" fill="#9275be" font-weight="650">Sum +2 · mean 52%</text>
+</g>
+</svg>

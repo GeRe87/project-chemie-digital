@@ -71,23 +71,23 @@
         cd:narration "The lab wants to improve the reduction in target-analyte concentration while changing temperature, reaction time, pH and oxidant dose. Each independently prepared run, including the assay, takes one reactor day and costs €2,000 in this illustrative project. Reveal the 16 corner runs and then add the three centre runs. There is €24,000 available."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
-    ex:l11-item-cube-heading a cd:SceneItem ;
+    ex:l11-item-plan-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
         cd:language "en" ;
         cd:position 1 ;
         cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l11-heading-cube .
+        cd:selectsResource ex:l11-heading-plan .
 
-    ex:l11-item-cube-media a cd:SceneItem ;
+    ex:l11-item-plan-media a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
         cd:position 2 ;
         cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l11-media-cube .
+        cd:selectsResource ex:l11-media-plan .
 
-    ex:l11-item-cube-reference a cd:SceneItem ;
+    ex:l11-item-plan-reference a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
@@ -95,30 +95,220 @@
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l11-reference-fraction .
 
-    ex:l11-item-cube-question a cd:SceneItem ;
+    ex:l11-item-plan-question a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:StatementRole ;
         cd:language "en" ;
         cd:position 4 ;
         cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l11-question-cube .
+        cd:selectsResource ex:l11-question-plan .
 
-    ex:l11-item-cube-answer a cd:SceneItem ;
+    ex:l11-item-plan-answer a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:StatementRole ;
         cd:language "en" ;
         cd:position 5 ;
         cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l11-answer-cube ;
+        cd:selectsResource ex:l11-answer-plan ;
         cd:revealAtStage 3 ;
-        cd:revealOn ex:l11-media-cube .
+        cd:revealOn ex:l11-media-plan .
 
-    ex:l11-scene-cube a cd:SceneDefinition ;
+    ex:l11-scene-plan a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-cube-heading, ex:l11-item-cube-media, ex:l11-item-cube-reference, ex:l11-item-cube-question, ex:l11-item-cube-answer ;
+        cd:hasSceneItem ex:l11-item-plan-heading, ex:l11-item-plan-media, ex:l11-item-plan-reference, ex:l11-item-plan-question, ex:l11-item-plan-answer ;
         cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
-        cd:narration "Hold the oxidant dose fixed so that the three remaining factors fit on a cube. The same idea extends to four or more factors, which we can list in a design table. Point to all eight corners of the full temperature, time and pH design. Try retaining the lower pH face. It varies temperature and time, while pH never changes. Return to the full cube and select one of the two alternating sets. Each factor still varies at both levels."@en ;
+        cd:narration "Read the factors in the same order throughout: A temperature, B reaction time, C pH, D oxidant dose. At each new column keep the old patterns and double their block. The all-ones intercept is added for regression, not used as a setting."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-balance-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-balance .
+
+    ex:l11-item-balance-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-media-balance .
+
+    ex:l11-item-balance-reference a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-reference-fraction .
+
+    ex:l11-item-balance-question a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-question-balance .
+
+    ex:l11-item-balance-answer a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 5 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-answer-balance ;
+        cd:revealAtStage 2 ;
+        cd:revealOn ex:l11-media-balance .
+
+    ex:l11-scene-balance a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-balance-heading, ex:l11-item-balance-media, ex:l11-item-balance-reference, ex:l11-item-balance-question, ex:l11-item-balance-answer ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
+        cd:narration "Hold the other factors fixed. Each low run gives 46% reduction and each high run gives 54% in this teaching example. Two runs at each level sum to zero in the coded column and the average is 50%. With one low and three high runs, the column sum is +2 and the overall average shifts to 52%. The fitted intercept in a one-factor regression with both levels is still the midpoint, 50%."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-orthogonal-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-orthogonal .
+
+    ex:l11-item-orthogonal-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-media-orthogonal .
+
+    ex:l11-item-orthogonal-reference a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-reference-fraction .
+
+    ex:l11-item-orthogonal-question a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-question-orthogonal .
+
+    ex:l11-item-orthogonal-answer a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 5 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-answer-orthogonal ;
+        cd:revealAtStage 2 ;
+        cd:revealOn ex:l11-media-orthogonal .
+
+    ex:l11-scene-orthogonal a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-orthogonal-heading, ex:l11-item-orthogonal-media, ex:l11-item-orthogonal-reference, ex:l11-item-orthogonal-question, ex:l11-item-orthogonal-answer ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
+        cd:narration "Use eight illustrative runs and a response of 50% plus four percentage points times A plus two times B. With two repeats of every A–B combination, the sum of A times B is zero. Comparing the A means gives an 8-point difference. With three each of −− and ++ and one each of the mixed settings, both columns still balance, but their dot product is +4. The raw contrast rises to 10 points. Fitting A and B together recovers the 8-point effect in this exact example."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-identifiable-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-identifiable .
+
+    ex:l11-item-identifiable-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-media-identifiable .
+
+    ex:l11-item-identifiable-reference a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-reference-fraction .
+
+    ex:l11-item-identifiable-question a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-question-identifiable .
+
+    ex:l11-item-identifiable-answer a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 5 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-answer-identifiable ;
+        cd:revealAtStage 2 ;
+        cd:revealOn ex:l11-media-identifiable .
+
+    ex:l11-scene-identifiable a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-identifiable-heading, ex:l11-item-identifiable-media, ex:l11-item-identifiable-reference, ex:l11-item-identifiable-question, ex:l11-item-identifiable-answer ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
+        cd:narration "With A and B always identical, both columns can still sum to zero. A coefficient split of four and two gives the same fitted values as two and four. The design has rank two for three coefficients, including the intercept. Check the columns for the terms you want to fit. Interactions are products of factor columns and can also coincide or be exact negatives."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-challenge-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-challenge .
+
+    ex:l11-item-challenge-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-media-challenge .
+
+    ex:l11-item-challenge-reference a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-reference-fraction .
+
+    ex:l11-item-challenge-question a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-question-challenge .
+
+    ex:l11-scene-challenge a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-challenge-heading, ex:l11-item-challenge-media, ex:l11-item-challenge-reference, ex:l11-item-challenge-question ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
+        cd:narration "Keep eight of the original sixteen rows. Check all column sums, the main-effects dot products and rank, and the dot products between main effects and two-factor interactions. Exact aliases among two-factor interactions are allowed for this screening goal. Start with all sixteen rows and compare the results as you remove rows."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
     ex:l11-item-fraction-heading a cd:SceneItem ;
@@ -171,53 +361,4 @@
         cd:narration "Return to the four-factor reactor decision. Use all eight combinations of temperature, time and pH and set the oxidant dose sign to their product. That leaves eight runs at the corners. With three independent centre runs, the plan uses eleven days on one reactor and costs €22,000. Two-factor interactions can still share a contrast, including temperature × time with pH × dose."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
-    ex:l11-item-alias-heading a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:HeadingRole ;
-        cd:language "en" ;
-        cd:position 1 ;
-        cd:selectionPath "skos:prefLabel@en" ;
-        cd:selectsResource ex:l11-heading-alias .
-
-    ex:l11-item-alias-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l11-media-alias .
-
-    ex:l11-item-alias-reference a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 3 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l11-reference-fraction .
-
-    ex:l11-item-alias-question a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 4 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l11-question-alias .
-
-    ex:l11-item-alias-answer a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l11-answer-alias ;
-        cd:revealAtStage 1 ;
-        cd:revealOn ex:l11-media-alias .
-
-    ex:l11-scene-alias a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-alias-heading, ex:l11-item-alias-media, ex:l11-item-alias-reference, ex:l11-item-alias-question, ex:l11-item-alias-answer ;
-        cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
-        cd:narration "Compare the retained rows from the cube. For each row the product of the time and pH signs matches the temperature sign. Show how two different splits can produce the same illustrative eight-percentage-point contrast. The remaining four corners give the two columns opposite signs."@en ;
-        cd:teachingSceneType cd:UseCaseSlide .
 }

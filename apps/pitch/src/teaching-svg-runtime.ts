@@ -4,6 +4,8 @@ import { isPanoramicMedia } from "./media-geometry.ts";
 import { mountTeachingSvgOrbit } from "./teaching-svg-orbit.ts";
 import { mountTeachingSvgTilt } from "./teaching-svg-tilt.ts";
 import { mountTeachingSvgParameter, validTeachingParameterAttribute } from "./teaching-svg-parameter.ts";
+import { mountTeachingFactorialSelection } from "./teaching-factorial-selection.ts";
+import "./teaching-factorial-selection.css";
 import type { SceneBlock } from "../../../packages/core/src/scene-document.ts";
 
 /** Only explicit authored media, including media inside semantic groups. */
@@ -28,6 +30,7 @@ export function safeSvgAttribute(name: string, value: string): boolean {
   if (name === "data-svg-stage") return /^(?:[0-9]|10)$/u.test(value);
   if (name === "data-stage-note") return value === "true";
   if (name === "data-stage-motion") return /^(stir|warm|clock|deplete|sample|spray|evaporate|transfer|esi-drop|esi-vapor|esi-ion|liquid|particle|feed|measure-focus|measure-trace|slice-sweep|slice-low|slice-high|factor-column|stage-note)$/u.test(value);
+  if (name === "data-teaching-factorial") return value === "true";
   if (name === "data-pair-reveal") return value === "true";
   if (name === "data-pair-points") return value === "selected" || value === "context";
   if (name === "data-teaching-tilt") return /^-?\d{1,4},-?\d{1,4}$/u.test(value);
@@ -124,7 +127,8 @@ export async function mountTeachingSvgMedia(root: ParentNode): Promise<() => voi
       const unmountOrbit = interactive ? mountTeachingSvgOrbit(svg) : () => {};
       const unmountTilt = interactive ? mountTeachingSvgTilt(figure, svg) : () => {};
       const unmountParameter = interactive ? mountTeachingSvgParameter(svg) : () => {};
-      cleanup.push(() => { unmountParameter(); unmountTilt(); unmountOrbit(); unmountFluidRows(); svg.replaceWith(image); });
+      const unmountFactorial = interactive ? mountTeachingFactorialSelection(svg) : () => {};
+      cleanup.push(() => { unmountFactorial(); unmountParameter(); unmountTilt(); unmountOrbit(); unmountFluidRows(); svg.replaceWith(image); });
     } catch {
       // Accessible image remains; an unsupported SVG never becomes inline markup.
       figure.dataset.mediaEnhancement = "static-fallback";
