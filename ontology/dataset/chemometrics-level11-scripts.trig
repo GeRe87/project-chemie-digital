@@ -7,7 +7,7 @@
 <https://w3id.org/project-chemie-digital/graph/scripts/level11-doe-ii> {
     ex:l11-material-budget a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Nineteen runs for one reactor"@en ;
+        dct:title "Full DOE vs. Available Resources"@en ;
         cd:position 1 ;
         cd:scriptResource ex:l11-media-budget .
 

@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 484" font-family="Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 72 760 412" font-family="Arial, sans-serif">
 <title>A micropollutant treatment reactor tests temperature, reaction time, pH and oxidant dose. Each independent run uses one day on one reactor and costs €2,000. Sixteen corner runs cost €32,000. Three centre runs bring the total to €38,000, above the €24,000 budget.</title>
-  <text x="39" y="53" text-anchor="start" font-size="34" fill="currentColor" font-weight="650">Micropollutant treatment</text>
   <rect x="97" y="115" width="126" height="185" rx="24" fill="none" stroke="#247986"/>
   <rect x="103" y="201" width="114" height="94" rx="7" fill="#d4eeec" stroke="none"/>
   <line x1="117" y1="123" x2="206" y2="123" stroke="#247986" stroke-width="5" stroke-linecap="round" opacity="1"/>
@@ -13,7 +12,8 @@
     <circle cx="179" cy="235" r="5" fill="#247986" stroke="none" stroke-width="1"/>
     <circle cx="203" cy="213" r="4" fill="#247986" stroke="none" stroke-width="1"/>
   </g>
-  <text x="161" y="338" text-anchor="middle" font-size="25" fill="currentColor" font-weight="650">One reactor</text>
+  <text x="161" y="332" text-anchor="middle" font-size="22" fill="currentColor">Micropollutant</text>
+  <text x="161" y="358" text-anchor="middle" font-size="22" fill="currentColor">treatment reactor</text>
   <text x="282" y="112" text-anchor="start" font-size="29" fill="currentColor" font-weight="650">Four adjustable settings</text>
   <text x="282" y="151" text-anchor="start" font-size="23" fill="currentColor" font-weight="400">Temperature · time · pH · oxidant dose</text>
   <text x="282" y="198" text-anchor="start" font-size="30" fill="currentColor" font-weight="650">€2,000 per independent run</text>

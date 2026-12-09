@@ -7,7 +7,7 @@ The reactor study asks whether a smaller design can still answer the screening q
 | Scene | Learner action |
 | --- | --- |
 | Design of Experiments II | Recall the temperature–time interaction from DOE I. |
-| Nineteen runs for one reactor | Compare the full campaign with the available budget. |
+| Full DOE vs. Available Resources | Compare the full campaign with the available budget. |
 | The full four-factor reactor plan | Inspect the complete ±1 table. Discuss what fewer runs could cost the model. |
 | Can we predict at the low temperature? | Compare two predictions. Add the missing setting, then compare slope precision for two allocations. |
 | Which factor changed the response? | Compare models that agree on measured settings but predict differently at a crossed setting. |

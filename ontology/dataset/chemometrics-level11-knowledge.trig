@@ -46,8 +46,8 @@
 
     ex:l11-heading-budget a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "Nineteen runs for one reactor"@en ;
-        cd:body "Nineteen runs for one reactor"@en .
+        skos:prefLabel "Full DOE vs. Available Resources"@en ;
+        cd:body "Full DOE vs. Available Resources"@en .
 
     ex:l11-media-budget a cd:MediaAsset ;
         cd:authoredResource true ;
