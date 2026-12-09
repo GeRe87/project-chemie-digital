@@ -8,10 +8,10 @@ The reactor study asks whether a smaller design can still answer the screening q
 | --- | --- |
 | Design of Experiments II | Recall the temperature–time interaction from DOE I. |
 | Nineteen runs for one reactor | Compare the full campaign with the available budget. |
-| How do we build the full run sheet? | Build the −1/+1 columns in standard order. |
-| What does a zero column sum buy us? | Compare equal and unequal level counts and their average responses. |
-| Can both columns be balanced and still get in each other’s way? | Multiply A and B row by row. Compare a clean 8-point contrast with a mixed 10-point contrast. |
-| When can the model separate two effects? | Follow two coefficient assignments to the same predictions. |
+| The full four-factor reactor plan | Inspect the complete ±1 table. Discuss what fewer runs could cost the model. |
+| Can we predict at the low temperature? | Compare two predictions. Add the missing setting, then compare slope precision for two allocations. |
+| Which factor changed the response? | Compare models that agree on measured settings but predict differently at a crossed setting. |
+| Can we estimate the temperature effect precisely? | Compare joint and temperature-only fits, then trace the difference to the allocation. |
 | Build an eight-run screening plan | Toggle rows and inspect the live design diagnostics. |
 | Which eight runs solve the screening challenge? | Reveal a resolution IV fraction and discuss its interaction aliases. |
 

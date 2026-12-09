@@ -103,22 +103,12 @@
         cd:selectionPath "cd:body" ;
         cd:selectsResource ex:l11-question-plan .
 
-    ex:l11-item-plan-answer a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:StatementRole ;
-        cd:language "en" ;
-        cd:position 5 ;
-        cd:selectionPath "cd:body" ;
-        cd:selectsResource ex:l11-answer-plan ;
-        cd:revealAtStage 3 ;
-        cd:revealOn ex:l11-media-plan .
-
     ex:l11-scene-plan a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-plan-heading, ex:l11-item-plan-media, ex:l11-item-plan-reference, ex:l11-item-plan-question, ex:l11-item-plan-answer ;
+        cd:hasSceneItem ex:l11-item-plan-heading, ex:l11-item-plan-media, ex:l11-item-plan-reference, ex:l11-item-plan-question ;
         cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
-        cd:narration "Read the factors in the same order throughout: A temperature, B reaction time, C pH, D oxidant dose. At each new column keep the old patterns and double their block. The all-ones intercept is added for regression, not used as a setting."@en ;
+        cd:narration "Show all sixteen corner settings at once in standard order. Low and high are coded as −1 and +1. Ask which measurements could be dropped and what we would lose in the fitted model or in its predictions. Keep the question open."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
     ex:l11-item-balance-heading a cd:SceneItem ;
@@ -168,7 +158,7 @@
         cd:focusConcept ex:l11-topic ;
         cd:hasSceneItem ex:l11-item-balance-heading, ex:l11-item-balance-media, ex:l11-item-balance-reference, ex:l11-item-balance-question, ex:l11-item-balance-answer ;
         cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
-        cd:narration "Hold the other factors fixed. Each low run gives 46% reduction and each high run gives 54% in this teaching example. Two runs at each level sum to zero in the coded column and the average is 50%. With one low and three high runs, the column sum is +2 and the overall average shifts to 52%. The fitted intercept in a one-factor regression with both levels is still the midpoint, 50%."@en ;
+        cd:narration "Start with four high-temperature runs and a reduction of 54%. A flat line and a line with a temperature coefficient of four points both fit this setting. They predict 54% and 46% respectively at low temperature. Reveal a new run at low temperature. A result of 46% identifies the rising line in this exact example. Now allocate a four-run budget. With one run at low and three at high, both coefficients are estimable, but the low setting is noisier. Two at each level give the temperature coefficient a smaller standard error under independent, common-variance errors. Equal counts also give the coded column sum zero, which makes the intercept and temperature columns orthogonal."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
     ex:l11-item-orthogonal-heading a cd:SceneItem ;
@@ -210,7 +200,7 @@
         cd:position 5 ;
         cd:selectionPath "cd:body" ;
         cd:selectsResource ex:l11-answer-orthogonal ;
-        cd:revealAtStage 2 ;
+        cd:revealAtStage 3 ;
         cd:revealOn ex:l11-media-orthogonal .
 
     ex:l11-scene-orthogonal a cd:SceneDefinition ;
@@ -218,7 +208,7 @@
         cd:focusConcept ex:l11-topic ;
         cd:hasSceneItem ex:l11-item-orthogonal-heading, ex:l11-item-orthogonal-media, ex:l11-item-orthogonal-reference, ex:l11-item-orthogonal-question, ex:l11-item-orthogonal-answer ;
         cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
-        cd:narration "Use eight illustrative runs and a response of 50% plus four percentage points times A plus two times B. With two repeats of every A–B combination, the sum of A times B is zero. Comparing the A means gives an 8-point difference. With three each of −− and ++ and one each of the mixed settings, both columns still balance, but their dot product is +4. The raw contrast rises to 10 points. Fitting A and B together recovers the 8-point effect in this exact example."@en ;
+        cd:narration "Now all four temperature–time combinations occur. Both plans allow a joint fit. In this example the joint fit returns a temperature coefficient of four and a time coefficient of two percentage points in each plan. In the clustered plan, a temperature-only fit gives five because it absorbs some of the time effect. At high temperature and short time that fit predicts 55%, while the joint fit predicts 52%. With even allocation, there is no such leakage into the temperature coefficient. Under common variance, the balanced cross also estimates the joint slope more precisely. Identify the design feature by multiplying the two codes row by row. The even plan has product sum zero, the clustered plan plus four."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
     ex:l11-item-identifiable-heading a cd:SceneItem ;
@@ -268,7 +258,7 @@
         cd:focusConcept ex:l11-topic ;
         cd:hasSceneItem ex:l11-item-identifiable-heading, ex:l11-item-identifiable-media, ex:l11-item-identifiable-reference, ex:l11-item-identifiable-question, ex:l11-item-identifiable-answer ;
         cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
-        cd:narration "With A and B always identical, both columns can still sum to zero. A coefficient split of four and two gives the same fitted values as two and four. The design has rank two for three coefficients, including the intercept. Check the columns for the terms you want to fit. Interactions are products of factor columns and can also coincide or be exact negatives."@en ;
+        cd:narration "Start from the joint settings low temperature with short time and high temperature with long time. Both candidate models predict 44% and 56% at those settings. Ask what they predict at high temperature with short time, then reveal 52% and 48%. The temperature and time columns are identical in the data, so only the sum of their coefficients is identifiable. Cross the settings to distinguish the contributions. In regression terms the intercept and two slopes need three independent columns. Interaction columns can be aliased for the same reason."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
     ex:l11-item-challenge-heading a cd:SceneItem ;

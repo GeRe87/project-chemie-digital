@@ -24,12 +24,8 @@
     ex:l11-step-plan a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 3 ;
-        cd:usesResource ex:l11-heading-plan, ex:l11-media-plan, ex:l11-reference-fraction, ex:l11-question-plan, ex:l11-answer-plan ;
-        cd:usesScene ex:l11-scene-plan ;
-        cd:guidingQuestion ex:l11-question-plan ;
-        cd:guidingQuestionAnswerStep ex:l11-step-plan ;
-        cd:answersGuidingQuestion ex:l11-question-plan ;
-        cd:answerResource ex:l11-answer-plan .
+        cd:usesResource ex:l11-heading-plan, ex:l11-media-plan, ex:l11-reference-fraction, ex:l11-question-plan ;
+        cd:usesScene ex:l11-scene-plan .
 
     ex:l11-step-balance a cd:PathStep ;
         cd:authoredResource true ;
@@ -43,7 +39,7 @@
 
     ex:l11-step-orthogonal a cd:PathStep ;
         cd:authoredResource true ;
-        cd:position 5 ;
+        cd:position 6 ;
         cd:usesResource ex:l11-heading-orthogonal, ex:l11-media-orthogonal, ex:l11-reference-fraction, ex:l11-question-orthogonal, ex:l11-answer-orthogonal ;
         cd:usesScene ex:l11-scene-orthogonal ;
         cd:guidingQuestion ex:l11-question-orthogonal ;
@@ -53,7 +49,7 @@
 
     ex:l11-step-identifiable a cd:PathStep ;
         cd:authoredResource true ;
-        cd:position 6 ;
+        cd:position 5 ;
         cd:usesResource ex:l11-heading-identifiable, ex:l11-media-identifiable, ex:l11-reference-fraction, ex:l11-question-identifiable, ex:l11-answer-identifiable ;
         cd:usesScene ex:l11-scene-identifiable ;
         cd:guidingQuestion ex:l11-question-identifiable ;
@@ -83,7 +79,7 @@
         skos:prefLabel "Design of Experiments II"@en ;
         cd:forLearningUnit ex:l11-unit ;
         cd:forTopic ex:l11-topic ;
-        cd:hasStep ex:l11-step-opening, ex:l11-step-budget, ex:l11-step-plan, ex:l11-step-balance, ex:l11-step-orthogonal, ex:l11-step-identifiable, ex:l11-step-challenge, ex:l11-step-fraction .
+        cd:hasStep ex:l11-step-opening, ex:l11-step-budget, ex:l11-step-plan, ex:l11-step-balance, ex:l11-step-identifiable, ex:l11-step-orthogonal, ex:l11-step-challenge, ex:l11-step-fraction .
 }
 
 <https://w3id.org/project-chemie-digital/graph/specifications/course-scale> {

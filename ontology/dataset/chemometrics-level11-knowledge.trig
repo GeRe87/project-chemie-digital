@@ -68,12 +68,12 @@
 
     ex:l11-heading-plan a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "How do we build the full run sheet?"@en ;
-        cd:body "How do we build the full run sheet?"@en .
+        skos:prefLabel "The full four-factor reactor plan"@en ;
+        cd:body "The full four-factor reactor plan"@en .
 
     ex:l11-media-plan a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "The 16 standard-order runs are shown in two eight-row blocks. The A through D columns are revealed in order. Their signs alternate every one, two, four and eight rows."@en ;
+        cd:alternativeText "One table lists all 16 combinations of the four low and high reactor settings. A is temperature, B is reaction time, C is pH, and D is oxidant dose."@en ;
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/plan.svg"^^xsd:anyURI .
@@ -81,21 +81,16 @@
     ex:l11-question-plan a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Guiding question"@en ;
-        cd:body "How can the table cover every low and high setting once?"@en .
-
-    ex:l11-answer-plan a cd:Interpretation ;
-        cd:authoredResource true ;
-        skos:prefLabel "Answer"@en ;
-        cd:body "Alternate A each run, B every two, C every four and D every eight."@en .
+        cd:body "Can we run fewer measurements? What would we give up?"@en .
 
     ex:l11-heading-balance a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "What does a zero column sum buy us?"@en ;
-        cd:body "What does a zero column sum buy us?"@en .
+        skos:prefLabel "Can we predict at the low temperature?"@en ;
+        cd:body "Can we predict at the low temperature?"@en .
 
     ex:l11-media-balance a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "A balanced four-run example has two low and two high temperature runs, column sum zero and average reduction 50%. With three high runs and one low run the sum is +2 and the average moves to 52%."@en ;
+        cd:alternativeText "At high temperature the observed reduction is 54%. A flat model and a rising model agree there but predict 54% and 46% at low temperature. Measuring low distinguishes the lines. With four runs and common measurement noise, two runs per level give a smaller slope standard error than one low and three high."@en ;
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/balance.svg"^^xsd:anyURI .
@@ -103,21 +98,21 @@
     ex:l11-question-balance a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Guiding question"@en ;
-        cd:body "What changes if we run high temperature three times and low temperature once?"@en .
+        cd:body "Four runs were all at high temperature. What can we predict at low temperature?"@en .
 
     ex:l11-answer-balance a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Answer"@en ;
-        cd:body "Balance puts the average response at the midpoint of the two level means."@en .
+        cd:body "Measure both settings to identify the slope. With equal run counts, the slope is estimated more precisely."@en .
 
     ex:l11-heading-orthogonal a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "Can both columns be balanced and still get in each other’s way?"@en ;
-        cd:body "Can both columns be balanced and still get in each other’s way?"@en .
+        skos:prefLabel "Can we estimate the temperature effect precisely?"@en ;
+        cd:body "Can we estimate the temperature effect precisely?"@en .
 
     ex:l11-media-orthogonal a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Both A–B designs have balanced columns. The even plan uses pair counts 2, 2, 2, 2 and dot product zero; the uneven plan uses 3, 1, 1, 3 and dot product four. With responses 44%, 48%, 52% and 56%, the raw A contrast is eight and ten points respectively."@en ;
+        cd:alternativeText "Both eight-run plans have all four temperature and time settings. Even allocation yields a raw temperature slope of four percentage points and clustered allocation yields five. Including both terms gives four for temperature and two for time in both noiseless examples. With common error variance, the temperature coefficient standard error is smaller in the evenly allocated plan."@en ;
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/orthogonal.svg"^^xsd:anyURI .
@@ -125,21 +120,21 @@
     ex:l11-question-orthogonal a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Guiding question"@en ;
-        cd:body "If A and B each sum to zero, can we read the effect of A on its own?"@en .
+        cd:body "We can fit both coefficients. Does it matter how many runs we spend on each combination?"@en .
 
     ex:l11-answer-orthogonal a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Answer"@en ;
-        cd:body "Check the products row by row. A zero sum separates the two main-effect contrasts."@en .
+        cd:body "Evenly spread runs disentangle the coefficients and improve precision. Joint fitting still works when the columns overlap but remain independent."@en .
 
     ex:l11-heading-identifiable a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "When can the model separate two effects?"@en ;
-        cd:body "When can the model separate two effects?"@en .
+        skos:prefLabel "Which factor changed the response?"@en ;
+        cd:body "Which factor changed the response?"@en .
 
     ex:l11-media-identifiable a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "A and B both have the signs −1, −1, +1, +1. Two coefficient assignments give the same four predictions. Their product column contains only ones and is also identical to the intercept."@en ;
+        cd:alternativeText "At low temperature and short time the reduction is 44%. At high temperature and long time it is 56%. A model with temperature coefficient four and time coefficient two, and a model with the coefficients exchanged, agree on those measurements but predict 52% and 48% at high temperature and short time."@en ;
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/identifiable.svg"^^xsd:anyURI .
@@ -147,12 +142,12 @@
     ex:l11-question-identifiable a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Guiding question"@en ;
-        cd:body "If A and B are always changed together, can we estimate their effects separately?"@en .
+        cd:body "Temperature and time always move together. What happens if we change just temperature?"@en .
 
     ex:l11-answer-identifiable a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Answer"@en ;
-        cd:body "The fitted model can estimate their combined effect. Separate effects need independent columns."@en .
+        cd:body "The same data support both predictions. Crossed settings let us separate the slopes."@en .
 
     ex:l11-heading-challenge a cd:Interpretation ;
         cd:authoredResource true ;
