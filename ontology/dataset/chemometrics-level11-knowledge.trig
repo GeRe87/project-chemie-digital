@@ -30,14 +30,14 @@
         dct:identifier "l11-nist-fraction" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri3344.htm> ;
         dct:title "Fractional factorial design specifications and design resolution"@en ;
-        cd:supportsResource ex:l11-definition, ex:l11-reference-fraction, ex:l11-scene-fraction, ex:l11-scene-alias .
+        cd:supportsResource ex:l11-definition, ex:l11-reference-fraction, ex:l11-scene-cube, ex:l11-scene-fraction, ex:l11-scene-alias .
 
     ex:l11-source-teaching a cd:Source ;
         cd:authoredResource true ;
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l11-original-reactor-screening" ;
         dct:title "Original reactor screening illustrations and hypothetical contrasts"@en ;
-        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-fraction, ex:l11-scene-alias, ex:l11-media-budget, ex:l11-media-fraction, ex:l11-media-alias .
+        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-cube, ex:l11-scene-fraction, ex:l11-scene-alias, ex:l11-media-budget, ex:l11-media-cube, ex:l11-media-fraction, ex:l11-media-alias .
 
     ex:l11-heading-opening a cd:Interpretation ;
         cd:authoredResource true ;
@@ -46,12 +46,12 @@
 
     ex:l11-heading-budget a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "Can we screen seven reactor factors in 12 runs?"@en ;
-        cd:body "Can we screen seven reactor factors in 12 runs?"@en .
+        skos:prefLabel "Nineteen runs for one reactor"@en ;
+        cd:body "Nineteen runs for one reactor"@en .
 
     ex:l11-media-budget a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Four two-level factors need 16 combinations. A fifth doubles that to 32. Seven yield 128 combinations. The available budget is 12 runs."@en ;
+        cd:alternativeText "A micropollutant treatment reactor tests temperature, reaction time, pH and oxidant dose. Each independent run uses one day on one reactor and costs €2,000. Sixteen corner runs cost €32,000. Three centre runs bring the total to €38,000, above the €24,000 budget."@en ;
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/budget.svg"^^xsd:anyURI .
@@ -59,21 +59,43 @@
     ex:l11-question-budget a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Guiding question"@en ;
-        cd:body "How many runs would it take to cross every low and high setting?"@en .
+        cd:body "The project has €24,000 for reactor runs. Can we afford the DOE I plan?"@en .
 
     ex:l11-answer-budget a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Answer"@en ;
-        cd:body "Seven factors need 128 runs before any repeats. With 12 runs, the first goal is screening."@en .
+        cd:body "The 16 corner runs and three centre runs cost €38,000. We can afford 12 runs."@en .
+
+    ex:l11-heading-cube a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Which four corners would you keep?"@en ;
+        cd:body "Which four corners would you keep?"@en .
+
+    ex:l11-media-cube a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Temperature, reaction time and pH define a cube with eight low and high combinations. Keeping one face fixes pH. Selecting alternate corners instead leaves two low and two high settings for each factor. Four unmeasured corners remain visible as crosses."@en ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/cube.svg"^^xsd:anyURI .
+
+    ex:l11-question-cube a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Guiding question"@en ;
+        cd:body "Can we keep just four runs and still test both levels of every factor?"@en .
+
+    ex:l11-answer-cube a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Answer"@en ;
+        cd:body "Yes. Keep alternating corners. Every factor appears twice at its low level and twice at its high level."@en .
 
     ex:l11-heading-fraction a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "How can we choose half the runs on purpose?"@en ;
-        cd:body "How can we choose half the runs on purpose?"@en .
+        skos:prefLabel "Can the four-factor plan fit the budget?"@en ;
+        cd:body "Can the four-factor plan fit the budget?"@en .
 
     ex:l11-media-fraction a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Eight rows enumerate every sign combination of A, B and C. Two columns list D low and D high for every row. The selected cell in each row is D high when the product is positive and D low when it is negative."@en ;
+        cd:alternativeText "All eight combinations of temperature, time and pH appear in the table. The oxidant dose is chosen low or high according to the product of those three signs. The eight corner runs plus three centre runs cost €22,000 in the reactor example."@en ;
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/fraction.svg"^^xsd:anyURI .
@@ -81,21 +103,21 @@
     ex:l11-question-fraction a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Guiding question"@en ;
-        cd:body "Which eight runs still vary all four factors?"@en .
+        cd:body "What would eight corner runs and three centre runs cost?"@en .
 
     ex:l11-answer-fraction a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Answer"@en ;
-        cd:body "Keep all eight combinations of A, B and C. Use the product of their signs to choose D."@en .
+        cd:body "Eleven runs cost €22,000. Main effects stay separate from two-factor interactions, but pairs of interactions share a contrast."@en .
 
     ex:l11-heading-alias a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "Which effect did the half fraction measure?"@en ;
-        cd:body "Which effect did the half fraction measure?"@en .
+        skos:prefLabel "What did the four runs actually tell us?"@en ;
+        cd:body "What did the four runs actually tell us?"@en .
 
     ex:l11-media-alias a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Two bars split an observed contrast of eight percentage points between A and B × C × D. The initial split is six and two. The slider changes the split while their sum stays eight."@en ;
+        cd:alternativeText "Two bars split an illustrative eight-percentage-point contrast between temperature and time × pH. The initial contributions are six and two. The slider changes the contributions while their sum stays eight."@en ;
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/alias.svg"^^xsd:anyURI .
@@ -103,10 +125,10 @@
     ex:l11-question-alias a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Guiding question"@en ;
-        cd:body "Can the eight runs distinguish a temperature effect from the B × C × D interaction?"@en .
+        cd:body "Can these runs separate temperature from the time × pH interaction?"@en .
 
     ex:l11-answer-alias a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Answer"@en ;
-        cd:body "No. The two columns are identical, so these runs estimate their combined effect. The other half separates them."@en .
+        cd:body "The two effects share a contrast. Varying all three factors is possible, but separating their effects takes more runs."@en .
 }

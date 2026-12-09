@@ -7,19 +7,25 @@
 <https://w3id.org/project-chemie-digital/graph/scripts/level11-doe-ii> {
     ex:l11-material-budget a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Can we screen seven reactor factors in 12 runs?"@en ;
+        dct:title "Nineteen runs for one reactor"@en ;
         cd:position 1 ;
         cd:scriptResource ex:l11-media-budget .
 
+    ex:l11-material-cube a cd:ScriptMaterial ;
+        cd:authoredResource true ;
+        dct:title "Which four corners would you keep?"@en ;
+        cd:position 2 ;
+        cd:scriptResource ex:l11-media-cube .
+
     ex:l11-material-fraction a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "How can we choose half the runs on purpose?"@en ;
-        cd:position 2 ;
+        dct:title "Can the four-factor plan fit the budget?"@en ;
+        cd:position 4 ;
         cd:scriptResource ex:l11-media-fraction .
 
     ex:l11-material-alias a cd:ScriptMaterial ;
         cd:authoredResource true ;
-        dct:title "Which effect did the half fraction measure?"@en ;
+        dct:title "What did the four runs actually tell us?"@en ;
         cd:position 3 ;
         cd:scriptResource ex:l11-media-alias .
 
@@ -27,10 +33,10 @@
         cd:authoredResource true ;
         dct:title "Screening with a run budget"@en ;
         cd:position 1 ;
-        dct:references ex:l11-material-budget, ex:l11-material-fraction, ex:l11-material-alias ;
-        cd:hasScriptMaterial ex:l11-material-budget, ex:l11-material-fraction, ex:l11-material-alias ;
-        cd:relatedScene ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-fraction, ex:l11-scene-alias ;
-        cd:body "In DOE I, the full factorial reactor example showed that changing the temperature can have a different effect at different reaction times. We keep the same response, percentage reduction in target-analyte concentration. The first three factors carry over from DOE I: temperature (A), reaction time (B) and pH (C). For this worked screening plan, choose oxidant dose as D. Mixing speed, initial analyte concentration and dissolved iron concentration extend the list to seven candidate factors.\n\nThe full plan crosses two levels for each factor. [[ref:ex:l11-material-budget]] doubles the number of combinations for every new factor, from 16 for four factors to 128 for seven. These counts exclude repeats, centre runs and confirmation. A budget of 12 runs motivates screening to identify promising factors before fitting a more detailed model.\n\nTo see how a regular fraction works, return to A, B, C and D. [[ref:ex:l11-material-fraction]] lists the eight combinations of low and high for the first three factors. Keep the row whose D code equals the product of the other three codes. The eight retained rows give every factor four low and four high settings.\n\nMultiplying the D code by the codes of B and C gives the code for A, because each low or high code squares to one. The two columns in the retained run sheet are identical. In [[ref:ex:l11-material-alias]], the observed contrast is an illustrative eight percentage points. A split of six and two and a split of four and four would both produce that same contrast. The slider shows hypothetical explanations. Without a physical assumption about the three-factor interaction or an additional design, this fraction cannot isolate the effect of temperature. In the complementary fraction the signs of those columns are opposite. Combining both halves recovers the full sixteen-run factorial and separates the two effects."@en .
+        dct:references ex:l11-material-budget, ex:l11-material-cube, ex:l11-material-alias, ex:l11-material-fraction ;
+        cd:hasScriptMaterial ex:l11-material-budget, ex:l11-material-cube, ex:l11-material-alias, ex:l11-material-fraction ;
+        cd:relatedScene ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-cube, ex:l11-scene-alias, ex:l11-scene-fraction ;
+        cd:body "In DOE I, changing the temperature had a different effect at different reaction times. The lab now wants to improve the reduction in target-analyte concentration. It can change temperature (A), reaction time (B), pH (C) and oxidant dose (D). In this teaching example each independent preparation, reactor run and analysis costs €2,000 and occupies one reactor for one working day. The full two-level factorial needs 16 corner runs. Adding three independently prepared centre runs increases the total to 19 runs, €38,000 and 19 reactor days. With €24,000, the lab can afford up to 12 runs. [[ref:ex:l11-material-budget]] shows where the total comes from.\n\n[[ref:ex:l11-material-cube]] fixes the oxidant dose temporarily to make the full design visible in three dimensions. The cube has eight corners, one for each combination of low and high temperature, time and pH. Keeping a whole face uses only four runs but fixes one factor. For example, the low-pH face cannot reveal the effect of pH. An alternating set of four corners varies every factor, with two occurrences of each level. It also contains each of the four level combinations for any pair of factors once.\n\nFor the illustrated half fraction, choose the pH sign to be the product of the temperature and time signs. This places the four retained points at alternating corners. In every retained run, the product of the time and pH signs is then equal to the temperature sign. A temperature main effect and a time–pH interaction give identical changes over the retained rows. [[ref:ex:l11-material-alias]] uses a hypothetical eight-percentage-point combined contrast. Moving the slider changes the assumed split while leaving that contrast unchanged. A model with an intercept and all three main effects saturates these four runs and has zero residual degrees of freedom. The complementary four corners reverse the equality of the two columns into opposite signs. Running both halves restores the full cube and makes these effects separately identifiable.\n\nReturn to the reactor with four factors. [[ref:ex:l11-material-fraction]] keeps all eight combinations of the first three factors and assigns the oxidant dose sign as their product. Each of the four factors has four low and four high settings. In this resolution IV fraction, main effects are clear of two-factor interactions. Each main effect remains aliased with a three-factor interaction, and the temperature–time interaction shares its column with the pH–dose interaction. That matters here because DOE I gave us reason to investigate temperature–time. The reduced campaign could use eight corners and three independent centre runs. That costs €22,000 and takes 11 reactor days. Centre runs help estimate pure error and check overall curvature. They leave the interaction aliases intact because both interaction columns are zero at the centre."@en .
 
     ex:l11-script a cd:ThematicScript ;
         cd:authoredResource true ;

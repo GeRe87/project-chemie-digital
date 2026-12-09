@@ -21,9 +21,19 @@
         cd:answersGuidingQuestion ex:l11-question-budget ;
         cd:answerResource ex:l11-answer-budget .
 
-    ex:l11-step-fraction a cd:PathStep ;
+    ex:l11-step-cube a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 3 ;
+        cd:usesResource ex:l11-heading-cube, ex:l11-media-cube, ex:l11-reference-fraction, ex:l11-question-cube, ex:l11-answer-cube ;
+        cd:usesScene ex:l11-scene-cube ;
+        cd:guidingQuestion ex:l11-question-cube ;
+        cd:guidingQuestionAnswerStep ex:l11-step-cube ;
+        cd:answersGuidingQuestion ex:l11-question-cube ;
+        cd:answerResource ex:l11-answer-cube .
+
+    ex:l11-step-fraction a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 5 ;
         cd:usesResource ex:l11-heading-fraction, ex:l11-media-fraction, ex:l11-reference-fraction, ex:l11-question-fraction, ex:l11-answer-fraction ;
         cd:usesScene ex:l11-scene-fraction ;
         cd:guidingQuestion ex:l11-question-fraction ;
@@ -47,7 +57,7 @@
         skos:prefLabel "Design of Experiments II"@en ;
         cd:forLearningUnit ex:l11-unit ;
         cd:forTopic ex:l11-topic ;
-        cd:hasStep ex:l11-step-opening, ex:l11-step-budget, ex:l11-step-fraction, ex:l11-step-alias .
+        cd:hasStep ex:l11-step-opening, ex:l11-step-budget, ex:l11-step-cube, ex:l11-step-alias, ex:l11-step-fraction .
 }
 
 <https://w3id.org/project-chemie-digital/graph/specifications/course-scale> {

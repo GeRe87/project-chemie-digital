@@ -68,7 +68,57 @@
         cd:focusConcept ex:l11-topic ;
         cd:hasSceneItem ex:l11-item-budget-heading, ex:l11-item-budget-media, ex:l11-item-budget-reference, ex:l11-item-budget-question, ex:l11-item-budget-answer ;
         cd:hasSource ex:l11-source-teaching, ex:l10-source-3 ;
-        cd:narration "The response stays the percentage reduction in target-analyte concentration. Use the same reactor and consider mixing speed, initial analyte concentration and dissolved iron concentration as additional candidates, then compare the two-level full factorial with a budget of twelve runs."@en ;
+        cd:narration "The lab wants to improve the reduction in target-analyte concentration while changing temperature, reaction time, pH and oxidant dose. Each independently prepared run, including the assay, takes one reactor day and costs €2,000 in this illustrative project. Reveal the 16 corner runs and then add the three centre runs. There is €24,000 available."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-cube-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-cube .
+
+    ex:l11-item-cube-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-media-cube .
+
+    ex:l11-item-cube-reference a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-reference-fraction .
+
+    ex:l11-item-cube-question a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-question-cube .
+
+    ex:l11-item-cube-answer a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 5 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-answer-cube ;
+        cd:revealAtStage 3 ;
+        cd:revealOn ex:l11-media-cube .
+
+    ex:l11-scene-cube a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-cube-heading, ex:l11-item-cube-media, ex:l11-item-cube-reference, ex:l11-item-cube-question, ex:l11-item-cube-answer ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
+        cd:narration "Set oxidant dose aside at a fixed value for this demonstration. Point to all eight corners of the full temperature, time and pH design. Try retaining the lower pH face. It varies temperature and time, while pH never changes. Return to the full cube and select one of the two alternating sets. Each factor still varies at both levels."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
     ex:l11-item-fraction-heading a cd:SceneItem ;
@@ -118,7 +168,7 @@
         cd:focusConcept ex:l11-topic ;
         cd:hasSceneItem ex:l11-item-fraction-heading, ex:l11-item-fraction-media, ex:l11-item-fraction-reference, ex:l11-item-fraction-question, ex:l11-item-fraction-answer ;
         cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
-        cd:narration "First isolate the design principle using four factors from the reactor. Both signs of D are possible for every combination of A, B and C. Setting the sign in D equal to the sign of the A–B–C product keeps one member of each pair."@en ;
+        cd:narration "Return to the four-factor reactor decision. Use all eight combinations of temperature, time and pH and set the oxidant dose sign to their product. That leaves eight runs at the corners. With three independent centre runs, the plan uses eleven days on one reactor and costs €22,000. Two-factor interactions can still share a contrast, including temperature × time with pH × dose."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
     ex:l11-item-alias-heading a cd:SceneItem ;
@@ -168,6 +218,6 @@
         cd:focusConcept ex:l11-topic ;
         cd:hasSceneItem ex:l11-item-alias-heading, ex:l11-item-alias-media, ex:l11-item-alias-reference, ex:l11-item-alias-question, ex:l11-item-alias-answer ;
         cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
-        cd:narration "In the selected fraction D is the product of A, B and C, so the B–C–D product equals A in every row. Use the slider to vary the hypothetical share of the observed eight percentage point contrast attributed to temperature. Every displayed split gives the same contrast. The slider is a teaching control, not an estimate."@en ;
+        cd:narration "Compare the retained rows from the cube. For each row the product of the time and pH signs matches the temperature sign. Show how two different splits can produce the same illustrative eight-percentage-point contrast. The remaining four corners give the two columns opposite signs."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 }

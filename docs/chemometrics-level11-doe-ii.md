@@ -9,16 +9,17 @@ candidate settings grows while the available run budget shrinks.
 | Scene | Learner action |
 | --- | --- |
 | Design of Experiments II | Recall what the temperature–time interaction changed in DOE I. |
-| Can we screen seven reactor factors in 12 runs? | Predict the full plan, then watch the run grid grow from 16 to 32 to 128. |
-| How can we choose half the runs on purpose? | Choose D for an example row before revealing the eight retained runs. |
-| Which effect did the half fraction measure? | Move the slider. The hypothetical temperature and interaction contributions change while their sum stays eight percentage points. |
+| Nineteen runs for one reactor | Compare the €24,000 budget with 16 corner runs plus three independent centre runs at €2,000 and one reactor day each. |
+| Which four corners would you keep? | Begin with the full three-factor cube, test a face, then keep alternating corners and count the levels. |
+| What did the four runs actually tell us? | Move the slider to vary the hypothetical temperature and time–pH contributions to the same eight-point contrast. |
+| Can the four-factor plan fit the budget? | Return to the reactor and compare an eight-corner half fraction plus three centres with the full campaign. |
 
 ## Lecture outline
 
 1. **Regular fractions.** Read identical columns in the run sheet. Extend the
    example to two-factor aliases and compare resolution III and IV. Use the
    complementary fraction to see what the additional runs buy.
-2. **Screening with Plackett–Burman.** Return to the reactor's 12-run budget.
+2. **Screening with Plackett–Burman.** Treat the 12-run budget as a new screening decision when more factors are proposed.
    Compare the run sheet with a regular fraction. Interpret the large
    contrasts as screening leads and design a confirmation. Introduce Lenth's
    method only after the class can explain why the saturated fit has no
