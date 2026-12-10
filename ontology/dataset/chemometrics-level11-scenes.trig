@@ -172,7 +172,7 @@
         cd:focusConcept ex:l11-topic ;
         cd:hasSceneItem ex:l11-item-balance-rules-heading, ex:l11-item-balance-rules-media ;
         cd:hasSource ex:l11-source-teaching ;
-        cd:narration "Recall the two requirements from DOE I: more runs than coefficients for residual degrees of freedom, and linearly independent columns for separate estimates. Reveal the new design goal. Subtract the midpoint of the allowed range from each setting. Add the positive and negative deviations separately. Aim for totals of equal magnitude and opposite sign. With two levels coded as minus one and plus one, equal numbers of low and high runs achieve this. The reactor column has totals of minus eight and plus eight. Balance improves the precision in our example and is a design goal."@en ;
+        cd:narration "Recall the two requirements from DOE I: more runs than coefficients for residual degrees of freedom, and linearly independent columns for separate estimates. Use the diagrams from DOE I: four runs leave one residual degree of freedom after fitting three coefficients. The squared factor duplicates the intercept at the two corner levels, while the original factor can be estimated separately. Reveal the new design goal. Subtract the midpoint of the allowed range from each setting. Add the positive and negative deviations separately. Aim for totals of equal magnitude and opposite sign. With two levels coded as minus one and plus one, equal numbers of low and high runs achieve this. The reactor column has totals of minus eight and plus eight. Balance improves the precision in our example and is a design goal."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
 }
