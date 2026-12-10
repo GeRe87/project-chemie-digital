@@ -91,11 +91,11 @@
     ex:l11-answer-balance a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "Answer"@en ;
-        cd:body "With 8 low and 8 high runs, the standard error is 0.50 pp. At 2 low and 14 high it rises to 0.89 pp, with the same measurement noise."@en .
+        cd:body "At the same measurement noise, the plan standard error rises from 0.50 pp with 8 low and 8 high runs to 0.89 pp with 2 low and 14 high runs."@en .
 
     ex:l11-media-balance a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "A single 16-run reactor table shows zero, one, three and six cumulative changes from low to high temperature. Each plan shows a histogram of the estimated temperature coefficient from 10,000 simulated campaigns. A vertical line marks the true value of 4 percentage points, and a dot marks the estimate from the table. The final chart shows that the standard error rises from 0.50 to 0.89 percentage points."@en ;
+        cd:alternativeText "A single 16-run reactor table shows zero, one, three and six cumulative changes from low to high temperature. Each plan shows a histogram of the estimated temperature coefficient from 10,000 simulated campaigns. A vertical line marks the true value of 4 percentage points, and a dot marks the estimate from the table. Each fit reports its standard error from the MSE of the single campaign in the table. The histograms and final chart label the plan standard error at a fixed measurement standard deviation of 2 percentage points. It rises from 0.50 to 0.89 percentage points."@en ;
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/balance.svg"^^xsd:anyURI .
