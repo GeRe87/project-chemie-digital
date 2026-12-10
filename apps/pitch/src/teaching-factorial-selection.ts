@@ -81,7 +81,12 @@ export function mountTeachingFactorialSelection(svg: SVGSVGElement): () => void 
     const label = row.appendChild(document.createElement("th"));
     label.scope = "row";
     label.textContent = String(i + 1);
-    for (const value of run) row.insertCell().textContent = sign(value);
+    for (const value of run) {
+      const code = row.insertCell().appendChild(document.createElement("span"));
+      code.className = "pcd-factorial-code";
+      code.dataset.level = value > 0 ? "high" : "low";
+      code.textContent = sign(value);
+    }
     row.addEventListener("click", event => {
       if (event.target !== input) input.click();
     });
@@ -97,7 +102,12 @@ export function mountTeachingFactorialSelection(svg: SVGSVGElement): () => void 
   const report = columns.appendChild(document.createElement("div"));
   report.className = "pcd-factorial-report";
   const verdict = report.appendChild(document.createElement("p"));
+  verdict.className = "pcd-factorial-verdict";
   verdict.setAttribute("role", "status");
+  const face = verdict.appendChild(document.createElement("span"));
+  face.className = "pcd-factorial-face";
+  face.setAttribute("aria-hidden", "true");
+  const verdictText = verdict.appendChild(document.createElement("span"));
   const pairHeading = report.appendChild(document.createElement("h3"));
   pairHeading.textContent = "Pairwise product sums";
   const pairs = report.appendChild(document.createElement("dl"));
@@ -124,8 +134,10 @@ export function mountTeachingFactorialSelection(svg: SVGSVGElement): () => void 
     const orthogonal = mainDots.every(({ value }) => value === 0);
     const meetsGoal = balanceOnly ? rows.length === 8 && balanced && orthogonal : solved;
     count.textContent = String(rows.length) + " / 16 kept";
-    verdict.dataset.solved = String(meetsGoal);
-    verdict.textContent = !rows.length ? "Keep at least one run to check the plan."
+    const healthy = rows.length > 0 && balanced && orthogonal;
+    verdict.dataset.state = meetsGoal ? "solved" : healthy ? "balanced" : rows.length ? "warning" : "empty";
+    face.textContent = healthy ? "☺" : rows.length ? "☹" : "–";
+    verdictText.textContent = !rows.length ? "Keep at least one run to check the plan."
       : meetsGoal ? (balanceOnly ? "Eight runs pass both checks." : "Eight runs meet the screening goal.")
       : balanced && orthogonal ? "Both checks pass. Can you reach eight runs?"
       : "Aim for eight runs with all totals at zero.";
