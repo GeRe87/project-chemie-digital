@@ -37,7 +37,7 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l11-original-reactor-screening" ;
         dct:title "Original reactor screening illustrations and hypothetical contrasts"@en ;
-        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-media-budget, ex:l11-media-plan, ex:l11-media-balance, ex:l11-scene-balance-rules, ex:l11-media-balance-rules, ex:l11-scene-orthogonality, ex:l11-media-orthogonality .
+        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-media-budget, ex:l11-media-plan, ex:l11-media-balance, ex:l11-scene-balance-rules, ex:l11-media-balance-rules, ex:l11-scene-orthogonality, ex:l11-media-orthogonality, ex:l11-scene-design-checklist, ex:l11-media-design-checklist .
 
     ex:l11-heading-opening a cd:Interpretation ;
         cd:authoredResource true ;
@@ -134,5 +134,18 @@
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/orthogonality.svg"^^xsd:anyURI .
+
+
+    ex:l11-heading-design-checklist a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Four checks for a design matrix"@en ;
+        cd:body "Four checks for a design matrix"@en .
+
+    ex:l11-media-design-checklist a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "The red design checklist repeats the diagrams for residual degrees of freedom, independent columns, and balanced factor columns. The final stage adds pairwise orthogonality. Multiply the two factor settings in each row. In a four-row example with every low and high pairing, the products are plus one, minus one, minus one and plus one. Their sum is zero."@en ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/design-checklist.svg"^^xsd:anyURI .
 
 }
