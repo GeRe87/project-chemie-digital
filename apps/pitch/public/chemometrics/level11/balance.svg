@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 536" font-family="Arial, sans-serif" data-teaching-stage-count="5" data-teaching-stage-mode="exclusive">
-<title>A 16-run reactor table and refitted results are shown for zero, one, three and six cumulative changes from low to high temperature. Runs 1, then 3 and 7, then 9, 11 and 15 receive new measurements. The full model's estimated temperature standard errors are 0.33, 0.36, 0.38 and 0.75 percentage points. At the final design the expected bias is zero in the full model and four points when time by pH is omitted.</title>
+<title>A single 16-run reactor table shows zero, one, three and six cumulative changes from low to high temperature and the two fits to the displayed measurements. For each of those four plans, the slide plots the temperature coefficient across 10,000 simulated campaigns with and without the time-by-pH interaction. A vertical line marks the true value of 4 percentage points, and each dot marks its model’s estimate from the table. The distributions overlap in the balanced plan. In the last plan they centre near 4 and 8 percentage points respectively.</title>
 <g data-svg-stage="0" display="none">
   <text x="24" y="38" text-anchor="start" font-size="31" fill="currentColor" font-weight="650">Fit the full plan</text>
   <text x="736" y="38" text-anchor="end" font-size="21" fill="currentColor" font-weight="400">Simulated data</text>
@@ -117,24 +117,55 @@
   <text x="352" y="488" text-anchor="middle" font-size="20" fill="currentColor" font-weight="400">73.5</text>
   <text x="422" y="111" text-anchor="start" font-size="26" fill="var(--pcd-accent)" font-weight="650">Fit with B × C</text>
   <line x1="422" y1="120" x2="736" y2="120" stroke="#a9b5b8" stroke-width="2"/>
-  <text x="422" y="151" text-anchor="start" font-size="22" fill="currentColor" font-weight="650">MSE 1.72 pp²</text>
-  <text x="736" y="151" text-anchor="end" font-size="22" fill="currentColor" font-weight="650">A sum 0</text>
-  <text x="422" y="188" text-anchor="start" font-size="20" fill="currentColor" font-weight="400">Estimate ± standard error (pp)</text>
-  <text x="422" y="224" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">Intercept</text>
-  <text x="736" y="224" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">59.47 ± 0.33</text>
-  <text x="422" y="258" text-anchor="start" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
-  <text x="736" y="258" text-anchor="end" font-size="22" fill="var(--pcd-accent)" font-weight="650">4.31 ± 0.33</text>
-  <text x="422" y="292" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">B</text>
-  <text x="736" y="292" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">3.64 ± 0.33</text>
-  <text x="422" y="326" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">C</text>
-  <text x="736" y="326" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">1.91 ± 0.33</text>
-  <text x="422" y="360" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">D</text>
-  <text x="736" y="360" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">-0.23 ± 0.33</text>
-  <text x="422" y="394" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">B × C</text>
-  <text x="736" y="394" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">5.11 ± 0.33</text>
-  <line x1="422" y1="420" x2="736" y2="420" stroke="#a9b5b8" stroke-width="2"/>
-  <text x="422" y="453" text-anchor="start" font-size="22" fill="currentColor" font-weight="650">A without B × C</text>
-  <text x="736" y="453" text-anchor="end" font-size="22" fill="#9275be" font-weight="650">4.31 pp</text>
+  <text x="422" y="143" text-anchor="start" font-size="22" fill="currentColor" font-weight="650">MSE 1.72 pp²</text>
+  <text x="736" y="143" text-anchor="end" font-size="22" fill="currentColor" font-weight="650">A sum 0</text>
+  <text x="422" y="165" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">Estimate ± standard error (pp)</text>
+  <text x="422" y="187" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">Intercept</text>
+  <text x="736" y="187" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">59.47 ± 0.33</text>
+  <text x="422" y="207" text-anchor="start" font-size="18" fill="var(--pcd-accent)" font-weight="650">A</text>
+  <text x="736" y="207" text-anchor="end" font-size="18" fill="var(--pcd-accent)" font-weight="650">4.31 ± 0.33</text>
+  <text x="422" y="227" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">B</text>
+  <text x="736" y="227" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">3.64 ± 0.33</text>
+  <text x="422" y="247" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">C</text>
+  <text x="736" y="247" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">1.91 ± 0.33</text>
+  <text x="422" y="267" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">D</text>
+  <text x="736" y="267" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">-0.23 ± 0.33</text>
+  <text x="422" y="287" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">B × C</text>
+  <text x="736" y="287" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">5.11 ± 0.33</text>
+  <text x="422" y="302" text-anchor="start" font-size="17" fill="currentColor" font-weight="650">A without B × C</text>
+  <text x="736" y="302" text-anchor="end" font-size="17" fill="#9275be" font-weight="650">4.31 pp</text>
+  <line x1="422" y1="308" x2="736" y2="308" stroke="#a9b5b8" stroke-width="2"/>
+  <text x="422" y="332" text-anchor="start" font-size="21" fill="currentColor" font-weight="650">10,000 simulated campaigns</text>
+  <line x1="424" y1="349" x2="442" y2="349" stroke="var(--pcd-accent)" stroke-width="4"/>
+  <text x="448" y="355" text-anchor="start" font-size="18" fill="var(--pcd-accent)" font-weight="400">With B × C</text>
+  <line x1="579" y1="349" x2="597" y2="349" stroke="#9275be" stroke-width="4"/>
+  <text x="603" y="355" text-anchor="start" font-size="18" fill="#9275be" font-weight="400">Without B × C</text>
+  <text x="523.2307692307693" y="380" text-anchor="middle" font-size="18" fill="currentColor" font-weight="650">True value = 4</text>
+  <polygon points="478.62,454.00 478.62,453.83 484.19,453.83 484.19,453.50 489.77,453.50 489.77,452.33 495.35,452.33 495.35,448.76 500.92,448.76 500.92,438.88 506.50,438.88 506.50,422.40 512.08,422.40 512.08,405.12 517.65,405.12 517.65,388.00 523.23,388.00 523.23,391.37 528.81,391.37 528.81,404.92 534.38,404.92 534.38,424.10 539.96,424.10 539.96,438.62 545.54,438.62 545.54,448.46 551.12,448.46 551.12,452.50 556.69,452.50 556.69,453.63 562.27,453.63 562.27,453.90 567.85,453.90 567.85,454.00" fill="#9275be" fill-opacity=".19"/>
+  <polyline points="478.62,454.00 478.62,453.83 484.19,453.83 484.19,453.50 489.77,453.50 489.77,452.33 495.35,452.33 495.35,448.76 500.92,448.76 500.92,438.88 506.50,438.88 506.50,422.40 512.08,422.40 512.08,405.12 517.65,405.12 517.65,388.00 523.23,388.00 523.23,391.37 528.81,391.37 528.81,404.92 534.38,404.92 534.38,424.10 539.96,424.10 539.96,438.62 545.54,438.62 545.54,448.46 551.12,448.46 551.12,452.50 556.69,452.50 556.69,453.63 562.27,453.63 562.27,453.90 567.85,453.90 567.85,454.00" fill="none" stroke="#9275be" stroke-width="3"/>
+  <polygon points="478.62,454.00 478.62,453.83 484.19,453.83 484.19,453.50 489.77,453.50 489.77,452.30 495.35,452.30 495.35,448.83 500.92,448.83 500.92,438.95 506.50,438.95 506.50,422.47 512.08,422.47 512.08,404.98 517.65,404.98 517.65,388.17 523.23,388.17 523.23,391.30 528.81,391.30 528.81,404.85 534.38,404.85 534.38,424.17 539.96,424.17 539.96,438.62 545.54,438.62 545.54,448.33 551.12,448.33 551.12,452.50 556.69,452.50 556.69,453.63 562.27,453.63 562.27,453.90 567.85,453.90 567.85,454.00" fill="var(--pcd-accent)" fill-opacity=".19"/>
+  <polyline points="478.62,454.00 478.62,453.83 484.19,453.83 484.19,453.50 489.77,453.50 489.77,452.30 495.35,452.30 495.35,448.83 500.92,448.83 500.92,438.95 506.50,438.95 506.50,422.47 512.08,422.47 512.08,404.98 517.65,404.98 517.65,388.17 523.23,388.17 523.23,391.30 528.81,391.30 528.81,404.85 534.38,404.85 534.38,424.17 539.96,424.17 539.96,438.62 545.54,438.62 545.54,448.33 551.12,448.33 551.12,452.50 556.69,452.50 556.69,453.63 562.27,453.63 562.27,453.90 567.85,453.90 567.85,454.00" fill="none" stroke="var(--pcd-accent)" stroke-width="3"/>
+  <line x1="523.2307692307693" y1="384" x2="523.2307692307693" y2="454" stroke="currentColor" stroke-width="2"/>
+  <line x1="434.0" y1="454" x2="724.0" y2="454" stroke="#a9b5b8" stroke-width="1.5"/>
+  <line x1="434.0" y1="454" x2="434.0" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="434.0" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">0</text>
+  <line x1="478.61538461538464" y1="454" x2="478.61538461538464" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="478.61538461538464" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">2</text>
+  <line x1="523.2307692307693" y1="454" x2="523.2307692307693" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="523.2307692307693" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">4</text>
+  <line x1="567.8461538461538" y1="454" x2="567.8461538461538" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="567.8461538461538" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">6</text>
+  <line x1="612.4615384615385" y1="454" x2="612.4615384615385" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="612.4615384615385" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">8</text>
+  <line x1="657.0769230769231" y1="454" x2="657.0769230769231" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="657.0769230769231" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">10</text>
+  <line x1="701.6923076923076" y1="454" x2="701.6923076923076" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="701.6923076923076" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">12</text>
+  <circle cx="530.0625" cy="447" r="5.5" fill="var(--pcd-accent)"/>
+  <circle cx="530.0625" cy="459" r="5.5" fill="#9275be"/>
+  <text x="579" y="500" text-anchor="middle" font-size="18" fill="currentColor" font-weight="400">Estimated A coefficient (pp)</text>
+  <text x="579" y="523" text-anchor="middle" font-size="17" fill="currentColor" font-weight="400">Dots mark the two fits to the table</text>
+  <text x="724" y="398" text-anchor="end" font-size="16" fill="currentColor" font-weight="400">Distributions overlap</text>
 </g>
 <g data-svg-stage="1" display="none">
   <text x="24" y="38" text-anchor="start" font-size="31" fill="currentColor" font-weight="650">Flip A in one run</text>
@@ -255,24 +286,54 @@
   <text x="352" y="488" text-anchor="middle" font-size="20" fill="currentColor" font-weight="400">73.5</text>
   <text x="422" y="111" text-anchor="start" font-size="26" fill="var(--pcd-accent)" font-weight="650">Fit with B × C</text>
   <line x1="422" y1="120" x2="736" y2="120" stroke="#a9b5b8" stroke-width="2"/>
-  <text x="422" y="151" text-anchor="start" font-size="22" fill="currentColor" font-weight="650">MSE 1.85 pp²</text>
-  <text x="736" y="151" text-anchor="end" font-size="22" fill="currentColor" font-weight="650">A sum +2</text>
-  <text x="422" y="188" text-anchor="start" font-size="20" fill="currentColor" font-weight="400">Estimate ± standard error (pp)</text>
-  <text x="422" y="224" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">Intercept</text>
-  <text x="736" y="224" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">59.34 ± 0.34</text>
-  <text x="422" y="258" text-anchor="start" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
-  <text x="736" y="258" text-anchor="end" font-size="22" fill="var(--pcd-accent)" font-weight="650">4.30 ± 0.35</text>
-  <text x="422" y="292" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">B</text>
-  <text x="736" y="292" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">3.77 ± 0.34</text>
-  <text x="422" y="326" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">C</text>
-  <text x="736" y="326" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">2.03 ± 0.34</text>
-  <text x="422" y="360" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">D</text>
-  <text x="736" y="360" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">-0.11 ± 0.34</text>
-  <text x="422" y="394" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">B × C</text>
-  <text x="736" y="394" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">4.98 ± 0.34</text>
-  <line x1="422" y1="420" x2="736" y2="420" stroke="#a9b5b8" stroke-width="2"/>
-  <text x="422" y="453" text-anchor="start" font-size="22" fill="currentColor" font-weight="650">A without B × C</text>
-  <text x="736" y="453" text-anchor="end" font-size="22" fill="#9275be" font-weight="650">4.97 pp</text>
+  <text x="422" y="143" text-anchor="start" font-size="22" fill="currentColor" font-weight="650">MSE 1.85 pp²</text>
+  <text x="736" y="143" text-anchor="end" font-size="22" fill="currentColor" font-weight="650">A sum +2</text>
+  <text x="422" y="165" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">Estimate ± standard error (pp)</text>
+  <text x="422" y="187" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">Intercept</text>
+  <text x="736" y="187" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">59.34 ± 0.34</text>
+  <text x="422" y="207" text-anchor="start" font-size="18" fill="var(--pcd-accent)" font-weight="650">A</text>
+  <text x="736" y="207" text-anchor="end" font-size="18" fill="var(--pcd-accent)" font-weight="650">4.30 ± 0.35</text>
+  <text x="422" y="227" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">B</text>
+  <text x="736" y="227" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">3.77 ± 0.34</text>
+  <text x="422" y="247" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">C</text>
+  <text x="736" y="247" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">2.03 ± 0.34</text>
+  <text x="422" y="267" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">D</text>
+  <text x="736" y="267" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">-0.11 ± 0.34</text>
+  <text x="422" y="287" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">B × C</text>
+  <text x="736" y="287" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">4.98 ± 0.34</text>
+  <text x="422" y="302" text-anchor="start" font-size="17" fill="currentColor" font-weight="650">A without B × C</text>
+  <text x="736" y="302" text-anchor="end" font-size="17" fill="#9275be" font-weight="650">4.97 pp</text>
+  <line x1="422" y1="308" x2="736" y2="308" stroke="#a9b5b8" stroke-width="2"/>
+  <text x="422" y="332" text-anchor="start" font-size="21" fill="currentColor" font-weight="650">10,000 simulated campaigns</text>
+  <line x1="424" y1="349" x2="442" y2="349" stroke="var(--pcd-accent)" stroke-width="4"/>
+  <text x="448" y="355" text-anchor="start" font-size="18" fill="var(--pcd-accent)" font-weight="400">With B × C</text>
+  <line x1="579" y1="349" x2="597" y2="349" stroke="#9275be" stroke-width="4"/>
+  <text x="603" y="355" text-anchor="start" font-size="18" fill="#9275be" font-weight="400">Without B × C</text>
+  <text x="523.2307692307693" y="380" text-anchor="middle" font-size="18" fill="currentColor" font-weight="650">True value = 4</text>
+  <polygon points="489.77,454.00 489.77,453.97 495.35,453.97 495.35,453.77 500.92,453.77 500.92,453.17 506.50,453.17 506.50,450.86 512.08,450.86 512.08,445.62 517.65,445.62 517.65,433.61 523.23,433.61 523.23,416.06 528.81,416.06 528.81,399.11 534.38,399.11 534.38,391.10 539.96,391.10 539.96,395.97 545.54,395.97 545.54,411.49 551.12,411.49 551.12,427.94 556.69,427.94 556.69,441.72 562.27,441.72 562.27,449.80 567.85,449.80 567.85,452.60 573.42,452.60 573.42,453.67 579.00,453.67 579.00,453.90 584.58,453.90 584.58,453.97 590.15,453.97 590.15,454.00" fill="#9275be" fill-opacity=".19"/>
+  <polyline points="489.77,454.00 489.77,453.97 495.35,453.97 495.35,453.77 500.92,453.77 500.92,453.17 506.50,453.17 506.50,450.86 512.08,450.86 512.08,445.62 517.65,445.62 517.65,433.61 523.23,433.61 523.23,416.06 528.81,416.06 528.81,399.11 534.38,399.11 534.38,391.10 539.96,391.10 539.96,395.97 545.54,395.97 545.54,411.49 551.12,411.49 551.12,427.94 556.69,427.94 556.69,441.72 562.27,441.72 562.27,449.80 567.85,449.80 567.85,452.60 573.42,452.60 573.42,453.67 579.00,453.67 579.00,453.90 584.58,453.90 584.58,453.97 590.15,453.97 590.15,454.00" fill="none" stroke="#9275be" stroke-width="3"/>
+  <polygon points="473.04,454.00 473.04,453.97 478.62,453.97 478.62,453.83 484.19,453.83 484.19,453.43 489.77,453.43 489.77,451.73 495.35,451.73 495.35,448.19 500.92,448.19 500.92,437.48 506.50,437.48 506.50,421.77 512.08,421.77 512.08,404.72 517.65,404.72 517.65,393.01 523.23,393.01 523.23,393.57 528.81,393.57 528.81,405.98 534.38,405.98 534.38,422.63 539.96,422.63 539.96,437.25 545.54,437.25 545.54,447.53 551.12,447.53 551.12,452.13 556.69,452.13 556.69,453.33 562.27,453.33 562.27,453.80 567.85,453.80 567.85,453.97 573.42,453.97 573.42,454.00" fill="var(--pcd-accent)" fill-opacity=".19"/>
+  <polyline points="473.04,454.00 473.04,453.97 478.62,453.97 478.62,453.83 484.19,453.83 484.19,453.43 489.77,453.43 489.77,451.73 495.35,451.73 495.35,448.19 500.92,448.19 500.92,437.48 506.50,437.48 506.50,421.77 512.08,421.77 512.08,404.72 517.65,404.72 517.65,393.01 523.23,393.01 523.23,393.57 528.81,393.57 528.81,405.98 534.38,405.98 534.38,422.63 539.96,422.63 539.96,437.25 545.54,437.25 545.54,447.53 551.12,447.53 551.12,452.13 556.69,452.13 556.69,453.33 562.27,453.33 562.27,453.80 567.85,453.80 567.85,453.97 573.42,453.97 573.42,454.00" fill="none" stroke="var(--pcd-accent)" stroke-width="3"/>
+  <line x1="523.2307692307693" y1="384" x2="523.2307692307693" y2="454" stroke="currentColor" stroke-width="2"/>
+  <line x1="434.0" y1="454" x2="724.0" y2="454" stroke="#a9b5b8" stroke-width="1.5"/>
+  <line x1="434.0" y1="454" x2="434.0" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="434.0" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">0</text>
+  <line x1="478.61538461538464" y1="454" x2="478.61538461538464" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="478.61538461538464" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">2</text>
+  <line x1="523.2307692307693" y1="454" x2="523.2307692307693" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="523.2307692307693" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">4</text>
+  <line x1="567.8461538461538" y1="454" x2="567.8461538461538" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="567.8461538461538" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">6</text>
+  <line x1="612.4615384615385" y1="454" x2="612.4615384615385" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="612.4615384615385" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">8</text>
+  <line x1="657.0769230769231" y1="454" x2="657.0769230769231" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="657.0769230769231" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">10</text>
+  <line x1="701.6923076923076" y1="454" x2="701.6923076923076" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="701.6923076923076" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">12</text>
+  <circle cx="529.9797913950458" cy="447" r="5.5" fill="var(--pcd-accent)"/>
+  <circle cx="544.7948717948722" cy="459" r="5.5" fill="#9275be"/>
+  <text x="579" y="500" text-anchor="middle" font-size="18" fill="currentColor" font-weight="400">Estimated A coefficient (pp)</text>
+  <text x="579" y="523" text-anchor="middle" font-size="17" fill="currentColor" font-weight="400">Dots mark the two fits to the table</text>
 </g>
 <g data-svg-stage="2" display="none">
   <text x="24" y="38" text-anchor="start" font-size="31" fill="currentColor" font-weight="650">Flip A in two more runs</text>
@@ -397,24 +458,54 @@
   <text x="352" y="488" text-anchor="middle" font-size="20" fill="currentColor" font-weight="400">73.5</text>
   <text x="422" y="111" text-anchor="start" font-size="26" fill="var(--pcd-accent)" font-weight="650">Fit with B × C</text>
   <line x1="422" y1="120" x2="736" y2="120" stroke="#a9b5b8" stroke-width="2"/>
-  <text x="422" y="151" text-anchor="start" font-size="22" fill="currentColor" font-weight="650">MSE 1.57 pp²</text>
-  <text x="736" y="151" text-anchor="end" font-size="22" fill="currentColor" font-weight="650">A sum +6</text>
-  <text x="422" y="188" text-anchor="start" font-size="20" fill="currentColor" font-weight="400">Estimate ± standard error (pp)</text>
-  <text x="422" y="224" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">Intercept</text>
-  <text x="736" y="224" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">58.87 ± 0.34</text>
-  <text x="422" y="258" text-anchor="start" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
-  <text x="736" y="258" text-anchor="end" font-size="22" fill="var(--pcd-accent)" font-weight="650">4.62 ± 0.38</text>
-  <text x="422" y="292" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">B</text>
-  <text x="736" y="292" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">3.38 ± 0.32</text>
-  <text x="422" y="326" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">C</text>
-  <text x="736" y="326" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">1.86 ± 0.32</text>
-  <text x="422" y="360" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">D</text>
-  <text x="736" y="360" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">0.36 ± 0.34</text>
-  <text x="422" y="394" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">B × C</text>
-  <text x="736" y="394" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">4.73 ± 0.32</text>
-  <line x1="422" y1="420" x2="736" y2="420" stroke="#a9b5b8" stroke-width="2"/>
-  <text x="422" y="453" text-anchor="start" font-size="22" fill="currentColor" font-weight="650">A without B × C</text>
-  <text x="736" y="453" text-anchor="end" font-size="22" fill="#9275be" font-weight="650">5.48 pp</text>
+  <text x="422" y="143" text-anchor="start" font-size="22" fill="currentColor" font-weight="650">MSE 1.57 pp²</text>
+  <text x="736" y="143" text-anchor="end" font-size="22" fill="currentColor" font-weight="650">A sum +6</text>
+  <text x="422" y="165" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">Estimate ± standard error (pp)</text>
+  <text x="422" y="187" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">Intercept</text>
+  <text x="736" y="187" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">58.87 ± 0.34</text>
+  <text x="422" y="207" text-anchor="start" font-size="18" fill="var(--pcd-accent)" font-weight="650">A</text>
+  <text x="736" y="207" text-anchor="end" font-size="18" fill="var(--pcd-accent)" font-weight="650">4.62 ± 0.38</text>
+  <text x="422" y="227" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">B</text>
+  <text x="736" y="227" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">3.38 ± 0.32</text>
+  <text x="422" y="247" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">C</text>
+  <text x="736" y="247" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">1.86 ± 0.32</text>
+  <text x="422" y="267" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">D</text>
+  <text x="736" y="267" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">0.36 ± 0.34</text>
+  <text x="422" y="287" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">B × C</text>
+  <text x="736" y="287" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">4.73 ± 0.32</text>
+  <text x="422" y="302" text-anchor="start" font-size="17" fill="currentColor" font-weight="650">A without B × C</text>
+  <text x="736" y="302" text-anchor="end" font-size="17" fill="#9275be" font-weight="650">5.48 pp</text>
+  <line x1="422" y1="308" x2="736" y2="308" stroke="#a9b5b8" stroke-width="2"/>
+  <text x="422" y="332" text-anchor="start" font-size="21" fill="currentColor" font-weight="650">10,000 simulated campaigns</text>
+  <line x1="424" y1="349" x2="442" y2="349" stroke="var(--pcd-accent)" stroke-width="4"/>
+  <text x="448" y="355" text-anchor="start" font-size="18" fill="var(--pcd-accent)" font-weight="400">With B × C</text>
+  <line x1="579" y1="349" x2="597" y2="349" stroke="#9275be" stroke-width="4"/>
+  <text x="603" y="355" text-anchor="start" font-size="18" fill="#9275be" font-weight="400">Without B × C</text>
+  <text x="523.2307692307693" y="380" text-anchor="middle" font-size="18" fill="currentColor" font-weight="650">True value = 4</text>
+  <polygon points="495.35,454.00 495.35,453.70 500.92,453.70 500.92,453.17 506.50,453.17 506.50,452.00 512.08,452.00 512.08,447.79 517.65,447.79 517.65,440.05 523.23,440.05 523.23,428.51 528.81,428.51 528.81,416.53 534.38,416.53 534.38,406.35 539.96,406.35 539.96,401.31 545.54,401.31 545.54,401.01 551.12,401.01 551.12,414.69 556.69,414.69 556.69,426.91 562.27,426.91 562.27,438.25 567.85,438.25 567.85,446.96 573.42,446.96 573.42,450.80 579.00,450.80 579.00,452.83 584.58,452.83 584.58,453.67 590.15,453.67 590.15,453.83 595.73,453.83 595.73,453.97 601.31,453.97 601.31,454.00" fill="#9275be" fill-opacity=".19"/>
+  <polyline points="495.35,454.00 495.35,453.70 500.92,453.70 500.92,453.17 506.50,453.17 506.50,452.00 512.08,452.00 512.08,447.79 517.65,447.79 517.65,440.05 523.23,440.05 523.23,428.51 528.81,428.51 528.81,416.53 534.38,416.53 534.38,406.35 539.96,406.35 539.96,401.31 545.54,401.31 545.54,401.01 551.12,401.01 551.12,414.69 556.69,414.69 556.69,426.91 562.27,426.91 562.27,438.25 567.85,438.25 567.85,446.96 573.42,446.96 573.42,450.80 579.00,450.80 579.00,452.83 584.58,452.83 584.58,453.67 590.15,453.67 590.15,453.83 595.73,453.83 595.73,453.97 601.31,453.97 601.31,454.00" fill="none" stroke="#9275be" stroke-width="3"/>
+  <polygon points="467.46,454.00 467.46,453.97 473.04,453.97 473.04,453.87 478.62,453.87 478.62,453.30 484.19,453.30 484.19,452.50 489.77,452.50 489.77,449.83 495.35,449.83 495.35,442.79 500.92,442.79 500.92,432.58 506.50,432.58 506.50,421.57 512.08,421.57 512.08,408.69 517.65,408.69 517.65,401.95 523.23,401.95 523.23,403.12 528.81,403.12 528.81,408.55 534.38,408.55 534.38,422.40 539.96,422.40 539.96,434.81 545.54,434.81 545.54,444.02 551.12,444.02 551.12,449.13 556.69,449.13 556.69,452.13 562.27,452.13 562.27,453.43 567.85,453.43 567.85,453.83 573.42,453.83 573.42,453.90 579.00,453.90 579.00,453.97 584.58,453.97 584.58,454.00" fill="var(--pcd-accent)" fill-opacity=".19"/>
+  <polyline points="467.46,454.00 467.46,453.97 473.04,453.97 473.04,453.87 478.62,453.87 478.62,453.30 484.19,453.30 484.19,452.50 489.77,452.50 489.77,449.83 495.35,449.83 495.35,442.79 500.92,442.79 500.92,432.58 506.50,432.58 506.50,421.57 512.08,421.57 512.08,408.69 517.65,408.69 517.65,401.95 523.23,401.95 523.23,403.12 528.81,403.12 528.81,408.55 534.38,408.55 534.38,422.40 539.96,422.40 539.96,434.81 545.54,434.81 545.54,444.02 551.12,444.02 551.12,449.13 556.69,449.13 556.69,452.13 562.27,452.13 562.27,453.43 567.85,453.43 567.85,453.83 573.42,453.83 573.42,453.90 579.00,453.90 579.00,453.97 584.58,453.97 584.58,454.00" fill="none" stroke="var(--pcd-accent)" stroke-width="3"/>
+  <line x1="523.2307692307693" y1="384" x2="523.2307692307693" y2="454" stroke="currentColor" stroke-width="2"/>
+  <line x1="434.0" y1="454" x2="724.0" y2="454" stroke="#a9b5b8" stroke-width="1.5"/>
+  <line x1="434.0" y1="454" x2="434.0" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="434.0" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">0</text>
+  <line x1="478.61538461538464" y1="454" x2="478.61538461538464" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="478.61538461538464" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">2</text>
+  <line x1="523.2307692307693" y1="454" x2="523.2307692307693" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="523.2307692307693" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">4</text>
+  <line x1="567.8461538461538" y1="454" x2="567.8461538461538" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="567.8461538461538" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">6</text>
+  <line x1="612.4615384615385" y1="454" x2="612.4615384615385" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="612.4615384615385" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">8</text>
+  <line x1="657.0769230769231" y1="454" x2="657.0769230769231" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="657.0769230769231" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">10</text>
+  <line x1="701.6923076923076" y1="454" x2="701.6923076923076" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="701.6923076923076" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">12</text>
+  <circle cx="537.1082289803219" cy="447" r="5.5" fill="var(--pcd-accent)"/>
+  <circle cx="556.2867132867134" cy="459" r="5.5" fill="#9275be"/>
+  <text x="579" y="500" text-anchor="middle" font-size="18" fill="currentColor" font-weight="400">Estimated A coefficient (pp)</text>
+  <text x="579" y="523" text-anchor="middle" font-size="17" fill="currentColor" font-weight="400">Dots mark the two fits to the table</text>
 </g>
 <g data-svg-stage="3" display="none">
   <text x="24" y="38" text-anchor="start" font-size="31" fill="currentColor" font-weight="650">Flip A in three more runs</text>
@@ -545,24 +636,54 @@
   <text x="352" y="488" text-anchor="middle" font-size="20" fill="currentColor" font-weight="400">73.5</text>
   <text x="422" y="111" text-anchor="start" font-size="26" fill="var(--pcd-accent)" font-weight="650">Fit with B × C</text>
   <line x1="422" y1="120" x2="736" y2="120" stroke="#a9b5b8" stroke-width="2"/>
-  <text x="422" y="151" text-anchor="start" font-size="22" fill="currentColor" font-weight="650">MSE 2.22 pp²</text>
-  <text x="736" y="151" text-anchor="end" font-size="22" fill="currentColor" font-weight="650">A sum +12</text>
-  <text x="422" y="188" text-anchor="start" font-size="20" fill="currentColor" font-weight="400">Estimate ± standard error (pp)</text>
-  <text x="422" y="224" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">Intercept</text>
-  <text x="736" y="224" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">58.18 ± 0.67</text>
-  <text x="422" y="258" text-anchor="start" font-size="22" fill="var(--pcd-accent)" font-weight="650">A</text>
-  <text x="736" y="258" text-anchor="end" font-size="22" fill="var(--pcd-accent)" font-weight="650">5.53 ± 0.75</text>
-  <text x="422" y="292" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">B</text>
-  <text x="736" y="292" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">2.89 ± 0.42</text>
-  <text x="422" y="326" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">C</text>
-  <text x="736" y="326" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">2.01 ± 0.42</text>
-  <text x="422" y="360" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">D</text>
-  <text x="736" y="360" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">0.34 ± 0.37</text>
-  <text x="422" y="394" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">B × C</text>
-  <text x="736" y="394" text-anchor="end" font-size="22" fill="currentColor" font-weight="400">4.68 ± 0.42</text>
-  <line x1="422" y1="420" x2="736" y2="420" stroke="#a9b5b8" stroke-width="2"/>
-  <text x="422" y="453" text-anchor="start" font-size="22" fill="currentColor" font-weight="650">A without B × C</text>
-  <text x="736" y="453" text-anchor="end" font-size="22" fill="#9275be" font-weight="650">9.27 pp</text>
+  <text x="422" y="143" text-anchor="start" font-size="22" fill="currentColor" font-weight="650">MSE 2.22 pp²</text>
+  <text x="736" y="143" text-anchor="end" font-size="22" fill="currentColor" font-weight="650">A sum +12</text>
+  <text x="422" y="165" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">Estimate ± standard error (pp)</text>
+  <text x="422" y="187" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">Intercept</text>
+  <text x="736" y="187" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">58.18 ± 0.67</text>
+  <text x="422" y="207" text-anchor="start" font-size="18" fill="var(--pcd-accent)" font-weight="650">A</text>
+  <text x="736" y="207" text-anchor="end" font-size="18" fill="var(--pcd-accent)" font-weight="650">5.53 ± 0.75</text>
+  <text x="422" y="227" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">B</text>
+  <text x="736" y="227" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">2.89 ± 0.42</text>
+  <text x="422" y="247" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">C</text>
+  <text x="736" y="247" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">2.01 ± 0.42</text>
+  <text x="422" y="267" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">D</text>
+  <text x="736" y="267" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">0.34 ± 0.37</text>
+  <text x="422" y="287" text-anchor="start" font-size="18" fill="currentColor" font-weight="400">B × C</text>
+  <text x="736" y="287" text-anchor="end" font-size="18" fill="currentColor" font-weight="400">4.68 ± 0.42</text>
+  <text x="422" y="302" text-anchor="start" font-size="17" fill="currentColor" font-weight="650">A without B × C</text>
+  <text x="736" y="302" text-anchor="end" font-size="17" fill="#9275be" font-weight="650">9.27 pp</text>
+  <line x1="422" y1="308" x2="736" y2="308" stroke="#a9b5b8" stroke-width="2"/>
+  <text x="422" y="332" text-anchor="start" font-size="21" fill="currentColor" font-weight="650">10,000 simulated campaigns</text>
+  <line x1="424" y1="349" x2="442" y2="349" stroke="var(--pcd-accent)" stroke-width="4"/>
+  <text x="448" y="355" text-anchor="start" font-size="18" fill="var(--pcd-accent)" font-weight="400">With B × C</text>
+  <line x1="579" y1="349" x2="597" y2="349" stroke="#9275be" stroke-width="4"/>
+  <text x="603" y="355" text-anchor="start" font-size="18" fill="#9275be" font-weight="400">Without B × C</text>
+  <text x="523.2307692307693" y="380" text-anchor="middle" font-size="18" fill="currentColor" font-weight="650">True value = 4</text>
+  <polygon points="523.23,454.00 523.23,453.97 528.81,453.97 528.81,453.97 534.38,453.97 534.38,454.00 539.96,454.00 539.96,453.80 545.54,453.80 545.54,453.83 551.12,453.83 551.12,453.67 556.69,453.67 556.69,452.73 562.27,452.73 562.27,451.56 567.85,451.56 567.85,449.90 573.42,449.90 573.42,447.06 579.00,447.06 579.00,442.96 584.58,442.96 584.58,437.15 590.15,437.15 590.15,432.21 595.73,432.21 595.73,424.77 601.31,424.77 601.31,420.30 606.88,420.30 606.88,415.69 612.46,415.69 612.46,418.20 618.04,418.20 618.04,419.97 623.62,419.97 623.62,422.47 629.19,422.47 629.19,430.44 634.77,430.44 634.77,437.78 640.35,437.78 640.35,442.96 645.92,442.96 645.92,447.73 651.50,447.73 651.50,449.33 657.08,449.33 657.08,451.80 662.65,451.80 662.65,452.83 668.23,452.83 668.23,453.50 673.81,453.50 673.81,453.83 679.38,453.83 679.38,454.00 684.96,454.00 684.96,453.97 690.54,453.97 690.54,454.00 696.12,454.00 696.12,453.97 701.69,453.97 701.69,454.00" fill="#9275be" fill-opacity=".19"/>
+  <polyline points="523.23,454.00 523.23,453.97 528.81,453.97 528.81,453.97 534.38,453.97 534.38,454.00 539.96,454.00 539.96,453.80 545.54,453.80 545.54,453.83 551.12,453.83 551.12,453.67 556.69,453.67 556.69,452.73 562.27,452.73 562.27,451.56 567.85,451.56 567.85,449.90 573.42,449.90 573.42,447.06 579.00,447.06 579.00,442.96 584.58,442.96 584.58,437.15 590.15,437.15 590.15,432.21 595.73,432.21 595.73,424.77 601.31,424.77 601.31,420.30 606.88,420.30 606.88,415.69 612.46,415.69 612.46,418.20 618.04,418.20 618.04,419.97 623.62,419.97 623.62,422.47 629.19,422.47 629.19,430.44 634.77,430.44 634.77,437.78 640.35,437.78 640.35,442.96 645.92,442.96 645.92,447.73 651.50,447.73 651.50,449.33 657.08,449.33 657.08,451.80 662.65,451.80 662.65,452.83 668.23,452.83 668.23,453.50 673.81,453.50 673.81,453.83 679.38,453.83 679.38,454.00 684.96,454.00 684.96,453.97 690.54,453.97 690.54,454.00 696.12,454.00 696.12,453.97 701.69,453.97 701.69,454.00" fill="none" stroke="#9275be" stroke-width="3"/>
+  <polygon points="439.58,454.00 439.58,453.90 445.15,453.90 445.15,454.00 450.73,454.00 450.73,453.60 456.31,453.60 456.31,453.13 461.88,453.13 461.88,452.77 467.46,452.77 467.46,452.00 473.04,452.00 473.04,450.63 478.62,450.63 478.62,448.09 484.19,448.09 484.19,445.39 489.77,445.39 489.77,440.75 495.35,440.75 495.35,436.85 500.92,436.85 500.92,431.98 506.50,431.98 506.50,425.37 512.08,425.37 512.08,423.17 517.65,423.17 517.65,420.93 523.23,420.93 523.23,420.53 528.81,420.53 528.81,423.17 534.38,423.17 534.38,426.21 539.96,426.21 539.96,430.94 545.54,430.94 545.54,436.28 551.12,436.28 551.12,441.49 556.69,441.49 556.69,445.69 562.27,445.69 562.27,448.79 567.85,448.79 567.85,450.90 573.42,450.90 573.42,451.73 579.00,451.73 579.00,452.90 584.58,452.90 584.58,453.43 590.15,453.43 590.15,453.80 595.73,453.80 595.73,454.00 601.31,454.00 601.31,453.93 606.88,453.93 606.88,453.97 612.46,453.97 612.46,454.00" fill="var(--pcd-accent)" fill-opacity=".19"/>
+  <polyline points="439.58,454.00 439.58,453.90 445.15,453.90 445.15,454.00 450.73,454.00 450.73,453.60 456.31,453.60 456.31,453.13 461.88,453.13 461.88,452.77 467.46,452.77 467.46,452.00 473.04,452.00 473.04,450.63 478.62,450.63 478.62,448.09 484.19,448.09 484.19,445.39 489.77,445.39 489.77,440.75 495.35,440.75 495.35,436.85 500.92,436.85 500.92,431.98 506.50,431.98 506.50,425.37 512.08,425.37 512.08,423.17 517.65,423.17 517.65,420.93 523.23,420.93 523.23,420.53 528.81,420.53 528.81,423.17 534.38,423.17 534.38,426.21 539.96,426.21 539.96,430.94 545.54,430.94 545.54,436.28 551.12,436.28 551.12,441.49 556.69,441.49 556.69,445.69 562.27,445.69 562.27,448.79 567.85,448.79 567.85,450.90 573.42,450.90 573.42,451.73 579.00,451.73 579.00,452.90 584.58,452.90 584.58,453.43 590.15,453.43 590.15,453.80 595.73,453.80 595.73,454.00 601.31,454.00 601.31,453.93 606.88,453.93 606.88,453.97 612.46,453.97 612.46,454.00" fill="none" stroke="var(--pcd-accent)" stroke-width="3"/>
+  <line x1="523.2307692307693" y1="384" x2="523.2307692307693" y2="454" stroke="currentColor" stroke-width="2"/>
+  <line x1="434.0" y1="454" x2="724.0" y2="454" stroke="#a9b5b8" stroke-width="1.5"/>
+  <line x1="434.0" y1="454" x2="434.0" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="434.0" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">0</text>
+  <line x1="478.61538461538464" y1="454" x2="478.61538461538464" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="478.61538461538464" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">2</text>
+  <line x1="523.2307692307693" y1="454" x2="523.2307692307693" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="523.2307692307693" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">4</text>
+  <line x1="567.8461538461538" y1="454" x2="567.8461538461538" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="567.8461538461538" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">6</text>
+  <line x1="612.4615384615385" y1="454" x2="612.4615384615385" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="612.4615384615385" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">8</text>
+  <line x1="657.0769230769231" y1="454" x2="657.0769230769231" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="657.0769230769231" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">10</text>
+  <line x1="701.6923076923076" y1="454" x2="701.6923076923076" y2="459" stroke="#a9b5b8" stroke-width="1"/>
+  <text x="701.6923076923076" y="478" text-anchor="middle" font-size="16" fill="currentColor" font-weight="400">12</text>
+  <circle cx="557.25" cy="447" r="5.5" fill="var(--pcd-accent)"/>
+  <circle cx="640.6807692307693" cy="459" r="5.5" fill="#9275be"/>
+  <text x="579" y="500" text-anchor="middle" font-size="18" fill="currentColor" font-weight="400">Estimated A coefficient (pp)</text>
+  <text x="579" y="523" text-anchor="middle" font-size="17" fill="currentColor" font-weight="400">Dots mark the two fits to the table</text>
 </g>
 <g data-svg-stage="4" display="none">
   <text x="24" y="42" text-anchor="start" font-size="32" fill="currentColor" font-weight="650">Separate uncertainty from bias</text>
