@@ -30,7 +30,7 @@ export function safeSvgAttribute(name: string, value: string): boolean {
   if (name === "data-svg-stage") return /^(?:[0-9]|10)$/u.test(value);
   if (name === "data-stage-note") return value === "true";
   if (name === "data-stage-motion") return /^(stir|warm|clock|deplete|sample|spray|evaporate|transfer|esi-drop|esi-vapor|esi-ion|liquid|particle|feed|measure-focus|measure-trace|slice-sweep|slice-low|slice-high|factor-column|stage-note)$/u.test(value);
-  if (name === "data-teaching-factorial") return value === "true";
+  if (name === "data-teaching-factorial") return value === "true" || value === "balance";
   if (name === "data-pair-reveal") return value === "true";
   if (name === "data-pair-points") return value === "selected" || value === "context";
   if (name === "data-teaching-tilt") return /^-?\d{1,4},-?\d{1,4}$/u.test(value);

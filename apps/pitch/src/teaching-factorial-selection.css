@@ -1,4 +1,6 @@
 .pcd-factorial-selection {
+  --pcd-factorial-imbalance: #b86126;
+  --pcd-factorial-coupling: #9275be;
   width: 100%;
   max-height: 62vh;
   overflow: auto;
@@ -40,22 +42,50 @@
   overflow: auto;
 }
 
-.reveal .pcd-factorial-runs table {
+.reveal .slides .pcd-factorial-selection .pcd-factorial-runs table {
   width: 100%;
-  font-size: .96em;
+  table-layout: fixed;
+  font-size: 17px;
   border-collapse: separate;
   border-spacing: 0;
   font-variant-numeric: tabular-nums;
 }
 
-.reveal .pcd-factorial-runs :is(td, th) {
-  padding: .15em .25em;
+.reveal .slides .pcd-factorial-selection .pcd-factorial-runs :is(td, th) {
+  padding: .12em .18em;
   text-align: center;
-  font-size: inherit;
+  font-size: 17px;
+  line-height: 1.15;
+}
+
+.pcd-factorial-runs tbody tr {
+  cursor: pointer;
+}
+
+.pcd-factorial-runs tbody tr:not(:has(input:checked)) > :not(:first-child) {
+  opacity: .68;
+  text-decoration: line-through;
 }
 
 .pcd-factorial-runs tr:has(input:checked) {
   background: color-mix(in srgb, currentColor 8%, transparent);
+}
+
+.reveal .pcd-factorial-runs :is(thead, tfoot) :is(td, th) {
+  position: sticky;
+  background: var(--pcd-panel-background);
+  z-index: 1;
+}
+
+.pcd-factorial-runs thead th { top: 0; }
+.pcd-factorial-runs tfoot :is(th, td) { bottom: 0; font-weight: 700; }
+
+.reveal .pcd-factorial-runs [data-unbalanced] {
+  background: color-mix(in srgb, var(--pcd-factorial-imbalance) 34%, var(--pcd-panel-background));
+}
+
+.pcd-factorial-runs thead [data-coupled] {
+  box-shadow: inset 0 -3px var(--pcd-factorial-coupling);
 }
 
 .pcd-factorial-runs input {
@@ -84,12 +114,59 @@
   font-weight: 700;
 }
 
+.reveal .pcd-factorial-report h3 {
+  margin: .65em 0 .25em;
+  font-size: 1.15em;
+}
+
+.pcd-factorial-pairs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .35em;
+}
+
+.pcd-factorial-pairs > div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: .3em;
+  align-items: baseline;
+  padding: .3em .55em;
+  border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+  border-radius: .3em;
+}
+
+.pcd-factorial-pairs dt { margin: 0; }
+.pcd-factorial-pairs dd { font-variant-numeric: tabular-nums; }
+
+.pcd-factorial-pairs > [data-coupled] {
+  border-color: var(--pcd-factorial-coupling);
+  background: color-mix(in srgb, var(--pcd-factorial-coupling) 30%, transparent);
+  font-weight: 700;
+}
+
+.reveal .pcd-factorial-report .pcd-factorial-hint {
+  margin-top: .5em;
+  padding: 0;
+  background: none;
+  font-size: .9em;
+}
+
 @media (max-width: 720px) and (orientation: portrait) {
+  .pcd-factorial-selection {
+    max-height: 78vh;
+  }
+
   .pcd-factorial-columns {
     grid-template-columns: 1fr;
   }
 
   .pcd-factorial-runs {
-    max-height: 24vh;
+    max-height: 50vh;
   }
+
+  .reveal .slides .pcd-factorial-selection .pcd-factorial-runs :is(td, th) {
+    font-size: 15px;
+  }
+
+  .pcd-factorial-report { grid-row: 1; }
 }

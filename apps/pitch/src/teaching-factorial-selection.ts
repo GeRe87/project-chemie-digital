@@ -44,10 +44,13 @@ function sign(value: number) {
 }
 
 export function mountTeachingFactorialSelection(svg: SVGSVGElement): () => void {
-  if (svg.getAttribute("data-teaching-factorial") !== "true") return () => {};
+  const mode = svg.getAttribute("data-teaching-factorial");
+  if (mode !== "true" && mode !== "balance") return () => {};
+  const balanceOnly = mode === "balance";
   const document = svg.ownerDocument;
   const panel = document.createElement("div");
   panel.className = "pcd-factorial-selection";
+  panel.dataset.presentationInteractive = "true";
   const controls = panel.appendChild(document.createElement("div"));
   controls.className = "pcd-factorial-controls";
   const count = controls.appendChild(document.createElement("b"));
@@ -67,6 +70,7 @@ export function mountTeachingFactorialSelection(svg: SVGSVGElement): () => void 
     cell.scope = "col";
     cell.textContent = name;
   }
+  const headers = Array.from(header.cells).slice(2);
   const body = table.createTBody();
   const inputs = factorialRuns.map((run, i) => {
     const row = body.insertRow();
@@ -78,16 +82,37 @@ export function mountTeachingFactorialSelection(svg: SVGSVGElement): () => void 
     label.scope = "row";
     label.textContent = String(i + 1);
     for (const value of run) row.insertCell().textContent = sign(value);
+    row.addEventListener("click", event => {
+      if (event.target !== input) input.click();
+    });
     return input;
   });
+  const totals = table.createTFoot().insertRow();
+  const totalsLabel = totals.appendChild(document.createElement("th"));
+  totalsLabel.scope = "row";
+  totalsLabel.colSpan = 2;
+  totalsLabel.textContent = "Sum";
+  const sumCells = FACTORS.map(() => totals.insertCell());
 
   const report = columns.appendChild(document.createElement("div"));
   report.className = "pcd-factorial-report";
   const verdict = report.appendChild(document.createElement("p"));
   verdict.setAttribute("role", "status");
+  const pairHeading = report.appendChild(document.createElement("h3"));
+  pairHeading.textContent = "Pairwise product sums";
+  const pairs = report.appendChild(document.createElement("dl"));
+  pairs.className = "pcd-factorial-pairs";
+  const pairCells = PAIRS.map(([a, b]) => {
+    const item = pairs.appendChild(document.createElement("div"));
+    item.appendChild(document.createElement("dt")).textContent = FACTORS[a] + " · " + FACTORS[b];
+    return item.appendChild(document.createElement("dd"));
+  });
+  const hint = report.appendChild(document.createElement("p"));
+  hint.className = "pcd-factorial-hint";
+  hint.textContent = "Amber: unbalanced column. Purple: nonzero pair sum.";
   const list = report.appendChild(document.createElement("dl"));
-  const values = ["Column sums", "Main-effects dot products", "Main-effects rank",
-    "Main effects vs. two-factor terms", "Exact two-factor aliases"].map(label => {
+  const values = (balanceOnly ? [] : ["Main-effects rank",
+    "Main effects vs. two-factor terms", "Exact two-factor aliases"]).map(label => {
     list.appendChild(document.createElement("dt")).textContent = label;
     return list.appendChild(document.createElement("dd"));
   });
@@ -95,21 +120,38 @@ export function mountTeachingFactorialSelection(svg: SVGSVGElement): () => void 
   function refresh() {
     const rows = factorialRuns.filter((_, i) => inputs[i].checked);
     const { sums, mainDots, mainPairDots, aliases, rank, solved } = inspectFactorialSelection(rows);
+    const balanced = sums.every(value => value === 0);
+    const orthogonal = mainDots.every(({ value }) => value === 0);
+    const meetsGoal = balanceOnly ? rows.length === 8 && balanced && orthogonal : solved;
     count.textContent = String(rows.length) + " / 16 kept";
-    verdict.dataset.solved = String(solved);
-    verdict.textContent = solved ? "Eight runs meet the screening goal." : "Keep eight runs and check the design.";
-    const nonzero = (dots: typeof mainDots) => dots.filter(({ value }) => value !== 0);
-    const summary = (dots: typeof mainDots) => {
-      const conflicts = nonzero(dots);
-      return conflicts.length
-        ? conflicts.length + " nonzero · " + conflicts[0].name + " = " + conflicts[0].value
-        : "All zero";
-    };
-    values[0].textContent = rows.length ? FACTORS.map((name, i) => name + " " + sums[i]).join(" · ") : "—";
-    values[1].textContent = rows.length ? summary(mainDots) : "—";
-    values[2].textContent = rows.length ? rank + " / 5 (including intercept)" : "—";
-    values[3].textContent = rows.length ? summary(mainPairDots) : "—";
-    values[4].textContent = rows.length ? aliases.join(" · ") || "None" : "—";
+    verdict.dataset.solved = String(meetsGoal);
+    verdict.textContent = !rows.length ? "Keep at least one run to check the plan."
+      : meetsGoal ? (balanceOnly ? "Eight runs pass both checks." : "Eight runs meet the screening goal.")
+      : balanced && orthogonal ? "Both checks pass. Can you reach eight runs?"
+      : "Aim for eight runs with all totals at zero.";
+    const signed = (value: number) => !rows.length ? "—"
+      : value === 0 ? "0" : (value > 0 ? "+" : "−") + Math.abs(value);
+    const coupled = new Set(PAIRS.flatMap((pair, i) => mainDots[i].value === 0 ? [] : pair));
+    for (const [i, header] of headers.entries()) {
+      header.toggleAttribute("data-unbalanced", sums[i] !== 0);
+      header.toggleAttribute("data-coupled", coupled.has(i));
+      header.title = [sums[i] !== 0 ? "Unbalanced" : "", coupled.has(i) ? "Nonzero pair sum" : ""]
+        .filter(Boolean).join(" · ");
+      sumCells[i].textContent = signed(sums[i]);
+      sumCells[i].toggleAttribute("data-unbalanced", sums[i] !== 0);
+    }
+    for (const [i, cell] of pairCells.entries()) {
+      const { value } = mainDots[i];
+      cell.textContent = signed(value);
+      cell.parentElement!.toggleAttribute("data-coupled", value !== 0);
+    }
+    if (!balanceOnly) {
+      values[0].textContent = rows.length ? rank + " / 5 (including intercept)" : "—";
+      const conflicts = mainPairDots.filter(({ value }) => value !== 0);
+      values[1].textContent = !rows.length ? "—" : conflicts.length
+        ? conflicts.length + " nonzero · " + conflicts[0].name + " = " + conflicts[0].value : "All zero";
+      values[2].textContent = rows.length ? aliases.join(" · ") || "None" : "—";
+    }
   }
   for (const input of inputs) input.addEventListener("change", refresh);
   reset.addEventListener("click", () => {

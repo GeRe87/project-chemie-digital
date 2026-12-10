@@ -37,7 +37,7 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l11-original-reactor-screening" ;
         dct:title "Original reactor screening illustrations and hypothetical contrasts"@en ;
-        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-media-budget, ex:l11-media-plan, ex:l11-media-balance, ex:l11-scene-balance-rules, ex:l11-media-balance-rules, ex:l11-scene-orthogonality, ex:l11-media-orthogonality, ex:l11-scene-design-checklist, ex:l11-media-design-checklist .
+        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-media-budget, ex:l11-media-plan, ex:l11-media-balance, ex:l11-scene-balance-rules, ex:l11-media-balance-rules, ex:l11-scene-orthogonality, ex:l11-media-orthogonality, ex:l11-scene-design-checklist, ex:l11-media-design-checklist, ex:l11-scene-select-runs, ex:l11-media-select-runs .
 
     ex:l11-heading-opening a cd:Interpretation ;
         cd:authoredResource true ;
@@ -147,5 +147,18 @@
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/design-checklist.svg"^^xsd:anyURI .
+
+
+    ex:l11-heading-select-runs a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Can we keep just eight runs?"@en ;
+        cd:body "Can we keep just eight runs?"@en .
+
+    ex:l11-media-select-runs a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "The full sixteen-run reactor plan has temperature, reaction time, pH and oxidant dose at low and high levels. In the interactive table, uncheck a row to remove that run from the calculations. The four factor-column sums and six pairwise product sums update immediately."@en ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/select-runs.svg"^^xsd:anyURI .
 
 }

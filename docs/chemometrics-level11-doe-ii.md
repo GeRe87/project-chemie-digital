@@ -13,6 +13,7 @@ The reactor study asks whether a smaller design can still answer the screening q
 | What makes a useful design matrix? | Recall the two regression requirements from DOE I and add balance around the factor range midpoint. |
 | Can balanced columns still move together? | Change the pairing of A and B while retaining their balance. Compare coefficient estimates and check orthogonality. |
 | Four checks for a design matrix | Revisit the illustrated checklist and add pairwise orthogonality. |
+| Can we keep just eight runs? | Select runs from the full plan and track column sums and pairwise product sums. |
 
 ## Local preview
 
