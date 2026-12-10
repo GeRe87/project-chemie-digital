@@ -140,7 +140,7 @@
         cd:position 5 ;
         cd:selectionPath "cd:body" ;
         cd:selectsResource ex:l11-answer-balance ;
-        cd:revealAtStage 5 ;
+        cd:revealAtStage 4 ;
         cd:revealOn ex:l11-media-balance .
 
     ex:l11-scene-balance a cd:SceneDefinition ;
@@ -148,6 +148,6 @@
         cd:focusConcept ex:l11-topic ;
         cd:hasSceneItem ex:l11-item-balance-heading, ex:l11-item-balance-media, ex:l11-item-balance-reference, ex:l11-item-balance-question, ex:l11-item-balance-answer ;
         cd:hasSource ex:l11-source-teaching, ex:l10-source-3 ;
-        cd:narration "Start with the sixteen rows and fit the intercept, A through D, and B × C. The simulated reactor really has a reaction-time by pH interaction. Change A from low to high in run 1 and replace its response with a new simulated measurement. Repeat with runs 3 and 7, then 9, 11 and 15. Keep the other responses. Refit all six coefficients each time and compare the residual MSE and slope standard errors. At each stage, keep its plan fixed and simulate 10,000 campaigns. Fit each campaign with and without B × C. The line at four marks the true temperature coefficient. Each coloured dot marks the estimate from the single campaign in the table for its corresponding model. At the end, compare the design-based standard error and expected bias at a fixed run standard deviation of two percentage points. OLS remains unbiased for this correctly specified model. In this example the uneven allocation lets the omitted B × C term shift the fitted temperature coefficient when we fit main effects alone."@en ;
+        cd:narration "Fit the intercept and the four main effects to the sixteen runs. Switch A from low to high in run 1 and replace its response with a new simulated measurement. Repeat with runs 3 and 7, then 9, 11 and 15. Keep the other responses. In each stage, hold the new plan fixed and simulate 10,000 campaigns. The line at four marks the true temperature coefficient. The dot marks the estimate from the table. The distribution gets wider as the plan becomes less balanced. The final chart compares the standard errors at the same measurement noise."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 }
