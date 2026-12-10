@@ -118,10 +118,6 @@ html:not(.print-pdf) .reveal .slides section[data-composition] > [data-authored-
   max-width: none;
   margin-inline: 0;
 }
-html:not(.print-pdf) [data-authored-footer]
-  > [data-teaching-content-role][aria-hidden="true"] {
-  display: none !important;
-}
 .reveal .slides section[data-composition] .pcd-slide-footer > .pcd-footer-observation {
   box-sizing: border-box;
   width: 100%;
