@@ -290,7 +290,7 @@
         cd:focusConcept ex:l11-topic ;
         cd:hasSceneItem ex:l11-item-construct-eight-plans-heading, ex:l11-item-construct-eight-plans-media ;
         cd:hasSource ex:l11-source-teaching ;
-        cd:narration "Start by fixing two runs in every A–B cell. Count C-high runs in those cells. With row and column totals of two, the first cell can contain zero, one or two and this fixes the other counts. Two patterns fix C within each cell and force both levels of D. The remaining pattern gives two C slices with all four A–B settings on each. On the first slice, the two high-D cells make either a stripe or a checkerboard. To cancel the products with A and B, a stripe must reverse on the second slice, while either checkerboard is allowed. Count the resulting two, four and four plans."@en ;
+        cd:narration "Calculate the product of A, B and C in each row and keep the eight that match D. The four main-effect columns stay balanced and pairwise orthogonal. Show the intercept and construct the eleven interaction columns. Match the sign patterns in the two-factor terms first, then compare the main effects with the three-factor terms. Each main effect matches its complementary three-factor term, and the intercept matches ABCD. Focus on D and ABC. Even if both contribute, the reduced plan only estimates their combined contribution."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
 }

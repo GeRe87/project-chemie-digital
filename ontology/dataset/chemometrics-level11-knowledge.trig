@@ -164,12 +164,12 @@
 
     ex:l11-heading-construct-eight-plans a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "How can we build all ten eight-run plans?"@en ;
-        cd:body "How can we build all ten eight-run plans?"@en .
+        skos:prefLabel "What do we give up when we keep eight runs?"@en ;
+        cd:body "What do we give up when we keep eight runs?"@en .
 
     ex:l11-media-construct-eight-plans a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Six stages construct every balanced, pairwise orthogonal eight-run plan. Each A–B combination occurs twice. The four counts of C-high runs form a two-by-two table with row and column totals of two. There are three patterns. Two have C fixed by A and B, which forces one run at each D level and gives two plans. The third pattern uses each A–B–C combination once. On each C slice, two of four D settings are high. There are six patterns for the first slice. Four stripes force a complementary second slice and two checkerboards allow either second checkerboard. This gives eight additional plans, for ten in total."@en ;
+        cd:alternativeText "Five stages illustrate one eight-run fraction of the full four-factor reactor plan. Keep the eight rows where D equals the product of A, B and C. The reduced table shows the intercept, four main effects and all eleven interaction columns. Animated matching colours group identical columns. AB matches CD, AC matches BD, and AD matches BC. Each main-effect column matches its complementary three-factor interaction. The intercept matches ABCD. The last stage shows that the coefficients of D and ABC contribute through the same column and can only be estimated together."@en ;
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/construct-eight-plans.svg"^^xsd:anyURI .
