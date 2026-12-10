@@ -130,7 +130,7 @@
 
     ex:l11-media-orthogonality a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "Four stages show a continuous sixteen-run table and the joint distribution of the estimated A and B coefficients. Both columns keep eight minus and eight plus settings. After changing B in runs 2 and 3, then in runs 6 and 7, then in runs 10 and 11, the row-product sum rises from zero to four to eight to twelve. In the last plan, fourteen rows have matching signs and two have opposite signs. The cloud of repeated estimates becomes wider and slopes downwards. At the same measurement noise, the standard error for each coefficient rises from 0.50 to 0.76 percentage points."@en ;
+        cd:alternativeText "Four stages show a continuous sixteen-run table and the joint distribution of the estimated A and B coefficients. Both columns keep eight minus and eight plus settings. After changing B in runs 2 and 3, then in runs 6 and 7, then in runs 10 and 11, the row-product sum rises from zero to four to eight to twelve. In the last plan, fourteen rows have matching signs and two have opposite signs. The cloud of repeated estimates becomes wider and slopes downwards. At the same measurement noise, the standard error for each coefficient rises from 0.50 to 0.76 percentage points. The final comparison chart pairs the loss of opposite settings in the table with the increase in plan standard error, about fifty percent from the first to the last plan."@en ;
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/orthogonality.svg"^^xsd:anyURI .
