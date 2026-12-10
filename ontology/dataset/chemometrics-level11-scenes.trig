@@ -268,4 +268,29 @@
         cd:narration "Start with the sixteen corner runs in standard order. All four column sums and six pairwise product sums are zero. Uncheck a run to take it out of both calculations. Watch which columns lose balance and which pairs lose orthogonality. Try to keep eight runs while bringing every displayed total back to zero. Of the 12,870 ways to choose eight runs, ten pass both checks."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
+
+    ex:l11-item-construct-eight-plans-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-construct-eight-plans .
+
+    ex:l11-item-construct-eight-plans-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-media-construct-eight-plans .
+
+    ex:l11-scene-construct-eight-plans a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-construct-eight-plans-heading, ex:l11-item-construct-eight-plans-media ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:narration "Start by fixing two runs in every A–B cell. Count C-high runs in those cells. With row and column totals of two, the first cell can contain zero, one or two and this fixes the other counts. Two patterns fix C within each cell and force both levels of D. The remaining pattern gives two C slices with all four A–B settings on each. On the first slice, the two high-D cells make either a stripe or a checkerboard. To cancel the products with A and B, a stripe must reverse on the second slice, while either checkerboard is allowed. Count the resulting two, four and four plans."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+
 }

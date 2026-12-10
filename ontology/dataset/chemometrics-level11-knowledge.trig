@@ -37,7 +37,7 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l11-original-reactor-screening" ;
         dct:title "Original reactor screening illustrations and hypothetical contrasts"@en ;
-        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-media-budget, ex:l11-media-plan, ex:l11-media-balance, ex:l11-scene-balance-rules, ex:l11-media-balance-rules, ex:l11-scene-orthogonality, ex:l11-media-orthogonality, ex:l11-scene-design-checklist, ex:l11-media-design-checklist, ex:l11-scene-select-runs, ex:l11-media-select-runs .
+        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-media-budget, ex:l11-media-plan, ex:l11-media-balance, ex:l11-scene-balance-rules, ex:l11-media-balance-rules, ex:l11-scene-orthogonality, ex:l11-media-orthogonality, ex:l11-scene-design-checklist, ex:l11-media-design-checklist, ex:l11-scene-select-runs, ex:l11-media-select-runs, ex:l11-scene-construct-eight-plans, ex:l11-media-construct-eight-plans .
 
     ex:l11-heading-opening a cd:Interpretation ;
         cd:authoredResource true ;
@@ -160,5 +160,18 @@
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/select-runs.svg"^^xsd:anyURI .
+
+
+    ex:l11-heading-construct-eight-plans a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "How can we build all ten eight-run plans?"@en ;
+        cd:body "How can we build all ten eight-run plans?"@en .
+
+    ex:l11-media-construct-eight-plans a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Six stages construct every balanced, pairwise orthogonal eight-run plan. Each A–B combination occurs twice. The four counts of C-high runs form a two-by-two table with row and column totals of two. There are three patterns. Two have C fixed by A and B, which forces one run at each D level and gives two plans. The third pattern uses each A–B–C combination once. On each C slice, two of four D settings are high. There are six patterns for the first slice. Four stripes force a complementary second slice and two checkerboards allow either second checkerboard. This gives eight additional plans, for ten in total."@en ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/construct-eight-plans.svg"^^xsd:anyURI .
 
 }
