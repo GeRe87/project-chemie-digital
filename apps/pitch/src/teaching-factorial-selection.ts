@@ -136,7 +136,7 @@ export function mountTeachingFactorialSelection(svg: SVGSVGElement): () => void 
     count.textContent = String(rows.length) + " / 16 kept";
     const healthy = rows.length > 0 && balanced && orthogonal;
     verdict.dataset.state = meetsGoal ? "solved" : healthy ? "balanced" : rows.length ? "warning" : "empty";
-    face.textContent = healthy ? "☺" : rows.length ? "☹" : "–";
+    face.textContent = healthy ? "😃" : rows.length ? "🙁" : "–";
     verdictText.textContent = !rows.length ? "Keep at least one run to check the plan."
       : meetsGoal ? (balanceOnly ? "Eight runs pass both checks." : "Eight runs meet the screening goal.")
       : balanced && orthogonal ? "Both checks pass. Can you reach eight runs?"

@@ -1,6 +1,9 @@
 .pcd-factorial-selection {
-  --pcd-factorial-imbalance: #b86126;
-  --pcd-factorial-coupling: #9275be;
+  --pcd-factorial-imbalance: #ffad37;
+  --pcd-factorial-coupling: #c99aff;
+  --pcd-factorial-high: #28ead3;
+  --pcd-factorial-low: #8eb3ff;
+  --pcd-factorial-ink: #122030;
   --pcd-factorial-surface: color-mix(in srgb, currentColor 5%, var(--pcd-panel-background));
   --pcd-factorial-border: color-mix(in srgb, currentColor 22%, transparent);
   width: 100%;
@@ -38,8 +41,8 @@
   justify-self: start;
   border-radius: 999px;
   padding: .25em .65em;
-  color: var(--pcd-accent);
-  background: color-mix(in srgb, var(--pcd-accent) 15%, transparent);
+  color: var(--pcd-factorial-ink);
+  background: var(--pcd-factorial-high);
   font-variant-numeric: tabular-nums;
 }
 
@@ -97,15 +100,17 @@
   display: inline-block;
   min-width: 2em;
   border-radius: .25em;
-  background: color-mix(in srgb, var(--pcd-factorial-coupling) 17%, transparent);
-  font-weight: 600;
+  color: var(--pcd-factorial-ink);
+  background: var(--pcd-factorial-low);
+  font-weight: 750;
 }
 
 .pcd-factorial-code[data-level="high"] {
-  background: color-mix(in srgb, var(--pcd-accent) 16%, transparent);
+  background: var(--pcd-factorial-high);
 }
 
 .pcd-factorial-runs tr:not(:has(input:checked)) .pcd-factorial-code {
+  color: inherit;
   background: transparent;
   text-decoration: inherit;
 }
@@ -128,11 +133,12 @@
 }
 
 .reveal .pcd-factorial-runs [data-unbalanced] {
-  background: color-mix(in srgb, var(--pcd-factorial-imbalance) 34%, var(--pcd-panel-background));
+  color: var(--pcd-factorial-ink);
+  background: var(--pcd-factorial-imbalance);
 }
 
 .pcd-factorial-runs thead [data-coupled] {
-  box-shadow: inset 0 -3px var(--pcd-factorial-coupling);
+  box-shadow: inset 0 -4px var(--pcd-factorial-coupling);
 }
 
 .pcd-factorial-runs input {
@@ -146,16 +152,16 @@
 }
 
 .pcd-factorial-verdict {
-  --pcd-factorial-status: var(--pcd-accent);
+  --pcd-factorial-status: #61ee9e;
   display: flex;
-  min-height: 2.45em;
-  gap: .55em;
+  min-height: 3.25em;
+  gap: .7em;
   align-items: center;
   box-sizing: border-box;
-  padding: .35em .6em;
-  border: 1px solid color-mix(in srgb, var(--pcd-factorial-status) 50%, transparent);
+  padding: .25em .6em;
+  border: 1px solid var(--pcd-factorial-status);
   border-radius: .45em;
-  background: color-mix(in srgb, var(--pcd-factorial-status) 12%, var(--pcd-panel-background));
+  background: color-mix(in srgb, var(--pcd-factorial-status) 23%, var(--pcd-panel-background));
 }
 
 .pcd-factorial-verdict[data-state="warning"] {
@@ -172,12 +178,14 @@
 
 .pcd-factorial-face {
   display: grid;
-  flex: 0 0 1.55em;
-  height: 1.55em;
+  flex: 0 0 1.23em;
+  height: 1.23em;
   place-items: center;
   border-radius: 50%;
-  background: color-mix(in srgb, var(--pcd-factorial-status) 28%, transparent);
-  font-size: 1.1em;
+  color: var(--pcd-factorial-ink);
+  background: var(--pcd-factorial-status);
+  font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+  font-size: clamp(2.15rem, 4vw, 2.8rem);
   line-height: 1;
 }
 
@@ -213,7 +221,8 @@
 
 .pcd-factorial-pairs > [data-coupled] {
   border-color: var(--pcd-factorial-coupling);
-  background: color-mix(in srgb, var(--pcd-factorial-coupling) 30%, transparent);
+  color: var(--pcd-factorial-ink);
+  background: var(--pcd-factorial-coupling);
   font-weight: 700;
 }
 
