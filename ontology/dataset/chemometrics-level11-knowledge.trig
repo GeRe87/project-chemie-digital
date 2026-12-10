@@ -37,7 +37,7 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l11-original-reactor-screening" ;
         dct:title "Original reactor screening illustrations and hypothetical contrasts"@en ;
-        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-media-budget, ex:l11-media-plan, ex:l11-media-balance .
+        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-media-budget, ex:l11-media-plan, ex:l11-media-balance, ex:l11-scene-balance-rules, ex:l11-media-balance-rules .
 
     ex:l11-heading-opening a cd:Interpretation ;
         cd:authoredResource true ;
@@ -99,4 +99,17 @@
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/balance.svg"^^xsd:anyURI .
+
+    ex:l11-heading-balance-rules a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What makes a useful design matrix?"@en ;
+        cd:body "What makes a useful design matrix?"@en .
+
+    ex:l11-media-balance-rules a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Red checklist. First, leave more runs than fitted coefficients to estimate residual noise. Second, keep the columns linearly independent to estimate the coefficients separately. Third, aim for balance about the midpoint of each factor range. In the reactor example, eight low settings at minus one and eight high settings at plus one give signed totals of minus eight and plus eight. They cancel."@en ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/balance-rules.svg"^^xsd:anyURI .
+
 }

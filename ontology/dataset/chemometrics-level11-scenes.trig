@@ -150,4 +150,29 @@
         cd:hasSource ex:l11-source-teaching, ex:l10-source-3 ;
         cd:narration "Fit the intercept and the four main effects to the sixteen runs. Switch A from low to high in run 1 and replace its response with a new simulated measurement. Repeat with runs 3 and 7, then 9, 11 and 15. Keep the other responses. In each stage, hold the new plan fixed and simulate 10,000 campaigns. The line at four marks the true temperature coefficient. The dot marks the estimate from the table. The distribution gets wider as the plan becomes less balanced. The standard errors beside the fitted coefficients use the MSE of the single campaign in the table. The plan standard error above each histogram uses the same known measurement standard deviation of 2 percentage points in every stage. The final chart brings those four plan values together."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-balance-rules-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-balance-rules .
+
+    ex:l11-item-balance-rules-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-media-balance-rules .
+
+    ex:l11-scene-balance-rules a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-balance-rules-heading, ex:l11-item-balance-rules-media ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:narration "Recall the two requirements from DOE I: more runs than coefficients for residual degrees of freedom, and linearly independent columns for separate estimates. Reveal the new design goal. Subtract the midpoint of the allowed range from each setting. Add the positive and negative deviations separately. Aim for totals of equal magnitude and opposite sign. With two levels coded as minus one and plus one, equal numbers of low and high runs achieve this. The reactor column has totals of minus eight and plus eight. Balance improves the precision in our example and is a design goal."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+
 }

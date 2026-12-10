@@ -10,6 +10,7 @@ The reactor study asks whether a smaller design can still answer the screening q
 | Full DOE vs. Available Resources | Compare the full campaign with the available budget. |
 | The full four-factor reactor plan | Inspect the complete ±1 table. Discuss what fewer runs could cost the model. |
 | What changes when we flip a temperature setting? | Flip temperature in selected rows, replace their measurements and refit. Compare the precision of the estimated temperature effect across plans. |
+| What makes a useful design matrix? | Recall the two regression requirements from DOE I and add balance around the factor range midpoint. |
 
 ## Local preview
 

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 454" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-mode="exclusive">
+<title>Red checklist. First, leave more runs than fitted coefficients to estimate residual noise. Second, keep the columns linearly independent to estimate the coefficients separately. Third, aim for balance about the midpoint of each factor range. In the reactor example, eight low settings at minus one and eight high settings at plus one give signed totals of minus eight and plus eight. They cancel.</title>
+<rect x="18" y="15" width="544" height="423" rx="15" fill="#b52838" fill-opacity=".09" stroke="#b52838" stroke-opacity=".80" stroke-width="3"/>
+<circle cx="53" cy="58" r="22" fill="#b52838"/>
+<text x="53" y="67" text-anchor="middle" font-size="25" font-weight="700" fill="#ffffff">1</text>
+<text x="88" y="67" text-anchor="start" font-size="24" font-weight="700" fill="currentColor">Leave room to estimate noise</text>
+<text x="88" y="101" text-anchor="start" font-size="21" font-weight="400" fill="currentColor">More runs than fitted coefficients.</text>
+<line x1="40" y1="123" x2="540" y2="123" stroke="#b52838" stroke-width="2"/>
+<circle cx="53" cy="159" r="22" fill="#b52838"/>
+<text x="53" y="168" text-anchor="middle" font-size="25" font-weight="700" fill="#ffffff">2</text>
+<text x="88" y="168" text-anchor="start" font-size="24" font-weight="700" fill="currentColor">Keep columns linearly independent</text>
+<text x="88" y="202" text-anchor="start" font-size="21" font-weight="400" fill="currentColor">Estimate each coefficient separately.</text>
+<g data-svg-stage="1"><g data-stage-motion="stage-note">
+<line x1="40" y1="224" x2="540" y2="224" stroke="#b52838" stroke-width="2"/>
+<circle cx="53" cy="260" r="22" fill="#b52838"/>
+<text x="53" y="269" text-anchor="middle" font-size="25" font-weight="700" fill="#ffffff">3</text>
+<text x="88" y="269" text-anchor="start" font-size="24" font-weight="700" fill="currentColor">Aim for balanced factor columns</text>
+<text x="88" y="303" text-anchor="start" font-size="21" font-weight="400" fill="currentColor">Balance deviations from the range midpoint.</text>
+<text x="55" y="338" text-anchor="start" font-size="22" font-weight="700" fill="currentColor">8 low (−1)</text>
+<text x="525" y="338" text-anchor="end" font-size="22" font-weight="700" fill="currentColor">8 high (+1)</text>
+<rect x="174" y="322" width="116" height="23" rx="5" fill="#9275be" fill-opacity="0.33"/>
+<rect x="290" y="322" width="116" height="23" rx="5" fill="var(--pcd-accent)" fill-opacity="0.29"/>
+<line x1="174" y1="334" x2="290" y2="334" stroke="#9275be" stroke-width="4"/>
+<line x1="290" y1="334" x2="406" y2="334" stroke="var(--pcd-accent)" stroke-width="4"/>
+<line x1="290" y1="315" x2="290" y2="355" stroke="currentColor" stroke-width="2"/>
+<text x="218" y="375" text-anchor="middle" font-size="27" font-weight="700" fill="#9275be">−8</text>
+<text x="290" y="375" text-anchor="middle" font-size="21" font-weight="400" fill="currentColor">Midpoint 0</text>
+<text x="362" y="375" text-anchor="middle" font-size="27" font-weight="700" fill="var(--pcd-accent)">+8</text>
+<text x="290" y="414" text-anchor="middle" font-size="24" font-weight="700" fill="currentColor">Signed deviations add to zero.</text>
+</g></g>
+</svg>

@@ -33,13 +33,19 @@
         cd:answersGuidingQuestion ex:l11-question-balance ;
         cd:answerResource ex:l11-answer-balance .
 
+    ex:l11-step-balance-rules a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 5 ;
+        cd:usesResource ex:l11-heading-balance-rules, ex:l11-media-balance-rules ;
+        cd:usesScene ex:l11-scene-balance-rules .
+
     ex:l11-path a cd:LearningPath ;
         cd:authoredResource true ;
         dct:language "en" ;
         skos:prefLabel "Design of Experiments II"@en ;
         cd:forLearningUnit ex:l11-unit ;
         cd:forTopic ex:l11-topic ;
-        cd:hasStep ex:l11-step-opening, ex:l11-step-budget, ex:l11-step-plan, ex:l11-step-balance .
+        cd:hasStep ex:l11-step-opening, ex:l11-step-budget, ex:l11-step-plan, ex:l11-step-balance, ex:l11-step-balance-rules .
 }
 
 <https://w3id.org/project-chemie-digital/graph/specifications/course-scale> {
