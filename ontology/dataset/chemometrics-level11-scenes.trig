@@ -265,7 +265,7 @@
         cd:focusConcept ex:l11-topic ;
         cd:hasSceneItem ex:l11-item-select-runs-heading, ex:l11-item-select-runs-media ;
         cd:hasSource ex:l11-source-teaching ;
-        cd:narration "Start with the sixteen corner runs in standard order. All four column sums and six pairwise product sums are zero. Uncheck a run to take it out of both calculations. Watch which columns lose balance and which pairs lose orthogonality. Try to keep eight runs while bringing every displayed total back to zero."@en ;
+        cd:narration "Start with the sixteen corner runs in standard order. All four column sums and six pairwise product sums are zero. Uncheck a run to take it out of both calculations. Watch which columns lose balance and which pairs lose orthogonality. Try to keep eight runs while bringing every displayed total back to zero. Of the 12,870 ways to choose eight runs, ten pass both checks."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
 }

@@ -156,7 +156,7 @@
 
     ex:l11-media-select-runs a cd:MediaAsset ;
         cd:authoredResource true ;
-        cd:alternativeText "The full sixteen-run reactor plan has temperature, reaction time, pH and oxidant dose at low and high levels. In the interactive table, uncheck a row to remove that run from the calculations. The four factor-column sums and six pairwise product sums update immediately."@en ;
+        cd:alternativeText "The full sixteen-run reactor plan has temperature, reaction time, pH and oxidant dose at low and high levels. In the interactive table, uncheck a row to remove that run from the calculations. The four factor-column sums and six pairwise product sums update immediately. Of the 12,870 ways to choose eight runs, ten pass both checks."@en ;
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/select-runs.svg"^^xsd:anyURI .

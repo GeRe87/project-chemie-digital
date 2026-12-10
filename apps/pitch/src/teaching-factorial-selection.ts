@@ -124,6 +124,12 @@ export function mountTeachingFactorialSelection(svg: SVGSVGElement): () => void 
   const hint = report.appendChild(document.createElement("p"));
   hint.className = "pcd-factorial-hint";
   hint.textContent = "Amber: unbalanced column. Purple: nonzero pair sum.";
+  if (balanceOnly) {
+    const counts = report.appendChild(document.createElement("p"));
+    counts.className = "pcd-factorial-selection-counts";
+    counts.appendChild(document.createElement("strong")).textContent = "10 of 12,870";
+    counts.append(" eight-run plans pass both checks.");
+  }
   const list = report.appendChild(document.createElement("dl"));
   const values = (balanceOnly ? [] : ["Main-effects rank",
     "Main effects vs. two-factor terms", "Exact two-factor aliases"]).map(label => {

@@ -233,9 +233,28 @@
   font-size: .9em;
 }
 
+.reveal .pcd-factorial-report .pcd-factorial-selection-counts {
+  margin-top: .55em;
+  padding: .38em .55em;
+  border-inline-start: 3px solid var(--pcd-factorial-high);
+  border-radius: .25em;
+  background: var(--pcd-factorial-surface);
+  font-size: .9em;
+}
+
+.pcd-factorial-selection-counts strong {
+  font-variant-numeric: tabular-nums;
+}
+
 @media (max-width: 720px) and (orientation: portrait) {
   .pcd-factorial-selection {
-    max-height: 78vh;
+    max-height: 82vh;
+  }
+
+  .pcd-factorial-controls b {
+    padding-inline: .4em;
+    font-size: .86em;
+    white-space: nowrap;
   }
 
   .pcd-factorial-columns {
