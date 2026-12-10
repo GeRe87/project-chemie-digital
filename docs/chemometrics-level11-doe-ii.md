@@ -15,6 +15,9 @@ The reactor study asks whether a smaller design can still answer the screening q
 | Four checks for a design matrix | Revisit the illustrated checklist and add pairwise orthogonality. |
 | Can we keep just eight runs? | Select runs from the full plan and track column sums and pairwise product sums. |
 | What do we give up when we keep eight runs? | Build one half fraction using D = ABC and see which effect columns coincide. |
+| From full factorial to fractional factorial | Summarize run counts, balance and pairwise orthogonality. |
+| How does the 5−1 plan work? | Transfer the half fraction and read resolution V from its defining word. |
+| What changes in the 5−2 plan? | Apply two selection rules, combine defining words and interpret resolution III. |
 
 ## Local preview
 

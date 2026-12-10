@@ -37,7 +37,7 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l11-original-reactor-screening" ;
         dct:title "Original reactor screening illustrations and hypothetical contrasts"@en ;
-        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-media-budget, ex:l11-media-plan, ex:l11-media-balance, ex:l11-scene-balance-rules, ex:l11-media-balance-rules, ex:l11-scene-orthogonality, ex:l11-media-orthogonality, ex:l11-scene-design-checklist, ex:l11-media-design-checklist, ex:l11-scene-select-runs, ex:l11-media-select-runs, ex:l11-scene-construct-eight-plans, ex:l11-media-construct-eight-plans .
+        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-media-budget, ex:l11-media-plan, ex:l11-media-balance, ex:l11-scene-balance-rules, ex:l11-media-balance-rules, ex:l11-scene-orthogonality, ex:l11-media-orthogonality, ex:l11-scene-design-checklist, ex:l11-media-design-checklist, ex:l11-scene-select-runs, ex:l11-media-select-runs, ex:l11-scene-construct-eight-plans, ex:l11-media-construct-eight-plans, ex:l11-scene-fraction-summary, ex:l11-scene-five-factor-half, ex:l11-scene-five-factor-quarter, ex:l11-media-fraction-summary, ex:l11-media-five-factor-half, ex:l11-media-five-factor-quarter .
 
     ex:l11-heading-opening a cd:Interpretation ;
         cd:authoredResource true ;
@@ -173,5 +173,42 @@
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/construct-eight-plans.svg"^^xsd:anyURI .
+
+
+    ex:l11-heading-fraction-summary a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "From full factorial to fractional factorial"@en ;
+        cd:body "From full factorial to fractional factorial"@en .
+
+    ex:l11-media-fraction-summary a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Two stages summarize why each new two-level factor doubles a full factorial and how the four-factor example keeps eight runs. The factor sum vector and pair-product sum vector check balance and orthogonality."@en ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/fraction-summary.svg"^^xsd:anyURI .
+
+    ex:l11-heading-five-factor-half a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "How does the 5−1 plan work?"@en ;
+        cd:body "How does the 5−1 plan work?"@en .
+
+    ex:l11-media-five-factor-half a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Four stages transfer the half-fraction construction to five factors. Set E to ABCD in the sixteen retained rows. Rewriting E equals ABCD gives I equals ABCDE, a five-letter defining word with resolution V."@en ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/five-factor-half.svg"^^xsd:anyURI .
+
+    ex:l11-heading-five-factor-quarter a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "What changes in the 5−2 plan?"@en ;
+        cd:body "What changes in the 5−2 plan?"@en .
+
+    ex:l11-media-five-factor-quarter a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Five stages build an eight-run quarter fraction using D equals AB and E equals AC. The defining words ABD and ACE combine to BCDE. The shortest words have three letters. At resolution III, D shares a column with AB and E shares one with AC."@en ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/five-factor-quarter.svg"^^xsd:anyURI .
 
 }

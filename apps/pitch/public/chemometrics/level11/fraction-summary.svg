@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 485" font-family="Arial, sans-serif" data-teaching-stage-count="1" data-teaching-stage-mode="exclusive">
+<title>Two stages summarize why each new two-level factor doubles a full factorial and how the four-factor example keeps eight runs. The factor sum vector and pair-product sum vector check balance and orthogonality.</title>
+<g data-svg-stage="0" display="none">
+  <text x="22" y="44" text-anchor="start" font-size="29" font-weight="700" fill="var(--pcd-accent)">Each new two-level factor doubles the run count</text>
+  <text x="22" y="79" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">A full factorial crosses every low and high setting with every existing run.</text>
+  <line x1="22" y1="95" x2="1078" y2="95" stroke="#8693a3" stroke-width="1.5"/>
+  <rect x="33" y="156" width="227" height="174" rx="9" fill="var(--pcd-accent)" fill-opacity="0.15"/>
+  <text x="146" y="211" text-anchor="middle" font-size="26" font-weight="700" fill="currentColor">2 factors</text>
+  <text x="146" y="269" text-anchor="middle" font-size="37" font-weight="700" fill="var(--pcd-accent)">4 runs</text>
+  <text x="278" y="254" text-anchor="middle" font-size="24" font-weight="700" fill="currentColor">×2</text>
+  <rect x="299" y="156" width="227" height="174" rx="9" fill="var(--pcd-accent)" fill-opacity="0.15"/>
+  <text x="412" y="211" text-anchor="middle" font-size="26" font-weight="700" fill="currentColor">3 factors</text>
+  <text x="412" y="269" text-anchor="middle" font-size="37" font-weight="700" fill="var(--pcd-accent)">8 runs</text>
+  <text x="544" y="254" text-anchor="middle" font-size="24" font-weight="700" fill="currentColor">×2</text>
+  <rect x="565" y="156" width="227" height="174" rx="9" fill="var(--pcd-accent)" fill-opacity="0.15"/>
+  <text x="678" y="211" text-anchor="middle" font-size="26" font-weight="700" fill="currentColor">4 factors</text>
+  <text x="678" y="269" text-anchor="middle" font-size="37" font-weight="700" fill="var(--pcd-accent)">16 runs</text>
+  <text x="810" y="254" text-anchor="middle" font-size="24" font-weight="700" fill="currentColor">×2</text>
+  <rect x="831" y="156" width="227" height="174" rx="9" fill="var(--pcd-accent)" fill-opacity="0.15"/>
+  <text x="944" y="211" text-anchor="middle" font-size="26" font-weight="700" fill="currentColor">5 factors</text>
+  <text x="944" y="269" text-anchor="middle" font-size="37" font-weight="700" fill="var(--pcd-accent)">32 runs</text>
+  <text x="33" y="406" text-anchor="start" font-size="24" font-weight="700" fill="currentColor">One more factor at two levels adds a second copy of every setting.</text>
+</g>
+<g data-svg-stage="1">
+  <text x="22" y="44" text-anchor="start" font-size="29" font-weight="700" fill="var(--pcd-accent)">Keep half the runs by choosing the extra column</text>
+  <text x="22" y="79" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">A product rule assigns one level to the new factor for each combination of the others.</text>
+  <line x1="22" y1="95" x2="1078" y2="95" stroke="#8693a3" stroke-width="1.5"/>
+  <rect x="33" y="135" width="1035" height="69" rx="9" fill="#bc94ff" fill-opacity="0.2"/>
+  <text x="54" y="179" text-anchor="start" font-size="28" font-weight="700" fill="currentColor">Four factors, 16 full runs → keep 8 with D = ABC</text>
+  <text x="54" y="254" text-anchor="start" font-size="25" font-weight="700" fill="var(--pcd-accent)">Sum vector</text>
+  <text x="54" y="290" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">Add each factor column.</text>
+  <text x="54" y="328" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">Four zeros mean four balanced factors.</text>
+  <text x="569" y="254" text-anchor="start" font-size="25" font-weight="700" fill="var(--pcd-accent)">Pair-product sum vector</text>
+  <text x="569" y="290" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">Multiply each pair row by row and add.</text>
+  <text x="569" y="328" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">Six zeros mean all six pairs are orthogonal.</text>
+  <line x1="54" y1="365" x2="1044" y2="365" stroke="#8693a3" stroke-width="1.5"/>
+  <text x="54" y="417" text-anchor="start" font-size="25" font-weight="700" fill="currentColor">The resulting half fraction keeps the main effects separate.</text>
+  <text x="54" y="453" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">Some interaction columns share the same patterns.</text>
+</g>
+</svg>

@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 485" font-family="Arial, sans-serif" data-teaching-stage-count="3" data-teaching-stage-mode="exclusive">
+<title>Four stages transfer the half-fraction construction to five factors. Set E to ABCD in the sixteen retained rows. Rewriting E equals ABCD gives I equals ABCDE, a five-letter defining word with resolution V.</title>
+<g data-svg-stage="0" display="none">
+  <text x="22" y="44" text-anchor="start" font-size="29" font-weight="700" fill="var(--pcd-accent)">Use the same construction with one more factor</text>
+  <text x="22" y="79" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">With five factors, the full plan has 32 runs. A half fraction keeps 16.</text>
+  <line x1="22" y1="95" x2="1078" y2="95" stroke="#8693a3" stroke-width="1.5"/>
+  <rect x="51" y="154" width="440" height="185" rx="9" fill="var(--pcd-accent)" fill-opacity="0.15"/>
+  <text x="271" y="214" text-anchor="middle" font-size="27" font-weight="700" fill="currentColor">Four-factor half fraction</text>
+  <text x="271" y="267" text-anchor="middle" font-size="35" font-weight="700" fill="var(--pcd-accent)">D = ABC</text>
+  <text x="271" y="309" text-anchor="middle" font-size="22" font-weight="400" fill="currentColor">16 full runs → 8 kept</text>
+  <text x="550" y="250" text-anchor="middle" font-size="36" font-weight="700" fill="currentColor">→</text>
+  <rect x="609" y="154" width="440" height="185" rx="9" fill="#bc94ff" fill-opacity="0.2"/>
+  <text x="829" y="214" text-anchor="middle" font-size="27" font-weight="700" fill="currentColor">Five-factor half fraction</text>
+  <text x="829" y="267" text-anchor="middle" font-size="35" font-weight="700" fill="#bc94ff">E = ABCD</text>
+  <text x="829" y="309" text-anchor="middle" font-size="22" font-weight="400" fill="currentColor">32 full runs → 16 kept</text>
+  <text x="51" y="417" text-anchor="start" font-size="25" font-weight="700" fill="currentColor">Five factors, one halving. We write this as 5−1.</text>
+</g>
+<g data-svg-stage="1" display="none">
+  <text x="22" y="44" text-anchor="start" font-size="29" font-weight="700" fill="var(--pcd-accent)">Give E one level per A–B–C–D row</text>
+  <text x="22" y="79" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">The full plan offers E− and E+ in every row. Keep the one equal to ABCD.</text>
+  <line x1="22" y1="95" x2="1078" y2="95" stroke="#8693a3" stroke-width="1.5"/>
+  <rect x="22" y="140" width="540" height="18" rx="4" fill="#8693a3" fill-opacity=".12"/>
+  <rect x="22" y="178" width="540" height="18" rx="4" fill="#8693a3" fill-opacity=".12"/>
+  <rect x="22" y="216" width="540" height="18" rx="4" fill="#8693a3" fill-opacity=".12"/>
+  <rect x="22" y="254" width="540" height="18" rx="4" fill="#8693a3" fill-opacity=".12"/>
+  <rect x="22" y="292" width="540" height="18" rx="4" fill="#8693a3" fill-opacity=".12"/>
+  <rect x="22" y="330" width="540" height="18" rx="4" fill="#8693a3" fill-opacity=".12"/>
+  <rect x="22" y="368" width="540" height="18" rx="4" fill="#8693a3" fill-opacity=".12"/>
+  <rect x="22" y="406" width="540" height="18" rx="4" fill="#8693a3" fill-opacity=".12"/>
+  <g data-stage-motion="factor-column"><rect x="475" y="106" width="84" height="337" rx="8" fill="#bc94ff" fill-opacity=".24"/></g>
+  <line x1="22" y1="136" x2="562" y2="136" stroke="#8693a3" stroke-width="1.5"/>
+  <text x="67" y="127" text-anchor="middle" font-size="20" font-weight="700" fill="var(--pcd-accent)">Row</text>
+  <text x="157" y="127" text-anchor="middle" font-size="20" font-weight="700" fill="var(--pcd-accent)">A</text>
+  <text x="247" y="127" text-anchor="middle" font-size="20" font-weight="700" fill="var(--pcd-accent)">B</text>
+  <text x="337" y="127" text-anchor="middle" font-size="20" font-weight="700" fill="var(--pcd-accent)">C</text>
+  <text x="427" y="127" text-anchor="middle" font-size="20" font-weight="700" fill="var(--pcd-accent)">D</text>
+  <text x="517" y="127" text-anchor="middle" font-size="20" font-weight="700" fill="var(--pcd-accent)">Keep E</text>
+  <text x="67" y="155" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">1</text>
+  <text x="157" y="155" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="247" y="155" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="337" y="155" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="427" y="155" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="517" y="155" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">+1</text>
+  <text x="67" y="174" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">2</text>
+  <text x="157" y="174" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="247" y="174" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="337" y="174" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="427" y="174" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="517" y="174" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">−1</text>
+  <text x="67" y="193" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">3</text>
+  <text x="157" y="193" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="247" y="193" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="337" y="193" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="427" y="193" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="517" y="193" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">−1</text>
+  <text x="67" y="212" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">4</text>
+  <text x="157" y="212" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="247" y="212" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="337" y="212" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="427" y="212" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="517" y="212" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">+1</text>
+  <text x="67" y="231" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">5</text>
+  <text x="157" y="231" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="247" y="231" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="337" y="231" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="427" y="231" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="517" y="231" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">−1</text>
+  <text x="67" y="250" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">6</text>
+  <text x="157" y="250" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="247" y="250" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="337" y="250" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="427" y="250" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="517" y="250" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">+1</text>
+  <text x="67" y="269" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">7</text>
+  <text x="157" y="269" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="247" y="269" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="337" y="269" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="427" y="269" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="517" y="269" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">+1</text>
+  <text x="67" y="288" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">8</text>
+  <text x="157" y="288" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="247" y="288" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="337" y="288" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="427" y="288" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="517" y="288" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">−1</text>
+  <text x="67" y="307" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">9</text>
+  <text x="157" y="307" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="247" y="307" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="337" y="307" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="427" y="307" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="517" y="307" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">−1</text>
+  <text x="67" y="326" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">10</text>
+  <text x="157" y="326" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="247" y="326" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="337" y="326" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="427" y="326" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="517" y="326" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">+1</text>
+  <text x="67" y="345" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">11</text>
+  <text x="157" y="345" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="247" y="345" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="337" y="345" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="427" y="345" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="517" y="345" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">+1</text>
+  <text x="67" y="364" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">12</text>
+  <text x="157" y="364" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="247" y="364" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="337" y="364" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="427" y="364" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="517" y="364" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">−1</text>
+  <text x="67" y="383" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">13</text>
+  <text x="157" y="383" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="247" y="383" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="337" y="383" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="427" y="383" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="517" y="383" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">+1</text>
+  <text x="67" y="402" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">14</text>
+  <text x="157" y="402" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="247" y="402" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="337" y="402" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="427" y="402" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="517" y="402" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">−1</text>
+  <text x="67" y="421" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">15</text>
+  <text x="157" y="421" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">−1</text>
+  <text x="247" y="421" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="337" y="421" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="427" y="421" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="517" y="421" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">−1</text>
+  <text x="67" y="440" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">16</text>
+  <text x="157" y="440" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="247" y="440" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="337" y="440" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="427" y="440" text-anchor="middle" font-size="18" font-weight="400" fill="currentColor">+1</text>
+  <text x="517" y="440" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">+1</text>
+  <text x="625" y="148" text-anchor="start" font-size="26" font-weight="700" fill="var(--pcd-accent)">Check the 16 retained runs</text>
+  <text x="625" y="207" text-anchor="start" font-size="23" font-weight="700" fill="currentColor">Five column sums = 0</text>
+  <text x="625" y="244" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">Each factor has 8 low and 8 high settings.</text>
+  <text x="625" y="313" text-anchor="start" font-size="23" font-weight="700" fill="currentColor">Ten pair-product sums = 0</text>
+  <text x="625" y="350" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">All main-effect pairs are orthogonal.</text>
+</g>
+<g data-svg-stage="2" display="none">
+  <text x="22" y="44" text-anchor="start" font-size="29" font-weight="700" fill="var(--pcd-accent)">Write the same rule as one word</text>
+  <text x="22" y="79" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">A word is a short name for a product of coded factor columns.</text>
+  <line x1="22" y1="95" x2="1078" y2="95" stroke="#8693a3" stroke-width="1.5"/>
+  <rect x="38" y="136" width="1022" height="75" rx="9" fill="#bc94ff" fill-opacity="0.19"/>
+  <text x="62" y="183" text-anchor="start" font-size="31" font-weight="700" fill="currentColor">E = ABCD</text>
+  <text x="377" y="183" text-anchor="start" font-size="24" font-weight="400" fill="currentColor">Multiply both sides by E</text>
+  <text x="771" y="183" text-anchor="start" font-size="31" font-weight="700" fill="var(--pcd-accent)">I = ABCDE</text>
+  <text x="45" y="268" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">Squaring any coded entry, −1 or +1, gives +1.</text>
+  <text x="45" y="301" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">The result is a column of +1 values. We call it I.</text>
+  <line x1="45" y1="339" x2="1055" y2="339" stroke="#8693a3" stroke-width="1.5"/>
+  <text x="45" y="390" text-anchor="start" font-size="24" font-weight="700" fill="var(--pcd-accent)">Defining word ABCDE</text>
+  <text x="45" y="430" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">The product of these five columns is +1 in every retained run.</text>
+</g>
+<g data-svg-stage="3">
+  <text x="22" y="44" text-anchor="start" font-size="29" font-weight="700" fill="var(--pcd-accent)">Read the resolution from the shortest defining word</text>
+  <text x="22" y="79" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">Resolution describes which orders of effects can share a column.</text>
+  <line x1="22" y1="95" x2="1078" y2="95" stroke="#8693a3" stroke-width="1.5"/>
+  <text x="30" y="149" text-anchor="start" font-size="23" font-weight="700" fill="currentColor">Previous half fraction</text>
+  <text x="610" y="149" text-anchor="start" font-size="23" font-weight="700" fill="currentColor">Five-factor half fraction</text>
+  <rect x="30" y="169" width="465" height="112" rx="9" fill="var(--pcd-accent)" fill-opacity="0.15"/>
+  <rect x="610" y="169" width="465" height="112" rx="9" fill="#bc94ff" fill-opacity="0.2"/>
+  <text x="52" y="214" text-anchor="start" font-size="25" font-weight="700" fill="currentColor">ABCD has 4 letters → resolution IV</text>
+  <text x="632" y="214" text-anchor="start" font-size="25" font-weight="700" fill="currentColor">ABCDE has 5 letters → resolution V</text>
+  <text x="52" y="254" text-anchor="start" font-size="21" font-weight="400" fill="currentColor">Example: D shares a column with ABC.</text>
+  <text x="632" y="254" text-anchor="start" font-size="21" font-weight="400" fill="currentColor">Example: E shares a column with ABCD.</text>
+  <text x="30" y="346" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">In the resolution-V fraction, main effects are clear of two-factor interactions.</text>
+  <text x="30" y="379" text-anchor="start" font-size="22" font-weight="400" fill="currentColor">Two-factor interactions are also clear of one another. They can alias with three-factor terms.</text>
+</g>
+</svg>

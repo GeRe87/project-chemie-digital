@@ -293,4 +293,77 @@
         cd:narration "Calculate the product of A, B and C in each row and keep the eight that match D. The four main-effect columns stay balanced and pairwise orthogonal. Show the intercept and construct the eleven interaction columns. Match the sign patterns in the two-factor terms first, then compare the main effects with the three-factor terms. Each main effect matches its complementary three-factor term, and the intercept matches ABCD. Focus on D and ABC. Even if both contribute, the reduced plan only estimates their combined contribution."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
+
+    ex:l11-item-fraction-summary-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-fraction-summary .
+
+    ex:l11-item-fraction-summary-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-media-fraction-summary .
+
+    ex:l11-scene-fraction-summary a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-fraction-summary-heading, ex:l11-item-fraction-summary-media ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:narration "Each added two-level factor doubles a full factorial. In the reactor example, a product rule selects one level of D per combination of A, B and C, so eight runs remain. Use the factor sum vector to verify balance and the pair-product sum vector to verify orthogonality. Limiting the rows can make interaction columns coincide."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-five-factor-half-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-five-factor-half .
+
+    ex:l11-item-five-factor-half-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-media-five-factor-half .
+
+    ex:l11-scene-five-factor-half a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-five-factor-half-heading, ex:l11-item-five-factor-half-media ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:narration "Start with the familiar four-factor generator. For five factors, keep the E level that matches the product of A through D. Check the five column sums and ten pair-product sums. Multiply the rule by E. Every E value squares to one, so the left side becomes the column of ones called I. The product named ABCDE is a defining word of five letters, giving resolution V."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-five-factor-quarter-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-five-factor-quarter .
+
+    ex:l11-item-five-factor-quarter-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-media-five-factor-quarter .
+
+    ex:l11-scene-five-factor-quarter a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-five-factor-quarter-heading, ex:l11-item-five-factor-quarter-media ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:narration "Apply two rules to keep eight rows from the full five-factor design. Use D equals AB and E equals AC. Translate the rules to the words ABD and ACE. Their product BCDE follows because the two A factors square to one. The shortest defining words have three letters, so the resolution is III. Compare with the resolution-V half fraction. The new savings come with main-effect and two-factor aliases."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+
 }

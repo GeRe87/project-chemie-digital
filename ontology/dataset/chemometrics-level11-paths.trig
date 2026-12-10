@@ -67,13 +67,31 @@
         cd:usesResource ex:l11-heading-construct-eight-plans, ex:l11-media-construct-eight-plans ;
         cd:usesScene ex:l11-scene-construct-eight-plans .
 
+    ex:l11-step-fraction-summary a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 10 ;
+        cd:usesResource ex:l11-heading-fraction-summary, ex:l11-media-fraction-summary ;
+        cd:usesScene ex:l11-scene-fraction-summary .
+
+    ex:l11-step-five-factor-half a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 11 ;
+        cd:usesResource ex:l11-heading-five-factor-half, ex:l11-media-five-factor-half ;
+        cd:usesScene ex:l11-scene-five-factor-half .
+
+    ex:l11-step-five-factor-quarter a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 12 ;
+        cd:usesResource ex:l11-heading-five-factor-quarter, ex:l11-media-five-factor-quarter ;
+        cd:usesScene ex:l11-scene-five-factor-quarter .
+
     ex:l11-path a cd:LearningPath ;
         cd:authoredResource true ;
         dct:language "en" ;
         skos:prefLabel "Design of Experiments II"@en ;
         cd:forLearningUnit ex:l11-unit ;
         cd:forTopic ex:l11-topic ;
-        cd:hasStep ex:l11-step-opening, ex:l11-step-budget, ex:l11-step-plan, ex:l11-step-balance, ex:l11-step-balance-rules, ex:l11-step-orthogonality, ex:l11-step-design-checklist, ex:l11-step-select-runs, ex:l11-step-construct-eight-plans .
+        cd:hasStep ex:l11-step-opening, ex:l11-step-budget, ex:l11-step-plan, ex:l11-step-balance, ex:l11-step-balance-rules, ex:l11-step-orthogonality, ex:l11-step-design-checklist, ex:l11-step-select-runs, ex:l11-step-construct-eight-plans, ex:l11-step-fraction-summary, ex:l11-step-five-factor-half, ex:l11-step-five-factor-quarter .
 }
 
 <https://w3id.org/project-chemie-digital/graph/specifications/course-scale> {
