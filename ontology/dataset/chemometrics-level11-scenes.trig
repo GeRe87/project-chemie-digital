@@ -175,4 +175,47 @@
         cd:narration "Recall the two requirements from DOE I: more runs than coefficients for residual degrees of freedom, and linearly independent columns for separate estimates. Use the diagrams from DOE I: four runs leave one residual degree of freedom after fitting three coefficients. The squared factor duplicates the intercept at the two corner levels, while the original factor can be estimated separately. Reveal the new design goal. Subtract the midpoint of the allowed range from each setting. Add the positive and negative deviations separately. Aim for totals of equal magnitude and opposite sign. With two levels coded as minus one and plus one, equal numbers of low and high runs achieve this. The reactor column has totals of minus eight and plus eight. Balance improves the precision in our example and is a design goal."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
+
+    ex:l11-item-orthogonality-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-orthogonality .
+
+    ex:l11-item-orthogonality-media a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:MediaRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:uri" ;
+        cd:selectsResource ex:l11-media-orthogonality .
+
+    ex:l11-item-orthogonality-question a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 3 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-question-orthogonality .
+
+    ex:l11-item-orthogonality-answer a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 4 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-answer-orthogonality ;
+        cd:revealAtStage 2 ;
+        cd:revealOn ex:l11-media-orthogonality .
+
+    ex:l11-scene-orthogonality a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-orthogonality-heading, ex:l11-item-orthogonality-media, ex:l11-item-orthogonality-question, ex:l11-item-orthogonality-answer ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:narration "Start from the full plan. Look at the A and B column totals and at the cloud of fitted pairs. Switch B in runs 2 and 3 and replace the two responses. Repeat in runs 6 and 7. Both factor columns still have eight low and eight high settings. Temperature and time now move together more often. Each point in the cloud is a pair of fitted coefficients from one campaign. The wider cloud means lower precision, and its downward tilt means the fitted coefficients tend to trade off. To check for orthogonality, multiply A and B within each row and add the signed products. The sums are zero, four and eight. Zero is the orthogonal case."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+
 }

@@ -39,13 +39,23 @@
         cd:usesResource ex:l11-heading-balance-rules, ex:l11-media-balance-rules ;
         cd:usesScene ex:l11-scene-balance-rules .
 
+    ex:l11-step-orthogonality a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 6 ;
+        cd:usesResource ex:l11-heading-orthogonality, ex:l11-media-orthogonality, ex:l11-question-orthogonality, ex:l11-answer-orthogonality ;
+        cd:usesScene ex:l11-scene-orthogonality ;
+        cd:guidingQuestion ex:l11-question-orthogonality ;
+        cd:guidingQuestionAnswerStep ex:l11-step-orthogonality ;
+        cd:answersGuidingQuestion ex:l11-question-orthogonality ;
+        cd:answerResource ex:l11-answer-orthogonality .
+
     ex:l11-path a cd:LearningPath ;
         cd:authoredResource true ;
         dct:language "en" ;
         skos:prefLabel "Design of Experiments II"@en ;
         cd:forLearningUnit ex:l11-unit ;
         cd:forTopic ex:l11-topic ;
-        cd:hasStep ex:l11-step-opening, ex:l11-step-budget, ex:l11-step-plan, ex:l11-step-balance, ex:l11-step-balance-rules .
+        cd:hasStep ex:l11-step-opening, ex:l11-step-budget, ex:l11-step-plan, ex:l11-step-balance, ex:l11-step-balance-rules, ex:l11-step-orthogonality .
 }
 
 <https://w3id.org/project-chemie-digital/graph/specifications/course-scale> {

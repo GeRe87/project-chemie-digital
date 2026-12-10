@@ -37,7 +37,7 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l11-original-reactor-screening" ;
         dct:title "Original reactor screening illustrations and hypothetical contrasts"@en ;
-        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-media-budget, ex:l11-media-plan, ex:l11-media-balance, ex:l11-scene-balance-rules, ex:l11-media-balance-rules .
+        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-media-budget, ex:l11-media-plan, ex:l11-media-balance, ex:l11-scene-balance-rules, ex:l11-media-balance-rules, ex:l11-scene-orthogonality, ex:l11-media-orthogonality .
 
     ex:l11-heading-opening a cd:Interpretation ;
         cd:authoredResource true ;
@@ -111,5 +111,28 @@
         cd:hasSource ex:l11-source-teaching ;
         cd:mediaType "image/svg+xml" ;
         cd:uri "/chemometrics/level11/balance-rules.svg"^^xsd:anyURI .
+
+
+    ex:l11-heading-orthogonality a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Can balanced columns still move together?"@en ;
+        cd:body "Can balanced columns still move together?"@en .
+
+    ex:l11-question-orthogonality a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Guiding question"@en ;
+        cd:body "If A and B are both balanced, can changing which settings go together still change their precision?"@en .
+
+    ex:l11-answer-orthogonality a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Answer"@en ;
+        cd:body "Balance is a check on one column. Orthogonality is a check on a pair: their row products must sum to zero."@en .
+
+    ex:l11-media-orthogonality a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "Three stages show a continuous sixteen-run table and the joint distribution of the estimated A and B coefficients. Both columns keep eight minus and eight plus settings. After changing B in runs 2 and 3, then in runs 6 and 7, the sum of the row products rises from zero to four to eight. The cloud of repeated estimates becomes wider and slopes downwards. At the same measurement noise, the standard error for each coefficient rises from 0.50 to 0.58 percentage points."@en ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/orthogonality.svg"^^xsd:anyURI .
 
 }

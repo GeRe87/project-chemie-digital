@@ -10,4 +10,6 @@
     ex:l11-scene-plan cd:footerItem ex:l11-item-plan-question .
 
     ex:l11-scene-balance cd:footerItem ex:l11-item-balance-question, ex:l11-item-balance-answer .
+    ex:l11-scene-orthogonality cd:footerItem ex:l11-item-orthogonality-question, ex:l11-item-orthogonality-answer .
+
 }
