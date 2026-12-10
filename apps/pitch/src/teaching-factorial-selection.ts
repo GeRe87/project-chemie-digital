@@ -54,6 +54,10 @@ export function mountTeachingFactorialSelection(svg: SVGSVGElement): () => void 
   const controls = panel.appendChild(document.createElement("div"));
   controls.className = "pcd-factorial-controls";
   const count = controls.appendChild(document.createElement("b"));
+  const random = controls.appendChild(document.createElement("button"));
+  random.type = "button";
+  random.textContent = "Random 8";
+  random.title = "Select eight runs at random";
   const reset = controls.appendChild(document.createElement("button"));
   reset.type = "button";
   reset.textContent = "Reset to 16";
@@ -166,6 +170,19 @@ export function mountTeachingFactorialSelection(svg: SVGSVGElement): () => void 
     }
   }
   for (const input of inputs) input.addEventListener("change", refresh);
+  // This seed gives the balance exercise its first passing random draw at 100.
+  let randomState = 747;
+  random.addEventListener("click", () => {
+    const indices = inputs.map((_, i) => i);
+    for (let i = 0; i < 8; i++) {
+      randomState = (Math.imul(randomState, 1664525) + 1013904223) >>> 0;
+      const j = i + Math.floor((randomState / 0x100000000) * (indices.length - i));
+      [indices[i], indices[j]] = [indices[j], indices[i]];
+    }
+    const chosen = new Set(indices.slice(0, 8));
+    inputs.forEach((input, i) => { input.checked = chosen.has(i); });
+    refresh();
+  });
   reset.addEventListener("click", () => {
     for (const input of inputs) input.checked = true;
     refresh();
