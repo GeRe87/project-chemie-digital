@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 482" font-family="Arial, sans-serif" data-teaching-stage-count="4" data-teaching-stage-mode="exclusive">
-<title>Four stages show a continuous sixteen-run table and the joint distribution of the estimated A and B coefficients. Both columns keep eight minus and eight plus settings. After changing B in runs 2 and 3, then in runs 6 and 7, then in runs 10 and 11, the row-product sum rises from zero to four to eight to twelve. In the last plan, fourteen rows have matching signs and two have opposite signs. The cloud of repeated estimates becomes wider and slopes downwards. At the same measurement noise, the standard error for each coefficient rises from 0.50 to 0.76 percentage points. The final comparison chart pairs the loss of opposite settings in the table with the increase in plan standard error, about fifty percent from the first to the last plan.</title>
+<title>Four stages show a continuous sixteen-run table and the joint distribution of the estimated A and B coefficients. Both columns keep eight minus and eight plus settings. The A and B row products are used to check the design. The response is fitted with the four main effects. After changing B in runs 2 and 3, then in runs 6 and 7, then in runs 10 and 11, the row-product sum rises from zero to four to eight to twelve. In the last plan, fourteen rows have matching signs and two have opposite signs. The cloud of repeated estimates becomes wider and slopes downwards. At the same measurement noise, the standard error for each coefficient rises from 0.50 to 0.76 percentage points. The final comparison chart pairs the loss of opposite settings in the table with the increase in plan standard error, about fifty percent from the first to the last plan.</title>
 <g data-svg-stage="0" display="none">
   <text x="17" y="29" text-anchor="start" font-size="22" fill="currentColor" font-weight="400">Start with all four A–B combinations equally often</text>
   <text x="1013" y="29" text-anchor="end" font-size="21" fill="currentColor" font-weight="400">8 same sign · 8 opposite</text>
@@ -9,7 +9,7 @@
   <text x="262" y="62" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">C</text>
   <text x="331" y="62" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">D</text>
   <text x="410" y="62" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Y %</text>
-  <text x="489" y="62" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A × B</text>
+  <text x="489" y="62" text-anchor="middle" font-size="18" fill="var(--pcd-accent)" font-weight="650">A · B check</text>
   <line x1="17" y1="71" x2="525" y2="71" stroke="#a9b5b8" stroke-width="2"/>
   <rect x="17" y="77" width="508" height="20" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
   <text x="55" y="94" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">1</text>
@@ -139,7 +139,7 @@
   <text x="552" y="62" text-anchor="start" font-size="25" fill="var(--pcd-accent)" font-weight="650">How do the two estimates vary?</text>
   <line x1="552" y1="71" x2="1013" y2="71" stroke="#a9b5b8" stroke-width="2"/>
   <text x="552" y="100" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">10,000 simulated campaigns · 300 shown</text>
-  <text x="552" y="130" text-anchor="start" font-size="20" fill="currentColor" font-weight="400">Run SD fixed at 2 pp.</text>
+  <text x="552" y="130" text-anchor="start" font-size="20" fill="currentColor" font-weight="400">Main-effects fit · run SD fixed at 2 pp.</text>
   <text x="1013" y="160" text-anchor="end" font-size="21" fill="currentColor" font-weight="650">Plan SE for A and B: 0.50 pp</text>
   <text x="721.0" y="172.0" text-anchor="end" font-size="20" fill="currentColor" font-weight="400">B estimate (pp)</text>
   <line x1="729.0" y1="184.0" x2="729.0" y2="416.0" stroke="#a9b5b8" stroke-width="2"/>
@@ -492,7 +492,7 @@
   <text x="262" y="62" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">C</text>
   <text x="331" y="62" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">D</text>
   <text x="410" y="62" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Y %</text>
-  <text x="489" y="62" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A × B</text>
+  <text x="489" y="62" text-anchor="middle" font-size="18" fill="var(--pcd-accent)" font-weight="650">A · B check</text>
   <line x1="17" y1="71" x2="525" y2="71" stroke="#a9b5b8" stroke-width="2"/>
   <rect x="17" y="77" width="508" height="20" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
   <text x="55" y="94" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">1</text>
@@ -628,7 +628,7 @@
   <text x="552" y="62" text-anchor="start" font-size="25" fill="var(--pcd-accent)" font-weight="650">How do the two estimates vary?</text>
   <line x1="552" y1="71" x2="1013" y2="71" stroke="#a9b5b8" stroke-width="2"/>
   <text x="552" y="100" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">10,000 simulated campaigns · 300 shown</text>
-  <text x="552" y="130" text-anchor="start" font-size="20" fill="currentColor" font-weight="400">Run SD fixed at 2 pp.</text>
+  <text x="552" y="130" text-anchor="start" font-size="20" fill="currentColor" font-weight="400">Main-effects fit · run SD fixed at 2 pp.</text>
   <text x="1013" y="160" text-anchor="end" font-size="21" fill="currentColor" font-weight="650">Plan SE for A and B: 0.52 pp</text>
   <text x="721.0" y="172.0" text-anchor="end" font-size="20" fill="currentColor" font-weight="400">B estimate (pp)</text>
   <line x1="729.0" y1="184.0" x2="729.0" y2="416.0" stroke="#a9b5b8" stroke-width="2"/>
@@ -981,7 +981,7 @@
   <text x="262" y="62" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">C</text>
   <text x="331" y="62" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">D</text>
   <text x="410" y="62" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Y %</text>
-  <text x="489" y="62" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A × B</text>
+  <text x="489" y="62" text-anchor="middle" font-size="18" fill="var(--pcd-accent)" font-weight="650">A · B check</text>
   <line x1="17" y1="71" x2="525" y2="71" stroke="#a9b5b8" stroke-width="2"/>
   <rect x="17" y="77" width="508" height="20" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
   <text x="55" y="94" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">1</text>
@@ -1123,7 +1123,7 @@
   <text x="552" y="62" text-anchor="start" font-size="25" fill="var(--pcd-accent)" font-weight="650">How do the two estimates vary?</text>
   <line x1="552" y1="71" x2="1013" y2="71" stroke="#a9b5b8" stroke-width="2"/>
   <text x="552" y="100" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">10,000 simulated campaigns · 300 shown</text>
-  <text x="552" y="130" text-anchor="start" font-size="20" fill="currentColor" font-weight="400">Run SD fixed at 2 pp.</text>
+  <text x="552" y="130" text-anchor="start" font-size="20" fill="currentColor" font-weight="400">Main-effects fit · run SD fixed at 2 pp.</text>
   <text x="1013" y="160" text-anchor="end" font-size="21" fill="currentColor" font-weight="650">Plan SE for A and B: 0.58 pp</text>
   <text x="721.0" y="172.0" text-anchor="end" font-size="20" fill="currentColor" font-weight="400">B estimate (pp)</text>
   <line x1="729.0" y1="184.0" x2="729.0" y2="416.0" stroke="#a9b5b8" stroke-width="2"/>
@@ -1476,7 +1476,7 @@
   <text x="262" y="62" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">C</text>
   <text x="331" y="62" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">D</text>
   <text x="410" y="62" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">Y %</text>
-  <text x="489" y="62" text-anchor="middle" font-size="22" fill="var(--pcd-accent)" font-weight="650">A × B</text>
+  <text x="489" y="62" text-anchor="middle" font-size="18" fill="var(--pcd-accent)" font-weight="650">A · B check</text>
   <line x1="17" y1="71" x2="525" y2="71" stroke="#a9b5b8" stroke-width="2"/>
   <rect x="17" y="77" width="508" height="20" rx="5" fill="var(--pcd-accent)" opacity="0.08"/>
   <text x="55" y="94" text-anchor="middle" font-size="19" fill="currentColor" font-weight="400">1</text>
@@ -1624,7 +1624,7 @@
   <text x="552" y="62" text-anchor="start" font-size="25" fill="var(--pcd-accent)" font-weight="650">How do the two estimates vary?</text>
   <line x1="552" y1="71" x2="1013" y2="71" stroke="#a9b5b8" stroke-width="2"/>
   <text x="552" y="100" text-anchor="start" font-size="21" fill="currentColor" font-weight="400">10,000 simulated campaigns · 300 shown</text>
-  <text x="552" y="130" text-anchor="start" font-size="20" fill="currentColor" font-weight="400">Run SD fixed at 2 pp.</text>
+  <text x="552" y="130" text-anchor="start" font-size="20" fill="currentColor" font-weight="400">Main-effects fit · run SD fixed at 2 pp.</text>
   <text x="1013" y="160" text-anchor="end" font-size="21" fill="currentColor" font-weight="650">Plan SE for A and B: 0.76 pp</text>
   <text x="721.0" y="172.0" text-anchor="end" font-size="20" fill="currentColor" font-weight="400">B estimate (pp)</text>
   <line x1="729.0" y1="184.0" x2="729.0" y2="416.0" stroke="#a9b5b8" stroke-width="2"/>
