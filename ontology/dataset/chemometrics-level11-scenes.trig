@@ -672,32 +672,68 @@
         cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
         cd:position 16 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-five-factor-half-half-word .
 
+    ex:l11-item-five-factor-half-split-ab-intro a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 17 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-split-ab-intro .
+
+    ex:l11-item-five-factor-half-split-ab-result a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 18 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-split-ab-result .
+
+    ex:l11-item-five-factor-half-split-ab a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 19 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-split-ab .
+
+    ex:l11-item-five-factor-half-split-ac-intro a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 20 ; cd:onlyAtStage 7 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-split-ac-intro .
+
+    ex:l11-item-five-factor-half-split-ac-result a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 21 ; cd:onlyAtStage 7 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-split-ac-result .
+
+    ex:l11-item-five-factor-half-split-ac a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 22 ; cd:onlyAtStage 7 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-split-ac .
+
+    ex:l11-item-five-factor-half-not-defining-intro a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 23 ; cd:onlyAtStage 8 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-not-defining-intro .
+
+    ex:l11-item-five-factor-half-not-defining-result a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 24 ; cd:onlyAtStage 8 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-not-defining-result .
+
+    ex:l11-item-five-factor-half-not-defining a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 25 ; cd:onlyAtStage 8 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-not-defining .
+
     ex:l11-item-five-factor-half-find-words a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 17 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-find-words .
+        cd:position 26 ; cd:onlyAtStage 9 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-find-words .
 
     ex:l11-item-five-factor-half-word-inventory a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 18 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-word-inventory .
+        cd:position 27 ; cd:onlyAtStage 9 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-word-inventory .
 
     ex:l11-item-five-factor-half-resolution a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 19 ; cd:onlyAtStage 7 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-resolution .
+        cd:position 28 ; cd:onlyAtStage 10 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-resolution .
 
     ex:l11-item-five-factor-half-words a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 20 ; cd:onlyAtStage 7 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-words .
+        cd:position 29 ; cd:onlyAtStage 10 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-words .
 
     ex:l11-item-five-factor-half-consequence a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 21 ; cd:onlyAtStage 7 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-consequence .
+        cd:position 30 ; cd:onlyAtStage 10 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-consequence .
 
     ex:l11-scene-five-factor-half a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-five-factor-half-heading, ex:l11-item-five-factor-half-idea, ex:l11-item-five-factor-half-compare, ex:l11-item-five-factor-half-selection, ex:l11-item-five-factor-half-runs, ex:l11-item-five-factor-half-zeros, ex:l11-item-five-factor-half-alias-intro, ex:l11-item-five-factor-half-alias-columns, ex:l11-item-five-factor-half-purpose, ex:l11-item-five-factor-half-word-meaning, ex:l11-item-five-factor-half-resolution-example, ex:l11-item-five-factor-half-word-start, ex:l11-item-five-factor-half-word-definition, ex:l11-item-five-factor-half-word-example, ex:l11-item-five-factor-half-word, ex:l11-item-five-factor-half-half-word, ex:l11-item-five-factor-half-find-words, ex:l11-item-five-factor-half-word-inventory, ex:l11-item-five-factor-half-resolution, ex:l11-item-five-factor-half-words, ex:l11-item-five-factor-half-consequence ;
+        cd:hasSceneItem ex:l11-item-five-factor-half-heading, ex:l11-item-five-factor-half-idea, ex:l11-item-five-factor-half-compare, ex:l11-item-five-factor-half-selection, ex:l11-item-five-factor-half-runs, ex:l11-item-five-factor-half-zeros, ex:l11-item-five-factor-half-alias-intro, ex:l11-item-five-factor-half-alias-columns, ex:l11-item-five-factor-half-purpose, ex:l11-item-five-factor-half-word-meaning, ex:l11-item-five-factor-half-resolution-example, ex:l11-item-five-factor-half-word-start, ex:l11-item-five-factor-half-word-definition, ex:l11-item-five-factor-half-word-example, ex:l11-item-five-factor-half-word, ex:l11-item-five-factor-half-half-word, ex:l11-item-five-factor-half-split-ab-intro, ex:l11-item-five-factor-half-split-ab-result, ex:l11-item-five-factor-half-split-ab, ex:l11-item-five-factor-half-split-ac-intro, ex:l11-item-five-factor-half-split-ac-result, ex:l11-item-five-factor-half-split-ac, ex:l11-item-five-factor-half-not-defining-intro, ex:l11-item-five-factor-half-not-defining-result, ex:l11-item-five-factor-half-not-defining, ex:l11-item-five-factor-half-find-words, ex:l11-item-five-factor-half-word-inventory, ex:l11-item-five-factor-half-resolution, ex:l11-item-five-factor-half-words, ex:l11-item-five-factor-half-consequence ;
         cd:hasSource ex:l11-source-teaching ;
-        cd:narration "Start with the familiar four-factor generator. For five factors, keep the E level that matches the product of A through D. Check the five column sums and ten pair-product sums. Compare E with ABCD and AB with CDE side by side. Compare two models for removal starting from 70 percent. Assign a coefficient of plus two to AB in one model and to CDE in the other. The retained runs give the same predictions in both cases. We can only estimate the sum of their coefficients. Resolution describes which kinds of effects can share a column. To determine it, find the shortest defining word and count its letters. Read AB as a two-letter word and use runs 1 and 2 to show that a word need not be constant. Multiply the rule by E to get ABCDE equal to the column of ones, I. The single rule generates only I and ABCDE. Exclude I, then count the five letters in ABCDE to obtain resolution V."@en ;
+        cd:narration "Start with the familiar four-factor generator. For five factors, keep the E level that matches the product of A through D. Check the five column sums and ten pair-product sums. Compare E with ABCD and AB with CDE side by side. Compare two models for removal starting from 70 percent. Assign a coefficient of plus two to AB in one model and to CDE in the other. The retained runs give the same predictions in both cases. We can only estimate the sum of their coefficients. Resolution describes which kinds of effects can share a column. To determine it, find the shortest defining word and count its letters. Read AB as a two-letter word and use runs 1 and 2 to show that a word need not be constant. Multiply the rule by E to get ABCDE equal to the column of ones, I. Split ABCDE into AB and CDE, then into AC and BDE. Compare each pair of columns and explain why their coefficients cannot be separated. Contrast ABCD, which changes sign, with the constant ABCDE. The single rule generates only I and ABCDE. Exclude I, then count the five letters in ABCDE to obtain resolution V."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
 
