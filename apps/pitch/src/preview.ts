@@ -745,6 +745,7 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
       return optionalContent;
     };
     const stageParents = new Map<number, MinimalElement>();
+    const checklistCards = new Map<number, MinimalElement>();
     const placementParent = (placement: RevealCompositionPlacement | undefined, block: SceneBlock): MinimalElement => {
       if (stagedBlocks.length && block === heading) return section;
       if (block.disclosure?.exclusive) {
@@ -766,6 +767,17 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
           if (step !== 0) panel.setAttribute("aria-hidden", "true");
           stageParents.set(step, panel);
           section.appendChild(panel);
+        }
+        if (scene.layout?.stageChecklist) {
+          // Each authored rule starts a card. Its examples follow it in reading order.
+          let card = checklistCards.get(step);
+          if (!card || block.kind === "prose") {
+            card = dom.createElement("div");
+            card.className = "pcd-stage-checklist-card";
+            panel.appendChild(card);
+            checklistCards.set(step, card);
+          }
+          return card;
         }
         return panel;
       }

@@ -172,22 +172,24 @@ html:not(.print-pdf) .reveal .slides section[data-composition="main-aside-note"]
   grid-template-columns: minmax(0, 1fr);
   flex: 0 1 auto;
   align-self: stretch;
-  padding: clamp(.55rem, 1.4vw, 1.2rem);
+  gap: .75rem;
+}
+.reveal .slides .pcd-stage-checklist-card {
+  display: grid;
+  min-width: 0;
+  gap: .45rem;
+  padding: clamp(.55rem, 1.2vw, 1rem);
   border: 2px solid var(--pcd-checklist-red);
   border-radius: .75rem;
   background: color-mix(in srgb, var(--pcd-checklist-red) 10%, transparent);
 }
-.reveal .slides section[data-authored-stage-scene] .pcd-authored-stage[data-stage-checklist] > :is(table, figure) {
-  grid-column: 1;
-  grid-row: auto;
-}
-.reveal .slides .pcd-authored-stage[data-stage-checklist] .lead {
-  border-inline-start-color: var(--pcd-checklist-red);
+.reveal .slides .pcd-authored-stage .pcd-stage-checklist-card > .lead {
+  padding: 0;
+  border: 0;
   background: transparent;
 }
 .reveal .slides section[data-authored-stage-scene] .pcd-authored-stage[data-stage-checklist] figure.media-reference {
   align-items: center;
-  grid-column: 1;
   min-width: 0;
 }
 .reveal .slides section[data-authored-stage-scene] .pcd-authored-stage[data-stage-checklist] figure.media-reference > :is(img, svg) {
