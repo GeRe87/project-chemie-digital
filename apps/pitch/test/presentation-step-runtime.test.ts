@@ -116,8 +116,12 @@ test("semantic disclosure responds only to matching staged resource triggers", (
   const table = makeDisclosure("resource:chart", 1);
   const conclusion = makeDisclosure("resource:annotation", 3);
   const unrelated = makeDisclosure("resource:other", 1);
+  const stageZero = makeDisclosure("resource:chart", 0);
+  const stageOne = makeDisclosure("resource:chart", 1);
+  stageZero.attributes.set("data-authored-stage", "0");
+  stageOne.attributes.set("data-authored-stage", "1");
   const slide = {
-    querySelectorAll() { return [table, conclusion, unrelated]; },
+    querySelectorAll() { return [table, conclusion, unrelated, stageZero, stageOne]; },
   };
   const documentClasses = new Set<string>();
   const host = {
@@ -137,20 +141,26 @@ test("semantic disclosure responds only to matching staged resource triggers", (
   } as unknown as HTMLElement;
 
   applySemanticDisclosure(host, 0);
+  assert.equal(stageZero.attributes.get("aria-hidden"), "false");
+  assert.equal(stageOne.attributes.get("aria-hidden"), "true");
   assert.equal(table.attributes.get("data-presentation-disclosure-visible"), "false");
   assert.equal(conclusion.attributes.get("data-presentation-disclosure-visible"), "false");
 
   applySemanticDisclosure(host, 1);
+  assert.equal(stageZero.attributes.get("aria-hidden"), "true");
+  assert.equal(stageOne.attributes.get("aria-hidden"), "false");
   assert.equal(table.attributes.get("data-presentation-disclosure-visible"), "true");
   assert.equal(table.attributes.get("aria-hidden"), "false");
   assert.equal(conclusion.attributes.get("data-presentation-disclosure-visible"), "false");
   assert.equal(unrelated.attributes.get("data-presentation-disclosure-visible"), "false");
 
   applySemanticDisclosure(host, 3);
+  assert.equal(stageOne.attributes.get("aria-hidden"), "true");
   assert.equal(conclusion.attributes.get("data-presentation-disclosure-visible"), "true");
   assert.equal(conclusion.attributes.get("aria-hidden"), "false");
 
   applySemanticDisclosure(host, 0);
+  assert.equal(stageZero.attributes.get("aria-hidden"), "false");
   assert.equal(table.attributes.get("data-presentation-disclosure-visible"), "false");
   assert.equal(conclusion.attributes.get("data-presentation-disclosure-visible"), "false");
 

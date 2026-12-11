@@ -14,19 +14,19 @@
     ex:l11-step-budget a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 2 ;
-        cd:usesResource ex:l11-heading-budget, ex:l11-media-budget, ex:l10-reference-3, ex:l11-question-budget ;
+        cd:usesResource ex:l11-heading-budget, ex:l11-budget-brief, ex:l11-budget-costs, ex:l11-budget-budget, ex:l10-reference-3, ex:l11-question-budget ;
         cd:usesScene ex:l11-scene-budget .
 
     ex:l11-step-plan a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 3 ;
-        cd:usesResource ex:l11-heading-plan, ex:l11-media-plan, ex:l11-reference-fraction, ex:l11-question-plan ;
+        cd:usesResource ex:l11-heading-plan, ex:l11-plan-codes, ex:l11-plan-runs, ex:l11-reference-fraction, ex:l11-question-plan ;
         cd:usesScene ex:l11-scene-plan .
 
     ex:l11-step-balance a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 4 ;
-        cd:usesResource ex:l11-heading-balance, ex:l11-media-balance, ex:l10-reference-3, ex:l11-question-balance, ex:l11-answer-balance ;
+        cd:usesResource ex:l11-heading-balance, ex:l11-balance-case0, ex:l11-balance-runs0, ex:l11-balance-balance-distribution-0, ex:l11-balance-fit0, ex:l11-balance-case1, ex:l11-balance-runs1, ex:l11-balance-balance-distribution-1, ex:l11-balance-fit1, ex:l11-balance-case2, ex:l11-balance-runs2, ex:l11-balance-balance-distribution-2, ex:l11-balance-fit2, ex:l11-balance-case3, ex:l11-balance-runs3, ex:l11-balance-balance-distribution-3, ex:l11-balance-fit3, ex:l11-balance-compare, ex:l11-balance-precision, ex:l11-balance-balance-precision, ex:l11-balance-takeaway, ex:l10-reference-3, ex:l11-question-balance, ex:l11-answer-balance ;
         cd:usesScene ex:l11-scene-balance ;
         cd:guidingQuestion ex:l11-question-balance ;
         cd:guidingQuestionAnswerStep ex:l11-step-balance ;
@@ -36,13 +36,13 @@
     ex:l11-step-balance-rules a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 5 ;
-        cd:usesResource ex:l11-heading-balance-rules, ex:l11-media-balance-rules ;
+        cd:usesResource ex:l11-heading-balance-rules, ex:l11-balance-rules-rules0, ex:l11-balance-rules-independence0, ex:l11-balance-rules-rules1, ex:l11-balance-rules-independence1, ex:l11-balance-rules-balance1 ;
         cd:usesScene ex:l11-scene-balance-rules .
 
     ex:l11-step-orthogonality a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 6 ;
-        cd:usesResource ex:l11-heading-orthogonality, ex:l11-media-orthogonality, ex:l11-question-orthogonality, ex:l11-answer-orthogonality ;
+        cd:usesResource ex:l11-heading-orthogonality, ex:l11-orthogonality-case0, ex:l11-orthogonality-runs0, ex:l11-orthogonality-orthogonal-cloud-0, ex:l11-orthogonality-case1, ex:l11-orthogonality-runs1, ex:l11-orthogonality-orthogonal-cloud-1, ex:l11-orthogonality-case2, ex:l11-orthogonality-runs2, ex:l11-orthogonality-orthogonal-cloud-2, ex:l11-orthogonality-case3, ex:l11-orthogonality-runs3, ex:l11-orthogonality-orthogonal-cloud-3, ex:l11-orthogonality-compare, ex:l11-orthogonality-settings, ex:l11-orthogonality-precision, ex:l11-orthogonality-orthogonal-precision, ex:l11-question-orthogonality, ex:l11-answer-orthogonality ;
         cd:usesScene ex:l11-scene-orthogonality ;
         cd:guidingQuestion ex:l11-question-orthogonality ;
         cd:guidingQuestionAnswerStep ex:l11-step-orthogonality ;
@@ -52,37 +52,37 @@
     ex:l11-step-design-checklist a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 7 ;
-        cd:usesResource ex:l11-heading-design-checklist, ex:l11-media-design-checklist ;
+        cd:usesResource ex:l11-heading-design-checklist, ex:l11-design-checklist-rules0, ex:l11-design-checklist-independence0, ex:l11-design-checklist-balance0, ex:l11-design-checklist-rules1, ex:l11-design-checklist-independence1, ex:l11-design-checklist-balance1, ex:l11-design-checklist-pairs, ex:l11-design-checklist-products ;
         cd:usesScene ex:l11-scene-design-checklist .
 
     ex:l11-step-select-runs a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 8 ;
-        cd:usesResource ex:l11-heading-select-runs, ex:l11-media-select-runs ;
+        cd:usesResource ex:l11-heading-select-runs, ex:l11-select-runs-instructions, ex:l11-select-runs-runs ;
         cd:usesScene ex:l11-scene-select-runs .
 
     ex:l11-step-construct-eight-plans a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 9 ;
-        cd:usesResource ex:l11-heading-construct-eight-plans, ex:l11-media-construct-eight-plans ;
+        cd:usesResource ex:l11-heading-construct-eight-plans, ex:l11-construct-eight-plans-selection, ex:l11-construct-eight-plans-full, ex:l11-construct-eight-plans-alias1, ex:l11-construct-eight-plans-fraction1, ex:l11-construct-eight-plans-alias2, ex:l11-construct-eight-plans-fraction2, ex:l11-construct-eight-plans-alias3, ex:l11-construct-eight-plans-fraction3, ex:l11-construct-eight-plans-interpret, ex:l11-construct-eight-plans-duplicate ;
         cd:usesScene ex:l11-scene-construct-eight-plans .
 
     ex:l11-step-fraction-summary a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 10 ;
-        cd:usesResource ex:l11-heading-fraction-summary, ex:l11-media-fraction-summary ;
+        cd:usesResource ex:l11-heading-fraction-summary, ex:l11-fraction-summary-doubling, ex:l11-fraction-summary-run-counts, ex:l11-fraction-summary-checks, ex:l11-fraction-summary-fraction, ex:l11-fraction-summary-price ;
         cd:usesScene ex:l11-scene-fraction-summary .
 
     ex:l11-step-five-factor-half a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 11 ;
-        cd:usesResource ex:l11-heading-five-factor-half, ex:l11-media-five-factor-half ;
+        cd:usesResource ex:l11-heading-five-factor-half, ex:l11-five-factor-half-idea, ex:l11-five-factor-half-compare, ex:l11-five-factor-half-selection, ex:l11-five-factor-half-runs, ex:l11-five-factor-half-zeros, ex:l11-five-factor-half-word, ex:l11-five-factor-half-half-word, ex:l11-five-factor-half-resolution, ex:l11-five-factor-half-words, ex:l11-five-factor-half-consequence ;
         cd:usesScene ex:l11-scene-five-factor-half .
 
     ex:l11-step-five-factor-quarter a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 12 ;
-        cd:usesResource ex:l11-heading-five-factor-quarter, ex:l11-media-five-factor-quarter ;
+        cd:usesResource ex:l11-heading-five-factor-quarter, ex:l11-five-factor-quarter-build, ex:l11-five-factor-quarter-halvings, ex:l11-five-factor-quarter-assign, ex:l11-five-factor-quarter-runs, ex:l11-five-factor-quarter-checks, ex:l11-five-factor-quarter-translate, ex:l11-five-factor-quarter-quarter-words, ex:l11-five-factor-quarter-combine, ex:l11-five-factor-quarter-product, ex:l11-five-factor-quarter-word-lengths, ex:l11-five-factor-quarter-resolution, ex:l11-five-factor-quarter-trade-off ;
         cd:usesScene ex:l11-scene-five-factor-quarter .
 
     ex:l11-path a cd:LearningPath ;

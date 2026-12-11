@@ -9,67 +9,67 @@
         cd:authoredResource true ;
         dct:title "Full DOE vs. Available Resources"@en ;
         cd:position 1 ;
-        cd:scriptResource ex:l11-media-budget .
+        cd:scriptResource ex:l11-budget-costs .
 
     ex:l11-material-plan a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "The full four-factor reactor plan"@en ;
         cd:position 2 ;
-        cd:scriptResource ex:l11-media-plan .
+        cd:scriptResource ex:l11-plan-runs .
 
     ex:l11-material-balance a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "What changes when we flip a temperature setting?"@en ;
         cd:position 3 ;
-        cd:scriptResource ex:l11-media-balance .
+        cd:scriptResource ex:l11-balance-precision .
 
     ex:l11-material-balance-rules a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "What makes a useful design matrix?"@en ;
         cd:position 4 ;
-        cd:scriptResource ex:l11-media-balance-rules .
+        cd:scriptResource ex:l11-balance-rules-independence0 .
 
     ex:l11-material-orthogonality a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Can balanced columns still move together?"@en ;
         cd:position 5 ;
-        cd:scriptResource ex:l11-media-orthogonality .
+        cd:scriptResource ex:l11-orthogonality-settings .
 
     ex:l11-material-design-checklist a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Four checks for a design matrix"@en ;
         cd:position 6 ;
-        cd:scriptResource ex:l11-media-design-checklist .
+        cd:scriptResource ex:l11-design-checklist-independence0 .
 
     ex:l11-material-select-runs a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "Can we keep just eight runs?"@en ;
         cd:position 7 ;
-        cd:scriptResource ex:l11-media-select-runs .
+        cd:scriptResource ex:l11-select-runs-runs .
 
     ex:l11-material-construct-eight-plans a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "What do we give up when we keep eight runs?"@en ;
         cd:position 8 ;
-        cd:scriptResource ex:l11-media-construct-eight-plans .
+        cd:scriptResource ex:l11-construct-eight-plans-fraction1 .
 
     ex:l11-material-fraction-summary a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "From full factorial to fractional factorial"@en ;
         cd:position 9 ;
-        cd:scriptResource ex:l11-media-fraction-summary .
+        cd:scriptResource ex:l11-fraction-summary-run-counts .
 
     ex:l11-material-five-factor-half a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "How does the 5−1 plan work?"@en ;
         cd:position 10 ;
-        cd:scriptResource ex:l11-media-five-factor-half .
+        cd:scriptResource ex:l11-five-factor-half-runs .
 
     ex:l11-material-five-factor-quarter a cd:ScriptMaterial ;
         cd:authoredResource true ;
         dct:title "What changes in the 5−2 plan?"@en ;
         cd:position 11 ;
-        cd:scriptResource ex:l11-media-five-factor-quarter .
+        cd:scriptResource ex:l11-five-factor-quarter-runs .
 
     ex:l11-section-opening a cd:ScriptSection ;
         cd:authoredResource true ;

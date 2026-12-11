@@ -306,10 +306,17 @@ def table_payload(dataset: Dataset, table: URIRef, language: str | None) -> tupl
         if owners != [table]:
             raise ValueError(f"TableColumn {compact(column)} must have exactly one owning TableDefinition")
         label = selected_literal(dataset, column, SKOS.prefLabel, f"skos:prefLabel@{language}", language)
+        group = one(dataset, column, iri(CD, "tableHighlightGroup"), required=False)
+        if group is not None and (not isinstance(group, Literal) or group.datatype != XSD.integer or not 1 <= int(group) <= 5):
+            raise ValueError(f"Invalid table highlight group for {compact(column)}")
         column_values.append({
             "id": compact(column),
             "label": label,
-            "source": [source_reference(dataset, column, f"skos:prefLabel@{language}")],
+            **({"highlightGroup": int(group)} if group is not None else {}),
+            "source": [
+                source_reference(dataset, column, f"skos:prefLabel@{language}"),
+                *([source_reference(dataset, column, "cd:tableHighlightGroup")] if group is not None else []),
+            ],
         })
 
     row_values: list[dict[str, Any]] = []
@@ -1897,6 +1904,9 @@ def compile_scene_document(dataset: Dataset, selected_path: CoursePathReference)
                     raise ValueError(f"TableRole requires TableDefinition in {compact(item)}")
                 payload, caption_relation_path = table_payload(dataset, selected, language)
                 block_sources = [source_reference(dataset, selected, relation_path)]
+                if one(dataset, selected, iri(CD, "factorialSelection"), required=False) == Literal(True):
+                    payload["factorialSelection"] = True
+                    block_sources.append(source_reference(dataset, selected, "cd:factorialSelection"))
                 if caption_relation_path is not None and caption_relation_path != relation_path:
                     block_sources.append(source_reference(dataset, selected, caption_relation_path))
                 if literal(dataset, selected, iri(CD, "body"), language) is not None:
@@ -2244,8 +2254,24 @@ def compile_scene_document(dataset: Dataset, selected_path: CoursePathReference)
                 footer_ids.append(block_id)
             reveal_stage = one(dataset, item, iri(CD, "revealAtStage"), required=False)
             reveal_on = one(dataset, item, iri(CD, "revealOn"), required=False)
+            exact_stage = one(dataset, item, iri(CD, "onlyAtStage"), required=False)
+            if exact_stage is not None:
+                heading_block = blocks[0]
+                if (not isinstance(exact_stage, Literal) or exact_stage.datatype != XSD.integer
+                    or not 0 <= int(exact_stage) <= 10 or reveal_stage is not None or reveal_on is not None
+                    or heading_block.get("intent", {}).get("kind") != "introduce" or expansion_start == 0
+                    or item in footer_items):
+                    raise ValueError("An exclusive stage requires an initial heading and a stage from zero to ten")
+                for expanded in blocks[expansion_start:]:
+                    expanded["disclosure"] = {
+                        "order": position - 1, "mode": "progressive", "step": int(exact_stage),
+                        "exclusive": True, "triggerResourceId": heading_block["source"][0]["resourceId"],
+                    }
+                    expanded["source"].append(source_reference(dataset, item, "cd:onlyAtStage"))
             optional_code = one(dataset, item, iri(CD, "optionalCode"), required=False)
             optional_material = one(dataset, item, iri(CD, "optionalMaterial"), required=False)
+            if exact_stage is not None and (optional_code is not None or optional_material is not None):
+                raise ValueError("An exclusive stage cannot contain optional material")
             if optional_material is not None:
                 if not isinstance(optional_material, Literal) or optional_material.datatype != XSD.boolean:
                     raise ValueError("Optional material requires an authored boolean")
@@ -2375,7 +2401,10 @@ def compile_scene_document(dataset: Dataset, selected_path: CoursePathReference)
                             )
                         ):
                             raise ValueError(f"{scene_compact}: evidence {compact(evidence)} must be visible before {compact(resource)}")
-        if explicit_reveals or any(b.get("disclosure", {}).get("mode") == "optional" for b in blocks):
+        snapshots = {b["disclosure"]["step"] for b in blocks if b.get("disclosure", {}).get("exclusive")}
+        if snapshots and snapshots != set(range(max(snapshots) + 1)):
+            raise ValueError(f"{scene_compact}: exclusive stages must be contiguous from zero")
+        if explicit_reveals or snapshots or any(b.get("disclosure", {}).get("mode") == "optional" for b in blocks):
             for i, b in enumerate(blocks):
                 if "disclosure" in b:
                     b["disclosure"]["order"] = i

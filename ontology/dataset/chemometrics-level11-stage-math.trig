@@ -1,0 +1,99 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/mathematics/level11-stage-math> {
+  ex:l11-five-factor-half-half-word a cd:MathExpression ; cd:authoredResource true ; cd:latex "E=ABCD;\\quad E^2=ABCDE;\\quad I=ABCDE" ; cd:body "Multiply both sides by E to get a defining word."@en ; dct:hasPart ex:l11-five-factor-half-half-word-legend ; cd:hasSymbol ex:l11-five-factor-half-half-word-symbol1, ex:l11-five-factor-half-half-word-symbol2, ex:l11-five-factor-half-half-word-symbol3, ex:l11-five-factor-half-half-word-symbol4, ex:l11-five-factor-half-half-word-symbol5, ex:l11-five-factor-half-half-word-symbol6, ex:l11-five-factor-half-half-word-symbol7 .
+
+  ex:l11-five-factor-half-half-word-legend a cd:DefinitionList ; cd:authoredResource true ; cd:hasDefinitionListEntry ex:l11-five-factor-half-half-word-entry1, ex:l11-five-factor-half-half-word-entry2, ex:l11-five-factor-half-half-word-entry3, ex:l11-five-factor-half-half-word-entry4, ex:l11-five-factor-half-half-word-entry5, ex:l11-five-factor-half-half-word-entry6, ex:l11-five-factor-half-half-word-entry7 .
+
+  ex:l11-five-factor-half-half-word-symbol1 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "A,B,C,D,E" ; cd:symbol "A,B,C,D,E" ; cd:body "Factor columns with dimensionless codes −1 for low and +1 for high. Only columns named in the displayed rule are used."@en .
+
+  ex:l11-five-factor-half-half-word-entry1 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-half-half-word-symbol1 ; skos:prefLabel "A,B,C,D,E"@en ; cd:position 1 ; cd:body "Factor columns with dimensionless codes −1 for low and +1 for high. Only columns named in the displayed rule are used."@en .
+
+  ex:l11-five-factor-half-half-word-symbol2 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "Adjacent letters" ; cd:symbol "Adjacent letters" ; cd:body "Multiply those factor columns row by row."@en .
+
+  ex:l11-five-factor-half-half-word-entry2 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-half-half-word-symbol2 ; skos:prefLabel "Adjacent letters"@en ; cd:position 2 ; cd:body "Multiply those factor columns row by row."@en .
+
+  ex:l11-five-factor-half-half-word-symbol3 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "I" ; cd:symbol "I" ; cd:body "Column with +1 in every retained run."@en .
+
+  ex:l11-five-factor-half-half-word-entry3 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-half-half-word-symbol3 ; skos:prefLabel "I"@en ; cd:position 3 ; cd:body "Column with +1 in every retained run."@en .
+
+  ex:l11-five-factor-half-half-word-symbol4 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "=" ; cd:symbol "=" ; cd:body "Equality in every retained row."@en .
+
+  ex:l11-five-factor-half-half-word-entry4 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-half-half-word-symbol4 ; skos:prefLabel "="@en ; cd:position 4 ; cd:body "Equality in every retained row."@en .
+
+  ex:l11-five-factor-half-half-word-symbol5 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "E^2" ; cd:symbol "E^2" ; cd:body "Square each coded entry of E, giving +1."@en .
+
+  ex:l11-five-factor-half-half-word-entry5 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-half-half-word-symbol5 ; skos:prefLabel "E^2"@en ; cd:position 5 ; cd:body "Square each coded entry of E, giving +1."@en .
+
+  ex:l11-five-factor-half-half-word-symbol6 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation ";" ; cd:symbol ";" ; cd:body "Separates successive equations."@en .
+
+  ex:l11-five-factor-half-half-word-entry6 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-half-half-word-symbol6 ; skos:prefLabel ";"@en ; cd:position 6 ; cd:body "Separates successive equations."@en .
+
+  ex:l11-five-factor-half-half-word-symbol7 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "2" ; cd:symbol "2" ; cd:body "The exponent means squaring."@en .
+
+  ex:l11-five-factor-half-half-word-entry7 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-half-half-word-symbol7 ; skos:prefLabel "2"@en ; cd:position 7 ; cd:body "The exponent means squaring."@en .
+
+  ex:l11-five-factor-quarter-quarter-words a cd:MathExpression ; cd:authoredResource true ; cd:latex "D=AB\\;\\Rightarrow\\; I=ABD;\\qquad E=AC\\;\\Rightarrow\\; I=ACE" ; cd:body "The selection rules provide two defining words."@en ; dct:hasPart ex:l11-five-factor-quarter-quarter-words-legend ; cd:hasSymbol ex:l11-five-factor-quarter-quarter-words-symbol1, ex:l11-five-factor-quarter-quarter-words-symbol2, ex:l11-five-factor-quarter-quarter-words-symbol3, ex:l11-five-factor-quarter-quarter-words-symbol4, ex:l11-five-factor-quarter-quarter-words-symbol5, ex:l11-five-factor-quarter-quarter-words-symbol6 .
+
+  ex:l11-five-factor-quarter-quarter-words-legend a cd:DefinitionList ; cd:authoredResource true ; cd:hasDefinitionListEntry ex:l11-five-factor-quarter-quarter-words-entry1, ex:l11-five-factor-quarter-quarter-words-entry2, ex:l11-five-factor-quarter-quarter-words-entry3, ex:l11-five-factor-quarter-quarter-words-entry4, ex:l11-five-factor-quarter-quarter-words-entry5, ex:l11-five-factor-quarter-quarter-words-entry6 .
+
+  ex:l11-five-factor-quarter-quarter-words-symbol1 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "A,B,C,D,E" ; cd:symbol "A,B,C,D,E" ; cd:body "Factor columns with dimensionless codes −1 for low and +1 for high. Only columns named in the displayed rule are used."@en .
+
+  ex:l11-five-factor-quarter-quarter-words-entry1 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-quarter-quarter-words-symbol1 ; skos:prefLabel "A,B,C,D,E"@en ; cd:position 1 ; cd:body "Factor columns with dimensionless codes −1 for low and +1 for high. Only columns named in the displayed rule are used."@en .
+
+  ex:l11-five-factor-quarter-quarter-words-symbol2 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "Adjacent letters" ; cd:symbol "Adjacent letters" ; cd:body "Multiply those factor columns row by row."@en .
+
+  ex:l11-five-factor-quarter-quarter-words-entry2 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-quarter-quarter-words-symbol2 ; skos:prefLabel "Adjacent letters"@en ; cd:position 2 ; cd:body "Multiply those factor columns row by row."@en .
+
+  ex:l11-five-factor-quarter-quarter-words-symbol3 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "I" ; cd:symbol "I" ; cd:body "Column with +1 in every retained run."@en .
+
+  ex:l11-five-factor-quarter-quarter-words-entry3 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-quarter-quarter-words-symbol3 ; skos:prefLabel "I"@en ; cd:position 3 ; cd:body "Column with +1 in every retained run."@en .
+
+  ex:l11-five-factor-quarter-quarter-words-symbol4 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "=" ; cd:symbol "=" ; cd:body "Equality in every retained row."@en .
+
+  ex:l11-five-factor-quarter-quarter-words-entry4 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-quarter-quarter-words-symbol4 ; skos:prefLabel "="@en ; cd:position 4 ; cd:body "Equality in every retained row."@en .
+
+  ex:l11-five-factor-quarter-quarter-words-symbol5 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "\\Rightarrow" ; cd:symbol "\\Rightarrow" ; cd:body "The right equality follows by multiplying both sides by the factor on the left."@en .
+
+  ex:l11-five-factor-quarter-quarter-words-entry5 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-quarter-quarter-words-symbol5 ; skos:prefLabel "\\Rightarrow"@en ; cd:position 5 ; cd:body "The right equality follows by multiplying both sides by the factor on the left."@en .
+
+  ex:l11-five-factor-quarter-quarter-words-symbol6 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation ";" ; cd:symbol ";" ; cd:body "Separates the two selection rules."@en .
+
+  ex:l11-five-factor-quarter-quarter-words-entry6 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-quarter-quarter-words-symbol6 ; skos:prefLabel ";"@en ; cd:position 6 ; cd:body "Separates the two selection rules."@en .
+
+  ex:l11-five-factor-quarter-product a cd:MathExpression ; cd:authoredResource true ; cd:latex "ABD\\times ACE=A^2BCDE=BCDE=I" ; cd:body "Combining two defining words gives a third."@en ; dct:hasPart ex:l11-five-factor-quarter-product-legend ; cd:hasSymbol ex:l11-five-factor-quarter-product-symbol1, ex:l11-five-factor-quarter-product-symbol2, ex:l11-five-factor-quarter-product-symbol3, ex:l11-five-factor-quarter-product-symbol4, ex:l11-five-factor-quarter-product-symbol5, ex:l11-five-factor-quarter-product-symbol6, ex:l11-five-factor-quarter-product-symbol7 .
+
+  ex:l11-five-factor-quarter-product-legend a cd:DefinitionList ; cd:authoredResource true ; cd:hasDefinitionListEntry ex:l11-five-factor-quarter-product-entry1, ex:l11-five-factor-quarter-product-entry2, ex:l11-five-factor-quarter-product-entry3, ex:l11-five-factor-quarter-product-entry4, ex:l11-five-factor-quarter-product-entry5, ex:l11-five-factor-quarter-product-entry6, ex:l11-five-factor-quarter-product-entry7 .
+
+  ex:l11-five-factor-quarter-product-symbol1 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "A,B,C,D,E" ; cd:symbol "A,B,C,D,E" ; cd:body "Factor columns with dimensionless codes −1 for low and +1 for high. Only columns named in the displayed rule are used."@en .
+
+  ex:l11-five-factor-quarter-product-entry1 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-quarter-product-symbol1 ; skos:prefLabel "A,B,C,D,E"@en ; cd:position 1 ; cd:body "Factor columns with dimensionless codes −1 for low and +1 for high. Only columns named in the displayed rule are used."@en .
+
+  ex:l11-five-factor-quarter-product-symbol2 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "Adjacent letters" ; cd:symbol "Adjacent letters" ; cd:body "Multiply those factor columns row by row."@en .
+
+  ex:l11-five-factor-quarter-product-entry2 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-quarter-product-symbol2 ; skos:prefLabel "Adjacent letters"@en ; cd:position 2 ; cd:body "Multiply those factor columns row by row."@en .
+
+  ex:l11-five-factor-quarter-product-symbol3 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "I" ; cd:symbol "I" ; cd:body "Column with +1 in every retained run."@en .
+
+  ex:l11-five-factor-quarter-product-entry3 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-quarter-product-symbol3 ; skos:prefLabel "I"@en ; cd:position 3 ; cd:body "Column with +1 in every retained run."@en .
+
+  ex:l11-five-factor-quarter-product-symbol4 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "=" ; cd:symbol "=" ; cd:body "Equality in every retained row."@en .
+
+  ex:l11-five-factor-quarter-product-entry4 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-quarter-product-symbol4 ; skos:prefLabel "="@en ; cd:position 4 ; cd:body "Equality in every retained row."@en .
+
+  ex:l11-five-factor-quarter-product-symbol5 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "\\times" ; cd:symbol "\\times" ; cd:body "Multiply the two product columns row by row."@en .
+
+  ex:l11-five-factor-quarter-product-entry5 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-quarter-product-symbol5 ; skos:prefLabel "\\times"@en ; cd:position 5 ; cd:body "Multiply the two product columns row by row."@en .
+
+  ex:l11-five-factor-quarter-product-symbol6 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "A^2" ; cd:symbol "A^2" ; cd:body "The square of each A setting is +1."@en .
+
+  ex:l11-five-factor-quarter-product-entry6 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-quarter-product-symbol6 ; skos:prefLabel "A^2"@en ; cd:position 6 ; cd:body "The square of each A setting is +1."@en .
+
+  ex:l11-five-factor-quarter-product-symbol7 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "2" ; cd:symbol "2" ; cd:body "The exponent means squaring."@en .
+
+  ex:l11-five-factor-quarter-product-entry7 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-quarter-product-symbol7 ; skos:prefLabel "2"@en ; cd:position 7 ; cd:body "The exponent means squaring."@en .
+}

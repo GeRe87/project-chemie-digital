@@ -94,7 +94,7 @@ export function markStageLockedSlide(slide: Element): void {
 
 export function mountAuthoredRevealTriggers(root: HTMLElement): void {
   for (const dependent of root.querySelectorAll<HTMLElement>(
-    '[data-presentation-disclosure-mode="progressive"][data-relation-path~="cd:revealAtStage"]',
+    '[data-presentation-disclosure-mode="progressive"]:is([data-relation-path~="cd:revealAtStage"], [data-authored-stage])',
   )) {
     const trigger = dependent.dataset.presentationDisclosureTriggerResourceId;
     const step = Number(dependent.dataset.presentationDisclosureStep);
@@ -180,8 +180,9 @@ export function applySemanticDisclosure(host: HTMLElement, step: number): void {
     if (!trigger || !stageResources.has(trigger)) continue;
 
     const required = Number(element.getAttribute("data-presentation-disclosure-step"));
-    if (!Number.isInteger(required) || required < 1) continue;
-    const visible = step >= required;
+    const exclusive = element.getAttribute("data-authored-stage") !== null;
+    if (!Number.isInteger(required) || required < (exclusive ? 0 : 1)) continue;
+    const visible = exclusive ? step === required : step >= required;
     element.setAttribute("data-presentation-disclosure-visible", String(visible));
     element.setAttribute("aria-hidden", String(!visible));
   }
@@ -421,7 +422,9 @@ export function mountPresentationSwipeNavigation(
     if (!origin || event.touches.length || event.changedTouches.length !== 1) return;
     const dx = event.changedTouches[0]!.clientX - origin.x;
     const dy = event.changedTouches[0]!.clientY - origin.y;
-    const movement = Math.abs(dy) >= Math.abs(dx) ? dy : dx;
+    const vertical = Math.abs(dy) >= Math.abs(dx);
+    if (vertical && (event.target as Element).closest(".pcd-authored-stage")) return;
+    const movement = vertical ? dy : dx;
     if (Math.abs(movement) < 50) return;
     consumePresentationStageNavigation(deck, movement < 0 ? "next" : "prev", options);
   };
@@ -589,6 +592,7 @@ export function mountPresentationStageLock(
       || (event.type === "touchmove" && (event as TouchEvent).touches.length > 1)) return;
     // Preserve the outer deck lock while allowing a native reading panel to pan
     // inside its own slide.
+    if ((event.target as Element | null)?.closest?.(".pcd-authored-stage")) return;
     if (allowNativeSlideScroll?.() && event.target instanceof Node && targetSlide?.contains(event.target)) return;
     event.preventDefault();
     queueRestore();

@@ -29,19 +29,12 @@
         cd:selectionPath "skos:prefLabel@en" ;
         cd:selectsResource ex:l11-heading-budget .
 
-    ex:l11-item-budget-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l11-media-budget .
 
     ex:l11-item-budget-reference a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
-        cd:position 3 ;
+        cd:position 5 ;
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-3 .
 
@@ -49,14 +42,26 @@
         cd:authoredResource true ;
         cd:communicativeRole cd:StatementRole ;
         cd:language "en" ;
-        cd:position 4 ;
+        cd:position 6 ;
         cd:selectionPath "cd:body" ;
         cd:selectsResource ex:l11-question-budget .
+
+    ex:l11-item-budget-brief a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-budget-brief .
+
+    ex:l11-item-budget-costs a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-budget-costs .
+
+    ex:l11-item-budget-budget a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-budget-budget .
 
     ex:l11-scene-budget a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-budget-heading, ex:l11-item-budget-media, ex:l11-item-budget-reference, ex:l11-item-budget-question ;
+        cd:hasSceneItem ex:l11-item-budget-heading, ex:l11-item-budget-brief, ex:l11-item-budget-costs, ex:l11-item-budget-budget, ex:l11-item-budget-reference, ex:l11-item-budget-question ;
         cd:hasSource ex:l11-source-teaching, ex:l10-source-3 ;
         cd:narration "The lab wants to improve the reduction in target-analyte concentration while changing temperature, reaction time, pH and oxidant dose. Each independently prepared run, including the assay, takes one reactor day and costs €2,000 in this illustrative project. The 16 corner runs and three centre runs together cost €38,000. The project budget is €24,000."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
@@ -69,19 +74,12 @@
         cd:selectionPath "skos:prefLabel@en" ;
         cd:selectsResource ex:l11-heading-plan .
 
-    ex:l11-item-plan-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l11-media-plan .
 
     ex:l11-item-plan-reference a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
-        cd:position 3 ;
+        cd:position 4 ;
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l11-reference-fraction .
 
@@ -89,14 +87,22 @@
         cd:authoredResource true ;
         cd:communicativeRole cd:StatementRole ;
         cd:language "en" ;
-        cd:position 4 ;
+        cd:position 5 ;
         cd:selectionPath "cd:body" ;
         cd:selectsResource ex:l11-question-plan .
+
+    ex:l11-item-plan-codes a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-plan-codes .
+
+    ex:l11-item-plan-runs a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-plan-runs .
 
     ex:l11-scene-plan a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-plan-heading, ex:l11-item-plan-media, ex:l11-item-plan-reference, ex:l11-item-plan-question ;
+        cd:hasSceneItem ex:l11-item-plan-heading, ex:l11-item-plan-codes, ex:l11-item-plan-runs, ex:l11-item-plan-reference, ex:l11-item-plan-question ;
         cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
         cd:narration "Show all sixteen corner settings at once in standard order. Low and high are coded as −1 and +1. Ask which measurements could be dropped and what we would lose in the fitted model or in its predictions. Keep the question open."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
@@ -109,19 +115,12 @@
         cd:selectionPath "skos:prefLabel@en" ;
         cd:selectsResource ex:l11-heading-balance .
 
-    ex:l11-item-balance-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l11-media-balance .
 
     ex:l11-item-balance-reference a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:MediaRole ;
         cd:language "en" ;
-        cd:position 3 ;
+        cd:position 22 ;
         cd:selectionPath "cd:uri" ;
         cd:selectsResource ex:l10-reference-3 .
 
@@ -129,7 +128,7 @@
         cd:authoredResource true ;
         cd:communicativeRole cd:StatementRole ;
         cd:language "en" ;
-        cd:position 4 ;
+        cd:position 23 ;
         cd:selectionPath "cd:body" ;
         cd:selectsResource ex:l11-question-balance .
 
@@ -137,16 +136,96 @@
         cd:authoredResource true ;
         cd:communicativeRole cd:StatementRole ;
         cd:language "en" ;
-        cd:position 5 ;
+        cd:position 24 ;
         cd:selectionPath "cd:body" ;
         cd:selectsResource ex:l11-answer-balance ;
         cd:revealAtStage 4 ;
-        cd:revealOn ex:l11-media-balance .
+        cd:revealOn ex:l11-heading-balance .
+
+    ex:l11-item-balance-case0 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-balance-case0 .
+
+    ex:l11-item-balance-runs0 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-balance-runs0 .
+
+    ex:l11-item-balance-balance-distribution-0 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-balance-balance-distribution-0 .
+
+    ex:l11-item-balance-fit0 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-balance-fit0 .
+
+    ex:l11-item-balance-case1 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-balance-case1 .
+
+    ex:l11-item-balance-runs1 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-balance-runs1 .
+
+    ex:l11-item-balance-balance-distribution-1 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 8 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-balance-balance-distribution-1 .
+
+    ex:l11-item-balance-fit1 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 9 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-balance-fit1 .
+
+    ex:l11-item-balance-case2 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 10 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-balance-case2 .
+
+    ex:l11-item-balance-runs2 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 11 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-balance-runs2 .
+
+    ex:l11-item-balance-balance-distribution-2 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 12 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-balance-balance-distribution-2 .
+
+    ex:l11-item-balance-fit2 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 13 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-balance-fit2 .
+
+    ex:l11-item-balance-case3 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 14 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-balance-case3 .
+
+    ex:l11-item-balance-runs3 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 15 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-balance-runs3 .
+
+    ex:l11-item-balance-balance-distribution-3 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 16 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-balance-balance-distribution-3 .
+
+    ex:l11-item-balance-fit3 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 17 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-balance-fit3 .
+
+    ex:l11-item-balance-compare a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 18 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-balance-compare .
+
+    ex:l11-item-balance-precision a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 19 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-balance-precision .
+
+    ex:l11-item-balance-balance-precision a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 20 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-balance-balance-precision .
+
+    ex:l11-item-balance-takeaway a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 21 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-balance-takeaway .
 
     ex:l11-scene-balance a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-balance-heading, ex:l11-item-balance-media, ex:l11-item-balance-reference, ex:l11-item-balance-question, ex:l11-item-balance-answer ;
+        cd:hasSceneItem ex:l11-item-balance-heading, ex:l11-item-balance-case0, ex:l11-item-balance-runs0, ex:l11-item-balance-balance-distribution-0, ex:l11-item-balance-fit0, ex:l11-item-balance-case1, ex:l11-item-balance-runs1, ex:l11-item-balance-balance-distribution-1, ex:l11-item-balance-fit1, ex:l11-item-balance-case2, ex:l11-item-balance-runs2, ex:l11-item-balance-balance-distribution-2, ex:l11-item-balance-fit2, ex:l11-item-balance-case3, ex:l11-item-balance-runs3, ex:l11-item-balance-balance-distribution-3, ex:l11-item-balance-fit3, ex:l11-item-balance-compare, ex:l11-item-balance-precision, ex:l11-item-balance-balance-precision, ex:l11-item-balance-takeaway, ex:l11-item-balance-reference, ex:l11-item-balance-question, ex:l11-item-balance-answer ;
         cd:hasSource ex:l11-source-teaching, ex:l10-source-3 ;
         cd:narration "Fit the intercept and the four main effects to the sixteen runs. Switch A from low to high in run 1 and replace its response with a new simulated measurement. Repeat with runs 3 and 7, then 9, 11 and 15. Keep the other responses. In each stage, hold the new plan fixed and simulate 10,000 campaigns. The line at four marks the true temperature coefficient. The dot marks the estimate from the table. The distribution gets wider as the plan becomes less balanced. The standard errors beside the fitted coefficients use the MSE of the single campaign in the table. The plan standard error above each histogram uses the same known measurement standard deviation of 2 percentage points in every stage. The final chart brings those four plan values together."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
@@ -159,18 +238,31 @@
         cd:selectionPath "skos:prefLabel@en" ;
         cd:selectsResource ex:l11-heading-balance-rules .
 
-    ex:l11-item-balance-rules-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l11-media-balance-rules .
+
+    ex:l11-item-balance-rules-rules0 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-balance-rules-rules0 .
+
+    ex:l11-item-balance-rules-independence0 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-balance-rules-independence0 .
+
+    ex:l11-item-balance-rules-rules1 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-balance-rules-rules1 .
+
+    ex:l11-item-balance-rules-independence1 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-balance-rules-independence1 .
+
+    ex:l11-item-balance-rules-balance1 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-balance-rules-balance1 .
 
     ex:l11-scene-balance-rules a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-balance-rules-heading, ex:l11-item-balance-rules-media ;
+        cd:hasSceneItem ex:l11-item-balance-rules-heading, ex:l11-item-balance-rules-rules0, ex:l11-item-balance-rules-independence0, ex:l11-item-balance-rules-rules1, ex:l11-item-balance-rules-independence1, ex:l11-item-balance-rules-balance1 ;
         cd:hasSource ex:l11-source-teaching ;
         cd:narration "Recall the two requirements from DOE I: more runs than coefficients for residual degrees of freedom, and linearly independent columns for separate estimates. Use the diagrams from DOE I: four runs leave one residual degree of freedom after fitting three coefficients. The squared factor duplicates the intercept at the two corner levels, while the original factor can be estimated separately. Reveal the new design goal. Subtract the midpoint of the allowed range from each setting. Add the positive and negative deviations separately. Aim for totals of equal magnitude and opposite sign. With two levels coded as minus one and plus one, equal numbers of low and high runs achieve this. The reactor column has totals of minus eight and plus eight. Balance improves the precision in our example and is a design goal."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
@@ -184,19 +276,12 @@
         cd:selectionPath "skos:prefLabel@en" ;
         cd:selectsResource ex:l11-heading-orthogonality .
 
-    ex:l11-item-orthogonality-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l11-media-orthogonality .
 
     ex:l11-item-orthogonality-question a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:StatementRole ;
         cd:language "en" ;
-        cd:position 3 ;
+        cd:position 18 ;
         cd:selectionPath "cd:body" ;
         cd:selectsResource ex:l11-question-orthogonality .
 
@@ -204,16 +289,80 @@
         cd:authoredResource true ;
         cd:communicativeRole cd:StatementRole ;
         cd:language "en" ;
-        cd:position 4 ;
+        cd:position 19 ;
         cd:selectionPath "cd:body" ;
         cd:selectsResource ex:l11-answer-orthogonality ;
         cd:revealAtStage 3 ;
-        cd:revealOn ex:l11-media-orthogonality .
+        cd:revealOn ex:l11-heading-orthogonality .
+
+    ex:l11-item-orthogonality-case0 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-orthogonality-case0 .
+
+    ex:l11-item-orthogonality-runs0 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-orthogonality-runs0 .
+
+    ex:l11-item-orthogonality-orthogonal-cloud-0 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-orthogonality-orthogonal-cloud-0 .
+
+    ex:l11-item-orthogonality-case1 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-orthogonality-case1 .
+
+    ex:l11-item-orthogonality-runs1 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-orthogonality-runs1 .
+
+    ex:l11-item-orthogonality-orthogonal-cloud-1 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-orthogonality-orthogonal-cloud-1 .
+
+    ex:l11-item-orthogonality-case2 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 8 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-orthogonality-case2 .
+
+    ex:l11-item-orthogonality-runs2 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 9 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-orthogonality-runs2 .
+
+    ex:l11-item-orthogonality-orthogonal-cloud-2 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 10 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-orthogonality-orthogonal-cloud-2 .
+
+    ex:l11-item-orthogonality-case3 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 11 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-orthogonality-case3 .
+
+    ex:l11-item-orthogonality-runs3 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 12 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-orthogonality-runs3 .
+
+    ex:l11-item-orthogonality-orthogonal-cloud-3 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 13 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-orthogonality-orthogonal-cloud-3 .
+
+    ex:l11-item-orthogonality-compare a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 14 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-orthogonality-compare .
+
+    ex:l11-item-orthogonality-settings a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 15 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-orthogonality-settings .
+
+    ex:l11-item-orthogonality-precision a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 16 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-orthogonality-precision .
+
+    ex:l11-item-orthogonality-orthogonal-precision a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 17 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-orthogonality-orthogonal-precision .
 
     ex:l11-scene-orthogonality a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-orthogonality-heading, ex:l11-item-orthogonality-media, ex:l11-item-orthogonality-question, ex:l11-item-orthogonality-answer ;
+        cd:hasSceneItem ex:l11-item-orthogonality-heading, ex:l11-item-orthogonality-case0, ex:l11-item-orthogonality-runs0, ex:l11-item-orthogonality-orthogonal-cloud-0, ex:l11-item-orthogonality-case1, ex:l11-item-orthogonality-runs1, ex:l11-item-orthogonality-orthogonal-cloud-1, ex:l11-item-orthogonality-case2, ex:l11-item-orthogonality-runs2, ex:l11-item-orthogonality-orthogonal-cloud-2, ex:l11-item-orthogonality-case3, ex:l11-item-orthogonality-runs3, ex:l11-item-orthogonality-orthogonal-cloud-3, ex:l11-item-orthogonality-compare, ex:l11-item-orthogonality-settings, ex:l11-item-orthogonality-precision, ex:l11-item-orthogonality-orthogonal-precision, ex:l11-item-orthogonality-question, ex:l11-item-orthogonality-answer ;
         cd:hasSource ex:l11-source-teaching ;
         cd:narration "Start from the full plan. Look at the A and B column totals and at the cloud of fitted pairs. Switch B in runs 2 and 3 and replace the two responses. Repeat in runs 6 and 7, then 10 and 11. The last plan has fourteen rows with matching signs and two with opposite signs. Both factor columns still have eight low and eight high settings. Temperature and time now move together more often. Each point in the cloud is a pair of fitted coefficients from one campaign. The wider cloud means lower precision, and its downward tilt means the fitted coefficients tend to trade off. The product column is a design check. The fit contains the four main effects. To check for orthogonality, multiply A and B within each row and add the signed products. The sums are zero, four, eight and twelve. Zero is the orthogonal case. The final comparison shows why this matters. As opposite settings become rarer, the factors are harder to separate. At the same run count and measurement noise, the standard error for each coefficient is about fifty percent larger in the last plan."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
@@ -227,18 +376,43 @@
         cd:selectionPath "skos:prefLabel@en" ;
         cd:selectsResource ex:l11-heading-design-checklist .
 
-    ex:l11-item-design-checklist-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l11-media-design-checklist .
+
+    ex:l11-item-design-checklist-rules0 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-rules0 .
+
+    ex:l11-item-design-checklist-independence0 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-design-checklist-independence0 .
+
+    ex:l11-item-design-checklist-balance0 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-balance0 .
+
+    ex:l11-item-design-checklist-rules1 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-rules1 .
+
+    ex:l11-item-design-checklist-independence1 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-design-checklist-independence1 .
+
+    ex:l11-item-design-checklist-balance1 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-balance1 .
+
+    ex:l11-item-design-checklist-pairs a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 8 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-pairs .
+
+    ex:l11-item-design-checklist-products a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 9 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-design-checklist-products .
 
     ex:l11-scene-design-checklist a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-design-checklist-heading, ex:l11-item-design-checklist-media ;
+        cd:hasSceneItem ex:l11-item-design-checklist-heading, ex:l11-item-design-checklist-rules0, ex:l11-item-design-checklist-independence0, ex:l11-item-design-checklist-balance0, ex:l11-item-design-checklist-rules1, ex:l11-item-design-checklist-independence1, ex:l11-item-design-checklist-balance1, ex:l11-item-design-checklist-pairs, ex:l11-item-design-checklist-products ;
         cd:hasSource ex:l11-source-teaching ;
         cd:narration "Recall the three checks. Reveal the fourth: check the coded factor columns pair by pair. Multiply their entries in each row and add the products. This calculation checks the design using only the factor settings. In this example there are two matching and two opposite pairs, so the sum is zero. Orthogonality helps us separate the effects precisely. We will use the four checks when we choose which runs to keep."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
@@ -252,18 +426,19 @@
         cd:selectionPath "skos:prefLabel@en" ;
         cd:selectsResource ex:l11-heading-select-runs .
 
-    ex:l11-item-select-runs-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l11-media-select-runs .
+
+    ex:l11-item-select-runs-instructions a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-select-runs-instructions .
+
+    ex:l11-item-select-runs-runs a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-select-runs-runs .
 
     ex:l11-scene-select-runs a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-select-runs-heading, ex:l11-item-select-runs-media ;
+        cd:hasSceneItem ex:l11-item-select-runs-heading, ex:l11-item-select-runs-instructions, ex:l11-item-select-runs-runs ;
         cd:hasSource ex:l11-source-teaching ;
         cd:narration "Start with the sixteen corner runs in standard order. All four column sums and six pairwise product sums are zero. Uncheck a run to take it out of both calculations. Watch which columns lose balance and which pairs lose orthogonality. Try to keep eight runs while bringing every displayed total back to zero. Of the 12,870 ways to choose eight runs, ten pass both checks."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
@@ -277,18 +452,51 @@
         cd:selectionPath "skos:prefLabel@en" ;
         cd:selectsResource ex:l11-heading-construct-eight-plans .
 
-    ex:l11-item-construct-eight-plans-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l11-media-construct-eight-plans .
+
+    ex:l11-item-construct-eight-plans-selection a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-construct-eight-plans-selection .
+
+    ex:l11-item-construct-eight-plans-full a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-construct-eight-plans-full .
+
+    ex:l11-item-construct-eight-plans-alias1 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-construct-eight-plans-alias1 .
+
+    ex:l11-item-construct-eight-plans-fraction1 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-construct-eight-plans-fraction1 .
+
+    ex:l11-item-construct-eight-plans-alias2 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-construct-eight-plans-alias2 .
+
+    ex:l11-item-construct-eight-plans-fraction2 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-construct-eight-plans-fraction2 .
+
+    ex:l11-item-construct-eight-plans-alias3 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 8 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-construct-eight-plans-alias3 .
+
+    ex:l11-item-construct-eight-plans-fraction3 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 9 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-construct-eight-plans-fraction3 .
+
+    ex:l11-item-construct-eight-plans-interpret a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 10 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-construct-eight-plans-interpret .
+
+    ex:l11-item-construct-eight-plans-duplicate a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 11 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-construct-eight-plans-duplicate .
 
     ex:l11-scene-construct-eight-plans a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-construct-eight-plans-heading, ex:l11-item-construct-eight-plans-media ;
+        cd:hasSceneItem ex:l11-item-construct-eight-plans-heading, ex:l11-item-construct-eight-plans-selection, ex:l11-item-construct-eight-plans-full, ex:l11-item-construct-eight-plans-alias1, ex:l11-item-construct-eight-plans-fraction1, ex:l11-item-construct-eight-plans-alias2, ex:l11-item-construct-eight-plans-fraction2, ex:l11-item-construct-eight-plans-alias3, ex:l11-item-construct-eight-plans-fraction3, ex:l11-item-construct-eight-plans-interpret, ex:l11-item-construct-eight-plans-duplicate ;
         cd:hasSource ex:l11-source-teaching ;
         cd:narration "Calculate the product of A, B and C in each row and keep the eight that match D. The four main-effect columns stay balanced and pairwise orthogonal. Show the intercept and construct the eleven interaction columns. Match the sign patterns in the two-factor terms first, then compare the main effects with the three-factor terms. Each main effect matches its complementary three-factor term, and the intercept matches ABCD. Focus on D and ABC. Even if both contribute, the reduced plan only estimates their combined contribution."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
@@ -302,18 +510,31 @@
         cd:selectionPath "skos:prefLabel@en" ;
         cd:selectsResource ex:l11-heading-fraction-summary .
 
-    ex:l11-item-fraction-summary-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l11-media-fraction-summary .
+
+    ex:l11-item-fraction-summary-doubling a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-fraction-summary-doubling .
+
+    ex:l11-item-fraction-summary-run-counts a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-fraction-summary-run-counts .
+
+    ex:l11-item-fraction-summary-checks a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-fraction-summary-checks .
+
+    ex:l11-item-fraction-summary-fraction a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-fraction-summary-fraction .
+
+    ex:l11-item-fraction-summary-price a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-fraction-summary-price .
 
     ex:l11-scene-fraction-summary a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-fraction-summary-heading, ex:l11-item-fraction-summary-media ;
+        cd:hasSceneItem ex:l11-item-fraction-summary-heading, ex:l11-item-fraction-summary-doubling, ex:l11-item-fraction-summary-run-counts, ex:l11-item-fraction-summary-checks, ex:l11-item-fraction-summary-fraction, ex:l11-item-fraction-summary-price ;
         cd:hasSource ex:l11-source-teaching ;
         cd:narration "Each added two-level factor doubles a full factorial. In the reactor example, a product rule selects one level of D per combination of A, B and C, so eight runs remain. Use the factor sum vector to verify balance and the pair-product sum vector to verify orthogonality. Limiting the rows can make interaction columns coincide."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
@@ -326,18 +547,51 @@
         cd:selectionPath "skos:prefLabel@en" ;
         cd:selectsResource ex:l11-heading-five-factor-half .
 
-    ex:l11-item-five-factor-half-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l11-media-five-factor-half .
+
+    ex:l11-item-five-factor-half-idea a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-idea .
+
+    ex:l11-item-five-factor-half-compare a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-compare .
+
+    ex:l11-item-five-factor-half-selection a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-selection .
+
+    ex:l11-item-five-factor-half-runs a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-runs .
+
+    ex:l11-item-five-factor-half-zeros a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-zeros .
+
+    ex:l11-item-five-factor-half-word a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-word .
+
+    ex:l11-item-five-factor-half-half-word a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 8 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-five-factor-half-half-word .
+
+    ex:l11-item-five-factor-half-resolution a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 9 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-resolution .
+
+    ex:l11-item-five-factor-half-words a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 10 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-words .
+
+    ex:l11-item-five-factor-half-consequence a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 11 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-consequence .
 
     ex:l11-scene-five-factor-half a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-five-factor-half-heading, ex:l11-item-five-factor-half-media ;
+        cd:hasSceneItem ex:l11-item-five-factor-half-heading, ex:l11-item-five-factor-half-idea, ex:l11-item-five-factor-half-compare, ex:l11-item-five-factor-half-selection, ex:l11-item-five-factor-half-runs, ex:l11-item-five-factor-half-zeros, ex:l11-item-five-factor-half-word, ex:l11-item-five-factor-half-half-word, ex:l11-item-five-factor-half-resolution, ex:l11-item-five-factor-half-words, ex:l11-item-five-factor-half-consequence ;
         cd:hasSource ex:l11-source-teaching ;
         cd:narration "Start with the familiar four-factor generator. For five factors, keep the E level that matches the product of A through D. Check the five column sums and ten pair-product sums. Multiply the rule by E. Every E value squares to one, so the left side becomes the column of ones called I. The product named ABCDE is a defining word of five letters, giving resolution V."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
@@ -350,18 +604,59 @@
         cd:selectionPath "skos:prefLabel@en" ;
         cd:selectsResource ex:l11-heading-five-factor-quarter .
 
-    ex:l11-item-five-factor-quarter-media a cd:SceneItem ;
-        cd:authoredResource true ;
-        cd:communicativeRole cd:MediaRole ;
-        cd:language "en" ;
-        cd:position 2 ;
-        cd:selectionPath "cd:uri" ;
-        cd:selectsResource ex:l11-media-five-factor-quarter .
+
+    ex:l11-item-five-factor-quarter-build a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-build .
+
+    ex:l11-item-five-factor-quarter-halvings a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-quarter-halvings .
+
+    ex:l11-item-five-factor-quarter-assign a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-assign .
+
+    ex:l11-item-five-factor-quarter-runs a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-quarter-runs .
+
+    ex:l11-item-five-factor-quarter-checks a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-checks .
+
+    ex:l11-item-five-factor-quarter-translate a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-translate .
+
+    ex:l11-item-five-factor-quarter-quarter-words a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 8 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-five-factor-quarter-quarter-words .
+
+    ex:l11-item-five-factor-quarter-combine a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 9 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-combine .
+
+    ex:l11-item-five-factor-quarter-product a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 10 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-five-factor-quarter-product .
+
+    ex:l11-item-five-factor-quarter-word-lengths a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 11 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-quarter-word-lengths .
+
+    ex:l11-item-five-factor-quarter-resolution a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 12 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-resolution .
+
+    ex:l11-item-five-factor-quarter-trade-off a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 13 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-quarter-trade-off .
 
     ex:l11-scene-five-factor-quarter a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-five-factor-quarter-heading, ex:l11-item-five-factor-quarter-media ;
+        cd:hasSceneItem ex:l11-item-five-factor-quarter-heading, ex:l11-item-five-factor-quarter-build, ex:l11-item-five-factor-quarter-halvings, ex:l11-item-five-factor-quarter-assign, ex:l11-item-five-factor-quarter-runs, ex:l11-item-five-factor-quarter-checks, ex:l11-item-five-factor-quarter-translate, ex:l11-item-five-factor-quarter-quarter-words, ex:l11-item-five-factor-quarter-combine, ex:l11-item-five-factor-quarter-product, ex:l11-item-five-factor-quarter-word-lengths, ex:l11-item-five-factor-quarter-resolution, ex:l11-item-five-factor-quarter-trade-off ;
         cd:hasSource ex:l11-source-teaching ;
         cd:narration "Apply two rules to keep eight rows from the full five-factor design. Use D equals AB and E equals AC. Translate the rules to the words ABD and ACE. Their product BCDE follows because the two A factors square to one. The shortest defining words have three letters, so the resolution is III. Compare with the resolution-V half fraction. The new savings come with main-effect and two-factor aliases."@en ;
         cd:teachingSceneType cd:UseCaseSlide .

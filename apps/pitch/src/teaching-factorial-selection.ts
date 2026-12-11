@@ -43,11 +43,25 @@ function sign(value: number) {
   return value === 1 ? "+1" : "−1";
 }
 
-export function mountTeachingFactorialSelection(svg: SVGSVGElement): () => void {
-  const mode = svg.getAttribute("data-teaching-factorial");
+function copySource(target: HTMLElement, source: HTMLElement | undefined) {
+  for (const name of ["data-resource-id", "data-relation-path", "data-provenance-ids"]) {
+    const value = source?.getAttribute(name);
+    if (value) target.setAttribute(name, value);
+  }
+}
+
+export function mountTeachingFactorialSelection(target: SVGSVGElement | HTMLTableElement): () => void {
+  const authoredTable = target instanceof HTMLTableElement ? target : undefined;
+  const mode = authoredTable ? "balance" : target.getAttribute("data-teaching-factorial");
   if (mode !== "true" && mode !== "balance") return () => {};
   const balanceOnly = mode === "balance";
-  const document = svg.ownerDocument;
+  const document = target.ownerDocument;
+  const authoredRows = Array.from(authoredTable?.tBodies[0]?.rows ?? []);
+  const runSheet = authoredTable
+    ? authoredRows.map(row => Array.from(row.cells).slice(1).map(cell => Number(cell.textContent?.replace("−", "-"))))
+    : factorialRuns;
+  if (runSheet.length !== 16 || runSheet.some(row => row.length !== 4 || row.some(value => Math.abs(value) !== 1))
+    || new Set(runSheet.map(row => row.join(","))).size !== 16) return () => {};
   const panel = document.createElement("div");
   panel.className = "pcd-factorial-selection";
   panel.dataset.presentationInteractive = "true";
@@ -67,26 +81,34 @@ export function mountTeachingFactorialSelection(svg: SVGSVGElement): () => void 
   const scroller = columns.appendChild(document.createElement("div"));
   scroller.className = "pcd-factorial-runs";
   const table = scroller.appendChild(document.createElement("table"));
-  table.setAttribute("aria-label", "Four-factor full factorial run sheet");
+  table.setAttribute("aria-label", authoredTable?.caption?.textContent ?? "Four-factor full factorial run sheet");
+  copySource(table, authoredTable);
   const header = table.createTHead().insertRow();
-  for (const name of ["Keep", "Run", ...FACTORS]) {
+  const columnLabels = authoredTable ? Array.from(authoredTable.tHead?.rows[0]?.cells ?? [], cell => cell.textContent) : ["Run", ...FACTORS];
+  for (const [index, name] of ["Keep", ...columnLabels].entries()) {
     const cell = header.appendChild(document.createElement("th"));
     cell.scope = "col";
     cell.textContent = name;
+    copySource(cell, authoredTable?.tHead?.rows[0]?.cells[index - 1]);
   }
   const headers = Array.from(header.cells).slice(2);
   const body = table.createTBody();
-  const inputs = factorialRuns.map((run, i) => {
+  const inputs = runSheet.map((run, i) => {
     const row = body.insertRow();
+    const authoredRow = authoredRows[i];
+    copySource(row, authoredRow);
     const input = row.insertCell().appendChild(document.createElement("input"));
     input.type = "checkbox";
     input.checked = true;
     input.setAttribute("aria-label", "Keep run " + (i + 1));
     const label = row.appendChild(document.createElement("th"));
     label.scope = "row";
-    label.textContent = String(i + 1);
-    for (const value of run) {
-      const code = row.insertCell().appendChild(document.createElement("span"));
+    label.textContent = authoredRow?.cells[0]?.textContent ?? String(i + 1);
+    copySource(label, authoredRow?.cells[0]);
+    for (const [index, value] of run.entries()) {
+      const cell = row.insertCell();
+      copySource(cell, authoredRow?.cells[index + 1]);
+      const code = cell.appendChild(document.createElement("span"));
       code.className = "pcd-factorial-code";
       code.dataset.level = value > 0 ? "high" : "low";
       code.textContent = sign(value);
@@ -124,7 +146,7 @@ export function mountTeachingFactorialSelection(svg: SVGSVGElement): () => void 
   const hint = report.appendChild(document.createElement("p"));
   hint.className = "pcd-factorial-hint";
   hint.textContent = "Amber: unbalanced column. Purple: nonzero pair sum.";
-  if (balanceOnly) {
+  if (balanceOnly && !authoredTable) {
     const counts = report.appendChild(document.createElement("p"));
     counts.className = "pcd-factorial-selection-counts";
     counts.appendChild(document.createElement("strong")).textContent = "10 of 12,870";
@@ -138,7 +160,7 @@ export function mountTeachingFactorialSelection(svg: SVGSVGElement): () => void 
   });
 
   function refresh() {
-    const rows = factorialRuns.filter((_, i) => inputs[i].checked);
+    const rows = runSheet.filter((_, i) => inputs[i].checked);
     const { sums, mainDots, mainPairDots, aliases, rank, solved } = inspectFactorialSelection(rows);
     const balanced = sums.every(value => value === 0);
     const orthogonal = mainDots.every(({ value }) => value === 0);
@@ -197,6 +219,6 @@ export function mountTeachingFactorialSelection(svg: SVGSVGElement): () => void 
     if ([" ", "Enter", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(event.key)) event.stopPropagation();
   });
   refresh();
-  svg.replaceWith(panel);
-  return () => panel.replaceWith(svg);
+  target.replaceWith(panel);
+  return () => panel.replaceWith(target);
 }

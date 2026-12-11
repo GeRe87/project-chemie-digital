@@ -71,6 +71,117 @@ body[data-presentation-view="deck"] #pitch-slides > section.present {
   }
 }
 
+.reveal .slides section[data-authored-stage-scene].present,
+.reveal-scroll .reveal .slides section[data-authored-stage-scene] {
+  display: flex !important;
+  flex-direction: column;
+  min-height: 0;
+  text-align: left;
+}
+
+.reveal .slides .pcd-authored-stage {
+  display: grid;
+  align-content: start;
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-rows: max-content;
+  gap: .55rem;
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: .35rem .1rem;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+
+html:not(.print-pdf) .reveal .slides .pcd-authored-stage[aria-hidden="true"],
+html.print-pdf .reveal .slides .pcd-authored-stage:not([data-authored-final-stage]) {
+  display: none !important;
+}
+
+html.print-pdf .reveal .slides .pcd-authored-stage[data-authored-final-stage] {
+  overflow: visible;
+  visibility: visible;
+  opacity: 1;
+}
+
+.reveal .slides .pcd-authored-stage :is(.lead, .media-reference, .data-table) {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  max-width: none;
+}
+
+.reveal .slides .pcd-authored-stage .lead {
+  padding: .36rem .7rem;
+  border-inline-start: .2rem solid var(--pcd-accent);
+  background: color-mix(in srgb, var(--pcd-accent) 8%, transparent);
+  font-size: 1.34rem;
+  line-height: 1.28;
+}
+
+.reveal .slides .pcd-authored-stage .lead :is(p, ul, ol) { margin: .2em 0; }
+.reveal .slides .pcd-authored-stage .lead :is(h3, h4) { margin: .15em 0; font-size: 1.18em; }
+
+.reveal .slides section[data-authored-stage-scene] .pcd-authored-stage table.data-table[data-component-kind] {
+  font-size: 1.05rem;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  margin: 0;
+}
+.reveal .slides section[data-authored-stage-scene] .pcd-authored-stage table.data-table[data-component-kind] :is(td, th, caption) {
+  padding: .12em .45em;
+  font-size: inherit;
+  line-height: inherit;
+}
+.reveal .slides .pcd-authored-stage .data-table caption { font-weight: 700; text-align: left; }
+.reveal .slides .pcd-authored-stage .data-table tbody tr:nth-child(odd) { background: color-mix(in srgb, currentColor 5%, transparent); }
+.reveal .slides .pcd-authored-stage .media-reference img,
+.reveal .slides .pcd-authored-stage .media-reference svg { width: 100%; max-height: 20rem; margin: 0; object-fit: contain; }
+
+.reveal .slides .pcd-authored-stage table.data-table[data-component-kind] [data-table-highlight] {
+  background: color-mix(in srgb, var(--pcd-column-group, var(--pcd-accent)) 30%, var(--pcd-panel-background, var(--pcd-surface)));
+}
+.pcd-authored-stage [data-table-highlight="1"] { --pcd-column-group: #bc94ff; }
+.pcd-authored-stage [data-table-highlight="2"] { --pcd-column-group: #ffb15e; }
+.pcd-authored-stage [data-table-highlight="3"] { --pcd-column-group: #79a8ff; }
+.pcd-authored-stage [data-table-highlight="4"] { --pcd-column-group: #51dca8; }
+.pcd-authored-stage [data-table-highlight="5"] { --pcd-column-group: #ed9bce; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .pcd-authored-stage:not([aria-hidden="true"]) > figure {
+    animation: pcd-stage-figure-in .3s ease-out;
+  }
+  .pcd-authored-stage:not([aria-hidden="true"]) [data-table-highlight] {
+    animation: pcd-stage-table-highlight .65s ease-out;
+  }
+}
+@keyframes pcd-stage-figure-in { from { opacity: .55; } }
+@keyframes pcd-stage-table-highlight { from { background: transparent; } }
+
+@media (min-width: 740px) {
+  .reveal .slides .pcd-authored-stage:has(> figure):has(> table) {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  }
+  .reveal .slides .pcd-authored-stage:has(> figure):has(> table) > :not(table, figure) { grid-column: 1 / -1; }
+  .reveal .slides .pcd-authored-stage:has(> table + figure + table) > table:first-of-type {
+    grid-row: span 2;
+    align-self: start;
+  }
+}
+
+@media (max-width: 740px) {
+  .reveal .slides .pcd-authored-stage .lead { font-size: 1rem; }
+  .reveal .slides section[data-authored-stage-scene] .pcd-authored-stage table.data-table[data-component-kind] { font-size: .9rem; }
+  .reveal .slides section[data-authored-stage-scene] .pcd-authored-stage table.data-table:has(thead th:nth-child(9)) {
+    min-width: max-content;
+    table-layout: auto;
+  }
+  .reveal .slides section[data-authored-stage-scene] .pcd-authored-stage table.data-table:has(thead th:nth-child(9)) :is(th, td) {
+    min-width: 2rem;
+    white-space: nowrap;
+  }
+}
+
 
 /* Staged slides evolve in place: fragment changes must never move or scroll the slide. */
 html:has(body.pcd-stage-lock-active),
@@ -83,8 +194,8 @@ body.pcd-stage-lock-active .reveal {
   scrollbar-gutter: stable;
 }
 
-body.pcd-stage-lock-active:not(.pcd-regression-uncertainty.pcd-native-mobile) .reveal-viewport,
-body.pcd-stage-lock-active:not(.pcd-regression-uncertainty.pcd-native-mobile) .reveal {
+body.pcd-stage-lock-active:not(.pcd-regression-uncertainty.pcd-native-mobile, :has(section.present[data-authored-stage-scene])) .reveal-viewport,
+body.pcd-stage-lock-active:not(.pcd-regression-uncertainty.pcd-native-mobile, :has(section.present[data-authored-stage-scene])) .reveal {
   touch-action: pinch-zoom;
 }
 

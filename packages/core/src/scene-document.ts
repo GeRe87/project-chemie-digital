@@ -40,6 +40,7 @@ export interface Disclosure {
   readonly mode: "initial" | "progressive" | "optional";
   readonly step?: number;
   readonly triggerResourceId?: string;
+  readonly exclusive?: boolean;
 }
 
 export interface SceneBlockBase {
@@ -230,6 +231,7 @@ export interface DefinitionListBlock extends SceneBlockBase {
 export interface TableColumn {
   readonly id: string;
   readonly label: string;
+  readonly highlightGroup?: number;
   readonly source: readonly SourceReference[];
 }
 
@@ -249,6 +251,7 @@ export interface TableBlock extends SceneBlockBase {
   readonly kind: "table";
   readonly caption: string;
   readonly description?: string;
+  readonly factorialSelection?: boolean;
   readonly columns: readonly TableColumn[];
   readonly rows: readonly TableRow[];
 }
@@ -1009,7 +1012,7 @@ function validateBlocks(blocks: readonly SceneBlock[], label: string, declaredVe
       throw new SceneContractError(`${label} block ${block.id} disclosure order must be a non-negative integer`);
     }
     if (block.disclosure?.step !== undefined) {
-      if (!Number.isInteger(block.disclosure.step) || block.disclosure.step < 1) {
+      if (!Number.isInteger(block.disclosure.step) || block.disclosure.step < (block.disclosure.exclusive ? 0 : 1)) {
         throw new SceneContractError(`${label} block ${block.id} disclosure step must be a positive integer`);
       }
       if (block.disclosure.mode !== "progressive") {
@@ -1018,6 +1021,9 @@ function validateBlocks(blocks: readonly SceneBlock[], label: string, declaredVe
       if (block.disclosure.triggerResourceId === undefined) {
         throw new SceneContractError(`${label} block ${block.id} progressive disclosure step requires triggerResourceId`);
       }
+    }
+    if (block.disclosure?.exclusive && block.disclosure.step === undefined) {
+      throw new SceneContractError(`${label} block ${block.id} exclusive disclosure requires a step`);
     }
     if (block.disclosure?.triggerResourceId !== undefined) {
       requireNonEmpty(block.disclosure.triggerResourceId, `${label} block ${block.id} disclosure triggerResourceId`);

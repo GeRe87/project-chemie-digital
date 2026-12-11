@@ -36,6 +36,7 @@ import { mountPresentationSymbols } from "./presentation-symbols.ts";
 import "./presentation-clock.css";
 import "./presentation-laser-pointer.css";
 import "./presentation-step-runtime.css";
+import { mountTeachingFactorialSelection } from "./teaching-factorial-selection.ts";
 import "./teaching-primitives.css";
 import "./teaching-surfaces.css";
 import "./teaching-layouts.css";
@@ -195,6 +196,9 @@ const unmountSpreadPanelTabs = slidesPdf ? () => {} : mountAnovaSpreadPanelTabs(
 });
 
 const destroyTeachingMedia = await mountTeachingSvgMedia(root);
+const unmountFactorialTables = slidesPdf ? [] : Array.from(
+  root.querySelectorAll<HTMLTableElement>('table[data-factorial-selection="true"]'), mountTeachingFactorialSelection,
+);
 mountAuthoredSvgStages(root, slidesPdf);
 mountStagedTeachingSvg(root, documents, slidesPdf);
 if (!slidesPdf) mountAnovaTableBuild(root, documents);
@@ -222,7 +226,8 @@ const hasWideFigureAndFooter = !!root.querySelector(
 );
 const usesWideTeachingFigures = isRegressionLecture || hasWideFigureAndFooter || hasTeachingParameter || hasOptInWideFigures;
 const usesScrollablePortrait = isRegressionUncertainty || hasWideFigureAndFooter || hasTeachingParameter || hasOptInWideFigures;
-const nativePortraitEnabled = appearance.profile.viewportPolicy === "native-portrait" || hasObservationExplorer || usesWideTeachingFigures;
+const nativePortraitEnabled = appearance.profile.viewportPolicy === "native-portrait" || hasObservationExplorer
+  || usesWideTeachingFigures || !!root.querySelector("[data-authored-stage-scene]");
 const nativePortraitQuery = `(max-width: ${usesWideTeachingFigures ? 900 : 700}px) and (orientation: portrait)`;
 const nativePortraitViewport = !slidesPdf && nativePortraitEnabled && window.matchMedia(nativePortraitQuery).matches;
 document.body.classList.toggle("pcd-native-mobile", nativePortraitViewport);
@@ -683,6 +688,7 @@ mountPageLifecycle(window, {
   localPollRuntime?.destroy();
   codeRuntime?.destroy();
   destroyTeachingMedia();
+  for (const unmount of unmountFactorialTables) unmount();
   deck.off("slidechanged", syncPresentationVideos);
   deck.off("slidechanged", syncFullMediaMode);
   deck.off("slidechanged", syncNavigationMode);

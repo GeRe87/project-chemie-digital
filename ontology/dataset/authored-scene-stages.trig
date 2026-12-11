@@ -1,0 +1,32 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix cdm: <https://w3id.org/project-chemie-digital/meta/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/ontology/authored-scene-stages> {
+  cd:LearningDomain cdm:definesAttribute cd:onlyAtStage, cd:factorialSelection, cd:tableHighlightGroup .
+  cd:onlyAtStage a rdf:Property, cdm:AttributeDescriptor ;
+    rdfs:domain cd:SceneItem ; rdfs:range xsd:integer ;
+    rdfs:comment "Display this item only in the specified zero-based stage of its scene."@en .
+  cd:factorialSelection a rdf:Property, cdm:AttributeDescriptor ;
+    rdfs:domain cd:TableDefinition ; rdfs:range xsd:boolean .
+  cd:tableHighlightGroup a rdf:Property, cdm:AttributeDescriptor ;
+    rdfs:domain cd:TableColumn ; rdfs:range xsd:integer .
+}
+
+<https://w3id.org/project-chemie-digital/graph/shapes/authored-scene-stages> {
+  cd:ExclusiveStageShape a sh:NodeShape ; sh:targetSubjectsOf cd:onlyAtStage ;
+    sh:class cd:SceneItem ;
+    sh:property [ sh:path cd:onlyAtStage ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ; sh:maxInclusive 10 ] ;
+    sh:property [ sh:path cd:revealAtStage ; sh:maxCount 0 ] ;
+    sh:property [ sh:path cd:revealOn ; sh:maxCount 0 ] ;
+    sh:property [ sh:path cd:optionalMaterial ; sh:maxCount 0 ] .
+  cd:FactorialSelectionTableShape a sh:NodeShape ; sh:targetSubjectsOf cd:factorialSelection ;
+    sh:class cd:TableDefinition ;
+    sh:property [ sh:path cd:factorialSelection ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
+  cd:TableHighlightGroupShape a sh:NodeShape ; sh:targetSubjectsOf cd:tableHighlightGroup ;
+    sh:class cd:TableColumn ;
+    sh:property [ sh:path cd:tableHighlightGroup ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ; sh:maxInclusive 5 ] .
+}

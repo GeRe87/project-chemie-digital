@@ -80,7 +80,7 @@ function blockPresentationAttributes(
     node.setAttribute("style", `--pcd-composition-index: ${compositionPlacement.index}`);
   }
   const disclosure = block.disclosure;
-  if (disclosure?.mode !== "progressive" || disclosure.step === undefined) return;
+  if (disclosure?.mode !== "progressive" || disclosure.step === undefined || disclosure.exclusive) return;
 
   node.setAttribute("data-presentation-disclosure-mode", "progressive");
   node.setAttribute("data-presentation-disclosure-step", String(disclosure.step));
@@ -423,6 +423,7 @@ function appendBlock(
     table.className = "data-table";
     blockPresentationAttributes(table, block, compositionDensity, compositionPlacement);
     table.setAttribute("data-table-block-id", block.id);
+    if (block.factorialSelection) table.setAttribute("data-factorial-selection", "true");
     if (block.description) table.setAttribute("aria-description", block.description);
     sourceAttributes(table, block.source);
 
@@ -436,6 +437,7 @@ function appendBlock(
       const cell = dom.createElement("th");
       cell.setAttribute("scope", "col");
       cell.setAttribute("data-table-column-id", column.id);
+      if (column.highlightGroup !== undefined) cell.setAttribute("data-table-highlight", String(column.highlightGroup));
       cell.textContent = column.label;
       sourceAttributes(cell, column.source);
       headRow.appendChild(cell);
@@ -448,9 +450,11 @@ function appendBlock(
       const rowElement = dom.createElement("tr");
       rowElement.setAttribute("data-table-row-id", row.id);
       sourceAttributes(rowElement, row.source);
-      for (const cellValue of row.cells) {
+      for (const [index, cellValue] of row.cells.entries()) {
         const cell = dom.createElement("td");
         cell.setAttribute("data-table-cell-id", cellValue.id);
+        const group = block.columns[index]?.highlightGroup;
+        if (group !== undefined) cell.setAttribute("data-table-highlight", String(group));
         cell.textContent = cellValue.text;
         sourceAttributes(cell, cellValue.source);
         rowElement.appendChild(cell);
@@ -459,7 +463,7 @@ function appendBlock(
     }
     table.appendChild(body);
     parent.appendChild(table);
-    return;
+    return table;
   }
   if (block.kind === "group") {
     const shell = dom.createElement("div");
@@ -648,6 +652,9 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
       composition.kind === "semantic-stage"
       && composition.profile === "source";
     const section = dom.createElement("section");
+    const stagedBlocks = scene.blocks.filter(block => block.disclosure?.exclusive);
+    const stageCount = Math.max(0, ...stagedBlocks.map(block => block.disclosure?.step ?? 0));
+    if (stagedBlocks.length) section.setAttribute("data-authored-stage-scene", "true");
     const headingId = `${scene.id}-title`;
     section.setAttribute("id", scene.id);
     section.setAttribute("data-scene-document-id", document.id);
@@ -736,7 +743,27 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
       }else section.appendChild(details);
       return optionalContent;
     };
+    const stageParents = new Map<number, MinimalElement>();
     const placementParent = (placement: RevealCompositionPlacement | undefined, block: SceneBlock): MinimalElement => {
+      if (stagedBlocks.length && block === heading) return section;
+      if (block.disclosure?.exclusive) {
+        const step = block.disclosure.step!;
+        let panel = stageParents.get(step);
+        if (!panel) {
+          panel = dom.createElement("div");
+          panel.className = "pcd-authored-stage";
+          panel.setAttribute("data-authored-stage", String(step));
+          panel.setAttribute("data-presentation-disclosure-mode", "progressive");
+          panel.setAttribute("data-presentation-disclosure-trigger-resource-id", block.disclosure.triggerResourceId!);
+          panel.setAttribute("data-presentation-disclosure-step", String(step));
+          panel.setAttribute("data-presentation-disclosure-visible", String(step === 0));
+          if (step === stageCount) panel.setAttribute("data-authored-final-stage", "");
+          if (step !== 0) panel.setAttribute("aria-hidden", "true");
+          stageParents.set(step, panel);
+          section.appendChild(panel);
+        }
+        return panel;
+      }
       const region = compositionParent(placement);
       if (composition.profile !== "evidence-practice-grid" || placement?.region !== "main") return region;
       const cell = dom.createElement("div");
@@ -777,7 +804,7 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
       if (embeddedFormulaIds.has(blockId)) continue;
       if (formulaUnitChildren.has(blockId)) continue;
       if (codeFunctionLegendIds.has(blockId)) continue;
-      const compositionPlacement = compositionByBlockId.get(block.id);
+      const compositionPlacement = block.disclosure?.exclusive ? undefined : compositionByBlockId.get(block.id);
       const formulaUnit = formulaUnitByStart.get(blockId);
       if (formulaUnit) {
         const unit = dom.createElement("div");
@@ -785,7 +812,7 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
         placementParent(compositionPlacement, block).appendChild(unit);
         formulaSupportParent??=placementParent(compositionPlacement,block);
         for (const child of formulaUnit) appendBlock(unit, dom, child, headingId, compositionFit.density,
-          compositionByBlockId.get(child.id));
+          child.disclosure?.exclusive ? undefined : compositionByBlockId.get(child.id));
         continue;
       }
       const codeFunctionUnit = codeFunctionByStart.get(blockId);
@@ -828,7 +855,7 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
         badge.innerHTML = '<svg viewBox="0 0 120 34" aria-hidden="true"><path d="M14 10h11a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H14a2 2 0 0 1-2-2V12a2 2 0 0 1 2-2Zm2 0V8h7v2m-6 8 2 2 4-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="34" y="23" fill="currentColor" font-size="19" font-weight="700">Use case</text></svg>';
         rendered.appendChild(badge);
       }
-      if (scene.layout ? scene.layout.footerBlockIds.includes(blockId) : blockId === lectureTakeawayId) {
+      if (scene.layout ? scene.layout.footerBlockIds.includes(blockId) : !stagedBlocks.length && blockId === lectureTakeawayId) {
         rendered?.setAttribute("data-lecture-takeaway", "");
       }
       if (formula && rendered) {

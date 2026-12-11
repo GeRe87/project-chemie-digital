@@ -144,7 +144,7 @@ const accessibility = object<AccessibilityMetadata>({
 });
 const disclosure = object<Disclosure>({
   order: number, mode: choice("initial", "progressive", "optional"), step: optional(number),
-  triggerResourceId: optional(text),
+  triggerResourceId: optional(text), exclusive: optional(boolean),
 });
 const base = {
   ...identity, disclosure: optional(disclosure), emphasis: optional(emphasis),
@@ -304,7 +304,8 @@ const block: Check<SceneBlock> = tagged<SceneBlock, "kind">("kind", {
   }),
   "definition-list": object<DefinitionListBlock>({ ...base, kind: choice("definition-list"), entries: array(definitionEntry) }),
   table: object<TableBlock>({
-    ...base, kind: choice("table"), caption: text, description: optional(text), columns: array(object<TableColumn>(labelled)),
+    ...base, kind: choice("table"), caption: text, description: optional(text),
+    factorialSelection: optional(boolean), columns: array(object<TableColumn>({ ...labelled, highlightGroup: optional(number) })),
     rows: array(object<TableRow>({ ...identity, cells: array(object<TableCell>({ ...identity, text })) })),
   }),
   group: object<GroupBlock>({ ...base, kind: choice("group"), children: array(lazy(() => block)), readingOrder: strings }),

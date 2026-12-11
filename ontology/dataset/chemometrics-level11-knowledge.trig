@@ -37,7 +37,7 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l11-original-reactor-screening" ;
         dct:title "Original reactor screening illustrations and hypothetical contrasts"@en ;
-        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-media-budget, ex:l11-media-plan, ex:l11-media-balance, ex:l11-scene-balance-rules, ex:l11-media-balance-rules, ex:l11-scene-orthogonality, ex:l11-media-orthogonality, ex:l11-scene-design-checklist, ex:l11-media-design-checklist, ex:l11-scene-select-runs, ex:l11-media-select-runs, ex:l11-scene-construct-eight-plans, ex:l11-media-construct-eight-plans, ex:l11-scene-fraction-summary, ex:l11-scene-five-factor-half, ex:l11-scene-five-factor-quarter, ex:l11-media-fraction-summary, ex:l11-media-five-factor-half, ex:l11-media-five-factor-quarter .
+        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-scene-balance-rules, ex:l11-scene-orthogonality, ex:l11-scene-design-checklist, ex:l11-scene-select-runs, ex:l11-scene-construct-eight-plans, ex:l11-scene-fraction-summary, ex:l11-scene-five-factor-half, ex:l11-scene-five-factor-quarter .
 
     ex:l11-heading-opening a cd:Interpretation ;
         cd:authoredResource true ;
@@ -49,12 +49,6 @@
         skos:prefLabel "Full DOE vs. Available Resources"@en ;
         cd:body "Full DOE vs. Available Resources"@en .
 
-    ex:l11-media-budget a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "A micropollutant treatment reactor tests temperature, reaction time, pH and oxidant dose. Each independent run uses one day on one reactor and costs €2,000. Sixteen corner runs cost €32,000. Three centre runs bring the total to €38,000, above the €24,000 budget."@en ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/budget.svg"^^xsd:anyURI .
 
     ex:l11-question-budget a cd:Interpretation ;
         cd:authoredResource true ;
@@ -66,12 +60,6 @@
         skos:prefLabel "The full four-factor reactor plan"@en ;
         cd:body "The full four-factor reactor plan"@en .
 
-    ex:l11-media-plan a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "One table lists all 16 combinations of the four low and high reactor settings. A is temperature, B is reaction time, C is pH, and D is oxidant dose."@en ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/plan.svg"^^xsd:anyURI .
 
     ex:l11-question-plan a cd:Interpretation ;
         cd:authoredResource true ;
@@ -93,24 +81,12 @@
         skos:prefLabel "Answer"@en ;
         cd:body "At the same measurement noise, the plan standard error rises from 0.50 pp with 8 low and 8 high runs to 0.89 pp with 2 low and 14 high runs."@en .
 
-    ex:l11-media-balance a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "A single 16-run reactor table shows zero, one, three and six cumulative changes from low to high temperature. Each plan shows a histogram of the estimated temperature coefficient from 10,000 simulated campaigns. A vertical line marks the true value of 4 percentage points, and a dot marks the estimate from the table. Each fit reports its standard error from the MSE of the single campaign in the table. The histograms and final chart label the plan standard error at a fixed measurement standard deviation of 2 percentage points. It rises from 0.50 to 0.89 percentage points."@en ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/balance.svg"^^xsd:anyURI .
 
     ex:l11-heading-balance-rules a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "What makes a useful design matrix?"@en ;
         cd:body "What makes a useful design matrix?"@en .
 
-    ex:l11-media-balance-rules a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "Red checklist with three illustrated rules. Four runs leave one residual degree of freedom after fitting three coefficients. The next pair of cards compares a squared two-level factor, which duplicates the intercept, with the original factor column, which is independent of the intercept. The last illustration shows balance about the midpoint of the temperature range. Eight low settings at minus one and eight high settings at plus one give signed totals of minus eight and plus eight. They cancel."@en ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/balance-rules.svg"^^xsd:anyURI .
 
 
     ex:l11-heading-orthogonality a cd:Interpretation ;
@@ -128,12 +104,6 @@
         skos:prefLabel "Answer"@en ;
         cd:body "Balance is a check on one column. Orthogonality is a check on a pair: their row products must sum to zero."@en .
 
-    ex:l11-media-orthogonality a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "Four stages show a continuous sixteen-run table and the joint distribution of the estimated A and B coefficients. Both columns keep eight minus and eight plus settings. The A and B row products are used to check the design. The response is fitted with the four main effects. After changing B in runs 2 and 3, then in runs 6 and 7, then in runs 10 and 11, the row-product sum rises from zero to four to eight to twelve. In the last plan, fourteen rows have matching signs and two have opposite signs. The cloud of repeated estimates becomes wider and slopes downwards. At the same measurement noise, the standard error for each coefficient rises from 0.50 to 0.76 percentage points. The final comparison chart pairs the loss of opposite settings in the table with the increase in plan standard error, about fifty percent from the first to the last plan."@en ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/orthogonality.svg"^^xsd:anyURI .
 
 
     ex:l11-heading-design-checklist a cd:Interpretation ;
@@ -141,12 +111,6 @@
         skos:prefLabel "Four checks for a design matrix"@en ;
         cd:body "Four checks for a design matrix"@en .
 
-    ex:l11-media-design-checklist a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "The red design checklist repeats the diagrams for residual degrees of freedom, independent columns, and balanced factor columns. The final stage adds pairwise orthogonality. Multiply the two factor settings in each row. In a four-row example with every low and high pairing, the products are plus one, minus one, minus one and plus one. Their sum is zero. The row products serve as a design check."@en ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/design-checklist.svg"^^xsd:anyURI .
 
 
     ex:l11-heading-select-runs a cd:Interpretation ;
@@ -154,12 +118,6 @@
         skos:prefLabel "Can we keep just eight runs?"@en ;
         cd:body "Can we keep just eight runs?"@en .
 
-    ex:l11-media-select-runs a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "The full sixteen-run reactor plan has temperature, reaction time, pH and oxidant dose at low and high levels. In the interactive table, uncheck a row to remove that run from the calculations. The four factor-column sums and six pairwise product sums update immediately. Of the 12,870 ways to choose eight runs, ten pass both checks."@en ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/select-runs.svg"^^xsd:anyURI .
 
 
     ex:l11-heading-construct-eight-plans a cd:Interpretation ;
@@ -167,12 +125,6 @@
         skos:prefLabel "What do we give up when we keep eight runs?"@en ;
         cd:body "What do we give up when we keep eight runs?"@en .
 
-    ex:l11-media-construct-eight-plans a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "Five stages illustrate one eight-run fraction of the full four-factor reactor plan. Keep the eight rows where D equals the product of A, B and C. The reduced table shows the intercept, four main effects and all eleven interaction columns. Animated matching colours group identical columns. AB matches CD, AC matches BD, and AD matches BC. Each main-effect column matches its complementary three-factor interaction. The intercept matches ABCD. The last stage shows that the coefficients of D and ABC contribute through the same column and can only be estimated together."@en ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/construct-eight-plans.svg"^^xsd:anyURI .
 
 
     ex:l11-heading-fraction-summary a cd:Interpretation ;
@@ -180,35 +132,17 @@
         skos:prefLabel "From full factorial to fractional factorial"@en ;
         cd:body "From full factorial to fractional factorial"@en .
 
-    ex:l11-media-fraction-summary a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "Two stages summarize why each new two-level factor doubles a full factorial and how the four-factor example keeps eight runs. The factor sum vector and pair-product sum vector check balance and orthogonality."@en ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/fraction-summary.svg"^^xsd:anyURI .
 
     ex:l11-heading-five-factor-half a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "How does the 5−1 plan work?"@en ;
         cd:body "How does the 5−1 plan work?"@en .
 
-    ex:l11-media-five-factor-half a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "Four stages transfer the half-fraction construction to five factors. Set E to ABCD in the sixteen retained rows. Rewriting E equals ABCD gives I equals ABCDE, a five-letter defining word with resolution V."@en ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/five-factor-half.svg"^^xsd:anyURI .
 
     ex:l11-heading-five-factor-quarter a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "What changes in the 5−2 plan?"@en ;
         cd:body "What changes in the 5−2 plan?"@en .
 
-    ex:l11-media-five-factor-quarter a cd:MediaAsset ;
-        cd:authoredResource true ;
-        cd:alternativeText "Five stages build an eight-run quarter fraction using D equals AB and E equals AC. The defining words ABD and ACE combine to BCDE. The shortest words have three letters. At resolution III, D shares a column with AB and E shares one with AC."@en ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:mediaType "image/svg+xml" ;
-        cd:uri "/chemometrics/level11/five-factor-quarter.svg"^^xsd:anyURI .
 
 }
