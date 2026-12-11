@@ -306,7 +306,7 @@ const block: Check<SceneBlock> = tagged<SceneBlock, "kind">("kind", {
   table: object<TableBlock>({
     ...base, kind: choice("table"), caption: text, description: optional(text),
     factorialSelection: optional(boolean), columns: array(object<TableColumn>({ ...labelled, highlightGroup: optional(number) })),
-    rows: array(object<TableRow>({ ...identity, cells: array(object<TableCell>({ ...identity, text })) })),
+    rows: array(object<TableRow>({ ...identity, cells: array(object<TableCell>({ ...identity, text, changed: optional(boolean) })) })),
   }),
   group: object<GroupBlock>({ ...base, kind: choice("group"), children: array(lazy(() => block)), readingOrder: strings }),
   prompt: object<PromptBlock>({
@@ -324,7 +324,7 @@ const document = object<SceneDocument>({
   scenes: array(object<Scene>({
     ...identity, blocks: array(block), readingOrder: strings, narration: optional(text), accessibility: optional(accessibility),
     topic: optional(object<NonNullable<Scene["topic"]>>({ label: text, source })),
-    layout: optional(object<NonNullable<Scene["layout"]>>({ footerBlockIds: strings, source })),
+    layout: optional(object<NonNullable<Scene["layout"]>>({ footerBlockIds: strings, stageChecklist: optional(boolean), source })),
   })),
 });
 

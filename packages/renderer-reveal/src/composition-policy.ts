@@ -692,7 +692,7 @@ function inferEvidencePracticeGrid(body: readonly SceneBlock[], heading: SceneBl
  */
 export function inferRevealCompositionPlan(scene: Scene): RevealCompositionPlan {
   const inferred = inferBodyCompositionPlan(scene);
-  if (!scene.layout) return inferred;
+  if (!scene.layout?.footerBlockIds.length) return inferred;
 
   const footerIds = new Set(scene.layout.footerBlockIds);
   const blocks = orderedBlocks(scene).filter(block => !(block.kind === "media-reference" && block.mediaType === "text/html"));

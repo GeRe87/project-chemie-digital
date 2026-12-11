@@ -455,6 +455,7 @@ function appendBlock(
         cell.setAttribute("data-table-cell-id", cellValue.id);
         const group = block.columns[index]?.highlightGroup;
         if (group !== undefined) cell.setAttribute("data-table-highlight", String(group));
+        if (cellValue.changed) cell.setAttribute("data-table-cell-changed", "true");
         cell.textContent = cellValue.text;
         sourceAttributes(cell, cellValue.source);
         rowElement.appendChild(cell);
@@ -752,6 +753,10 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
         if (!panel) {
           panel = dom.createElement("div");
           panel.className = "pcd-authored-stage";
+          if (scene.layout?.stageChecklist) {
+            panel.setAttribute("data-stage-checklist", "");
+            sourceAttributes(panel, scene.layout.source);
+          }
           panel.setAttribute("data-authored-stage", String(step));
           panel.setAttribute("data-presentation-disclosure-mode", "progressive");
           panel.setAttribute("data-presentation-disclosure-trigger-resource-id", block.disclosure.triggerResourceId!);

@@ -162,6 +162,42 @@ html:not(.print-pdf) .reveal .slides section[data-composition="main-aside-note"]
 .reveal .slides .pcd-authored-stage table.data-table[data-component-kind] [data-table-highlight] {
   background: color-mix(in srgb, var(--pcd-column-group, var(--pcd-accent)) 30%, var(--pcd-panel-background, var(--pcd-surface)));
 }
+.reveal .slides section[data-authored-stage-scene] .pcd-authored-stage table.data-table[data-component-kind] td[data-table-cell-changed] {
+  background: color-mix(in srgb, #f8ad52 42%, var(--pcd-panel-background, var(--pcd-surface)));
+  box-shadow: inset 0 0 0 2px #e28d33;
+}
+
+.reveal .slides section[data-authored-stage-scene] .pcd-authored-stage[data-stage-checklist] {
+  --pcd-checklist-red: #b52838;
+  grid-template-columns: minmax(0, 1fr);
+  flex: 0 1 auto;
+  align-self: stretch;
+  padding: clamp(.55rem, 1.4vw, 1.2rem);
+  border: 2px solid var(--pcd-checklist-red);
+  border-radius: .75rem;
+  background: color-mix(in srgb, var(--pcd-checklist-red) 10%, transparent);
+}
+.reveal .slides section[data-authored-stage-scene] .pcd-authored-stage[data-stage-checklist] > :is(table, figure) {
+  grid-column: 1;
+  grid-row: auto;
+}
+.reveal .slides .pcd-authored-stage[data-stage-checklist] .lead {
+  border-inline-start-color: var(--pcd-checklist-red);
+  background: transparent;
+}
+.reveal .slides section[data-authored-stage-scene] .pcd-authored-stage[data-stage-checklist] figure.media-reference {
+  align-items: center;
+  grid-column: 1;
+  min-width: 0;
+}
+.reveal .slides section[data-authored-stage-scene] .pcd-authored-stage[data-stage-checklist] figure.media-reference > :is(img, svg) {
+  height: auto;
+  max-height: 4.25rem;
+}
+.reveal .slides .pcd-authored-stage[data-stage-checklist] .media-caption {
+  font-size: 1rem;
+  text-align: center;
+}
 .pcd-authored-stage [data-table-highlight="1"] { --pcd-column-group: #bc94ff; }
 .pcd-authored-stage [data-table-highlight="2"] { --pcd-column-group: #ffb15e; }
 .pcd-authored-stage [data-table-highlight="3"] { --pcd-column-group: #79a8ff; }
@@ -172,7 +208,7 @@ html:not(.print-pdf) .reveal .slides section[data-composition="main-aside-note"]
   .pcd-authored-stage:not([aria-hidden="true"]) > figure {
     animation: pcd-stage-figure-in .3s ease-out;
   }
-  .pcd-authored-stage:not([aria-hidden="true"]) [data-table-highlight] {
+  .pcd-authored-stage:not([aria-hidden="true"]) :is([data-table-highlight], [data-table-cell-changed]) {
     animation: pcd-stage-table-highlight .65s ease-out;
   }
 }

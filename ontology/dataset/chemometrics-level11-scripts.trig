@@ -5,85 +5,138 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://w3id.org/project-chemie-digital/graph/scripts/level11-doe-ii> {
-    ex:l11-material-budget a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Full DOE vs. Available Resources"@en ;
-        cd:position 1 ;
-        cd:scriptResource ex:l11-budget-costs .
 
-    ex:l11-material-plan a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "The full four-factor reactor plan"@en ;
-        cd:position 2 ;
-        cd:scriptResource ex:l11-plan-runs .
+    ex:l11-material-budget a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Full DOE vs. Available Resources"@en ; cd:position 1 ; cd:scriptResource ex:l11-budget-costs .
 
-    ex:l11-material-balance a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "What changes when we flip a temperature setting?"@en ;
-        cd:position 3 ;
-        cd:scriptResource ex:l11-balance-precision .
+    ex:l11-material-plan a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "The full four-factor reactor plan"@en ; cd:position 2 ; cd:scriptResource ex:l11-plan-runs .
 
-    ex:l11-material-balance-rules a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "What makes a useful design matrix?"@en ;
-        cd:position 4 ;
-        cd:scriptResource ex:l11-balance-rules-independence0 .
+    ex:l11-section-opening a cd:ScriptSection ; cd:authoredResource true ;
+        dct:title "The reactor and its run budget"@en ; cd:position 1 ;
+        dct:references ex:l11-material-budget, ex:l11-material-plan ;
+        cd:hasScriptMaterial ex:l11-material-budget, ex:l11-material-plan ;
+        cd:relatedScene ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan ;
+        cd:body "In DOE I, temperature and reaction time interacted. The reactor study now varies temperature (A), reaction time (B), pH (C) and oxidant dose (D). Each independent run costs €2,000 and occupies one reactor day in this example. Sixteen corner runs plus three independent centre runs cost €38,000, beyond the €24,000 budget. [[ref:ex:l11-material-budget]] shows the cost.\n\n[[ref:ex:l11-material-plan]] lists every low and high combination at the corners of the four-factor design. We use this full plan as a baseline for deciding which runs to keep. Before removing runs, ask what the resulting model should be able to estimate and where it should predict. Standard order identifies runs. Randomization determines the execution order when operational constraints permit."@en .
 
-    ex:l11-material-orthogonality a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Can balanced columns still move together?"@en ;
-        cd:position 5 ;
-        cd:scriptResource ex:l11-orthogonality-settings .
+    ex:l11-material-balance a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "What changes when we flip a temperature setting?"@en ; cd:position 1 ; cd:scriptResource ex:l11-balance-precision .
 
-    ex:l11-material-design-checklist a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Four checks for a design matrix"@en ;
-        cd:position 6 ;
-        cd:scriptResource ex:l11-design-checklist-independence0 .
+    ex:l11-material-balance-plot-0 a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Temperature coefficient across simulated campaigns · 8 low and 8 high"@en ; cd:position 2 ; cd:scriptResource ex:l11-balance-balance-distribution-0 .
 
-    ex:l11-material-select-runs a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "Can we keep just eight runs?"@en ;
-        cd:position 7 ;
-        cd:scriptResource ex:l11-select-runs-runs .
+    ex:l11-material-balance-plot-1 a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Temperature coefficient across simulated campaigns · 7 low and 9 high"@en ; cd:position 3 ; cd:scriptResource ex:l11-balance-balance-distribution-1 .
 
-    ex:l11-material-construct-eight-plans a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "What do we give up when we keep eight runs?"@en ;
-        cd:position 8 ;
-        cd:scriptResource ex:l11-construct-eight-plans-fraction1 .
+    ex:l11-material-balance-plot-2 a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Temperature coefficient across simulated campaigns · 5 low and 11 high"@en ; cd:position 4 ; cd:scriptResource ex:l11-balance-balance-distribution-2 .
 
-    ex:l11-material-fraction-summary a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "From full factorial to fractional factorial"@en ;
-        cd:position 9 ;
-        cd:scriptResource ex:l11-fraction-summary-run-counts .
+    ex:l11-material-balance-plot-3 a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Temperature coefficient across simulated campaigns · 2 low and 14 high"@en ; cd:position 5 ; cd:scriptResource ex:l11-balance-balance-distribution-3 .
 
-    ex:l11-material-five-factor-half a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "How does the 5−1 plan work?"@en ;
-        cd:position 10 ;
-        cd:scriptResource ex:l11-five-factor-half-runs .
+    ex:l11-material-balance-chart a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Plan precision as temperature balance changes"@en ; cd:position 6 ; cd:scriptResource ex:l11-balance-balance-precision .
 
-    ex:l11-material-five-factor-quarter a cd:ScriptMaterial ;
-        cd:authoredResource true ;
-        dct:title "What changes in the 5−2 plan?"@en ;
-        cd:position 11 ;
-        cd:scriptResource ex:l11-five-factor-quarter-runs .
+    ex:l11-material-balance-rules a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "What makes a useful design matrix?"@en ; cd:position 7 ; cd:scriptResource ex:l11-balance-rules-independence0 .
 
-    ex:l11-section-opening a cd:ScriptSection ;
-        cd:authoredResource true ;
-        dct:title "Screening with a run budget"@en ;
-        cd:position 1 ;
-        dct:references ex:l11-material-budget, ex:l11-material-plan, ex:l11-material-balance, ex:l11-material-balance-rules, ex:l11-material-orthogonality, ex:l11-material-design-checklist, ex:l11-material-select-runs, ex:l11-material-construct-eight-plans, ex:l11-material-fraction-summary, ex:l11-material-five-factor-half, ex:l11-material-five-factor-quarter ;
-        cd:hasScriptMaterial ex:l11-material-budget, ex:l11-material-plan, ex:l11-material-balance, ex:l11-material-balance-rules, ex:l11-material-orthogonality, ex:l11-material-design-checklist, ex:l11-material-select-runs, ex:l11-material-construct-eight-plans, ex:l11-material-fraction-summary, ex:l11-material-five-factor-half, ex:l11-material-five-factor-quarter ;
-        cd:relatedScene ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-scene-balance-rules, ex:l11-scene-orthogonality, ex:l11-scene-design-checklist, ex:l11-scene-select-runs, ex:l11-scene-construct-eight-plans, ex:l11-scene-fraction-summary, ex:l11-scene-five-factor-half, ex:l11-scene-five-factor-quarter ;
-        cd:body "In DOE I, temperature and reaction time interacted. The reactor study now varies temperature (A), reaction time (B), pH (C) and oxidant dose (D). Each independent run costs €2,000 and occupies one reactor day in this example. Sixteen corner runs plus three independent centre runs cost €38,000, beyond the €24,000 budget. [[ref:ex:l11-material-budget]] shows the cost.\n\n[[ref:ex:l11-material-plan]] lists every low and high combination at the corners of the four-factor design. We use this full plan as a baseline for deciding which runs to keep. Before removing runs, ask what the resulting model should be able to estimate and where it should predict. Standard order identifies runs. Randomization determines the execution order when operational constraints permit.\n\n[[ref:ex:l11-material-balance]] starts from the same sixteen-run reactor table. The simulated removal has a baseline of 60%, and coefficients of 4, 3, 2 and 1 percentage points per coded unit for A through D. Independent measurement noise has a standard deviation of 2 percentage points.\n\nFit the intercept and four main effects. Replace one low-temperature run with a high-temperature run at the same B, C and D settings. A new measurement replaces the original response in that row. Replace run 1 first, then runs 3 and 7, then runs 9, 11 and 15. Refit all sixteen measurements after each change. The number of high-temperature runs is 8, 9, 11 and 14. The MSE fluctuates from one campaign to the next. The fit in the table has eleven residual degrees of freedom.\n\nFor each plan, simulate 10,000 independent campaigns with that same plan and fit the temperature coefficient in each campaign. The line at 4 marks the true coefficient. The dot marks the estimate from the one campaign shown in the table. With fewer low-temperature runs the distribution gets wider, even though measurement noise is held fixed. The standard errors in the fit use the MSE from the single campaign in the table. The plan standard errors above the histograms use the known measurement standard deviation of 2 percentage points for every plan. This keeps the noise fixed so we can see the effect of the plan alone. The final chart repeats those four values: 0.50, 0.52, 0.60 and 0.89 percentage points.\n\n[[ref:ex:l11-material-balance-rules]] brings back the two requirements from DOE I. The design matrix needs linearly independent columns to estimate coefficients separately. More runs than fitted coefficients give positive residual degrees of freedom for estimating noise. The illustrations revisit two DOE I examples: four runs and three coefficients leave one residual degree of freedom, and a squared two-level factor repeats the intercept column, while the original factor column does not. The reactor example adds a design goal: aim for balance around the midpoint of each factor's operating range. Measure each setting relative to this midpoint. Ideally the positive and negative deviations add to totals of equal magnitude and opposite sign. For the temperature factor, eight runs at minus one and eight at plus one give minus eight and plus eight. The column sum is zero. This balance improves precision in the example. A full-rank unbalanced design can still be fitted.\n\n[[ref:ex:l11-material-orthogonality]] starts from the same full plan and fits the same additive model. Reverse B in runs 2 and 3, leaving A, C and D as they were, and remeasure the two runs. Repeat for runs 6 and 7, then runs 10 and 11. Each change replaces one low B setting and one high B setting, so both A and B stay balanced. The four combinations start with four runs each. In the last plan we have seven runs at each same-sign combination and one at each opposite-sign combination.\n\nFor each plan, simulate 10,000 campaigns at the same measurement noise of 2 percentage points. Plot 300 pairs of estimated temperature and time coefficients on the same scales. The orange point is the pair from the table. The other coefficients are estimated in the same fit. The standard error for both slopes rises from 0.50 to 0.52, 0.58 and then 0.76 percentage points. A downward tilt shows the estimated slopes tend to compensate for each other.\n\nCount each same-sign row as plus one and each opposite-sign row as minus one. This is the row-wise product of the two coded factor columns. We use it here to check the pairing of the settings. The response fit uses the intercept and the four main effects. To estimate an interaction, we would include the product as a predictor and fit its own coefficient to the responses. Summing these products gives zero, four, eight and twelve. Both individual column sums stay zero. Two columns are orthogonal when their product sum is zero. In the full plan this holds for every pair of factor columns. The final comparison links the change in combinations to the loss of precision. The last plan sees each opposite-sign combination only once instead of four times. When temperature and time usually change together, their combined effect is easier to estimate than either effect on its own. At the same sixteen runs and measurement noise, the last plan gives a standard error about fifty percent larger for each slope and therefore a wider confidence interval. Checking the pairwise products will help us choose which runs to keep in a smaller plan.\n\n[[ref:ex:l11-material-design-checklist]] adds the fourth check to the red checklist. Check balance one factor column at a time and orthogonality one pair at a time. For each pair, multiply the two entries in every row and add the products. In the illustrated two-level pair, the two plus-one products and the two minus-one products cancel. This gives a product sum of zero. Aim for orthogonal columns to estimate the individual effects precisely.\n\n[[ref:ex:l11-material-select-runs]] starts with all sixteen corner runs. Uncheck a row to remove it from the sums. The four totals below the table check balance. The six totals to the side check each pair of factor columns. Amber marks a column whose sum differs from zero. Purple marks a pair whose product sum differs from zero and underlines its two column headers. Try to keep eight runs with all ten sums at zero. These checks describe the four main-effect columns. There are 12,870 ways to choose eight distinct runs from sixteen, since the order of selection does not matter. Checking all subsets shows that exactly ten have zero in all four column sums and all six pairwise product sums.\n\n[[ref:ex:l11-material-construct-eight-plans]] builds one of the ten plans. Take the product of the coded temperature, reaction time and pH settings in each full-design row. Keep the eight rows where that product equals the coded oxidant dose. Each factor column is balanced and all six pairwise main-effect product sums are zero.\n\nIn the reduced table, form the six two-factor, four three-factor and one four-factor interaction columns by multiplying the relevant settings row by row. Compare the patterns. AB and CD coincide, AC and BD coincide, and AD and BC coincide. The intercept and ABCD coincide. A matches BCD, B matches ACD, C matches ABD, and D matches ABC. These equal columns are aliases in this half fraction.\n\nThe four main-effect columns can still be fitted together. But fitting D as a main effect also absorbs any three-factor effect of ABC. Adding ABC to the same regression produces a duplicate column, so the data determine the sum of the two coefficients. If both effects contribute, the eight measurements cannot separate them. The same issue applies to the other three main effects and their complementary three-factor interactions. Additional runs can break these equalities.\n\n[[ref:ex:l11-material-fraction-summary]] Each two-level factor doubles a full factorial because every existing combination is run once at each new level. The four-factor example avoided that doubling by choosing one D setting per A–B–C combination. The four entries of the sum vector test column balance. The six entries of the pair-product sum vector test pairwise orthogonality. Zero entries certify those properties for the main-effect columns. The eight retained runs form a fractional factorial. Some interaction columns share a pattern.\n\n[[ref:ex:l11-material-five-factor-half]] In the five-factor half fraction, the full 32-run table contains both E levels for each of the sixteen A-through-D settings. Keep the one value that matches the product ABCD. Each of the five column sums and all ten pair-product sums is zero. The design has five factors and one halving. In the word notation, a string of letters names the row-wise product of the corresponding coded columns. Multiplying the rule E equals ABCD by E gives the defining word ABCDE equal to the column of ones, called I. The letter count is five. The only nonempty defining word in this half fraction therefore gives resolution V. For instance, E and ABCD coincide. Main effects are clear of two-factor interactions, and two-factor interactions are clear of one another but can alias with three-factor terms.\n\n[[ref:ex:l11-material-five-factor-quarter]] The five-factor quarter fraction uses two independent selections: keep D equal to AB, then E equal to AC. The resulting eight runs contain every A–B–C combination once. All five main-effect columns are balanced and mutually orthogonal. Multiplying each rule by its left-hand factor gives ABD equal to I and ACE equal to I. Both are defining words. Multiply the words to obtain BCDE: the repeated A cancels because its square is I. The defining relation contains I and the three nonempty words ABD, ACE and BCDE. Resolution is the length of the shortest nonempty defining word, excluding I, so this is resolution III. D aliases with AB, and E with AC. Thus balance and pairwise orthogonality among main-effect columns can hold while some main-effect estimates also capture two-factor interaction contributions."@en .
+    ex:l11-material-check-df a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Four runs, three coefficients and one residual degree of freedom"@en ; cd:position 8 ; cd:scriptResource ex:l11-balance-rules-degrees .
+
+    ex:l11-material-check-midpoint a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Balance around the range midpoint"@en ; cd:position 9 ; cd:scriptResource ex:l11-balance-rules-midpoint .
+
+    ex:l11-material-orthogonality a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Can balanced columns still move together?"@en ; cd:position 10 ; cd:scriptResource ex:l11-orthogonality-settings .
+
+    ex:l11-material-orthogonality-plot-0 a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Temperature and time estimates across simulated campaigns · 8:8"@en ; cd:position 11 ; cd:scriptResource ex:l11-orthogonality-orthogonal-cloud-0 .
+
+    ex:l11-material-orthogonality-plot-1 a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Temperature and time estimates across simulated campaigns · 10:6"@en ; cd:position 12 ; cd:scriptResource ex:l11-orthogonality-orthogonal-cloud-1 .
+
+    ex:l11-material-orthogonality-plot-2 a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Temperature and time estimates across simulated campaigns · 12:4"@en ; cd:position 13 ; cd:scriptResource ex:l11-orthogonality-orthogonal-cloud-2 .
+
+    ex:l11-material-orthogonality-plot-3 a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Temperature and time estimates across simulated campaigns · 14:2"@en ; cd:position 14 ; cd:scriptResource ex:l11-orthogonality-orthogonal-cloud-3 .
+
+    ex:l11-material-orthogonality-chart a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Plan precision under paired settings"@en ; cd:position 15 ; cd:scriptResource ex:l11-orthogonality-orthogonal-precision .
+
+    ex:l11-material-design-checklist a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Four checks for a design matrix"@en ; cd:position 16 ; cd:scriptResource ex:l11-design-checklist-independence0 .
+
+    ex:l11-material-design-pairs a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Check a pair of columns by their row products"@en ; cd:position 17 ; cd:scriptResource ex:l11-design-checklist-products .
+
+    ex:l11-section-diagnostics a cd:ScriptSection ; cd:authoredResource true ;
+        dct:title "Balance and orthogonality"@en ; cd:position 2 ;
+        dct:references ex:l11-material-balance, ex:l11-material-balance-plot-0, ex:l11-material-balance-plot-1, ex:l11-material-balance-plot-2, ex:l11-material-balance-plot-3, ex:l11-material-balance-chart, ex:l11-material-balance-rules, ex:l11-material-check-df, ex:l11-material-check-midpoint, ex:l11-material-orthogonality, ex:l11-material-orthogonality-plot-0, ex:l11-material-orthogonality-plot-1, ex:l11-material-orthogonality-plot-2, ex:l11-material-orthogonality-plot-3, ex:l11-material-orthogonality-chart, ex:l11-material-design-checklist, ex:l11-material-design-pairs ;
+        cd:hasScriptMaterial ex:l11-material-balance, ex:l11-material-balance-plot-0, ex:l11-material-balance-plot-1, ex:l11-material-balance-plot-2, ex:l11-material-balance-plot-3, ex:l11-material-balance-chart, ex:l11-material-balance-rules, ex:l11-material-check-df, ex:l11-material-check-midpoint, ex:l11-material-orthogonality, ex:l11-material-orthogonality-plot-0, ex:l11-material-orthogonality-plot-1, ex:l11-material-orthogonality-plot-2, ex:l11-material-orthogonality-plot-3, ex:l11-material-orthogonality-chart, ex:l11-material-design-checklist, ex:l11-material-design-pairs ;
+        cd:relatedScene ex:l11-scene-balance, ex:l11-scene-balance-rules, ex:l11-scene-orthogonality, ex:l11-scene-design-checklist ;
+        cd:body "[[ref:ex:l11-material-balance]] starts from the same sixteen-run reactor table. The simulated removal has a baseline of 60%, and coefficients of 4, 3, 2 and 1 percentage points per coded unit for A through D. Independent measurement noise has a standard deviation of 2 percentage points.\n\nFit the intercept and four main effects. Replace one low-temperature run with a high-temperature run at the same B, C and D settings. A new measurement replaces the original response in that row. Replace run 1 first, then runs 3 and 7, then runs 9, 11 and 15. Refit all sixteen measurements after each change. The number of high-temperature runs is 8, 9, 11 and 14. The MSE fluctuates from one campaign to the next. The fit in the table has eleven residual degrees of freedom.\n\nFor each plan, simulate 10,000 independent campaigns with that same plan and fit the temperature coefficient in each campaign. The line at 4 marks the true coefficient. The dot marks the estimate from the one campaign shown in the table. With fewer low-temperature runs the distribution gets wider, even though measurement noise is held fixed. The standard errors in the fit use the MSE from the single campaign in the table. The plan standard errors in the histogram captions use the known measurement standard deviation of 2 percentage points for every plan. This keeps the noise fixed so we can see the effect of the plan alone. The final chart repeats those four values: 0.50, 0.52, 0.60 and 0.89 percentage points. The four distributions use the same scale: [[ref:ex:l11-material-balance-plot-0]], [[ref:ex:l11-material-balance-plot-1]], [[ref:ex:l11-material-balance-plot-2]], [[ref:ex:l11-material-balance-plot-3]]. [[ref:ex:l11-material-balance-chart]] compares the plan standard errors side by side.\n\n[[ref:ex:l11-material-balance-rules]] brings back the two requirements from DOE I. The design matrix needs linearly independent columns to estimate coefficients separately. More runs than fitted coefficients give positive residual degrees of freedom for estimating noise. The illustrations revisit two DOE I examples: four runs and three coefficients leave one residual degree of freedom, and a squared two-level factor repeats the intercept column, while the original factor column does not. The reactor example adds a design goal: aim for balance around the midpoint of each factor's operating range. Measure each setting relative to this midpoint. Ideally the positive and negative deviations add to totals of equal magnitude and opposite sign. For the temperature factor, eight runs at minus one and eight at plus one give minus eight and plus eight. The column sum is zero. This balance improves precision in the example. A full-rank unbalanced design can still be fitted. [[ref:ex:l11-material-check-df]] shows what remains after reserving one degree for each coefficient. [[ref:ex:l11-material-check-midpoint]] shows the two signed totals around the midpoint.\n\n[[ref:ex:l11-material-orthogonality]] starts from the same full plan and fits the same additive model. Reverse B in runs 2 and 3, leaving A, C and D as they were, and remeasure the two runs. Repeat for runs 6 and 7, then runs 10 and 11. Each change replaces one low B setting and one high B setting, so both A and B stay balanced. The four combinations start with four runs each. In the last plan we have seven runs at each same-sign combination and one at each opposite-sign combination.\n\nFor each plan, simulate 10,000 campaigns at the same measurement noise of 2 percentage points. Plot 300 pairs of estimated temperature and time coefficients on the same scales. The orange point is the pair from the table. The other coefficients are estimated in the same fit. The standard error for both slopes rises from 0.50 to 0.52, 0.58 and then 0.76 percentage points. A downward tilt shows the estimated slopes tend to compensate for each other. Compare [[ref:ex:l11-material-orthogonality-plot-0]], [[ref:ex:l11-material-orthogonality-plot-1]], [[ref:ex:l11-material-orthogonality-plot-2]], [[ref:ex:l11-material-orthogonality-plot-3]] to see how the cloud tilts and widens. [[ref:ex:l11-material-orthogonality-chart]] compares the four plan standard errors.\n\nCount each same-sign row as plus one and each opposite-sign row as minus one. This is the row-wise product of the two coded factor columns. We use it here to check the pairing of the settings. The response fit uses the intercept and the four main effects. To estimate an interaction, we would include the product as a predictor and fit its own coefficient to the responses. Summing these products gives zero, four, eight and twelve. Both individual column sums stay zero. Two columns are orthogonal when their product sum is zero. In the full plan this holds for every pair of factor columns. The final comparison links the change in combinations to the loss of precision. The last plan sees each opposite-sign combination only once instead of four times. When temperature and time usually change together, their combined effect is easier to estimate than either effect on its own. At the same sixteen runs and measurement noise, the last plan gives a standard error about fifty percent larger for each slope and therefore a wider confidence interval. Checking the pairwise products will help us choose which runs to keep in a smaller plan.\n\n[[ref:ex:l11-material-design-checklist]] revisits the first three checks. [[ref:ex:l11-material-design-pairs]] adds the fourth. Check balance one factor column at a time and orthogonality one pair at a time. For each pair, multiply the two entries in every row and add the products. In the illustrated two-level pair, the two plus-one products and the two minus-one products cancel. This gives a product sum of zero. Aim for orthogonal columns to estimate the individual effects precisely."@en .
+
+    ex:l11-material-select-runs a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Can we keep just eight runs?"@en ; cd:position 1 ; cd:scriptResource ex:l11-select-runs-runs .
+
+    ex:l11-material-construct-eight-plans a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "What do we give up when we keep eight runs?"@en ; cd:position 2 ; cd:scriptResource ex:l11-construct-eight-plans-fraction1 .
+
+    ex:l11-material-fraction-summary a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "From full factorial to fractional factorial"@en ; cd:position 3 ; cd:scriptResource ex:l11-fraction-summary-run-counts .
+
+    ex:l11-material-budget-result a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "The revised reactor budget"@en ; cd:position 4 ; cd:scriptResource ex:l11-fraction-summary-budget .
+
+    ex:l11-section-fraction a cd:ScriptSection ; cd:authoredResource true ;
+        dct:title "From 16 corners to 8"@en ; cd:position 3 ;
+        dct:references ex:l11-material-select-runs, ex:l11-material-construct-eight-plans, ex:l11-material-fraction-summary, ex:l11-material-budget-result ;
+        cd:hasScriptMaterial ex:l11-material-select-runs, ex:l11-material-construct-eight-plans, ex:l11-material-fraction-summary, ex:l11-material-budget-result ;
+        cd:relatedScene ex:l11-scene-select-runs, ex:l11-scene-construct-eight-plans, ex:l11-scene-fraction-summary ;
+        cd:body "[[ref:ex:l11-material-select-runs]] starts with all sixteen corner runs. Uncheck a row to remove it from the sums. The four totals below the table check balance. The six totals to the side check each pair of factor columns. Amber marks a column whose sum differs from zero. Purple marks a pair whose product sum differs from zero and underlines its two column headers. Try to keep eight runs with all ten sums at zero. These checks describe the four main-effect columns. There are 12,870 ways to choose eight distinct runs from sixteen, since the order of selection does not matter. Checking all subsets shows that exactly ten have zero in all four column sums and all six pairwise product sums.\n\n[[ref:ex:l11-material-construct-eight-plans]] builds one of the ten plans. Take the product of the coded temperature, reaction time and pH settings in each full-design row. Keep the eight rows where that product equals the coded oxidant dose. Each factor column is balanced and all six pairwise main-effect product sums are zero.\n\nIn the reduced table, form the six two-factor, four three-factor and one four-factor interaction columns by multiplying the relevant settings row by row. Compare the patterns. AB and CD coincide, AC and BD coincide, and AD and BC coincide. The intercept and ABCD coincide. A matches BCD, B matches ACD, C matches ABD, and D matches ABC. These equal columns are aliases in this half fraction.\n\nThe four main-effect columns can still be fitted together. But fitting D as a main effect also absorbs any three-factor effect of ABC. Adding ABC to the same regression produces a duplicate column, so the data determine the sum of the two coefficients. If both effects contribute, the eight measurements cannot separate them. The same issue applies to the other three main effects and their complementary three-factor interactions. Additional runs can break these equalities.\n\n[[ref:ex:l11-material-fraction-summary]] Each two-level factor doubles a full factorial because every existing combination is run once at each new level. The four-factor example avoided that doubling by choosing one D setting per A–B–C combination. The four entries of the sum vector test column balance. The six entries of the pair-product sum vector test pairwise orthogonality. Zero entries certify those properties for the main-effect columns. The eight retained runs form a fractional factorial. Some interaction columns share a pattern.\n\nReturn to the four-factor reactor in [[ref:ex:l11-material-budget-result]]. Eight corner runs cost €16,000. Three independent centre runs cost €6,000. The 11 runs therefore cost €22,000, leaving €2,000 of the €24,000 budget. The centre runs give an overall check for curvature and two pure-error degrees of freedom at the centre. The reduced corner design aliases the temperature–time term AB with CD. If we need to tell those effects apart, the initial screening plan needs additional runs."@en .
+
+    ex:l11-material-five-factor-half a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "How does the 5−1 plan work?"@en ; cd:position 1 ; cd:scriptResource ex:l11-five-factor-half-runs .
+
+    ex:l11-material-half-alias a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Compare E with ABCD and AB with CDE"@en ; cd:position 2 ; cd:scriptResource ex:l11-five-factor-half-alias-columns .
+
+    ex:l11-material-half-word a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Define the word for the half fraction"@en ; cd:position 3 ; cd:scriptResource ex:l11-five-factor-half-half-word .
+
+    ex:l11-material-half-resolution a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Compare the two half-fraction resolutions"@en ; cd:position 4 ; cd:scriptResource ex:l11-five-factor-half-words .
+
+    ex:l11-material-five-factor-quarter a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "What changes in the 5−2 plan?"@en ; cd:position 5 ; cd:scriptResource ex:l11-five-factor-quarter-runs .
+
+    ex:l11-material-quarter-alias a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Compare D with AB and E with AC"@en ; cd:position 6 ; cd:scriptResource ex:l11-five-factor-quarter-alias-columns .
+
+    ex:l11-material-quarter-word a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Convert the two selection rules into defining words"@en ; cd:position 7 ; cd:scriptResource ex:l11-five-factor-quarter-quarter-words .
+
+    ex:l11-material-quarter-product a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Multiply the words to find BCDE"@en ; cd:position 8 ; cd:scriptResource ex:l11-five-factor-quarter-product .
+
+    ex:l11-material-quarter-length a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Count letters in all defining words"@en ; cd:position 9 ; cd:scriptResource ex:l11-five-factor-quarter-word-lengths .
+
+    ex:l11-material-plan-comparison a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Compare resolution and residual degrees of freedom"@en ; cd:position 10 ; cd:scriptResource ex:l11-five-factor-quarter-trade-off .
+
+    ex:l11-section-five-factor a cd:ScriptSection ; cd:authoredResource true ;
+        dct:title "Five factors: half and quarter fractions"@en ; cd:position 4 ;
+        dct:references ex:l11-material-five-factor-half, ex:l11-material-half-alias, ex:l11-material-half-word, ex:l11-material-half-resolution, ex:l11-material-five-factor-quarter, ex:l11-material-quarter-alias, ex:l11-material-quarter-word, ex:l11-material-quarter-product, ex:l11-material-quarter-length, ex:l11-material-plan-comparison ;
+        cd:hasScriptMaterial ex:l11-material-five-factor-half, ex:l11-material-half-alias, ex:l11-material-half-word, ex:l11-material-half-resolution, ex:l11-material-five-factor-quarter, ex:l11-material-quarter-alias, ex:l11-material-quarter-word, ex:l11-material-quarter-product, ex:l11-material-quarter-length, ex:l11-material-plan-comparison ;
+        cd:relatedScene ex:l11-scene-five-factor-half, ex:l11-scene-five-factor-quarter ;
+        cd:body "Start from the full five-factor plan with 32 runs. In the half fraction, choose the E level that matches ABCD for each A-through-D setting. [[ref:ex:l11-material-five-factor-half]] gives the sixteen retained rows. All five main-effect columns are balanced and mutually orthogonal.\n\nIn [[ref:ex:l11-material-half-alias]], E and ABCD have identical signs in all sixteen rows. The same holds for AB and CDE. Multiply the rule for E by E as in [[ref:ex:l11-material-half-word]]. Because coded entries are ±1, E squared is the column of ones I. The only nonempty defining word is ABCDE. It has five letters, so the half fraction has resolution V. [[ref:ex:l11-material-half-resolution]] compares it with the earlier resolution-IV fraction. Main effects and two-factor terms in the resolution-V fraction have distinct columns. They still alias with higher-order terms, as AB and CDE illustrate.\n\nIn the quarter fraction, two independent selection rules give D from AB and E from AC. [[ref:ex:l11-material-five-factor-quarter]] gives the eight retained rows. The five main-effect columns are balanced and mutually orthogonal. Compare them with the interaction columns in [[ref:ex:l11-material-quarter-alias]]. The fitted D coefficient captures any effect of AB along with D. The fitted E coefficient does the same for AC and E.\n\nMultiply each selection rule by its left-hand factor to obtain ABD and ACE equal to I in [[ref:ex:l11-material-quarter-word]]. In [[ref:ex:l11-material-quarter-product]], the two As cancel because their square is I. The product gives the third defining word BCDE. [[ref:ex:l11-material-quarter-length]] counts the letters. The shortest words have three letters, so this is resolution III.\n\n[[ref:ex:l11-material-plan-comparison]] separates resolution from the number of residual degrees of freedom. An intercept and five main effects use six coefficients. The 16-run half fraction leaves ten residual degrees of freedom under that model, and the 8-run quarter fraction leaves two. In the half fraction, fitting the intercept, five main effects and all ten pair terms uses sixteen coefficients and leaves zero residual degrees of freedom. Higher-order effects can still contribute through aliases. The corner runs alone have no replication for a separate pure-error estimate."@en .
 
     ex:l11-script a cd:ThematicScript ;
         cd:authoredResource true ;
         dct:title "Design of Experiments II"@en ;
-        cd:hasScriptSection ex:l11-section-opening ;
+        cd:hasScriptSection ex:l11-section-opening, ex:l11-section-diagnostics, ex:l11-section-fraction, ex:l11-section-five-factor ;
         cd:scriptForPath ex:l11-path ;
         cd:scriptPathGraph <https://w3id.org/project-chemie-digital/graph/paths/level11-doe-ii> .
 }

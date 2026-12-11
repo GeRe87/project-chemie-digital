@@ -360,10 +360,15 @@ def table_payload(dataset: Dataset, table: URIRef, language: str | None) -> tupl
             if cell_owners != [row]:
                 raise ValueError(f"TableCell {compact(cell)} must have exactly one owning TableRow")
             text = selected_literal(dataset, cell, iri(CD, "body"), "cd:body", language)
+            changed = one(dataset, cell, iri(CD, "changedTableCell"), required=False) == Literal(True)
+            sources = [source_reference(dataset, cell, "cd:body")]
+            if changed:
+                sources.append(source_reference(dataset, cell, "cd:changedTableCell"))
             cell_values.append({
                 "id": compact(cell),
                 "text": text,
-                "source": [source_reference(dataset, cell, "cd:body")],
+                **({"changed": True} if changed else {}),
+                "source": sources,
             })
 
         row_values.append({
@@ -2408,11 +2413,16 @@ def compile_scene_document(dataset: Dataset, selected_path: CoursePathReference)
             for i, b in enumerate(blocks):
                 if "disclosure" in b:
                     b["disclosure"]["order"] = i
-        footer_layout = {
+        checklist = layout_graph is not None and (scene_id, iri(CD, "stageChecklist"), Literal(True)) in layout_graph
+        if checklist and not snapshots:
+            raise ValueError(f"{scene_compact}: a stage checklist requires authored stages")
+        layout = {
             "footerBlockIds": footer_ids,
-            "source": [{"resourceId": scene_compact, "relationPath": "cd:footerItem",
-                        "provenanceIds": [str(layout_graph_id)]}],
-        } if footer_ids else None
+            **({"stageChecklist": True} if checklist else {}),
+            "source": [{"resourceId": scene_compact, "relationPath": relation,
+                        "provenanceIds": [str(layout_graph_id)]}
+                       for relation, authored in (("cd:footerItem", footer_ids), ("cd:stageChecklist", checklist)) if authored],
+        } if footer_ids or checklist else None
         first_block = blocks[0]
         accessibility_label = (
             first_block.get("text")
@@ -2424,7 +2434,7 @@ def compile_scene_document(dataset: Dataset, selected_path: CoursePathReference)
         scenes.append({
             "id": f"{scene_compact}--scene",
             **({"topic": topic_payload} if topic_payload else {}),
-            **({"layout": footer_layout} if footer_layout else {}),
+            **({"layout": layout} if layout else {}),
             "source": [source_reference(dataset, scene_id), source_reference(dataset, focus)],
             "blocks": blocks,
             "readingOrder": [block["id"] for block in blocks],

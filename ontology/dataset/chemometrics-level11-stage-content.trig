@@ -551,7 +551,7 @@
 
   ex:l11-balance-runs1-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
 
-  ex:l11-balance-runs1-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "A"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-balance-runs1-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "A"@en .
 
   ex:l11-balance-runs1-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "B"@en .
 
@@ -565,7 +565,7 @@
 
   ex:l11-balance-runs1-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
 
-  ex:l11-balance-runs1-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-balance-runs1-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en ; cd:changedTableCell true .
 
   ex:l11-balance-runs1-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
 
@@ -573,7 +573,7 @@
 
   ex:l11-balance-runs1-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
 
-  ex:l11-balance-runs1-r1-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "56.9"@en .
+  ex:l11-balance-runs1-r1-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "56.9"@en ; cd:changedTableCell true .
 
   ex:l11-balance-runs1-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-balance-runs1-r2-c1, ex:l11-balance-runs1-r2-c2, ex:l11-balance-runs1-r2-c3, ex:l11-balance-runs1-r2-c4, ex:l11-balance-runs1-r2-c5, ex:l11-balance-runs1-r2-c6 .
 
@@ -845,7 +845,7 @@
 
   ex:l11-balance-runs2-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
 
-  ex:l11-balance-runs2-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "A"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-balance-runs2-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "A"@en .
 
   ex:l11-balance-runs2-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "B"@en .
 
@@ -887,7 +887,7 @@
 
   ex:l11-balance-runs2-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3"@en .
 
-  ex:l11-balance-runs2-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-balance-runs2-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en ; cd:changedTableCell true .
 
   ex:l11-balance-runs2-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
 
@@ -895,7 +895,7 @@
 
   ex:l11-balance-runs2-r3-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
 
-  ex:l11-balance-runs2-r3-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "64.8"@en .
+  ex:l11-balance-runs2-r3-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "64.8"@en ; cd:changedTableCell true .
 
   ex:l11-balance-runs2-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-balance-runs2-r4-c1, ex:l11-balance-runs2-r4-c2, ex:l11-balance-runs2-r4-c3, ex:l11-balance-runs2-r4-c4, ex:l11-balance-runs2-r4-c5, ex:l11-balance-runs2-r4-c6 .
 
@@ -943,7 +943,7 @@
 
   ex:l11-balance-runs2-r7-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "7"@en .
 
-  ex:l11-balance-runs2-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-balance-runs2-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en ; cd:changedTableCell true .
 
   ex:l11-balance-runs2-r7-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
 
@@ -951,7 +951,7 @@
 
   ex:l11-balance-runs2-r7-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
 
-  ex:l11-balance-runs2-r7-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "66.7"@en .
+  ex:l11-balance-runs2-r7-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "66.7"@en ; cd:changedTableCell true .
 
   ex:l11-balance-runs2-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-balance-runs2-r8-c1, ex:l11-balance-runs2-r8-c2, ex:l11-balance-runs2-r8-c3, ex:l11-balance-runs2-r8-c4, ex:l11-balance-runs2-r8-c5, ex:l11-balance-runs2-r8-c6 .
 
@@ -1139,7 +1139,7 @@
 
   ex:l11-balance-runs3-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
 
-  ex:l11-balance-runs3-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "A"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-balance-runs3-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "A"@en .
 
   ex:l11-balance-runs3-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "B"@en .
 
@@ -1265,7 +1265,7 @@
 
   ex:l11-balance-runs3-r9-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "9"@en .
 
-  ex:l11-balance-runs3-r9-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-balance-runs3-r9-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en ; cd:changedTableCell true .
 
   ex:l11-balance-runs3-r9-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
 
@@ -1273,7 +1273,7 @@
 
   ex:l11-balance-runs3-r9-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
 
-  ex:l11-balance-runs3-r9-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "61.8"@en .
+  ex:l11-balance-runs3-r9-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "61.8"@en ; cd:changedTableCell true .
 
   ex:l11-balance-runs3-r10 a cd:TableRow ; cd:authoredResource true ; cd:position 10 ; cd:hasTableCell ex:l11-balance-runs3-r10-c1, ex:l11-balance-runs3-r10-c2, ex:l11-balance-runs3-r10-c3, ex:l11-balance-runs3-r10-c4, ex:l11-balance-runs3-r10-c5, ex:l11-balance-runs3-r10-c6 .
 
@@ -1293,7 +1293,7 @@
 
   ex:l11-balance-runs3-r11-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "11"@en .
 
-  ex:l11-balance-runs3-r11-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-balance-runs3-r11-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en ; cd:changedTableCell true .
 
   ex:l11-balance-runs3-r11-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
 
@@ -1301,7 +1301,7 @@
 
   ex:l11-balance-runs3-r11-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
 
-  ex:l11-balance-runs3-r11-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "64.5"@en .
+  ex:l11-balance-runs3-r11-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "64.5"@en ; cd:changedTableCell true .
 
   ex:l11-balance-runs3-r12 a cd:TableRow ; cd:authoredResource true ; cd:position 12 ; cd:hasTableCell ex:l11-balance-runs3-r12-c1, ex:l11-balance-runs3-r12-c2, ex:l11-balance-runs3-r12-c3, ex:l11-balance-runs3-r12-c4, ex:l11-balance-runs3-r12-c5, ex:l11-balance-runs3-r12-c6 .
 
@@ -1349,7 +1349,7 @@
 
   ex:l11-balance-runs3-r15-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "15"@en .
 
-  ex:l11-balance-runs3-r15-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-balance-runs3-r15-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en ; cd:changedTableCell true .
 
   ex:l11-balance-runs3-r15-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
 
@@ -1357,7 +1357,7 @@
 
   ex:l11-balance-runs3-r15-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
 
-  ex:l11-balance-runs3-r15-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "68.0"@en .
+  ex:l11-balance-runs3-r15-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "68.0"@en ; cd:changedTableCell true .
 
   ex:l11-balance-runs3-r16 a cd:TableRow ; cd:authoredResource true ; cd:position 16 ; cd:hasTableCell ex:l11-balance-runs3-r16-c1, ex:l11-balance-runs3-r16-c2, ex:l11-balance-runs3-r16-c3, ex:l11-balance-runs3-r16-c4, ex:l11-balance-runs3-r16-c5, ex:l11-balance-runs3-r16-c6 .
 
@@ -1473,17 +1473,17 @@
 
   ex:l11-balance-takeaway a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "Fewer low-temperature runs make A harder to estimate precisely."@en .
 
-  ex:l11-balance-rules-rules0 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**1. Leave room to estimate noise.** Four runs and three fitted coefficients leave one residual degree of freedom.\n**2. Keep the columns linearly independent.** The squared two-level factor repeats the intercept. The original factor with −1 and +1 can be estimated separately."@en .
+  ex:l11-balance-rules-rules0 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**1. Leave room to estimate noise.**"@en .
 
   ex:l11-balance-rules-independence0 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Repeated and independent patterns"@en ;
     cd:hasTableColumn ex:l11-balance-rules-independence0-c1, ex:l11-balance-rules-independence0-c2, ex:l11-balance-rules-independence0-c3 ;
     cd:hasTableRow ex:l11-balance-rules-independence0-r1, ex:l11-balance-rules-independence0-r2 .
 
-  ex:l11-balance-rules-independence0-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Intercept"@en .
+  ex:l11-balance-rules-independence0-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Intercept"@en ; cd:tableHighlightGroup 1 .
 
-  ex:l11-balance-rules-independence0-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Squared factor"@en .
+  ex:l11-balance-rules-independence0-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Squared factor"@en ; cd:tableHighlightGroup 1 .
 
-  ex:l11-balance-rules-independence0-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Original factor"@en .
+  ex:l11-balance-rules-independence0-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Original factor"@en ; cd:tableHighlightGroup 4 .
 
   ex:l11-balance-rules-independence0-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-balance-rules-independence0-r1-c1, ex:l11-balance-rules-independence0-r1-c2, ex:l11-balance-rules-independence0-r1-c3 .
 
@@ -1501,17 +1501,17 @@
 
   ex:l11-balance-rules-independence0-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
 
-  ex:l11-balance-rules-rules1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**1. Leave room to estimate noise.** Four runs and three fitted coefficients leave one residual degree of freedom.\n**2. Keep the columns linearly independent.** The squared two-level factor repeats the intercept. The original factor with −1 and +1 can be estimated separately."@en .
+  ex:l11-balance-rules-rules1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**1. Leave room to estimate noise.**"@en .
 
   ex:l11-balance-rules-independence1 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Repeated and independent patterns"@en ;
     cd:hasTableColumn ex:l11-balance-rules-independence1-c1, ex:l11-balance-rules-independence1-c2, ex:l11-balance-rules-independence1-c3 ;
     cd:hasTableRow ex:l11-balance-rules-independence1-r1, ex:l11-balance-rules-independence1-r2 .
 
-  ex:l11-balance-rules-independence1-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Intercept"@en .
+  ex:l11-balance-rules-independence1-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Intercept"@en ; cd:tableHighlightGroup 1 .
 
-  ex:l11-balance-rules-independence1-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Squared factor"@en .
+  ex:l11-balance-rules-independence1-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Squared factor"@en ; cd:tableHighlightGroup 1 .
 
-  ex:l11-balance-rules-independence1-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Original factor"@en .
+  ex:l11-balance-rules-independence1-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Original factor"@en ; cd:tableHighlightGroup 4 .
 
   ex:l11-balance-rules-independence1-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-balance-rules-independence1-r1-c1, ex:l11-balance-rules-independence1-r1-c2, ex:l11-balance-rules-independence1-r1-c3 .
 
@@ -1561,35 +1561,7 @@
 
   ex:l11-design-checklist-balance0 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**3. Aim for balanced factor columns.** Eight low settings contribute −8 and eight high settings contribute +8. Signed deviations about the midpoint add to zero."@en .
 
-  ex:l11-design-checklist-rules1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**1. Leave room to estimate noise.** Four runs and three fitted coefficients leave one residual degree of freedom.\n**2. Keep the columns linearly independent.** The squared two-level factor repeats the intercept. The original factor with −1 and +1 can be estimated separately."@en .
-
-  ex:l11-design-checklist-independence1 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Repeated and independent patterns"@en ;
-    cd:hasTableColumn ex:l11-design-checklist-independence1-c1, ex:l11-design-checklist-independence1-c2, ex:l11-design-checklist-independence1-c3 ;
-    cd:hasTableRow ex:l11-design-checklist-independence1-r1, ex:l11-design-checklist-independence1-r2 .
-
-  ex:l11-design-checklist-independence1-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Intercept"@en .
-
-  ex:l11-design-checklist-independence1-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Squared factor"@en .
-
-  ex:l11-design-checklist-independence1-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Original factor"@en .
-
-  ex:l11-design-checklist-independence1-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-design-checklist-independence1-r1-c1, ex:l11-design-checklist-independence1-r1-c2, ex:l11-design-checklist-independence1-r1-c3 .
-
-  ex:l11-design-checklist-independence1-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
-
-  ex:l11-design-checklist-independence1-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "1"@en .
-
-  ex:l11-design-checklist-independence1-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-
-  ex:l11-design-checklist-independence1-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-design-checklist-independence1-r2-c1, ex:l11-design-checklist-independence1-r2-c2, ex:l11-design-checklist-independence1-r2-c3 .
-
-  ex:l11-design-checklist-independence1-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
-
-  ex:l11-design-checklist-independence1-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "1"@en .
-
-  ex:l11-design-checklist-independence1-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-
-  ex:l11-design-checklist-balance1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**3. Aim for balanced factor columns.** Eight low settings contribute −8 and eight high settings contribute +8. Signed deviations about the midpoint add to zero."@en .
+  ex:l11-design-checklist-rules1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**The first three checks still apply.** Keep residual degrees of freedom, independent columns and balanced factor totals."@en .
 
   ex:l11-design-checklist-pairs a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**4. Check orthogonality pair by pair.** Multiply row by row and add the products as a design check."@en .
 
@@ -1661,7 +1633,7 @@
 
   ex:l11-orthogonality-runs0-c6 a cd:TableColumn ; cd:authoredResource true ; cd:position 6 ; skos:prefLabel "Y %"@en .
 
-  ex:l11-orthogonality-runs0-c7 a cd:TableColumn ; cd:authoredResource true ; cd:position 7 ; skos:prefLabel "A · B check"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-orthogonality-runs0-c7 a cd:TableColumn ; cd:authoredResource true ; cd:position 7 ; skos:prefLabel "A · B check"@en .
 
   ex:l11-orthogonality-runs0-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-orthogonality-runs0-r1-c1, ex:l11-orthogonality-runs0-r1-c2, ex:l11-orthogonality-runs0-r1-c3, ex:l11-orthogonality-runs0-r1-c4, ex:l11-orthogonality-runs0-r1-c5, ex:l11-orthogonality-runs0-r1-c6, ex:l11-orthogonality-runs0-r1-c7 .
 
@@ -1955,7 +1927,7 @@
 
   ex:l11-orthogonality-runs1-c6 a cd:TableColumn ; cd:authoredResource true ; cd:position 6 ; skos:prefLabel "Y %"@en .
 
-  ex:l11-orthogonality-runs1-c7 a cd:TableColumn ; cd:authoredResource true ; cd:position 7 ; skos:prefLabel "A · B check"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-orthogonality-runs1-c7 a cd:TableColumn ; cd:authoredResource true ; cd:position 7 ; skos:prefLabel "A · B check"@en .
 
   ex:l11-orthogonality-runs1-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-orthogonality-runs1-r1-c1, ex:l11-orthogonality-runs1-r1-c2, ex:l11-orthogonality-runs1-r1-c3, ex:l11-orthogonality-runs1-r1-c4, ex:l11-orthogonality-runs1-r1-c5, ex:l11-orthogonality-runs1-r1-c6, ex:l11-orthogonality-runs1-r1-c7 .
 
@@ -1979,15 +1951,15 @@
 
   ex:l11-orthogonality-runs1-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
 
-  ex:l11-orthogonality-runs1-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-orthogonality-runs1-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en ; cd:changedTableCell true .
 
   ex:l11-orthogonality-runs1-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
 
   ex:l11-orthogonality-runs1-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
 
-  ex:l11-orthogonality-runs1-r2-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "63.4"@en .
+  ex:l11-orthogonality-runs1-r2-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "63.4"@en ; cd:changedTableCell true .
 
-  ex:l11-orthogonality-runs1-r2-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-orthogonality-runs1-r2-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en ; cd:changedTableCell true .
 
   ex:l11-orthogonality-runs1-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-orthogonality-runs1-r3-c1, ex:l11-orthogonality-runs1-r3-c2, ex:l11-orthogonality-runs1-r3-c3, ex:l11-orthogonality-runs1-r3-c4, ex:l11-orthogonality-runs1-r3-c5, ex:l11-orthogonality-runs1-r3-c6, ex:l11-orthogonality-runs1-r3-c7 .
 
@@ -1995,15 +1967,15 @@
 
   ex:l11-orthogonality-runs1-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
 
-  ex:l11-orthogonality-runs1-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-orthogonality-runs1-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en ; cd:changedTableCell true .
 
   ex:l11-orthogonality-runs1-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
 
   ex:l11-orthogonality-runs1-r3-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
 
-  ex:l11-orthogonality-runs1-r3-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "50.8"@en .
+  ex:l11-orthogonality-runs1-r3-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "50.8"@en ; cd:changedTableCell true .
 
-  ex:l11-orthogonality-runs1-r3-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-orthogonality-runs1-r3-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en ; cd:changedTableCell true .
 
   ex:l11-orthogonality-runs1-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-orthogonality-runs1-r4-c1, ex:l11-orthogonality-runs1-r4-c2, ex:l11-orthogonality-runs1-r4-c3, ex:l11-orthogonality-runs1-r4-c4, ex:l11-orthogonality-runs1-r4-c5, ex:l11-orthogonality-runs1-r4-c6, ex:l11-orthogonality-runs1-r4-c7 .
 
@@ -2249,7 +2221,7 @@
 
   ex:l11-orthogonality-runs2-c6 a cd:TableColumn ; cd:authoredResource true ; cd:position 6 ; skos:prefLabel "Y %"@en .
 
-  ex:l11-orthogonality-runs2-c7 a cd:TableColumn ; cd:authoredResource true ; cd:position 7 ; skos:prefLabel "A · B check"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-orthogonality-runs2-c7 a cd:TableColumn ; cd:authoredResource true ; cd:position 7 ; skos:prefLabel "A · B check"@en .
 
   ex:l11-orthogonality-runs2-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-orthogonality-runs2-r1-c1, ex:l11-orthogonality-runs2-r1-c2, ex:l11-orthogonality-runs2-r1-c3, ex:l11-orthogonality-runs2-r1-c4, ex:l11-orthogonality-runs2-r1-c5, ex:l11-orthogonality-runs2-r1-c6, ex:l11-orthogonality-runs2-r1-c7 .
 
@@ -2337,15 +2309,15 @@
 
   ex:l11-orthogonality-runs2-r6-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
 
-  ex:l11-orthogonality-runs2-r6-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-orthogonality-runs2-r6-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en ; cd:changedTableCell true .
 
   ex:l11-orthogonality-runs2-r6-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
 
   ex:l11-orthogonality-runs2-r6-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
 
-  ex:l11-orthogonality-runs2-r6-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "70.7"@en .
+  ex:l11-orthogonality-runs2-r6-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "70.7"@en ; cd:changedTableCell true .
 
-  ex:l11-orthogonality-runs2-r6-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-orthogonality-runs2-r6-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en ; cd:changedTableCell true .
 
   ex:l11-orthogonality-runs2-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-orthogonality-runs2-r7-c1, ex:l11-orthogonality-runs2-r7-c2, ex:l11-orthogonality-runs2-r7-c3, ex:l11-orthogonality-runs2-r7-c4, ex:l11-orthogonality-runs2-r7-c5, ex:l11-orthogonality-runs2-r7-c6, ex:l11-orthogonality-runs2-r7-c7 .
 
@@ -2353,15 +2325,15 @@
 
   ex:l11-orthogonality-runs2-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
 
-  ex:l11-orthogonality-runs2-r7-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-orthogonality-runs2-r7-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en ; cd:changedTableCell true .
 
   ex:l11-orthogonality-runs2-r7-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
 
   ex:l11-orthogonality-runs2-r7-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
 
-  ex:l11-orthogonality-runs2-r7-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "52.7"@en .
+  ex:l11-orthogonality-runs2-r7-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "52.7"@en ; cd:changedTableCell true .
 
-  ex:l11-orthogonality-runs2-r7-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-orthogonality-runs2-r7-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en ; cd:changedTableCell true .
 
   ex:l11-orthogonality-runs2-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-orthogonality-runs2-r8-c1, ex:l11-orthogonality-runs2-r8-c2, ex:l11-orthogonality-runs2-r8-c3, ex:l11-orthogonality-runs2-r8-c4, ex:l11-orthogonality-runs2-r8-c5, ex:l11-orthogonality-runs2-r8-c6, ex:l11-orthogonality-runs2-r8-c7 .
 
@@ -2543,7 +2515,7 @@
 
   ex:l11-orthogonality-runs3-c6 a cd:TableColumn ; cd:authoredResource true ; cd:position 6 ; skos:prefLabel "Y %"@en .
 
-  ex:l11-orthogonality-runs3-c7 a cd:TableColumn ; cd:authoredResource true ; cd:position 7 ; skos:prefLabel "A · B check"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-orthogonality-runs3-c7 a cd:TableColumn ; cd:authoredResource true ; cd:position 7 ; skos:prefLabel "A · B check"@en .
 
   ex:l11-orthogonality-runs3-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-orthogonality-runs3-r1-c1, ex:l11-orthogonality-runs3-r1-c2, ex:l11-orthogonality-runs3-r1-c3, ex:l11-orthogonality-runs3-r1-c4, ex:l11-orthogonality-runs3-r1-c5, ex:l11-orthogonality-runs3-r1-c6, ex:l11-orthogonality-runs3-r1-c7 .
 
@@ -2695,15 +2667,15 @@
 
   ex:l11-orthogonality-runs3-r10-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
 
-  ex:l11-orthogonality-runs3-r10-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-orthogonality-runs3-r10-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en ; cd:changedTableCell true .
 
   ex:l11-orthogonality-runs3-r10-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
 
   ex:l11-orthogonality-runs3-r10-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
 
-  ex:l11-orthogonality-runs3-r10-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "66.2"@en .
+  ex:l11-orthogonality-runs3-r10-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "66.2"@en ; cd:changedTableCell true .
 
-  ex:l11-orthogonality-runs3-r10-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-orthogonality-runs3-r10-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en ; cd:changedTableCell true .
 
   ex:l11-orthogonality-runs3-r11 a cd:TableRow ; cd:authoredResource true ; cd:position 11 ; cd:hasTableCell ex:l11-orthogonality-runs3-r11-c1, ex:l11-orthogonality-runs3-r11-c2, ex:l11-orthogonality-runs3-r11-c3, ex:l11-orthogonality-runs3-r11-c4, ex:l11-orthogonality-runs3-r11-c5, ex:l11-orthogonality-runs3-r11-c6, ex:l11-orthogonality-runs3-r11-c7 .
 
@@ -2711,15 +2683,15 @@
 
   ex:l11-orthogonality-runs3-r11-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
 
-  ex:l11-orthogonality-runs3-r11-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-orthogonality-runs3-r11-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en ; cd:changedTableCell true .
 
   ex:l11-orthogonality-runs3-r11-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
 
   ex:l11-orthogonality-runs3-r11-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
 
-  ex:l11-orthogonality-runs3-r11-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "50.5"@en .
+  ex:l11-orthogonality-runs3-r11-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "50.5"@en ; cd:changedTableCell true .
 
-  ex:l11-orthogonality-runs3-r11-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-orthogonality-runs3-r11-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en ; cd:changedTableCell true .
 
   ex:l11-orthogonality-runs3-r12 a cd:TableRow ; cd:authoredResource true ; cd:position 12 ; cd:hasTableCell ex:l11-orthogonality-runs3-r12-c1, ex:l11-orthogonality-runs3-r12-c2, ex:l11-orthogonality-runs3-r12-c3, ex:l11-orthogonality-runs3-r12-c4, ex:l11-orthogonality-runs3-r12-c5, ex:l11-orthogonality-runs3-r12-c6, ex:l11-orthogonality-runs3-r12-c7 .
 
@@ -4767,7 +4739,7 @@
 
   ex:l11-five-factor-half-word a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**A word names a product of coded factor columns.** Multiply both sides of the selection rule by E. Squaring a coded entry gives +1."@en .
 
-  ex:l11-five-factor-half-resolution a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Resolution is the length of the shortest defining word, excluding I.**"@en .
+  ex:l11-five-factor-half-resolution a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**The shortest defining word is ABCDE, with five letters.** This is resolution V, written 2⁵⁻¹ with resolution V."@en .
 
   ex:l11-five-factor-half-words a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Compare the half fractions"@en ;
     cd:hasTableColumn ex:l11-five-factor-half-words-c1, ex:l11-five-factor-half-words-c2, ex:l11-five-factor-half-words-c3, ex:l11-five-factor-half-words-c4, ex:l11-five-factor-half-words-c5 ;
@@ -4975,7 +4947,7 @@
 
   ex:l11-five-factor-quarter-runs-r8-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
 
-  ex:l11-five-factor-quarter-checks a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "Five column sums and ten pair-product sums are zero. Next, check which columns the rules make identical."@en .
+  ex:l11-five-factor-quarter-checks a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "Five column sums and ten main-effect pair-product sums are zero. Next, compare main-effect columns with interaction columns."@en .
 
   ex:l11-five-factor-quarter-translate a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Turn each selection rule into a defining word.** Multiply by the factor on the left. Its squared column gives the column of ones."@en .
 
@@ -5007,37 +4979,222 @@
 
   ex:l11-five-factor-quarter-word-lengths-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "4"@en .
 
-  ex:l11-five-factor-quarter-resolution a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**The shortest words have three letters, so this is resolution III.** D shares a column with AB and E shares one with AC."@en .
+  ex:l11-five-factor-quarter-resolution a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**The shortest defining words have three letters.** This is resolution III for the 2⁵⁻² fraction. Some main effects share a column with two-factor terms."@en .
 
   ex:l11-five-factor-quarter-trade-off a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Compare the two plans"@en ;
-    cd:hasTableColumn ex:l11-five-factor-quarter-trade-off-c1, ex:l11-five-factor-quarter-trade-off-c2, ex:l11-five-factor-quarter-trade-off-c3, ex:l11-five-factor-quarter-trade-off-c4 ;
+    cd:hasTableColumn ex:l11-five-factor-quarter-trade-off-c1, ex:l11-five-factor-quarter-trade-off-c2, ex:l11-five-factor-quarter-trade-off-c3, ex:l11-five-factor-quarter-trade-off-c4, ex:l11-five-factor-quarter-trade-off-c5 ;
     cd:hasTableRow ex:l11-five-factor-quarter-trade-off-r1, ex:l11-five-factor-quarter-trade-off-r2 .
-
   ex:l11-five-factor-quarter-trade-off-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Plan"@en .
-
   ex:l11-five-factor-quarter-trade-off-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Runs"@en .
-
   ex:l11-five-factor-quarter-trade-off-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Resolution"@en .
-
   ex:l11-five-factor-quarter-trade-off-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "Main effects and two-factor terms"@en .
-
-  ex:l11-five-factor-quarter-trade-off-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-quarter-trade-off-r1-c1, ex:l11-five-factor-quarter-trade-off-r1-c2, ex:l11-five-factor-quarter-trade-off-r1-c3, ex:l11-five-factor-quarter-trade-off-r1-c4 .
-
+  ex:l11-five-factor-quarter-trade-off-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "Residual df · main-effects fit"@en .
+  ex:l11-five-factor-quarter-trade-off-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-quarter-trade-off-r1-c1, ex:l11-five-factor-quarter-trade-off-r1-c2, ex:l11-five-factor-quarter-trade-off-r1-c3, ex:l11-five-factor-quarter-trade-off-r1-c4, ex:l11-five-factor-quarter-trade-off-r1-c5 .
   ex:l11-five-factor-quarter-trade-off-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5−1"@en .
-
   ex:l11-five-factor-quarter-trade-off-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "16"@en .
-
   ex:l11-five-factor-quarter-trade-off-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "V"@en .
-
-  ex:l11-five-factor-quarter-trade-off-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "Can be estimated separately"@en .
-
-  ex:l11-five-factor-quarter-trade-off-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-quarter-trade-off-r2-c1, ex:l11-five-factor-quarter-trade-off-r2-c2, ex:l11-five-factor-quarter-trade-off-r2-c3, ex:l11-five-factor-quarter-trade-off-r2-c4 .
-
+  ex:l11-five-factor-quarter-trade-off-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "Separate, assuming higher-order effects are negligible"@en .
+  ex:l11-five-factor-quarter-trade-off-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "16 − 6 = 10"@en .
+  ex:l11-five-factor-quarter-trade-off-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-quarter-trade-off-r2-c1, ex:l11-five-factor-quarter-trade-off-r2-c2, ex:l11-five-factor-quarter-trade-off-r2-c3, ex:l11-five-factor-quarter-trade-off-r2-c4, ex:l11-five-factor-quarter-trade-off-r2-c5 .
   ex:l11-five-factor-quarter-trade-off-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5−2"@en .
-
   ex:l11-five-factor-quarter-trade-off-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "8"@en .
-
   ex:l11-five-factor-quarter-trade-off-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "III"@en .
+  ex:l11-five-factor-quarter-trade-off-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "Some main effects share columns with two-factor terms"@en .
+  ex:l11-five-factor-quarter-trade-off-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "8 − 6 = 2"@en .
 
-  ex:l11-five-factor-quarter-trade-off-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "Some columns coincide"@en .
+
+  ex:l11-five-factor-half-alias-columns a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Same signs across all 16 retained runs"@en ;
+    cd:hasTableColumn ex:l11-five-factor-half-alias-columns-c1, ex:l11-five-factor-half-alias-columns-c2, ex:l11-five-factor-half-alias-columns-c3, ex:l11-five-factor-half-alias-columns-c4, ex:l11-five-factor-half-alias-columns-c5 ;
+    cd:hasTableRow ex:l11-five-factor-half-alias-columns-r1, ex:l11-five-factor-half-alias-columns-r2, ex:l11-five-factor-half-alias-columns-r3, ex:l11-five-factor-half-alias-columns-r4, ex:l11-five-factor-half-alias-columns-r5, ex:l11-five-factor-half-alias-columns-r6, ex:l11-five-factor-half-alias-columns-r7, ex:l11-five-factor-half-alias-columns-r8, ex:l11-five-factor-half-alias-columns-r9, ex:l11-five-factor-half-alias-columns-r10, ex:l11-five-factor-half-alias-columns-r11, ex:l11-five-factor-half-alias-columns-r12, ex:l11-five-factor-half-alias-columns-r13, ex:l11-five-factor-half-alias-columns-r14, ex:l11-five-factor-half-alias-columns-r15, ex:l11-five-factor-half-alias-columns-r16 .
+  ex:l11-five-factor-half-alias-columns-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
+  ex:l11-five-factor-half-alias-columns-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "E"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-five-factor-half-alias-columns-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "ABCD"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-five-factor-half-alias-columns-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "AB"@en ; cd:tableHighlightGroup 2 .
+  ex:l11-five-factor-half-alias-columns-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "CDE"@en ; cd:tableHighlightGroup 2 .
+  ex:l11-five-factor-half-alias-columns-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r1-c1, ex:l11-five-factor-half-alias-columns-r1-c2, ex:l11-five-factor-half-alias-columns-r1-c3, ex:l11-five-factor-half-alias-columns-r1-c4, ex:l11-five-factor-half-alias-columns-r1-c5 .
+  ex:l11-five-factor-half-alias-columns-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
+  ex:l11-five-factor-half-alias-columns-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r2-c1, ex:l11-five-factor-half-alias-columns-r2-c2, ex:l11-five-factor-half-alias-columns-r2-c3, ex:l11-five-factor-half-alias-columns-r2-c4, ex:l11-five-factor-half-alias-columns-r2-c5 .
+  ex:l11-five-factor-half-alias-columns-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "2"@en .
+  ex:l11-five-factor-half-alias-columns-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r3-c1, ex:l11-five-factor-half-alias-columns-r3-c2, ex:l11-five-factor-half-alias-columns-r3-c3, ex:l11-five-factor-half-alias-columns-r3-c4, ex:l11-five-factor-half-alias-columns-r3-c5 .
+  ex:l11-five-factor-half-alias-columns-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3"@en .
+  ex:l11-five-factor-half-alias-columns-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r3-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r4-c1, ex:l11-five-factor-half-alias-columns-r4-c2, ex:l11-five-factor-half-alias-columns-r4-c3, ex:l11-five-factor-half-alias-columns-r4-c4, ex:l11-five-factor-half-alias-columns-r4-c5 .
+  ex:l11-five-factor-half-alias-columns-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
+  ex:l11-five-factor-half-alias-columns-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r4-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r5-c1, ex:l11-five-factor-half-alias-columns-r5-c2, ex:l11-five-factor-half-alias-columns-r5-c3, ex:l11-five-factor-half-alias-columns-r5-c4, ex:l11-five-factor-half-alias-columns-r5-c5 .
+  ex:l11-five-factor-half-alias-columns-r5-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5"@en .
+  ex:l11-five-factor-half-alias-columns-r5-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r5-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r5-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r6 a cd:TableRow ; cd:authoredResource true ; cd:position 6 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r6-c1, ex:l11-five-factor-half-alias-columns-r6-c2, ex:l11-five-factor-half-alias-columns-r6-c3, ex:l11-five-factor-half-alias-columns-r6-c4, ex:l11-five-factor-half-alias-columns-r6-c5 .
+  ex:l11-five-factor-half-alias-columns-r6-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "6"@en .
+  ex:l11-five-factor-half-alias-columns-r6-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r6-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r6-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r6-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r7-c1, ex:l11-five-factor-half-alias-columns-r7-c2, ex:l11-five-factor-half-alias-columns-r7-c3, ex:l11-five-factor-half-alias-columns-r7-c4, ex:l11-five-factor-half-alias-columns-r7-c5 .
+  ex:l11-five-factor-half-alias-columns-r7-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "7"@en .
+  ex:l11-five-factor-half-alias-columns-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r7-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r7-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r7-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r8-c1, ex:l11-five-factor-half-alias-columns-r8-c2, ex:l11-five-factor-half-alias-columns-r8-c3, ex:l11-five-factor-half-alias-columns-r8-c4, ex:l11-five-factor-half-alias-columns-r8-c5 .
+  ex:l11-five-factor-half-alias-columns-r8-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "8"@en .
+  ex:l11-five-factor-half-alias-columns-r8-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r8-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r8-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r8-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r9 a cd:TableRow ; cd:authoredResource true ; cd:position 9 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r9-c1, ex:l11-five-factor-half-alias-columns-r9-c2, ex:l11-five-factor-half-alias-columns-r9-c3, ex:l11-five-factor-half-alias-columns-r9-c4, ex:l11-five-factor-half-alias-columns-r9-c5 .
+  ex:l11-five-factor-half-alias-columns-r9-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "9"@en .
+  ex:l11-five-factor-half-alias-columns-r9-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r9-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r9-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r9-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r10 a cd:TableRow ; cd:authoredResource true ; cd:position 10 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r10-c1, ex:l11-five-factor-half-alias-columns-r10-c2, ex:l11-five-factor-half-alias-columns-r10-c3, ex:l11-five-factor-half-alias-columns-r10-c4, ex:l11-five-factor-half-alias-columns-r10-c5 .
+  ex:l11-five-factor-half-alias-columns-r10-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "10"@en .
+  ex:l11-five-factor-half-alias-columns-r10-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r10-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r10-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r10-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r11 a cd:TableRow ; cd:authoredResource true ; cd:position 11 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r11-c1, ex:l11-five-factor-half-alias-columns-r11-c2, ex:l11-five-factor-half-alias-columns-r11-c3, ex:l11-five-factor-half-alias-columns-r11-c4, ex:l11-five-factor-half-alias-columns-r11-c5 .
+  ex:l11-five-factor-half-alias-columns-r11-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "11"@en .
+  ex:l11-five-factor-half-alias-columns-r11-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r11-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r11-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r11-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r12 a cd:TableRow ; cd:authoredResource true ; cd:position 12 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r12-c1, ex:l11-five-factor-half-alias-columns-r12-c2, ex:l11-five-factor-half-alias-columns-r12-c3, ex:l11-five-factor-half-alias-columns-r12-c4, ex:l11-five-factor-half-alias-columns-r12-c5 .
+  ex:l11-five-factor-half-alias-columns-r12-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "12"@en .
+  ex:l11-five-factor-half-alias-columns-r12-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r12-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r12-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r12-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r13 a cd:TableRow ; cd:authoredResource true ; cd:position 13 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r13-c1, ex:l11-five-factor-half-alias-columns-r13-c2, ex:l11-five-factor-half-alias-columns-r13-c3, ex:l11-five-factor-half-alias-columns-r13-c4, ex:l11-five-factor-half-alias-columns-r13-c5 .
+  ex:l11-five-factor-half-alias-columns-r13-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "13"@en .
+  ex:l11-five-factor-half-alias-columns-r13-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r13-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r13-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r13-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r14 a cd:TableRow ; cd:authoredResource true ; cd:position 14 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r14-c1, ex:l11-five-factor-half-alias-columns-r14-c2, ex:l11-five-factor-half-alias-columns-r14-c3, ex:l11-five-factor-half-alias-columns-r14-c4, ex:l11-five-factor-half-alias-columns-r14-c5 .
+  ex:l11-five-factor-half-alias-columns-r14-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "14"@en .
+  ex:l11-five-factor-half-alias-columns-r14-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r14-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r14-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r14-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r15 a cd:TableRow ; cd:authoredResource true ; cd:position 15 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r15-c1, ex:l11-five-factor-half-alias-columns-r15-c2, ex:l11-five-factor-half-alias-columns-r15-c3, ex:l11-five-factor-half-alias-columns-r15-c4, ex:l11-five-factor-half-alias-columns-r15-c5 .
+  ex:l11-five-factor-half-alias-columns-r15-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "15"@en .
+  ex:l11-five-factor-half-alias-columns-r15-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r15-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r15-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r15-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-alias-columns-r16 a cd:TableRow ; cd:authoredResource true ; cd:position 16 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r16-c1, ex:l11-five-factor-half-alias-columns-r16-c2, ex:l11-five-factor-half-alias-columns-r16-c3, ex:l11-five-factor-half-alias-columns-r16-c4, ex:l11-five-factor-half-alias-columns-r16-c5 .
+  ex:l11-five-factor-half-alias-columns-r16-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "16"@en .
+  ex:l11-five-factor-half-alias-columns-r16-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r16-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r16-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-alias-columns-r16-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+
+  ex:l11-five-factor-half-alias-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Compare the signs row by row.** The rules make E and ABCD identical. AB and CDE also have the same signs, so a fit cannot separate the effects within either pair."@en .
+
+  ex:l11-five-factor-quarter-alias-columns a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Same signs across all 8 retained runs"@en ;
+    cd:hasTableColumn ex:l11-five-factor-quarter-alias-columns-c1, ex:l11-five-factor-quarter-alias-columns-c2, ex:l11-five-factor-quarter-alias-columns-c3, ex:l11-five-factor-quarter-alias-columns-c4, ex:l11-five-factor-quarter-alias-columns-c5 ;
+    cd:hasTableRow ex:l11-five-factor-quarter-alias-columns-r1, ex:l11-five-factor-quarter-alias-columns-r2, ex:l11-five-factor-quarter-alias-columns-r3, ex:l11-five-factor-quarter-alias-columns-r4, ex:l11-five-factor-quarter-alias-columns-r5, ex:l11-five-factor-quarter-alias-columns-r6, ex:l11-five-factor-quarter-alias-columns-r7, ex:l11-five-factor-quarter-alias-columns-r8 .
+  ex:l11-five-factor-quarter-alias-columns-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
+  ex:l11-five-factor-quarter-alias-columns-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "D"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-five-factor-quarter-alias-columns-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "AB"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-five-factor-quarter-alias-columns-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "E"@en ; cd:tableHighlightGroup 2 .
+  ex:l11-five-factor-quarter-alias-columns-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "AC"@en ; cd:tableHighlightGroup 2 .
+  ex:l11-five-factor-quarter-alias-columns-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-quarter-alias-columns-r1-c1, ex:l11-five-factor-quarter-alias-columns-r1-c2, ex:l11-five-factor-quarter-alias-columns-r1-c3, ex:l11-five-factor-quarter-alias-columns-r1-c4, ex:l11-five-factor-quarter-alias-columns-r1-c5 .
+  ex:l11-five-factor-quarter-alias-columns-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-quarter-alias-columns-r2-c1, ex:l11-five-factor-quarter-alias-columns-r2-c2, ex:l11-five-factor-quarter-alias-columns-r2-c3, ex:l11-five-factor-quarter-alias-columns-r2-c4, ex:l11-five-factor-quarter-alias-columns-r2-c5 .
+  ex:l11-five-factor-quarter-alias-columns-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "2"@en .
+  ex:l11-five-factor-quarter-alias-columns-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-five-factor-quarter-alias-columns-r3-c1, ex:l11-five-factor-quarter-alias-columns-r3-c2, ex:l11-five-factor-quarter-alias-columns-r3-c3, ex:l11-five-factor-quarter-alias-columns-r3-c4, ex:l11-five-factor-quarter-alias-columns-r3-c5 .
+  ex:l11-five-factor-quarter-alias-columns-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3"@en .
+  ex:l11-five-factor-quarter-alias-columns-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r3-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-five-factor-quarter-alias-columns-r4-c1, ex:l11-five-factor-quarter-alias-columns-r4-c2, ex:l11-five-factor-quarter-alias-columns-r4-c3, ex:l11-five-factor-quarter-alias-columns-r4-c4, ex:l11-five-factor-quarter-alias-columns-r4-c5 .
+  ex:l11-five-factor-quarter-alias-columns-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
+  ex:l11-five-factor-quarter-alias-columns-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r4-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-five-factor-quarter-alias-columns-r5-c1, ex:l11-five-factor-quarter-alias-columns-r5-c2, ex:l11-five-factor-quarter-alias-columns-r5-c3, ex:l11-five-factor-quarter-alias-columns-r5-c4, ex:l11-five-factor-quarter-alias-columns-r5-c5 .
+  ex:l11-five-factor-quarter-alias-columns-r5-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5"@en .
+  ex:l11-five-factor-quarter-alias-columns-r5-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r5-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r5-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r6 a cd:TableRow ; cd:authoredResource true ; cd:position 6 ; cd:hasTableCell ex:l11-five-factor-quarter-alias-columns-r6-c1, ex:l11-five-factor-quarter-alias-columns-r6-c2, ex:l11-five-factor-quarter-alias-columns-r6-c3, ex:l11-five-factor-quarter-alias-columns-r6-c4, ex:l11-five-factor-quarter-alias-columns-r6-c5 .
+  ex:l11-five-factor-quarter-alias-columns-r6-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "6"@en .
+  ex:l11-five-factor-quarter-alias-columns-r6-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r6-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r6-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r6-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-five-factor-quarter-alias-columns-r7-c1, ex:l11-five-factor-quarter-alias-columns-r7-c2, ex:l11-five-factor-quarter-alias-columns-r7-c3, ex:l11-five-factor-quarter-alias-columns-r7-c4, ex:l11-five-factor-quarter-alias-columns-r7-c5 .
+  ex:l11-five-factor-quarter-alias-columns-r7-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "7"@en .
+  ex:l11-five-factor-quarter-alias-columns-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r7-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r7-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r7-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-five-factor-quarter-alias-columns-r8-c1, ex:l11-five-factor-quarter-alias-columns-r8-c2, ex:l11-five-factor-quarter-alias-columns-r8-c3, ex:l11-five-factor-quarter-alias-columns-r8-c4, ex:l11-five-factor-quarter-alias-columns-r8-c5 .
+  ex:l11-five-factor-quarter-alias-columns-r8-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "8"@en .
+  ex:l11-five-factor-quarter-alias-columns-r8-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r8-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r8-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-quarter-alias-columns-r8-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+
+  ex:l11-five-factor-quarter-alias-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**The main-effect columns can be orthogonal and still have aliases.** D and AB have the same signs in every run. E and AC do too. A main-effects fit puts any AB contribution into the estimated D coefficient."@en .
+
+  ex:l11-five-factor-quarter-df a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Degrees of freedom depend on the fit.** The half fraction can fit the intercept, five main effects and ten two-factor terms together. The 16 fitted coefficients use all 16 runs, leaving 0 residual df. The main-effects fits leave 10 and 2 residual df, respectively. Neither set of corners has replicated settings for pure error."@en .
+
+  ex:l11-fraction-summary-budget-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Back at the reactor.** Keep eight corners from the four-factor plan and retain the three independent centre runs for the curvature check and a first estimate of repeatability."@en .
+
+  ex:l11-fraction-summary-budget a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Reactor budget after choosing a half fraction"@en ;
+    cd:hasTableColumn ex:l11-fraction-summary-budget-c1, ex:l11-fraction-summary-budget-c2 ;
+    cd:hasTableRow ex:l11-fraction-summary-budget-r1, ex:l11-fraction-summary-budget-r2, ex:l11-fraction-summary-budget-r3, ex:l11-fraction-summary-budget-r4 .
+  ex:l11-fraction-summary-budget-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Runs"@en .
+  ex:l11-fraction-summary-budget-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Cost"@en .
+  ex:l11-fraction-summary-budget-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-fraction-summary-budget-r1-c1, ex:l11-fraction-summary-budget-r1-c2 .
+  ex:l11-fraction-summary-budget-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "8 corner runs"@en .
+  ex:l11-fraction-summary-budget-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "€16,000"@en .
+  ex:l11-fraction-summary-budget-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-fraction-summary-budget-r2-c1, ex:l11-fraction-summary-budget-r2-c2 .
+  ex:l11-fraction-summary-budget-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3 centre runs"@en .
+  ex:l11-fraction-summary-budget-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "€6,000"@en .
+  ex:l11-fraction-summary-budget-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-fraction-summary-budget-r3-c1, ex:l11-fraction-summary-budget-r3-c2 .
+  ex:l11-fraction-summary-budget-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "11 reactor days"@en .
+  ex:l11-fraction-summary-budget-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "€22,000"@en .
+  ex:l11-fraction-summary-budget-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-fraction-summary-budget-r4-c1, ex:l11-fraction-summary-budget-r4-c2 .
+  ex:l11-fraction-summary-budget-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Remaining from €24,000"@en .
+  ex:l11-fraction-summary-budget-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "€2,000"@en .
+
+  ex:l11-fraction-summary-budget-limit a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**The price of the savings.** In this four-factor fraction the known temperature–time term AB shares a column with CD. If we need to tell those effects apart, we need additional runs."@en .
+
+  ex:l11-balance-rules-degrees a cd:MediaAsset ; cd:authoredResource true ; cd:alternativeText "Four dots lead to three teal squares and one orange square."@en ; dct:description "4 runs → 3 fitted coefficients + 1 residual degree of freedom"@en ; cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/checklist-degrees.svg"^^xsd:anyURI .
+
+  ex:l11-balance-rules-midpoint a cd:MediaAsset ; cd:authoredResource true ; cd:alternativeText "Two equal bars extend to opposite sides of the centre."@en ; dct:description "8 × (−1) = −8   •   midpoint 0   •   8 × (+1) = +8"@en ; cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/checklist-balance.svg"^^xsd:anyURI .
+  ex:l11-balance-rules-rank a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**2. Keep the columns linearly independent.** For a two-level factor, the squared column repeats the intercept. The original factor with −1 and +1 can be estimated separately."@en .
 }
