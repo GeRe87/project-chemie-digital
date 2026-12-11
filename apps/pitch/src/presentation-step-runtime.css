@@ -218,6 +218,15 @@ html:not(.print-pdf) .reveal .slides section[data-composition="main-aside-note"]
 @keyframes pcd-stage-table-highlight { from { background: transparent; } }
 
 @media (min-width: 740px) {
+  .reveal .slides section[data-authored-stage-scene]:has(.pcd-stage-checklist-card:nth-child(4))
+    .pcd-stage-checklist-card:has(> figure.media-reference) {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    align-items: center;
+  }
+  .reveal .slides section[data-authored-stage-scene]:has(.pcd-stage-checklist-card:nth-child(4))
+    .pcd-stage-checklist-card figure.media-reference > :is(img, svg) {
+    max-height: 3.5rem;
+  }
   .reveal .slides .pcd-authored-stage:has(> figure):has(> table) {
     grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
   }

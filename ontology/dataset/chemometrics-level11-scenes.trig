@@ -401,46 +401,62 @@
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
         cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-rules0 .
 
+    ex:l11-item-design-checklist-degrees-s0 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-balance-rules-degrees .
+
     ex:l11-item-design-checklist-rank-s0 a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-rules1 .
+        cd:position 4 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-rules1 .
 
     ex:l11-item-design-checklist-independence0-s0 a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 4 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-design-checklist-independence0 .
+        cd:position 5 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-design-checklist-independence0 .
 
     ex:l11-item-design-checklist-balance0-s0 a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 5 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-balance0 .
+        cd:position 6 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-balance0 .
+
+    ex:l11-item-design-checklist-midpoint-s0 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-balance-rules-midpoint .
 
     ex:l11-item-design-checklist-rules0-s1 a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-rules0 .
+        cd:position 8 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-rules0 .
+
+    ex:l11-item-design-checklist-degrees-s1 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 9 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-balance-rules-degrees .
 
     ex:l11-item-design-checklist-rank-s1 a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 7 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-rules1 .
+        cd:position 10 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-rules1 .
 
     ex:l11-item-design-checklist-independence0-s1 a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 8 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-design-checklist-independence0 .
+        cd:position 11 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-design-checklist-independence0 .
 
     ex:l11-item-design-checklist-balance0-s1 a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 9 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-balance0 .
+        cd:position 12 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-balance0 .
+
+    ex:l11-item-design-checklist-midpoint-s1 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 13 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-balance-rules-midpoint .
 
     ex:l11-item-design-checklist-pairs a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 10 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-pairs .
+        cd:position 14 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-design-checklist-pairs .
 
     ex:l11-item-design-checklist-products a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 11 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-design-checklist-products .
+        cd:position 15 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-design-checklist-products .
 
     ex:l11-scene-design-checklist a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-design-checklist-heading, ex:l11-item-design-checklist-rules0-s0, ex:l11-item-design-checklist-rank-s0, ex:l11-item-design-checklist-independence0-s0, ex:l11-item-design-checklist-balance0-s0, ex:l11-item-design-checklist-rules0-s1, ex:l11-item-design-checklist-rank-s1, ex:l11-item-design-checklist-independence0-s1, ex:l11-item-design-checklist-balance0-s1, ex:l11-item-design-checklist-pairs, ex:l11-item-design-checklist-products ;
+        cd:hasSceneItem ex:l11-item-design-checklist-heading, ex:l11-item-design-checklist-rules0-s0, ex:l11-item-design-checklist-degrees-s0, ex:l11-item-design-checklist-rank-s0, ex:l11-item-design-checklist-independence0-s0, ex:l11-item-design-checklist-balance0-s0, ex:l11-item-design-checklist-midpoint-s0, ex:l11-item-design-checklist-rules0-s1, ex:l11-item-design-checklist-degrees-s1, ex:l11-item-design-checklist-rank-s1, ex:l11-item-design-checklist-independence0-s1, ex:l11-item-design-checklist-balance0-s1, ex:l11-item-design-checklist-midpoint-s1, ex:l11-item-design-checklist-pairs, ex:l11-item-design-checklist-products ;
         cd:hasSource ex:l11-source-teaching ;
         cd:narration "Recall the three checks. Reveal the fourth: check the coded factor columns pair by pair. Multiply their entries in each row and add the products. This calculation checks the design using only the factor settings. In this example there are two matching and two opposite pairs, so the sum is zero. Orthogonality helps us separate the effects precisely. We will use the four checks when we choose which runs to keep."@en ;
         cd:teachingSceneType cd:UseCaseSlide .

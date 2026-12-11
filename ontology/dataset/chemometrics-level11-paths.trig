@@ -52,7 +52,7 @@
     ex:l11-step-design-checklist a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 7 ;
-        cd:usesResource ex:l11-heading-design-checklist, ex:l11-design-checklist-rules0, ex:l11-design-checklist-rules1, ex:l11-design-checklist-independence0, ex:l11-design-checklist-balance0, ex:l11-design-checklist-pairs, ex:l11-design-checklist-products ;
+        cd:usesResource ex:l11-heading-design-checklist, ex:l11-design-checklist-rules0, ex:l11-balance-rules-degrees, ex:l11-design-checklist-rules1, ex:l11-design-checklist-independence0, ex:l11-design-checklist-balance0, ex:l11-balance-rules-midpoint, ex:l11-design-checklist-pairs, ex:l11-design-checklist-products ;
         cd:usesScene ex:l11-scene-design-checklist .
 
     ex:l11-step-select-runs a cd:PathStep ;
