@@ -79,10 +79,11 @@ body[data-presentation-view="deck"] #pitch-slides > section.present {
   text-align: left;
 }
 
-/* Stage panels own the columns. The authored footer uses the slide's full content width. */
+/* Stage panels own the columns. The footer has one full-width track. */
 html:not(.print-pdf) .reveal .slides section[data-composition][data-authored-stage-scene]
   > [data-authored-footer] {
   align-self: stretch;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .reveal .slides .pcd-authored-stage {
@@ -187,6 +188,57 @@ html:not(.print-pdf) .reveal .slides section[data-composition="main-aside-note"]
     grid-row: span 2;
     align-self: start;
   }
+  /* Tables with fewer rows can use more room without shrinking full run sheets. */
+  .reveal .slides section[data-authored-stage-scene]:not([data-composition="main-aside-note"])
+    .pcd-authored-stage > table.data-table[data-component-kind] {
+    --pcd-stage-cell-padding: .16em;
+    font-size: 1.12rem;
+  }
+  .reveal .slides section[data-authored-stage-scene]:not([data-composition="main-aside-note"])
+    .pcd-authored-stage > table.data-table[data-component-kind]:not(:has(tbody tr:nth-child(9))) {
+    --pcd-stage-cell-padding: .38em;
+    font-size: 1.25rem;
+  }
+  .reveal .slides section[data-authored-stage-scene]:not([data-composition="main-aside-note"])
+    .pcd-authored-stage:not(:has(> figure, > table ~ table)) > table.data-table[data-component-kind]:not(:has(tbody tr:nth-child(6))) {
+    --pcd-stage-cell-padding: .55em;
+    font-size: 1.4rem;
+  }
+  .reveal .slides section[data-authored-stage-scene]:not([data-composition="main-aside-note"])
+    .pcd-authored-stage:has(> figure) > table.data-table[data-component-kind]:has(tbody tr:nth-child(9)) {
+    --pcd-stage-cell-padding: .11em;
+    font-size: 1.1rem;
+  }
+  .reveal .slides section[data-authored-stage-scene]:not([data-composition="main-aside-note"])
+    .pcd-authored-stage:has(> table + figure + table) > table.data-table[data-component-kind]:last-of-type {
+    --pcd-stage-cell-padding: .18em;
+    font-size: 1.12rem;
+  }
+  .reveal .slides section[data-authored-stage-scene]:not([data-composition="main-aside-note"])
+    .pcd-authored-stage:has(> table ~ table):not(:has(> figure)) > table.data-table[data-component-kind] {
+    --pcd-stage-cell-padding: .28em;
+    font-size: 1.2rem;
+  }
+  .reveal .slides section[data-authored-stage-scene]:not([data-composition="main-aside-note"])
+    .pcd-authored-stage > table.data-table[data-component-kind] :is(th, td, caption) {
+    padding-block: var(--pcd-stage-cell-padding);
+  }
+  .reveal .slides .pcd-authored-stage:has(> .lead:first-child + table + table + figure:last-child) > table {
+    grid-column: 1;
+  }
+  .reveal .slides .pcd-authored-stage:has(> .lead:first-child + table + table + figure:last-child) > figure {
+    grid-column: 2;
+    grid-row: 2 / span 2;
+    align-self: center;
+  }
+  .pcd-authored-stage > .pcd-factorial-selection,
+  .pcd-authored-stage > .pcd-factorial-selection .pcd-factorial-runs {
+    max-height: none;
+  }
+  .reveal .slides .pcd-authored-stage > .pcd-factorial-selection .pcd-factorial-runs :is(td, th) {
+    padding-block: .16em;
+    font-size: 1.2rem;
+  }
   .reveal .slides section[data-composition="main-aside-note"][data-authored-stage-scene]
     .pcd-authored-stage:has(> figure) > table.data-table[data-component-kind] {
     align-self: center;
@@ -200,6 +252,11 @@ html:not(.print-pdf) .reveal .slides section[data-composition="main-aside-note"]
 
 @media (max-width: 740px) {
   .reveal .slides .pcd-authored-stage .lead { font-size: 1rem; }
+  html:not(.print-pdf) body.pcd-native-mobile .reveal .slides section[data-composition][data-authored-stage-scene]
+    > [data-authored-footer] > .lead[data-lecture-takeaway] {
+    font-size: 1rem;
+    line-height: 1.25;
+  }
   html:not(.print-pdf) .reveal .slides section[data-composition="main-aside-note"] .pcd-authored-stage > figure.media-reference > :is(img, svg.teaching-svg) {
     height: 12rem;
   }
