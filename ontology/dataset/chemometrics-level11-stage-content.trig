@@ -4457,7 +4457,19 @@
 
   ex:l11-fraction-summary-fraction-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "D follows the product of A, B and C"@en .
 
-  ex:l11-fraction-summary-price a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "The main-effect columns stay orthogonal to one another. Some interactions share the same patterns."@en .
+  ex:l11-fraction-summary-price a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "The main-effect columns stay orthogonal to one another. Some interactions share the same patterns.\n**Three factors in the chemical design space.** Temperature A (blue), reaction time B (purple), pH C (orange). Filled corners are measured. Open corners are skipped."@en .
+
+  ex:l11-fraction-summary-full-cube a cd:MediaAsset ; cd:authoredResource true ;
+    cd:alternativeText "Three-factor design cube with all eight corners filled. Each corner combines a low or high level of temperature, reaction time and pH."@en ;
+    dct:description "Full factorial · 8 measured corners"@en ;
+    cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ;
+    cd:uri "/chemometrics/level11/three-factor-full-cube.svg"^^xsd:anyURI .
+
+  ex:l11-fraction-summary-half-cube a cd:MediaAsset ; cd:authoredResource true ;
+    cd:alternativeText "The same cube with four corners filled and the other four open. Keep the high pH level when the temperature and time codes match, and the low pH level when they differ."@en ;
+    dct:description "Half fraction · 4 measured corners · C = AB"@en ;
+    cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ;
+    cd:uri "/chemometrics/level11/three-factor-half-cube.svg"^^xsd:anyURI .
 
   ex:l11-five-factor-half-idea a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Use the same construction with one more factor.** Five factors and one halving give a 5−1 plan."@en .
 
@@ -4737,7 +4749,7 @@
 
   ex:l11-five-factor-half-zeros a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "The five column sums and all ten pair-product sums are zero."@en .
 
-  ex:l11-five-factor-half-word a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**How do we get a defining word?** Multiply the selection rule E = ABCD by E, row by row. Every coded E entry squares to +1. So the word ABCDE is +1 in every retained run."@en .
+  ex:l11-five-factor-half-word a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**What is a defining word?** A word names a row-wise product of coded factor columns. AB is a two-letter word. A defining word keeps the same sign in every retained run. Multiply the selection rule E = ABCD by E. The left side becomes the column of ones, so ABCDE is a defining word."@en .
 
   ex:l11-five-factor-half-resolution a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Resolution counts the letters in the shortest nonempty defining word.** Ignore I. Here ABCDE is the only candidate, with five letters, so the design has resolution V."@en .
 
@@ -5198,9 +5210,9 @@
   ex:l11-balance-rules-midpoint a cd:MediaAsset ; cd:authoredResource true ; cd:alternativeText "Two equal bars extend to opposite sides of the centre."@en ; dct:description "8 × (−1) = −8   •   midpoint 0   •   8 × (+1) = +8"@en ; cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/checklist-balance.svg"^^xsd:anyURI .
   ex:l11-balance-rules-rank a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**2. Keep the columns linearly independent.** For a two-level factor, the squared column repeats the intercept. The original factor with −1 and +1 can be estimated separately."@en .
 
-  ex:l11-five-factor-half-purpose a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**What does resolution tell us?** It tells us which orders of effect may share a column. Could a main effect hide a two-factor interaction? Can two different two-factor interactions be separated? Use resolution to judge what the reduced plan can tell you."@en .
+  ex:l11-five-factor-half-purpose a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Fewer runs, fewer effects we can separate.** In the 5−1 fraction, AB and CDE have the same signs on all retained runs. A fit estimates their combined contribution."@en .
 
-  ex:l11-five-factor-half-word-meaning a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**What is a word?** A word names a product of coded factor columns. AB means multiply A and B in each run. Its length is two. A defining word is special: its product keeps the same sign in every retained run."@en .
+  ex:l11-five-factor-half-word-meaning a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**How do we describe what the design can tell us?** We use **resolution**. It tells us which orders of effect may share a column. This helps us choose a design that can separate the effects we care about."@en .
 
   ex:l11-five-factor-half-find-words a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Which words do we have to check here?** With five factors there are 31 nonempty products of distinct factor columns. To find the defining words, use the selection rule instead of checking all 31. This fraction has one independent rule: use ABCDE once to get ABCDE, or twice to get I."@en .
 
@@ -5225,4 +5237,26 @@
   ex:l11-five-factor-half-word-inventory-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "ABCDE"@en .
   ex:l11-five-factor-half-word-inventory-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1 in all 16 runs"@en .
   ex:l11-five-factor-half-word-inventory-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "Yes · five letters"@en .
+
+  ex:l11-five-factor-half-resolution-example a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "We lose the rows that distinguish AB from CDE"@en ;
+    cd:hasTableColumn ex:l11-five-factor-half-resolution-example-c1, ex:l11-five-factor-half-resolution-example-c2, ex:l11-five-factor-half-resolution-example-c3 ; cd:hasTableRow ex:l11-five-factor-half-resolution-example-r1, ex:l11-five-factor-half-resolution-example-r2, ex:l11-five-factor-half-resolution-example-r3, ex:l11-five-factor-half-resolution-example-r4 .
+  ex:l11-five-factor-half-resolution-example-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "E setting"@en .
+  ex:l11-five-factor-half-resolution-example-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "AB"@en .
+  ex:l11-five-factor-half-resolution-example-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "CDE"@en .
+  ex:l11-five-factor-half-resolution-example-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-half-resolution-example-r1-c1, ex:l11-five-factor-half-resolution-example-r1-c2, ex:l11-five-factor-half-resolution-example-r1-c3 .
+  ex:l11-five-factor-half-resolution-example-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Run 1 · retained"@en .
+  ex:l11-five-factor-half-resolution-example-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-resolution-example-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-resolution-example-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-half-resolution-example-r2-c1, ex:l11-five-factor-half-resolution-example-r2-c2, ex:l11-five-factor-half-resolution-example-r2-c3 .
+  ex:l11-five-factor-half-resolution-example-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Other E level · skipped"@en .
+  ex:l11-five-factor-half-resolution-example-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-resolution-example-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-resolution-example-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-five-factor-half-resolution-example-r3-c1, ex:l11-five-factor-half-resolution-example-r3-c2, ex:l11-five-factor-half-resolution-example-r3-c3 .
+  ex:l11-five-factor-half-resolution-example-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Run 2 · retained"@en .
+  ex:l11-five-factor-half-resolution-example-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-resolution-example-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-resolution-example-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-five-factor-half-resolution-example-r4-c1, ex:l11-five-factor-half-resolution-example-r4-c2, ex:l11-five-factor-half-resolution-example-r4-c3 .
+  ex:l11-five-factor-half-resolution-example-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Other E level · skipped"@en .
+  ex:l11-five-factor-half-resolution-example-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-resolution-example-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
 }

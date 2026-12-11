@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="32 28 304 258" style="--pcd-panel-background: #fff">
+  <line x1="167" y1="135" x2="281" y2="94" stroke="currentColor" stroke-width="2.5" opacity=".52" stroke-linecap="round" />
+  <line x1="167" y1="135" x2="87" y2="87" stroke="currentColor" stroke-width="2.5" opacity=".52" stroke-linecap="round" />
+  <line x1="87" y1="217" x2="201" y2="176" stroke="currentColor" stroke-width="2.5" opacity=".52" stroke-linecap="round" />
+  <line x1="87" y1="217" x2="87" y2="87" stroke="currentColor" stroke-width="2.5" opacity=".52" stroke-linecap="round" />
+  <line x1="87" y1="87" x2="201" y2="46" stroke="currentColor" stroke-width="2.5" opacity=".52" stroke-linecap="round" />
+  <line x1="281" y1="224" x2="201" y2="176" stroke="currentColor" stroke-width="2.5" opacity=".52" stroke-linecap="round" />
+  <line x1="281" y1="224" x2="281" y2="94" stroke="currentColor" stroke-width="2.5" opacity=".52" stroke-linecap="round" />
+  <line x1="281" y1="94" x2="201" y2="46" stroke="currentColor" stroke-width="2.5" opacity=".52" stroke-linecap="round" />
+  <line x1="201" y1="176" x2="201" y2="46" stroke="currentColor" stroke-width="2.5" opacity=".52" stroke-linecap="round" />
+  <line x1="167" y1="265" x2="281" y2="224" stroke="#4f91dc" stroke-width="4" stroke-linecap="round" />
+  <line x1="167" y1="265" x2="87" y2="217" stroke="#9b6bd3" stroke-width="4" stroke-linecap="round" />
+  <line x1="167" y1="265" x2="167" y2="135" stroke="#c37830" stroke-width="4" stroke-linecap="round" />
+  <circle cx="167" cy="265" r="8" fill="var(--pcd-panel-background)" stroke="#8193a3" stroke-width="2.75" />
+  <circle cx="167" cy="135" r="8" fill="#138a9b" stroke="currentColor" stroke-width="1.25" />
+  <circle cx="87" cy="217" r="8" fill="#138a9b" stroke="currentColor" stroke-width="1.25" />
+  <circle cx="87" cy="87" r="8" fill="var(--pcd-panel-background)" stroke="#8193a3" stroke-width="2.75" />
+  <circle cx="281" cy="224" r="8" fill="#138a9b" stroke="currentColor" stroke-width="1.25" />
+  <circle cx="281" cy="94" r="8" fill="var(--pcd-panel-background)" stroke="#8193a3" stroke-width="2.75" />
+  <circle cx="201" cy="176" r="8" fill="var(--pcd-panel-background)" stroke="#8193a3" stroke-width="2.75" />
+  <circle cx="201" cy="46" r="8" fill="#138a9b" stroke="currentColor" stroke-width="1.25" />
+</svg>

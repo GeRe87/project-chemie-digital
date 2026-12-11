@@ -70,13 +70,13 @@
     ex:l11-step-fraction-summary a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 10 ;
-        cd:usesResource ex:l11-heading-fraction-summary, ex:l11-fraction-summary-doubling, ex:l11-fraction-summary-run-counts, ex:l11-fraction-summary-checks, ex:l11-fraction-summary-fraction, ex:l11-fraction-summary-price, ex:l11-fraction-summary-budget-intro, ex:l11-fraction-summary-budget, ex:l11-fraction-summary-budget-limit ;
+        cd:usesResource ex:l11-heading-fraction-summary, ex:l11-fraction-summary-doubling, ex:l11-fraction-summary-run-counts, ex:l11-fraction-summary-checks, ex:l11-fraction-summary-fraction, ex:l11-fraction-summary-price, ex:l11-fraction-summary-full-cube, ex:l11-fraction-summary-half-cube, ex:l11-fraction-summary-budget-intro, ex:l11-fraction-summary-budget, ex:l11-fraction-summary-budget-limit ;
         cd:usesScene ex:l11-scene-fraction-summary .
 
     ex:l11-step-five-factor-half a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 11 ;
-        cd:usesResource ex:l11-heading-five-factor-half, ex:l11-five-factor-half-idea, ex:l11-five-factor-half-compare, ex:l11-five-factor-half-selection, ex:l11-five-factor-half-runs, ex:l11-five-factor-half-zeros, ex:l11-five-factor-half-alias-intro, ex:l11-five-factor-half-alias-columns, ex:l11-five-factor-half-purpose, ex:l11-five-factor-half-word-meaning, ex:l11-five-factor-half-word, ex:l11-five-factor-half-half-word, ex:l11-five-factor-half-find-words, ex:l11-five-factor-half-word-inventory, ex:l11-five-factor-half-resolution, ex:l11-five-factor-half-words, ex:l11-five-factor-half-consequence ;
+        cd:usesResource ex:l11-heading-five-factor-half, ex:l11-five-factor-half-idea, ex:l11-five-factor-half-compare, ex:l11-five-factor-half-selection, ex:l11-five-factor-half-runs, ex:l11-five-factor-half-zeros, ex:l11-five-factor-half-alias-intro, ex:l11-five-factor-half-alias-columns, ex:l11-five-factor-half-purpose, ex:l11-five-factor-half-word-meaning, ex:l11-five-factor-half-resolution-example, ex:l11-five-factor-half-word, ex:l11-five-factor-half-half-word, ex:l11-five-factor-half-find-words, ex:l11-five-factor-half-word-inventory, ex:l11-five-factor-half-resolution, ex:l11-five-factor-half-words, ex:l11-five-factor-half-consequence ;
         cd:usesScene ex:l11-scene-five-factor-half .
 
     ex:l11-step-five-factor-quarter a cd:PathStep ;

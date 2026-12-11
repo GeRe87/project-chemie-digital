@@ -575,24 +575,32 @@
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
         cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-fraction-summary-price .
 
+    ex:l11-item-fraction-summary-full-cube a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-fraction-summary-full-cube .
+
+    ex:l11-item-fraction-summary-half-cube a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 8 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-fraction-summary-half-cube .
+
     ex:l11-item-fraction-summary-budget-intro a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 7 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-fraction-summary-budget-intro .
+        cd:position 9 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-fraction-summary-budget-intro .
 
     ex:l11-item-fraction-summary-budget a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 8 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-fraction-summary-budget .
+        cd:position 10 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-fraction-summary-budget .
 
     ex:l11-item-fraction-summary-budget-limit a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 9 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-fraction-summary-budget-limit .
+        cd:position 11 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-fraction-summary-budget-limit .
 
     ex:l11-scene-fraction-summary a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-fraction-summary-heading, ex:l11-item-fraction-summary-doubling, ex:l11-item-fraction-summary-run-counts, ex:l11-item-fraction-summary-checks, ex:l11-item-fraction-summary-fraction, ex:l11-item-fraction-summary-price, ex:l11-item-fraction-summary-budget-intro, ex:l11-item-fraction-summary-budget, ex:l11-item-fraction-summary-budget-limit ;
+        cd:hasSceneItem ex:l11-item-fraction-summary-heading, ex:l11-item-fraction-summary-doubling, ex:l11-item-fraction-summary-run-counts, ex:l11-item-fraction-summary-checks, ex:l11-item-fraction-summary-fraction, ex:l11-item-fraction-summary-price, ex:l11-item-fraction-summary-full-cube, ex:l11-item-fraction-summary-half-cube, ex:l11-item-fraction-summary-budget-intro, ex:l11-item-fraction-summary-budget, ex:l11-item-fraction-summary-budget-limit ;
         cd:hasSource ex:l11-source-teaching ;
-        cd:narration "Each added two-level factor doubles a full factorial. In the reactor example, a product rule selects one level of D per combination of A, B and C, so eight runs remain. Use the factor sum vector to verify balance and the pair-product sum vector to verify orthogonality. Limiting the rows can make interaction columns coincide."@en ;
+        cd:narration "Each added two-level factor doubles a full factorial. In the four-factor reactor plan, a product rule selects one level of D per combination of A, B and C, so eight runs remain. Use the factor sum vector to verify balance and the pair-product sum vector to verify orthogonality. The two cubes show the same idea with three factors. All eight corners are measured in the full plan. The half fraction measures four, choosing the coded pH level as the product of the temperature and time codes. Limiting the rows can make interaction columns coincide."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
 
@@ -640,40 +648,44 @@
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
         cd:position 10 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-word-meaning .
 
+    ex:l11-item-five-factor-half-resolution-example a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 11 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-resolution-example .
+
     ex:l11-item-five-factor-half-word a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 11 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-word .
+        cd:position 12 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-word .
 
     ex:l11-item-five-factor-half-half-word a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
-        cd:position 12 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-five-factor-half-half-word .
+        cd:position 13 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-five-factor-half-half-word .
 
     ex:l11-item-five-factor-half-find-words a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 13 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-find-words .
+        cd:position 14 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-find-words .
 
     ex:l11-item-five-factor-half-word-inventory a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 14 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-word-inventory .
+        cd:position 15 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-word-inventory .
 
     ex:l11-item-five-factor-half-resolution a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 15 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-resolution .
+        cd:position 16 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-resolution .
 
     ex:l11-item-five-factor-half-words a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 16 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-words .
+        cd:position 17 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-words .
 
     ex:l11-item-five-factor-half-consequence a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 17 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-consequence .
+        cd:position 18 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-consequence .
 
     ex:l11-scene-five-factor-half a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-five-factor-half-heading, ex:l11-item-five-factor-half-idea, ex:l11-item-five-factor-half-compare, ex:l11-item-five-factor-half-selection, ex:l11-item-five-factor-half-runs, ex:l11-item-five-factor-half-zeros, ex:l11-item-five-factor-half-alias-intro, ex:l11-item-five-factor-half-alias-columns, ex:l11-item-five-factor-half-purpose, ex:l11-item-five-factor-half-word-meaning, ex:l11-item-five-factor-half-word, ex:l11-item-five-factor-half-half-word, ex:l11-item-five-factor-half-find-words, ex:l11-item-five-factor-half-word-inventory, ex:l11-item-five-factor-half-resolution, ex:l11-item-five-factor-half-words, ex:l11-item-five-factor-half-consequence ;
+        cd:hasSceneItem ex:l11-item-five-factor-half-heading, ex:l11-item-five-factor-half-idea, ex:l11-item-five-factor-half-compare, ex:l11-item-five-factor-half-selection, ex:l11-item-five-factor-half-runs, ex:l11-item-five-factor-half-zeros, ex:l11-item-five-factor-half-alias-intro, ex:l11-item-five-factor-half-alias-columns, ex:l11-item-five-factor-half-purpose, ex:l11-item-five-factor-half-word-meaning, ex:l11-item-five-factor-half-resolution-example, ex:l11-item-five-factor-half-word, ex:l11-item-five-factor-half-half-word, ex:l11-item-five-factor-half-find-words, ex:l11-item-five-factor-half-word-inventory, ex:l11-item-five-factor-half-resolution, ex:l11-item-five-factor-half-words, ex:l11-item-five-factor-half-consequence ;
         cd:hasSource ex:l11-source-teaching ;
-        cd:narration "Start with the familiar four-factor generator. For five factors, keep the E level that matches the product of A through D. Check the five column sums and ten pair-product sums. Compare E with ABCD and AB with CDE side by side. Use resolution to describe which orders of effect may be aliased. Read AB as a row-wise product of the two factor columns. Multiply the rule by E to get ABCDE equal to the column of ones, I. The single rule generates only I and ABCDE. Exclude I, then count the five letters in ABCDE to obtain resolution V."@en ;
+        cd:narration "Start with the familiar four-factor generator. For five factors, keep the E level that matches the product of A through D. Check the five column sums and ten pair-product sums. Compare E with ABCD and AB with CDE side by side. Show that AB and CDE would have opposite signs at the omitted E level. With those runs gone, their contributions cannot be separated. Introduce resolution as a way to describe which orders of effect may be aliased. Read AB as a row-wise product of the two factor columns. Multiply the rule by E to get ABCDE equal to the column of ones, I. The single rule generates only I and ABCDE. Exclude I, then count the five letters in ABCDE to obtain resolution V."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
 

@@ -218,6 +218,30 @@ html:not(.print-pdf) .reveal .slides section[data-composition="main-aside-note"]
 @keyframes pcd-stage-table-highlight { from { background: transparent; } }
 
 @media (min-width: 740px) {
+  .reveal .slides .pcd-authored-stage:is(
+    :has(> .lead:first-child + .lead + table:last-child),
+    :has(> .lead:first-child + .formula-with-legend:last-child)
+  ) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    column-gap: clamp(.85rem, 3vw, 2.5rem);
+    align-items: start;
+  }
+  .reveal .slides .pcd-authored-stage:has(> .lead:first-child + .lead + table:last-child) > .lead {
+    grid-column: 1;
+    padding: .8rem 1rem;
+    font-size: 1.45rem;
+  }
+  .reveal .slides section[data-authored-stage-scene]
+    .pcd-authored-stage:has(> .lead:first-child + .lead + table:last-child) > table.data-table[data-component-kind] {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    table-layout: auto;
+    font-size: 1.4rem;
+  }
+  .reveal .slides section[data-authored-stage-scene]
+    .pcd-authored-stage:has(> .lead:first-child + .lead + table:last-child) > table.data-table[data-component-kind] :is(th, td, caption) {
+    padding-block: .9em;
+  }
   .reveal .slides section[data-authored-stage-scene]:has(.pcd-stage-checklist-card:nth-child(4))
     .pcd-stage-checklist-card:has(> figure.media-reference) {
     grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
@@ -321,6 +345,21 @@ html:not(.print-pdf) .reveal .slides section[data-composition="main-aside-note"]
   }
 }
 
+
+/* Adjacent comparison figures sit in their own row below the preceding content. */
+.reveal .slides .pcd-authored-stage:has(> figure + figure) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.reveal .slides .pcd-authored-stage:has(> figure + figure) > :not(figure) {
+  grid-column: 1 / -1;
+}
+.reveal .slides .pcd-authored-stage:has(> figure + figure) > figure :is(img, svg) {
+  max-height: 15rem;
+}
+.reveal .slides .pcd-authored-stage:has(> figure + figure) > figure > .media-caption {
+  font-size: clamp(.85rem, 1.8vw, 1.15rem);
+  text-align: center;
+}
 
 /* Staged slides evolve in place: fragment changes must never move or scroll the slide. */
 html:has(body.pcd-stage-lock-active),
