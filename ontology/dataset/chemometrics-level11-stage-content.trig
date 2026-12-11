@@ -1531,17 +1531,17 @@
 
   ex:l11-balance-rules-balance1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**3. Aim for balanced factor columns.** Eight low settings contribute −8 and eight high settings contribute +8. Signed deviations about the midpoint add to zero."@en .
 
-  ex:l11-design-checklist-rules0 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**1. Leave room to estimate noise.** Four runs and three fitted coefficients leave one residual degree of freedom.\n**2. Keep the columns linearly independent.** The squared two-level factor repeats the intercept. The original factor with −1 and +1 can be estimated separately."@en .
+  ex:l11-design-checklist-rules0 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**1. Leave room to estimate noise.** Four runs minus three fitted coefficients leave one residual degree of freedom."@en .
 
   ex:l11-design-checklist-independence0 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Repeated and independent patterns"@en ;
     cd:hasTableColumn ex:l11-design-checklist-independence0-c1, ex:l11-design-checklist-independence0-c2, ex:l11-design-checklist-independence0-c3 ;
     cd:hasTableRow ex:l11-design-checklist-independence0-r1, ex:l11-design-checklist-independence0-r2 .
 
-  ex:l11-design-checklist-independence0-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Intercept"@en .
+  ex:l11-design-checklist-independence0-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Intercept"@en ; cd:tableHighlightGroup 1 .
 
-  ex:l11-design-checklist-independence0-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Squared factor"@en .
+  ex:l11-design-checklist-independence0-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Squared factor"@en ; cd:tableHighlightGroup 1 .
 
-  ex:l11-design-checklist-independence0-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Original factor"@en .
+  ex:l11-design-checklist-independence0-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Original factor"@en ; cd:tableHighlightGroup 4 .
 
   ex:l11-design-checklist-independence0-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-design-checklist-independence0-r1-c1, ex:l11-design-checklist-independence0-r1-c2, ex:l11-design-checklist-independence0-r1-c3 .
 
@@ -1559,9 +1559,9 @@
 
   ex:l11-design-checklist-independence0-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
 
-  ex:l11-design-checklist-balance0 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**3. Aim for balanced factor columns.** Eight low settings contribute −8 and eight high settings contribute +8. Signed deviations about the midpoint add to zero."@en .
+  ex:l11-design-checklist-balance0 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**3. Balance the factor columns.** Eight low settings contribute −8 and eight high settings contribute +8. The sum is zero."@en .
 
-  ex:l11-design-checklist-rules1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**The first three checks still apply.** Keep residual degrees of freedom, independent columns and balanced factor totals."@en .
+  ex:l11-design-checklist-rules1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**2. Keep the columns linearly independent.** For a two-level factor, the squared column repeats the intercept. The original factor with −1 and +1 can be estimated separately."@en .
 
   ex:l11-design-checklist-pairs a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**4. Check orthogonality pair by pair.** Multiply row by row and add the products as a design check."@en .
 
@@ -4737,9 +4737,9 @@
 
   ex:l11-five-factor-half-zeros a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "The five column sums and all ten pair-product sums are zero."@en .
 
-  ex:l11-five-factor-half-word a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**A word names a product of coded factor columns.** Multiply both sides of the selection rule by E. Squaring a coded entry gives +1."@en .
+  ex:l11-five-factor-half-word a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**How do we get a defining word?** Multiply the selection rule E = ABCD by E, row by row. Every coded E entry squares to +1. So the word ABCDE is +1 in every retained run."@en .
 
-  ex:l11-five-factor-half-resolution a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**The shortest defining word is ABCDE, with five letters.** This is resolution V, written 2⁵⁻¹ with resolution V."@en .
+  ex:l11-five-factor-half-resolution a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Resolution counts the letters in the shortest nonempty defining word.** Ignore I. Here ABCDE is the only candidate, with five letters, so the design has resolution V."@en .
 
   ex:l11-five-factor-half-words a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Compare the half fractions"@en ;
     cd:hasTableColumn ex:l11-five-factor-half-words-c1, ex:l11-five-factor-half-words-c2, ex:l11-five-factor-half-words-c3, ex:l11-five-factor-half-words-c4, ex:l11-five-factor-half-words-c5 ;
@@ -4779,7 +4779,7 @@
 
   ex:l11-five-factor-half-words-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "E with ABCD"@en .
 
-  ex:l11-five-factor-half-consequence a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "At resolution V, main effects are clear of two-factor interactions. Two-factor interactions can alias with three-factor terms."@en .
+  ex:l11-five-factor-half-consequence a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**What can we estimate separately?** Here the main effects and two-factor interactions have distinct columns. They can still alias with higher-order terms. AB shares its column with CDE."@en .
 
   ex:l11-five-factor-quarter-build a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Use two selection rules to keep one quarter of the runs.** Five factors and two halvings give a 5−2 plan."@en .
 
@@ -5197,4 +5197,32 @@
 
   ex:l11-balance-rules-midpoint a cd:MediaAsset ; cd:authoredResource true ; cd:alternativeText "Two equal bars extend to opposite sides of the centre."@en ; dct:description "8 × (−1) = −8   •   midpoint 0   •   8 × (+1) = +8"@en ; cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/checklist-balance.svg"^^xsd:anyURI .
   ex:l11-balance-rules-rank a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**2. Keep the columns linearly independent.** For a two-level factor, the squared column repeats the intercept. The original factor with −1 and +1 can be estimated separately."@en .
+
+  ex:l11-five-factor-half-purpose a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**What does resolution tell us?** It tells us which orders of effect may share a column. Could a main effect hide a two-factor interaction? Can two different two-factor interactions be separated? Use resolution to judge what the reduced plan can tell you."@en .
+
+  ex:l11-five-factor-half-word-meaning a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**What is a word?** A word names a product of coded factor columns. AB means multiply A and B in each run. Its length is two. A defining word is special: its product keeps the same sign in every retained run."@en .
+
+  ex:l11-five-factor-half-find-words a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Which words do we have to check here?** With five factors there are 31 nonempty products of distinct factor columns. To find the defining words, use the selection rule instead of checking all 31. This fraction has one independent rule: use ABCDE once to get ABCDE, or twice to get I."@en .
+
+  ex:l11-five-factor-half-word-inventory a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Complete defining relation in this fraction: I = ABCDE"@en ;
+    cd:hasTableColumn ex:l11-five-factor-half-word-inventory-c1, ex:l11-five-factor-half-word-inventory-c2, ex:l11-five-factor-half-word-inventory-c3 ; cd:hasTableRow ex:l11-five-factor-half-word-inventory-r1, ex:l11-five-factor-half-word-inventory-r2, ex:l11-five-factor-half-word-inventory-r3, ex:l11-five-factor-half-word-inventory-r4 .
+  ex:l11-five-factor-half-word-inventory-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Word"@en .
+  ex:l11-five-factor-half-word-inventory-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Product in the retained runs"@en .
+  ex:l11-five-factor-half-word-inventory-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Counts toward resolution?"@en .
+  ex:l11-five-factor-half-word-inventory-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-half-word-inventory-r1-c1, ex:l11-five-factor-half-word-inventory-r1-c2, ex:l11-five-factor-half-word-inventory-r1-c3 .
+  ex:l11-five-factor-half-word-inventory-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "AB"@en .
+  ex:l11-five-factor-half-word-inventory-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "Both +1 and −1"@en .
+  ex:l11-five-factor-half-word-inventory-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "No · its sign varies"@en .
+  ex:l11-five-factor-half-word-inventory-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-half-word-inventory-r2-c1, ex:l11-five-factor-half-word-inventory-r2-c2, ex:l11-five-factor-half-word-inventory-r2-c3 .
+  ex:l11-five-factor-half-word-inventory-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "ABCD"@en .
+  ex:l11-five-factor-half-word-inventory-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "Both +1 and −1"@en .
+  ex:l11-five-factor-half-word-inventory-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "No · its sign varies"@en .
+  ex:l11-five-factor-half-word-inventory-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-five-factor-half-word-inventory-r3-c1, ex:l11-five-factor-half-word-inventory-r3-c2, ex:l11-five-factor-half-word-inventory-r3-c3 .
+  ex:l11-five-factor-half-word-inventory-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "I"@en .
+  ex:l11-five-factor-half-word-inventory-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1 in all 16 runs"@en .
+  ex:l11-five-factor-half-word-inventory-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "No · identity, zero letters"@en .
+  ex:l11-five-factor-half-word-inventory-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-five-factor-half-word-inventory-r4-c1, ex:l11-five-factor-half-word-inventory-r4-c2, ex:l11-five-factor-half-word-inventory-r4-c3 .
+  ex:l11-five-factor-half-word-inventory-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "ABCDE"@en .
+  ex:l11-five-factor-half-word-inventory-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1 in all 16 runs"@en .
+  ex:l11-five-factor-half-word-inventory-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "Yes · five letters"@en .
 }
