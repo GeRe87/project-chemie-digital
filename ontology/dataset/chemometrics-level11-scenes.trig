@@ -616,124 +616,56 @@
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
         cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-idea .
 
-    ex:l11-item-five-factor-half-compare a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-compare .
-
-    ex:l11-item-five-factor-half-selection a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-selection .
-
-    ex:l11-item-five-factor-half-runs a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-runs .
-
-    ex:l11-item-five-factor-half-zeros a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-zeros .
-
     ex:l11-item-five-factor-half-alias-intro a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 7 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-alias-intro .
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-alias-intro .
 
-    ex:l11-item-five-factor-half-alias-columns a cd:SceneItem ;
+    ex:l11-item-five-factor-half-aliases a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 8 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-alias-columns .
+        cd:position 4 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-aliases .
 
-    ex:l11-item-five-factor-half-purpose a cd:SceneItem ;
+    ex:l11-item-five-factor-half-planning-question a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 9 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-purpose .
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-planning-question .
 
-    ex:l11-item-five-factor-half-word-meaning a cd:SceneItem ;
+    ex:l11-item-five-factor-half-order-pattern a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 10 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-word-meaning .
+        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-order-pattern .
 
-    ex:l11-item-five-factor-half-resolution-example a cd:SceneItem ;
+    ex:l11-item-five-factor-half-levels a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 11 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-resolution-example .
-
-    ex:l11-item-five-factor-half-word-start a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 12 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-word-start .
+        cd:position 7 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-levels .
 
     ex:l11-item-five-factor-half-word-definition a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 13 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-word-definition .
+        cd:position 8 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-word-definition .
 
-    ex:l11-item-five-factor-half-word-example a cd:SceneItem ;
+    ex:l11-item-five-factor-half-four-word a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 9 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-four-word .
+
+    ex:l11-item-five-factor-half-four-signs a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 14 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-word-example .
+        cd:position 10 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-four-signs .
 
     ex:l11-item-five-factor-half-word a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 15 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-word .
+        cd:position 11 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-word .
 
     ex:l11-item-five-factor-half-half-word a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
-        cd:position 16 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-five-factor-half-half-word .
-
-    ex:l11-item-five-factor-half-split-ab-intro a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 17 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-split-ab-intro .
-
-    ex:l11-item-five-factor-half-split-ab-result a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 18 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-split-ab-result .
-
-    ex:l11-item-five-factor-half-split-ab a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 19 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-split-ab .
-
-    ex:l11-item-five-factor-half-split-ac-intro a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 20 ; cd:onlyAtStage 7 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-split-ac-intro .
-
-    ex:l11-item-five-factor-half-split-ac-result a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 21 ; cd:onlyAtStage 7 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-split-ac-result .
-
-    ex:l11-item-five-factor-half-split-ac a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 22 ; cd:onlyAtStage 7 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-split-ac .
-
-    ex:l11-item-five-factor-half-not-defining-intro a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 23 ; cd:onlyAtStage 8 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-not-defining-intro .
-
-    ex:l11-item-five-factor-half-not-defining-result a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 24 ; cd:onlyAtStage 8 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-not-defining-result .
-
-    ex:l11-item-five-factor-half-not-defining a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 25 ; cd:onlyAtStage 8 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-not-defining .
-
-    ex:l11-item-five-factor-half-find-words a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 26 ; cd:onlyAtStage 9 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-find-words .
-
-    ex:l11-item-five-factor-half-word-inventory a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 27 ; cd:onlyAtStage 9 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-word-inventory .
-
-    ex:l11-item-five-factor-half-resolution a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 28 ; cd:onlyAtStage 10 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-resolution .
-
-    ex:l11-item-five-factor-half-words a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 29 ; cd:onlyAtStage 10 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-words .
+        cd:position 12 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-five-factor-half-half-word .
 
     ex:l11-item-five-factor-half-consequence a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 30 ; cd:onlyAtStage 10 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-consequence .
+        cd:position 13 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-consequence .
 
     ex:l11-scene-five-factor-half a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-five-factor-half-heading, ex:l11-item-five-factor-half-idea, ex:l11-item-five-factor-half-compare, ex:l11-item-five-factor-half-selection, ex:l11-item-five-factor-half-runs, ex:l11-item-five-factor-half-zeros, ex:l11-item-five-factor-half-alias-intro, ex:l11-item-five-factor-half-alias-columns, ex:l11-item-five-factor-half-purpose, ex:l11-item-five-factor-half-word-meaning, ex:l11-item-five-factor-half-resolution-example, ex:l11-item-five-factor-half-word-start, ex:l11-item-five-factor-half-word-definition, ex:l11-item-five-factor-half-word-example, ex:l11-item-five-factor-half-word, ex:l11-item-five-factor-half-half-word, ex:l11-item-five-factor-half-split-ab-intro, ex:l11-item-five-factor-half-split-ab-result, ex:l11-item-five-factor-half-split-ab, ex:l11-item-five-factor-half-split-ac-intro, ex:l11-item-five-factor-half-split-ac-result, ex:l11-item-five-factor-half-split-ac, ex:l11-item-five-factor-half-not-defining-intro, ex:l11-item-five-factor-half-not-defining-result, ex:l11-item-five-factor-half-not-defining, ex:l11-item-five-factor-half-find-words, ex:l11-item-five-factor-half-word-inventory, ex:l11-item-five-factor-half-resolution, ex:l11-item-five-factor-half-words, ex:l11-item-five-factor-half-consequence ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:narration "Start with the familiar four-factor generator. For five factors, keep the E level that matches the product of A through D. Check the five column sums and ten pair-product sums. Compare E with ABCD and AB with CDE side by side. Compare two models for removal starting from 70 percent. Assign a coefficient of plus two to AB in one model and to CDE in the other. The retained runs give the same predictions in both cases. We can only estimate the sum of their coefficients. Resolution describes which kinds of effects can share a column. To determine it, find the shortest defining word and count its letters. Read AB as a two-letter word and use runs 1 and 2 to show that a word need not be constant. Multiply the rule by E to get ABCDE equal to the column of ones, I. Split ABCDE into AB and CDE, then into AC and BDE. Compare each pair of columns and explain why their coefficients cannot be separated. Contrast ABCD, which changes sign, with the constant ABCDE. The single rule generates only I and ABCDE. Exclude I, then count the five letters in ABCDE to obtain resolution V."@en ;
+        cd:hasSceneItem ex:l11-item-five-factor-half-heading, ex:l11-item-five-factor-half-idea, ex:l11-item-five-factor-half-alias-intro, ex:l11-item-five-factor-half-aliases, ex:l11-item-five-factor-half-planning-question, ex:l11-item-five-factor-half-order-pattern, ex:l11-item-five-factor-half-levels, ex:l11-item-five-factor-half-word-definition, ex:l11-item-five-factor-half-four-word, ex:l11-item-five-factor-half-four-signs, ex:l11-item-five-factor-half-word, ex:l11-item-five-factor-half-half-word, ex:l11-item-five-factor-half-consequence ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
+        cd:narration "Transfer the 4−1 rule to the 5−1 plan. Compare AB with CDE and ABC with DE. Introduce resolution as a way to flag which orders can share a column. Give factors letter names and multiply columns row by row. Use D squared to find ABCD in the 4−1 plan, then E squared to find ABCDE in the 5−1 plan."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
 
@@ -749,68 +681,48 @@
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
         cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-build .
 
-    ex:l11-item-five-factor-quarter-halvings a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-quarter-halvings .
-
-    ex:l11-item-five-factor-quarter-assign a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-assign .
-
-    ex:l11-item-five-factor-quarter-runs a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-quarter-runs .
-
-    ex:l11-item-five-factor-quarter-checks a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-checks .
-
     ex:l11-item-five-factor-quarter-alias-intro a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 7 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-alias-intro .
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-alias-intro .
 
     ex:l11-item-five-factor-quarter-alias-columns a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 8 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-quarter-alias-columns .
+        cd:position 4 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-quarter-alias-columns .
 
     ex:l11-item-five-factor-quarter-translate a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 9 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-translate .
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-translate .
 
     ex:l11-item-five-factor-quarter-quarter-words a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
-        cd:position 10 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-five-factor-quarter-quarter-words .
+        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-five-factor-quarter-quarter-words .
 
     ex:l11-item-five-factor-quarter-combine a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 11 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-combine .
+        cd:position 7 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-combine .
 
     ex:l11-item-five-factor-quarter-product a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
-        cd:position 12 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-five-factor-quarter-product .
-
-    ex:l11-item-five-factor-quarter-word-lengths a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 13 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-quarter-word-lengths .
+        cd:position 8 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-five-factor-quarter-product .
 
     ex:l11-item-five-factor-quarter-resolution a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 14 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-resolution .
+        cd:position 9 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-resolution .
 
-    ex:l11-item-five-factor-quarter-trade-off a cd:SceneItem ;
+    ex:l11-item-five-factor-quarter-word-lengths a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 15 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-quarter-trade-off .
+        cd:position 10 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-quarter-word-lengths .
 
-    ex:l11-item-five-factor-quarter-df a cd:SceneItem ;
+    ex:l11-item-five-factor-quarter-design-choice a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 16 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-df .
+        cd:position 11 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-quarter-design-choice .
 
     ex:l11-scene-five-factor-quarter a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-five-factor-quarter-heading, ex:l11-item-five-factor-quarter-build, ex:l11-item-five-factor-quarter-halvings, ex:l11-item-five-factor-quarter-assign, ex:l11-item-five-factor-quarter-runs, ex:l11-item-five-factor-quarter-checks, ex:l11-item-five-factor-quarter-alias-intro, ex:l11-item-five-factor-quarter-alias-columns, ex:l11-item-five-factor-quarter-translate, ex:l11-item-five-factor-quarter-quarter-words, ex:l11-item-five-factor-quarter-combine, ex:l11-item-five-factor-quarter-product, ex:l11-item-five-factor-quarter-word-lengths, ex:l11-item-five-factor-quarter-resolution, ex:l11-item-five-factor-quarter-trade-off, ex:l11-item-five-factor-quarter-df ;
-        cd:hasSource ex:l11-source-teaching ;
-        cd:narration "Apply two rules to keep eight rows from the full five-factor design. Use D equals AB and E equals AC. Translate the rules to the words ABD and ACE. Their product BCDE follows because the two A factors square to one. The shortest defining words have three letters, so the resolution is III. Compare with the resolution-V half fraction. Compare D with AB and E with AC row by row. The main-effects models leave ten or two residual degrees of freedom. Fitting every main effect and two-factor term in the 16-run half fraction leaves zero residual degrees of freedom."@en ;
+        cd:hasSceneItem ex:l11-item-five-factor-quarter-heading, ex:l11-item-five-factor-quarter-build, ex:l11-item-five-factor-quarter-alias-intro, ex:l11-item-five-factor-quarter-alias-columns, ex:l11-item-five-factor-quarter-translate, ex:l11-item-five-factor-quarter-quarter-words, ex:l11-item-five-factor-quarter-combine, ex:l11-item-five-factor-quarter-product, ex:l11-item-five-factor-quarter-resolution, ex:l11-item-five-factor-quarter-word-lengths, ex:l11-item-five-factor-quarter-design-choice ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
+        cd:narration "Use D equals AB and E equals AC to keep eight runs. Compare the alias columns. Convert both rules into defining words, then multiply them to find BCDE. Count the letters in ABD and ACE to get resolution III. Compare the model terms that the two plans can separate."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
 }

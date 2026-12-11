@@ -4471,499 +4471,11 @@
     cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ;
     cd:uri "/chemometrics/level11/three-factor-half-cube.svg"^^xsd:anyURI .
 
-  ex:l11-five-factor-half-idea a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Use the same construction with one more factor.** Five factors and one halving give a 5−1 plan."@en .
+  ex:l11-five-factor-quarter-build a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Select one quarter of the full plan.** Use D = AB and E = AC. Each rule halves the run count: 32 → 16 → 8."@en .
 
-  ex:l11-five-factor-half-compare a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Transfer the selection rule"@en ;
-    cd:hasTableColumn ex:l11-five-factor-half-compare-c1, ex:l11-five-factor-half-compare-c2, ex:l11-five-factor-half-compare-c3, ex:l11-five-factor-half-compare-c4 ;
-    cd:hasTableRow ex:l11-five-factor-half-compare-r1, ex:l11-five-factor-half-compare-r2 .
+  ex:l11-five-factor-quarter-translate a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Turn each rule into a defining word.** Multiply by D and by E, respectively. Their squares are the column of ones, I."@en .
 
-  ex:l11-five-factor-half-compare-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Factors"@en .
-
-  ex:l11-five-factor-half-compare-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Rule"@en .
-
-  ex:l11-five-factor-half-compare-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Full runs"@en .
-
-  ex:l11-five-factor-half-compare-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "Retained runs"@en .
-
-  ex:l11-five-factor-half-compare-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-half-compare-r1-c1, ex:l11-five-factor-half-compare-r1-c2, ex:l11-five-factor-half-compare-r1-c3, ex:l11-five-factor-half-compare-r1-c4 .
-
-  ex:l11-five-factor-half-compare-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
-
-  ex:l11-five-factor-half-compare-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "D follows the product of A, B and C"@en .
-
-  ex:l11-five-factor-half-compare-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "16"@en .
-
-  ex:l11-five-factor-half-compare-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "8"@en .
-
-  ex:l11-five-factor-half-compare-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-half-compare-r2-c1, ex:l11-five-factor-half-compare-r2-c2, ex:l11-five-factor-half-compare-r2-c3, ex:l11-five-factor-half-compare-r2-c4 .
-
-  ex:l11-five-factor-half-compare-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5"@en .
-
-  ex:l11-five-factor-half-compare-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "E follows the product of A, B, C and D"@en .
-
-  ex:l11-five-factor-half-compare-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "32"@en .
-
-  ex:l11-five-factor-half-compare-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "16"@en .
-
-  ex:l11-five-factor-half-selection a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Give E one level per A–B–C–D row.** The full plan offers E− and E+. Keep the setting equal to the product ABCD."@en .
-
-  ex:l11-five-factor-half-runs a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Sixteen retained runs"@en ;
-    cd:hasTableColumn ex:l11-five-factor-half-runs-c1, ex:l11-five-factor-half-runs-c2, ex:l11-five-factor-half-runs-c3, ex:l11-five-factor-half-runs-c4, ex:l11-five-factor-half-runs-c5, ex:l11-five-factor-half-runs-c6 ;
-    cd:hasTableRow ex:l11-five-factor-half-runs-r1, ex:l11-five-factor-half-runs-r2, ex:l11-five-factor-half-runs-r3, ex:l11-five-factor-half-runs-r4, ex:l11-five-factor-half-runs-r5, ex:l11-five-factor-half-runs-r6, ex:l11-five-factor-half-runs-r7, ex:l11-five-factor-half-runs-r8, ex:l11-five-factor-half-runs-r9, ex:l11-five-factor-half-runs-r10, ex:l11-five-factor-half-runs-r11, ex:l11-five-factor-half-runs-r12, ex:l11-five-factor-half-runs-r13, ex:l11-five-factor-half-runs-r14, ex:l11-five-factor-half-runs-r15, ex:l11-five-factor-half-runs-r16 .
-
-  ex:l11-five-factor-half-runs-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Row"@en .
-
-  ex:l11-five-factor-half-runs-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "A"@en .
-
-  ex:l11-five-factor-half-runs-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "B"@en .
-
-  ex:l11-five-factor-half-runs-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "C"@en .
-
-  ex:l11-five-factor-half-runs-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "D"@en .
-
-  ex:l11-five-factor-half-runs-c6 a cd:TableColumn ; cd:authoredResource true ; cd:position 6 ; skos:prefLabel "Keep E"@en ; cd:tableHighlightGroup 1 .
-
-  ex:l11-five-factor-half-runs-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-half-runs-r1-c1, ex:l11-five-factor-half-runs-r1-c2, ex:l11-five-factor-half-runs-r1-c3, ex:l11-five-factor-half-runs-r1-c4, ex:l11-five-factor-half-runs-r1-c5, ex:l11-five-factor-half-runs-r1-c6 .
-
-  ex:l11-five-factor-half-runs-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
-
-  ex:l11-five-factor-half-runs-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r1-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-half-runs-r2-c1, ex:l11-five-factor-half-runs-r2-c2, ex:l11-five-factor-half-runs-r2-c3, ex:l11-five-factor-half-runs-r2-c4, ex:l11-five-factor-half-runs-r2-c5, ex:l11-five-factor-half-runs-r2-c6 .
-
-  ex:l11-five-factor-half-runs-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "2"@en .
-
-  ex:l11-five-factor-half-runs-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r2-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-five-factor-half-runs-r3-c1, ex:l11-five-factor-half-runs-r3-c2, ex:l11-five-factor-half-runs-r3-c3, ex:l11-five-factor-half-runs-r3-c4, ex:l11-five-factor-half-runs-r3-c5, ex:l11-five-factor-half-runs-r3-c6 .
-
-  ex:l11-five-factor-half-runs-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3"@en .
-
-  ex:l11-five-factor-half-runs-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r3-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r3-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-five-factor-half-runs-r4-c1, ex:l11-five-factor-half-runs-r4-c2, ex:l11-five-factor-half-runs-r4-c3, ex:l11-five-factor-half-runs-r4-c4, ex:l11-five-factor-half-runs-r4-c5, ex:l11-five-factor-half-runs-r4-c6 .
-
-  ex:l11-five-factor-half-runs-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
-
-  ex:l11-five-factor-half-runs-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r4-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r4-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-five-factor-half-runs-r5-c1, ex:l11-five-factor-half-runs-r5-c2, ex:l11-five-factor-half-runs-r5-c3, ex:l11-five-factor-half-runs-r5-c4, ex:l11-five-factor-half-runs-r5-c5, ex:l11-five-factor-half-runs-r5-c6 .
-
-  ex:l11-five-factor-half-runs-r5-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5"@en .
-
-  ex:l11-five-factor-half-runs-r5-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r5-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r5-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r5-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r6 a cd:TableRow ; cd:authoredResource true ; cd:position 6 ; cd:hasTableCell ex:l11-five-factor-half-runs-r6-c1, ex:l11-five-factor-half-runs-r6-c2, ex:l11-five-factor-half-runs-r6-c3, ex:l11-five-factor-half-runs-r6-c4, ex:l11-five-factor-half-runs-r6-c5, ex:l11-five-factor-half-runs-r6-c6 .
-
-  ex:l11-five-factor-half-runs-r6-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "6"@en .
-
-  ex:l11-five-factor-half-runs-r6-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r6-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r6-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r6-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r6-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-five-factor-half-runs-r7-c1, ex:l11-five-factor-half-runs-r7-c2, ex:l11-five-factor-half-runs-r7-c3, ex:l11-five-factor-half-runs-r7-c4, ex:l11-five-factor-half-runs-r7-c5, ex:l11-five-factor-half-runs-r7-c6 .
-
-  ex:l11-five-factor-half-runs-r7-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "7"@en .
-
-  ex:l11-five-factor-half-runs-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r7-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r7-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r7-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r7-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-five-factor-half-runs-r8-c1, ex:l11-five-factor-half-runs-r8-c2, ex:l11-five-factor-half-runs-r8-c3, ex:l11-five-factor-half-runs-r8-c4, ex:l11-five-factor-half-runs-r8-c5, ex:l11-five-factor-half-runs-r8-c6 .
-
-  ex:l11-five-factor-half-runs-r8-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "8"@en .
-
-  ex:l11-five-factor-half-runs-r8-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r8-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r8-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r8-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r8-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r9 a cd:TableRow ; cd:authoredResource true ; cd:position 9 ; cd:hasTableCell ex:l11-five-factor-half-runs-r9-c1, ex:l11-five-factor-half-runs-r9-c2, ex:l11-five-factor-half-runs-r9-c3, ex:l11-five-factor-half-runs-r9-c4, ex:l11-five-factor-half-runs-r9-c5, ex:l11-five-factor-half-runs-r9-c6 .
-
-  ex:l11-five-factor-half-runs-r9-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "9"@en .
-
-  ex:l11-five-factor-half-runs-r9-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r9-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r9-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r9-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r9-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r10 a cd:TableRow ; cd:authoredResource true ; cd:position 10 ; cd:hasTableCell ex:l11-five-factor-half-runs-r10-c1, ex:l11-five-factor-half-runs-r10-c2, ex:l11-five-factor-half-runs-r10-c3, ex:l11-five-factor-half-runs-r10-c4, ex:l11-five-factor-half-runs-r10-c5, ex:l11-five-factor-half-runs-r10-c6 .
-
-  ex:l11-five-factor-half-runs-r10-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "10"@en .
-
-  ex:l11-five-factor-half-runs-r10-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r10-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r10-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r10-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r10-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r11 a cd:TableRow ; cd:authoredResource true ; cd:position 11 ; cd:hasTableCell ex:l11-five-factor-half-runs-r11-c1, ex:l11-five-factor-half-runs-r11-c2, ex:l11-five-factor-half-runs-r11-c3, ex:l11-five-factor-half-runs-r11-c4, ex:l11-five-factor-half-runs-r11-c5, ex:l11-five-factor-half-runs-r11-c6 .
-
-  ex:l11-five-factor-half-runs-r11-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "11"@en .
-
-  ex:l11-five-factor-half-runs-r11-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r11-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r11-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r11-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r11-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r12 a cd:TableRow ; cd:authoredResource true ; cd:position 12 ; cd:hasTableCell ex:l11-five-factor-half-runs-r12-c1, ex:l11-five-factor-half-runs-r12-c2, ex:l11-five-factor-half-runs-r12-c3, ex:l11-five-factor-half-runs-r12-c4, ex:l11-five-factor-half-runs-r12-c5, ex:l11-five-factor-half-runs-r12-c6 .
-
-  ex:l11-five-factor-half-runs-r12-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "12"@en .
-
-  ex:l11-five-factor-half-runs-r12-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r12-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r12-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r12-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r12-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r13 a cd:TableRow ; cd:authoredResource true ; cd:position 13 ; cd:hasTableCell ex:l11-five-factor-half-runs-r13-c1, ex:l11-five-factor-half-runs-r13-c2, ex:l11-five-factor-half-runs-r13-c3, ex:l11-five-factor-half-runs-r13-c4, ex:l11-five-factor-half-runs-r13-c5, ex:l11-five-factor-half-runs-r13-c6 .
-
-  ex:l11-five-factor-half-runs-r13-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "13"@en .
-
-  ex:l11-five-factor-half-runs-r13-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r13-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r13-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r13-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r13-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r14 a cd:TableRow ; cd:authoredResource true ; cd:position 14 ; cd:hasTableCell ex:l11-five-factor-half-runs-r14-c1, ex:l11-five-factor-half-runs-r14-c2, ex:l11-five-factor-half-runs-r14-c3, ex:l11-five-factor-half-runs-r14-c4, ex:l11-five-factor-half-runs-r14-c5, ex:l11-five-factor-half-runs-r14-c6 .
-
-  ex:l11-five-factor-half-runs-r14-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "14"@en .
-
-  ex:l11-five-factor-half-runs-r14-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r14-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r14-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r14-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r14-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r15 a cd:TableRow ; cd:authoredResource true ; cd:position 15 ; cd:hasTableCell ex:l11-five-factor-half-runs-r15-c1, ex:l11-five-factor-half-runs-r15-c2, ex:l11-five-factor-half-runs-r15-c3, ex:l11-five-factor-half-runs-r15-c4, ex:l11-five-factor-half-runs-r15-c5, ex:l11-five-factor-half-runs-r15-c6 .
-
-  ex:l11-five-factor-half-runs-r15-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "15"@en .
-
-  ex:l11-five-factor-half-runs-r15-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r15-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r15-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r15-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r15-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-half-runs-r16 a cd:TableRow ; cd:authoredResource true ; cd:position 16 ; cd:hasTableCell ex:l11-five-factor-half-runs-r16-c1, ex:l11-five-factor-half-runs-r16-c2, ex:l11-five-factor-half-runs-r16-c3, ex:l11-five-factor-half-runs-r16-c4, ex:l11-five-factor-half-runs-r16-c5, ex:l11-five-factor-half-runs-r16-c6 .
-
-  ex:l11-five-factor-half-runs-r16-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "16"@en .
-
-  ex:l11-five-factor-half-runs-r16-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r16-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r16-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r16-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-runs-r16-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-zeros a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "The five column sums and all ten pair-product sums are zero."@en .
-
-  ex:l11-five-factor-half-word a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Which word stays constant here?** Start with the rule E = ABCD. Multiply both sides by E. Every E value is either −1 or +1, so E² gives +1 in every row. That makes ABCDE a defining word."@en .
-
-  ex:l11-five-factor-half-resolution a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Resolution counts the letters in the shortest nonempty defining word.** Ignore I. Here ABCDE is the only candidate, with five letters, so the design has resolution V."@en .
-
-  ex:l11-five-factor-half-words a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Compare the half fractions"@en ;
-    cd:hasTableColumn ex:l11-five-factor-half-words-c1, ex:l11-five-factor-half-words-c2, ex:l11-five-factor-half-words-c3, ex:l11-five-factor-half-words-c4, ex:l11-five-factor-half-words-c5 ;
-    cd:hasTableRow ex:l11-five-factor-half-words-r1, ex:l11-five-factor-half-words-r2 .
-
-  ex:l11-five-factor-half-words-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Factors"@en .
-
-  ex:l11-five-factor-half-words-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Defining word"@en .
-
-  ex:l11-five-factor-half-words-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Length"@en .
-
-  ex:l11-five-factor-half-words-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "Resolution"@en .
-
-  ex:l11-five-factor-half-words-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "Example alias"@en .
-
-  ex:l11-five-factor-half-words-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-half-words-r1-c1, ex:l11-five-factor-half-words-r1-c2, ex:l11-five-factor-half-words-r1-c3, ex:l11-five-factor-half-words-r1-c4, ex:l11-five-factor-half-words-r1-c5 .
-
-  ex:l11-five-factor-half-words-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
-
-  ex:l11-five-factor-half-words-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "ABCD"@en .
-
-  ex:l11-five-factor-half-words-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "4"@en .
-
-  ex:l11-five-factor-half-words-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "IV"@en .
-
-  ex:l11-five-factor-half-words-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "D with ABC"@en .
-
-  ex:l11-five-factor-half-words-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-half-words-r2-c1, ex:l11-five-factor-half-words-r2-c2, ex:l11-five-factor-half-words-r2-c3, ex:l11-five-factor-half-words-r2-c4, ex:l11-five-factor-half-words-r2-c5 .
-
-  ex:l11-five-factor-half-words-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5"@en .
-
-  ex:l11-five-factor-half-words-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "ABCDE"@en .
-
-  ex:l11-five-factor-half-words-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "5"@en .
-
-  ex:l11-five-factor-half-words-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "V"@en .
-
-  ex:l11-five-factor-half-words-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "E with ABCD"@en .
-
-  ex:l11-five-factor-half-consequence a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**What can we estimate separately?** Here the main effects and two-factor interactions have distinct columns. They can still alias with higher-order terms. AB shares its column with CDE."@en .
-
-  ex:l11-five-factor-quarter-build a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Use two selection rules to keep one quarter of the runs.** Five factors and two halvings give a 5−2 plan."@en .
-
-  ex:l11-five-factor-quarter-halvings a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Start with the full five-factor plan"@en ;
-    cd:hasTableColumn ex:l11-five-factor-quarter-halvings-c1, ex:l11-five-factor-quarter-halvings-c2, ex:l11-five-factor-quarter-halvings-c3 ;
-    cd:hasTableRow ex:l11-five-factor-quarter-halvings-r1, ex:l11-five-factor-quarter-halvings-r2, ex:l11-five-factor-quarter-halvings-r3 .
-
-  ex:l11-five-factor-quarter-halvings-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Step"@en .
-
-  ex:l11-five-factor-quarter-halvings-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Rule"@en .
-
-  ex:l11-five-factor-quarter-halvings-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Runs"@en .
-
-  ex:l11-five-factor-quarter-halvings-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-quarter-halvings-r1-c1, ex:l11-five-factor-quarter-halvings-r1-c2, ex:l11-five-factor-quarter-halvings-r1-c3 .
-
-  ex:l11-five-factor-quarter-halvings-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Full plan"@en .
-
-  ex:l11-five-factor-quarter-halvings-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "A, B, C, D and E vary"@en .
-
-  ex:l11-five-factor-quarter-halvings-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "32"@en .
-
-  ex:l11-five-factor-quarter-halvings-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-quarter-halvings-r2-c1, ex:l11-five-factor-quarter-halvings-r2-c2, ex:l11-five-factor-quarter-halvings-r2-c3 .
-
-  ex:l11-five-factor-quarter-halvings-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "First halving"@en .
-
-  ex:l11-five-factor-quarter-halvings-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "D follows the product of A and B"@en .
-
-  ex:l11-five-factor-quarter-halvings-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "16"@en .
-
-  ex:l11-five-factor-quarter-halvings-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-five-factor-quarter-halvings-r3-c1, ex:l11-five-factor-quarter-halvings-r3-c2, ex:l11-five-factor-quarter-halvings-r3-c3 .
-
-  ex:l11-five-factor-quarter-halvings-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Second halving"@en .
-
-  ex:l11-five-factor-quarter-halvings-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "E also follows the product of A and C"@en .
-
-  ex:l11-five-factor-quarter-halvings-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "8"@en .
-
-  ex:l11-five-factor-quarter-assign a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Start with every A–B–C setting.** The rules assign D and E to each row."@en .
-
-  ex:l11-five-factor-quarter-runs a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Eight retained runs"@en ;
-    cd:hasTableColumn ex:l11-five-factor-quarter-runs-c1, ex:l11-five-factor-quarter-runs-c2, ex:l11-five-factor-quarter-runs-c3, ex:l11-five-factor-quarter-runs-c4, ex:l11-five-factor-quarter-runs-c5, ex:l11-five-factor-quarter-runs-c6 ;
-    cd:hasTableRow ex:l11-five-factor-quarter-runs-r1, ex:l11-five-factor-quarter-runs-r2, ex:l11-five-factor-quarter-runs-r3, ex:l11-five-factor-quarter-runs-r4, ex:l11-five-factor-quarter-runs-r5, ex:l11-five-factor-quarter-runs-r6, ex:l11-five-factor-quarter-runs-r7, ex:l11-five-factor-quarter-runs-r8 .
-
-  ex:l11-five-factor-quarter-runs-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
-
-  ex:l11-five-factor-quarter-runs-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "A"@en .
-
-  ex:l11-five-factor-quarter-runs-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "B"@en .
-
-  ex:l11-five-factor-quarter-runs-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "C"@en .
-
-  ex:l11-five-factor-quarter-runs-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "D from AB"@en ; cd:tableHighlightGroup 1 .
-
-  ex:l11-five-factor-quarter-runs-c6 a cd:TableColumn ; cd:authoredResource true ; cd:position 6 ; skos:prefLabel "E from AC"@en ; cd:tableHighlightGroup 2 .
-
-  ex:l11-five-factor-quarter-runs-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-quarter-runs-r1-c1, ex:l11-five-factor-quarter-runs-r1-c2, ex:l11-five-factor-quarter-runs-r1-c3, ex:l11-five-factor-quarter-runs-r1-c4, ex:l11-five-factor-quarter-runs-r1-c5, ex:l11-five-factor-quarter-runs-r1-c6 .
-
-  ex:l11-five-factor-quarter-runs-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
-
-  ex:l11-five-factor-quarter-runs-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r1-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-quarter-runs-r2-c1, ex:l11-five-factor-quarter-runs-r2-c2, ex:l11-five-factor-quarter-runs-r2-c3, ex:l11-five-factor-quarter-runs-r2-c4, ex:l11-five-factor-quarter-runs-r2-c5, ex:l11-five-factor-quarter-runs-r2-c6 .
-
-  ex:l11-five-factor-quarter-runs-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "2"@en .
-
-  ex:l11-five-factor-quarter-runs-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r2-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-five-factor-quarter-runs-r3-c1, ex:l11-five-factor-quarter-runs-r3-c2, ex:l11-five-factor-quarter-runs-r3-c3, ex:l11-five-factor-quarter-runs-r3-c4, ex:l11-five-factor-quarter-runs-r3-c5, ex:l11-five-factor-quarter-runs-r3-c6 .
-
-  ex:l11-five-factor-quarter-runs-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3"@en .
-
-  ex:l11-five-factor-quarter-runs-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r3-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r3-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-five-factor-quarter-runs-r4-c1, ex:l11-five-factor-quarter-runs-r4-c2, ex:l11-five-factor-quarter-runs-r4-c3, ex:l11-five-factor-quarter-runs-r4-c4, ex:l11-five-factor-quarter-runs-r4-c5, ex:l11-five-factor-quarter-runs-r4-c6 .
-
-  ex:l11-five-factor-quarter-runs-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
-
-  ex:l11-five-factor-quarter-runs-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r4-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r4-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-five-factor-quarter-runs-r5-c1, ex:l11-five-factor-quarter-runs-r5-c2, ex:l11-five-factor-quarter-runs-r5-c3, ex:l11-five-factor-quarter-runs-r5-c4, ex:l11-five-factor-quarter-runs-r5-c5, ex:l11-five-factor-quarter-runs-r5-c6 .
-
-  ex:l11-five-factor-quarter-runs-r5-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5"@en .
-
-  ex:l11-five-factor-quarter-runs-r5-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r5-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r5-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r5-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r6 a cd:TableRow ; cd:authoredResource true ; cd:position 6 ; cd:hasTableCell ex:l11-five-factor-quarter-runs-r6-c1, ex:l11-five-factor-quarter-runs-r6-c2, ex:l11-five-factor-quarter-runs-r6-c3, ex:l11-five-factor-quarter-runs-r6-c4, ex:l11-five-factor-quarter-runs-r6-c5, ex:l11-five-factor-quarter-runs-r6-c6 .
-
-  ex:l11-five-factor-quarter-runs-r6-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "6"@en .
-
-  ex:l11-five-factor-quarter-runs-r6-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r6-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r6-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r6-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r6-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-five-factor-quarter-runs-r7-c1, ex:l11-five-factor-quarter-runs-r7-c2, ex:l11-five-factor-quarter-runs-r7-c3, ex:l11-five-factor-quarter-runs-r7-c4, ex:l11-five-factor-quarter-runs-r7-c5, ex:l11-five-factor-quarter-runs-r7-c6 .
-
-  ex:l11-five-factor-quarter-runs-r7-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "7"@en .
-
-  ex:l11-five-factor-quarter-runs-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r7-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r7-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r7-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r7-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
-
-  ex:l11-five-factor-quarter-runs-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-five-factor-quarter-runs-r8-c1, ex:l11-five-factor-quarter-runs-r8-c2, ex:l11-five-factor-quarter-runs-r8-c3, ex:l11-five-factor-quarter-runs-r8-c4, ex:l11-five-factor-quarter-runs-r8-c5, ex:l11-five-factor-quarter-runs-r8-c6 .
-
-  ex:l11-five-factor-quarter-runs-r8-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "8"@en .
-
-  ex:l11-five-factor-quarter-runs-r8-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r8-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r8-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r8-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-runs-r8-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-quarter-checks a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "Five column sums and ten main-effect pair-product sums are zero. Next, compare main-effect columns with interaction columns."@en .
-
-  ex:l11-five-factor-quarter-translate a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Turn each selection rule into a defining word.** Multiply by the factor on the left. Its squared column gives the column of ones."@en .
-
-  ex:l11-five-factor-quarter-combine a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Both defining words are columns of +1 values.** Multiply them and group repeated letters. The two A factors disappear because their square is I."@en .
+  ex:l11-five-factor-quarter-combine a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Combine the two words.** ABD and ACE are both +1 in every row. Their product is also +1 and the two A factors cancel."@en .
 
   ex:l11-five-factor-quarter-word-lengths a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "All nonempty defining words"@en ;
     cd:hasTableColumn ex:l11-five-factor-quarter-word-lengths-c1, ex:l11-five-factor-quarter-word-lengths-c2 ;
@@ -4991,136 +4503,7 @@
 
   ex:l11-five-factor-quarter-word-lengths-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "4"@en .
 
-  ex:l11-five-factor-quarter-resolution a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**The shortest defining words have three letters.** This is resolution III for the 2⁵⁻² fraction. Some main effects share a column with two-factor terms."@en .
-
-  ex:l11-five-factor-quarter-trade-off a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Compare the two plans"@en ;
-    cd:hasTableColumn ex:l11-five-factor-quarter-trade-off-c1, ex:l11-five-factor-quarter-trade-off-c2, ex:l11-five-factor-quarter-trade-off-c3, ex:l11-five-factor-quarter-trade-off-c4, ex:l11-five-factor-quarter-trade-off-c5 ;
-    cd:hasTableRow ex:l11-five-factor-quarter-trade-off-r1, ex:l11-five-factor-quarter-trade-off-r2 .
-  ex:l11-five-factor-quarter-trade-off-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Plan"@en .
-  ex:l11-five-factor-quarter-trade-off-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Runs"@en .
-  ex:l11-five-factor-quarter-trade-off-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Resolution"@en .
-  ex:l11-five-factor-quarter-trade-off-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "Main effects and two-factor terms"@en .
-  ex:l11-five-factor-quarter-trade-off-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "Residual df · main-effects fit"@en .
-  ex:l11-five-factor-quarter-trade-off-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-quarter-trade-off-r1-c1, ex:l11-five-factor-quarter-trade-off-r1-c2, ex:l11-five-factor-quarter-trade-off-r1-c3, ex:l11-five-factor-quarter-trade-off-r1-c4, ex:l11-five-factor-quarter-trade-off-r1-c5 .
-  ex:l11-five-factor-quarter-trade-off-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5−1"@en .
-  ex:l11-five-factor-quarter-trade-off-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "16"@en .
-  ex:l11-five-factor-quarter-trade-off-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "V"@en .
-  ex:l11-five-factor-quarter-trade-off-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "Separate, assuming higher-order effects are negligible"@en .
-  ex:l11-five-factor-quarter-trade-off-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "16 − 6 = 10"@en .
-  ex:l11-five-factor-quarter-trade-off-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-quarter-trade-off-r2-c1, ex:l11-five-factor-quarter-trade-off-r2-c2, ex:l11-five-factor-quarter-trade-off-r2-c3, ex:l11-five-factor-quarter-trade-off-r2-c4, ex:l11-five-factor-quarter-trade-off-r2-c5 .
-  ex:l11-five-factor-quarter-trade-off-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5−2"@en .
-  ex:l11-five-factor-quarter-trade-off-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "8"@en .
-  ex:l11-five-factor-quarter-trade-off-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "III"@en .
-  ex:l11-five-factor-quarter-trade-off-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "Some main effects share columns with two-factor terms"@en .
-  ex:l11-five-factor-quarter-trade-off-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "8 − 6 = 2"@en .
-
-
-  ex:l11-five-factor-half-alias-columns a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Same signs across all 16 retained runs"@en ;
-    cd:hasTableColumn ex:l11-five-factor-half-alias-columns-c1, ex:l11-five-factor-half-alias-columns-c2, ex:l11-five-factor-half-alias-columns-c3, ex:l11-five-factor-half-alias-columns-c4, ex:l11-five-factor-half-alias-columns-c5 ;
-    cd:hasTableRow ex:l11-five-factor-half-alias-columns-r1, ex:l11-five-factor-half-alias-columns-r2, ex:l11-five-factor-half-alias-columns-r3, ex:l11-five-factor-half-alias-columns-r4, ex:l11-five-factor-half-alias-columns-r5, ex:l11-five-factor-half-alias-columns-r6, ex:l11-five-factor-half-alias-columns-r7, ex:l11-five-factor-half-alias-columns-r8, ex:l11-five-factor-half-alias-columns-r9, ex:l11-five-factor-half-alias-columns-r10, ex:l11-five-factor-half-alias-columns-r11, ex:l11-five-factor-half-alias-columns-r12, ex:l11-five-factor-half-alias-columns-r13, ex:l11-five-factor-half-alias-columns-r14, ex:l11-five-factor-half-alias-columns-r15, ex:l11-five-factor-half-alias-columns-r16 .
-  ex:l11-five-factor-half-alias-columns-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
-  ex:l11-five-factor-half-alias-columns-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "E"@en ; cd:tableHighlightGroup 1 .
-  ex:l11-five-factor-half-alias-columns-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "ABCD"@en ; cd:tableHighlightGroup 1 .
-  ex:l11-five-factor-half-alias-columns-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "AB"@en ; cd:tableHighlightGroup 2 .
-  ex:l11-five-factor-half-alias-columns-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "CDE"@en ; cd:tableHighlightGroup 2 .
-  ex:l11-five-factor-half-alias-columns-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r1-c1, ex:l11-five-factor-half-alias-columns-r1-c2, ex:l11-five-factor-half-alias-columns-r1-c3, ex:l11-five-factor-half-alias-columns-r1-c4, ex:l11-five-factor-half-alias-columns-r1-c5 .
-  ex:l11-five-factor-half-alias-columns-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
-  ex:l11-five-factor-half-alias-columns-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r2-c1, ex:l11-five-factor-half-alias-columns-r2-c2, ex:l11-five-factor-half-alias-columns-r2-c3, ex:l11-five-factor-half-alias-columns-r2-c4, ex:l11-five-factor-half-alias-columns-r2-c5 .
-  ex:l11-five-factor-half-alias-columns-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "2"@en .
-  ex:l11-five-factor-half-alias-columns-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r3-c1, ex:l11-five-factor-half-alias-columns-r3-c2, ex:l11-five-factor-half-alias-columns-r3-c3, ex:l11-five-factor-half-alias-columns-r3-c4, ex:l11-five-factor-half-alias-columns-r3-c5 .
-  ex:l11-five-factor-half-alias-columns-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3"@en .
-  ex:l11-five-factor-half-alias-columns-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r3-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r4-c1, ex:l11-five-factor-half-alias-columns-r4-c2, ex:l11-five-factor-half-alias-columns-r4-c3, ex:l11-five-factor-half-alias-columns-r4-c4, ex:l11-five-factor-half-alias-columns-r4-c5 .
-  ex:l11-five-factor-half-alias-columns-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
-  ex:l11-five-factor-half-alias-columns-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r4-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r5-c1, ex:l11-five-factor-half-alias-columns-r5-c2, ex:l11-five-factor-half-alias-columns-r5-c3, ex:l11-five-factor-half-alias-columns-r5-c4, ex:l11-five-factor-half-alias-columns-r5-c5 .
-  ex:l11-five-factor-half-alias-columns-r5-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5"@en .
-  ex:l11-five-factor-half-alias-columns-r5-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r5-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r5-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r6 a cd:TableRow ; cd:authoredResource true ; cd:position 6 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r6-c1, ex:l11-five-factor-half-alias-columns-r6-c2, ex:l11-five-factor-half-alias-columns-r6-c3, ex:l11-five-factor-half-alias-columns-r6-c4, ex:l11-five-factor-half-alias-columns-r6-c5 .
-  ex:l11-five-factor-half-alias-columns-r6-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "6"@en .
-  ex:l11-five-factor-half-alias-columns-r6-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r6-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r6-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r6-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r7-c1, ex:l11-five-factor-half-alias-columns-r7-c2, ex:l11-five-factor-half-alias-columns-r7-c3, ex:l11-five-factor-half-alias-columns-r7-c4, ex:l11-five-factor-half-alias-columns-r7-c5 .
-  ex:l11-five-factor-half-alias-columns-r7-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "7"@en .
-  ex:l11-five-factor-half-alias-columns-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r7-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r7-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r7-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r8-c1, ex:l11-five-factor-half-alias-columns-r8-c2, ex:l11-five-factor-half-alias-columns-r8-c3, ex:l11-five-factor-half-alias-columns-r8-c4, ex:l11-five-factor-half-alias-columns-r8-c5 .
-  ex:l11-five-factor-half-alias-columns-r8-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "8"@en .
-  ex:l11-five-factor-half-alias-columns-r8-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r8-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r8-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r8-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r9 a cd:TableRow ; cd:authoredResource true ; cd:position 9 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r9-c1, ex:l11-five-factor-half-alias-columns-r9-c2, ex:l11-five-factor-half-alias-columns-r9-c3, ex:l11-five-factor-half-alias-columns-r9-c4, ex:l11-five-factor-half-alias-columns-r9-c5 .
-  ex:l11-five-factor-half-alias-columns-r9-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "9"@en .
-  ex:l11-five-factor-half-alias-columns-r9-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r9-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r9-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r9-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r10 a cd:TableRow ; cd:authoredResource true ; cd:position 10 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r10-c1, ex:l11-five-factor-half-alias-columns-r10-c2, ex:l11-five-factor-half-alias-columns-r10-c3, ex:l11-five-factor-half-alias-columns-r10-c4, ex:l11-five-factor-half-alias-columns-r10-c5 .
-  ex:l11-five-factor-half-alias-columns-r10-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "10"@en .
-  ex:l11-five-factor-half-alias-columns-r10-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r10-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r10-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r10-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r11 a cd:TableRow ; cd:authoredResource true ; cd:position 11 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r11-c1, ex:l11-five-factor-half-alias-columns-r11-c2, ex:l11-five-factor-half-alias-columns-r11-c3, ex:l11-five-factor-half-alias-columns-r11-c4, ex:l11-five-factor-half-alias-columns-r11-c5 .
-  ex:l11-five-factor-half-alias-columns-r11-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "11"@en .
-  ex:l11-five-factor-half-alias-columns-r11-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r11-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r11-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r11-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r12 a cd:TableRow ; cd:authoredResource true ; cd:position 12 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r12-c1, ex:l11-five-factor-half-alias-columns-r12-c2, ex:l11-five-factor-half-alias-columns-r12-c3, ex:l11-five-factor-half-alias-columns-r12-c4, ex:l11-five-factor-half-alias-columns-r12-c5 .
-  ex:l11-five-factor-half-alias-columns-r12-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "12"@en .
-  ex:l11-five-factor-half-alias-columns-r12-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r12-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r12-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r12-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r13 a cd:TableRow ; cd:authoredResource true ; cd:position 13 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r13-c1, ex:l11-five-factor-half-alias-columns-r13-c2, ex:l11-five-factor-half-alias-columns-r13-c3, ex:l11-five-factor-half-alias-columns-r13-c4, ex:l11-five-factor-half-alias-columns-r13-c5 .
-  ex:l11-five-factor-half-alias-columns-r13-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "13"@en .
-  ex:l11-five-factor-half-alias-columns-r13-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r13-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r13-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r13-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r14 a cd:TableRow ; cd:authoredResource true ; cd:position 14 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r14-c1, ex:l11-five-factor-half-alias-columns-r14-c2, ex:l11-five-factor-half-alias-columns-r14-c3, ex:l11-five-factor-half-alias-columns-r14-c4, ex:l11-five-factor-half-alias-columns-r14-c5 .
-  ex:l11-five-factor-half-alias-columns-r14-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "14"@en .
-  ex:l11-five-factor-half-alias-columns-r14-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r14-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r14-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r14-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r15 a cd:TableRow ; cd:authoredResource true ; cd:position 15 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r15-c1, ex:l11-five-factor-half-alias-columns-r15-c2, ex:l11-five-factor-half-alias-columns-r15-c3, ex:l11-five-factor-half-alias-columns-r15-c4, ex:l11-five-factor-half-alias-columns-r15-c5 .
-  ex:l11-five-factor-half-alias-columns-r15-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "15"@en .
-  ex:l11-five-factor-half-alias-columns-r15-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r15-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r15-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r15-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-alias-columns-r16 a cd:TableRow ; cd:authoredResource true ; cd:position 16 ; cd:hasTableCell ex:l11-five-factor-half-alias-columns-r16-c1, ex:l11-five-factor-half-alias-columns-r16-c2, ex:l11-five-factor-half-alias-columns-r16-c3, ex:l11-five-factor-half-alias-columns-r16-c4, ex:l11-five-factor-half-alias-columns-r16-c5 .
-  ex:l11-five-factor-half-alias-columns-r16-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "16"@en .
-  ex:l11-five-factor-half-alias-columns-r16-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r16-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r16-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-alias-columns-r16-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
-
-  ex:l11-five-factor-half-alias-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Compare the signs row by row.** The rules make E and ABCD identical. AB and CDE also have the same signs, so a fit cannot separate the effects within either pair."@en .
+  ex:l11-five-factor-quarter-resolution a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Three letters give resolution III.** ABD and ACE are the shortest words. Splitting ABD as D × AB explains the overlap between a main effect and a two-factor interaction."@en .
 
   ex:l11-five-factor-quarter-alias-columns a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Same signs across all 8 retained runs"@en ;
     cd:hasTableColumn ex:l11-five-factor-quarter-alias-columns-c1, ex:l11-five-factor-quarter-alias-columns-c2, ex:l11-five-factor-quarter-alias-columns-c3, ex:l11-five-factor-quarter-alias-columns-c4, ex:l11-five-factor-quarter-alias-columns-c5 ;
@@ -5179,9 +4562,7 @@
   ex:l11-five-factor-quarter-alias-columns-r8-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
   ex:l11-five-factor-quarter-alias-columns-r8-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
 
-  ex:l11-five-factor-quarter-alias-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**The main-effect columns can be orthogonal and still have aliases.** D and AB have the same signs in every run. E and AC do too. A main-effects fit puts any AB contribution into the estimated D coefficient."@en .
-
-  ex:l11-five-factor-quarter-df a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Degrees of freedom depend on the fit.** The half fraction can fit the intercept, five main effects and ten two-factor terms together. The 16 fitted coefficients use all 16 runs, leaving 0 residual df. The main-effects fits leave 10 and 2 residual df, respectively. Neither set of corners has replicated settings for pure error."@en .
+  ex:l11-five-factor-quarter-alias-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Check what the regression can separate.** D shares a column with AB, and E shares one with AC. A main-effects fit can absorb those interactions into the fitted main effects."@en .
 
   ex:l11-fraction-summary-budget-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Back at the reactor.** Keep eight corners from the four-factor plan and retain the three independent centre runs for the curvature check and a first estimate of repeatability."@en .
 
@@ -5210,153 +4591,93 @@
   ex:l11-balance-rules-midpoint a cd:MediaAsset ; cd:authoredResource true ; cd:alternativeText "Two equal bars extend to opposite sides of the centre."@en ; dct:description "8 × (−1) = −8   •   midpoint 0   •   8 × (+1) = +8"@en ; cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/checklist-balance.svg"^^xsd:anyURI .
   ex:l11-balance-rules-rank a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**2. Keep the columns linearly independent.** For a two-level factor, the squared column repeats the intercept. The original factor with −1 and +1 can be estimated separately."@en .
 
-  ex:l11-five-factor-half-purpose a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Which interaction is responsible?** Imagine the reactor starts at 70% removal. Give the two-factor term AB a coefficient of +2 percentage points in one model. Give the three-factor term CDE the same coefficient in the other."@en .
+  ex:l11-five-factor-half-idea a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Use the 4−1 idea again.** Before, D = ABC. Now keep the E setting that satisfies E = ABCD. That leaves 16 of the 32 runs."@en .
 
-  ex:l11-five-factor-half-word-meaning a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Same predictions in all 16 runs.** AB and CDE have the same sign in every retained run. The data can estimate only the sum of their coefficients. **Resolution** tells us which kinds of effects can share a column."@en .
+  ex:l11-five-factor-half-alias-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Different effects, identical columns.** AB matches CDE and ABC matches DE in every retained run. The regression can estimate only the sum of the coefficients within each pair."@en .
 
-  ex:l11-five-factor-half-split-ab-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Split ABCDE into AB and CDE.** In every retained run, (AB) × (CDE) = +1. Two coded signs multiply to +1 when they are equal."@en .
-  ex:l11-five-factor-half-split-ab-result a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**AB and CDE have identical columns.** The regression can estimate only the sum of their coefficients."@en .
-  ex:l11-five-factor-half-split-ab a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "AB │ CDE"@en ;
-    cd:hasTableColumn ex:l11-five-factor-half-split-ab-c1, ex:l11-five-factor-half-split-ab-c2, ex:l11-five-factor-half-split-ab-c3, ex:l11-five-factor-half-split-ab-c4 ; cd:hasTableRow ex:l11-five-factor-half-split-ab-r1, ex:l11-five-factor-half-split-ab-r2, ex:l11-five-factor-half-split-ab-r3, ex:l11-five-factor-half-split-ab-r4 .
-  ex:l11-five-factor-half-split-ab-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
-  ex:l11-five-factor-half-split-ab-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "AB"@en ; cd:tableHighlightGroup 1 .
-  ex:l11-five-factor-half-split-ab-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "CDE"@en ; cd:tableHighlightGroup 1 .
-  ex:l11-five-factor-half-split-ab-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "ABCDE"@en .
-  ex:l11-five-factor-half-split-ab-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-half-split-ab-r1-c1, ex:l11-five-factor-half-split-ab-r1-c2, ex:l11-five-factor-half-split-ab-r1-c3, ex:l11-five-factor-half-split-ab-r1-c4 .
-  ex:l11-five-factor-half-split-ab-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
-  ex:l11-five-factor-half-split-ab-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-split-ab-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-split-ab-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-split-ab-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-half-split-ab-r2-c1, ex:l11-five-factor-half-split-ab-r2-c2, ex:l11-five-factor-half-split-ab-r2-c3, ex:l11-five-factor-half-split-ab-r2-c4 .
-  ex:l11-five-factor-half-split-ab-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "2"@en .
-  ex:l11-five-factor-half-split-ab-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-split-ab-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-split-ab-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-split-ab-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-five-factor-half-split-ab-r3-c1, ex:l11-five-factor-half-split-ab-r3-c2, ex:l11-five-factor-half-split-ab-r3-c3, ex:l11-five-factor-half-split-ab-r3-c4 .
-  ex:l11-five-factor-half-split-ab-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3"@en .
-  ex:l11-five-factor-half-split-ab-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-split-ab-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-split-ab-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-split-ab-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-five-factor-half-split-ab-r4-c1, ex:l11-five-factor-half-split-ab-r4-c2, ex:l11-five-factor-half-split-ab-r4-c3, ex:l11-five-factor-half-split-ab-r4-c4 .
-  ex:l11-five-factor-half-split-ab-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
-  ex:l11-five-factor-half-split-ab-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-split-ab-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-split-ab-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-aliases a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "First four runs of the 5−1 plan"@en ;
+    cd:hasTableColumn ex:l11-five-factor-half-aliases-c1, ex:l11-five-factor-half-aliases-c2, ex:l11-five-factor-half-aliases-c3, ex:l11-five-factor-half-aliases-c4, ex:l11-five-factor-half-aliases-c5 ; cd:hasTableRow ex:l11-five-factor-half-aliases-r1, ex:l11-five-factor-half-aliases-r2, ex:l11-five-factor-half-aliases-r3, ex:l11-five-factor-half-aliases-r4 .
+  ex:l11-five-factor-half-aliases-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
+  ex:l11-five-factor-half-aliases-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "AB"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-five-factor-half-aliases-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "CDE"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-five-factor-half-aliases-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "ABC"@en ; cd:tableHighlightGroup 2 .
+  ex:l11-five-factor-half-aliases-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "DE"@en ; cd:tableHighlightGroup 2 .
+  ex:l11-five-factor-half-aliases-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-half-aliases-r1-c1, ex:l11-five-factor-half-aliases-r1-c2, ex:l11-five-factor-half-aliases-r1-c3, ex:l11-five-factor-half-aliases-r1-c4, ex:l11-five-factor-half-aliases-r1-c5 .
+  ex:l11-five-factor-half-aliases-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
+  ex:l11-five-factor-half-aliases-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-aliases-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-aliases-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-aliases-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-aliases-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-half-aliases-r2-c1, ex:l11-five-factor-half-aliases-r2-c2, ex:l11-five-factor-half-aliases-r2-c3, ex:l11-five-factor-half-aliases-r2-c4, ex:l11-five-factor-half-aliases-r2-c5 .
+  ex:l11-five-factor-half-aliases-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "2"@en .
+  ex:l11-five-factor-half-aliases-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-aliases-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-aliases-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-aliases-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-aliases-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-five-factor-half-aliases-r3-c1, ex:l11-five-factor-half-aliases-r3-c2, ex:l11-five-factor-half-aliases-r3-c3, ex:l11-five-factor-half-aliases-r3-c4, ex:l11-five-factor-half-aliases-r3-c5 .
+  ex:l11-five-factor-half-aliases-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3"@en .
+  ex:l11-five-factor-half-aliases-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-aliases-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-aliases-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-aliases-r3-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-aliases-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-five-factor-half-aliases-r4-c1, ex:l11-five-factor-half-aliases-r4-c2, ex:l11-five-factor-half-aliases-r4-c3, ex:l11-five-factor-half-aliases-r4-c4, ex:l11-five-factor-half-aliases-r4-c5 .
+  ex:l11-five-factor-half-aliases-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
+  ex:l11-five-factor-half-aliases-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-aliases-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-aliases-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-aliases-r4-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
 
-  ex:l11-five-factor-half-split-ac-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Split the same word into AC and BDE.** Rearrange ABCDE as AC × BDE. The product still equals +1 in every retained run."@en .
-  ex:l11-five-factor-half-split-ac-result a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**AC and BDE are another alias pair.** Their columns match down every row, so their coefficients cannot be estimated separately."@en .
-  ex:l11-five-factor-half-split-ac a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "AC │ BDE"@en ;
-    cd:hasTableColumn ex:l11-five-factor-half-split-ac-c1, ex:l11-five-factor-half-split-ac-c2, ex:l11-five-factor-half-split-ac-c3, ex:l11-five-factor-half-split-ac-c4 ; cd:hasTableRow ex:l11-five-factor-half-split-ac-r1, ex:l11-five-factor-half-split-ac-r2, ex:l11-five-factor-half-split-ac-r3, ex:l11-five-factor-half-split-ac-r4 .
-  ex:l11-five-factor-half-split-ac-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
-  ex:l11-five-factor-half-split-ac-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "AC"@en ; cd:tableHighlightGroup 1 .
-  ex:l11-five-factor-half-split-ac-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "BDE"@en ; cd:tableHighlightGroup 1 .
-  ex:l11-five-factor-half-split-ac-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "ABCDE"@en .
-  ex:l11-five-factor-half-split-ac-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-half-split-ac-r1-c1, ex:l11-five-factor-half-split-ac-r1-c2, ex:l11-five-factor-half-split-ac-r1-c3, ex:l11-five-factor-half-split-ac-r1-c4 .
-  ex:l11-five-factor-half-split-ac-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
-  ex:l11-five-factor-half-split-ac-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-split-ac-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-split-ac-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-split-ac-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-half-split-ac-r2-c1, ex:l11-five-factor-half-split-ac-r2-c2, ex:l11-five-factor-half-split-ac-r2-c3, ex:l11-five-factor-half-split-ac-r2-c4 .
-  ex:l11-five-factor-half-split-ac-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "2"@en .
-  ex:l11-five-factor-half-split-ac-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-split-ac-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-split-ac-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-split-ac-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-five-factor-half-split-ac-r3-c1, ex:l11-five-factor-half-split-ac-r3-c2, ex:l11-five-factor-half-split-ac-r3-c3, ex:l11-five-factor-half-split-ac-r3-c4 .
-  ex:l11-five-factor-half-split-ac-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3"@en .
-  ex:l11-five-factor-half-split-ac-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-split-ac-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-split-ac-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-split-ac-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-five-factor-half-split-ac-r4-c1, ex:l11-five-factor-half-split-ac-r4-c2, ex:l11-five-factor-half-split-ac-r4-c3, ex:l11-five-factor-half-split-ac-r4-c4 .
-  ex:l11-five-factor-half-split-ac-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
-  ex:l11-five-factor-half-split-ac-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-split-ac-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-split-ac-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-planning-question a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Could a main effect share a column?** Two main effects might overlap. Or a main effect might overlap with a two-factor interaction, as in A = BC. Resolution flags the lowest orders of effect that can overlap."@en .
 
-  ex:l11-five-factor-half-not-defining-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Does ABCD qualify as a defining word?** In this fraction ABCD = E. The selected E settings include both +1 and −1."@en .
-  ex:l11-five-factor-half-not-defining-result a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**ABCD changes sign.** One change is enough to rule it out. ABCDE stays at +1 in all 16 runs."@en .
-  ex:l11-five-factor-half-not-defining a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Compare ABCD with ABCDE"@en ;
-    cd:hasTableColumn ex:l11-five-factor-half-not-defining-c1, ex:l11-five-factor-half-not-defining-c2, ex:l11-five-factor-half-not-defining-c3, ex:l11-five-factor-half-not-defining-c4 ; cd:hasTableRow ex:l11-five-factor-half-not-defining-r1, ex:l11-five-factor-half-not-defining-r2, ex:l11-five-factor-half-not-defining-r3, ex:l11-five-factor-half-not-defining-r4 .
-  ex:l11-five-factor-half-not-defining-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
-  ex:l11-five-factor-half-not-defining-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "ABCD"@en .
-  ex:l11-five-factor-half-not-defining-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "E"@en .
-  ex:l11-five-factor-half-not-defining-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "ABCDE"@en ; cd:tableHighlightGroup 1 .
-  ex:l11-five-factor-half-not-defining-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-half-not-defining-r1-c1, ex:l11-five-factor-half-not-defining-r1-c2, ex:l11-five-factor-half-not-defining-r1-c3, ex:l11-five-factor-half-not-defining-r1-c4 .
-  ex:l11-five-factor-half-not-defining-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
-  ex:l11-five-factor-half-not-defining-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-not-defining-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-not-defining-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-not-defining-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-half-not-defining-r2-c1, ex:l11-five-factor-half-not-defining-r2-c2, ex:l11-five-factor-half-not-defining-r2-c3, ex:l11-five-factor-half-not-defining-r2-c4 .
-  ex:l11-five-factor-half-not-defining-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "2"@en .
-  ex:l11-five-factor-half-not-defining-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-not-defining-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-not-defining-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-not-defining-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-five-factor-half-not-defining-r3-c1, ex:l11-five-factor-half-not-defining-r3-c2, ex:l11-five-factor-half-not-defining-r3-c3, ex:l11-five-factor-half-not-defining-r3-c4 .
-  ex:l11-five-factor-half-not-defining-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3"@en .
-  ex:l11-five-factor-half-not-defining-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-not-defining-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-not-defining-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-not-defining-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-five-factor-half-not-defining-r4-c1, ex:l11-five-factor-half-not-defining-r4-c2, ex:l11-five-factor-half-not-defining-r4-c3, ex:l11-five-factor-half-not-defining-r4-c4 .
-  ex:l11-five-factor-half-not-defining-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
-  ex:l11-five-factor-half-not-defining-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-not-defining-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-not-defining-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-order-pattern a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Look at the order of each effect.** A main effect has order 1, AB has order 2, and ABC has order 3. Add the two orders in each example to get the resolution shown."@en .
 
-  ex:l11-five-factor-half-find-words a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Which words do we have to check here?** With five factors there are 31 nonempty products of distinct factor columns. To find the defining words, use the selection rule instead of checking all 31. This fraction has one independent rule: use ABCDE once to get ABCDE, or twice to get I."@en .
+  ex:l11-five-factor-half-levels a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "What can share a column?"@en ;
+    cd:hasTableColumn ex:l11-five-factor-half-levels-c1, ex:l11-five-factor-half-levels-c2, ex:l11-five-factor-half-levels-c3 ; cd:hasTableRow ex:l11-five-factor-half-levels-r1, ex:l11-five-factor-half-levels-r2, ex:l11-five-factor-half-levels-r3, ex:l11-five-factor-half-levels-r4 .
+  ex:l11-five-factor-half-levels-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Resolution"@en .
+  ex:l11-five-factor-half-levels-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Orders"@en .
+  ex:l11-five-factor-half-levels-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Example aliases"@en .
+  ex:l11-five-factor-half-levels-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-half-levels-r1-c1, ex:l11-five-factor-half-levels-r1-c2, ex:l11-five-factor-half-levels-r1-c3 .
+  ex:l11-five-factor-half-levels-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "II"@en .
+  ex:l11-five-factor-half-levels-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "1 + 1"@en .
+  ex:l11-five-factor-half-levels-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "A = B"@en .
+  ex:l11-five-factor-half-levels-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-half-levels-r2-c1, ex:l11-five-factor-half-levels-r2-c2, ex:l11-five-factor-half-levels-r2-c3 .
+  ex:l11-five-factor-half-levels-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "III"@en .
+  ex:l11-five-factor-half-levels-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "1 + 2"@en .
+  ex:l11-five-factor-half-levels-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "A = BC"@en .
+  ex:l11-five-factor-half-levels-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-five-factor-half-levels-r3-c1, ex:l11-five-factor-half-levels-r3-c2, ex:l11-five-factor-half-levels-r3-c3 .
+  ex:l11-five-factor-half-levels-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "IV"@en .
+  ex:l11-five-factor-half-levels-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "1 + 3 or 2 + 2"@en .
+  ex:l11-five-factor-half-levels-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "A = BCD or AB = CD"@en .
+  ex:l11-five-factor-half-levels-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-five-factor-half-levels-r4-c1, ex:l11-five-factor-half-levels-r4-c2, ex:l11-five-factor-half-levels-r4-c3 .
+  ex:l11-five-factor-half-levels-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "V"@en .
+  ex:l11-five-factor-half-levels-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "1 + 4 or 2 + 3"@en .
+  ex:l11-five-factor-half-levels-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "A = BCDE or AB = CDE"@en .
 
-  ex:l11-five-factor-half-word-inventory a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Complete defining relation in this fraction: I = ABCDE"@en ;
-    cd:hasTableColumn ex:l11-five-factor-half-word-inventory-c1, ex:l11-five-factor-half-word-inventory-c2, ex:l11-five-factor-half-word-inventory-c3 ; cd:hasTableRow ex:l11-five-factor-half-word-inventory-r1, ex:l11-five-factor-half-word-inventory-r2, ex:l11-five-factor-half-word-inventory-r3, ex:l11-five-factor-half-word-inventory-r4 .
-  ex:l11-five-factor-half-word-inventory-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Word"@en .
-  ex:l11-five-factor-half-word-inventory-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Product in the retained runs"@en .
-  ex:l11-five-factor-half-word-inventory-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Counts toward resolution?"@en .
-  ex:l11-five-factor-half-word-inventory-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-half-word-inventory-r1-c1, ex:l11-five-factor-half-word-inventory-r1-c2, ex:l11-five-factor-half-word-inventory-r1-c3 .
-  ex:l11-five-factor-half-word-inventory-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "AB"@en .
-  ex:l11-five-factor-half-word-inventory-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "Both +1 and −1"@en .
-  ex:l11-five-factor-half-word-inventory-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "No · its sign varies"@en .
-  ex:l11-five-factor-half-word-inventory-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-half-word-inventory-r2-c1, ex:l11-five-factor-half-word-inventory-r2-c2, ex:l11-five-factor-half-word-inventory-r2-c3 .
-  ex:l11-five-factor-half-word-inventory-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "ABCD"@en .
-  ex:l11-five-factor-half-word-inventory-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "Both +1 and −1"@en .
-  ex:l11-five-factor-half-word-inventory-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "No · its sign varies"@en .
-  ex:l11-five-factor-half-word-inventory-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-five-factor-half-word-inventory-r3-c1, ex:l11-five-factor-half-word-inventory-r3-c2, ex:l11-five-factor-half-word-inventory-r3-c3 .
-  ex:l11-five-factor-half-word-inventory-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "I"@en .
-  ex:l11-five-factor-half-word-inventory-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1 in all 16 runs"@en .
-  ex:l11-five-factor-half-word-inventory-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "No · identity, zero letters"@en .
-  ex:l11-five-factor-half-word-inventory-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-five-factor-half-word-inventory-r4-c1, ex:l11-five-factor-half-word-inventory-r4-c2, ex:l11-five-factor-half-word-inventory-r4-c3 .
-  ex:l11-five-factor-half-word-inventory-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "ABCDE"@en .
-  ex:l11-five-factor-half-word-inventory-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1 in all 16 runs"@en .
-  ex:l11-five-factor-half-word-inventory-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "Yes · five letters"@en .
+  ex:l11-five-factor-half-word-definition a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Give each factor a letter.** A and B denote the coded factor columns. AB is a word: multiply the columns row by row to form the interaction column."@en .
 
-  ex:l11-five-factor-half-resolution-example a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Two explanations, same predicted removal"@en ;
-    cd:hasTableColumn ex:l11-five-factor-half-resolution-example-c1, ex:l11-five-factor-half-resolution-example-c2, ex:l11-five-factor-half-resolution-example-c3 ; cd:hasTableRow ex:l11-five-factor-half-resolution-example-r1, ex:l11-five-factor-half-resolution-example-r2 .
-  ex:l11-five-factor-half-resolution-example-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Model"@en .
-  ex:l11-five-factor-half-resolution-example-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "+1 in both columns"@en ; cd:tableHighlightGroup 1 .
-  ex:l11-five-factor-half-resolution-example-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "−1 in both columns"@en ; cd:tableHighlightGroup 2 .
-  ex:l11-five-factor-half-resolution-example-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-half-resolution-example-r1-c1, ex:l11-five-factor-half-resolution-example-r1-c2, ex:l11-five-factor-half-resolution-example-r1-c3 .
-  ex:l11-five-factor-half-resolution-example-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Only AB contributes"@en .
-  ex:l11-five-factor-half-resolution-example-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "72%"@en .
-  ex:l11-five-factor-half-resolution-example-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "68%"@en .
-  ex:l11-five-factor-half-resolution-example-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-half-resolution-example-r2-c1, ex:l11-five-factor-half-resolution-example-r2-c2, ex:l11-five-factor-half-resolution-example-r2-c3 .
-  ex:l11-five-factor-half-resolution-example-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Only CDE contributes"@en .
-  ex:l11-five-factor-half-resolution-example-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "72%"@en .
-  ex:l11-five-factor-half-resolution-example-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "68%"@en .
+  ex:l11-five-factor-half-four-word a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Find the shortest defining word.** For the fractions shown, look for a word that gives +1 in every row. In 4−1, D = ABC, so ABCD = D² = +1. ABCD is the only nonempty defining word. Four letters give resolution IV."@en .
 
-  ex:l11-five-factor-half-word-start a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**How do we determine resolution?** Find the shortest defining word and count its letters. First, what is a word in a factorial design?"@en .
+  ex:l11-five-factor-half-four-signs a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Two runs from the 4−1 plan"@en ;
+    cd:hasTableColumn ex:l11-five-factor-half-four-signs-c1, ex:l11-five-factor-half-four-signs-c2, ex:l11-five-factor-half-four-signs-c3, ex:l11-five-factor-half-four-signs-c4 ; cd:hasTableRow ex:l11-five-factor-half-four-signs-r1, ex:l11-five-factor-half-four-signs-r2 .
+  ex:l11-five-factor-half-four-signs-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
+  ex:l11-five-factor-half-four-signs-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "ABC"@en .
+  ex:l11-five-factor-half-four-signs-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "D"@en .
+  ex:l11-five-factor-half-four-signs-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "ABCD"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-five-factor-half-four-signs-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-half-four-signs-r1-c1, ex:l11-five-factor-half-four-signs-r1-c2, ex:l11-five-factor-half-four-signs-r1-c3, ex:l11-five-factor-half-four-signs-r1-c4 .
+  ex:l11-five-factor-half-four-signs-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
+  ex:l11-five-factor-half-four-signs-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-four-signs-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-four-signs-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-four-signs-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-half-four-signs-r2-c1, ex:l11-five-factor-half-four-signs-r2-c2, ex:l11-five-factor-half-four-signs-r2-c3, ex:l11-five-factor-half-four-signs-r2-c4 .
+  ex:l11-five-factor-half-four-signs-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "2"@en .
+  ex:l11-five-factor-half-four-signs-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-four-signs-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-five-factor-half-four-signs-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
 
-  ex:l11-five-factor-half-word-definition a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**AB is a two-letter word.** Multiply A and B in each run. Its sign changes in the table. A **defining word** has a constant sign across the entire fraction."@en .
+  ex:l11-five-factor-half-word a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Apply the same rule to the 5−1 plan.** Multiply E = ABCD by E. Each entry of E squared is +1, so ABCDE is the only nonempty defining word."@en .
 
-  ex:l11-five-factor-half-word-example a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Read AB as A × B in each run"@en ;
-    cd:hasTableColumn ex:l11-five-factor-half-word-example-c1, ex:l11-five-factor-half-word-example-c2, ex:l11-five-factor-half-word-example-c3, ex:l11-five-factor-half-word-example-c4 ; cd:hasTableRow ex:l11-five-factor-half-word-example-r1, ex:l11-five-factor-half-word-example-r2 .
-  ex:l11-five-factor-half-word-example-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Retained run"@en .
-  ex:l11-five-factor-half-word-example-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "A"@en .
-  ex:l11-five-factor-half-word-example-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "B"@en .
-  ex:l11-five-factor-half-word-example-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "AB"@en .
-  ex:l11-five-factor-half-word-example-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-half-word-example-r1-c1, ex:l11-five-factor-half-word-example-r1-c2, ex:l11-five-factor-half-word-example-r1-c3, ex:l11-five-factor-half-word-example-r1-c4 .
-  ex:l11-five-factor-half-word-example-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
-  ex:l11-five-factor-half-word-example-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-word-example-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-word-example-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-word-example-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-five-factor-half-word-example-r2-c1, ex:l11-five-factor-half-word-example-r2-c2, ex:l11-five-factor-half-word-example-r2-c3, ex:l11-five-factor-half-word-example-r2-c4 .
-  ex:l11-five-factor-half-word-example-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "2"@en .
-  ex:l11-five-factor-half-word-example-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-  ex:l11-five-factor-half-word-example-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
-  ex:l11-five-factor-half-word-example-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-five-factor-half-consequence a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Five letters give resolution V.** Split ABCDE as AB × CDE or as ABC × DE. Each split identifies an alias pair."@en .
+
+  ex:l11-five-factor-quarter-design-choice a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Choose according to what you need to estimate.** With 16 runs, the 5−1 plan keeps the five main effects and ten two-factor terms in separate columns. With 8 runs, the 5−2 plan is cheaper and can mix main effects with two-factor terms."@en .
+
 }
