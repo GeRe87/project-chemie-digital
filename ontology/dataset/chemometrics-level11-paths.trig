@@ -88,7 +88,7 @@
     ex:l11-step-resolution-limit a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 13 ;
-        cd:usesResource ex:l11-heading-resolution-limit, ex:l11-resolution-limit-basis, ex:l11-resolution-limit-choose, ex:l11-resolution-limit-choices, ex:l11-resolution-limit-substitute, ex:l11-resolution-limit-reject, ex:l11-resolution-limit-dependent, ex:l11-resolution-limit-target, ex:l11-resolution-limit-cancel, ex:l11-resolution-limit-failed, ex:l11-resolution-limit-working, ex:l11-resolution-limit-maximum, ex:l11-resolution-limit-compare, ex:l11-reference-fraction ;
+        cd:usesResource ex:l11-heading-resolution-limit, ex:l11-resolution-limit-basis, ex:l11-resolution-limit-choose, ex:l11-resolution-limit-choices, ex:l11-resolution-limit-substitute, ex:l11-resolution-limit-reject, ex:l11-resolution-limit-dependent, ex:l11-resolution-limit-numeric-first, ex:l11-resolution-limit-numeric-next, ex:l11-resolution-limit-numeric, ex:l11-resolution-limit-target, ex:l11-resolution-limit-cancel, ex:l11-resolution-limit-failed, ex:l11-resolution-limit-working, ex:l11-resolution-limit-maximum, ex:l11-resolution-limit-compare, ex:l11-reference-fraction ;
         cd:usesScene ex:l11-scene-resolution-limit .
 
     ex:l11-path a cd:LearningPath ;

@@ -4762,6 +4762,47 @@
   ex:l11-resolution-limit-dependent-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "AB × ABC = A²B²C = C"@en .
   ex:l11-resolution-limit-dependent-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "E copies C"@en .
 
+  ex:l11-resolution-limit-numeric-first a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Work through the first row.** D = (−1) × (+1) × (−1) = +1. Then E = ABCD gives (−1) × (+1) × (−1) × (+1) = +1."@en .
+
+  ex:l11-resolution-limit-numeric-next a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Now try E = ABD.** The same row gives (−1) × (+1) × (+1) = −1, exactly the value of C. Change C in the next row and this version of E follows it."@en .
+
+  ex:l11-resolution-limit-numeric a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Four of the eight runs"@en ;
+    cd:hasTableColumn ex:l11-resolution-limit-numeric-c1, ex:l11-resolution-limit-numeric-c2, ex:l11-resolution-limit-numeric-c3, ex:l11-resolution-limit-numeric-c4, ex:l11-resolution-limit-numeric-c5, ex:l11-resolution-limit-numeric-c6 ; cd:hasTableRow ex:l11-resolution-limit-numeric-r1, ex:l11-resolution-limit-numeric-r2, ex:l11-resolution-limit-numeric-r3, ex:l11-resolution-limit-numeric-r4 .
+  ex:l11-resolution-limit-numeric-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "A"@en .
+  ex:l11-resolution-limit-numeric-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "B"@en .
+  ex:l11-resolution-limit-numeric-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "C"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-resolution-limit-numeric-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "D = ABC"@en .
+  ex:l11-resolution-limit-numeric-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "E = ABCD"@en ; cd:tableHighlightGroup 2 .
+  ex:l11-resolution-limit-numeric-c6 a cd:TableColumn ; cd:authoredResource true ; cd:position 6 ; skos:prefLabel "E = ABD"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-resolution-limit-numeric-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-resolution-limit-numeric-r1-c1, ex:l11-resolution-limit-numeric-r1-c2, ex:l11-resolution-limit-numeric-r1-c3, ex:l11-resolution-limit-numeric-r1-c4, ex:l11-resolution-limit-numeric-r1-c5, ex:l11-resolution-limit-numeric-r1-c6 .
+  ex:l11-resolution-limit-numeric-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "−1"@en .
+  ex:l11-resolution-limit-numeric-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-resolution-limit-numeric-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-resolution-limit-numeric-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-resolution-limit-numeric-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-resolution-limit-numeric-r1-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-resolution-limit-numeric-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-resolution-limit-numeric-r2-c1, ex:l11-resolution-limit-numeric-r2-c2, ex:l11-resolution-limit-numeric-r2-c3, ex:l11-resolution-limit-numeric-r2-c4, ex:l11-resolution-limit-numeric-r2-c5, ex:l11-resolution-limit-numeric-r2-c6 .
+  ex:l11-resolution-limit-numeric-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "−1"@en .
+  ex:l11-resolution-limit-numeric-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-resolution-limit-numeric-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-resolution-limit-numeric-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-resolution-limit-numeric-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-resolution-limit-numeric-r2-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-resolution-limit-numeric-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-resolution-limit-numeric-r3-c1, ex:l11-resolution-limit-numeric-r3-c2, ex:l11-resolution-limit-numeric-r3-c3, ex:l11-resolution-limit-numeric-r3-c4, ex:l11-resolution-limit-numeric-r3-c5, ex:l11-resolution-limit-numeric-r3-c6 .
+  ex:l11-resolution-limit-numeric-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "+1"@en .
+  ex:l11-resolution-limit-numeric-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-resolution-limit-numeric-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-resolution-limit-numeric-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-resolution-limit-numeric-r3-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-resolution-limit-numeric-r3-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-resolution-limit-numeric-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-resolution-limit-numeric-r4-c1, ex:l11-resolution-limit-numeric-r4-c2, ex:l11-resolution-limit-numeric-r4-c3, ex:l11-resolution-limit-numeric-r4-c4, ex:l11-resolution-limit-numeric-r4-c5, ex:l11-resolution-limit-numeric-r4-c6 .
+  ex:l11-resolution-limit-numeric-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "+1"@en .
+  ex:l11-resolution-limit-numeric-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-resolution-limit-numeric-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-resolution-limit-numeric-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-resolution-limit-numeric-r4-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-resolution-limit-numeric-r4-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+
   ex:l11-resolution-limit-target a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Try for resolution IV.** Both generator words need at least four letters. The only three-letter product of A, B and C is ABC, so try D = ABC and E = ABC."@en .
 
   ex:l11-resolution-limit-cancel a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Combine the two words.** In ABCD × ABCE, A, B and C each appear twice and cancel. The result is DE, so D and E are aliased. Changing a generator sign leaves the word length unchanged."@en .
