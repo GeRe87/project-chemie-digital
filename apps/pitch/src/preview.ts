@@ -438,6 +438,7 @@ function appendBlock(
       cell.setAttribute("scope", "col");
       cell.setAttribute("data-table-column-id", column.id);
       if (column.highlightGroup !== undefined) cell.setAttribute("data-table-highlight", String(column.highlightGroup));
+      if (column.label.includes("\n")) cell.setAttribute("data-table-multiline-label", "");
       cell.textContent = column.label;
       sourceAttributes(cell, column.source);
       headRow.appendChild(cell);

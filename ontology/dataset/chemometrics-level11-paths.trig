@@ -64,7 +64,7 @@
     ex:l11-step-construct-eight-plans a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 9 ;
-        cd:usesResource ex:l11-heading-construct-eight-plans, ex:l11-construct-eight-plans-selection, ex:l11-construct-eight-plans-full, ex:l11-construct-eight-plans-alias1, ex:l11-construct-eight-plans-fraction1, ex:l11-construct-eight-plans-alias2, ex:l11-construct-eight-plans-fraction2, ex:l11-construct-eight-plans-alias3, ex:l11-construct-eight-plans-fraction3, ex:l11-construct-eight-plans-interpret, ex:l11-construct-eight-plans-duplicate ;
+        cd:usesResource ex:l11-heading-construct-eight-plans, ex:l11-construct-eight-plans-selection, ex:l11-construct-eight-plans-full, ex:l11-construct-eight-plans-alias1, ex:l11-construct-eight-plans-fraction1, ex:l11-construct-eight-plans-alias2, ex:l11-construct-eight-plans-fraction2, ex:l11-construct-eight-plans-alias3, ex:l11-construct-eight-plans-fraction3, ex:l11-construct-eight-plans-interpret, ex:l11-construct-eight-plans-merged ;
         cd:usesScene ex:l11-scene-construct-eight-plans .
 
     ex:l11-step-fraction-summary a cd:PathStep ;

@@ -141,6 +141,7 @@ html.print-pdf .reveal .slides .pcd-authored-stage[data-authored-final-stage] {
   line-height: inherit;
 }
 .reveal .slides .pcd-authored-stage .data-table caption { font-weight: 700; text-align: left; }
+.reveal .slides .pcd-authored-stage .data-table th[data-table-multiline-label] { white-space: pre; }
 .reveal .slides .pcd-authored-stage .data-table tbody tr:nth-child(odd) { background: color-mix(in srgb, currentColor 5%, transparent); }
 .reveal .slides .pcd-authored-stage .media-reference img,
 .reveal .slides .pcd-authored-stage .media-reference svg { width: 100%; max-height: 20rem; margin: 0; object-fit: contain; }
@@ -375,7 +376,24 @@ html:not(.print-pdf) .reveal .slides section[data-composition="main-aside-note"]
   }
   .reveal .slides section[data-authored-stage-scene] .pcd-authored-stage table.data-table:has(thead th:nth-child(9)) :is(th, td) {
     min-width: 2rem;
+  }
+  .reveal .slides section[data-authored-stage-scene] .pcd-authored-stage table.data-table:has(thead th:nth-child(9))
+    :is(th, td):not([data-table-multiline-label]) {
     white-space: nowrap;
+  }
+  .reveal .slides section[data-authored-stage-scene] .pcd-authored-stage table.data-table[data-component-kind]:has(th[data-table-multiline-label]) {
+    --pcd-lecture-caption: 1rem;
+    width: calc(100% - 1rem);
+    min-width: 0;
+    table-layout: fixed;
+    font-size: clamp(.55rem, 2.45vw, .9rem);
+  }
+  .reveal .slides section[data-authored-stage-scene] .pcd-authored-stage table.data-table[data-component-kind]:has(th[data-table-multiline-label]) :is(th, td) {
+    min-width: 0;
+    padding-inline: .18em;
+  }
+  .reveal .slides section[data-authored-stage-scene] .pcd-authored-stage table.data-table[data-component-kind] th[data-table-multiline-label] {
+    font-size: .85em;
   }
 }
 

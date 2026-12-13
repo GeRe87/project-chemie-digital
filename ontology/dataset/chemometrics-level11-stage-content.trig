@@ -4337,63 +4337,109 @@
 
   ex:l11-construct-eight-plans-fraction3-r8-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 17 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-interpret a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**The cost of halving the plan.** The four main effects are clear of one another.\nD and ABC share the same column. A main-effects fit attributes any ABC effect to D. The data estimate their combined contribution."@en .
+  ex:l11-construct-eight-plans-interpret a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Merge identical columns.** Each pair has one sign pattern. For example, D and ABC now share a column, so the fit can estimate only the sum of their coefficients."@en .
 
-  ex:l11-construct-eight-plans-duplicate a cd:TableDefinition ; cd:authoredResource true ; cd:tableHighlightBrackets true ; skos:prefLabel "The same signs in both columns"@en ;
-    cd:hasTableColumn ex:l11-construct-eight-plans-duplicate-c1, ex:l11-construct-eight-plans-duplicate-c2 ;
-    cd:hasTableRow ex:l11-construct-eight-plans-duplicate-r1, ex:l11-construct-eight-plans-duplicate-r2, ex:l11-construct-eight-plans-duplicate-r3, ex:l11-construct-eight-plans-duplicate-r4, ex:l11-construct-eight-plans-duplicate-r5, ex:l11-construct-eight-plans-duplicate-r6, ex:l11-construct-eight-plans-duplicate-r7, ex:l11-construct-eight-plans-duplicate-r8 .
+  ex:l11-construct-eight-plans-merged a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "One column per alias pair"@en ;
+    cd:hasTableColumn ex:l11-construct-eight-plans-merged-c1, ex:l11-construct-eight-plans-merged-c2, ex:l11-construct-eight-plans-merged-c3, ex:l11-construct-eight-plans-merged-c4, ex:l11-construct-eight-plans-merged-c5, ex:l11-construct-eight-plans-merged-c6, ex:l11-construct-eight-plans-merged-c7, ex:l11-construct-eight-plans-merged-c8, ex:l11-construct-eight-plans-merged-c9 ;
+    cd:hasTableRow ex:l11-construct-eight-plans-merged-r1, ex:l11-construct-eight-plans-merged-r2, ex:l11-construct-eight-plans-merged-r3, ex:l11-construct-eight-plans-merged-r4, ex:l11-construct-eight-plans-merged-r5, ex:l11-construct-eight-plans-merged-r6, ex:l11-construct-eight-plans-merged-r7, ex:l11-construct-eight-plans-merged-r8 .
 
-  ex:l11-construct-eight-plans-duplicate-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "D"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-construct-eight-plans-merged-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
+  ex:l11-construct-eight-plans-merged-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "1\n& ABCD"@en ; cd:tableHighlightGroup 2 .
+  ex:l11-construct-eight-plans-merged-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "A\n& BCD"@en ; cd:tableHighlightGroup 3 .
+  ex:l11-construct-eight-plans-merged-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "B\n& ACD"@en ; cd:tableHighlightGroup 4 .
+  ex:l11-construct-eight-plans-merged-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "C\n& ABD"@en ; cd:tableHighlightGroup 5 .
+  ex:l11-construct-eight-plans-merged-c6 a cd:TableColumn ; cd:authoredResource true ; cd:position 6 ; skos:prefLabel "D\n& ABC"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-construct-eight-plans-merged-c7 a cd:TableColumn ; cd:authoredResource true ; cd:position 7 ; skos:prefLabel "AB\n& CD"@en .
+  ex:l11-construct-eight-plans-merged-c8 a cd:TableColumn ; cd:authoredResource true ; cd:position 8 ; skos:prefLabel "AC\n& BD"@en .
+  ex:l11-construct-eight-plans-merged-c9 a cd:TableColumn ; cd:authoredResource true ; cd:position 9 ; skos:prefLabel "AD\n& BC"@en .
 
-  ex:l11-construct-eight-plans-duplicate-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "ABC"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-construct-eight-plans-merged-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-construct-eight-plans-merged-r1-c1, ex:l11-construct-eight-plans-merged-r1-c2, ex:l11-construct-eight-plans-merged-r1-c3, ex:l11-construct-eight-plans-merged-r1-c4, ex:l11-construct-eight-plans-merged-r1-c5, ex:l11-construct-eight-plans-merged-r1-c6, ex:l11-construct-eight-plans-merged-r1-c7, ex:l11-construct-eight-plans-merged-r1-c8, ex:l11-construct-eight-plans-merged-r1-c9 .
+  ex:l11-construct-eight-plans-merged-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
+  ex:l11-construct-eight-plans-merged-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r1-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r1-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r1-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r1-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-duplicate-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-construct-eight-plans-duplicate-r1-c1, ex:l11-construct-eight-plans-duplicate-r1-c2 .
+  ex:l11-construct-eight-plans-merged-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-construct-eight-plans-merged-r2-c1, ex:l11-construct-eight-plans-merged-r2-c2, ex:l11-construct-eight-plans-merged-r2-c3, ex:l11-construct-eight-plans-merged-r2-c4, ex:l11-construct-eight-plans-merged-r2-c5, ex:l11-construct-eight-plans-merged-r2-c6, ex:l11-construct-eight-plans-merged-r2-c7, ex:l11-construct-eight-plans-merged-r2-c8, ex:l11-construct-eight-plans-merged-r2-c9 .
+  ex:l11-construct-eight-plans-merged-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
+  ex:l11-construct-eight-plans-merged-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r2-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r2-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r2-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r2-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-duplicate-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-construct-eight-plans-merged-r3-c1, ex:l11-construct-eight-plans-merged-r3-c2, ex:l11-construct-eight-plans-merged-r3-c3, ex:l11-construct-eight-plans-merged-r3-c4, ex:l11-construct-eight-plans-merged-r3-c5, ex:l11-construct-eight-plans-merged-r3-c6, ex:l11-construct-eight-plans-merged-r3-c7, ex:l11-construct-eight-plans-merged-r3-c8, ex:l11-construct-eight-plans-merged-r3-c9 .
+  ex:l11-construct-eight-plans-merged-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "6"@en .
+  ex:l11-construct-eight-plans-merged-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r3-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r3-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r3-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r3-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r3-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-duplicate-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-construct-eight-plans-merged-r4-c1, ex:l11-construct-eight-plans-merged-r4-c2, ex:l11-construct-eight-plans-merged-r4-c3, ex:l11-construct-eight-plans-merged-r4-c4, ex:l11-construct-eight-plans-merged-r4-c5, ex:l11-construct-eight-plans-merged-r4-c6, ex:l11-construct-eight-plans-merged-r4-c7, ex:l11-construct-eight-plans-merged-r4-c8, ex:l11-construct-eight-plans-merged-r4-c9 .
+  ex:l11-construct-eight-plans-merged-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "7"@en .
+  ex:l11-construct-eight-plans-merged-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r4-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r4-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r4-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r4-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r4-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-duplicate-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-construct-eight-plans-duplicate-r2-c1, ex:l11-construct-eight-plans-duplicate-r2-c2 .
+  ex:l11-construct-eight-plans-merged-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-construct-eight-plans-merged-r5-c1, ex:l11-construct-eight-plans-merged-r5-c2, ex:l11-construct-eight-plans-merged-r5-c3, ex:l11-construct-eight-plans-merged-r5-c4, ex:l11-construct-eight-plans-merged-r5-c5, ex:l11-construct-eight-plans-merged-r5-c6, ex:l11-construct-eight-plans-merged-r5-c7, ex:l11-construct-eight-plans-merged-r5-c8, ex:l11-construct-eight-plans-merged-r5-c9 .
+  ex:l11-construct-eight-plans-merged-r5-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "10"@en .
+  ex:l11-construct-eight-plans-merged-r5-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r5-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r5-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r5-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r5-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r5-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r5-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-duplicate-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r6 a cd:TableRow ; cd:authoredResource true ; cd:position 6 ; cd:hasTableCell ex:l11-construct-eight-plans-merged-r6-c1, ex:l11-construct-eight-plans-merged-r6-c2, ex:l11-construct-eight-plans-merged-r6-c3, ex:l11-construct-eight-plans-merged-r6-c4, ex:l11-construct-eight-plans-merged-r6-c5, ex:l11-construct-eight-plans-merged-r6-c6, ex:l11-construct-eight-plans-merged-r6-c7, ex:l11-construct-eight-plans-merged-r6-c8, ex:l11-construct-eight-plans-merged-r6-c9 .
+  ex:l11-construct-eight-plans-merged-r6-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "11"@en .
+  ex:l11-construct-eight-plans-merged-r6-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r6-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r6-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r6-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r6-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r6-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r6-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r6-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-duplicate-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-construct-eight-plans-merged-r7-c1, ex:l11-construct-eight-plans-merged-r7-c2, ex:l11-construct-eight-plans-merged-r7-c3, ex:l11-construct-eight-plans-merged-r7-c4, ex:l11-construct-eight-plans-merged-r7-c5, ex:l11-construct-eight-plans-merged-r7-c6, ex:l11-construct-eight-plans-merged-r7-c7, ex:l11-construct-eight-plans-merged-r7-c8, ex:l11-construct-eight-plans-merged-r7-c9 .
+  ex:l11-construct-eight-plans-merged-r7-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "13"@en .
+  ex:l11-construct-eight-plans-merged-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r7-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r7-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r7-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r7-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r7-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r7-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-merged-r7-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-duplicate-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-construct-eight-plans-duplicate-r3-c1, ex:l11-construct-eight-plans-duplicate-r3-c2 .
-
-  ex:l11-construct-eight-plans-duplicate-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "−1"@en .
-
-  ex:l11-construct-eight-plans-duplicate-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-
-  ex:l11-construct-eight-plans-duplicate-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-construct-eight-plans-duplicate-r4-c1, ex:l11-construct-eight-plans-duplicate-r4-c2 .
-
-  ex:l11-construct-eight-plans-duplicate-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "−1"@en .
-
-  ex:l11-construct-eight-plans-duplicate-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
-
-  ex:l11-construct-eight-plans-duplicate-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-construct-eight-plans-duplicate-r5-c1, ex:l11-construct-eight-plans-duplicate-r5-c2 .
-
-  ex:l11-construct-eight-plans-duplicate-r5-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-duplicate-r5-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-duplicate-r6 a cd:TableRow ; cd:authoredResource true ; cd:position 6 ; cd:hasTableCell ex:l11-construct-eight-plans-duplicate-r6-c1, ex:l11-construct-eight-plans-duplicate-r6-c2 .
-
-  ex:l11-construct-eight-plans-duplicate-r6-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-duplicate-r6-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-duplicate-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-construct-eight-plans-duplicate-r7-c1, ex:l11-construct-eight-plans-duplicate-r7-c2 .
-
-  ex:l11-construct-eight-plans-duplicate-r7-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-duplicate-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-duplicate-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-construct-eight-plans-duplicate-r8-c1, ex:l11-construct-eight-plans-duplicate-r8-c2 .
-
-  ex:l11-construct-eight-plans-duplicate-r8-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-duplicate-r8-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-construct-eight-plans-merged-r8-c1, ex:l11-construct-eight-plans-merged-r8-c2, ex:l11-construct-eight-plans-merged-r8-c3, ex:l11-construct-eight-plans-merged-r8-c4, ex:l11-construct-eight-plans-merged-r8-c5, ex:l11-construct-eight-plans-merged-r8-c6, ex:l11-construct-eight-plans-merged-r8-c7, ex:l11-construct-eight-plans-merged-r8-c8, ex:l11-construct-eight-plans-merged-r8-c9 .
+  ex:l11-construct-eight-plans-merged-r8-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "16"@en .
+  ex:l11-construct-eight-plans-merged-r8-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r8-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r8-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r8-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r8-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r8-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r8-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-merged-r8-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
 
   ex:l11-fraction-summary-doubling a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Each added two-level factor doubles the number of runs.** Cross every existing run with both levels of the new factor."@en .
 
