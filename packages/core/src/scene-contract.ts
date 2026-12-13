@@ -325,7 +325,9 @@ const document = object<SceneDocument>({
   scenes: array(object<Scene>({
     ...identity, blocks: array(block), readingOrder: strings, narration: optional(text), accessibility: optional(accessibility),
     topic: optional(object<NonNullable<Scene["topic"]>>({ label: text, source })),
-    layout: optional(object<NonNullable<Scene["layout"]>>({ footerBlockIds: strings, stageChecklist: optional(boolean), source })),
+    layout: optional(object<NonNullable<Scene["layout"]>>({
+      footerBlockIds: strings, stageChecklist: optional(boolean), stageVisual: optional(boolean), source,
+    })),
   })),
 });
 

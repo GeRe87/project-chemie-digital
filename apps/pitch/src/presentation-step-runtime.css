@@ -262,17 +262,63 @@ body[data-presentation-theme="dark"] figure[data-media-uri$="/uv-caffeine-batch.
   fill: #277486;
 }
 
+.reveal .slides .pcd-authored-stage[data-stage-visual] {
+  gap: .85rem;
+}
+
+.pcd-stage-visual-notes,
+.pcd-stage-visual-material {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  min-width: 0;
+  gap: .65rem;
+}
+
+.reveal .slides .pcd-authored-stage .pcd-stage-visual-notes > .lead {
+  padding: .65rem .85rem;
+  border: 1px solid color-mix(in srgb, var(--pcd-accent) 42%, transparent);
+  border-inline-start-width: .25rem;
+  border-radius: .55rem;
+  background: color-mix(in srgb, var(--pcd-accent) 8%, var(--pcd-surface-strong));
+}
+
+.pcd-stage-visual-notes ul {
+  padding-inline-start: 1.15em;
+}
+
+.reveal .slides .pcd-stage-visual-material figure > .media-caption {
+  text-align: center;
+}
+
+.reveal .slides .pcd-stage-visual-material figure > :is(img, svg) {
+  max-height: 25rem;
+}
+
+.reveal .slides .pcd-stage-visual-material:has(> table) figure > :is(img, svg) {
+  max-height: 11rem;
+}
+
+.reveal .slides .pcd-stage-visual-material {
+  overflow-x: auto;
+}
+
 @media (min-width: 740px) {
-  .reveal .slides .pcd-authored-stage:has(> figure[data-media-uri$="/uv-caffeine-batch.svg"]) {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr);
-    column-gap: clamp(.85rem, 3vw, 2.5rem);
+  .reveal .slides .pcd-authored-stage[data-stage-visual]:not(:has(thead th:nth-child(9))) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2.3fr);
+    column-gap: clamp(1rem, 3vw, 2.7rem);
   }
-  .reveal .slides .pcd-authored-stage > figure[data-media-uri$="/uv-caffeine-batch.svg"] {
-    grid-column: 2;
-    grid-row: 1 / span 2;
+  .reveal .slides .pcd-authored-stage[data-stage-visual]:has(thead th:nth-child(9)) .pcd-stage-visual-notes {
+    justify-items: start;
   }
-  .reveal .slides figure[data-media-uri$="/uv-caffeine-batch.svg"] > .media-caption {
-    text-align: center;
+  .reveal .slides .pcd-authored-stage[data-stage-visual]:has(thead th:nth-child(9)) .pcd-stage-visual-notes > .lead {
+    width: fit-content;
+  }
+  .reveal .slides section[data-authored-stage-scene] .pcd-stage-visual-material table.data-table[data-component-kind] {
+    font-size: 1.3rem;
+  }
+  .reveal .slides section[data-authored-stage-scene] .pcd-stage-visual-material table.data-table[data-component-kind] :is(th, td, caption) {
+    padding-block: .48em;
   }
   .reveal .slides .pcd-authored-stage:is(
     :has(> .lead:first-child + .lead + table:last-child),
@@ -372,6 +418,8 @@ body[data-presentation-theme="dark"] figure[data-media-uri$="/uv-caffeine-batch.
 }
 
 @media (max-width: 740px) {
+  .reveal .slides .pcd-authored-stage[data-stage-visual] { padding-inline-end: 1.1rem; }
+  .pcd-stage-visual-material { grid-row: 1; }
   .reveal .slides .pcd-authored-stage .lead { font-size: 1rem; }
   html:not(.print-pdf) body.pcd-native-mobile .reveal .slides section[data-composition][data-authored-stage-scene]
     > [data-authored-footer] > .lead[data-lecture-takeaway] {

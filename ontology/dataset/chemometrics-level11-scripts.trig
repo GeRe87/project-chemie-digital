@@ -154,78 +154,102 @@
     ex:l11-material-ten-factor-reactor-diagram a cd:ScriptMaterial ; cd:authoredResource true ;
         dct:title "A fresh batch, UV/peroxide treatment, then a second sample"@en ; cd:position 1 ; cd:scriptResource ex:l11-ten-factor-reactor-diagram .
 
+    ex:l11-material-ten-factor-reactor-treatment-graphic a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "UV lamp · peroxide · exposure time · pH"@en ; cd:position 2 ; cd:scriptResource ex:l11-ten-factor-reactor-treatment-graphic .
+
     ex:l11-material-ten-factor-reactor-treatment-levels a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "Four treatment settings"@en ; cd:position 2 ; cd:scriptResource ex:l11-ten-factor-reactor-treatment-levels .
+        dct:title "Four treatment settings"@en ; cd:position 3 ; cd:scriptResource ex:l11-ten-factor-reactor-treatment-levels .
+
+    ex:l11-material-ten-factor-reactor-water-graphic a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Three ways to vary the water composition"@en ; cd:position 4 ; cd:scriptResource ex:l11-ten-factor-reactor-water-graphic .
 
     ex:l11-material-ten-factor-reactor-water-levels a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "Three water-matrix settings"@en ; cd:position 3 ; cd:scriptResource ex:l11-ten-factor-reactor-water-levels .
+        dct:title "Three water-matrix settings"@en ; cd:position 5 ; cd:scriptResource ex:l11-ten-factor-reactor-water-levels .
+
+    ex:l11-material-ten-factor-reactor-batch-graphic a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Temperature · stirring · starting caffeine"@en ; cd:position 6 ; cd:scriptResource ex:l11-ten-factor-reactor-batch-graphic .
 
     ex:l11-material-ten-factor-reactor-batch-levels a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "Three batch settings"@en ; cd:position 4 ; cd:scriptResource ex:l11-ten-factor-reactor-batch-levels .
+        dct:title "Three batch settings"@en ; cd:position 7 ; cd:scriptResource ex:l11-ten-factor-reactor-batch-levels .
+
+    ex:l11-material-ten-factor-reactor-response-graphic a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Caffeine before treatment (upper bar) and after treatment (lower bar)"@en ; cd:position 8 ; cd:scriptResource ex:l11-ten-factor-reactor-response-graphic .
 
     ex:l11-material-ten-factor-reactor-response a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "One response for each run"@en ; cd:position 5 ; cd:scriptResource ex:l11-ten-factor-reactor-response .
+        dct:title "One response for each run"@en ; cd:position 9 ; cd:scriptResource ex:l11-ten-factor-reactor-response .
 
     ex:l11-material-ten-factor-reactor-questions a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "Two questions for the same reactor"@en ; cd:position 6 ; cd:scriptResource ex:l11-ten-factor-reactor-questions .
+        dct:title "Two questions for the same reactor"@en ; cd:position 10 ; cd:scriptResource ex:l11-ten-factor-reactor-questions .
 
     ex:l11-material-ten-factor-iii-pattern-table a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "Four batches, three different patterns"@en ; cd:position 7 ; cd:scriptResource ex:l11-ten-factor-iii-pattern-table .
+        dct:title "Four batches, three different patterns"@en ; cd:position 11 ; cd:scriptResource ex:l11-ten-factor-iii-pattern-table .
+
+    ex:l11-material-ten-factor-iii-capacity-graphic a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Seven patterns at left · fifteen at right"@en ; cd:position 12 ; cd:scriptResource ex:l11-ten-factor-iii-capacity-graphic .
 
     ex:l11-material-ten-factor-iii-capacity-table a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "How many factors can we assign?"@en ; cd:position 8 ; cd:scriptResource ex:l11-ten-factor-iii-capacity-table .
+        dct:title "How many factors can we assign?"@en ; cd:position 13 ; cd:scriptResource ex:l11-ten-factor-iii-capacity-table .
 
     ex:l11-material-ten-factor-iii-assign-table a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "Set bicarbonate using the UV and peroxide codes"@en ; cd:position 9 ; cd:scriptResource ex:l11-ten-factor-iii-assign-table .
+        dct:title "Set bicarbonate using the UV and peroxide codes"@en ; cd:position 14 ; cd:scriptResource ex:l11-ten-factor-iii-assign-table .
 
     ex:l11-material-ten-factor-iii-rules a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "Generators for the 16-run design"@en ; cd:position 10 ; cd:scriptResource ex:l11-ten-factor-iii-rules .
+        dct:title "Generators for the 16-run design"@en ; cd:position 15 ; cd:scriptResource ex:l11-ten-factor-iii-rules .
 
     ex:l11-material-ten-factor-iii-recipe a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "Run 1 in the laboratory"@en ; cd:position 11 ; cd:scriptResource ex:l11-ten-factor-iii-recipe .
+        dct:title "Run 1 in the laboratory"@en ; cd:position 16 ; cd:scriptResource ex:l11-ten-factor-iii-recipe .
 
     ex:l11-material-ten-factor-iii-runs-one a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "16-run plan · first eight runs"@en ; cd:position 12 ; cd:scriptResource ex:l11-ten-factor-iii-runs-one .
+        dct:title "16-run plan · first eight runs"@en ; cd:position 17 ; cd:scriptResource ex:l11-ten-factor-iii-runs-one .
 
     ex:l11-material-ten-factor-iii-runs-two a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "16-run plan · last eight runs"@en ; cd:position 13 ; cd:scriptResource ex:l11-ten-factor-iii-runs-two .
+        dct:title "16-run plan · last eight runs"@en ; cd:position 18 ; cd:scriptResource ex:l11-ten-factor-iii-runs-two .
+
+    ex:l11-material-ten-factor-iv-initial-graphic a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Purple: bicarbonate model · orange: UV × peroxide model"@en ; cd:position 19 ; cd:scriptResource ex:l11-ten-factor-iv-initial-graphic .
 
     ex:l11-material-ten-factor-iv-initial-predictions a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "Illustrative predictions before the foldover"@en ; cd:position 14 ; cd:scriptResource ex:l11-ten-factor-iv-initial-predictions .
+        dct:title "Illustrative predictions before the foldover"@en ; cd:position 20 ; cd:scriptResource ex:l11-ten-factor-iv-initial-predictions .
 
     ex:l11-material-ten-factor-iv-mirror-row a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "Run 17 mirrors run 1"@en ; cd:position 15 ; cd:scriptResource ex:l11-ten-factor-iv-mirror-row .
+        dct:title "Run 17 mirrors run 1"@en ; cd:position 21 ; cd:scriptResource ex:l11-ten-factor-iv-mirror-row .
 
     ex:l11-material-ten-factor-iv-mirror-settings a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "Same coded UV × peroxide product"@en ; cd:position 16 ; cd:scriptResource ex:l11-ten-factor-iv-mirror-settings .
+        dct:title "Same coded UV × peroxide product"@en ; cd:position 22 ; cd:scriptResource ex:l11-ten-factor-iv-mirror-settings .
+
+    ex:l11-material-ten-factor-iv-mirror-graphic a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Purple: bicarbonate model · orange: UV × peroxide model"@en ; cd:position 23 ; cd:scriptResource ex:l11-ten-factor-iv-mirror-graphic .
 
     ex:l11-material-ten-factor-iv-mirror-predictions a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "Illustrative predictions after adding a mirror batch"@en ; cd:position 17 ; cd:scriptResource ex:l11-ten-factor-iv-mirror-predictions .
+        dct:title "Illustrative predictions after adding a mirror batch"@en ; cd:position 24 ; cd:scriptResource ex:l11-ten-factor-iv-mirror-predictions .
 
     ex:l11-material-ten-factor-iv-pair-examples a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "Example column pairs when A is assigned"@en ; cd:position 18 ; cd:scriptResource ex:l11-ten-factor-iv-pair-examples .
+        dct:title "Example column pairs when A is assigned"@en ; cd:position 25 ; cd:scriptResource ex:l11-ten-factor-iv-pair-examples .
+
+    ex:l11-material-ten-factor-iv-slots-graphic a cd:ScriptMaterial ; cd:authoredResource true ;
+        dct:title "Eight pairs · one usable slot per pair"@en ; cd:position 26 ; cd:scriptResource ex:l11-ten-factor-iv-slots-graphic .
 
     ex:l11-material-ten-factor-iv-capacity-table a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "One factor per column pair"@en ; cd:position 19 ; cd:scriptResource ex:l11-ten-factor-iv-capacity-table .
+        dct:title "One factor per column pair"@en ; cd:position 27 ; cd:scriptResource ex:l11-ten-factor-iv-capacity-table .
 
     ex:l11-material-ten-factor-iv-rules a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "Generators using A–E as the base"@en ; cd:position 20 ; cd:scriptResource ex:l11-ten-factor-iv-rules .
+        dct:title "Generators using A–E as the base"@en ; cd:position 28 ; cd:scriptResource ex:l11-ten-factor-iv-rules .
 
     ex:l11-material-ten-factor-iv-runs-one a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "32-run plan · first eight mirror runs"@en ; cd:position 21 ; cd:scriptResource ex:l11-ten-factor-iv-runs-one .
+        dct:title "32-run plan · first eight mirror runs"@en ; cd:position 29 ; cd:scriptResource ex:l11-ten-factor-iv-runs-one .
 
     ex:l11-material-ten-factor-iv-runs-two a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "32-run plan · last eight mirror runs"@en ; cd:position 22 ; cd:scriptResource ex:l11-ten-factor-iv-runs-two .
+        dct:title "32-run plan · last eight mirror runs"@en ; cd:position 30 ; cd:scriptResource ex:l11-ten-factor-iv-runs-two .
 
     ex:l11-material-ten-factor-iv-decision a cd:ScriptMaterial ; cd:authoredResource true ;
-        dct:title "What can we tell the reactor team?"@en ; cd:position 23 ; cd:scriptResource ex:l11-ten-factor-iv-decision .
+        dct:title "What can we tell the reactor team?"@en ; cd:position 31 ; cd:scriptResource ex:l11-ten-factor-iv-decision .
 
     ex:l11-section-ten-factor a cd:ScriptSection ; cd:authoredResource true ;
         dct:title "Ten factors: choosing between 16 and 32 runs"@en ; cd:position 5 ;
-        dct:references ex:l11-material-ten-factor-reactor-diagram, ex:l11-material-ten-factor-reactor-treatment-levels, ex:l11-material-ten-factor-reactor-water-levels, ex:l11-material-ten-factor-reactor-batch-levels, ex:l11-material-ten-factor-reactor-response, ex:l11-material-ten-factor-reactor-questions, ex:l11-material-ten-factor-iii-pattern-table, ex:l11-material-ten-factor-iii-capacity-table, ex:l11-material-ten-factor-iii-assign-table, ex:l11-material-ten-factor-iii-rules, ex:l11-material-ten-factor-iii-recipe, ex:l11-material-ten-factor-iii-runs-one, ex:l11-material-ten-factor-iii-runs-two, ex:l11-material-ten-factor-iv-initial-predictions, ex:l11-material-ten-factor-iv-mirror-row, ex:l11-material-ten-factor-iv-mirror-settings, ex:l11-material-ten-factor-iv-mirror-predictions, ex:l11-material-ten-factor-iv-pair-examples, ex:l11-material-ten-factor-iv-capacity-table, ex:l11-material-ten-factor-iv-rules, ex:l11-material-ten-factor-iv-runs-one, ex:l11-material-ten-factor-iv-runs-two, ex:l11-material-ten-factor-iv-decision ;
-        cd:hasScriptMaterial ex:l11-material-ten-factor-reactor-diagram, ex:l11-material-ten-factor-reactor-treatment-levels, ex:l11-material-ten-factor-reactor-water-levels, ex:l11-material-ten-factor-reactor-batch-levels, ex:l11-material-ten-factor-reactor-response, ex:l11-material-ten-factor-reactor-questions, ex:l11-material-ten-factor-iii-pattern-table, ex:l11-material-ten-factor-iii-capacity-table, ex:l11-material-ten-factor-iii-assign-table, ex:l11-material-ten-factor-iii-rules, ex:l11-material-ten-factor-iii-recipe, ex:l11-material-ten-factor-iii-runs-one, ex:l11-material-ten-factor-iii-runs-two, ex:l11-material-ten-factor-iv-initial-predictions, ex:l11-material-ten-factor-iv-mirror-row, ex:l11-material-ten-factor-iv-mirror-settings, ex:l11-material-ten-factor-iv-mirror-predictions, ex:l11-material-ten-factor-iv-pair-examples, ex:l11-material-ten-factor-iv-capacity-table, ex:l11-material-ten-factor-iv-rules, ex:l11-material-ten-factor-iv-runs-one, ex:l11-material-ten-factor-iv-runs-two, ex:l11-material-ten-factor-iv-decision ;
+        dct:references ex:l11-material-ten-factor-reactor-diagram, ex:l11-material-ten-factor-reactor-treatment-graphic, ex:l11-material-ten-factor-reactor-treatment-levels, ex:l11-material-ten-factor-reactor-water-graphic, ex:l11-material-ten-factor-reactor-water-levels, ex:l11-material-ten-factor-reactor-batch-graphic, ex:l11-material-ten-factor-reactor-batch-levels, ex:l11-material-ten-factor-reactor-response-graphic, ex:l11-material-ten-factor-reactor-response, ex:l11-material-ten-factor-reactor-questions, ex:l11-material-ten-factor-iii-pattern-table, ex:l11-material-ten-factor-iii-capacity-graphic, ex:l11-material-ten-factor-iii-capacity-table, ex:l11-material-ten-factor-iii-assign-table, ex:l11-material-ten-factor-iii-rules, ex:l11-material-ten-factor-iii-recipe, ex:l11-material-ten-factor-iii-runs-one, ex:l11-material-ten-factor-iii-runs-two, ex:l11-material-ten-factor-iv-initial-graphic, ex:l11-material-ten-factor-iv-initial-predictions, ex:l11-material-ten-factor-iv-mirror-row, ex:l11-material-ten-factor-iv-mirror-settings, ex:l11-material-ten-factor-iv-mirror-graphic, ex:l11-material-ten-factor-iv-mirror-predictions, ex:l11-material-ten-factor-iv-pair-examples, ex:l11-material-ten-factor-iv-slots-graphic, ex:l11-material-ten-factor-iv-capacity-table, ex:l11-material-ten-factor-iv-rules, ex:l11-material-ten-factor-iv-runs-one, ex:l11-material-ten-factor-iv-runs-two, ex:l11-material-ten-factor-iv-decision ;
+        cd:hasScriptMaterial ex:l11-material-ten-factor-reactor-diagram, ex:l11-material-ten-factor-reactor-treatment-graphic, ex:l11-material-ten-factor-reactor-treatment-levels, ex:l11-material-ten-factor-reactor-water-graphic, ex:l11-material-ten-factor-reactor-water-levels, ex:l11-material-ten-factor-reactor-batch-graphic, ex:l11-material-ten-factor-reactor-batch-levels, ex:l11-material-ten-factor-reactor-response-graphic, ex:l11-material-ten-factor-reactor-response, ex:l11-material-ten-factor-reactor-questions, ex:l11-material-ten-factor-iii-pattern-table, ex:l11-material-ten-factor-iii-capacity-graphic, ex:l11-material-ten-factor-iii-capacity-table, ex:l11-material-ten-factor-iii-assign-table, ex:l11-material-ten-factor-iii-rules, ex:l11-material-ten-factor-iii-recipe, ex:l11-material-ten-factor-iii-runs-one, ex:l11-material-ten-factor-iii-runs-two, ex:l11-material-ten-factor-iv-initial-graphic, ex:l11-material-ten-factor-iv-initial-predictions, ex:l11-material-ten-factor-iv-mirror-row, ex:l11-material-ten-factor-iv-mirror-settings, ex:l11-material-ten-factor-iv-mirror-graphic, ex:l11-material-ten-factor-iv-mirror-predictions, ex:l11-material-ten-factor-iv-pair-examples, ex:l11-material-ten-factor-iv-slots-graphic, ex:l11-material-ten-factor-iv-capacity-table, ex:l11-material-ten-factor-iv-rules, ex:l11-material-ten-factor-iv-runs-one, ex:l11-material-ten-factor-iv-runs-two, ex:l11-material-ten-factor-iv-decision ;
         cd:relatedScene ex:l11-scene-ten-factor-reactor, ex:l11-scene-ten-factor-iii, ex:l11-scene-ten-factor-iv ;
-        cd:body "In [[ref:ex:l11-material-ten-factor-reactor-diagram]], treat a fresh batch of water with UV and peroxide while stirring. Measure caffeine before and after treatment. Use the example settings in [[ref:ex:l11-material-ten-factor-reactor-treatment-levels]], [[ref:ex:l11-material-ten-factor-reactor-water-levels]] and [[ref:ex:l11-material-ten-factor-reactor-batch-levels]]. These are teaching setpoints. In [[ref:ex:l11-material-ten-factor-reactor-response]], 0.50 to 0.15 mg/L gives 70 percent removal. One fresh batch gives one response.\n\nA full design would take 1,024 batches. [[ref:ex:l11-material-ten-factor-reactor-questions]] separates two planning questions. Screening asks which settings change removal. An interaction asks whether the effect of one setting depends on a second one. For example, increasing UV may change removal differently at low and high peroxide doses.\n\nIn [[ref:ex:l11-material-ten-factor-iii-pattern-table]], vary UV and peroxide in all four combinations. Their product is a third sign pattern. Assign this pattern to another factor and the four rows can vary three factors. Choose four base factors for ten distinct patterns. [[ref:ex:l11-material-ten-factor-iii-capacity-table]] contrasts the seven available patterns from three base factors with the fifteen from four.\n\n[[ref:ex:l11-material-ten-factor-iii-assign-table]] assigns bicarbonate the product AB. Its high or low setting in each batch follows the code. This is a decision about which settings to run. Use the remaining pair products in [[ref:ex:l11-material-ten-factor-iii-rules]] and decode the first row in [[ref:ex:l11-material-ten-factor-iii-recipe]]. The construction-order sheets are [[ref:ex:l11-material-ten-factor-iii-runs-one]] and [[ref:ex:l11-material-ten-factor-iii-runs-two]]. All main-effect columns are distinct. ABE has three letters, so the resulting plan has resolution III. Randomise the actual order where practical.\n\nIn [[ref:ex:l11-material-ten-factor-iv-initial-predictions]], compare two deliberately simple models. Both start at 60 percent removal. One adds five percentage points times the bicarbonate code E, the other adds five times the UV by peroxide code AB. The original 16 runs have E = AB, so the predictions are identical in all sixteen.\n\nIn [[ref:ex:l11-material-ten-factor-iv-mirror-row]], reverse all ten codes to get a new batch for each original. This is a full foldover. [[ref:ex:l11-material-ten-factor-iv-mirror-settings]] shows the physical settings. In the new run AB is still +1, but E has become −1. [[ref:ex:l11-material-ten-factor-iv-mirror-predictions]] shows that the two models predict 55 and 65 percent for that new run. These figures are illustrative predictions. Estimate effects using all the observed batches.\n\nTo see why sixteen runs cannot give resolution IV for ten factors, fix A as one of the assigned columns. [[ref:ex:l11-material-ten-factor-iv-pair-examples]] pairs each pattern X with A times X. If both B and AB are assigned to main effects, the AB column will also represent a two-factor interaction. The constant pairs with A and does not count as a factor. [[ref:ex:l11-material-ten-factor-iv-capacity-table]] counts eight pairs in sixteen runs, so there is room for at most eight main effects. The next regular plan size is 32 runs.\n\nFor any given A–D setting, E is AB on the first half and −AB on the mirror half. Thus A–E span all 32 settings. [[ref:ex:l11-material-ten-factor-iv-rules]] gives the equivalent generators. Every chosen factor column has an odd number of base letters. A product of two such columns has an even number after cancellation and cannot match a main-effect column. BCEF is a four-letter defining word, so the resolution is IV. Add [[ref:ex:l11-material-ten-factor-iv-runs-one]] and [[ref:ex:l11-material-ten-factor-iv-runs-two]] to the original 16 batches.\n\n[[ref:ex:l11-material-ten-factor-iv-decision]] returns to the planning question. The 16-run plan can screen main effects if two-factor interactions are small. The 32-run plan separates main effects from two-factor interactions. In that design AB still shares a column with FH and GI: UV by peroxide overlaps chloride by temperature and organic carbon by stirring. Plan targeted additional runs to separate those interactions if needed. Count replicates or centre runs separately."@en .
+        cd:body "In [[ref:ex:l11-material-ten-factor-reactor-diagram]], treat a fresh batch of water with UV and peroxide while stirring. Measure caffeine before and after treatment. Use the example settings in [[ref:ex:l11-material-ten-factor-reactor-treatment-levels]] ([[ref:ex:l11-material-ten-factor-reactor-treatment-graphic]]), [[ref:ex:l11-material-ten-factor-reactor-water-levels]] ([[ref:ex:l11-material-ten-factor-reactor-water-graphic]]) and [[ref:ex:l11-material-ten-factor-reactor-batch-levels]] ([[ref:ex:l11-material-ten-factor-reactor-batch-graphic]]). These are teaching setpoints. In [[ref:ex:l11-material-ten-factor-reactor-response]] ([[ref:ex:l11-material-ten-factor-reactor-response-graphic]]), 0.50 to 0.15 mg/L gives 70 percent removal. One fresh batch gives one response.\n\nA full design would take 1,024 batches. [[ref:ex:l11-material-ten-factor-reactor-questions]] separates two planning questions. Screening asks which settings change removal. An interaction asks whether the effect of one setting depends on a second one. For example, increasing UV may change removal differently at low and high peroxide doses.\n\nIn [[ref:ex:l11-material-ten-factor-iii-pattern-table]], vary UV and peroxide in all four combinations. Their product is a third sign pattern. Assign this pattern to another factor and the four rows can vary three factors. Choose four base factors for ten distinct patterns. [[ref:ex:l11-material-ten-factor-iii-capacity-table]] ([[ref:ex:l11-material-ten-factor-iii-capacity-graphic]]) contrasts the seven available patterns from three base factors with the fifteen from four.\n\n[[ref:ex:l11-material-ten-factor-iii-assign-table]] assigns bicarbonate the product AB. Its high or low setting in each batch follows the code. This is a decision about which settings to run. Use the remaining pair products in [[ref:ex:l11-material-ten-factor-iii-rules]] and decode the first row in [[ref:ex:l11-material-ten-factor-iii-recipe]]. The construction-order sheets are [[ref:ex:l11-material-ten-factor-iii-runs-one]] and [[ref:ex:l11-material-ten-factor-iii-runs-two]]. All main-effect columns are distinct. ABE has three letters, so the resulting plan has resolution III. Randomise the actual order where practical.\n\nIn [[ref:ex:l11-material-ten-factor-iv-initial-predictions]] ([[ref:ex:l11-material-ten-factor-iv-initial-graphic]]), compare two deliberately simple models. Both start at 60 percent removal. One adds five percentage points times the bicarbonate code E, the other adds five times the UV by peroxide code AB. The original 16 runs have E = AB, so the predictions are identical in all sixteen.\n\nIn [[ref:ex:l11-material-ten-factor-iv-mirror-row]], reverse all ten codes to get a new batch for each original. This is a full foldover. [[ref:ex:l11-material-ten-factor-iv-mirror-settings]] shows the physical settings. In the new run AB is still +1, but E has become −1. [[ref:ex:l11-material-ten-factor-iv-mirror-predictions]] ([[ref:ex:l11-material-ten-factor-iv-mirror-graphic]]) shows that the two models predict 55 and 65 percent for that new run. These figures are illustrative predictions. Estimate effects using all the observed batches.\n\nTo see why sixteen runs cannot give resolution IV for ten factors, fix A as one of the assigned columns. [[ref:ex:l11-material-ten-factor-iv-pair-examples]] pairs each pattern X with A times X. If both B and AB are assigned to main effects, the AB column will also represent a two-factor interaction. The constant pairs with A and does not count as a factor. [[ref:ex:l11-material-ten-factor-iv-capacity-table]] ([[ref:ex:l11-material-ten-factor-iv-slots-graphic]]) counts eight pairs in sixteen runs, so there is room for at most eight main effects. The next regular plan size is 32 runs.\n\nFor any given A–D setting, E is AB on the first half and −AB on the mirror half. Thus A–E span all 32 settings. [[ref:ex:l11-material-ten-factor-iv-rules]] gives the equivalent generators. Every chosen factor column has an odd number of base letters. A product of two such columns has an even number after cancellation and cannot match a main-effect column. BCEF is a four-letter defining word, so the resolution is IV. Add [[ref:ex:l11-material-ten-factor-iv-runs-one]] and [[ref:ex:l11-material-ten-factor-iv-runs-two]] to the original 16 batches.\n\n[[ref:ex:l11-material-ten-factor-iv-decision]] returns to the planning question. The 16-run plan can screen main effects if two-factor interactions are small. The 32-run plan separates main effects from two-factor interactions. In that design AB still shares a column with FH and GI: UV by peroxide overlaps chloride by temperature and organic carbon by stirring. Plan targeted additional runs to separate those interactions if needed. Count replicates or centre runs separately."@en .
 
     ex:l11-script a cd:ThematicScript ;
         cd:authoredResource true ;

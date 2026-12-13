@@ -13,5 +13,8 @@
     ex:l11-scene-orthogonality cd:footerItem ex:l11-item-orthogonality-question, ex:l11-item-orthogonality-answer .
     ex:l11-scene-balance-rules cd:stageChecklist true .
     ex:l11-scene-design-checklist cd:stageChecklist true .
+    ex:l11-scene-ten-factor-reactor cd:stageVisual true .
+    ex:l11-scene-ten-factor-iii cd:stageVisual true .
+    ex:l11-scene-ten-factor-iv cd:stageVisual true .
 
 }

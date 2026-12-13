@@ -2417,15 +2417,20 @@ def compile_scene_document(dataset: Dataset, selected_path: CoursePathReference)
                 if "disclosure" in b:
                     b["disclosure"]["order"] = i
         checklist = layout_graph is not None and (scene_id, iri(CD, "stageChecklist"), Literal(True)) in layout_graph
+        visual = layout_graph is not None and (scene_id, iri(CD, "stageVisual"), Literal(True)) in layout_graph
         if checklist and not snapshots:
             raise ValueError(f"{scene_compact}: a stage checklist requires authored stages")
+        if visual and (not snapshots or checklist):
+            raise ValueError(f"{scene_compact}: visual stages require authored stages without checklist cards")
         layout = {
             "footerBlockIds": footer_ids,
             **({"stageChecklist": True} if checklist else {}),
+            **({"stageVisual": True} if visual else {}),
             "source": [{"resourceId": scene_compact, "relationPath": relation,
                         "provenanceIds": [str(layout_graph_id)]}
-                       for relation, authored in (("cd:footerItem", footer_ids), ("cd:stageChecklist", checklist)) if authored],
-        } if footer_ids or checklist else None
+                       for relation, authored in (("cd:footerItem", footer_ids), ("cd:stageChecklist", checklist), ("cd:stageVisual", visual))
+                       if authored],
+        } if footer_ids or checklist or visual else None
         first_block = blocks[0]
         accessibility_label = (
             first_block.get("text")

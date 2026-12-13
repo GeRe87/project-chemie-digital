@@ -6,7 +6,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://w3id.org/project-chemie-digital/graph/ontology/authored-scene-stages> {
-  cd:LearningDomain cdm:definesAttribute cd:onlyAtStage, cd:factorialSelection, cd:tableHighlightGroup, cd:tableHighlightBrackets, cd:changedTableCell, cd:stageChecklist .
+  cd:LearningDomain cdm:definesAttribute cd:onlyAtStage, cd:factorialSelection, cd:tableHighlightGroup, cd:tableHighlightBrackets, cd:changedTableCell, cd:stageChecklist, cd:stageVisual .
   cd:onlyAtStage a rdf:Property, cdm:AttributeDescriptor ;
     rdfs:domain cd:SceneItem ; rdfs:range xsd:integer ;
     rdfs:comment "Display this item only in the specified zero-based stage of its scene."@en .
@@ -21,6 +21,9 @@
     rdfs:domain cd:TableCell ; rdfs:range xsd:boolean .
   cd:stageChecklist a rdf:Property, cdm:AttributeDescriptor ;
     rdfs:domain cd:SceneDefinition ; rdfs:range xsd:boolean .
+  cd:stageVisual a rdf:Property, cdm:AttributeDescriptor ;
+    rdfs:domain cd:SceneDefinition ; rdfs:range xsd:boolean ;
+    rdfs:comment "Give visual material most of the stage and place prose in short companion cards."@en .
 }
 
 <https://w3id.org/project-chemie-digital/graph/shapes/authored-scene-stages> {
@@ -45,4 +48,7 @@
   cd:StageChecklistShape a sh:NodeShape ; sh:targetSubjectsOf cd:stageChecklist ;
     sh:class cd:SceneDefinition ;
     sh:property [ sh:path cd:stageChecklist ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
+  cd:StageVisualShape a sh:NodeShape ; sh:targetSubjectsOf cd:stageVisual ;
+    sh:class cd:SceneDefinition ;
+    sh:property [ sh:path cd:stageVisual ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
 }

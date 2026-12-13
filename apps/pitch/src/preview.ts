@@ -791,6 +791,7 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
     };
     const stageParents = new Map<number, MinimalElement>();
     const checklistCards = new Map<number, MinimalElement>();
+    const visualStageColumns = new Map<number, { notes: MinimalElement; material: MinimalElement }>();
     const placementParent = (placement: RevealCompositionPlacement | undefined, block: SceneBlock): MinimalElement => {
       if (stagedBlocks.length && block === heading) return section;
       if (block.disclosure?.exclusive) {
@@ -803,6 +804,17 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
             panel.setAttribute("data-stage-checklist", "");
             sourceAttributes(panel, scene.layout.source);
           }
+          if (scene.layout?.stageVisual) {
+            panel.setAttribute("data-stage-visual", "");
+            sourceAttributes(panel, scene.layout.source);
+            const notes = dom.createElement("div");
+            notes.className = "pcd-stage-visual-notes";
+            const material = dom.createElement("div");
+            material.className = "pcd-stage-visual-material";
+            panel.appendChild(notes);
+            panel.appendChild(material);
+            visualStageColumns.set(step, { notes, material });
+          }
           panel.setAttribute("data-authored-stage", String(step));
           panel.setAttribute("data-presentation-disclosure-mode", "progressive");
           panel.setAttribute("data-presentation-disclosure-trigger-resource-id", block.disclosure.triggerResourceId!);
@@ -813,6 +825,8 @@ export function mountSceneDocuments(dom: PitchDomPort, documents: readonly Scene
           stageParents.set(step, panel);
           section.appendChild(panel);
         }
+        const visualColumns = visualStageColumns.get(step);
+        if (visualColumns) return block.kind === "prose" ? visualColumns.notes : visualColumns.material;
         if (scene.layout?.stageChecklist) {
           // Each authored rule starts a card. Its examples follow it in reading order.
           let card = checklistCards.get(step);

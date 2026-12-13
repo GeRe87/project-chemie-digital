@@ -534,7 +534,12 @@ export interface Scene {
   readonly narration?: string;
   readonly accessibility?: AccessibilityMetadata;
   /** Authored placement of selected statement blocks, independent of their teaching role. */
-  readonly layout?: { readonly footerBlockIds: readonly string[]; readonly stageChecklist?: boolean; readonly source: readonly SourceReference[] };
+  readonly layout?: {
+    readonly footerBlockIds: readonly string[];
+    readonly stageChecklist?: boolean;
+    readonly stageVisual?: boolean;
+    readonly source: readonly SourceReference[];
+  };
   /** Optional authored primary subject for orientation, independent of block layout. */
   readonly topic?: { readonly label: string; readonly source: readonly SourceReference[] };
 }
@@ -1157,8 +1162,10 @@ export function validateSceneDocument(document: unknown): asserts document is Sc
     validateOrderedIds(scene.readingOrder, scene.blocks.map((block) => block.id), `Scene ${scene.id} readingOrder`);
     if (scene.layout !== undefined) {
       const layout = scene.layout;
-      if ((!layout.stageChecklist && layout.footerBlockIds.length === 0)
-        || (layout.stageChecklist && !scene.blocks.some(block => block.disclosure?.exclusive))
+      const stagedLayout = layout.stageChecklist || layout.stageVisual;
+      if ((!stagedLayout && layout.footerBlockIds.length === 0)
+        || (stagedLayout && !scene.blocks.some(block => block.disclosure?.exclusive))
+        || (layout.stageChecklist && layout.stageVisual)
         || new Set(layout.footerBlockIds).size !== layout.footerBlockIds.length
         || !layout.footerBlockIds.every(id => scene.blocks.some(block =>
           block.id === id && block.kind === "prose" && block.intent?.kind === "explain"
