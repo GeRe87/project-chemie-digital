@@ -207,31 +207,43 @@ html:not(.print-pdf) .reveal .slides section[data-composition="main-aside-note"]
 :is([data-table-highlight="4"], [data-table-bracket-group="4"]) { --pcd-column-group: #51dca8; }
 :is([data-table-highlight="5"], [data-table-bracket-group="5"]) { --pcd-column-group: #ed9bce; }
 
+.pcd-table-brackets {
+  --pcd-bracket-width: 4px;
+  --pcd-bracket-inset: .14em;
+}
+
 .reveal .slides section[data-authored-stage-scene] .pcd-authored-stage
-  table.data-table[data-component-kind] .pcd-table-brackets td {
+  table.data-table[data-component-kind] > tfoot.pcd-table-brackets td {
   position: relative;
-  height: .7em;
+  height: 1em;
   padding: 0;
   border: 0;
 }
 
 .pcd-table-brackets [data-table-bracket-segment]::after,
-.pcd-table-brackets [data-table-bracket-tip]::before {
-  content: "";
+.pcd-table-bracket-stem {
   position: absolute;
-  inset-block-end: .1em;
   background: var(--pcd-column-group);
 }
 .pcd-table-brackets [data-table-bracket-segment]::after {
+  content: "";
   inset-inline: 0;
-  height: 2px;
+  inset-block-end: var(--pcd-bracket-inset);
+  height: var(--pcd-bracket-width);
 }
-.pcd-table-brackets [data-table-bracket-segment="start"]::after { inset-inline-start: 50%; }
-.pcd-table-brackets [data-table-bracket-segment="end"]::after { inset-inline-end: 50%; }
-.pcd-table-brackets [data-table-bracket-tip]::before {
-  inset-inline-start: calc(50% - 1px);
-  width: 2px;
-  height: .45em;
+.pcd-table-brackets [data-table-bracket-segment="start"]::after {
+  inset-inline-start: calc(50% - var(--pcd-bracket-width) / 2);
+}
+.pcd-table-brackets [data-table-bracket-segment="end"]::after {
+  inset-inline-end: calc(50% - var(--pcd-bracket-width) / 2);
+}
+.pcd-table-bracket-stem {
+  inset-block: 0;
+  inset-inline-start: calc(50% - var(--pcd-bracket-width) / 2);
+  width: var(--pcd-bracket-width);
+}
+[data-table-bracket-tip] > .pcd-table-bracket-stem {
+  inset-block-end: var(--pcd-bracket-inset);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -267,7 +279,7 @@ html:not(.print-pdf) .reveal .slides section[data-composition="main-aside-note"]
     font-size: 1.4rem;
   }
   .reveal .slides section[data-authored-stage-scene]
-    .pcd-authored-stage:has(> .lead:first-child + .lead + table:last-child) > table.data-table[data-component-kind] :is(th, td, caption) {
+    .pcd-authored-stage:has(> .lead:first-child + .lead + table:last-child) > table.data-table[data-component-kind] :is(th, tbody td, caption) {
     padding-block: .9em;
   }
   .reveal .slides section[data-authored-stage-scene] .pcd-authored-stage[data-stage-checklist] {

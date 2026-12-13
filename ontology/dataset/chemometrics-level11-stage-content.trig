@@ -4505,7 +4505,7 @@
 
   ex:l11-five-factor-quarter-resolution a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Three letters give resolution III.** ABD and ACE are the shortest words. Splitting ABD as D × AB explains the overlap between a main effect and a two-factor interaction."@en .
 
-  ex:l11-five-factor-quarter-alias-columns a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Same signs across all 8 retained runs"@en ;
+  ex:l11-five-factor-quarter-alias-columns a cd:TableDefinition ; cd:authoredResource true ; cd:tableHighlightBrackets true ; skos:prefLabel "Same signs across all 8 retained runs"@en ;
     cd:hasTableColumn ex:l11-five-factor-quarter-alias-columns-c1, ex:l11-five-factor-quarter-alias-columns-c2, ex:l11-five-factor-quarter-alias-columns-c3, ex:l11-five-factor-quarter-alias-columns-c4, ex:l11-five-factor-quarter-alias-columns-c5 ;
     cd:hasTableRow ex:l11-five-factor-quarter-alias-columns-r1, ex:l11-five-factor-quarter-alias-columns-r2, ex:l11-five-factor-quarter-alias-columns-r3, ex:l11-five-factor-quarter-alias-columns-r4, ex:l11-five-factor-quarter-alias-columns-r5, ex:l11-five-factor-quarter-alias-columns-r6, ex:l11-five-factor-quarter-alias-columns-r7, ex:l11-five-factor-quarter-alias-columns-r8 .
   ex:l11-five-factor-quarter-alias-columns-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
@@ -4595,7 +4595,7 @@
 
   ex:l11-five-factor-half-alias-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Different effects, identical columns.** AB matches CDE and ABC matches DE in every retained run. The regression can estimate only the sum of the coefficients within each pair."@en .
 
-  ex:l11-five-factor-half-aliases a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "First four runs of the 5−1 plan"@en ;
+  ex:l11-five-factor-half-aliases a cd:TableDefinition ; cd:authoredResource true ; cd:tableHighlightBrackets true ; skos:prefLabel "First four runs of the 5−1 plan"@en ;
     cd:hasTableColumn ex:l11-five-factor-half-aliases-c1, ex:l11-five-factor-half-aliases-c2, ex:l11-five-factor-half-aliases-c3, ex:l11-five-factor-half-aliases-c4, ex:l11-five-factor-half-aliases-c5 ; cd:hasTableRow ex:l11-five-factor-half-aliases-r1, ex:l11-five-factor-half-aliases-r2, ex:l11-five-factor-half-aliases-r3, ex:l11-five-factor-half-aliases-r4 .
   ex:l11-five-factor-half-aliases-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
   ex:l11-five-factor-half-aliases-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "AB"@en ; cd:tableHighlightGroup 1 .

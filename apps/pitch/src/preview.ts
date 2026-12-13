@@ -474,21 +474,31 @@ function appendBlock(
       const brackets = [...groups].flatMap(([group, members]) => {
         const first = members[0]!;
         const last = members.at(-1)!;
-        return first === last ? [] : [{ group, first, last, members }];
+        return first === last ? [] : [{ group, first, last }];
       }).sort((a, b) => (a.last - a.first) - (b.last - b.first));
       if (brackets.length) {
         const foot = dom.createElement("tfoot");
         foot.className = "pcd-table-brackets";
         foot.setAttribute("aria-hidden", "true");
-        for (const { group, first, last, members } of brackets) {
+        const laneByGroup = new Map(brackets.map(({ group }, lane) => [group, lane]));
+        for (const [lane, { group, first, last }] of brackets.entries()) {
           const row = dom.createElement("tr");
           row.setAttribute("data-table-bracket-group", String(group));
-          for (const index of block.columns.keys()) {
+          for (const [index, column] of block.columns.entries()) {
             const cell = dom.createElement("td");
             if (index >= first && index <= last) {
               const segment = index === first ? "start" : index === last ? "end" : "middle";
               cell.setAttribute("data-table-bracket-segment", segment);
-              if (members.includes(index)) cell.setAttribute("data-table-bracket-tip", "");
+            }
+            if (column.highlightGroup !== undefined) {
+              const targetLane = laneByGroup.get(column.highlightGroup);
+              if (targetLane !== undefined && targetLane >= lane) {
+                const stem = dom.createElement("span");
+                stem.className = "pcd-table-bracket-stem";
+                stem.setAttribute("data-table-bracket-group", String(column.highlightGroup));
+                if (targetLane === lane) cell.setAttribute("data-table-bracket-tip", "");
+                cell.appendChild(stem);
+              }
             }
             row.appendChild(cell);
           }
