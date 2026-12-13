@@ -741,40 +741,52 @@
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
         cd:position 4 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-resolution-limit-choices .
 
+    ex:l11-item-resolution-limit-substitute a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-limit-substitute .
+
+    ex:l11-item-resolution-limit-reject a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-limit-reject .
+
+    ex:l11-item-resolution-limit-dependent a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-resolution-limit-dependent .
+
     ex:l11-item-resolution-limit-target a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-limit-target .
+        cd:position 8 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-limit-target .
 
     ex:l11-item-resolution-limit-cancel a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-limit-cancel .
+        cd:position 9 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-limit-cancel .
 
     ex:l11-item-resolution-limit-failed a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 7 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-resolution-limit-failed .
+        cd:position 10 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-resolution-limit-failed .
 
     ex:l11-item-resolution-limit-working a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 8 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-limit-working .
+        cd:position 11 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-limit-working .
 
     ex:l11-item-resolution-limit-maximum a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 9 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-limit-maximum .
+        cd:position 12 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-limit-maximum .
 
     ex:l11-item-resolution-limit-compare a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 10 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-resolution-limit-compare .
+        cd:position 13 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-resolution-limit-compare .
 
     ex:l11-item-resolution-limit-reference a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
-        cd:position 11 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-fraction .
+        cd:position 14 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-fraction .
 
     ex:l11-scene-resolution-limit a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-resolution-limit-heading, ex:l11-item-resolution-limit-basis, ex:l11-item-resolution-limit-choose, ex:l11-item-resolution-limit-choices, ex:l11-item-resolution-limit-target, ex:l11-item-resolution-limit-cancel, ex:l11-item-resolution-limit-failed, ex:l11-item-resolution-limit-working, ex:l11-item-resolution-limit-maximum, ex:l11-item-resolution-limit-compare, ex:l11-item-resolution-limit-reference ;
+        cd:hasSceneItem ex:l11-item-resolution-limit-heading, ex:l11-item-resolution-limit-basis, ex:l11-item-resolution-limit-choose, ex:l11-item-resolution-limit-choices, ex:l11-item-resolution-limit-substitute, ex:l11-item-resolution-limit-reject, ex:l11-item-resolution-limit-dependent, ex:l11-item-resolution-limit-target, ex:l11-item-resolution-limit-cancel, ex:l11-item-resolution-limit-failed, ex:l11-item-resolution-limit-working, ex:l11-item-resolution-limit-maximum, ex:l11-item-resolution-limit-compare, ex:l11-item-resolution-limit-reference ;
         cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
-        cd:narration "Fix A, B and C as the three base factors and choose product columns for D and E. Aim for resolution IV. Each generator word would need all three base factors, so combine ABCD and ABCE. The product DE aliases the two main effects. Return to D equals AB and E equals AC. The shortest word has length three, so III is the maximum for this regular eight-run plan."@en ;
+        cd:narration "Fix A, B and C as the three base factors and choose product columns for D and E. Set D equal to ABC temporarily. Substitute it into ABCD and ABD to see why the first makes E constant and the second copies C. Aim for resolution IV. Each generator word would need all three base factors, so combine ABCD and ABCE. The product DE aliases the two main effects. Return to D equals AB and E equals AC. The shortest word has length three, so III is the maximum for this regular eight-run plan."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
 }

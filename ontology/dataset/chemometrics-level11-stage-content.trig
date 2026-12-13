@@ -4744,6 +4744,24 @@
   ex:l11-resolution-limit-choices-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "ABC"@en .
   ex:l11-resolution-limit-choices-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "A generator word of length 4"@en .
 
+  ex:l11-resolution-limit-substitute a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Fix D = ABC first.** Can we use D to build E? Substitute D before judging the new column."@en .
+
+  ex:l11-resolution-limit-reject a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Check what is left.** A constant column repeats the intercept. A copy of C would tie two main effects together."@en .
+
+  ex:l11-resolution-limit-dependent a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "After substituting D"@en ;
+    cd:hasTableColumn ex:l11-resolution-limit-dependent-c1, ex:l11-resolution-limit-dependent-c2, ex:l11-resolution-limit-dependent-c3 ; cd:hasTableRow ex:l11-resolution-limit-dependent-r1, ex:l11-resolution-limit-dependent-r2 .
+  ex:l11-resolution-limit-dependent-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Trial rule"@en .
+  ex:l11-resolution-limit-dependent-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Replace D with ABC"@en .
+  ex:l11-resolution-limit-dependent-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Result"@en .
+  ex:l11-resolution-limit-dependent-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-resolution-limit-dependent-r1-c1, ex:l11-resolution-limit-dependent-r1-c2, ex:l11-resolution-limit-dependent-r1-c3 .
+  ex:l11-resolution-limit-dependent-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "E = ABCD"@en .
+  ex:l11-resolution-limit-dependent-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "ABC × ABC = +1"@en .
+  ex:l11-resolution-limit-dependent-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "E stays high"@en .
+  ex:l11-resolution-limit-dependent-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-resolution-limit-dependent-r2-c1, ex:l11-resolution-limit-dependent-r2-c2, ex:l11-resolution-limit-dependent-r2-c3 .
+  ex:l11-resolution-limit-dependent-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "E = ABD"@en .
+  ex:l11-resolution-limit-dependent-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "AB × ABC = A²B²C = C"@en .
+  ex:l11-resolution-limit-dependent-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "E copies C"@en .
+
   ex:l11-resolution-limit-target a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Try for resolution IV.** Both generator words need at least four letters. The only three-letter product of A, B and C is ABC, so try D = ABC and E = ABC."@en .
 
   ex:l11-resolution-limit-cancel a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Combine the two words.** In ABCD × ABCE, A, B and C each appear twice and cancel. The result is DE, so D and E are aliased. Changing a generator sign leaves the word length unchanged."@en .
