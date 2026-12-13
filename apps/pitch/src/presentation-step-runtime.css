@@ -259,6 +259,17 @@ html:not(.print-pdf) .reveal .slides section[data-composition="main-aside-note"]
 @keyframes pcd-stage-table-highlight { from { background: transparent; } }
 
 @media (min-width: 740px) {
+  .reveal .slides .pcd-authored-stage:has(> figure[data-media-uri$="/uv-caffeine-batch.svg"]) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr);
+    column-gap: clamp(.85rem, 3vw, 2.5rem);
+  }
+  .reveal .slides .pcd-authored-stage > figure[data-media-uri$="/uv-caffeine-batch.svg"] {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+  .reveal .slides figure[data-media-uri$="/uv-caffeine-batch.svg"] > .media-caption {
+    text-align: center;
+  }
   .reveal .slides .pcd-authored-stage:is(
     :has(> .lead:first-child + .lead + table:last-child),
     :has(> .lead:first-child + .formula-with-legend:last-child)

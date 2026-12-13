@@ -4844,9 +4844,9 @@
   ex:l11-resolution-limit-compare-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "III"@en .
 
 
-  ex:l11-ten-factor-iii-question a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Ten factors, two settings each.** A full factorial takes 2¹⁰ = 1,024 runs. Start by asking for resolution III so all ten main effects get distinct columns."@en .
+  ex:l11-ten-factor-iii-question a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Start with the individual settings.** Can we screen ten influences on caffeine removal? Resolution III gives the ten main effects distinct columns."@en .
 
-  ex:l11-ten-factor-iii-capacity a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Pick enough base settings.** With m base factors, their products give 2ᵐ − 1 nonconstant columns. Eight runs give only seven. Sixteen runs give fifteen, enough for ten."@en .
+  ex:l11-ten-factor-iii-capacity a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Start with the smaller run count.** Three base factors give eight batches and seven nonconstant sign patterns. Four base factors give 16 batches and 15 patterns. We need ten."@en .
 
   ex:l11-ten-factor-iii-capacity-table a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "How many factors can we assign?"@en ;
     cd:hasTableColumn ex:l11-ten-factor-iii-capacity-table-c1, ex:l11-ten-factor-iii-capacity-table-c2, ex:l11-ten-factor-iii-capacity-table-c3 ; cd:hasTableRow ex:l11-ten-factor-iii-capacity-table-r1, ex:l11-ten-factor-iii-capacity-table-r2 .
@@ -4862,9 +4862,9 @@
   ex:l11-ten-factor-iii-capacity-table-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "16"@en .
   ex:l11-ten-factor-iii-capacity-table-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "15"@en .
 
-  ex:l11-ten-factor-iii-choose a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Keep A, B, C and D as the base.** List their 16 high/low combinations. Assign E to J to six different pair products. Keep each product with its own factor name."@en .
+  ex:l11-ten-factor-iii-choose a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Vary the four reactor controls freely.** List the 16 combinations of UV, peroxide, exposure time and pH. Use six different pair products to assign the other settings."@en .
 
-  ex:l11-ten-factor-iii-worked a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Compute the added settings row by row.** When A, B, C and D are all −1, E = A × B = +1. All six pair products in that row give +1. The column patterns are distinct, and E shares the pattern of AB."@en .
+  ex:l11-ten-factor-iii-worked a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Work out bicarbonate for run 1.** UV and peroxide are both low, so E = A × B = +1. The first run uses the higher bicarbonate concentration."@en .
 
   ex:l11-ten-factor-iii-rules a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Generators for the 16-run design"@en ;
     cd:hasTableColumn ex:l11-ten-factor-iii-rules-c1, ex:l11-ten-factor-iii-rules-c2, ex:l11-ten-factor-iii-rules-c3, ex:l11-ten-factor-iii-rules-c4 ; cd:hasTableRow ex:l11-ten-factor-iii-rules-r1, ex:l11-ten-factor-iii-rules-r2, ex:l11-ten-factor-iii-rules-r3 .
@@ -5130,9 +5130,9 @@
   ex:l11-ten-factor-iv-capacity-table-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "16"@en .
   ex:l11-ten-factor-iv-capacity-table-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "Yes"@en .
 
-  ex:l11-ten-factor-iv-mirror a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Make a mirror of every original run.** Keep runs 1–16 and reverse all ten signs to get runs 17–32. This is a full foldover."@en .
+  ex:l11-ten-factor-iv-mirror a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Make a second batch with the opposite settings.** Keep runs 1–16 and reverse all ten codes to get runs 17–32. That is a full foldover."@en .
 
-  ex:l11-ten-factor-iv-contrast a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**A main effect flips. A pair product stays the same.** In run 1, E and AB are both +1. In run 17, E is −1 while AB stays +1. The combined plan separates them."@en .
+  ex:l11-ten-factor-iv-contrast a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**A main-effect sign flips. A pair product stays the same.** In run 1, bicarbonate E and UV × peroxide AB are both +1. In run 17, E is −1 while AB stays +1."@en .
 
   ex:l11-ten-factor-iv-mirror-row a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Run 17 mirrors run 1"@en ;
     cd:hasTableColumn ex:l11-ten-factor-iv-mirror-row-c1, ex:l11-ten-factor-iv-mirror-row-c2, ex:l11-ten-factor-iv-mirror-row-c3, ex:l11-ten-factor-iv-mirror-row-c4, ex:l11-ten-factor-iv-mirror-row-c5, ex:l11-ten-factor-iv-mirror-row-c6, ex:l11-ten-factor-iv-mirror-row-c7, ex:l11-ten-factor-iv-mirror-row-c8, ex:l11-ten-factor-iv-mirror-row-c9, ex:l11-ten-factor-iv-mirror-row-c10, ex:l11-ten-factor-iv-mirror-row-c11 ; cd:hasTableRow ex:l11-ten-factor-iv-mirror-row-r1, ex:l11-ten-factor-iv-mirror-row-r2 .
@@ -5308,7 +5308,7 @@
   ex:l11-ten-factor-iv-runs-one-r8-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
   ex:l11-ten-factor-iv-runs-one-r8-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
 
-  ex:l11-ten-factor-iv-sheet-two a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Add mirror runs 25–32.** Reverse every factor sign in runs 9–16. The 32-run plan separates main effects from two-factor interactions. Some two-factor interactions still share a column, for example BE and CF."@en .
+  ex:l11-ten-factor-iv-sheet-two a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Finish the 32-batch plan.** Combine these mirror runs with the original 16 runs. Each row gives the settings for one fresh batch and produces one caffeine-removal response."@en .
 
   ex:l11-ten-factor-iv-runs-two a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "32-run plan · last eight mirror runs"@en ;
     cd:hasTableColumn ex:l11-ten-factor-iv-runs-two-c1, ex:l11-ten-factor-iv-runs-two-c2, ex:l11-ten-factor-iv-runs-two-c3, ex:l11-ten-factor-iv-runs-two-c4, ex:l11-ten-factor-iv-runs-two-c5, ex:l11-ten-factor-iv-runs-two-c6, ex:l11-ten-factor-iv-runs-two-c7, ex:l11-ten-factor-iv-runs-two-c8, ex:l11-ten-factor-iv-runs-two-c9, ex:l11-ten-factor-iv-runs-two-c10, ex:l11-ten-factor-iv-runs-two-c11 ; cd:hasTableRow ex:l11-ten-factor-iv-runs-two-r1, ex:l11-ten-factor-iv-runs-two-r2, ex:l11-ten-factor-iv-runs-two-r3, ex:l11-ten-factor-iv-runs-two-r4, ex:l11-ten-factor-iv-runs-two-r5, ex:l11-ten-factor-iv-runs-two-r6, ex:l11-ten-factor-iv-runs-two-r7, ex:l11-ten-factor-iv-runs-two-r8 .
@@ -5419,6 +5419,163 @@
   ex:l11-ten-factor-iv-runs-two-r8-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
   ex:l11-ten-factor-iv-runs-two-r8-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
   ex:l11-ten-factor-iv-runs-two-r8-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+
+
+  ex:l11-ten-factor-reactor-reactor a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Start with one batch of water.** Add peroxide and irradiate the stirred water with UV-C. The light activates peroxide, forming reactive species that can break down caffeine."@en .
+
+  ex:l11-ten-factor-reactor-measure a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Measure caffeine before and after exposure.** The response is the percentage of the starting caffeine removed."@en .
+
+  ex:l11-ten-factor-reactor-diagram a cd:MediaAsset ; cd:authoredResource true ; cd:alternativeText "An inlet sample, a stirred UV reactor with a lamp above the liquid, and an outlet sample with fewer caffeine markers."@en ; dct:description "A fresh batch, UV/peroxide treatment, then a second sample"@en ; cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/uv-caffeine-batch.svg"^^xsd:anyURI .
+
+  ex:l11-ten-factor-reactor-treatment a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**What can we change on the reactor?** We can set the irradiance, peroxide dose, exposure time and starting pH."@en .
+
+  ex:l11-ten-factor-reactor-coding a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Give each setting two levels.** Use −1 for the low setting and +1 for the high setting. These are example setpoints for a lab plan."@en .
+
+  ex:l11-ten-factor-reactor-treatment-levels a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Four treatment settings"@en ;
+    cd:hasTableColumn ex:l11-ten-factor-reactor-treatment-levels-c1, ex:l11-ten-factor-reactor-treatment-levels-c2, ex:l11-ten-factor-reactor-treatment-levels-c3 ; cd:hasTableRow ex:l11-ten-factor-reactor-treatment-levels-r1, ex:l11-ten-factor-reactor-treatment-levels-r2, ex:l11-ten-factor-reactor-treatment-levels-r3, ex:l11-ten-factor-reactor-treatment-levels-r4 .
+  ex:l11-ten-factor-reactor-treatment-levels-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Factor"@en .
+  ex:l11-ten-factor-reactor-treatment-levels-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Low (−1)"@en .
+  ex:l11-ten-factor-reactor-treatment-levels-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "High (+1)"@en .
+  ex:l11-ten-factor-reactor-treatment-levels-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-ten-factor-reactor-treatment-levels-r1-c1, ex:l11-ten-factor-reactor-treatment-levels-r1-c2, ex:l11-ten-factor-reactor-treatment-levels-r1-c3 .
+  ex:l11-ten-factor-reactor-treatment-levels-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "A · UV irradiance"@en .
+  ex:l11-ten-factor-reactor-treatment-levels-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "2 mW/cm²"@en .
+  ex:l11-ten-factor-reactor-treatment-levels-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "4 mW/cm²"@en .
+  ex:l11-ten-factor-reactor-treatment-levels-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-ten-factor-reactor-treatment-levels-r2-c1, ex:l11-ten-factor-reactor-treatment-levels-r2-c2, ex:l11-ten-factor-reactor-treatment-levels-r2-c3 .
+  ex:l11-ten-factor-reactor-treatment-levels-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "B · H₂O₂ dose"@en .
+  ex:l11-ten-factor-reactor-treatment-levels-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "3 mg/L"@en .
+  ex:l11-ten-factor-reactor-treatment-levels-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "9 mg/L"@en .
+  ex:l11-ten-factor-reactor-treatment-levels-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-ten-factor-reactor-treatment-levels-r3-c1, ex:l11-ten-factor-reactor-treatment-levels-r3-c2, ex:l11-ten-factor-reactor-treatment-levels-r3-c3 .
+  ex:l11-ten-factor-reactor-treatment-levels-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "C · Exposure time"@en .
+  ex:l11-ten-factor-reactor-treatment-levels-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "5 min"@en .
+  ex:l11-ten-factor-reactor-treatment-levels-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "15 min"@en .
+  ex:l11-ten-factor-reactor-treatment-levels-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-ten-factor-reactor-treatment-levels-r4-c1, ex:l11-ten-factor-reactor-treatment-levels-r4-c2, ex:l11-ten-factor-reactor-treatment-levels-r4-c3 .
+  ex:l11-ten-factor-reactor-treatment-levels-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "D · Initial pH"@en .
+  ex:l11-ten-factor-reactor-treatment-levels-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "6.5"@en .
+  ex:l11-ten-factor-reactor-treatment-levels-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "8.0"@en .
+
+  ex:l11-ten-factor-reactor-water a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**What changes with the source water?** Prepare different water matrices. Bicarbonate and dissolved organic matter can compete for reactive species. Chloride is another matrix variable to screen."@en .
+
+  ex:l11-ten-factor-reactor-water-levels a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Three water-matrix settings"@en ;
+    cd:hasTableColumn ex:l11-ten-factor-reactor-water-levels-c1, ex:l11-ten-factor-reactor-water-levels-c2, ex:l11-ten-factor-reactor-water-levels-c3 ; cd:hasTableRow ex:l11-ten-factor-reactor-water-levels-r1, ex:l11-ten-factor-reactor-water-levels-r2, ex:l11-ten-factor-reactor-water-levels-r3 .
+  ex:l11-ten-factor-reactor-water-levels-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Factor"@en .
+  ex:l11-ten-factor-reactor-water-levels-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Low (−1)"@en .
+  ex:l11-ten-factor-reactor-water-levels-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "High (+1)"@en .
+  ex:l11-ten-factor-reactor-water-levels-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-ten-factor-reactor-water-levels-r1-c1, ex:l11-ten-factor-reactor-water-levels-r1-c2, ex:l11-ten-factor-reactor-water-levels-r1-c3 .
+  ex:l11-ten-factor-reactor-water-levels-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "E · Bicarbonate"@en .
+  ex:l11-ten-factor-reactor-water-levels-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "25 mg/L"@en .
+  ex:l11-ten-factor-reactor-water-levels-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "100 mg/L"@en .
+  ex:l11-ten-factor-reactor-water-levels-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-ten-factor-reactor-water-levels-r2-c1, ex:l11-ten-factor-reactor-water-levels-r2-c2, ex:l11-ten-factor-reactor-water-levels-r2-c3 .
+  ex:l11-ten-factor-reactor-water-levels-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "F · Chloride"@en .
+  ex:l11-ten-factor-reactor-water-levels-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "25 mg/L"@en .
+  ex:l11-ten-factor-reactor-water-levels-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "150 mg/L"@en .
+  ex:l11-ten-factor-reactor-water-levels-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-ten-factor-reactor-water-levels-r3-c1, ex:l11-ten-factor-reactor-water-levels-r3-c2, ex:l11-ten-factor-reactor-water-levels-r3-c3 .
+  ex:l11-ten-factor-reactor-water-levels-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "G · Dissolved organic carbon"@en .
+  ex:l11-ten-factor-reactor-water-levels-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "1 mg C/L"@en .
+  ex:l11-ten-factor-reactor-water-levels-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "4 mg C/L"@en .
+
+  ex:l11-ten-factor-reactor-batch a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**What else can we set for a batch?** Control the water temperature and the stirrer, then choose the starting caffeine concentration. That brings us to ten factors."@en .
+
+  ex:l11-ten-factor-reactor-batch-levels a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Three batch settings"@en ;
+    cd:hasTableColumn ex:l11-ten-factor-reactor-batch-levels-c1, ex:l11-ten-factor-reactor-batch-levels-c2, ex:l11-ten-factor-reactor-batch-levels-c3 ; cd:hasTableRow ex:l11-ten-factor-reactor-batch-levels-r1, ex:l11-ten-factor-reactor-batch-levels-r2, ex:l11-ten-factor-reactor-batch-levels-r3 .
+  ex:l11-ten-factor-reactor-batch-levels-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Factor"@en .
+  ex:l11-ten-factor-reactor-batch-levels-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Low (−1)"@en .
+  ex:l11-ten-factor-reactor-batch-levels-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "High (+1)"@en .
+  ex:l11-ten-factor-reactor-batch-levels-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-ten-factor-reactor-batch-levels-r1-c1, ex:l11-ten-factor-reactor-batch-levels-r1-c2, ex:l11-ten-factor-reactor-batch-levels-r1-c3 .
+  ex:l11-ten-factor-reactor-batch-levels-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "H · Water temperature"@en .
+  ex:l11-ten-factor-reactor-batch-levels-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "15 °C"@en .
+  ex:l11-ten-factor-reactor-batch-levels-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "25 °C"@en .
+  ex:l11-ten-factor-reactor-batch-levels-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-ten-factor-reactor-batch-levels-r2-c1, ex:l11-ten-factor-reactor-batch-levels-r2-c2, ex:l11-ten-factor-reactor-batch-levels-r2-c3 .
+  ex:l11-ten-factor-reactor-batch-levels-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "I · Stirring speed"@en .
+  ex:l11-ten-factor-reactor-batch-levels-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "200 rpm"@en .
+  ex:l11-ten-factor-reactor-batch-levels-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "400 rpm"@en .
+  ex:l11-ten-factor-reactor-batch-levels-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-ten-factor-reactor-batch-levels-r3-c1, ex:l11-ten-factor-reactor-batch-levels-r3-c2, ex:l11-ten-factor-reactor-batch-levels-r3-c3 .
+  ex:l11-ten-factor-reactor-batch-levels-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "J · Initial caffeine"@en .
+  ex:l11-ten-factor-reactor-batch-levels-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0.10 mg/L"@en .
+  ex:l11-ten-factor-reactor-batch-levels-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0.50 mg/L"@en .
+
+  ex:l11-ten-factor-reactor-example a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**One row means one fresh batch.** For example, 0.50 mg/L before treatment and 0.15 mg/L after would give 70% removal. The values illustrate how we calculate the response."@en .
+
+  ex:l11-ten-factor-reactor-budget a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**We cannot run 1,024 batches.** Two levels for each of ten factors give 2¹⁰ combinations. Can we screen the settings with a fraction of those runs?"@en .
+
+  ex:l11-ten-factor-reactor-response a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "One response for each run"@en ;
+    cd:hasTableColumn ex:l11-ten-factor-reactor-response-c1, ex:l11-ten-factor-reactor-response-c2 ; cd:hasTableRow ex:l11-ten-factor-reactor-response-r1, ex:l11-ten-factor-reactor-response-r2, ex:l11-ten-factor-reactor-response-r3 .
+  ex:l11-ten-factor-reactor-response-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Sample"@en .
+  ex:l11-ten-factor-reactor-response-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Example caffeine"@en .
+  ex:l11-ten-factor-reactor-response-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-ten-factor-reactor-response-r1-c1, ex:l11-ten-factor-reactor-response-r1-c2 .
+  ex:l11-ten-factor-reactor-response-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Before UV"@en .
+  ex:l11-ten-factor-reactor-response-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0.50 mg/L"@en .
+  ex:l11-ten-factor-reactor-response-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-ten-factor-reactor-response-r2-c1, ex:l11-ten-factor-reactor-response-r2-c2 .
+  ex:l11-ten-factor-reactor-response-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "After UV"@en .
+  ex:l11-ten-factor-reactor-response-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0.15 mg/L"@en .
+  ex:l11-ten-factor-reactor-response-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-ten-factor-reactor-response-r3-c1, ex:l11-ten-factor-reactor-response-r3-c2 .
+  ex:l11-ten-factor-reactor-response-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Removal"@en .
+  ex:l11-ten-factor-reactor-response-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "70%"@en .
+
+  ex:l11-ten-factor-iii-decode a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Read the first row as a batch recipe.** Set the four reactor controls low. The six pair products are all +1, so prepare the high water-matrix and batch settings."@en .
+
+  ex:l11-ten-factor-iii-bicarb a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**The code tells us what to prepare.** E = A × B gives +1 for this row. That tells us to set bicarbonate to 100 mg/L."@en .
+
+  ex:l11-ten-factor-iii-recipe a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Run 1 in the laboratory"@en ;
+    cd:hasTableColumn ex:l11-ten-factor-iii-recipe-c1, ex:l11-ten-factor-iii-recipe-c2, ex:l11-ten-factor-iii-recipe-c3 ; cd:hasTableRow ex:l11-ten-factor-iii-recipe-r1, ex:l11-ten-factor-iii-recipe-r2, ex:l11-ten-factor-iii-recipe-r3 .
+  ex:l11-ten-factor-iii-recipe-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Part"@en .
+  ex:l11-ten-factor-iii-recipe-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Code"@en .
+  ex:l11-ten-factor-iii-recipe-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Settings"@en .
+  ex:l11-ten-factor-iii-recipe-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-ten-factor-iii-recipe-r1-c1, ex:l11-ten-factor-iii-recipe-r1-c2, ex:l11-ten-factor-iii-recipe-r1-c3 .
+  ex:l11-ten-factor-iii-recipe-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Reactor"@en .
+  ex:l11-ten-factor-iii-recipe-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "A− B− C− D−"@en .
+  ex:l11-ten-factor-iii-recipe-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "2 mW/cm² · 3 mg/L H₂O₂ · 5 min · pH 6.5"@en .
+  ex:l11-ten-factor-iii-recipe-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-ten-factor-iii-recipe-r2-c1, ex:l11-ten-factor-iii-recipe-r2-c2, ex:l11-ten-factor-iii-recipe-r2-c3 .
+  ex:l11-ten-factor-iii-recipe-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Water"@en .
+  ex:l11-ten-factor-iii-recipe-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "E+ F+ G+"@en .
+  ex:l11-ten-factor-iii-recipe-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "100 mg/L HCO₃⁻ · 150 mg/L Cl⁻ · 4 mg C/L"@en .
+  ex:l11-ten-factor-iii-recipe-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-ten-factor-iii-recipe-r3-c1, ex:l11-ten-factor-iii-recipe-r3-c2, ex:l11-ten-factor-iii-recipe-r3-c3 .
+  ex:l11-ten-factor-iii-recipe-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Batch"@en .
+  ex:l11-ten-factor-iii-recipe-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "H+ I+ J+"@en .
+  ex:l11-ten-factor-iii-recipe-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "25 °C · 400 rpm · 0.50 mg/L caffeine"@en .
+
+  ex:l11-ten-factor-iv-compare-physical a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**What changes in the mirror batch?** Run 17 reverses all ten settings of run 1. Compare just the lamp, peroxide and bicarbonate here."@en .
+
+  ex:l11-ten-factor-iv-separate-bicarb a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Both runs have A × B = +1.** Bicarbonate goes from 100 to 25 mg/L. Across all 32 runs we can distinguish its main effect from the UV × peroxide interaction."@en .
+
+  ex:l11-ten-factor-iv-mirror-settings a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Same coded UV × peroxide product"@en ;
+    cd:hasTableColumn ex:l11-ten-factor-iv-mirror-settings-c1, ex:l11-ten-factor-iv-mirror-settings-c2, ex:l11-ten-factor-iv-mirror-settings-c3 ; cd:hasTableRow ex:l11-ten-factor-iv-mirror-settings-r1, ex:l11-ten-factor-iv-mirror-settings-r2, ex:l11-ten-factor-iv-mirror-settings-r3, ex:l11-ten-factor-iv-mirror-settings-r4 .
+  ex:l11-ten-factor-iv-mirror-settings-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Setting"@en .
+  ex:l11-ten-factor-iv-mirror-settings-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Run 1"@en .
+  ex:l11-ten-factor-iv-mirror-settings-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Run 17"@en .
+  ex:l11-ten-factor-iv-mirror-settings-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-ten-factor-iv-mirror-settings-r1-c1, ex:l11-ten-factor-iv-mirror-settings-r1-c2, ex:l11-ten-factor-iv-mirror-settings-r1-c3 .
+  ex:l11-ten-factor-iv-mirror-settings-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "UV irradiance"@en .
+  ex:l11-ten-factor-iv-mirror-settings-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "2 mW/cm²"@en .
+  ex:l11-ten-factor-iv-mirror-settings-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "4 mW/cm²"@en ; cd:changedTableCell true .
+  ex:l11-ten-factor-iv-mirror-settings-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-ten-factor-iv-mirror-settings-r2-c1, ex:l11-ten-factor-iv-mirror-settings-r2-c2, ex:l11-ten-factor-iv-mirror-settings-r2-c3 .
+  ex:l11-ten-factor-iv-mirror-settings-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "H₂O₂ dose"@en .
+  ex:l11-ten-factor-iv-mirror-settings-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "3 mg/L"@en .
+  ex:l11-ten-factor-iv-mirror-settings-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "9 mg/L"@en ; cd:changedTableCell true .
+  ex:l11-ten-factor-iv-mirror-settings-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-ten-factor-iv-mirror-settings-r3-c1, ex:l11-ten-factor-iv-mirror-settings-r3-c2, ex:l11-ten-factor-iv-mirror-settings-r3-c3 .
+  ex:l11-ten-factor-iv-mirror-settings-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Bicarbonate"@en .
+  ex:l11-ten-factor-iv-mirror-settings-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "100 mg/L"@en .
+  ex:l11-ten-factor-iv-mirror-settings-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "25 mg/L"@en ; cd:changedTableCell true .
+  ex:l11-ten-factor-iv-mirror-settings-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-ten-factor-iv-mirror-settings-r4-c1, ex:l11-ten-factor-iv-mirror-settings-r4-c2, ex:l11-ten-factor-iv-mirror-settings-r4-c3 .
+  ex:l11-ten-factor-iv-mirror-settings-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "A × B"@en .
+  ex:l11-ten-factor-iv-mirror-settings-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-mirror-settings-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+
+  ex:l11-ten-factor-iv-interpret a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Choose the plan for the question.** Use 16 runs for an initial screen when two-factor interactions are expected to be small. Use 32 runs to keep those interactions separate from the main effects."@en .
+
+  ex:l11-ten-factor-iv-follow-up a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Test the interaction you care about next.** In this 32-run plan, the UV × peroxide term still shares a column with chloride × temperature and organic carbon × stirring. Follow-up runs can separate the specific terms."@en .
+
+  ex:l11-ten-factor-iv-decision a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "What can we tell the reactor team?"@en ;
+    cd:hasTableColumn ex:l11-ten-factor-iv-decision-c1, ex:l11-ten-factor-iv-decision-c2, ex:l11-ten-factor-iv-decision-c3 ; cd:hasTableRow ex:l11-ten-factor-iv-decision-r1, ex:l11-ten-factor-iv-decision-r2 .
+  ex:l11-ten-factor-iv-decision-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Plan"@en .
+  ex:l11-ten-factor-iv-decision-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Useful for"@en .
+  ex:l11-ten-factor-iv-decision-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Alias example"@en .
+  ex:l11-ten-factor-iv-decision-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-ten-factor-iv-decision-r1-c1, ex:l11-ten-factor-iv-decision-r1-c2, ex:l11-ten-factor-iv-decision-r1-c3 .
+  ex:l11-ten-factor-iv-decision-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "16 runs · III"@en .
+  ex:l11-ten-factor-iv-decision-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "Screen main effects"@en .
+  ex:l11-ten-factor-iv-decision-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "Bicarbonate ↔ UV × H₂O₂"@en .
+  ex:l11-ten-factor-iv-decision-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-ten-factor-iv-decision-r2-c1, ex:l11-ten-factor-iv-decision-r2-c2, ex:l11-ten-factor-iv-decision-r2-c3 .
+  ex:l11-ten-factor-iv-decision-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "32 runs · IV"@en .
+  ex:l11-ten-factor-iv-decision-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "Screen main effects without two-factor aliases"@en .
+  ex:l11-ten-factor-iv-decision-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "UV × H₂O₂ ↔ chloride × temperature"@en .
 
 
 }
