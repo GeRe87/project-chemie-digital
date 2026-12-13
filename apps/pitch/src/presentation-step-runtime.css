@@ -258,6 +258,10 @@ html:not(.print-pdf) .reveal .slides section[data-composition="main-aside-note"]
 @keyframes pcd-stage-figure-in { from { opacity: .55; } }
 @keyframes pcd-stage-table-highlight { from { background: transparent; } }
 
+body[data-presentation-theme="dark"] figure[data-media-uri$="/uv-caffeine-batch.svg"] .teaching-svg [fill="#84c4cf"] {
+  fill: #277486;
+}
+
 @media (min-width: 740px) {
   .reveal .slides .pcd-authored-stage:has(> figure[data-media-uri$="/uv-caffeine-batch.svg"]) {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr);

@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310">
-  <rect x="4" y="12" width="752" height="286" rx="28" fill="#152b3c"/>
-  <g stroke="#c1dfeb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="4" y="12" width="752" height="286" rx="28" fill="#f3f8fb" stroke="#a7b9c7" stroke-width="2"/>
+  <g stroke="#10698a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
     <path d="M92 124h55m-49 0v92q0 12 12 12h19q12 0 12-12v-92" fill="none"/>
-    <path d="M100 164h39v51q0 10-10 10h-19q-10 0-10-10z" fill="#214d5f" stroke="none"/>
+    <path d="M100 164h39v51q0 10-10 10h-19q-10 0-10-10z" fill="#c8e6ef" stroke="none"/>
     <path d="M612 124h55m-49 0v92q0 12 12 12h19q12 0 12-12v-92" fill="none"/>
-    <path d="M620 164h39v51q0 10-10 10h-19q-10 0-10-10z" fill="#214d5f" stroke="none"/>
+    <path d="M620 164h39v51q0 10-10 10h-19q-10 0-10-10z" fill="#c8e6ef" stroke="none"/>
     <path d="M174 176h64m-15-12 15 12-15 12m298-12h64m-15-12 15 12-15 12" fill="none"/>
   </g>
-  <g fill="#f3b26c">
+  <g fill="#a14518">
     <circle cx="109" cy="177" r="3"/><circle cx="130" cy="183" r="3"/>
     <circle cx="117" cy="191" r="3"/><circle cx="130" cy="200" r="3"/>
     <circle cx="108" cy="206" r="3"/><circle cx="121" cy="215" r="3"/>
     <circle cx="632" cy="186" r="3"/><circle cx="648" cy="208" r="3"/>
   </g>
-  <rect x="269" y="48" width="222" height="209" rx="15" fill="#213d51" stroke="#77abc0" stroke-width="4"/>
-  <rect x="295" y="68" width="170" height="14" rx="7" fill="#c6a9ff"/>
-  <g stroke="#a886ef" stroke-width="3" stroke-linecap="round" opacity=".8">
+  <rect x="269" y="48" width="222" height="209" rx="15" fill="#dceef5" stroke="#527283" stroke-width="4"/>
+  <rect x="295" y="68" width="170" height="14" rx="7" fill="#5c3a98"/>
+  <g stroke="#5c3a98" stroke-width="3" stroke-linecap="round" opacity=".8">
     <path d="M311 94l-13 30m46-30-8 30m43-30v30m43-30 8 30m20-30 13 30"/>
   </g>
-  <path d="M310 136h140m-132 0 9 81q2 15 17 15h72q15 0 17-15l9-81" fill="none" stroke="#c1dfeb" stroke-width="4" stroke-linecap="round"/>
-  <path d="M322 168q29-10 57 0t59 0l-6 47q-1 14-16 14h-72q-14 0-16-14z" fill="#277486"/>
-  <g fill="#ffc78d">
+  <path d="M310 136h140m-132 0 9 81q2 15 17 15h72q15 0 17-15l9-81" fill="none" stroke="#10698a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M322 168q29-10 57 0t59 0l-6 47q-1 14-16 14h-72q-14 0-16-14z" fill="#84c4cf"/>
+  <g fill="#a14518">
     <circle data-stage-motion="particle" cx="346" cy="184" r="4"/>
     <circle data-stage-motion="particle" cx="395" cy="181" r="4"/>
     <circle data-stage-motion="particle" cx="416" cy="199" r="4"/>
     <circle data-stage-motion="particle" cx="357" cy="205" r="4"/>
   </g>
-  <rect data-stage-motion="stir" x="363" y="215" width="34" height="7" rx="3.5" fill="#c1dfeb"/>
+  <rect data-stage-motion="stir" x="363" y="215" width="34" height="7" rx="3.5" fill="#10698a"/>
 </svg>
