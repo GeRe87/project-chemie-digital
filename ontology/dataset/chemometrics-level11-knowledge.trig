@@ -152,13 +152,13 @@
 
     ex:l11-heading-ten-factor-iii a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "Ten factors in 16 runs"@en ;
-        cd:body "Ten factors in 16 runs"@en .
+        skos:prefLabel "How do we build a 16-run screen?"@en ;
+        cd:body "How do we build a 16-run screen?"@en .
 
     ex:l11-heading-ten-factor-iv a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "Can we separate main effects from interactions?"@en ;
-        cd:body "Can we separate main effects from interactions?"@en .
+        skos:prefLabel "When do we need 32 runs?"@en ;
+        cd:body "When do we need 32 runs?"@en .
 
 
     ex:l11-heading-ten-factor-reactor a cd:Interpretation ;
