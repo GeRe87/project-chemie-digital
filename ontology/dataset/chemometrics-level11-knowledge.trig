@@ -30,14 +30,14 @@
         dct:identifier "l11-nist-fraction" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri3344.htm> ;
         dct:title "Fractional factorial design specifications and design resolution"@en ;
-        cd:supportsResource ex:l11-definition, ex:l11-reference-fraction, ex:l11-scene-plan, ex:l11-scene-resolution-limit .
+        cd:supportsResource ex:l11-definition, ex:l11-reference-fraction, ex:l11-scene-plan, ex:l11-scene-resolution-limit, ex:l11-scene-ten-factor-iii, ex:l11-scene-ten-factor-iv .
 
     ex:l11-source-teaching a cd:Source ;
         cd:authoredResource true ;
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l11-original-reactor-screening" ;
         dct:title "Original reactor screening illustrations and hypothetical contrasts"@en ;
-        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-scene-balance-rules, ex:l11-scene-orthogonality, ex:l11-scene-design-checklist, ex:l11-scene-select-runs, ex:l11-scene-construct-eight-plans, ex:l11-scene-fraction-summary, ex:l11-scene-five-factor-half, ex:l11-scene-five-factor-quarter, ex:l11-scene-resolution-limit .
+        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-scene-balance-rules, ex:l11-scene-orthogonality, ex:l11-scene-design-checklist, ex:l11-scene-select-runs, ex:l11-scene-construct-eight-plans, ex:l11-scene-fraction-summary, ex:l11-scene-five-factor-half, ex:l11-scene-five-factor-quarter, ex:l11-scene-resolution-limit, ex:l11-scene-ten-factor-iii, ex:l11-scene-ten-factor-iv .
 
     ex:l11-heading-opening a cd:Interpretation ;
         cd:authoredResource true ;
@@ -149,5 +149,16 @@
         cd:authoredResource true ;
         skos:prefLabel "Can we reach resolution IV in eight runs?"@en ;
         cd:body "Can we reach resolution IV in eight runs?"@en .
+
+    ex:l11-heading-ten-factor-iii a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Ten factors in 16 runs"@en ;
+        cd:body "Ten factors in 16 runs"@en .
+
+    ex:l11-heading-ten-factor-iv a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "Can we separate main effects from interactions?"@en ;
+        cd:body "Can we separate main effects from interactions?"@en .
+
 
 }
