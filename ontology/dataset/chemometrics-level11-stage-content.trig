@@ -4726,4 +4726,63 @@
 
   ex:l11-five-factor-quarter-design-choice a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Choose according to what you need to estimate.** With 16 runs, the 5−1 plan keeps the five main effects and ten two-factor terms in separate columns. With 8 runs, the 5−2 plan is cheaper and can mix main effects with two-factor terms."@en .
 
+  ex:l11-resolution-limit-basis a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Start with eight A–B–C combinations.** For a 5−2 plan, three factors form the full base plan. Pick one product of their columns to set D and another to set E."@en .
+
+  ex:l11-resolution-limit-choose a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Keep five distinct main-effect columns.** Reuse of A, B or C aliases two main effects. Choose two different products from AB, AC, BC and ABC."@en .
+
+  ex:l11-resolution-limit-choices a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Which columns could set D and E?"@en ;
+    cd:hasTableColumn ex:l11-resolution-limit-choices-c1, ex:l11-resolution-limit-choices-c2 ; cd:hasTableRow ex:l11-resolution-limit-choices-r1, ex:l11-resolution-limit-choices-r2, ex:l11-resolution-limit-choices-r3 .
+  ex:l11-resolution-limit-choices-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Base-column product"@en .
+  ex:l11-resolution-limit-choices-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "What it gives us"@en .
+  ex:l11-resolution-limit-choices-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-resolution-limit-choices-r1-c1, ex:l11-resolution-limit-choices-r1-c2 .
+  ex:l11-resolution-limit-choices-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "A, B, C"@en .
+  ex:l11-resolution-limit-choices-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "Already used as main effects"@en .
+  ex:l11-resolution-limit-choices-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-resolution-limit-choices-r2-c1, ex:l11-resolution-limit-choices-r2-c2 .
+  ex:l11-resolution-limit-choices-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "AB, AC, BC"@en .
+  ex:l11-resolution-limit-choices-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "Generator words of length 3"@en .
+  ex:l11-resolution-limit-choices-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-resolution-limit-choices-r3-c1, ex:l11-resolution-limit-choices-r3-c2 .
+  ex:l11-resolution-limit-choices-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "ABC"@en .
+  ex:l11-resolution-limit-choices-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "A generator word of length 4"@en .
+
+  ex:l11-resolution-limit-target a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Try for resolution IV.** Both generator words need at least four letters. The only three-letter product of A, B and C is ABC, so try D = ABC and E = ABC."@en .
+
+  ex:l11-resolution-limit-cancel a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Combine the two words.** In ABCD × ABCE, A, B and C each appear twice and cancel. The result is DE, so D and E are aliased. Changing a generator sign leaves the word length unchanged."@en .
+
+  ex:l11-resolution-limit-failed a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "The shortest word comes from the product"@en ;
+    cd:hasTableColumn ex:l11-resolution-limit-failed-c1, ex:l11-resolution-limit-failed-c2, ex:l11-resolution-limit-failed-c3 ; cd:hasTableRow ex:l11-resolution-limit-failed-r1, ex:l11-resolution-limit-failed-r2, ex:l11-resolution-limit-failed-r3 .
+  ex:l11-resolution-limit-failed-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "From"@en .
+  ex:l11-resolution-limit-failed-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Word"@en .
+  ex:l11-resolution-limit-failed-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Length"@en .
+  ex:l11-resolution-limit-failed-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-resolution-limit-failed-r1-c1, ex:l11-resolution-limit-failed-r1-c2, ex:l11-resolution-limit-failed-r1-c3 .
+  ex:l11-resolution-limit-failed-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "D = ABC"@en .
+  ex:l11-resolution-limit-failed-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "ABCD"@en .
+  ex:l11-resolution-limit-failed-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "4"@en .
+  ex:l11-resolution-limit-failed-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-resolution-limit-failed-r2-c1, ex:l11-resolution-limit-failed-r2-c2, ex:l11-resolution-limit-failed-r2-c3 .
+  ex:l11-resolution-limit-failed-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "E = ABC"@en .
+  ex:l11-resolution-limit-failed-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "ABCE"@en .
+  ex:l11-resolution-limit-failed-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "4"@en .
+  ex:l11-resolution-limit-failed-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-resolution-limit-failed-r3-c1, ex:l11-resolution-limit-failed-r3-c2, ex:l11-resolution-limit-failed-r3-c3 .
+  ex:l11-resolution-limit-failed-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "ABCD × ABCE"@en .
+  ex:l11-resolution-limit-failed-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "DE"@en .
+  ex:l11-resolution-limit-failed-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "2"@en .
+
+  ex:l11-resolution-limit-working a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Choose D = AB and E = AC.** The words are ABD and ACE. Their product is BCDE. The shortest words have three letters."@en .
+
+  ex:l11-resolution-limit-maximum a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Resolution III is the maximum.** IV or higher would force D and E to use the same product. This choice reaches III. The five main effects have distinct columns. D still shares a column with AB, and E with AC."@en .
+
+  ex:l11-resolution-limit-compare a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Compare the complete word lists"@en ;
+    cd:hasTableColumn ex:l11-resolution-limit-compare-c1, ex:l11-resolution-limit-compare-c2, ex:l11-resolution-limit-compare-c3 ; cd:hasTableRow ex:l11-resolution-limit-compare-r1, ex:l11-resolution-limit-compare-r2 .
+  ex:l11-resolution-limit-compare-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Generator choice"@en .
+  ex:l11-resolution-limit-compare-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Word lengths"@en .
+  ex:l11-resolution-limit-compare-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Resolution"@en .
+  ex:l11-resolution-limit-compare-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-resolution-limit-compare-r1-c1, ex:l11-resolution-limit-compare-r1-c2, ex:l11-resolution-limit-compare-r1-c3 .
+  ex:l11-resolution-limit-compare-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "D = ABC, E = ABC"@en .
+  ex:l11-resolution-limit-compare-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "4, 4, 2"@en .
+  ex:l11-resolution-limit-compare-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "II"@en .
+  ex:l11-resolution-limit-compare-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-resolution-limit-compare-r2-c1, ex:l11-resolution-limit-compare-r2-c2, ex:l11-resolution-limit-compare-r2-c3 .
+  ex:l11-resolution-limit-compare-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "D = AB, E = AC"@en .
+  ex:l11-resolution-limit-compare-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "3, 3, 4"@en .
+  ex:l11-resolution-limit-compare-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "III"@en .
+
+
 }

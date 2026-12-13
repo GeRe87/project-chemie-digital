@@ -725,4 +725,56 @@
         cd:narration "Use D equals AB and E equals AC to keep eight runs. Compare the alias columns. Convert both rules into defining words, then multiply them to find BCDE. Count the letters in ABD and ACE to get resolution III. Compare the model terms that the two plans can separate."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
+    ex:l11-item-resolution-limit-heading a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-heading-resolution-limit .
+
+    ex:l11-item-resolution-limit-basis a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-limit-basis .
+
+    ex:l11-item-resolution-limit-choose a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-limit-choose .
+
+    ex:l11-item-resolution-limit-choices a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-resolution-limit-choices .
+
+    ex:l11-item-resolution-limit-target a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-limit-target .
+
+    ex:l11-item-resolution-limit-cancel a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-limit-cancel .
+
+    ex:l11-item-resolution-limit-failed a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-resolution-limit-failed .
+
+    ex:l11-item-resolution-limit-working a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 8 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-limit-working .
+
+    ex:l11-item-resolution-limit-maximum a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 9 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-limit-maximum .
+
+    ex:l11-item-resolution-limit-compare a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 10 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-resolution-limit-compare .
+
+    ex:l11-item-resolution-limit-reference a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 11 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-fraction .
+
+    ex:l11-scene-resolution-limit a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-resolution-limit-heading, ex:l11-item-resolution-limit-basis, ex:l11-item-resolution-limit-choose, ex:l11-item-resolution-limit-choices, ex:l11-item-resolution-limit-target, ex:l11-item-resolution-limit-cancel, ex:l11-item-resolution-limit-failed, ex:l11-item-resolution-limit-working, ex:l11-item-resolution-limit-maximum, ex:l11-item-resolution-limit-compare, ex:l11-item-resolution-limit-reference ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
+        cd:narration "Fix A, B and C as the three base factors and choose product columns for D and E. Aim for resolution IV. Each generator word would need all three base factors, so combine ABCD and ABCE. The product DE aliases the two main effects. Return to D equals AB and E equals AC. The shortest word has length three, so III is the maximum for this regular eight-run plan."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+
 }
