@@ -3079,7 +3079,7 @@
 
   ex:l11-construct-eight-plans-selection a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Keep the runs where D equals the product of A, B and C.**\nA is temperature, B is reaction time, C is pH and D is oxidant dose. Eight rows match and each main-effect column stays balanced."@en .
 
-  ex:l11-construct-eight-plans-full a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Select the fraction using the product of A, B and C"@en ;
+  ex:l11-construct-eight-plans-full a cd:TableDefinition ; cd:authoredResource true ; cd:tableHighlightBrackets true ; skos:prefLabel "Select the fraction using the product of A, B and C"@en ;
     cd:hasTableColumn ex:l11-construct-eight-plans-full-c1, ex:l11-construct-eight-plans-full-c2, ex:l11-construct-eight-plans-full-c3, ex:l11-construct-eight-plans-full-c4, ex:l11-construct-eight-plans-full-c5, ex:l11-construct-eight-plans-full-c6, ex:l11-construct-eight-plans-full-c7 ;
     cd:hasTableRow ex:l11-construct-eight-plans-full-r1, ex:l11-construct-eight-plans-full-r2, ex:l11-construct-eight-plans-full-r3, ex:l11-construct-eight-plans-full-r4, ex:l11-construct-eight-plans-full-r5, ex:l11-construct-eight-plans-full-r6, ex:l11-construct-eight-plans-full-r7, ex:l11-construct-eight-plans-full-r8, ex:l11-construct-eight-plans-full-r9, ex:l11-construct-eight-plans-full-r10, ex:l11-construct-eight-plans-full-r11, ex:l11-construct-eight-plans-full-r12, ex:l11-construct-eight-plans-full-r13, ex:l11-construct-eight-plans-full-r14, ex:l11-construct-eight-plans-full-r15, ex:l11-construct-eight-plans-full-r16 .
 
@@ -3683,7 +3683,7 @@
 
   ex:l11-construct-eight-plans-alias2 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Find the matching two-factor terms.** AB with CD, AC with BD and AD with BC share identical columns. This is aliasing."@en .
 
-  ex:l11-construct-eight-plans-fraction2 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Four main effects and all eleven interaction columns"@en ;
+  ex:l11-construct-eight-plans-fraction2 a cd:TableDefinition ; cd:authoredResource true ; cd:tableHighlightBrackets true ; skos:prefLabel "Four main effects and all eleven interaction columns"@en ;
     cd:hasTableColumn ex:l11-construct-eight-plans-fraction2-c1, ex:l11-construct-eight-plans-fraction2-c2, ex:l11-construct-eight-plans-fraction2-c3, ex:l11-construct-eight-plans-fraction2-c4, ex:l11-construct-eight-plans-fraction2-c5, ex:l11-construct-eight-plans-fraction2-c6, ex:l11-construct-eight-plans-fraction2-c7, ex:l11-construct-eight-plans-fraction2-c8, ex:l11-construct-eight-plans-fraction2-c9, ex:l11-construct-eight-plans-fraction2-c10, ex:l11-construct-eight-plans-fraction2-c11, ex:l11-construct-eight-plans-fraction2-c12, ex:l11-construct-eight-plans-fraction2-c13, ex:l11-construct-eight-plans-fraction2-c14, ex:l11-construct-eight-plans-fraction2-c15, ex:l11-construct-eight-plans-fraction2-c16, ex:l11-construct-eight-plans-fraction2-c17 ;
     cd:hasTableRow ex:l11-construct-eight-plans-fraction2-r1, ex:l11-construct-eight-plans-fraction2-r2, ex:l11-construct-eight-plans-fraction2-r3, ex:l11-construct-eight-plans-fraction2-r4, ex:l11-construct-eight-plans-fraction2-r5, ex:l11-construct-eight-plans-fraction2-r6, ex:l11-construct-eight-plans-fraction2-r7, ex:l11-construct-eight-plans-fraction2-r8 .
 
@@ -4011,7 +4011,7 @@
 
   ex:l11-construct-eight-plans-alias3 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Compare the main-effect columns.** A matches BCD, B matches ACD, C matches ABD, and D matches ABC. The intercept matches ABCD."@en .
 
-  ex:l11-construct-eight-plans-fraction3 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Four main effects and all eleven interaction columns"@en ;
+  ex:l11-construct-eight-plans-fraction3 a cd:TableDefinition ; cd:authoredResource true ; cd:tableHighlightBrackets true ; skos:prefLabel "Four main effects and all eleven interaction columns"@en ;
     cd:hasTableColumn ex:l11-construct-eight-plans-fraction3-c1, ex:l11-construct-eight-plans-fraction3-c2, ex:l11-construct-eight-plans-fraction3-c3, ex:l11-construct-eight-plans-fraction3-c4, ex:l11-construct-eight-plans-fraction3-c5, ex:l11-construct-eight-plans-fraction3-c6, ex:l11-construct-eight-plans-fraction3-c7, ex:l11-construct-eight-plans-fraction3-c8, ex:l11-construct-eight-plans-fraction3-c9, ex:l11-construct-eight-plans-fraction3-c10, ex:l11-construct-eight-plans-fraction3-c11, ex:l11-construct-eight-plans-fraction3-c12, ex:l11-construct-eight-plans-fraction3-c13, ex:l11-construct-eight-plans-fraction3-c14, ex:l11-construct-eight-plans-fraction3-c15, ex:l11-construct-eight-plans-fraction3-c16, ex:l11-construct-eight-plans-fraction3-c17 ;
     cd:hasTableRow ex:l11-construct-eight-plans-fraction3-r1, ex:l11-construct-eight-plans-fraction3-r2, ex:l11-construct-eight-plans-fraction3-r3, ex:l11-construct-eight-plans-fraction3-r4, ex:l11-construct-eight-plans-fraction3-r5, ex:l11-construct-eight-plans-fraction3-r6, ex:l11-construct-eight-plans-fraction3-r7, ex:l11-construct-eight-plans-fraction3-r8 .
 
@@ -4339,7 +4339,7 @@
 
   ex:l11-construct-eight-plans-interpret a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**The cost of halving the plan.** The four main effects are clear of one another.\nD and ABC share the same column. A main-effects fit attributes any ABC effect to D. The data estimate their combined contribution."@en .
 
-  ex:l11-construct-eight-plans-duplicate a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "The same signs in both columns"@en ;
+  ex:l11-construct-eight-plans-duplicate a cd:TableDefinition ; cd:authoredResource true ; cd:tableHighlightBrackets true ; skos:prefLabel "The same signs in both columns"@en ;
     cd:hasTableColumn ex:l11-construct-eight-plans-duplicate-c1, ex:l11-construct-eight-plans-duplicate-c2 ;
     cd:hasTableRow ex:l11-construct-eight-plans-duplicate-r1, ex:l11-construct-eight-plans-duplicate-r2, ex:l11-construct-eight-plans-duplicate-r3, ex:l11-construct-eight-plans-duplicate-r4, ex:l11-construct-eight-plans-duplicate-r5, ex:l11-construct-eight-plans-duplicate-r6, ex:l11-construct-eight-plans-duplicate-r7, ex:l11-construct-eight-plans-duplicate-r8 .
 

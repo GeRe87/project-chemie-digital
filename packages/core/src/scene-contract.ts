@@ -305,7 +305,8 @@ const block: Check<SceneBlock> = tagged<SceneBlock, "kind">("kind", {
   "definition-list": object<DefinitionListBlock>({ ...base, kind: choice("definition-list"), entries: array(definitionEntry) }),
   table: object<TableBlock>({
     ...base, kind: choice("table"), caption: text, description: optional(text),
-    factorialSelection: optional(boolean), columns: array(object<TableColumn>({ ...labelled, highlightGroup: optional(number) })),
+    factorialSelection: optional(boolean), highlightBrackets: optional(boolean),
+    columns: array(object<TableColumn>({ ...labelled, highlightGroup: optional(number) })),
     rows: array(object<TableRow>({ ...identity, cells: array(object<TableCell>({ ...identity, text, changed: optional(boolean) })) })),
   }),
   group: object<GroupBlock>({ ...base, kind: choice("group"), children: array(lazy(() => block)), readingOrder: strings }),

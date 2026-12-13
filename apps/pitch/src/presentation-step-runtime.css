@@ -201,11 +201,38 @@ html:not(.print-pdf) .reveal .slides section[data-composition="main-aside-note"]
   font-size: 1rem;
   text-align: center;
 }
-.pcd-authored-stage [data-table-highlight="1"] { --pcd-column-group: #bc94ff; }
-.pcd-authored-stage [data-table-highlight="2"] { --pcd-column-group: #ffb15e; }
-.pcd-authored-stage [data-table-highlight="3"] { --pcd-column-group: #79a8ff; }
-.pcd-authored-stage [data-table-highlight="4"] { --pcd-column-group: #51dca8; }
-.pcd-authored-stage [data-table-highlight="5"] { --pcd-column-group: #ed9bce; }
+:is([data-table-highlight="1"], [data-table-bracket-group="1"]) { --pcd-column-group: #bc94ff; }
+:is([data-table-highlight="2"], [data-table-bracket-group="2"]) { --pcd-column-group: #ffb15e; }
+:is([data-table-highlight="3"], [data-table-bracket-group="3"]) { --pcd-column-group: #79a8ff; }
+:is([data-table-highlight="4"], [data-table-bracket-group="4"]) { --pcd-column-group: #51dca8; }
+:is([data-table-highlight="5"], [data-table-bracket-group="5"]) { --pcd-column-group: #ed9bce; }
+
+.reveal .slides section[data-authored-stage-scene] .pcd-authored-stage
+  table.data-table[data-component-kind] .pcd-table-brackets td {
+  position: relative;
+  height: .7em;
+  padding: 0;
+  border: 0;
+}
+
+.pcd-table-brackets [data-table-bracket-segment]::after,
+.pcd-table-brackets [data-table-bracket-tip]::before {
+  content: "";
+  position: absolute;
+  inset-block-end: .1em;
+  background: var(--pcd-column-group);
+}
+.pcd-table-brackets [data-table-bracket-segment]::after {
+  inset-inline: 0;
+  height: 2px;
+}
+.pcd-table-brackets [data-table-bracket-segment="start"]::after { inset-inline-start: 50%; }
+.pcd-table-brackets [data-table-bracket-segment="end"]::after { inset-inline-end: 50%; }
+.pcd-table-brackets [data-table-bracket-tip]::before {
+  inset-inline-start: calc(50% - 1px);
+  width: 2px;
+  height: .45em;
+}
 
 @media (prefers-reduced-motion: no-preference) {
   .pcd-authored-stage:not([aria-hidden="true"]) > figure {

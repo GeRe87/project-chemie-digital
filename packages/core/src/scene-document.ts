@@ -253,6 +253,7 @@ export interface TableBlock extends SceneBlockBase {
   readonly caption: string;
   readonly description?: string;
   readonly factorialSelection?: boolean;
+  readonly highlightBrackets?: boolean;
   readonly columns: readonly TableColumn[];
   readonly rows: readonly TableRow[];
 }

@@ -1912,6 +1912,9 @@ def compile_scene_document(dataset: Dataset, selected_path: CoursePathReference)
                 if one(dataset, selected, iri(CD, "factorialSelection"), required=False) == Literal(True):
                     payload["factorialSelection"] = True
                     block_sources.append(source_reference(dataset, selected, "cd:factorialSelection"))
+                if one(dataset, selected, iri(CD, "tableHighlightBrackets"), required=False) == Literal(True):
+                    payload["highlightBrackets"] = True
+                    block_sources.append(source_reference(dataset, selected, "cd:tableHighlightBrackets"))
                 if caption_relation_path is not None and caption_relation_path != relation_path:
                     block_sources.append(source_reference(dataset, selected, caption_relation_path))
                 if literal(dataset, selected, iri(CD, "body"), language) is not None:

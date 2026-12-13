@@ -463,6 +463,40 @@ function appendBlock(
       body.appendChild(rowElement);
     }
     table.appendChild(body);
+    if (block.highlightBrackets) {
+      const groups = new Map<number, number[]>();
+      for (const [index, column] of block.columns.entries()) {
+        if (column.highlightGroup === undefined) continue;
+        const members = groups.get(column.highlightGroup) ?? [];
+        members.push(index);
+        groups.set(column.highlightGroup, members);
+      }
+      const brackets = [...groups].flatMap(([group, members]) => {
+        const first = members[0]!;
+        const last = members.at(-1)!;
+        return first === last ? [] : [{ group, first, last, members }];
+      }).sort((a, b) => (a.last - a.first) - (b.last - b.first));
+      if (brackets.length) {
+        const foot = dom.createElement("tfoot");
+        foot.className = "pcd-table-brackets";
+        foot.setAttribute("aria-hidden", "true");
+        for (const { group, first, last, members } of brackets) {
+          const row = dom.createElement("tr");
+          row.setAttribute("data-table-bracket-group", String(group));
+          for (const index of block.columns.keys()) {
+            const cell = dom.createElement("td");
+            if (index >= first && index <= last) {
+              const segment = index === first ? "start" : index === last ? "end" : "middle";
+              cell.setAttribute("data-table-bracket-segment", segment);
+              if (members.includes(index)) cell.setAttribute("data-table-bracket-tip", "");
+            }
+            row.appendChild(cell);
+          }
+          foot.appendChild(row);
+        }
+        table.appendChild(foot);
+      }
+    }
     parent.appendChild(table);
     return table;
   }

@@ -6,7 +6,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://w3id.org/project-chemie-digital/graph/ontology/authored-scene-stages> {
-  cd:LearningDomain cdm:definesAttribute cd:onlyAtStage, cd:factorialSelection, cd:tableHighlightGroup, cd:changedTableCell, cd:stageChecklist .
+  cd:LearningDomain cdm:definesAttribute cd:onlyAtStage, cd:factorialSelection, cd:tableHighlightGroup, cd:tableHighlightBrackets, cd:changedTableCell, cd:stageChecklist .
   cd:onlyAtStage a rdf:Property, cdm:AttributeDescriptor ;
     rdfs:domain cd:SceneItem ; rdfs:range xsd:integer ;
     rdfs:comment "Display this item only in the specified zero-based stage of its scene."@en .
@@ -14,6 +14,9 @@
     rdfs:domain cd:TableDefinition ; rdfs:range xsd:boolean .
   cd:tableHighlightGroup a rdf:Property, cdm:AttributeDescriptor ;
     rdfs:domain cd:TableColumn ; rdfs:range xsd:integer .
+  cd:tableHighlightBrackets a rdf:Property, cdm:AttributeDescriptor ;
+    rdfs:domain cd:TableDefinition ; rdfs:range xsd:boolean ;
+    rdfs:comment "Join columns of each repeated highlight group with a bracket below the table."@en .
   cd:changedTableCell a rdf:Property, cdm:AttributeDescriptor ;
     rdfs:domain cd:TableCell ; rdfs:range xsd:boolean .
   cd:stageChecklist a rdf:Property, cdm:AttributeDescriptor ;
@@ -33,6 +36,9 @@
   cd:TableHighlightGroupShape a sh:NodeShape ; sh:targetSubjectsOf cd:tableHighlightGroup ;
     sh:class cd:TableColumn ;
     sh:property [ sh:path cd:tableHighlightGroup ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ; sh:maxInclusive 5 ] .
+  cd:TableHighlightBracketsShape a sh:NodeShape ; sh:targetSubjectsOf cd:tableHighlightBrackets ;
+    sh:class cd:TableDefinition ;
+    sh:property [ sh:path cd:tableHighlightBrackets ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
   cd:ChangedTableCellShape a sh:NodeShape ; sh:targetSubjectsOf cd:changedTableCell ;
     sh:class cd:TableCell ;
     sh:property [ sh:path cd:changedTableCell ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
