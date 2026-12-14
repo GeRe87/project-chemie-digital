@@ -7478,6 +7478,8 @@
   ex:l11-five-factor-half-compare-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "With another two-factor term (AB & CD)"@en .
   ex:l11-five-factor-half-compare-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "With a three-factor term (AB & CDE)"@en .
 
+  ex:l11-five-factor-half-hierarchy a cd:Interpretation ; cd:authoredResource true ; cd:hasSource ex:l11-source-fraction ; cd:bodyFormat "markdown" ; cd:body "**Why pair a two-factor term with a three-factor term?**\n\nWith AB & CD, both terms are of the same order. Three-factor interactions are usually expected to be smaller. If CDE is negligible, a significant effect in AB & CDE can be attributed to AB. Under that assumption, AB is effectively isolated."@en .
+
   ex:l11-five-factor-half-planning-question a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**What kinds of effects can overlap?**\n\n- Resolution flags the lowest-order aliases"@en .
 
   ex:l11-five-factor-half-order-pattern a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Count the factors in each term**\n\n- A has order 1, AB order 2, ABC order 3\n- Add the two orders in the table examples"@en .

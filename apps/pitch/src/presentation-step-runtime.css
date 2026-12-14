@@ -313,6 +313,34 @@ body[data-presentation-theme="dark"] figure[data-media-uri$="/uv-caffeine-batch.
   order: -1;
 }
 
+/* A comparison with one note and an authored takeaway has a full-width bottom row. */
+.reveal .slides .pcd-authored-stage[data-stage-visual]:has(> .pcd-stage-visual-notes > [data-teaching-content-role="cd:teachingTakeaway"]:nth-child(2):last-child) {
+  grid-template-rows: minmax(min-content, 1fr) auto;
+
+  > .pcd-stage-visual-notes {
+    display: contents;
+  }
+  > .pcd-stage-visual-notes > .lead:first-child,
+  > .pcd-stage-visual-material {
+    align-self: start;
+  }
+  > .pcd-stage-visual-notes > [data-teaching-content-role="cd:teachingTakeaway"] {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
+
+@media (max-width: 739px) {
+  .reveal .slides .pcd-authored-stage[data-stage-visual]:has(> .pcd-stage-visual-notes > [data-teaching-content-role="cd:teachingTakeaway"]:nth-child(2):last-child) {
+    grid-template-rows: max-content max-content minmax(max-content, 1fr);
+
+    > .pcd-stage-visual-notes > [data-teaching-content-role="cd:teachingTakeaway"] {
+      grid-row: 3;
+      align-self: end;
+    }
+  }
+}
+
 .reveal .slides figure[data-media-uri$="/doe-keep-half.svg"] > :is(img, svg) {
   width: min(100%, 56rem);
   max-height: 25rem;
