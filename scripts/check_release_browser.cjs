@@ -208,7 +208,9 @@ function isSymbolList(block) {
     const staticContext = await browser.newContext({ javaScriptEnabled: false });
     const fallback = await staticContext.newPage();
     monitor(fallback, { javaScriptDisabled: true });
-    await fallback.goto(base.href);
+    // The static shell may preload the manifest even with JavaScript disabled.
+    // Wait for that request before leaving the shell for the static course.
+    await fallback.goto(base.href, { waitUntil: 'networkidle' });
     await Promise.all([
       fallback.waitForURL(new URL('./course-runtime/static-course.html', base).href, { waitUntil: 'load' }),
       fallback.getByRole('link', { name: 'Open static course content' }).click(),
