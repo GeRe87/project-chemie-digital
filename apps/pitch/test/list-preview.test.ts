@@ -367,3 +367,33 @@ test("pitch preview renders semantic table markup with source identity", () => {
   assert.equal(table.children[2]?.children[0]?.children[1]?.textContent, "doi:example");
   destroy();
 });
+
+test("table excerpts group headers and retain the authored head and optional tail", () => {
+  const scene = tableDocumentPreview.scenes[0]!;
+  const table = scene.blocks.find(block => block.kind === "table")!;
+  const template = table.rows[0]!;
+  const rows = Array.from({ length: 5 }, (_, i) => ({
+    ...template, id: `row:${i + 1}`,
+    cells: template.cells.map(cell => ({ ...cell, id: `${cell.id}:${i + 1}` })),
+  }));
+  const columns = table.columns.map(column => ({ ...column, excerptHeader: "Shared header" }));
+  for (const tailRows of [undefined, 1]) {
+    const root = new FakeElement();
+    const excerpt = { ...table, columns, rows, excerpt: { headRows: 2, tailRows } };
+    const destroy = mountSceneDocuments({ root, createElement: () => new FakeElement() }, [{
+      ...tableDocumentPreview, scenes: [{ ...scene, blocks: scene.blocks.map(block => block === table ? excerpt : block) }],
+    }]);
+    const rendered = root.children[0]!.children[1]!;
+    assert.equal(rendered.attributes.get("data-table-excerpt"), tailRows ? "middle" : "end");
+    assert.equal(rendered.children[1]?.attributes.get("span"), "2");
+    const band = rendered.children[2]?.children[0]?.children[0];
+    assert.equal(band?.attributes.get("colspan"), "2");
+    assert.equal(band?.textContent, "Shared header");
+    const projectedRows = rendered.children[3]!.children;
+    assert.deepEqual(projectedRows.map(row => row.attributes.get("data-table-row-id")),
+      tailRows ? ["row:1", "row:2", undefined, "row:5"] : ["row:1", "row:2", undefined]);
+    assert.equal(projectedRows[2]?.children[0]?.textContent, tailRows ? "2 rows omitted" : "3 rows omitted");
+    assert.equal(excerpt.rows.length, 5);
+    destroy();
+  }
+});

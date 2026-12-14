@@ -172,7 +172,6 @@
   table-layout: fixed;
   border: 2px solid color-mix(in srgb, var(--pcd-accent) 68%, transparent);
   background: color-mix(in srgb, var(--pcd-surface-strong) 95%, var(--pcd-accent) 5%);
-  box-shadow: 4px 4px 0 color-mix(in srgb, var(--pcd-accent) 12%, transparent);
   color: var(--pcd-foreground);
   overflow: hidden;
 }

@@ -184,6 +184,83 @@ body[data-presentation-theme="dark"] .reveal .slides .pcd-authored-stage table.d
   --pcd-negative-sign-fill: #613a23;
 }
 
+.reveal .slides section[data-composition] table.data-table[data-component-kind][data-table-excerpt] {
+  --pcd-excerpt-edge: color-mix(in srgb, var(--pcd-accent) 24%, var(--pcd-surface-strong));
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  filter: var(--pcd-panel-cut-shadow);
+  table-layout: auto;
+
+  :is(thead th, tbody td) {
+    padding: .32em .28em;
+  }
+
+  thead tr[data-table-excerpt-headers] th {
+    background: var(--pcd-excerpt-edge);
+    text-align: center;
+  }
+  tbody tr[data-table-excerpt-gap] {
+    background: transparent;
+  }
+  tbody tr[data-table-excerpt-gap] > td {
+    position: relative;
+    border: 0;
+    padding: .87rem .5rem .35rem;
+    box-shadow: none;
+    background: transparent;
+    font-weight: normal;
+    text-align: center;
+  }
+  tbody tr[data-table-excerpt-gap] > td::before,
+  &[data-table-excerpt="middle"] tbody tr[data-table-excerpt-gap] > td::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    height: .65rem;
+    background: var(--pcd-excerpt-edge);
+  }
+  tbody tr[data-table-excerpt-gap] > td::before {
+    inset-block-start: 0;
+    clip-path: polygon(0 0, 100% 0, 100% 52%, 97% 73%, 94% 24%, 90% 94%, 87% 45%, 84% 71%, 81% 17%, 76% 88%, 74% 40%, 68% 98%, 65% 24%, 60% 83%, 56% 36%, 53% 58%, 49% 16%, 44% 88%, 41% 41%, 37% 70%, 33% 20%, 28% 100%, 24% 38%, 21% 64%, 18% 21%, 13% 86%, 9% 46%, 5% 72%, 2% 25%, 0 50%);
+  }
+  &[data-table-excerpt="middle"] tbody tr[data-table-excerpt-gap] > td {
+    padding-block-end: .87rem;
+
+    &::after {
+      inset-block-end: 0;
+      clip-path: polygon(0 43%, 4% 72%, 7% 22%, 11% 62%, 15% 11%, 18% 77%, 23% 38%, 27% 68%, 31% 4%, 35% 77%, 41% 29%, 45% 65%, 49% 13%, 54% 76%, 59% 31%, 63% 55%, 68% 12%, 72% 70%, 76% 39%, 80% 79%, 86% 16%, 89% 61%, 94% 24%, 97% 75%, 100% 47%, 100% 100%, 0 100%);
+    }
+  }
+}
+
+@media (min-width: 740px) {
+  .reveal .slides .pcd-authored-stage[data-stage-visual]:has(> .pcd-stage-visual-material > .formula-with-legend:first-child + table[data-table-excerpt]:last-child) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2.3fr);
+    grid-template-rows: max-content max-content;
+
+    > .pcd-stage-visual-material {
+      display: contents;
+    }
+    > .pcd-stage-visual-material > .formula-with-legend {
+      align-self: start;
+    }
+    > .pcd-stage-visual-material > table[data-table-excerpt] {
+      grid-column: 1 / -1;
+      grid-row: 2;
+    }
+  }
+  .reveal .slides section[data-authored-stage-scene] .pcd-stage-visual-material > table.data-table[data-component-kind][data-table-excerpt]:has(thead th:nth-child(14)) {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 739px) {
+  .reveal .slides section[data-authored-stage-scene] .pcd-stage-visual-material > table.data-table[data-component-kind][data-table-excerpt]:has(thead th:nth-child(14)) {
+    min-width: 39rem;
+  }
+}
+
 .reveal .slides section[data-authored-stage-scene] .pcd-authored-stage[data-stage-checklist] {
   --pcd-checklist-red: #b52838;
   grid-template-columns: minmax(0, 1fr);
@@ -200,11 +277,13 @@ body[data-presentation-theme="dark"] .reveal .slides .pcd-authored-stage table.d
   border: 2px solid var(--pcd-checklist-red);
   border-radius: .75rem;
   background: color-mix(in srgb, var(--pcd-checklist-red) 10%, transparent);
+  box-shadow: var(--pcd-panel-shadow);
 }
 .reveal .slides .pcd-authored-stage .pcd-stage-checklist-card > .lead {
   padding: 0;
   border: 0;
   background: transparent;
+  box-shadow: none;
 }
 .reveal .slides section[data-authored-stage-scene] .pcd-authored-stage[data-stage-checklist] figure.media-reference {
   align-items: center;

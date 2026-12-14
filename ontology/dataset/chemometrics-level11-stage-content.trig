@@ -7151,23 +7151,23 @@
   ex:l11-five-factor-half-merged a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Final 5−1 design matrix: one column per alias pair"@en ;
     cd:hasTableColumn ex:l11-five-factor-half-merged-c1, ex:l11-five-factor-half-merged-c2, ex:l11-five-factor-half-merged-c3, ex:l11-five-factor-half-merged-c4, ex:l11-five-factor-half-merged-c5, ex:l11-five-factor-half-merged-c6, ex:l11-five-factor-half-merged-c7, ex:l11-five-factor-half-merged-c8, ex:l11-five-factor-half-merged-c9, ex:l11-five-factor-half-merged-c10, ex:l11-five-factor-half-merged-c11, ex:l11-five-factor-half-merged-c12, ex:l11-five-factor-half-merged-c13, ex:l11-five-factor-half-merged-c14, ex:l11-five-factor-half-merged-c15, ex:l11-five-factor-half-merged-c16, ex:l11-five-factor-half-merged-c17 ;
     cd:hasTableRow ex:l11-five-factor-half-merged-r1, ex:l11-five-factor-half-merged-r2, ex:l11-five-factor-half-merged-r3, ex:l11-five-factor-half-merged-r4, ex:l11-five-factor-half-merged-r5, ex:l11-five-factor-half-merged-r6, ex:l11-five-factor-half-merged-r7, ex:l11-five-factor-half-merged-r8, ex:l11-five-factor-half-merged-r9, ex:l11-five-factor-half-merged-r10, ex:l11-five-factor-half-merged-r11, ex:l11-five-factor-half-merged-r12, ex:l11-five-factor-half-merged-r13, ex:l11-five-factor-half-merged-r14, ex:l11-five-factor-half-merged-r15, ex:l11-five-factor-half-merged-r16 .
-  ex:l11-five-factor-half-merged-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
-  ex:l11-five-factor-half-merged-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "1\n& ABCDE"@en .
-  ex:l11-five-factor-half-merged-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "A\n& BCDE"@en .
-  ex:l11-five-factor-half-merged-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "B\n& ACDE"@en .
-  ex:l11-five-factor-half-merged-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "C\n& ABDE"@en .
-  ex:l11-five-factor-half-merged-c6 a cd:TableColumn ; cd:authoredResource true ; cd:position 6 ; skos:prefLabel "D\n& ABCE"@en .
-  ex:l11-five-factor-half-merged-c7 a cd:TableColumn ; cd:authoredResource true ; cd:position 7 ; skos:prefLabel "E\n& ABCD"@en .
-  ex:l11-five-factor-half-merged-c8 a cd:TableColumn ; cd:authoredResource true ; cd:position 8 ; skos:prefLabel "AB\n& CDE"@en .
-  ex:l11-five-factor-half-merged-c9 a cd:TableColumn ; cd:authoredResource true ; cd:position 9 ; skos:prefLabel "AC\n& BDE"@en .
-  ex:l11-five-factor-half-merged-c10 a cd:TableColumn ; cd:authoredResource true ; cd:position 10 ; skos:prefLabel "AD\n& BCE"@en .
-  ex:l11-five-factor-half-merged-c11 a cd:TableColumn ; cd:authoredResource true ; cd:position 11 ; skos:prefLabel "AE\n& BCD"@en .
-  ex:l11-five-factor-half-merged-c12 a cd:TableColumn ; cd:authoredResource true ; cd:position 12 ; skos:prefLabel "BC\n& ADE"@en .
-  ex:l11-five-factor-half-merged-c13 a cd:TableColumn ; cd:authoredResource true ; cd:position 13 ; skos:prefLabel "BD\n& ACE"@en .
-  ex:l11-five-factor-half-merged-c14 a cd:TableColumn ; cd:authoredResource true ; cd:position 14 ; skos:prefLabel "BE\n& ACD"@en .
-  ex:l11-five-factor-half-merged-c15 a cd:TableColumn ; cd:authoredResource true ; cd:position 15 ; skos:prefLabel "CD\n& ABE"@en .
-  ex:l11-five-factor-half-merged-c16 a cd:TableColumn ; cd:authoredResource true ; cd:position 16 ; skos:prefLabel "CE\n& ABD"@en .
-  ex:l11-five-factor-half-merged-c17 a cd:TableColumn ; cd:authoredResource true ; cd:position 17 ; skos:prefLabel "DE\n& ABC"@en .
+  ex:l11-five-factor-half-merged-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en ; cd:tableExcerptHeader "Word lengths"@en .
+  ex:l11-five-factor-half-merged-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "1\n& ABCDE"@en ; cd:tableExcerptHeader "0 + 5"@en .
+  ex:l11-five-factor-half-merged-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "A\n& BCDE"@en ; cd:tableExcerptHeader "1 + 4"@en .
+  ex:l11-five-factor-half-merged-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "B\n& ACDE"@en ; cd:tableExcerptHeader "1 + 4"@en .
+  ex:l11-five-factor-half-merged-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "C\n& ABDE"@en ; cd:tableExcerptHeader "1 + 4"@en .
+  ex:l11-five-factor-half-merged-c6 a cd:TableColumn ; cd:authoredResource true ; cd:position 6 ; skos:prefLabel "D\n& ABCE"@en ; cd:tableExcerptHeader "1 + 4"@en .
+  ex:l11-five-factor-half-merged-c7 a cd:TableColumn ; cd:authoredResource true ; cd:position 7 ; skos:prefLabel "E\n& ABCD"@en ; cd:tableExcerptHeader "1 + 4"@en .
+  ex:l11-five-factor-half-merged-c8 a cd:TableColumn ; cd:authoredResource true ; cd:position 8 ; skos:prefLabel "AB\n& CDE"@en ; cd:tableExcerptHeader "2 + 3"@en .
+  ex:l11-five-factor-half-merged-c9 a cd:TableColumn ; cd:authoredResource true ; cd:position 9 ; skos:prefLabel "AC\n& BDE"@en ; cd:tableExcerptHeader "2 + 3"@en .
+  ex:l11-five-factor-half-merged-c10 a cd:TableColumn ; cd:authoredResource true ; cd:position 10 ; skos:prefLabel "AD\n& BCE"@en ; cd:tableExcerptHeader "2 + 3"@en .
+  ex:l11-five-factor-half-merged-c11 a cd:TableColumn ; cd:authoredResource true ; cd:position 11 ; skos:prefLabel "AE\n& BCD"@en ; cd:tableExcerptHeader "2 + 3"@en .
+  ex:l11-five-factor-half-merged-c12 a cd:TableColumn ; cd:authoredResource true ; cd:position 12 ; skos:prefLabel "BC\n& ADE"@en ; cd:tableExcerptHeader "2 + 3"@en .
+  ex:l11-five-factor-half-merged-c13 a cd:TableColumn ; cd:authoredResource true ; cd:position 13 ; skos:prefLabel "BD\n& ACE"@en ; cd:tableExcerptHeader "2 + 3"@en .
+  ex:l11-five-factor-half-merged-c14 a cd:TableColumn ; cd:authoredResource true ; cd:position 14 ; skos:prefLabel "BE\n& ACD"@en ; cd:tableExcerptHeader "2 + 3"@en .
+  ex:l11-five-factor-half-merged-c15 a cd:TableColumn ; cd:authoredResource true ; cd:position 15 ; skos:prefLabel "CD\n& ABE"@en ; cd:tableExcerptHeader "2 + 3"@en .
+  ex:l11-five-factor-half-merged-c16 a cd:TableColumn ; cd:authoredResource true ; cd:position 16 ; skos:prefLabel "CE\n& ABD"@en ; cd:tableExcerptHeader "2 + 3"@en .
+  ex:l11-five-factor-half-merged-c17 a cd:TableColumn ; cd:authoredResource true ; cd:position 17 ; skos:prefLabel "DE\n& ABC"@en ; cd:tableExcerptHeader "2 + 3"@en .
   ex:l11-five-factor-half-merged-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-five-factor-half-merged-r1-c1, ex:l11-five-factor-half-merged-r1-c2, ex:l11-five-factor-half-merged-r1-c3, ex:l11-five-factor-half-merged-r1-c4, ex:l11-five-factor-half-merged-r1-c5, ex:l11-five-factor-half-merged-r1-c6, ex:l11-five-factor-half-merged-r1-c7, ex:l11-five-factor-half-merged-r1-c8, ex:l11-five-factor-half-merged-r1-c9, ex:l11-five-factor-half-merged-r1-c10, ex:l11-five-factor-half-merged-r1-c11, ex:l11-five-factor-half-merged-r1-c12, ex:l11-five-factor-half-merged-r1-c13, ex:l11-five-factor-half-merged-r1-c14, ex:l11-five-factor-half-merged-r1-c15, ex:l11-five-factor-half-merged-r1-c16, ex:l11-five-factor-half-merged-r1-c17 .
   ex:l11-five-factor-half-merged-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
   ex:l11-five-factor-half-merged-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "1"@en .
@@ -7529,7 +7529,7 @@
 
   ex:l11-five-factor-half-word a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Now do the same for 5−1**\n\n- Multiply E = ABCD by E\n- Every E² equals +1"@en .
 
-  ex:l11-five-factor-half-consequence a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Five letters give resolution V**\n\n- Split ABCDE as AB × CDE or ABC × DE"@en .
+  ex:l11-five-factor-half-consequence a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Five letters give resolution V**\n\n- Count both terms in each pair. The intercept 1 counts as zero letters."@en .
 
   ex:l11-five-factor-quarter-design-choice a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Choose the plan for the question**\n\n- 16 runs separate main effects and two-factor terms from one another\n- 8 runs cost less and can mix them"@en .
 

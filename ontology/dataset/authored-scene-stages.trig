@@ -7,6 +7,16 @@
 
 <https://w3id.org/project-chemie-digital/graph/ontology/authored-scene-stages> {
   cd:LearningDomain cdm:definesAttribute cd:onlyAtStage, cd:factorialSelection, cd:tableHighlightGroup, cd:tableHighlightBrackets, cd:changedTableCell, cd:stageChecklist, cd:stageVisual .
+  cd:LearningDomain cdm:definesAttribute cd:tableExcerptHeadRows, cd:tableExcerptTailRows, cd:tableExcerptHeader .
+  cd:tableExcerptHeadRows a rdf:Property, cdm:AttributeDescriptor ;
+    rdfs:domain cd:SceneItem ; rdfs:range xsd:integer ;
+    rdfs:comment "Keep this many rows at the start of the selected table in the presentation."@en .
+  cd:tableExcerptTailRows a rdf:Property, cdm:AttributeDescriptor ;
+    rdfs:domain cd:SceneItem ; rdfs:range xsd:integer ;
+    rdfs:comment "Also keep this many rows at the end, after an omitted middle section."@en .
+  cd:tableExcerptHeader a rdf:Property, cdm:AttributeDescriptor ;
+    rdfs:domain cd:TableColumn ; rdfs:range rdf:langString ;
+    rdfs:comment "Optional upper header label in excerpts. Adjacent columns with the same label share the upper header."@en .
   cd:onlyAtStage a rdf:Property, cdm:AttributeDescriptor ;
     rdfs:domain cd:SceneItem ; rdfs:range xsd:integer ;
     rdfs:comment "Display this item only in the specified zero-based stage of its scene."@en .
@@ -27,6 +37,29 @@
 }
 
 <https://w3id.org/project-chemie-digital/graph/shapes/authored-scene-stages> {
+  cd:TableExcerptShape a sh:NodeShape ; sh:targetSubjectsOf cd:tableExcerptHeadRows, cd:tableExcerptTailRows ;
+    sh:class cd:SceneItem ;
+    sh:property [ sh:path cd:communicativeRole ; sh:hasValue cd:TableRole ] ;
+    sh:property [ sh:path cd:selectsResource ; sh:class cd:TableDefinition ] ;
+    sh:property [ sh:path cd:tableExcerptHeadRows ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ] ;
+    sh:property [ sh:path cd:tableExcerptTailRows ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ] ;
+    sh:sparql [
+      sh:message "A table excerpt must omit at least one row and cannot use an interactive factorial table." ;
+      sh:select """
+        PREFIX cd: <https://w3id.org/project-chemie-digital/ontology/>
+        SELECT $this WHERE {
+          $this cd:selectsResource ?table ; cd:tableExcerptHeadRows ?head .
+          OPTIONAL { $this cd:tableExcerptTailRows ?tail . }
+          FILTER (EXISTS { ?table cd:factorialSelection true } || NOT EXISTS {
+            ?table cd:hasTableRow/cd:position ?position .
+            FILTER (?position > ?head + COALESCE(?tail, 0))
+          })
+        }
+      """
+    ] .
+  cd:TableExcerptHeaderShape a sh:NodeShape ; sh:targetSubjectsOf cd:tableExcerptHeader ;
+    sh:class cd:TableColumn ;
+    sh:property [ sh:path cd:tableExcerptHeader ; sh:datatype rdf:langString ; sh:uniqueLang true ; sh:minLength 1 ] .
   cd:ExclusiveStageShape a sh:NodeShape ; sh:targetSubjectsOf cd:onlyAtStage ;
     sh:class cd:SceneItem ;
     sh:property [ sh:path cd:onlyAtStage ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ; sh:maxInclusive 10 ] ;

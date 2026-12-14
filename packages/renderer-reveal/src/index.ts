@@ -15,6 +15,7 @@ import {
   type SceneBlock,
   type SceneDocument,
   type SourceReference,
+  type TableBlock,
 } from "../../core/src/scene-document.ts";
 import { observationExplorerFallback } from "../../core/src/observation-explorer.ts";
 
@@ -120,6 +121,7 @@ export interface RevealDefinitionListPlan extends RevealNodeBase {
 export interface RevealTableColumnPlan {
   readonly id: string;
   readonly label: string;
+  readonly excerptHeader?: string;
   readonly source: readonly SourceReference[];
 }
 
@@ -139,6 +141,7 @@ export interface RevealTablePlan extends RevealNodeBase {
   readonly kind: "table";
   readonly caption: string;
   readonly description?: string;
+  readonly excerpt?: TableBlock["excerpt"];
   readonly columns: readonly RevealTableColumnPlan[];
   readonly rows: readonly RevealTableRowPlan[];
 }
@@ -419,9 +422,11 @@ function mapBlock(block: SceneBlock, position: number, options: RevealAdapterOpt
         kind: "table",
         caption: block.caption,
         ...(block.description ? { description: block.description } : {}),
+        ...(block.excerpt ? { excerpt: { ...block.excerpt } } : {}),
         columns: block.columns.map((column) => ({
           id: column.id,
           label: column.label,
+          ...(column.excerptHeader !== undefined ? { excerptHeader: column.excerptHeader } : {}),
           source: sourceCopy(column.source),
         })),
         rows: block.rows.map((row) => ({

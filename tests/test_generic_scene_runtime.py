@@ -102,6 +102,42 @@ def compile_generic(**kwargs):
 
 
 class GenericSceneRuntimeProjectionTests(unittest.TestCase):
+    def test_table_excerpt_preserves_all_rows_and_projects_both_cut_positions(self) -> None:
+        dataset = generic_scene_dataset(role="TableRole", resource_type="TableDefinition", selector="cd:hasTableRow")
+        graph = dataset.graph(URIRef(GENERIC_RESOURCE_GRAPH))
+        column = URIRef(f"{EX}excerpt-column")
+        graph.add((GENERIC_RESOURCE, cd("hasTableColumn"), column))
+        graph.add((column, RDF.type, cd("TableColumn")))
+        graph.add((column, cd("position"), Literal(1)))
+        graph.add((column, SKOS.prefLabel, Literal("Alias pair", lang="en")))
+        graph.add((column, cd("tableExcerptHeader"), Literal("1 + 4", lang="en")))
+        for position in range(1, 6):
+            row, cell = (URIRef(f"{EX}excerpt-{kind}-{position}") for kind in ("row", "cell"))
+            graph.add((GENERIC_RESOURCE, cd("hasTableRow"), row))
+            graph.add((row, RDF.type, cd("TableRow")))
+            graph.add((row, cd("position"), Literal(position)))
+            graph.add((row, cd("hasTableCell"), cell))
+            graph.add((cell, RDF.type, cd("TableCell")))
+            graph.add((cell, cd("position"), Literal(1)))
+            graph.add((cell, cd("body"), Literal(str(position), lang="en")))
+
+        def table():
+            return MODULE.compile_scene_document(dataset, selected_path())["scenes"][0]["blocks"][1]
+
+        full = table()
+        self.assertNotIn("excerpt", full)
+        self.assertNotIn("excerptHeader", full["columns"][0])
+        graph.add((GENERIC_BODY_ITEM, cd("tableExcerptHeadRows"), Literal(2)))
+        self.assertEqual(table()["excerpt"], {"headRows": 2})
+        graph.add((GENERIC_BODY_ITEM, cd("tableExcerptTailRows"), Literal(1)))
+        excerpt = table()
+        self.assertEqual(excerpt["excerpt"], {"headRows": 2, "tailRows": 1})
+        self.assertEqual(excerpt["rows"], full["rows"])
+        self.assertEqual(excerpt["columns"][0]["excerptHeader"], "1 + 4")
+        graph.set((GENERIC_BODY_ITEM, cd("tableExcerptTailRows"), Literal(3)))
+        with self.assertRaisesRegex(ValueError, "must omit rows"):
+            table()
+
     def test_authored_narrative_heading_preserves_scientific_focus_and_provenance(self) -> None:
         dataset = generic_scene_dataset(role="StatementRole", resource_type="Interpretation")
         graph = dataset.graph(URIRef(GENERIC_RESOURCE_GRAPH))

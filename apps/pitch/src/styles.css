@@ -12,6 +12,8 @@
   --pcd-accent-foreground: #ffffff;
   --pcd-focus: #9b4d00;
   --pcd-border: #c9d4da;
+  --pcd-panel-shadow: 0 .22rem .65rem rgb(24 52 68 / .18);
+  --pcd-panel-cut-shadow: drop-shadow(0 .15rem .24rem rgb(24 52 68 / .18));
   --pcd-alert-bg: #fff8ef;
   --pcd-reveal-background: radial-gradient(circle at 10% 10%, #eaf3f6 0, transparent 32%), #ffffff;
   --pcd-graph-runtime-bg: linear-gradient(170deg, #f8fbfd 0%, #f2f7fa 100%);
@@ -44,6 +46,8 @@ body[data-presentation-theme="dark"] {
   --pcd-accent-foreground: #07101f;
   --pcd-focus: #ffb45c;
   --pcd-border: #40566a;
+  --pcd-panel-shadow: 0 0 .78rem rgb(98 239 255 / .19);
+  --pcd-panel-cut-shadow: drop-shadow(0 0 .28rem rgb(98 239 255 / .2));
   --pcd-alert-bg: #291d16;
   --pcd-reveal-background: radial-gradient(circle at 12% 8%, #132d42 0, transparent 34%), #07101f;
   --pcd-graph-runtime-bg: linear-gradient(170deg, #132336 0%, #0b1625 100%);

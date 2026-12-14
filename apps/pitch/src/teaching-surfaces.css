@@ -19,6 +19,10 @@
    text inset even when no specialized composition supplies one. */
 .reveal :is(.definition-list-entry, .formula-with-legend, [data-component-kind="info-surface"], [data-component-kind="prompt"], .code-function-workbench) {
   padding: var(--pcd-panel-padding);
+  box-shadow: var(--pcd-panel-shadow);
+}
+.reveal table.data-table[data-component-kind="data-surface"] {
+  box-shadow: var(--pcd-panel-shadow);
 }
 .reveal .definition-list-term {
   color: var(--pcd-foreground);

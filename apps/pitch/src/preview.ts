@@ -424,6 +424,7 @@ function appendBlock(
     blockPresentationAttributes(table, block, compositionDensity, compositionPlacement);
     table.setAttribute("data-table-block-id", block.id);
     if (block.factorialSelection) table.setAttribute("data-factorial-selection", "true");
+    if (block.excerpt) table.setAttribute("data-table-excerpt", block.excerpt.tailRows ? "middle" : "end");
     if (block.description) table.setAttribute("aria-description", block.description);
     sourceAttributes(table, block.source);
 
@@ -432,6 +433,29 @@ function appendBlock(
     table.appendChild(caption);
 
     const head = dom.createElement("thead");
+    if (block.excerpt && block.columns.some(column => column.excerptHeader !== undefined)) {
+      const bands: { label?: string; columns: typeof block.columns[number][] }[] = [];
+      for (const column of block.columns) {
+        const previous = bands.at(-1);
+        if (previous && previous.label === column.excerptHeader) previous.columns.push(column);
+        else bands.push({ label: column.excerptHeader, columns: [column] });
+      }
+      const bandRow = dom.createElement("tr");
+      bandRow.setAttribute("data-table-excerpt-headers", "");
+      for (const band of bands) {
+        const span = String(band.columns.length);
+        const colGroup = dom.createElement("colgroup");
+        colGroup.setAttribute("span", span);
+        table.appendChild(colGroup);
+        const header = dom.createElement("th");
+        header.setAttribute("scope", "colgroup");
+        header.setAttribute("colspan", span);
+        header.textContent = band.label ?? "";
+        sourceAttributes(header, band.columns.flatMap(column => column.source));
+        bandRow.appendChild(header);
+      }
+      head.appendChild(bandRow);
+    }
     const headRow = dom.createElement("tr");
     for (const column of block.columns) {
       const cell = dom.createElement("th");
@@ -447,7 +471,21 @@ function appendBlock(
     table.appendChild(head);
 
     const body = dom.createElement("tbody");
-    for (const row of block.rows) {
+    for (const [rowIndex, row] of block.rows.entries()) {
+      if (block.excerpt) {
+        const tailStart = block.rows.length - (block.excerpt.tailRows ?? 0);
+        if (rowIndex === block.excerpt.headRows) {
+          const gap = dom.createElement("tr");
+          gap.setAttribute("data-table-excerpt-gap", "");
+          const cell = dom.createElement("td");
+          cell.setAttribute("colspan", String(block.columns.length));
+          const omitted = tailStart - block.excerpt.headRows;
+          cell.textContent = omitted === 1 ? "1 row omitted" : `${omitted} rows omitted`;
+          gap.appendChild(cell);
+          body.appendChild(gap);
+        }
+        if (rowIndex >= block.excerpt.headRows && rowIndex < tailStart) continue;
+      }
       const rowElement = dom.createElement("tr");
       rowElement.setAttribute("data-table-row-id", row.id);
       sourceAttributes(rowElement, row.source);

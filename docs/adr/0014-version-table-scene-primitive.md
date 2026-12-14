@@ -102,6 +102,20 @@ The Reveal adapter accepts SceneDocument 1.5 and maps table blocks into structur
 
 Layout and styling remain renderer-owned. For example, a renderer may place a table next to explanatory principles or next to an analytical chart, but that composition is inferred from SceneDocument structure and is not authored as CSS or RDF layout instructions.
 
+### Table excerpts in presentations
+
+Set `cd:tableExcerptHeadRows` on the `TableRole` SceneItem to show the first rows with a zigzag edge below. Add `cd:tableExcerptTailRows` to show the last rows below a gap with two zigzag edges. Both counts are positive integers and their sum must leave at least one row to omit. The gap carries a visible omitted-row count. Excerpts apply to static data tables within slides. The underlying `TableDefinition`, canonical rows and full study table remain available.
+
+For a second header level on the excerpt, add a language-tagged `cd:tableExcerptHeader` to the relevant `TableColumn` resources. Adjacent columns with the same upper label share a grouped header. Excluding the excerpt fields gives the normal full-table presentation.
+
+Presentation panels and tables share the theme's surface shadow, with a glow in the dark theme. The excerpt uses a contour shadow so the gap stays open. Irregular cut edges are drawn by the renderer.
+
+```trig
+ex:table-slide-item cd:tableExcerptHeadRows 4 ;
+    cd:tableExcerptTailRows 2 .
+ex:example-column cd:tableExcerptHeader "1 + 4"@en .
+```
+
 ## Self-study compatibility
 
 The Self-Study adapter also accepts SceneDocument 1.5. It preserves the table as a structured plan and emits static semantic table HTML with source identities attached to columns, rows and cells.

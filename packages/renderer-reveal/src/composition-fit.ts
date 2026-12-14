@@ -32,10 +32,15 @@ function tableDimensions(block: Extract<SceneBlock, { kind: "table" }>): {
   columns: number;
   cellTextUnits: number;
 } {
+  const excerpt = block.excerpt;
+  const tailRows = excerpt?.tailRows ?? 0;
+  const displayedRows = excerpt
+    ? [...block.rows.slice(0, excerpt.headRows), ...block.rows.slice(block.rows.length - tailRows)]
+    : block.rows;
   return {
-    rows: block.rows.length,
+    rows: displayedRows.length + (excerpt ? 1 : 0),
     columns: block.columns.length,
-    cellTextUnits: block.rows.reduce(
+    cellTextUnits: displayedRows.reduce(
       (total, row) => total + row.cells.reduce((sum, cell) => sum + textUnits(cell.text), 0),
       0,
     ),

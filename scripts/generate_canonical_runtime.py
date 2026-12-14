@@ -263,7 +263,7 @@ def definition_list_sequence(
     return records
 
 
-def table_payload(dataset: Dataset, table: URIRef, language: str | None) -> tuple[dict[str, Any], str | None]:
+def table_payload(dataset: Dataset, table: URIRef, language: str | None, *, excerpt: bool = False) -> tuple[dict[str, Any], str | None]:
     if language is None:
         raise ValueError(f"TableRole requires explicit cd:language for {compact(table)}")
 
@@ -309,13 +309,18 @@ def table_payload(dataset: Dataset, table: URIRef, language: str | None) -> tupl
         group = one(dataset, column, iri(CD, "tableHighlightGroup"), required=False)
         if group is not None and (not isinstance(group, Literal) or group.datatype != XSD.integer or not 1 <= int(group) <= 5):
             raise ValueError(f"Invalid table highlight group for {compact(column)}")
+        excerpt_header = literal(dataset, column, iri(CD, "tableExcerptHeader"), language or "en") if excerpt else None
+        if excerpt_header is not None and not excerpt_header.strip():
+            raise ValueError(f"Empty table excerpt header for {compact(column)}")
         column_values.append({
             "id": compact(column),
             "label": label,
             **({"highlightGroup": int(group)} if group is not None else {}),
+            **({"excerptHeader": excerpt_header} if excerpt_header is not None else {}),
             "source": [
                 source_reference(dataset, column, f"skos:prefLabel@{language}"),
                 *([source_reference(dataset, column, "cd:tableHighlightGroup")] if group is not None else []),
+                *([source_reference(dataset, column, f"cd:tableExcerptHeader@{language or 'en'}")] if excerpt_header is not None else []),
             ],
         })
 
@@ -1771,6 +1776,10 @@ def compile_scene_document(dataset: Dataset, selected_path: CoursePathReference)
             role = local_name(one(dataset, item, iri(CD, "communicativeRole")))
             relation_path = literal(dataset, item, iri(CD, "selectionPath"))
             language = literal(dataset, item, iri(CD, "language"))
+            excerpt_head = one(dataset, item, iri(CD, "tableExcerptHeadRows"), required=False)
+            excerpt_tail = one(dataset, item, iri(CD, "tableExcerptTailRows"), required=False)
+            if (excerpt_head is not None or excerpt_tail is not None) and (role != "TableRole" or excerpt_head is None):
+                raise ValueError(f"Table excerpt requires TableRole and a head row count in {compact(item)}")
             # One authored item may occur in several scenes. Its projected
             # occurrence needs its own DOM/runtime identity, not duplicate ids.
             block_id = (f"{compact(scene_id)}--{compact(item)}--block"
@@ -1907,7 +1916,7 @@ def compile_scene_document(dataset: Dataset, selected_path: CoursePathReference)
                     raise ValueError(f"TableRole requires direct cd:hasTableRow selection in {compact(item)}")
                 if not selected_is_table_definition:
                     raise ValueError(f"TableRole requires TableDefinition in {compact(item)}")
-                payload, caption_relation_path = table_payload(dataset, selected, language)
+                payload, caption_relation_path = table_payload(dataset, selected, language, excerpt=excerpt_head is not None)
                 block_sources = [source_reference(dataset, selected, relation_path)]
                 if one(dataset, selected, iri(CD, "factorialSelection"), required=False) == Literal(True):
                     payload["factorialSelection"] = True
@@ -1915,6 +1924,18 @@ def compile_scene_document(dataset: Dataset, selected_path: CoursePathReference)
                 if one(dataset, selected, iri(CD, "tableHighlightBrackets"), required=False) == Literal(True):
                     payload["highlightBrackets"] = True
                     block_sources.append(source_reference(dataset, selected, "cd:tableHighlightBrackets"))
+                if excerpt_head is not None:
+                    counts = [("headRows", "cd:tableExcerptHeadRows", excerpt_head)]
+                    if excerpt_tail is not None:
+                        counts.append(("tailRows", "cd:tableExcerptTailRows", excerpt_tail))
+                    if any(not isinstance(value, Literal) or value.datatype != XSD.integer or int(value) < 1
+                           for _key, _predicate, value in counts):
+                        raise ValueError(f"Table excerpt row counts must be positive integers in {compact(item)}")
+                    excerpt = {key: int(value) for key, _predicate, value in counts}
+                    if payload.get("factorialSelection") or sum(excerpt.values()) >= len(payload["rows"]):
+                        raise ValueError(f"Table excerpt must omit rows from a non-interactive table in {compact(item)}")
+                    payload["excerpt"] = excerpt
+                    block_sources.extend(source_reference(dataset, item, predicate) for _key, predicate, _value in counts)
                 if caption_relation_path is not None and caption_relation_path != relation_path:
                     block_sources.append(source_reference(dataset, selected, caption_relation_path))
                 if literal(dataset, selected, iri(CD, "body"), language) is not None:

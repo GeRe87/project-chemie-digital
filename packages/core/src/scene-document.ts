@@ -232,6 +232,7 @@ export interface TableColumn {
   readonly id: string;
   readonly label: string;
   readonly highlightGroup?: number;
+  readonly excerptHeader?: string;
   readonly source: readonly SourceReference[];
 }
 
@@ -254,6 +255,7 @@ export interface TableBlock extends SceneBlockBase {
   readonly description?: string;
   readonly factorialSelection?: boolean;
   readonly highlightBrackets?: boolean;
+  readonly excerpt?: { readonly headRows: number; readonly tailRows?: number };
   readonly columns: readonly TableColumn[];
   readonly rows: readonly TableRow[];
 }
@@ -620,6 +622,14 @@ function validateTable(block: TableBlock, label: string): void {
   if (block.description !== undefined) requireNonEmpty(block.description, `${label} description`);
   if (block.columns.length === 0) throw new SceneContractError(`${label} must contain at least one column`);
   if (block.rows.length === 0) throw new SceneContractError(`${label} must contain at least one row`);
+  if (block.excerpt) {
+    const { headRows, tailRows } = block.excerpt;
+    if (block.factorialSelection || !Number.isInteger(headRows) || headRows < 1
+      || (tailRows !== undefined && (!Number.isInteger(tailRows) || tailRows < 1))
+      || headRows + (tailRows ?? 0) >= block.rows.length) {
+      throw new SceneContractError(`${label} excerpt requires positive row counts and at least one omitted row in a non-interactive table`);
+    }
+  }
 
   const columnIds = new Set<string>();
   for (const column of block.columns) {
@@ -627,6 +637,7 @@ function validateTable(block: TableBlock, label: string): void {
     if (columnIds.has(column.id)) throw new SceneContractError(`${label} contains duplicate column ids`);
     columnIds.add(column.id);
     requireNonEmpty(column.label, `${label} column ${column.id} label`);
+    if (column.excerptHeader !== undefined) requireNonEmpty(column.excerptHeader, `${label} column ${column.id} excerpt header`);
     validateSource(column.source, `${label} column ${column.id} source`);
   }
 
