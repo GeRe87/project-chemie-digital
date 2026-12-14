@@ -1,0 +1,15 @@
+<svg style="--pcd-accent: #1c96a6" xmlns="http://www.w3.org/2000/svg" viewBox="556 128 465 240">
+  <line x1="576" y1="361.0" x2="1007" y2="361.0" stroke="#a9b5b8" stroke-width="1" />
+  <line x1="576" y1="304.75" x2="1007" y2="304.75" stroke="#a9b5b8" stroke-width="1" />
+  <line x1="576" y1="248.5" x2="1007" y2="248.5" stroke="#a9b5b8" stroke-width="1" />
+  <line x1="576" y1="192.25" x2="1007" y2="192.25" stroke="#a9b5b8" stroke-width="1" />
+  <line x1="576" y1="136.0" x2="1007" y2="136.0" stroke="#a9b5b8" stroke-width="1" />
+  <rect x="592" y="220.375" width="68" height="140.625" rx="5" fill="var(--pcd-accent)" opacity="0.35" />
+  <line x1="592" y1="220.375" x2="660" y2="220.375" stroke="var(--pcd-accent)" stroke-width="4" />
+  <rect x="701" y="214.75" width="68" height="146.25" rx="5" fill="var(--pcd-accent)" opacity="0.35" />
+  <line x1="701" y1="214.75" x2="769" y2="214.75" stroke="var(--pcd-accent)" stroke-width="4" />
+  <rect x="810" y="197.875" width="68" height="163.125" rx="5" fill="var(--pcd-accent)" opacity="0.35" />
+  <line x1="810" y1="197.875" x2="878" y2="197.875" stroke="var(--pcd-accent)" stroke-width="4" />
+  <rect x="919" y="147.25" width="68" height="213.75" rx="5" fill="#9275be" opacity="0.35" />
+  <line x1="919" y1="147.25" x2="987" y2="147.25" stroke="#9275be" stroke-width="4" />
+</svg>

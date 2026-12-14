@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="650" viewBox="0 0 680 650" role="img" aria-labelledby="title description">
+  <title id="title">Choose the next DOE experiment</title>
+  <desc id="description">Define the response and feasible factor ranges. Screen many uncertain factors and clarify unresolved effects before following up. For effect estimation use a factorial design with suitable resolution. For local optimisation with a few quantitative factors, use three levels and fit a Box–Behnken response surface when the design points are feasible. Confirm the proposed settings with independent runs.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0 7 3.5 0 7Z" fill="#5737a6"/>
+    </marker>
+  </defs>
+  <rect x="4" y="4" width="672" height="642" rx="22" fill="#f7f3ff" stroke="#bca5eb" stroke-width="2"/>
+  <g fill="none" stroke="#5737a6" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M340 96v23"/>
+    <path d="M228 176v32H174v25"/>
+    <path d="M452 176v32h54v25"/>
+    <path d="M174 333v28h134v27"/>
+    <path d="M506 333v28H372v27"/>
+    <path d="M244 446v17h-74v23"/>
+    <path d="M436 446v17h69v23"/>
+    <path d="M505 592v12"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="127" y="24" width="426" height="72" rx="13" fill="#422096" stroke="#422096"/>
+    <rect x="113" y="120" width="454" height="56" rx="13" fill="#e1d3ff" stroke="#7139c9"/>
+    <rect x="24" y="234" width="300" height="99" rx="13" fill="#d4f1ff" stroke="#126d96"/>
+    <rect x="356" y="234" width="300" height="99" rx="13" fill="#fff" stroke="#9878d3"/>
+    <rect x="113" y="389" width="454" height="57" rx="13" fill="#e1d3ff" stroke="#7139c9"/>
+    <rect x="24" y="487" width="292" height="105" rx="13" fill="#fff" stroke="#9878d3"/>
+    <rect x="354" y="487" width="302" height="105" rx="13" fill="#d4f7e9" stroke="#09805f"/>
+    <rect x="354" y="606" width="302" height="31" rx="9" fill="#06634f" stroke="#06634f"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#20163b">
+    <text x="340" y="55" font-size="26" font-weight="700" fill="#fff">Define the response</text>
+    <text x="340" y="81" font-size="22" fill="#fff">Choose feasible factor ranges</text>
+    <text x="340" y="156" font-size="24" font-weight="700">Unsure which factors matter?</text>
+    <text x="201" y="201" font-size="20" font-weight="700">Yes</text>
+    <text x="480" y="201" font-size="20" font-weight="700">No</text>
+    <text x="174" y="265" font-size="24" font-weight="700">Screen at two levels</text>
+    <text x="174" y="296" font-size="21">Plackett–Burman or</text>
+    <text x="174" y="320" font-size="21">fractional factorial</text>
+    <text x="506" y="265" font-size="24" font-weight="700">Use the known factors</text>
+    <text x="506" y="298" font-size="21">Hold other settings fixed</text>
+    <rect x="44" y="339" width="256" height="21" fill="#f7f3ff"/>
+    <text x="171" y="357" font-size="19" fill="#422096">Resolve ambiguous effects</text>
+    <text x="340" y="426" font-size="24" font-weight="700">What do you need to learn?</text>
+    <text x="170" y="519" font-size="24" font-weight="700">Estimate effects</text>
+    <text x="170" y="548" font-size="21">Factorial design with</text>
+    <text x="170" y="573" font-size="21">suitable resolution</text>
+    <text x="505" y="519" font-size="23" font-weight="700">Model curvature / optimise</text>
+    <text x="505" y="548" font-size="21">Few quantitative factors</text>
+    <text x="505" y="573" font-size="21">Box–Behnken at 3 levels</text>
+    <text x="505" y="628" font-size="19" font-weight="700" fill="#fff">Confirm in independent runs</text>
+  </g>
+</svg>

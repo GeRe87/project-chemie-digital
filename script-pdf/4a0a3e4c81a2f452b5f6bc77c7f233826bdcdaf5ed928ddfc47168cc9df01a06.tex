@@ -1,0 +1,1841 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}
+\usepackage{amsmath,amssymb}
+\usepackage{unicode-math}
+\setmathfont{Latin Modern Math}
+\usepackage{longtable,array,fvextra,adjustbox,needspace}
+\usepackage{pgfplots}
+\usepackage{pdflscape}
+\pgfplotsset{compat=1.18}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,unicode=true]{hyperref}
+\usepackage{xurl}
+\newcounter{listing}
+\newcounter{scripttable}
+\newcounter{source}
+\definecolor{pcd1}{HTML}{005A78}
+\definecolor{pcd2}{HTML}{6B2CB1}
+\definecolor{pcd3}{HTML}{447766}
+\definecolor{pcd4}{HTML}{9A3E20}
+\definecolor{pcd5}{HTML}{756000}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.65em}
+\setlength{\emergencystretch}{3em}
+\begin{document}
+\hypersetup{pdftitle={Design of Experiments II},pdfsubject={Authored thematic script},pdfcreator={Project Chemie Digital LaTeX exporter}}
+\title{Design of Experiments II}
+\author{}
+\date{}
+\maketitle
+\tableofcontents
+\clearpage
+\section{The reactor and its run budget}
+In DOE I, temperature and reaction time interacted. The reactor study now varies temperature (A), reaction time (B), pH (C) and oxidant dose (D). Each independent run costs €2,000 and occupies one reactor day in this example. Sixteen corner runs plus three independent centre runs cost €38,000, beyond the €24,000 budget. \hyperref[material-67cff75241ff5d2eef0e24552c684978cb3b592e5604cf9073557940d2b4b944]{Table~\ref*{material-67cff75241ff5d2eef0e24552c684978cb3b592e5604cf9073557940d2b4b944}} shows the cost.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-67cff75241ff5d2eef0e24552c684978cb3b592e5604cf9073557940d2b4b944}
+\noindent\textbf{Table~\ref*{material-67cff75241ff5d2eef0e24552c684978cb3b592e5604cf9073557940d2b4b944}.} Full DOE vs. Available Resources\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}@{}}
+Runs & Cost \\ \hline
+\endhead
+16 corner runs & €32,000 \\ \hline
+3 centre runs & €6,000 \\ \hline
+19 reactor days & €38,000 \\ \hline
+Available budget & €24,000 \\ \hline
+\end{longtable}
+\medskip
+
+\hyperref[material-2a4a1610cf76e0b212d66b1d60298650ea429114dddf91581a272051fee9b999]{Table~\ref*{material-2a4a1610cf76e0b212d66b1d60298650ea429114dddf91581a272051fee9b999}} lists every low and high combination at the corners of the four-factor design. We use this full plan as a baseline for deciding which runs to keep. Before removing runs, ask what the resulting model should be able to estimate and where it should predict. Standard order identifies runs. Randomization determines the execution order when operational constraints permit.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-2a4a1610cf76e0b212d66b1d60298650ea429114dddf91581a272051fee9b999}
+\noindent\textbf{Table~\ref*{material-2a4a1610cf76e0b212d66b1d60298650ea429114dddf91581a272051fee9b999}.} The full four-factor reactor plan\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}@{}}
+Run & A & B & C & D \\ \hline
+\endhead
+1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+2 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+3 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+4 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+5 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+6 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+7 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+8 & +1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+9 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+10 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+11 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+12 & +1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+13 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+14 & +1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+15 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+16 & +1 & +1 & +1 & +1 \\ \hline
+\end{longtable}
+\medskip
+
+\clearpage
+\section{Balance and orthogonality}
+\hyperref[material-35a6295a4c103a13a67f3a017ecb71e82e0b96f3f435af87fe53b29af35973d3]{Table~\ref*{material-35a6295a4c103a13a67f3a017ecb71e82e0b96f3f435af87fe53b29af35973d3}} starts from the same sixteen-run reactor table. The simulated removal has a baseline of 60\%, and coefficients of 4, 3, 2 and 1 percentage points per coded unit for A through D. Independent measurement noise has a standard deviation of 2 percentage points.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-35a6295a4c103a13a67f3a017ecb71e82e0b96f3f435af87fe53b29af35973d3}
+\noindent\textbf{Table~\ref*{material-35a6295a4c103a13a67f3a017ecb71e82e0b96f3f435af87fe53b29af35973d3}.} What changes when we flip a temperature setting?\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+High & Low & Plan SE (pp) \\ \hline
+\endhead
+8 & 8 & 0.50 \\ \hline
+9 & 7 & 0.52 \\ \hline
+11 & 5 & 0.60 \\ \hline
+14 & 2 & 0.89 \\ \hline
+\end{longtable}
+\medskip
+
+Fit the intercept and four main effects. Replace one low-temperature run with a high-temperature run at the same B, C and D settings. A new measurement replaces the original response in that row. Replace run 1 first, then runs 3 and 7, then runs 9, 11 and 15. Refit all sixteen measurements after each change. The number of high-temperature runs is 8, 9, 11 and 14. The MSE fluctuates from one campaign to the next. The fit in the table has eleven residual degrees of freedom.
+
+
+For each plan, simulate 10,000 independent campaigns with that same plan and fit the temperature coefficient in each campaign. The line at 4 marks the true coefficient. The dot marks the estimate from the one campaign shown in the table. With fewer low-temperature runs the distribution gets wider, even though measurement noise is held fixed. The standard errors in the fit use the MSE from the single campaign in the table. The plan standard errors in the histogram captions use the known measurement standard deviation of 2 percentage points for every plan. This keeps the noise fixed so we can see the effect of the plan alone. The final chart repeats those four values: 0.50, 0.52, 0.60 and 0.89 percentage points. The four distributions use the same scale: \hyperref[material-ceb914c12af6909525481db526250dec3969900255a0d2903ccce7455a2dbd8a]{Fig.~\ref*{material-ceb914c12af6909525481db526250dec3969900255a0d2903ccce7455a2dbd8a}}, \hyperref[material-1f9a23b5d5fce67ba3a2c8fce7c892d2a157e3eec40f519f35d94bf8dded97ef]{Fig.~\ref*{material-1f9a23b5d5fce67ba3a2c8fce7c892d2a157e3eec40f519f35d94bf8dded97ef}}, \hyperref[material-f595659cbe0ab739a8074c0cc0bf72c3c823135e348b3612ec5ce36e4f7157b0]{Fig.~\ref*{material-f595659cbe0ab739a8074c0cc0bf72c3c823135e348b3612ec5ce36e4f7157b0}}, \hyperref[material-e2b81de038e2a09538d8d1337d22461fbe3cdd73fe27d7e0d7fe07a54f9e9f54]{Fig.~\ref*{material-e2b81de038e2a09538d8d1337d22461fbe3cdd73fe27d7e0d7fe07a54f9e9f54}}. \hyperref[material-3cdaca8a0d18efa734bb7b07549c7b323088209caf631623c169f1e6dcbeebaa]{Fig.~\ref*{material-3cdaca8a0d18efa734bb7b07549c7b323088209caf631623c169f1e6dcbeebaa}} compares the plan standard errors side by side.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-ceb914c12af6909525481db526250dec3969900255a0d2903ccce7455a2dbd8a}
+\noindent\textbf{Fig.~\ref*{material-ceb914c12af6909525481db526250dec3969900255a0d2903ccce7455a2dbd8a}.} Temperature coefficient across simulated campaigns \ensuremath{\cdot} 8 low and 8 high\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-9859440fa52ce116fd378209809f25686f1b4c82be697a9dd3ab303dd79f867c.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-1f9a23b5d5fce67ba3a2c8fce7c892d2a157e3eec40f519f35d94bf8dded97ef}
+\noindent\textbf{Fig.~\ref*{material-1f9a23b5d5fce67ba3a2c8fce7c892d2a157e3eec40f519f35d94bf8dded97ef}.} Temperature coefficient across simulated campaigns \ensuremath{\cdot} 7 low and 9 high\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-47189ef30a963b4f1c68ba351a26a896a000e40fa658647fe3abdbcd1d2ea63d.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-f595659cbe0ab739a8074c0cc0bf72c3c823135e348b3612ec5ce36e4f7157b0}
+\noindent\textbf{Fig.~\ref*{material-f595659cbe0ab739a8074c0cc0bf72c3c823135e348b3612ec5ce36e4f7157b0}.} Temperature coefficient across simulated campaigns \ensuremath{\cdot} 5 low and 11 high\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-625c714924ab6804198b954da4258c1621b124927eb04b1ee9c677a5adad3e8c.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-e2b81de038e2a09538d8d1337d22461fbe3cdd73fe27d7e0d7fe07a54f9e9f54}
+\noindent\textbf{Fig.~\ref*{material-e2b81de038e2a09538d8d1337d22461fbe3cdd73fe27d7e0d7fe07a54f9e9f54}.} Temperature coefficient across simulated campaigns \ensuremath{\cdot} 2 low and 14 high\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-e05aedce9dc8442eb4a0ea7e92bfdaad2ba004b2248bb6e2a9fc75b47b2a1ce2.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-3cdaca8a0d18efa734bb7b07549c7b323088209caf631623c169f1e6dcbeebaa}
+\noindent\textbf{Fig.~\ref*{material-3cdaca8a0d18efa734bb7b07549c7b323088209caf631623c169f1e6dcbeebaa}.} Plan precision as temperature balance changes\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-707167f46492552ea4f1f28cd01542ad18fb854f1a5368c7651670f683aaaae8.pdf}\end{center}
+
+\medskip
+
+\hyperref[material-4a142c228ee2e71ebf8c93afe79a66d5206e9ccd3535d2d181d180feaa2af37c]{Table~\ref*{material-4a142c228ee2e71ebf8c93afe79a66d5206e9ccd3535d2d181d180feaa2af37c}} brings back the two requirements from DOE I. The design matrix needs linearly independent columns to estimate coefficients separately. More runs than fitted coefficients give positive residual degrees of freedom for estimating noise. The illustrations revisit two DOE I examples: four runs and three coefficients leave one residual degree of freedom, and a squared two-level factor repeats the intercept column, while the original factor column does not. The reactor example adds a design goal: aim for balance around the midpoint of each factor's operating range. Measure each setting relative to this midpoint. Ideally the positive and negative deviations add to totals of equal magnitude and opposite sign. For the temperature factor, eight runs at minus one and eight at plus one give minus eight and plus eight. The column sum is zero. This balance improves precision in the example. A full-rank unbalanced design can still be fitted. \hyperref[material-ba5e629703225d0ca59a2ce21efbb3cb8fbf3997e76fc18e2939a054dd4ab943]{Fig.~\ref*{material-ba5e629703225d0ca59a2ce21efbb3cb8fbf3997e76fc18e2939a054dd4ab943}} shows what remains after reserving one degree for each coefficient. \hyperref[material-e3bf9d3116a1d06d5782ee40c73205ea7635d38cbd0c095556396dbd07aa123a]{Fig.~\ref*{material-e3bf9d3116a1d06d5782ee40c73205ea7635d38cbd0c095556396dbd07aa123a}} shows the two signed totals around the midpoint.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-4a142c228ee2e71ebf8c93afe79a66d5206e9ccd3535d2d181d180feaa2af37c}
+\noindent\textbf{Table~\ref*{material-4a142c228ee2e71ebf8c93afe79a66d5206e9ccd3535d2d181d180feaa2af37c}.} What makes a useful design matrix?\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Intercept & Squared factor & Original factor \\ \hline
+\endhead
+1 & 1 & \ensuremath{-}1 \\ \hline
+1 & 1 & +1 \\ \hline
+\end{longtable}
+\medskip
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-ba5e629703225d0ca59a2ce21efbb3cb8fbf3997e76fc18e2939a054dd4ab943}
+\noindent\textbf{Fig.~\ref*{material-ba5e629703225d0ca59a2ce21efbb3cb8fbf3997e76fc18e2939a054dd4ab943}.} Four runs, three coefficients and one residual degree of freedom\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-1965a4e2390e0369705bd965b9daca6ce627f0bd5ea4477d1847dcb9fd9f75d4.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-e3bf9d3116a1d06d5782ee40c73205ea7635d38cbd0c095556396dbd07aa123a}
+\noindent\textbf{Fig.~\ref*{material-e3bf9d3116a1d06d5782ee40c73205ea7635d38cbd0c095556396dbd07aa123a}.} Balance around the range midpoint\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-04fa3fba0b4ff3a7c9dcc920e089fce57e34344c30081f1716818e1cf8266986.pdf}\end{center}
+
+\medskip
+
+\hyperref[material-ee9c95ff92fca6ce7786f66a2578356dc0a2ab0c973c3ae624b86ff816ee26dc]{Table~\ref*{material-ee9c95ff92fca6ce7786f66a2578356dc0a2ab0c973c3ae624b86ff816ee26dc}} starts from the same full plan and fits the same additive model. Reverse B in runs 2 and 3, leaving A, C and D as they were, and remeasure the two runs. Repeat for runs 6 and 7, then runs 10 and 11. Each change replaces one low B setting and one high B setting, so both A and B stay balanced. The four combinations start with four runs each. In the last plan we have seven runs at each same-sign combination and one at each opposite-sign combination.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-ee9c95ff92fca6ce7786f66a2578356dc0a2ab0c973c3ae624b86ff816ee26dc}
+\noindent\textbf{Table~\ref*{material-ee9c95ff92fca6ce7786f66a2578356dc0a2ab0c973c3ae624b86ff816ee26dc}.} Can balanced columns still move together?\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Settings & 8:8 plan & 14:2 plan \\ \hline
+\endhead
+Both low & 4 & 7 \\ \hline
+Both high & 4 & 7 \\ \hline
+A low, B high & 4 & 1 \\ \hline
+A high, B low & 4 & 1 \\ \hline
+\end{longtable}
+\medskip
+
+For each plan, simulate 10,000 campaigns at the same measurement noise of 2 percentage points. Plot 300 pairs of estimated temperature and time coefficients on the same scales. The orange point is the pair from the table. The other coefficients are estimated in the same fit. The standard error for both slopes rises from 0.50 to 0.52, 0.58 and then 0.76 percentage points. A downward tilt shows the estimated slopes tend to compensate for each other. Compare \hyperref[material-e7da6b50e30a1e56edfae581789a53f102a20c26432f57f45e82443a7da7f571]{Fig.~\ref*{material-e7da6b50e30a1e56edfae581789a53f102a20c26432f57f45e82443a7da7f571}}, \hyperref[material-290a0c6c5577eb0175cbe1ef3192fa108cc4e4e66b076a79b6256a37ac5144d6]{Fig.~\ref*{material-290a0c6c5577eb0175cbe1ef3192fa108cc4e4e66b076a79b6256a37ac5144d6}}, \hyperref[material-b772a248d81d27c67beaf8a43979083c9a38740c17f6e46bfa5140091306d866]{Fig.~\ref*{material-b772a248d81d27c67beaf8a43979083c9a38740c17f6e46bfa5140091306d866}}, \hyperref[material-b3c5a2ab3faab370367fa5043f8114b1af26f9df18c12a55bb9b38a28ccaef3a]{Fig.~\ref*{material-b3c5a2ab3faab370367fa5043f8114b1af26f9df18c12a55bb9b38a28ccaef3a}} to see how the cloud tilts and widens. \hyperref[material-5008d55eb9ca1c8081c0c537691adcb386d89b45e756505b8ee4e1c472a51455]{Fig.~\ref*{material-5008d55eb9ca1c8081c0c537691adcb386d89b45e756505b8ee4e1c472a51455}} compares the four plan standard errors.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-e7da6b50e30a1e56edfae581789a53f102a20c26432f57f45e82443a7da7f571}
+\noindent\textbf{Fig.~\ref*{material-e7da6b50e30a1e56edfae581789a53f102a20c26432f57f45e82443a7da7f571}.} Temperature and time estimates across simulated campaigns \ensuremath{\cdot} 8:8\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-bfa2b1b2fa20cd73cf90ea2a7aa7cf518b7d2980a98ba7b3c8c622e4f88df1f3.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-290a0c6c5577eb0175cbe1ef3192fa108cc4e4e66b076a79b6256a37ac5144d6}
+\noindent\textbf{Fig.~\ref*{material-290a0c6c5577eb0175cbe1ef3192fa108cc4e4e66b076a79b6256a37ac5144d6}.} Temperature and time estimates across simulated campaigns \ensuremath{\cdot} 10:6\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-5e75ba904291a487a95d52a8e3d8bea9ac0b3598c4d7a675ca9ec0ae60c4351a.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-b772a248d81d27c67beaf8a43979083c9a38740c17f6e46bfa5140091306d866}
+\noindent\textbf{Fig.~\ref*{material-b772a248d81d27c67beaf8a43979083c9a38740c17f6e46bfa5140091306d866}.} Temperature and time estimates across simulated campaigns \ensuremath{\cdot} 12:4\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-adbc35364aa572f6a847b45de0a205c1d3334f570e85d0f7088370697c86d1cb.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-b3c5a2ab3faab370367fa5043f8114b1af26f9df18c12a55bb9b38a28ccaef3a}
+\noindent\textbf{Fig.~\ref*{material-b3c5a2ab3faab370367fa5043f8114b1af26f9df18c12a55bb9b38a28ccaef3a}.} Temperature and time estimates across simulated campaigns \ensuremath{\cdot} 14:2\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-235d464808a70c25db26e3b02d9d9204ef2a00e7603285f7276193e4891a7eee.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-5008d55eb9ca1c8081c0c537691adcb386d89b45e756505b8ee4e1c472a51455}
+\noindent\textbf{Fig.~\ref*{material-5008d55eb9ca1c8081c0c537691adcb386d89b45e756505b8ee4e1c472a51455}.} Plan precision under paired settings\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-3f72eda434e39d0d2b4766d64af552b935c2dac2208c6b8251c53d4698a10e95.pdf}\end{center}
+
+\medskip
+
+Count each same-sign row as plus one and each opposite-sign row as minus one. This is the row-wise product of the two coded factor columns. We use it here to check the pairing of the settings. The response fit uses the intercept and the four main effects. To estimate an interaction, we would include the product as a predictor and fit its own coefficient to the responses. Summing these products gives zero, four, eight and twelve. Both individual column sums stay zero. Two columns are orthogonal when their product sum is zero. In the full plan this holds for every pair of factor columns. The final comparison links the change in combinations to the loss of precision. The last plan sees each opposite-sign combination only once instead of four times. When temperature and time usually change together, their combined effect is easier to estimate than either effect on its own. At the same sixteen runs and measurement noise, the last plan gives a standard error about fifty percent larger for each slope and therefore a wider confidence interval. Checking the pairwise products will help us choose which runs to keep in a smaller plan.
+
+
+\hyperref[material-37c9d5d1445436b3653a662af72834357303d73c26b48834f59d8a86e2d17dae]{Table~\ref*{material-37c9d5d1445436b3653a662af72834357303d73c26b48834f59d8a86e2d17dae}} revisits the first three checks. \hyperref[material-d732bd919d5848c5ba9b0a8278f6095193098788786e9fb32bc491a13041fad6]{Table~\ref*{material-d732bd919d5848c5ba9b0a8278f6095193098788786e9fb32bc491a13041fad6}} adds the fourth. Check balance one factor column at a time and orthogonality one pair at a time. For each pair, multiply the two entries in every row and add the products. In the illustrated two-level pair, the two plus-one products and the two minus-one products cancel. This gives a product sum of zero. Aim for orthogonal columns to estimate the individual effects precisely.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-37c9d5d1445436b3653a662af72834357303d73c26b48834f59d8a86e2d17dae}
+\noindent\textbf{Table~\ref*{material-37c9d5d1445436b3653a662af72834357303d73c26b48834f59d8a86e2d17dae}.} Four checks for a design matrix\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Intercept & Squared factor & Original factor \\ \hline
+\endhead
+1 & 1 & \ensuremath{-}1 \\ \hline
+1 & 1 & +1 \\ \hline
+\end{longtable}
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-d732bd919d5848c5ba9b0a8278f6095193098788786e9fb32bc491a13041fad6}
+\noindent\textbf{Table~\ref*{material-d732bd919d5848c5ba9b0a8278f6095193098788786e9fb32bc491a13041fad6}.} Check a pair of columns by their row products\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+A & B & Row product \\ \hline
+\endhead
+\ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+\ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
++1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
++1 & +1 & +1 \\ \hline
+Sum & — & 0 \\ \hline
+\end{longtable}
+\medskip
+
+\clearpage
+\section{From 16 corners to 8}
+\hyperref[material-077aa501da34a2c5f062bee11b69c9c4d46c5eba22ae9fe4d00af04090df02c7]{Table~\ref*{material-077aa501da34a2c5f062bee11b69c9c4d46c5eba22ae9fe4d00af04090df02c7}} starts with all sixteen corner runs. Uncheck a row to remove it from the sums. The four totals below the table check balance. The six totals to the side check each pair of factor columns. Amber marks a column whose sum differs from zero. Purple marks a pair whose product sum differs from zero and underlines its two column headers. Try to keep eight runs with all ten sums at zero. These checks describe the four main-effect columns. There are 12,870 ways to choose eight distinct runs from sixteen, since the order of selection does not matter. Checking all subsets shows that exactly ten have zero in all four column sums and all six pairwise product sums.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-077aa501da34a2c5f062bee11b69c9c4d46c5eba22ae9fe4d00af04090df02c7}
+\noindent\textbf{Table~\ref*{material-077aa501da34a2c5f062bee11b69c9c4d46c5eba22ae9fe4d00af04090df02c7}.} Can we keep just eight runs?\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}@{}}
+Run & A & B & C & D \\ \hline
+\endhead
+1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+2 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+3 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+4 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+5 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+6 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+7 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+8 & +1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+9 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+10 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+11 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+12 & +1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+13 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+14 & +1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+15 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+16 & +1 & +1 & +1 & +1 \\ \hline
+\end{longtable}
+\medskip
+
+\hyperref[material-f8918a9fca225f4b29ec497dfebdffa1f80a9039e4449122833e36638791fe13]{Table~\ref*{material-f8918a9fca225f4b29ec497dfebdffa1f80a9039e4449122833e36638791fe13}} builds one of the ten plans. A generator is a rule that uses existing coded factor columns to set an additional factor. Here D = ABC sets the oxidant dose D by multiplying the coded temperature A, reaction time B and pH C in each row. For example, \ensuremath{-}1, \ensuremath{-}1 and +1 give D = +1. Each A–B–C combination keeps one of the two possible D levels, so eight of the sixteen full-design runs remain. Each factor column is balanced and all six pairwise main-effect product sums are zero.
+
+
+\begin{landscape}
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-f8918a9fca225f4b29ec497dfebdffa1f80a9039e4449122833e36638791fe13}
+\noindent\textbf{Table~\ref*{material-f8918a9fca225f4b29ec497dfebdffa1f80a9039e4449122833e36638791fe13}.} What do we give up when we keep eight runs?\par\nopagebreak
+\begingroup\small\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}@{}}
+Run & 1 & A & B & C & D & AB & AC & AD & BC & BD & CD & ABC & ABD & ACD & BCD & ABCD \\ \hline
+\endhead
+1 & 1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+4 & 1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+6 & 1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+7 & 1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+10 & 1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+11 & 1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+13 & 1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+16 & 1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 \\ \hline
+\end{longtable}
+\endgroup
+\medskip
+\end{landscape}
+
+In the reduced table, form the six two-factor, four three-factor and one four-factor interaction columns by multiplying the relevant settings row by row. Compare the patterns. AB and CD coincide, AC and BD coincide, and AD and BC coincide. Collapse those three two-factor pairs first, retaining both names. Then check the columns that are still separate. The intercept and ABCD coincide. A matches BCD, B matches ACD, C matches ABD, and D matches ABC. These equal columns are aliases in this half fraction.
+
+
+In \hyperref[material-da12692c111ffa7e43bb1be4af0a42a5dbad6452fdc6c57f825945f94ea60cb4]{Table~\ref*{material-da12692c111ffa7e43bb1be4af0a42a5dbad6452fdc6c57f825945f94ea60cb4}}, collapse each pair to its one shared sign pattern and keep both names in the heading. The four main-effect columns can still be fitted together. But fitting D as a main effect also absorbs any three-factor effect of ABC. Adding ABC to the same regression produces a duplicate column, so the data determine the sum of the two coefficients. If both effects contribute, the eight measurements cannot separate them. The same issue applies to the other three main effects and their complementary three-factor interactions. Additional runs can break these equalities.
+
+
+\begin{landscape}
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-da12692c111ffa7e43bb1be4af0a42a5dbad6452fdc6c57f825945f94ea60cb4}
+\noindent\textbf{Table~\ref*{material-da12692c111ffa7e43bb1be4af0a42a5dbad6452fdc6c57f825945f94ea60cb4}.} One column per alias pair\par\nopagebreak
+\begingroup\small\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}p{\dimexpr0.111111\linewidth-2\tabcolsep\relax}p{\dimexpr0.111111\linewidth-2\tabcolsep\relax}p{\dimexpr0.111111\linewidth-2\tabcolsep\relax}p{\dimexpr0.111111\linewidth-2\tabcolsep\relax}p{\dimexpr0.111111\linewidth-2\tabcolsep\relax}p{\dimexpr0.111111\linewidth-2\tabcolsep\relax}p{\dimexpr0.111111\linewidth-2\tabcolsep\relax}p{\dimexpr0.111111\linewidth-2\tabcolsep\relax}p{\dimexpr0.111111\linewidth-2\tabcolsep\relax}@{}}
+Run & 1\newline{}\& ABCD & A\newline{}\& BCD & B\newline{}\& ACD & C\newline{}\& ABD & D\newline{}\& ABC & AB\newline{}\& CD & AC\newline{}\& BD & AD\newline{}\& BC \\ \hline
+\endhead
+1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+4 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+6 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+7 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+10 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+11 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+13 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+16 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 \\ \hline
+\end{longtable}
+\endgroup
+\medskip
+\end{landscape}
+
+\hyperref[material-5b2fbc4bbc858e552cad9f09c2f383729706e3c86a2f8dfd7e84e44bd40dd46d]{Table~\ref*{material-5b2fbc4bbc858e552cad9f09c2f383729706e3c86a2f8dfd7e84e44bd40dd46d}} Each two-level factor doubles a full factorial because every existing combination is run once at each new level. As in DOE I, k counts the factors. There are 2\ensuremath{{}^k} runs in the full plan and 2\ensuremath{{}^k}\ensuremath{{}^-}\ensuremath{{}^1} in a half fraction. With five factors, that is 32 versus 16 runs. The four-factor example avoided the final doubling by choosing one D setting per A–B–C combination. The four entries of the sum vector test column balance. The six entries of the pair-product sum vector test pairwise orthogonality. Zero entries certify those properties for the main-effect columns. The eight retained runs form a fractional factorial. Some interaction columns share a pattern.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-5b2fbc4bbc858e552cad9f09c2f383729706e3c86a2f8dfd7e84e44bd40dd46d}
+\noindent\textbf{Table~\ref*{material-5b2fbc4bbc858e552cad9f09c2f383729706e3c86a2f8dfd7e84e44bd40dd46d}.} From full factorial to fractional factorial\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Factors (k) & Full plan (2\ensuremath{{}^k}) & Half fraction (2\ensuremath{{}^k}\ensuremath{{}^-}\ensuremath{{}^1}) \\ \hline
+\endhead
+2 & 4 & 2 \\ \hline
+3 & 8 & 4 \\ \hline
+4 & 16 & 8 \\ \hline
+5 & 32 & 16 \\ \hline
+\end{longtable}
+\medskip
+
+To see the choice of runs in three dimensions, compare \hyperref[material-546beb1f885d869a1f0aba726be2796faa72202edd22581f445a68d71ab6e335]{Fig.~\ref*{material-546beb1f885d869a1f0aba726be2796faa72202edd22581f445a68d71ab6e335}} with \hyperref[material-3afac1f7823bfb5e19b121eaeac0017a85210e931adae2cdb169ab6195fa18ad]{Fig.~\ref*{material-3afac1f7823bfb5e19b121eaeac0017a85210e931adae2cdb169ab6195fa18ad}}. Temperature, reaction time and pH form the same cube in both. Each corner is a combination of low and high levels. The full plan measures all eight corners. The half fraction measures the four corners that satisfy C = AB in coded levels. Open markers show the skipped settings.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-546beb1f885d869a1f0aba726be2796faa72202edd22581f445a68d71ab6e335}
+\noindent\textbf{Fig.~\ref*{material-546beb1f885d869a1f0aba726be2796faa72202edd22581f445a68d71ab6e335}.} Three factors: all eight corners measured\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-16df8d12550e9f324b7b8c00e649ab66c8359c68e1787719535db8e9d159271c.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-3afac1f7823bfb5e19b121eaeac0017a85210e931adae2cdb169ab6195fa18ad}
+\noindent\textbf{Fig.~\ref*{material-3afac1f7823bfb5e19b121eaeac0017a85210e931adae2cdb169ab6195fa18ad}.} Three factors: four corners selected by C = AB\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-9b0f2e57ec1a7a72170a3ab437c6c30e27417a16d3822eb4715ef6cc953df07a.pdf}\end{center}
+
+\medskip
+
+Return to the four-factor reactor in \hyperref[material-318c0326a15b4a306bb718549e265a6de10fdd3ac7802d203675c843e60ed00b]{Table~\ref*{material-318c0326a15b4a306bb718549e265a6de10fdd3ac7802d203675c843e60ed00b}}. Eight corner runs cost €16,000. Three independent centre runs cost €6,000. The 11 runs therefore cost €22,000, leaving €2,000 of the €24,000 budget. The centre runs give an overall check for curvature and two pure-error degrees of freedom at the centre. The reduced corner design aliases the temperature–time term AB with CD. If we need to tell those effects apart, the initial screening plan needs additional runs.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-318c0326a15b4a306bb718549e265a6de10fdd3ac7802d203675c843e60ed00b}
+\noindent\textbf{Table~\ref*{material-318c0326a15b4a306bb718549e265a6de10fdd3ac7802d203675c843e60ed00b}.} The revised reactor budget\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}@{}}
+Runs & Cost \\ \hline
+\endhead
+8 corner runs & €16,000 \\ \hline
+3 centre runs & €6,000 \\ \hline
+11 reactor days & €22,000 \\ \hline
+Remaining from €24,000 & €2,000 \\ \hline
+\end{longtable}
+\medskip
+
+\clearpage
+\section{Design resolution in half and quarter fractions}
+The 4\ensuremath{-}1 plan kept the level D = ABC. Apply the same construction to five factors and keep the level E = ABCD. This leaves 16 of 32 runs. Build the intercept and every effect column for all 16 retained runs. Compare entire columns. First match the five main effects to their four-factor partners, then match the ten two-factor terms to the complementary three-factor terms in two groups. Finally, ABCDE is a column of ones and matches the intercept. \hyperref[material-0b8982ace3ff9f25473dc85ed4bfc7920ea0f55d03fb6f40bb79547173444001]{Table~\ref*{material-0b8982ace3ff9f25473dc85ed4bfc7920ea0f55d03fb6f40bb79547173444001}} shows the final 16 distinct patterns. Each header keeps both names. For example, the data can estimate only the sum of the coefficients for AB and CDE.
+
+
+\begin{landscape}
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-0b8982ace3ff9f25473dc85ed4bfc7920ea0f55d03fb6f40bb79547173444001}
+\noindent\textbf{Table~\ref*{material-0b8982ace3ff9f25473dc85ed4bfc7920ea0f55d03fb6f40bb79547173444001}.} Alias pairs in the 5\ensuremath{-}1 plan\par\nopagebreak
+\begingroup\small\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}@{}}
+Run & 1\newline{}\& ABCDE & A\newline{}\& BCDE & B\newline{}\& ACDE & C\newline{}\& ABDE & D\newline{}\& ABCE & E\newline{}\& ABCD & AB\newline{}\& CDE & AC\newline{}\& BDE & AD\newline{}\& BCE & AE\newline{}\& BCD & BC\newline{}\& ADE & BD\newline{}\& ACE & BE\newline{}\& ACD & CD\newline{}\& ABE & CE\newline{}\& ABD & DE\newline{}\& ABC \\ \hline
+\endhead
+1 & 1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+2 & 1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & +1 & +1 \\ \hline
+3 & 1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+4 & 1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+5 & 1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+6 & 1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+7 & 1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+8 & 1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+9 & 1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+10 & 1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+11 & 1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+12 & 1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+13 & 1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+14 & 1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+15 & 1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+16 & 1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 \\ \hline
+\end{longtable}
+\endgroup
+\medskip
+\end{landscape}
+
+Compare this with 4\ensuremath{-}1. There AB aliases with another two-factor term, CD. In 5\ensuremath{-}1 it aliases with the three-factor term CDE, so AB and CD now have distinct columns. In the same way, the main effects' partners move from three-factor to four-factor terms. The effect hierarchy principle makes the second pairing more useful when higher-order interactions are expected to be smaller. In \hyperref[material-2d24cf8b5964c5dbf2b04d0129746296c9506ebb43b64aa191ace6b3a08315a1]{Fig.~\ref*{material-2d24cf8b5964c5dbf2b04d0129746296c9506ebb43b64aa191ace6b3a08315a1}}, the outline marks the assumption that CDE is negligible. Under this assumption, a significant shared effect can be attributed to AB. AB is effectively isolated under that assumption. A significant result alone cannot distinguish the two contributions. For AB and CD in 4\ensuremath{-}1, both terms are of the same order, so this principle gives no preference. Resolution summarizes these differences in the orders of the aliased effects.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-2d24cf8b5964c5dbf2b04d0129746296c9506ebb43b64aa191ace6b3a08315a1}
+\noindent\textbf{Fig.~\ref*{material-2d24cf8b5964c5dbf2b04d0129746296c9506ebb43b64aa191ace6b3a08315a1}.} The assumption behind the 5\ensuremath{-}1 alias\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-a8e18a3ac3a033cc43bb85a9f3160521ebfd1e88dd4005252b3688aeba260d36.pdf}\end{center}
+
+\medskip
+
+Before running a design, check whether the effects of interest might share a column. \hyperref[material-9d49a575d52bf89d664cb720f4f2df3675813182e034c27204737e163068edf9]{Table~\ref*{material-9d49a575d52bf89d664cb720f4f2df3675813182e034c27204737e163068edf9}} illustrates the lowest-order alias patterns in regular two-level fractions. In resolution II some main effects share a column. In resolution III main effects can share a column with two-factor interactions. In resolution IV main effects can share a column with three-factor interactions, and pairs of two-factor interactions can overlap. Resolution V keeps main effects and two-factor terms in separate columns from one another. They can still be aliased with four- and three-factor interactions, respectively. These patterns say what may overlap. The particular defining words give the factor names.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-9d49a575d52bf89d664cb720f4f2df3675813182e034c27204737e163068edf9}
+\noindent\textbf{Table~\ref*{material-9d49a575d52bf89d664cb720f4f2df3675813182e034c27204737e163068edf9}.} Resolution II through V\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Resolution & Orders & Example aliases \\ \hline
+\endhead
+II & 1 + 1 & A = B \\ \hline
+III & 1 + 2 & A = BC \\ \hline
+IV & 1 + 3 or 2 + 2 & A = BCD or AB = CD \\ \hline
+V & 1 + 4 or 2 + 3 & A = BCDE or AB = CDE \\ \hline
+\end{longtable}
+\medskip
+
+Each factor has a letter. AB means multiply the A and B columns row by row. A defining word is a product of distinct factor columns with a constant sign. We chose the fractions with the +1 sign here. Count the letters in the shortest nonempty defining word to get the resolution. In \hyperref[material-d15634206499dcebf0730e3c76093b367b90d4a46072459f70efbe543cda41c4]{Table~\ref*{material-d15634206499dcebf0730e3c76093b367b90d4a46072459f70efbe543cda41c4}}, D = ABC implies ABCD = D\ensuremath{{}^2}, a column of ones denoted I. A single rule gives only one nonempty defining word, since squaring that word gives I again. ABCD has four letters, so the 4\ensuremath{-}1 plan has resolution IV. In \hyperref[material-252582847a53ee3d7fd3acad539b5f8aace855804783639490a7e4fa0202e094]{Eq.~\ref*{material-252582847a53ee3d7fd3acad539b5f8aace855804783639490a7e4fa0202e094}}, E = ABCD similarly gives ABCDE = I, so the 5\ensuremath{-}1 plan has resolution V. Splitting ABCDE into AB and CDE, or into ABC and DE, shows why those columns match: their signs must agree in order to multiply to +1 in every row.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-d15634206499dcebf0730e3c76093b367b90d4a46072459f70efbe543cda41c4}
+\noindent\textbf{Table~\ref*{material-d15634206499dcebf0730e3c76093b367b90d4a46072459f70efbe543cda41c4}.} The defining word of the 4\ensuremath{-}1 plan\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}@{}}
+Run & ABC & D & ABCD \\ \hline
+\endhead
+1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+2 & +1 & +1 & +1 \\ \hline
+\end{longtable}
+\medskip
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-252582847a53ee3d7fd3acad539b5f8aace855804783639490a7e4fa0202e094}
+\noindent\textbf{Eq.~\ref*{material-252582847a53ee3d7fd3acad539b5f8aace855804783639490a7e4fa0202e094}.} The defining word of the 5\ensuremath{-}1 plan\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle E=ABCD;\quad E^2=ABCDE;\quad I=ABCDE$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{\(2\)} The exponent means squaring.
+
+\par\noindent\textbf{\(;\)} Separates successive equations.
+
+\par\noindent\textbf{\(=\)} Equality in every retained row.
+
+\par\noindent\textbf{\(A,B,C,D,E\)} Factor columns with dimensionless codes \ensuremath{-}1 for low and +1 for high. Only columns named in the displayed rule are used.
+
+\par\noindent\textbf{\(Adjacent letters\)} Multiply those factor columns row by row.
+
+\par\noindent\textbf{\(E^2\)} Square each coded entry of E, giving +1.
+
+\par\noindent\textbf{\(I\)} Column with +1 in every retained run.
+
+\end{minipage}\par
+\medskip
+
+What changes if E = ABC? \hyperref[material-233baa1247df423f0d72ca193929ad8cd0a66b2b13607c85966e67ed7de2833b]{Table~\ref*{material-233baa1247df423f0d72ca193929ad8cd0a66b2b13607c85966e67ed7de2833b}} still has 16 runs, with D independently set to either level. Multiplying by E gives ABCE = I, so the resolution drops from V to IV. AB \& CE, AC \& BE and AE \& BC now share columns in pairs. A pair that contains D on both sides, such as D \& ABCDE, has six letters across its two names. Multiplying the columns cancels D\ensuremath{{}^2} and leaves ABCE, so the defining word still has length four.
+
+
+\begin{landscape}
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-233baa1247df423f0d72ca193929ad8cd0a66b2b13607c85966e67ed7de2833b}
+\noindent\textbf{Table~\ref*{material-233baa1247df423f0d72ca193929ad8cd0a66b2b13607c85966e67ed7de2833b}.} Alias pairs when E = ABC\par\nopagebreak
+\begingroup\small\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}p{\dimexpr0.058824\linewidth-2\tabcolsep\relax}@{}}
+Run & 1\newline{}\& ABCE & A\newline{}\& BCE & B\newline{}\& ACE & C\newline{}\& ABE & E\newline{}\& ABC & AB\newline{}\& CE & AC\newline{}\& BE & AE\newline{}\& BC & D\newline{}\& ABCDE & AD\newline{}\& BCDE & BD\newline{}\& ACDE & CD\newline{}\& ABDE & DE\newline{}\& ABCD & ABD\newline{}\& CDE & ACD\newline{}\& BDE & ADE\newline{}\& BCD \\ \hline
+\endhead
+1 & 1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+2 & 1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+3 & 1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+4 & 1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+5 & 1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+6 & 1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+7 & 1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+8 & 1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+9 & 1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+10 & 1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+11 & 1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+12 & 1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+13 & 1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+14 & 1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+15 & 1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+16 & 1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 \\ \hline
+\end{longtable}
+\endgroup
+\medskip
+\end{landscape}
+
+In the 5\ensuremath{-}2 plan, D = AB and E = AC leave eight runs. \hyperref[material-d37ccce0c4f38f55e560558bbd1199e8d1096764aa4388840e66cad76c563778]{Table~\ref*{material-d37ccce0c4f38f55e560558bbd1199e8d1096764aa4388840e66cad76c563778}} shows that D shares a column with AB, and E shares one with AC. \hyperref[material-2d602a4622950ae5db7285b0ab34f6cf156bb4fec1b11127a2f7968fd4bfe2b8]{Eq.~\ref*{material-2d602a4622950ae5db7285b0ab34f6cf156bb4fec1b11127a2f7968fd4bfe2b8}} converts the two rules to ABD = I and ACE = I. Multiplying them cancels the repeated A and gives BCDE = I in \hyperref[material-8db42eafab77e17354c1cfad6adf9f17535edfaef768a2727a9aea396208af47]{Eq.~\ref*{material-8db42eafab77e17354c1cfad6adf9f17535edfaef768a2727a9aea396208af47}}. \hyperref[material-6d05422bfde2ff430367d93c9de6b13a949e119c105fbb46d697c51741a406c3]{Table~\ref*{material-6d05422bfde2ff430367d93c9de6b13a949e119c105fbb46d697c51741a406c3}} lists all three nonempty defining words. The shortest have three letters, so this plan has resolution III.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-d37ccce0c4f38f55e560558bbd1199e8d1096764aa4388840e66cad76c563778}
+\noindent\textbf{Table~\ref*{material-d37ccce0c4f38f55e560558bbd1199e8d1096764aa4388840e66cad76c563778}.} Alias pairs in the 5\ensuremath{-}2 plan\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}@{}}
+Run & D & AB & E & AC \\ \hline
+\endhead
+1 & +1 & +1 & +1 & +1 \\ \hline
+2 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+3 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+4 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+5 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+6 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+7 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+8 & +1 & +1 & +1 & +1 \\ \hline
+\end{longtable}
+\medskip
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-2d602a4622950ae5db7285b0ab34f6cf156bb4fec1b11127a2f7968fd4bfe2b8}
+\noindent\textbf{Eq.~\ref*{material-2d602a4622950ae5db7285b0ab34f6cf156bb4fec1b11127a2f7968fd4bfe2b8}.} Convert the two selection rules\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle D=AB\;\Rightarrow\; I=ABD;\qquad E=AC\;\Rightarrow\; I=ACE$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{\(;\)} Separates the two selection rules.
+
+\par\noindent\textbf{\(=\)} Equality in every retained row.
+
+\par\noindent\textbf{\(A,B,C,D,E\)} Factor columns with dimensionless codes \ensuremath{-}1 for low and +1 for high. Only columns named in the displayed rule are used.
+
+\par\noindent\textbf{\(Adjacent letters\)} Multiply those factor columns row by row.
+
+\par\noindent\textbf{\(I\)} Column with +1 in every retained run.
+
+\par\noindent\textbf{\(\Rightarrow\)} The right equality follows by multiplying both sides by the factor on the left.
+
+\end{minipage}\par
+\medskip
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-8db42eafab77e17354c1cfad6adf9f17535edfaef768a2727a9aea396208af47}
+\noindent\textbf{Eq.~\ref*{material-8db42eafab77e17354c1cfad6adf9f17535edfaef768a2727a9aea396208af47}.} Combine the defining words\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle ABD\times ACE=A^2BCDE=BCDE=I$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{\(2\)} The exponent means squaring.
+
+\par\noindent\textbf{\(=\)} Equality in every retained row.
+
+\par\noindent\textbf{\(A,B,C,D,E\)} Factor columns with dimensionless codes \ensuremath{-}1 for low and +1 for high. Only columns named in the displayed rule are used.
+
+\par\noindent\textbf{\(A^2\)} The square of each A setting is +1.
+
+\par\noindent\textbf{\(Adjacent letters\)} Multiply those factor columns row by row.
+
+\par\noindent\textbf{\(I\)} Column with +1 in every retained run.
+
+\par\noindent\textbf{\(\times\)} Multiply the two product columns row by row.
+
+\end{minipage}\par
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-6d05422bfde2ff430367d93c9de6b13a949e119c105fbb46d697c51741a406c3}
+\noindent\textbf{Table~\ref*{material-6d05422bfde2ff430367d93c9de6b13a949e119c105fbb46d697c51741a406c3}.} Count letters in all defining words\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}@{}}
+Word & Letters \\ \hline
+\endhead
+ABD & 3 \\ \hline
+ACE & 3 \\ \hline
+BCDE & 4 \\ \hline
+\end{longtable}
+\medskip
+
+For a regular two-level 2\ensuremath{{}^k}\ensuremath{{}^-}\ensuremath{{}^m} plan, k is the total number of factors and m is the number of generators. Start with all combinations of the k \ensuremath{-} m base factors. Choose one product of the base columns for each of the m additional factors. For each candidate, form the entire defining relation and compare the length of its shortest nonempty word. In this 5\ensuremath{-}2 case, \hyperref[material-deb13884f08377999a86bf7c4519d20a46997537ddd8c8bcd3800da2edcb8095]{Table~\ref*{material-deb13884f08377999a86bf7c4519d20a46997537ddd8c8bcd3800da2edcb8095}} lists the possibilities that keep the five main-effect columns distinct.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-deb13884f08377999a86bf7c4519d20a46997537ddd8c8bcd3800da2edcb8095}
+\noindent\textbf{Table~\ref*{material-deb13884f08377999a86bf7c4519d20a46997537ddd8c8bcd3800da2edcb8095}.} Which columns could set D and E?\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}@{}}
+Base-column product & What it gives us \\ \hline
+\endhead
+A, B, C & Already used as main effects \\ \hline
+AB, AC, BC & Generator words of length 3 \\ \hline
+ABC & A generator word of length 4 \\ \hline
+\end{longtable}
+\medskip
+
+A rule for E can mention D, but it should be simplified to the base columns first. In \hyperref[material-414fdf20cf4e3fa3a7e05f8b953c9cf5b9288bc18e006f76755790bbdecb01e7]{Table~\ref*{material-414fdf20cf4e3fa3a7e05f8b953c9cf5b9288bc18e006f76755790bbdecb01e7}}, set D = ABC. Then E = ABCD becomes (ABC)\ensuremath{{}^2} = +1 in every row, so E never varies and its column repeats the intercept. E = ABD becomes A\ensuremath{{}^2}B\ensuremath{{}^2}C = C, so E varies in exactly the same way as C. The eight runs can estimate only the combined main-effect coefficient of C and E. These are valid assignments of settings, but they fail the goal of distinguishing the five main effects.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-414fdf20cf4e3fa3a7e05f8b953c9cf5b9288bc18e006f76755790bbdecb01e7}
+\noindent\textbf{Table~\ref*{material-414fdf20cf4e3fa3a7e05f8b953c9cf5b9288bc18e006f76755790bbdecb01e7}.} After substituting D\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Trial rule & Replace D with ABC & Result \\ \hline
+\endhead
+E = ABCD & ABC \ensuremath{\times} ABC = +1 & E stays high \\ \hline
+E = ABD & AB \ensuremath{\times} ABC = A\ensuremath{{}^2}B\ensuremath{{}^2}C = C & E copies C \\ \hline
+\end{longtable}
+\medskip
+
+In the first row of \hyperref[material-729b6b0a34ed2543b817095f72e30bbc7404f0f6b2b610613b4cca87c219b62c]{Table~\ref*{material-729b6b0a34ed2543b817095f72e30bbc7404f0f6b2b610613b4cca87c219b62c}}, A = \ensuremath{-}1, B = +1 and C = \ensuremath{-}1 give D = +1. ABCD gives (\ensuremath{-}1) \ensuremath{\times} (+1) \ensuremath{\times} (\ensuremath{-}1) \ensuremath{\times} (+1) = +1, whereas ABD gives (\ensuremath{-}1) \ensuremath{\times} (+1) \ensuremath{\times} (+1) = \ensuremath{-}1. In the next row C changes to +1 and D changes to \ensuremath{-}1. ABCD still gives +1, while ABD now gives +1 and follows C.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-729b6b0a34ed2543b817095f72e30bbc7404f0f6b2b610613b4cca87c219b62c}
+\noindent\textbf{Table~\ref*{material-729b6b0a34ed2543b817095f72e30bbc7404f0f6b2b610613b4cca87c219b62c}.} Four of the eight runs\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}@{}}
+A & B & C & D = ABC & E = ABCD & E = ABD \\ \hline
+\endhead
+\ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+\ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 \\ \hline
++1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
++1 & +1 & +1 & +1 & +1 & +1 \\ \hline
+\end{longtable}
+\medskip
+
+To reach resolution IV, both generator words would have to contain at least four letters. As ABC is the only three-letter product of the base factors, both added factor columns would have to follow ABC, possibly with different signs. In \hyperref[material-79bf519edfa060f578d7c5b154b28862a1a9f27df8802c80196040938a65c87d]{Table~\ref*{material-79bf519edfa060f578d7c5b154b28862a1a9f27df8802c80196040938a65c87d}}, positive generator signs give ABCD and ABCE. In the diagram, the dashed lines pair A with A, B with B and C with C. Each paired column is squared. Every setting is +1 or -1, so each square gives a column of ones. Only D and E remain in the product. Since D and E both equal ABC in this attempt, their columns are identical and the fit can only estimate the sum of their coefficients. A sign reversal changes the sign of the alias but still leaves the word DE of length two.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-79bf519edfa060f578d7c5b154b28862a1a9f27df8802c80196040938a65c87d}
+\noindent\textbf{Table~\ref*{material-79bf519edfa060f578d7c5b154b28862a1a9f27df8802c80196040938a65c87d}.} The shortest word comes from the product\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+From & Word & Length \\ \hline
+\endhead
+D = ABC & ABCD & 4 \\ \hline
+E = ABC & ABCE & 4 \\ \hline
+ABCD \ensuremath{\times} ABCE & DE & 2 \\ \hline
+\end{longtable}
+\medskip
+
+\hyperref[material-de96529596d84e4a00c1fccb74aa74e5b2009a5b2ac837addd32125093bd032f]{Table~\ref*{material-de96529596d84e4a00c1fccb74aa74e5b2009a5b2ac837addd32125093bd032f}} compares this attempt with D = AB and E = AC, whose defining words have lengths three, three and four. Resolution III is achieved, and the argument above rules out IV or higher.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-de96529596d84e4a00c1fccb74aa74e5b2009a5b2ac837addd32125093bd032f}
+\noindent\textbf{Table~\ref*{material-de96529596d84e4a00c1fccb74aa74e5b2009a5b2ac837addd32125093bd032f}.} Compare the complete word lists\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Generator choice & Word lengths & Resolution \\ \hline
+\endhead
+D = ABC, E = ABC & 4, 4, 2 & II \\ \hline
+D = AB, E = AC & 3, 3, 4 & III \\ \hline
+\end{longtable}
+\medskip
+
+An intercept and five main effects use six coefficients. The 16-run half fraction leaves ten residual degrees of freedom, and the 8-run quarter fraction leaves two. Fitting the intercept, five main effects and ten two-factor terms in the half fraction uses all 16 degrees of freedom. Neither corner plan has replicated settings for a separate pure-error estimate.
+
+
+\hyperref[material-e0cbe8b2b4082a3a073ca7a677633699358d8adecb93ccf7cf4626ecf2d2b102]{Table~\ref*{material-e0cbe8b2b4082a3a073ca7a677633699358d8adecb93ccf7cf4626ecf2d2b102}} generalizes the examples. In a regular half fraction one generator gives one nonempty word. It can include all k factors, so the exact maximum is k. In a regular quarter fraction there are three nonempty words: the two generators and their product. A letter can occur in at most two of them. The shortest word is therefore at most two thirds of k rounded down. To reach the bound, divide the letters as evenly as possible into three groups. Let each word omit a different group; the product of the first two is then the third. The shortest word contains all letters except the largest group. With six factors the groups can all have size two, giving three words of length four. With five factors the group sizes are two, two and one, giving lengths three, three and four.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-e0cbe8b2b4082a3a073ca7a677633699358d8adecb93ccf7cf4626ecf2d2b102}
+\noindent\textbf{Table~\ref*{material-e0cbe8b2b4082a3a073ca7a677633699358d8adecb93ccf7cf4626ecf2d2b102}.} Best achievable resolution in half and quarter fractions\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Regular plan & Maximum resolution & Example \\ \hline
+\endhead
+k\ensuremath{-}1\newline{}half fraction & k & \ensuremath{\blacktriangleright} 5\ensuremath{-}1 \ensuremath{\to} 5 \\ \hline
+k\ensuremath{-}2\newline{}quarter fraction & 2k / 3 rounded down & \ensuremath{\blacktriangleright} 5\ensuremath{-}2 \ensuremath{\to} 3\newline{}\ensuremath{\blacktriangleright} 6\ensuremath{-}2 \ensuremath{\to} 4 \\ \hline
+\end{longtable}
+\medskip
+
+For m independent generators, there are 2\ensuremath{{}^m} \ensuremath{-} 1 nonempty defining words. For any letter that appears in a generator, pair every product with the product obtained by toggling that generator. This pairs a word containing the letter with a word omitting it, including the pair with the identity. Thus such a letter contributes to exactly 2\ensuremath{{}^m}\ensuremath{{}^-}\ensuremath{{}^1} words and an unused letter contributes zero. The shortest word cannot exceed the average length, which gives \hyperref[material-855085fd20f678c56b2086831c3c293d186bc498ecd978f5ae48123daec902b2]{Eq.~\ref*{material-855085fd20f678c56b2086831c3c293d186bc498ecd978f5ae48123daec902b2}}. This is an upper bound; an actual generator set must still attain it. For 8\ensuremath{-}3, the bound is 4 and the linked NIST example achieves resolution IV in 32 runs.
+
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-855085fd20f678c56b2086831c3c293d186bc498ecd978f5ae48123daec902b2}
+\noindent\textbf{Eq.~\ref*{material-855085fd20f678c56b2086831c3c293d186bc498ecd978f5ae48123daec902b2}.} A general upper bound on resolution\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle R\ \le\ \left\lfloor \frac{k\times 2^{m-1}}{2^m-1}\right\rfloor$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{\(2^(m−1)\)} Number of words containing a letter that appears in the defining relation.
+
+\par\noindent\textbf{\(2^m−1\)} Total number of nonempty defining words.
+
+\par\noindent\textbf{\(Arithmetic\)} The \ensuremath{\times} sign means multiply. Divide by the number of words. Exponents are powers of two. The minus sign denotes subtraction.
+
+\par\noindent\textbf{\(R\)} Resolution, the length of the shortest nonempty defining word.
+
+\par\noindent\textbf{\(k\)} Total number of factors, including base and generated factors.
+
+\par\noindent\textbf{\(m\)} Number of independent generators.
+
+\par\noindent\textbf{\(≤\)} Resolution is at most the value on the right.
+
+\par\noindent\textbf{\(⌊ · ⌋\)} Round down to an integer (the floor function).
+
+\end{minipage}\par
+\medskip
+
+\clearpage
+\section{Ten factors: building a resolution III plan}
+In \hyperref[material-9419ae633e7c695a2481d1cd78101d446b61034b2cbb53d8ac885fc829b7d9e4]{Fig.~\ref*{material-9419ae633e7c695a2481d1cd78101d446b61034b2cbb53d8ac885fc829b7d9e4}}, treat a fresh batch of water with UV and peroxide while stirring. Measure caffeine before and after treatment. Use the example settings in \hyperref[material-acc65629afd5efeae0a2460a023511684df936ee7a100144d6cbb04e09e6aaf9]{Table~\ref*{material-acc65629afd5efeae0a2460a023511684df936ee7a100144d6cbb04e09e6aaf9}} (\hyperref[material-d1f1e4c8ba206ad95ba28bdbb2f457be3919dac6fffe0d76e84e99fc327974f1]{Fig.~\ref*{material-d1f1e4c8ba206ad95ba28bdbb2f457be3919dac6fffe0d76e84e99fc327974f1}}), \hyperref[material-b195528784eafd2cfd895d09e585e06b56b35f8ba40d909c015ec2697aa91b49]{Table~\ref*{material-b195528784eafd2cfd895d09e585e06b56b35f8ba40d909c015ec2697aa91b49}} (\hyperref[material-7ac613a8a8749d242d70b62af245cb344b3d4b0dded2d7e2fc07392d7da53b51]{Fig.~\ref*{material-7ac613a8a8749d242d70b62af245cb344b3d4b0dded2d7e2fc07392d7da53b51}}) and \hyperref[material-342f8cddb3820c921b8cbcd5948349516e09ef6492f1a593180ba70a013415db]{Table~\ref*{material-342f8cddb3820c921b8cbcd5948349516e09ef6492f1a593180ba70a013415db}} (\hyperref[material-b9f4a8d2f3e58cff8c7f70ec2c3edf92cf1530f3800d08f1b76b24876dd7948b]{Fig.~\ref*{material-b9f4a8d2f3e58cff8c7f70ec2c3edf92cf1530f3800d08f1b76b24876dd7948b}}). These are teaching setpoints. In \hyperref[material-0f35477358c4daec0cd420782b59ac8ba7243bd6717a61293052be8a19488452]{Table~\ref*{material-0f35477358c4daec0cd420782b59ac8ba7243bd6717a61293052be8a19488452}} (\hyperref[material-53eef6ff4a40806c0621e8a5436db2adc5f558501c0b400fb78f568a7145ccf3]{Fig.~\ref*{material-53eef6ff4a40806c0621e8a5436db2adc5f558501c0b400fb78f568a7145ccf3}}), 0.50 to 0.15 mg/L gives 70 percent removal. One fresh batch gives one response.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-9419ae633e7c695a2481d1cd78101d446b61034b2cbb53d8ac885fc829b7d9e4}
+\noindent\textbf{Fig.~\ref*{material-9419ae633e7c695a2481d1cd78101d446b61034b2cbb53d8ac885fc829b7d9e4}.} A fresh batch, UV/peroxide treatment, then a second sample\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-57f38ca509b9861604638844585435b17afc8cd7218c7f7a8bb3a97693372e10.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-d1f1e4c8ba206ad95ba28bdbb2f457be3919dac6fffe0d76e84e99fc327974f1}
+\noindent\textbf{Fig.~\ref*{material-d1f1e4c8ba206ad95ba28bdbb2f457be3919dac6fffe0d76e84e99fc327974f1}.} UV lamp \ensuremath{\cdot} peroxide \ensuremath{\cdot} exposure time \ensuremath{\cdot} pH\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-30195b2ee5c6c653375997027a26480e6209976e55830b69a7a196ecb20c43f4.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-acc65629afd5efeae0a2460a023511684df936ee7a100144d6cbb04e09e6aaf9}
+\noindent\textbf{Table~\ref*{material-acc65629afd5efeae0a2460a023511684df936ee7a100144d6cbb04e09e6aaf9}.} Four treatment settings\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Factor & Low (\ensuremath{-}1) & High (+1) \\ \hline
+\endhead
+A \ensuremath{\cdot} UV irradiance & 2 mW/cm\ensuremath{{}^2} & 4 mW/cm\ensuremath{{}^2} \\ \hline
+B \ensuremath{\cdot} H\ensuremath{{}_2}O\ensuremath{{}_2} dose & 3 mg/L & 9 mg/L \\ \hline
+C \ensuremath{\cdot} Exposure time & 5 min & 15 min \\ \hline
+D \ensuremath{\cdot} Initial pH & 6.5 & 8.0 \\ \hline
+\end{longtable}
+\medskip
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-7ac613a8a8749d242d70b62af245cb344b3d4b0dded2d7e2fc07392d7da53b51}
+\noindent\textbf{Fig.~\ref*{material-7ac613a8a8749d242d70b62af245cb344b3d4b0dded2d7e2fc07392d7da53b51}.} Three ways to vary the water composition\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-0d3cebad53775b3c829be90e7c08a44c052c1d7271f22a88368e9c560bd99777.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-b195528784eafd2cfd895d09e585e06b56b35f8ba40d909c015ec2697aa91b49}
+\noindent\textbf{Table~\ref*{material-b195528784eafd2cfd895d09e585e06b56b35f8ba40d909c015ec2697aa91b49}.} Three water-matrix settings\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Factor & Low (\ensuremath{-}1) & High (+1) \\ \hline
+\endhead
+E \ensuremath{\cdot} Bicarbonate & 25 mg/L & 100 mg/L \\ \hline
+F \ensuremath{\cdot} Chloride & 25 mg/L & 150 mg/L \\ \hline
+G \ensuremath{\cdot} Dissolved organic carbon & 1 mg C/L & 4 mg C/L \\ \hline
+\end{longtable}
+\medskip
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-b9f4a8d2f3e58cff8c7f70ec2c3edf92cf1530f3800d08f1b76b24876dd7948b}
+\noindent\textbf{Fig.~\ref*{material-b9f4a8d2f3e58cff8c7f70ec2c3edf92cf1530f3800d08f1b76b24876dd7948b}.} Temperature \ensuremath{\cdot} stirring \ensuremath{\cdot} starting caffeine\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-f6fb0d3289c1fe27851daf28f56ca536640fc197e61b6e6b791071b163c50c3e.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-342f8cddb3820c921b8cbcd5948349516e09ef6492f1a593180ba70a013415db}
+\noindent\textbf{Table~\ref*{material-342f8cddb3820c921b8cbcd5948349516e09ef6492f1a593180ba70a013415db}.} Three batch settings\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Factor & Low (\ensuremath{-}1) & High (+1) \\ \hline
+\endhead
+H \ensuremath{\cdot} Water temperature & 15 °C & 25 °C \\ \hline
+I \ensuremath{\cdot} Stirring speed & 200 rpm & 400 rpm \\ \hline
+J \ensuremath{\cdot} Initial caffeine & 0.10 mg/L & 0.50 mg/L \\ \hline
+\end{longtable}
+\medskip
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-53eef6ff4a40806c0621e8a5436db2adc5f558501c0b400fb78f568a7145ccf3}
+\noindent\textbf{Fig.~\ref*{material-53eef6ff4a40806c0621e8a5436db2adc5f558501c0b400fb78f568a7145ccf3}.} Caffeine before treatment (upper bar) and after treatment (lower bar)\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-f74daf44fc08daace52ac17d9797b49192cd560ff286e845d58a8416a06fa073.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-0f35477358c4daec0cd420782b59ac8ba7243bd6717a61293052be8a19488452}
+\noindent\textbf{Table~\ref*{material-0f35477358c4daec0cd420782b59ac8ba7243bd6717a61293052be8a19488452}.} One response for each run\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}@{}}
+Sample & Example caffeine \\ \hline
+\endhead
+Before UV & 0.50 mg/L \\ \hline
+After UV & 0.15 mg/L \\ \hline
+Removal & 70\% \\ \hline
+\end{longtable}
+\medskip
+
+A full design would take 1,024 batches. \hyperref[material-1468222c1bf440543ad76823a2c0d78dad532a27f80175c9eb92b07c073f3e33]{Table~\ref*{material-1468222c1bf440543ad76823a2c0d78dad532a27f80175c9eb92b07c073f3e33}} links each task to a minimum resolution for a regular two-level fraction. To screen whether bicarbonate or another setting changes removal, use resolution III if interactions can be neglected. If UV and peroxide may act together but our focus is still the main effects, use IV. It gives the bicarbonate main effect a column distinct from the UV-by-peroxide interaction, although two-factor interactions can still share columns with one another. To estimate all two-factor interactions separately, aim for V or higher. At V a two-factor term can still be aliased with a three-factor term, so attributing its fitted effect assumes that the higher-order contribution is small.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-1468222c1bf440543ad76823a2c0d78dad532a27f80175c9eb92b07c073f3e33}
+\noindent\textbf{Table~\ref*{material-1468222c1bf440543ad76823a2c0d78dad532a27f80175c9eb92b07c073f3e33}.} Three planning tasks for the same reactor\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Task & Goal and assumption & Min. resolution \\ \hline
+\endhead
+Which settings matter? & Main effects. Assume small two-factor interactions. & III \\ \hline
+Keep main effects clear & Main effects. Allow two-factor interactions. & IV \\ \hline
+Which pairs matter? & Each two-factor interaction separately. & V \\ \hline
+\end{longtable}
+\medskip
+
+Start with the resolution III task. All ten main effects need distinct nonconstant columns; two-factor interactions are assumed to be small. Every factor is either a base factor or a generated factor, and every generated factor needs a rule. In \hyperref[material-027d8900a7abd16b6f74c0e819c6c6dcbfe65f61b1fcbc10b81c9ba1fc651183]{Eq.~\ref*{material-027d8900a7abd16b6f74c0e819c6c6dcbfe65f61b1fcbc10b81c9ba1fc651183}}, subtract the size of the base from ten to get the number of generators needed. Then count how many different products of two base columns are available. In \hyperref[material-c1b0a4097eddc12f2efe7baa46ccbb0c994b6dbf80ea380580dad99ee8aab1a6]{Eq.~\ref*{material-c1b0a4097eddc12f2efe7baa46ccbb0c994b6dbf80ea380580dad99ee8aab1a6}}, choose any two different base factors. Pair AB and pair BA are the same, which explains the division by two. The base works for this construction only if it supplies at least as many pairs as generators are needed. Substitute both counts. In \hyperref[material-ed1639add4e148117e4cf29b3bc7ddadebcf53ae3e13986625672609984b1667]{Eq.~\ref*{material-ed1639add4e148117e4cf29b3bc7ddadebcf53ae3e13986625672609984b1667}}, multiply by two and collect terms to get a quadratic inequality. In \hyperref[material-debf245ef88099205afadb2f6de1a2c6ab5ac70c9df83002d0f2346212933a4d]{Eq.~\ref*{material-debf245ef88099205afadb2f6de1a2c6ab5ac70c9df83002d0f2346212933a4d}}, factor it and note that b plus five is positive for any factor count. Dividing by that positive factor leaves b at least four, so choose the smallest feasible base of four factors.
+
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-027d8900a7abd16b6f74c0e819c6c6dcbfe65f61b1fcbc10b81c9ba1fc651183}
+\noindent\textbf{Eq.~\ref*{material-027d8900a7abd16b6f74c0e819c6c6dcbfe65f61b1fcbc10b81c9ba1fc651183}.} How many factors need generators?\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle \begin{gathered}k=b+m\quad\Longrightarrow\quad m=k-b\\ k=10\quad\Longrightarrow\quad m=10-b\end{gathered}$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{\(=\)} Equals states equality. Plus adds the two parts. The arrow shows the rearrangement.
+
+\par\noindent\textbf{\(b\)} Number of base factors whose low and high levels vary independently.
+
+\par\noindent\textbf{\(k\)} Total number of factors in the design. Here k is ten.
+
+\par\noindent\textbf{\(m\)} Number of generators, one per added factor.
+
+\par\noindent\textbf{\(−\)} Subtract the base factors from the total.
+
+\end{minipage}\par
+\medskip
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-c1b0a4097eddc12f2efe7baa46ccbb0c994b6dbf80ea380580dad99ee8aab1a6}
+\noindent\textbf{Eq.~\ref*{material-c1b0a4097eddc12f2efe7baa46ccbb0c994b6dbf80ea380580dad99ee8aab1a6}.} Count each base-factor pair once\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle \begin{gathered}P=\frac{b\times(b-1)}{2}\\ P\ge m=10-b\end{gathered}$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{\(2\)} Each pair is counted twice before division. Divide by two.
+
+\par\noindent\textbf{\(Arithmetic\)} Equals states equality. The \ensuremath{\times} sign denotes multiplication. The minus sign denotes subtraction and the fraction bar denotes division.
+
+\par\noindent\textbf{\(P\)} Number of distinct pairs available as generator products.
+
+\par\noindent\textbf{\(b\)} Number of base factors.
+
+\par\noindent\textbf{\(b − 1\)} Number of other base factors each factor can pair with.
+
+\par\noindent\textbf{\(m, 10, ≥\)} m is the number of generators needed. Ten is the total number of factors. The greater-than-or-equal sign means we need at least as many pairs as generators.
+
+\end{minipage}\par
+\medskip
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-ed1639add4e148117e4cf29b3bc7ddadebcf53ae3e13986625672609984b1667}
+\noindent\textbf{Eq.~\ref*{material-ed1639add4e148117e4cf29b3bc7ddadebcf53ae3e13986625672609984b1667}.} Collect the terms in b\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle \begin{aligned}\frac{b\times(b-1)}{2}&\ge 10-b\\ b\times(b-1)&\ge 20-2\times b\\ b^2+b-20&\ge 0\end{aligned}$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{\(10, 20\)} Ten is the number of factors. Twenty is twice ten.
+
+\par\noindent\textbf{\(2\)} Each unordered pair was counted twice. Multiplying both sides by two clears that denominator.
+
+\par\noindent\textbf{\(Arithmetic\)} The \ensuremath{\times} sign multiplies, plus adds, minus subtracts, the fraction bar divides and \ensuremath{\ge} means greater than or equal to. Zero is the comparison after moving all terms to the left.
+
+\par\noindent\textbf{\(b\)} Number of base factors.
+
+\par\noindent\textbf{\(b²\)} Square the base-factor count.
+
+\end{minipage}\par
+\medskip
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-debf245ef88099205afadb2f6de1a2c6ab5ac70c9df83002d0f2346212933a4d}
+\noindent\textbf{Eq.~\ref*{material-debf245ef88099205afadb2f6de1a2c6ab5ac70c9df83002d0f2346212933a4d}.} Find the minimum base size\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle \begin{gathered}(b-4)\times(b+5)\ge 0\\ b+5>0\\ b-4\ge 0\quad\Longrightarrow\quad b\ge 4\end{gathered}$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{\(0, >, ≥\)} Test the product against zero. Greater than means positive when compared with zero. Greater than or equal to includes equality.
+
+\par\noindent\textbf{\(4, 5\)} Subtract four and add five to form the two factors. Their constant product is negative twenty and the cross terms sum to b.
+
+\par\noindent\textbf{\(Arithmetic\)} Parentheses group the factors. The \ensuremath{\times} sign multiplies, plus adds, minus subtracts, and the arrow shows the consequence.
+
+\par\noindent\textbf{\(b\)} Number of base factors, a nonnegative integer.
+
+\end{minipage}\par
+\medskip
+
+Choose the smallest feasible base of four factors. Cross the two levels of A, B, C and D to get sixteen corner runs. Assign the six products to E through J using \hyperref[material-039148b4decce22b6c655d42dda7417e49bdb6964e862bb08ce2b05dfdcf3753]{Table~\ref*{material-039148b4decce22b6c655d42dda7417e49bdb6964e862bb08ce2b05dfdcf3753}}. The ten resulting columns are distinct and nonconstant, ruling out defining words of length one or two. E = AB gives the defining word ABE of length three, so the achieved resolution is exactly III.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-039148b4decce22b6c655d42dda7417e49bdb6964e862bb08ce2b05dfdcf3753}
+\noindent\textbf{Table~\ref*{material-039148b4decce22b6c655d42dda7417e49bdb6964e862bb08ce2b05dfdcf3753}.} The six generators for the corner runs\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}@{}}
+Factor & Product & Factor & Product \\ \hline
+\endhead
+E & AB & H & BC \\ \hline
+F & AC & I & BD \\ \hline
+G & AD & J & CD \\ \hline
+\end{longtable}
+\medskip
+
+\hyperref[material-deeab6f4cfcb9d7ebe83b94a0042fdd640165629c22109973ea79f755dd94ff5]{Table~\ref*{material-deeab6f4cfcb9d7ebe83b94a0042fdd640165629c22109973ea79f755dd94ff5}} shows the nineteen-run design in standard order. In run 1, all four base settings are low. Multiplying the low codes of A and B sets E to its high level. Each main-effect heading lists the two-factor interactions that share its column. For example, E, AB, FH and GI have identical patterns. The headings show the two-factor aliases of main effects; higher-order aliases are omitted. Runs 17 to 19 use three independent batches with all ten factors at their midpoint, coded zero. They provide two pure-error degrees of freedom at the centre and allow a check for overall curvature. They leave the listed main-effect and two-factor aliases in place, because the corresponding product columns are also zero in these three runs. Randomise the actual batch order.
+
+
+\begin{landscape}
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-deeab6f4cfcb9d7ebe83b94a0042fdd640165629c22109973ea79f755dd94ff5}
+\noindent\textbf{Table~\ref*{material-deeab6f4cfcb9d7ebe83b94a0042fdd640165629c22109973ea79f755dd94ff5}.} Resolution III design plan with three centre runs\par\nopagebreak
+\begingroup\small\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}@{}}
+Run & A\newline{}\& BE\newline{}\& CF\newline{}\& DG & B\newline{}\& AE\newline{}\& CH\newline{}\& DI & C\newline{}\& AF\newline{}\& BH\newline{}\& DJ & D\newline{}\& AG\newline{}\& BI\newline{}\& CJ & E\newline{}\& AB\newline{}\& FH\newline{}\& GI & F\newline{}\& AC\newline{}\& EH\newline{}\& GJ & G\newline{}\& AD\newline{}\& EI\newline{}\& FJ & H\newline{}\& BC\newline{}\& EF\newline{}\& IJ & I\newline{}\& BD\newline{}\& EG\newline{}\& HJ & J\newline{}\& CD\newline{}\& FG\newline{}\& HI \\ \hline
+\endhead
+1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & +1 & +1 \\ \hline
+2 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+3 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+4 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+5 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+6 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+7 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+8 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+9 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+10 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+11 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+12 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+13 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+14 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+15 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+16 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 \\ \hline
+17 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+18 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+19 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+\end{longtable}
+\endgroup
+\medskip
+\end{landscape}
+
+Build the resolution IV plan the same way as the resolution III plan. Each new main effect now shares its column with a three-factor term. Keep the same generator count: with b base factors and ten total factors, the number of generators needed is ten minus b.
+
+
+In \hyperref[material-1fbeffcf7d2e77278b29924fa142ff78792b5f81191670690e053fdae047531b]{Eq.~\ref*{material-1fbeffcf7d2e77278b29924fa142ff78792b5f81191670690e053fdae047531b}}, first count all ordered choices of three different factors. There are b choices for the first, b minus one for the second and b minus two for the third. Each set of three appears in six orders. For instance, ABC, ACB, BAC, BCA, CAB and CBA all give the same product. Divide by six to count each set once.
+
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-1fbeffcf7d2e77278b29924fa142ff78792b5f81191670690e053fdae047531b}
+\noindent\textbf{Eq.~\ref*{material-1fbeffcf7d2e77278b29924fa142ff78792b5f81191670690e053fdae047531b}.} Count the distinct triple products\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle T=\frac{b\times(b-1)\times(b-2)}{6}$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{\(6\)} Each set of three letters can be ordered in six ways. Dividing by six counts each set once.
+
+\par\noindent\textbf{\(Arithmetic\)} The \ensuremath{\times} sign multiplies, minus subtracts, the fraction bar denotes division and equals states equality.
+
+\par\noindent\textbf{\(T\)} Number of different triple products.
+
+\par\noindent\textbf{\(b\)} Number of base factors.
+
+\par\noindent\textbf{\(b − 1, b − 2\)} Counts of remaining choices after choosing one and then two different factors.
+
+\end{minipage}\par
+\medskip
+
+In \hyperref[material-1297d6d8e7d8280229a9bc989c187a76ae76645c529211adfdccc609e904eecf]{Eq.~\ref*{material-1297d6d8e7d8280229a9bc989c187a76ae76645c529211adfdccc609e904eecf}}, require at least ten minus b distinct triples. In \hyperref[material-c182aa2450884453dd1c207cffc0de42dc0ea3f4faebf7de67b906ab25506d10]{Eq.~\ref*{material-c182aa2450884453dd1c207cffc0de42dc0ea3f4faebf7de67b906ab25506d10}} multiply by six and collect the terms to obtain the cubic. Group it around four, the base size for resolution III. The cubic is the product of b minus four and b squared plus b plus twelve, minus twelve. In \hyperref[material-3de88c4ca1a1167fe3c5f5d6969e81f2c8a10be47b0ba7aa4455430da472acfd]{Eq.~\ref*{material-3de88c4ca1a1167fe3c5f5d6969e81f2c8a10be47b0ba7aa4455430da472acfd}}, the second factor is positive for any feasible b. After dividing, the difference between b and four must be strictly positive. Base size is an integer, so five is the first candidate left. Five base factors supply ten triples for the five required generators. \hyperref[material-53d77991cf225d605023d9474f13891b4a95d2535d0ab518c98c9eab247c8606]{Table~\ref*{material-53d77991cf225d605023d9474f13891b4a95d2535d0ab518c98c9eab247c8606}} lists all of them. Any five distinct triples give resolution IV in this regular two-level construction. Sharing a letter is allowed. For example, assign ABC, ABD, ABE, ACD and ACE to F, G, H, I and J in that order. Then AB, CF, DG and EH have the same pattern. Our selected plan instead gives the shared AB, FH and GI pattern. Different selections can preserve the resolution while moving particular two-factor aliases.
+
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-1297d6d8e7d8280229a9bc989c187a76ae76645c529211adfdccc609e904eecf}
+\noindent\textbf{Eq.~\ref*{material-1297d6d8e7d8280229a9bc989c187a76ae76645c529211adfdccc609e904eecf}.} Compare available triples with needed generators\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle \frac{b\times(b-1)\times(b-2)}{6}\ \ge\ m=10-b$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{\(6\)} Each set of three letters can be ordered in six ways. Dividing by six counts each set once.
+
+\par\noindent\textbf{\(Arithmetic\)} The \ensuremath{\times} sign multiplies, minus subtracts, the fraction bar denotes division and equals states equality.
+
+\par\noindent\textbf{\(b\)} Number of base factors.
+
+\par\noindent\textbf{\(b − 1, b − 2\)} Counts of remaining choices after choosing one and then two different factors.
+
+\par\noindent\textbf{\(m, 10\)} m is the number of generators needed and ten is the total number of factors.
+
+\par\noindent\textbf{\(≥\)} The number of triples must be greater than or equal to the number of generators needed.
+
+\end{minipage}\par
+\medskip
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-c182aa2450884453dd1c207cffc0de42dc0ea3f4faebf7de67b906ab25506d10}
+\noindent\textbf{Eq.~\ref*{material-c182aa2450884453dd1c207cffc0de42dc0ea3f4faebf7de67b906ab25506d10}.} Collect the terms in b\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle \begin{aligned}b\times(b-1)\times(b-2)&\ge 60-6\times b\\b^3-3\times b^2+8\times b-60&\ge 0\end{aligned}$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{\(3, 8, 0\)} Coefficients from expanding and collecting terms. Zero is the comparison threshold.
+
+\par\noindent\textbf{\(60, 6\)} Six times ten is sixty. Six also multiplies b when the denominator is removed.
+
+\par\noindent\textbf{\(Arithmetic\)} The \ensuremath{\times} sign multiplies, minus subtracts, plus adds, parentheses group terms, and \ensuremath{\ge} means greater than or equal to.
+
+\par\noindent\textbf{\(b\)} Number of base factors.
+
+\par\noindent\textbf{\(b², b³\)} Square and cube of the base-factor count.
+
+\end{minipage}\par
+\medskip
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-3de88c4ca1a1167fe3c5f5d6969e81f2c8a10be47b0ba7aa4455430da472acfd}
+\noindent\textbf{Eq.~\ref*{material-3de88c4ca1a1167fe3c5f5d6969e81f2c8a10be47b0ba7aa4455430da472acfd}.} Find the minimum base size\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle \begin{gathered}(b-4)\times(b^2+b+12)\ge 12\\b-4\ge\frac{12}{b^2+b+12}>0\\b>4\quad\Longrightarrow\quad b\ge5\end{gathered}$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{\(12, 0\)} Twelve remains on the right after regrouping. The resulting fraction is strictly greater than zero.
+
+\par\noindent\textbf{\(4, 5\)} Four is the reference base size. Five is the first integer that exceeds it.
+
+\par\noindent\textbf{\(Arithmetic\)} The \ensuremath{\times} sign multiplies, minus subtracts, plus adds, the fraction bar divides, and the inequality signs compare values. The arrow shows the consequence for an integer base size.
+
+\par\noindent\textbf{\(b\)} Number of base factors, a nonnegative integer.
+
+\par\noindent\textbf{\(b² + b + 12\)} The second factor, positive for all feasible base sizes.
+
+\end{minipage}\par
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-53d77991cf225d605023d9474f13891b4a95d2535d0ab518c98c9eab247c8606}
+\noindent\textbf{Table~\ref*{material-53d77991cf225d605023d9474f13891b4a95d2535d0ab518c98c9eab247c8606}.} Ten possible triples from five base factors\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}@{}}
+First letter & Distinct triples \\ \hline
+\endhead
+A & ABC, ABD, ABE, ACD, ACE, ADE \\ \hline
+B & BCD, BCE, BDE \\ \hline
+C & CDE \\ \hline
+\end{longtable}
+\medskip
+
+Assign distinct triples to F through J using \hyperref[material-a6d5ddea3c4c2542cafcf696bc369f5742c7f5cf708b9ff54618b06c58750c9d]{Table~\ref*{material-a6d5ddea3c4c2542cafcf696bc369f5742c7f5cf708b9ff54618b06c58750c9d}}. The main-effect patterns have one or three base letters. A product of two such patterns has an even number of letters after cancelling repeated letters. Thus two-factor terms cannot copy the main-effect columns. F = BCE gives the four-letter defining word BCEF, so the achieved resolution is IV.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-a6d5ddea3c4c2542cafcf696bc369f5742c7f5cf708b9ff54618b06c58750c9d}
+\noindent\textbf{Table~\ref*{material-a6d5ddea3c4c2542cafcf696bc369f5742c7f5cf708b9ff54618b06c58750c9d}.} Assign five triples to the generated factors\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Factor & Product & Defining word \\ \hline
+\endhead
+F & BCE & BCEF \\ \hline
+G & BDE & BDEG \\ \hline
+H & ACE & ACEH \\ \hline
+I & ADE & ADEI \\ \hline
+J & ACD & ACDJ \\ \hline
+\end{longtable}
+\medskip
+
+Cross the two levels of A through E to get 32 corners. For each row, calculate the five generator products. Then use three independent centre batches. The factors are all at their midpoints, coded zero. In \hyperref[material-476776f56bca6dd2fc1c788ffa97f802050472538858107e160f5e3b07ad95c9]{Table~\ref*{material-476776f56bca6dd2fc1c788ffa97f802050472538858107e160f5e3b07ad95c9}}, the last five headers show each added factor and its chosen three-factor partner. Use the setting tables to turn codes into physical settings and randomise batch order.
+
+
+\begin{landscape}
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-476776f56bca6dd2fc1c788ffa97f802050472538858107e160f5e3b07ad95c9}
+\noindent\textbf{Table~\ref*{material-476776f56bca6dd2fc1c788ffa97f802050472538858107e160f5e3b07ad95c9}.} Resolution IV design plan with three centre runs\par\nopagebreak
+\begingroup\small\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}@{}}
+Run & A & B & C & D & E & F\newline{}\& BCE & G\newline{}\& BDE & H\newline{}\& ACE & I\newline{}\& ADE & J\newline{}\& ACD \\ \hline
+\endhead
+1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+2 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+3 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+4 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & +1 \\ \hline
+5 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+6 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+7 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+8 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+9 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+10 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+11 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+12 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+13 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+14 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+15 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+16 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+17 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+18 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+19 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+20 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+21 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+22 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+23 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+24 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+25 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+26 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+27 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+28 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+29 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+30 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+31 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+32 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 \\ \hline
+33 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+34 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+35 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+\end{longtable}
+\endgroup
+\medskip
+\end{landscape}
+
+For resolution V, we want separate columns for all main effects and two-factor interactions. Each added main factor needs a product of four base factors in this construction. As before, ten minus the number of base factors is the required number of generators. In \hyperref[material-4bf7d29767574f31515298fcb04f9b8e7918dd9b788537fd611ff9a7be613df7]{Eq.~\ref*{material-4bf7d29767574f31515298fcb04f9b8e7918dd9b788537fd611ff9a7be613df7}}, the four choices give b, b \ensuremath{-} 1, b \ensuremath{-} 2 and b \ensuremath{-} 3 possibilities. Divide by 24 because the four letters in a quartet can occur in 4 \ensuremath{\times} 3 \ensuremath{\times} 2 \ensuremath{\times} 1 orders. In \hyperref[material-ead3c307ec39f38cc762bb01dd01d3ffb84bc32f3426c1388e1ffc4d968e0ca5]{Eq.~\ref*{material-ead3c307ec39f38cc762bb01dd01d3ffb84bc32f3426c1388e1ffc4d968e0ca5}}, multiply the inequality by 24. In \hyperref[material-8f2614df389ed7c2f2639bbd8e5e0bff0e09bccddf6d6412ee64b953401aea59]{Eq.~\ref*{material-8f2614df389ed7c2f2639bbd8e5e0bff0e09bccddf6d6412ee64b953401aea59}}, expand and collect the terms on the left. The polynomial vanishes at b = 5 and therefore has the factor b \ensuremath{-} 5. Factoring it out leaves a positive bracket for every feasible b \ensuremath{\ge} 4, so the count requires b \ensuremath{\ge} 5. A base smaller than four cannot form a quartet.
+
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-4bf7d29767574f31515298fcb04f9b8e7918dd9b788537fd611ff9a7be613df7}
+\noindent\textbf{Eq.~\ref*{material-4bf7d29767574f31515298fcb04f9b8e7918dd9b788537fd611ff9a7be613df7}.} Count distinct quartet products\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle Q=\frac{b\times(b-1)\times(b-2)\times(b-3)}{24}$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{\(24\)} Number of orders of the same four letters. The fraction counts each quartet once.
+
+\par\noindent\textbf{\(Q\)} Number of different quartet products.
+
+\par\noindent\textbf{\(b\)} Number of base factors.
+
+\par\noindent\textbf{\(b − 1, b − 2, b − 3\)} Number of choices left after taking one, two or three distinct base factors.
+
+\par\noindent\textbf{\(×, −, =\)} Multiply, subtract and state equality.
+
+\end{minipage}\par
+\medskip
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-ead3c307ec39f38cc762bb01dd01d3ffb84bc32f3426c1388e1ffc4d968e0ca5}
+\noindent\textbf{Eq.~\ref*{material-ead3c307ec39f38cc762bb01dd01d3ffb84bc32f3426c1388e1ffc4d968e0ca5}.} Compare available quartets with needed generators\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle \begin{gathered}Q\ge m=10-b\\ b\times(b-1)\times(b-2)\times(b-3)\ge 24\times(10-b)\end{gathered}$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{\(24\)} Number of orders of the same four letters. The fraction counts each quartet once.
+
+\par\noindent\textbf{\(Q\)} Number of different quartet products.
+
+\par\noindent\textbf{\(b\)} Number of base factors.
+
+\par\noindent\textbf{\(b − 1, b − 2, b − 3\)} Number of choices left after taking one, two or three distinct base factors.
+
+\par\noindent\textbf{\(m, 10\)} Number of generators and total number of factors.
+
+\par\noindent\textbf{\(×, −, =\)} Multiply, subtract and state equality.
+
+\par\noindent\textbf{\(≥\)} The quartet count must cover all generators. Multiplying both sides by the positive 24 keeps the inequality direction.
+
+\end{minipage}\par
+\medskip
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-8f2614df389ed7c2f2639bbd8e5e0bff0e09bccddf6d6412ee64b953401aea59}
+\noindent\textbf{Eq.~\ref*{material-8f2614df389ed7c2f2639bbd8e5e0bff0e09bccddf6d6412ee64b953401aea59}.} Solve the quartet-count inequality for b\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle \begin{gathered}b^4-6b^3+11b^2+18b-240\ge 0\\ (b-5)\times[b^2\times(b-1)+6b+48]\ge 0\\ b-5\ge 0\quad\Rightarrow\quad b\ge 5\end{gathered}$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{\(b\)} Number of base factors. For a quartet, at least four base factors must be available.
+
+\par\noindent\textbf{\(b − 5\)} The factor whose sign decides the inequality. The second factor is positive for b at least four.
+
+\par\noindent\textbf{\(×, −, +, powers\)} Multiply, subtract, add and repeat multiplication.
+
+\par\noindent\textbf{\(≥, 0, ⇒\)} Compare each expression with zero, then use the sign of the product to obtain the bound.
+
+\end{minipage}\par
+\medskip
+
+For b = 5 and m = 5, \hyperref[material-212d2156bfa00dc79c41d7d799584911ee52a70d9c436107793d222763815b5b]{Eq.~\ref*{material-212d2156bfa00dc79c41d7d799584911ee52a70d9c436107793d222763815b5b}} evaluates the general upper bound to floor(160/31) = 5. The bound allows resolution V. The shortest word must be found in the actual defining relation. Choose F = ABCD, G = ABCE, H = ABDE, I = ACDE and J = BCDE. \hyperref[material-b0fdbc4810e1f6788cfe9bc85fc7aab3011d1a4f79ecc28dfc23fa9d9c8ea526]{Table~\ref*{material-b0fdbc4810e1f6788cfe9bc85fc7aab3011d1a4f79ecc28dfc23fa9d9c8ea526}} tracks each letter of FG. \hyperref[material-bc144a771ba401dad469c15db8a744fc2dc781ba3c0de3ed57f6e1524f0988f8]{Table~\ref*{material-bc144a771ba401dad469c15db8a744fc2dc781ba3c0de3ed57f6e1524f0988f8}} shows the two marked pairs across all 32 rows. For every row, FG = ABCD \ensuremath{\times} ABCE = DE because A\ensuremath{{}^2}, B\ensuremath{{}^2} and C\ensuremath{{}^2} each equal +1. Likewise FH = ABCD \ensuremath{\times} ABDE = CE after cancelling A, B and D. The two matching pairs imply the four-letter defining words DEFG and CEFH. These are examples of the same pattern for any two quartets from five base factors. Each generator word has length five, and the product of any pair has length four. For three, four or five generators, the products have lengths five, eight and five, respectively. Their minimum is four, so the five-quartet plan has resolution IV. The only possible longer base product ABCDE also fails: combining its defining word with a quartet word leaves two generated letters and one base letter, a word of length three. A repeated quartet leaves only the two generated letters. This rules out resolution V with five base factors.
+
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-212d2156bfa00dc79c41d7d799584911ee52a70d9c436107793d222763815b5b}
+\noindent\textbf{Eq.~\ref*{material-212d2156bfa00dc79c41d7d799584911ee52a70d9c436107793d222763815b5b}.} Evaluate the upper bound with five generators\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle \begin{gathered}R\le\left\lfloor\frac{k\times 2^{m-1}}{2^m-1}\right\rfloor\\[.4em] R\le\left\lfloor\frac{10\times 2^{5-1}}{2^5-1}\right\rfloor=\left\lfloor\frac{160}{31}\right\rfloor=5\end{gathered}$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{\(2ᵐ − 1\)} Number of nonempty products of the generators.
+
+\par\noindent\textbf{\(2ᵐ⁻¹\)} Number of defining words that contain each letter that occurs.
+
+\par\noindent\textbf{\(R\)} Resolution, the length of the shortest nonempty defining word.
+
+\par\noindent\textbf{\(k, m\)} Total number of factors and number of independent generators.
+
+\par\noindent\textbf{\(×, −, fraction bar\)} Multiply, subtract and divide.
+
+\par\noindent\textbf{\(⌊ · ⌋, ≤\)} Round down. The resulting integer bounds the resolution from above.
+
+\end{minipage}\par
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-b0fdbc4810e1f6788cfe9bc85fc7aab3011d1a4f79ecc28dfc23fa9d9c8ea526}
+\noindent\textbf{Table~\ref*{material-b0fdbc4810e1f6788cfe9bc85fc7aab3011d1a4f79ecc28dfc23fa9d9c8ea526}.} Follow the shared letters in FG\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}@{}}
+Letter & F = ABCD & G = ABCE & In FG \\ \hline
+\endhead
+A & A & A & A\ensuremath{{}^2} = +1 \\ \hline
+B & B & B & B\ensuremath{{}^2} = +1 \\ \hline
+C & C & C & C\ensuremath{{}^2} = +1 \\ \hline
+D & D & — & D \\ \hline
+E & — & E & E \\ \hline
+\end{longtable}
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-bc144a771ba401dad469c15db8a744fc2dc781ba3c0de3ed57f6e1524f0988f8}
+\noindent\textbf{Table~\ref*{material-bc144a771ba401dad469c15db8a744fc2dc781ba3c0de3ed57f6e1524f0988f8}.} Match interaction columns across the 32-run plan\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}@{}}
+Run & DE & FG & CE & FH \\ \hline
+\endhead
+1 & +1 & +1 & +1 & +1 \\ \hline
+2 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+3 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+4 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+5 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+6 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+7 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+8 & +1 & +1 & +1 & +1 \\ \hline
+9 & +1 & +1 & +1 & +1 \\ \hline
+10 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+11 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+12 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+13 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+14 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+15 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+16 & +1 & +1 & +1 & +1 \\ \hline
+17 & +1 & +1 & +1 & +1 \\ \hline
+18 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+19 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+20 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+21 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+22 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+23 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+24 & +1 & +1 & +1 & +1 \\ \hline
+25 & +1 & +1 & +1 & +1 \\ \hline
+26 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+27 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+28 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+29 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+30 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+31 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+32 & +1 & +1 & +1 & +1 \\ \hline
+\end{longtable}
+\medskip
+
+For any pair of five-letter generator words that share q base letters, cancelling the shared letters leaves 10 \ensuremath{-} 2q letters. To reach resolution V, each pair must share at most two base letters. For comparison, distinct triplets share at most two letters and their four-letter generator words can combine to length four, which works for resolution IV.
+
+
+Apply that check in \hyperref[material-73b0bc56d44bab641319ca9a80b505d8470c1a280b4cc4549b373c5385af8d7b]{Table~\ref*{material-73b0bc56d44bab641319ca9a80b505d8470c1a280b4cc4549b373c5385af8d7b}}. Any two quartets from five base factors share at least three. With six base factors, view each quartet by the two letters it leaves out. \hyperref[material-95fe0e3359beb334715fb1ad3fd01a976d5fc1458066c7c8a170a2c0a00bc781]{Table~\ref*{material-95fe0e3359beb334715fb1ad3fd01a976d5fc1458066c7c8a170a2c0a00bc781}} shows the pairs AB, CD and EF, which use six distinct letters. If the fourth pair leaves out AC, the quartets CDEF and BDEF share D, E and F. The same issue occurs with any fourth pair: each repeated omitted letter adds another shared letter to the two quartets. The omitted pairs must be disjoint, giving room for only three generators when we need four. Could longer products save runs? In a regular two-level design of resolution V, each generator uses at least four base letters. For at most six bases, its omitted set has size at most two. The product of two defining words already has their two generated letters, so the two omitted sets must differ in at least three letters. They must be disjoint, none can be empty, and at most one can have size one. Four generators would use at least 1 + 2 + 2 + 2 = 7 distinct omitted letters. Thus six bases also fail when longer generator products are allowed.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-95fe0e3359beb334715fb1ad3fd01a976d5fc1458066c7c8a170a2c0a00bc781}
+\noindent\textbf{Table~\ref*{material-95fe0e3359beb334715fb1ad3fd01a976d5fc1458066c7c8a170a2c0a00bc781}.} Mark the letters each quartet leaves out\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.125000\linewidth-2\tabcolsep\relax}p{\dimexpr0.125000\linewidth-2\tabcolsep\relax}p{\dimexpr0.125000\linewidth-2\tabcolsep\relax}p{\dimexpr0.125000\linewidth-2\tabcolsep\relax}p{\dimexpr0.125000\linewidth-2\tabcolsep\relax}p{\dimexpr0.125000\linewidth-2\tabcolsep\relax}p{\dimexpr0.125000\linewidth-2\tabcolsep\relax}p{\dimexpr0.125000\linewidth-2\tabcolsep\relax}@{}}
+Keeps & Omits & A & B & C & D & E & F \\ \hline
+\endhead
+CDEF & AB & A & B & — & — & — & — \\ \hline
+ABEF & CD & — & — & C & D & — & — \\ \hline
+ABCD & EF & — & — & — & — & E & F \\ \hline
+BDEF & AC & A & — & C & — & — & — \\ \hline
+\end{longtable}
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-73b0bc56d44bab641319ca9a80b505d8470c1a280b4cc4549b373c5385af8d7b}
+\noindent\textbf{Table~\ref*{material-73b0bc56d44bab641319ca9a80b505d8470c1a280b4cc4549b373c5385af8d7b}.} Find the minimum number of base factors\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Base b & Need m & Compatible quartets \\ \hline
+\endhead
+5 & 5 & At most 1 \\ \hline
+6 & 4 & At most 3 \\ \hline
+7 & 3 & Find 3 compatible quartets \\ \hline
+\end{longtable}
+\medskip
+
+List the quartets from seven base factors in \hyperref[material-8a1cd71ec24b6baba19fc2d870bd2e581a79dd647b44ced039f44840bb910a11]{Table~\ref*{material-8a1cd71ec24b6baba19fc2d870bd2e581a79dd647b44ced039f44840bb910a11}}. Start with ABCG and reject ABCD because they share three letters. BCDE and ACDF share two letters each with ABCG and two with one another. The selected products in \hyperref[material-65ef618d902eb31f0129f170f18ea356eca970f6628c727f3632fd70148b861c]{Table~\ref*{material-65ef618d902eb31f0129f170f18ea356eca970f6628c727f3632fd70148b861c}} generate H, I and J. In \hyperref[material-3acd7c3f8dfd16186fc657d75d5420c6690a5288c1dae59fcc20e91cc3510914]{Table~\ref*{material-3acd7c3f8dfd16186fc657d75d5420c6690a5288c1dae59fcc20e91cc3510914}}, check the three individual words, the three pairwise products and the product of all three. The shortest length is five, so seven is the minimum base size and the resulting plan has resolution V. Two-factor interactions can still share a column with higher-order terms.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-8a1cd71ec24b6baba19fc2d870bd2e581a79dd647b44ced039f44840bb910a11}
+\noindent\textbf{Table~\ref*{material-8a1cd71ec24b6baba19fc2d870bd2e581a79dd647b44ced039f44840bb910a11}.} List the 35 candidate quartets\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}@{}}
+Quartet & Quartet & Quartet & Quartet & Quartet \\ \hline
+\endhead
+ABCD & ABCE & ABCF & ABCG & ABDE \\ \hline
+ABDF & ABDG & ABEF & ABEG & ABFG \\ \hline
+ACDE & ACDF & ACDG & ACEF & ACEG \\ \hline
+ACFG & ADEF & ADEG & ADFG & AEFG \\ \hline
+BCDE & BCDF & BCDG & BCEF & BCEG \\ \hline
+BCFG & BDEF & BDEG & BDFG & BEFG \\ \hline
+CDEF & CDEG & CDFG & CEFG & DEFG \\ \hline
+\end{longtable}
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-65ef618d902eb31f0129f170f18ea356eca970f6628c727f3632fd70148b861c}
+\noindent\textbf{Table~\ref*{material-65ef618d902eb31f0129f170f18ea356eca970f6628c727f3632fd70148b861c}.} Choose the three generators\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Factor & Quartet & Defining word \\ \hline
+\endhead
+H & ABCG & ABCGH \\ \hline
+I & BCDE & BCDEI \\ \hline
+J & ACDF & ACDFJ \\ \hline
+\end{longtable}
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-3acd7c3f8dfd16186fc657d75d5420c6690a5288c1dae59fcc20e91cc3510914}
+\noindent\textbf{Table~\ref*{material-3acd7c3f8dfd16186fc657d75d5420c6690a5288c1dae59fcc20e91cc3510914}.} Verify the complete defining relation\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+From & Words & Length \\ \hline
+\endhead
+One generator & ABCGH \ensuremath{\cdot} BCDEI \ensuremath{\cdot} ACDFJ & 5 \\ \hline
+Two generators & ADEGHI \ensuremath{\cdot} BDFGHJ \ensuremath{\cdot} ABEFIJ & 6 \\ \hline
+All three generators & CEFGHIJ & 7 \\ \hline
+\end{longtable}
+\medskip
+
+Generate all 128 low/high combinations of A–G, multiply the indicated columns to fill H, I and J, then append three independent centre runs with all factors at zero. \hyperref[material-98aa1952ff94f4a7f1de56bbcbf910e2fee929b17fbf3c93b2680e3b390fd12d]{Table~\ref*{material-98aa1952ff94f4a7f1de56bbcbf910e2fee929b17fbf3c93b2680e3b390fd12d}} gives all 131 rows. The centre runs supply two pure-error degrees of freedom at the centre. The aliases among the two-level corner runs follow from the generators. Convert codes to physical settings and randomise batch order before running the experiment.
+
+
+\begin{landscape}
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-98aa1952ff94f4a7f1de56bbcbf910e2fee929b17fbf3c93b2680e3b390fd12d}
+\noindent\textbf{Table~\ref*{material-98aa1952ff94f4a7f1de56bbcbf910e2fee929b17fbf3c93b2680e3b390fd12d}.} Resolution V design plan with three centre runs\par\nopagebreak
+\begingroup\small\setlength{\tabcolsep}{2pt}
+\begin{longtable}{@{}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}@{}}
+Run & A & B & C & D & E & F & G & H\newline{}\& ABCG & I\newline{}\& BCDE & J\newline{}\& ACDF \\ \hline
+\endhead
+1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+2 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+3 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+4 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+5 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+6 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+7 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+8 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+9 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+10 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+11 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+12 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+13 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+14 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+15 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+16 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+17 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+18 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+19 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+20 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+21 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+22 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+23 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+24 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+25 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+26 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+27 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+28 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+29 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+30 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+31 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+32 & +1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+33 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+34 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+35 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+36 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+37 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+38 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+39 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+40 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+41 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+42 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+43 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+44 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+45 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+46 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+47 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+48 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+49 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+50 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+51 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+52 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+53 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+54 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+55 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+56 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+57 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+58 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+59 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+60 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+61 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+62 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+63 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+64 & +1 & +1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+65 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+66 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+67 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+68 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+69 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+70 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+71 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+72 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 \\ \hline
+73 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+74 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+75 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+76 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+77 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 \\ \hline
+78 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+79 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+80 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+81 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+82 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+83 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 \\ \hline
+84 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+85 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+86 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+87 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+88 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+89 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+90 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 \\ \hline
+91 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+92 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+93 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+94 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+95 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+96 & +1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+97 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+98 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & +1 \\ \hline
+99 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+100 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+101 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+102 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+103 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+104 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+105 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+106 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+107 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & +1 \\ \hline
+108 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+109 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+110 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+111 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+112 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+113 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+114 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+115 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+116 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+117 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & +1 & +1 \\ \hline
+118 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+119 & \ensuremath{-}1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+120 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+121 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+122 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+123 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+124 & +1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+125 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+126 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+127 & \ensuremath{-}1 & +1 & +1 & +1 & +1 & +1 & +1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+128 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 \\ \hline
+129 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+130 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+131 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+\end{longtable}
+\endgroup
+\medskip
+\end{landscape}
+
+\clearpage
+\section{Comparing plans and screening with Plackett–Burman}
+The three regular options are side by side in \hyperref[material-b4c0e09a40423e941d5375e1bdcf9fad55bfe1cba293b19080223b4926f112a6]{Table~\ref*{material-b4c0e09a40423e941d5375e1bdcf9fad55bfe1cba293b19080223b4926f112a6}}. Resolution III distinguishes the ten main-effect columns, although some also represent two-factor interactions. Resolution IV separates main effects from two-factor interactions. Resolution V additionally separates distinct two-factor interactions from one another. Those guarantees concern these effect orders. Activation of higher-order interactions can still complicate interpretation.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-b4c0e09a40423e941d5375e1bdcf9fad55bfe1cba293b19080223b4926f112a6}
+\noindent\textbf{Table~\ref*{material-b4c0e09a40423e941d5375e1bdcf9fad55bfe1cba293b19080223b4926f112a6}.} Compare the three regular reactor designs\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Resolution & What can we separate? & Corner + centre runs \\ \hline
+\endhead
+III & Main effects from each other. Assume small two-factor interactions. & 16 + 3 = 19 \\ \hline
+IV & Main effects from two-factor interactions. Some pairs of interactions overlap. & 32 + 3 = 35 \\ \hline
+V & All main effects and two-factor interactions from one another. & 128 + 3 = 131 \\ \hline
+\end{longtable}
+\medskip
+
+Plackett–Burman designs are economical resolution III screening designs with partial aliasing. \hyperref[material-48c63dbe03f376e883ae964cb7b334907ea9c356a3b48a237c746249e9b7309c]{Table~\ref*{material-48c63dbe03f376e883ae964cb7b334907ea9c356a3b48a237c746249e9b7309c}} shows the entire 12-run sign matrix. All eleven main-effect columns share the same twelve runs, and each pair of columns contains the four high–low combinations three times. Pick two columns and tally the four sign patterns. Every tally is three for each of the 55 pairs. This makes main effects orthogonal to one another. Two-factor interactions can still influence their estimates.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-48c63dbe03f376e883ae964cb7b334907ea9c356a3b48a237c746249e9b7309c}
+\noindent\textbf{Table~\ref*{material-48c63dbe03f376e883ae964cb7b334907ea9c356a3b48a237c746249e9b7309c}.} See all 12 runs and 11 factor columns\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.083333\linewidth-2\tabcolsep\relax}p{\dimexpr0.083333\linewidth-2\tabcolsep\relax}p{\dimexpr0.083333\linewidth-2\tabcolsep\relax}p{\dimexpr0.083333\linewidth-2\tabcolsep\relax}p{\dimexpr0.083333\linewidth-2\tabcolsep\relax}p{\dimexpr0.083333\linewidth-2\tabcolsep\relax}p{\dimexpr0.083333\linewidth-2\tabcolsep\relax}p{\dimexpr0.083333\linewidth-2\tabcolsep\relax}p{\dimexpr0.083333\linewidth-2\tabcolsep\relax}p{\dimexpr0.083333\linewidth-2\tabcolsep\relax}p{\dimexpr0.083333\linewidth-2\tabcolsep\relax}p{\dimexpr0.083333\linewidth-2\tabcolsep\relax}@{}}
+Run & A & B & C & D & E & F & G & H & I & J & K \\ \hline
+\endhead
+1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+2 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+3 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+4 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+5 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+6 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+7 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+8 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+9 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+10 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+11 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+12 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 \\ \hline
+\end{longtable}
+\medskip
+
+\hyperref[material-6a34280fcc15f49275b4d218dea25bdccccd6a52b217738e8f9faea5d4845e7a]{Table~\ref*{material-6a34280fcc15f49275b4d218dea25bdccccd6a52b217738e8f9faea5d4845e7a}} lists fixed templates for 12, 20 and 24 runs. A published N-run template provides N \ensuremath{-} 1 factor columns. Choose a template with enough columns and assign your factors to them. The 12-run Dataplot file reverses all factor signs relative to the Handbook convention used here. Both matrices have the same balance and orthogonality. When interpreting signed aliases, keep the coding convention of the matrix actually used.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-6a34280fcc15f49275b4d218dea25bdccccd6a52b217738e8f9faea5d4845e7a}
+\noindent\textbf{Table~\ref*{material-6a34280fcc15f49275b4d218dea25bdccccd6a52b217738e8f9faea5d4845e7a}.} Published Plackett–Burman sign matrices\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Runs & Available factor columns & NIST file \\ \hline
+\endhead
+12 & 11 & PB12.DAT \\ \hline
+20 & 19 & PB20.DAT \\ \hline
+24 & 23 & PB24.DAT \\ \hline
+\end{longtable}
+\medskip
+
+Assign the original settings in \hyperref[material-93996b6616511bad0af810c978bbe5e2cdb79199468c49b66d78cfe2e8749973]{Table~\ref*{material-93996b6616511bad0af810c978bbe5e2cdb79199468c49b66d78cfe2e8749973}}. Use the low and high levels from the reactor setting tables and leave the eleventh design column unassigned. \hyperref[material-33d3e94f17d58bcac4094a24799d2c0b5753e2ad48ba1e1687a2900174d836f0]{Table~\ref*{material-33d3e94f17d58bcac4094a24799d2c0b5753e2ad48ba1e1687a2900174d836f0}} contains twelve corner batches and three independently prepared centre batches. Randomise the actual batch order. Record the percentage of caffeine removed for every batch. For each factor, subtract the mean response of its six low runs from the mean of its six high runs. This contrast equals twice the corresponding coefficient in the corner-only main-effects model for the ±1 coding. The unused pattern leaves one residual degree of freedom in that model. It is not a replicate. The centre replicates supply two degrees of freedom for pure error at the centre.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-93996b6616511bad0af810c978bbe5e2cdb79199468c49b66d78cfe2e8749973}
+\noindent\textbf{Table~\ref*{material-93996b6616511bad0af810c978bbe5e2cdb79199468c49b66d78cfe2e8749973}.} Assign the ten reactor factors\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}@{}}
+Reactor settings & Columns \\ \hline
+\endhead
+Treatment & A UV irradiance \ensuremath{\cdot} B H\ensuremath{{}_2}O\ensuremath{{}_2} dose \ensuremath{\cdot} C Exposure time \ensuremath{\cdot} D Initial pH \\ \hline
+Water composition & E Bicarbonate \ensuremath{\cdot} F Chloride \ensuremath{\cdot} G Dissolved organic carbon \\ \hline
+Batch conditions & H Water temperature \ensuremath{\cdot} I Stirring speed \ensuremath{\cdot} J Initial caffeine \\ \hline
+Unused pattern & K \ensuremath{\cdot} no setting assigned \\ \hline
+\end{longtable}
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-33d3e94f17d58bcac4094a24799d2c0b5753e2ad48ba1e1687a2900174d836f0}
+\noindent\textbf{Table~\ref*{material-33d3e94f17d58bcac4094a24799d2c0b5753e2ad48ba1e1687a2900174d836f0}.} Full reactor run sheet with centre batches\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}p{\dimexpr0.090909\linewidth-2\tabcolsep\relax}@{}}
+Run & A & B & C & D & E & F & G & H & I & J \\ \hline
+\endhead
+1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+2 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+3 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+4 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 \\ \hline
+5 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 & +1 \\ \hline
+6 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 & +1 \\ \hline
+7 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & +1 \\ \hline
+8 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+9 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 \\ \hline
+10 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 \\ \hline
+11 & +1 & \ensuremath{-}1 & +1 & +1 & +1 & \ensuremath{-}1 & \ensuremath{-}1 & \ensuremath{-}1 & +1 & \ensuremath{-}1 \\ \hline
+12 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 & +1 \\ \hline
+13 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+14 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+15 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ \hline
+\end{longtable}
+\medskip
+
+\clearpage
+\section{Box–Behnken response surface design}
+A two-level screen identifies promising settings for a follow-up campaign. \hyperref[material-579aa5871f8dc49955d317deb7aadf881432eaeea32ded4aae6005bbe268c7a9]{Fig.~\ref*{material-579aa5871f8dc49955d317deb7aadf881432eaeea32ded4aae6005bbe268c7a9}} shows why low and high alone cannot separate a straight trend from a curved response with the same endpoints. The curves are illustrative. Suppose the follow-up focuses on UV irradiance, peroxide dose and exposure time. \hyperref[material-68b0393f57c0a9fa9f603a967cd42ce441ab2753d10fd51319f3b62cd3acefec]{Table~\ref*{material-68b0393f57c0a9fa9f603a967cd42ce441ab2753d10fd51319f3b62cd3acefec}} keeps the existing low and high settings and adds the physical midpoint for each. Hold the other seven factors fixed at chosen reference levels, so the resulting surface applies to those settings.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-579aa5871f8dc49955d317deb7aadf881432eaeea32ded4aae6005bbe268c7a9}
+\noindent\textbf{Fig.~\ref*{material-579aa5871f8dc49955d317deb7aadf881432eaeea32ded4aae6005bbe268c7a9}.} Two responses agreeing at the end points\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-1ff8e5198d348a3d7ead0faf6b768dc315d87e88f0477d1260575189ab34abb3.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-68b0393f57c0a9fa9f603a967cd42ce441ab2753d10fd51319f3b62cd3acefec}
+\noindent\textbf{Table~\ref*{material-68b0393f57c0a9fa9f603a967cd42ce441ab2753d10fd51319f3b62cd3acefec}.} Physical and coded reactor settings\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}@{}}
+Factor & \ensuremath{-}1 & 0 & +1 \\ \hline
+\endhead
+A \ensuremath{\cdot} UV irradiance & 2 mW/cm\ensuremath{{}^2} & 3 mW/cm\ensuremath{{}^2} & 4 mW/cm\ensuremath{{}^2} \\ \hline
+B \ensuremath{\cdot} H\ensuremath{{}_2}O\ensuremath{{}_2} dose & 3 mg/L & 6 mg/L & 9 mg/L \\ \hline
+C \ensuremath{\cdot} Exposure time & 5 min & 10 min & 15 min \\ \hline
+\end{longtable}
+\medskip
+
+In the three-factor Box–Behnken design, first hold C at zero and cross A and B at low and high, as shown in \hyperref[material-c958cc93637c50383d7d65132e5d0887b07ea4d5f8414b6a09939e70c04b2879]{Fig.~\ref*{material-c958cc93637c50383d7d65132e5d0887b07ea4d5f8414b6a09939e70c04b2879}}. Repeat with B held at zero for A and C, and with A held at zero for B and C. \hyperref[material-07187e6d3071de5bc81f9a140fe9f54e289902671a6cdd12914b78c8a621c126]{Fig.~\ref*{material-07187e6d3071de5bc81f9a140fe9f54e289902671a6cdd12914b78c8a621c126}} shows the resulting twelve edge midpoints and the centre. Repeat the centre in three independently prepared batches. There are thirteen distinct settings across fifteen runs. \hyperref[material-89e0c55121e0c42689dcd905d586804d2fe495769e31b6e2fa2c82c564f0df77]{Table~\ref*{material-89e0c55121e0c42689dcd905d586804d2fe495769e31b6e2fa2c82c564f0df77}} gives the full design in construction order. Use the same response throughout, percentage caffeine removed, and randomise batch order before running it.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-c958cc93637c50383d7d65132e5d0887b07ea4d5f8414b6a09939e70c04b2879}
+\noindent\textbf{Fig.~\ref*{material-c958cc93637c50383d7d65132e5d0887b07ea4d5f8414b6a09939e70c04b2879}.} Four runs with exposure time held at its centre\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-346ba23740a3e1c7f2b1c3e297a102ae84c066d9bb93a901f02c46db84f76d35.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-07187e6d3071de5bc81f9a140fe9f54e289902671a6cdd12914b78c8a621c126}
+\noindent\textbf{Fig.~\ref*{material-07187e6d3071de5bc81f9a140fe9f54e289902671a6cdd12914b78c8a621c126}.} Twelve edge midpoints and three centre batches\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-36372bea8ad8f6dc3ca35a9c88b9a6d373e2595ce7995a863e9b9605d80af4bf.pdf}\end{center}
+
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-89e0c55121e0c42689dcd905d586804d2fe495769e31b6e2fa2c82c564f0df77}
+\noindent\textbf{Table~\ref*{material-89e0c55121e0c42689dcd905d586804d2fe495769e31b6e2fa2c82c564f0df77}.} Full fifteen-run Box–Behnken plan\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}@{}}
+Run & A & B & C & Vary \\ \hline
+\endhead
+1 & \ensuremath{-}1 & \ensuremath{-}1 & 0 & A and B \\ \hline
+2 & \ensuremath{-}1 & +1 & 0 & A and B \\ \hline
+3 & +1 & \ensuremath{-}1 & 0 & A and B \\ \hline
+4 & +1 & +1 & 0 & A and B \\ \hline
+5 & \ensuremath{-}1 & 0 & \ensuremath{-}1 & A and C \\ \hline
+6 & \ensuremath{-}1 & 0 & +1 & A and C \\ \hline
+7 & +1 & 0 & \ensuremath{-}1 & A and C \\ \hline
+8 & +1 & 0 & +1 & A and C \\ \hline
+9 & 0 & \ensuremath{-}1 & \ensuremath{-}1 & B and C \\ \hline
+10 & 0 & \ensuremath{-}1 & +1 & B and C \\ \hline
+11 & 0 & +1 & \ensuremath{-}1 & B and C \\ \hline
+12 & 0 & +1 & +1 & B and C \\ \hline
+13 & 0 & 0 & 0 & Centre \\ \hline
+14 & 0 & 0 & 0 & Centre \\ \hline
+15 & 0 & 0 & 0 & Centre \\ \hline
+\end{longtable}
+\medskip
+
+Use \hyperref[material-a596dc789fa1f2da34bb3266231202cd0c5658900650f29965b187e4b692b398]{Table~\ref*{material-a596dc789fa1f2da34bb3266231202cd0c5658900650f29965b187e4b692b398}} to build the full quadratic: intercept, three main effects, three squares and three pairwise interactions. Once coded zero is present, a factor's squared column varies between zero and one, so it can help identify curvature. The complete fifteen-row model matrix has rank ten. The fit has five residual degrees of freedom, of which two are pure error at the centre and three are available for a lack-of-fit comparison. If the surface is an adequate approximation, use it to pick a promising setting and measure fresh confirmation batches. \hyperref[material-c593e4187f8901b233ee7bde5c97475d783e2292795f363e64833a0a0430519c]{Table~\ref*{material-c593e4187f8901b233ee7bde5c97475d783e2292795f363e64833a0a0430519c}} ties that decision back to the screen. The cube corners lie outside the convex hull of these measurements, even though their individual factor levels are within the original ranges.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-a596dc789fa1f2da34bb3266231202cd0c5658900650f29965b187e4b692b398}
+\noindent\textbf{Table~\ref*{material-a596dc789fa1f2da34bb3266231202cd0c5658900650f29965b187e4b692b398}.} Full second-order model with three factors\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}@{}}
+Terms & What they describe \\ \hline
+\endhead
+1 & Removal at the centre settings \\ \hline
+A, B, C & Slopes at the centre \\ \hline
+A\ensuremath{{}^2}, B\ensuremath{{}^2}, C\ensuremath{{}^2} & Curvature along each factor axis \\ \hline
+AB, AC, BC & How the slope of one factor changes with another \\ \hline
+\end{longtable}
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-c593e4187f8901b233ee7bde5c97475d783e2292795f363e64833a0a0430519c}
+\noindent\textbf{Table~\ref*{material-c593e4187f8901b233ee7bde5c97475d783e2292795f363e64833a0a0430519c}.} Screening, response surface and confirmation\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}p{\dimexpr0.500000\linewidth-2\tabcolsep\relax}@{}}
+Design & Reactor question \\ \hline
+\endhead
+Plackett–Burman & Which of the ten factors are worth following up? \\ \hline
+Box–Behnken & How does removal change across the three selected factors? \\ \hline
+Confirmation batches & Does the proposed setting deliver the predicted removal? \\ \hline
+\end{longtable}
+\medskip
+
+\hyperref[material-268b6364d17c7339c6389d2da225aa1a01269564d7b9a42ae5ca59121ba25b3e]{Table~\ref*{material-268b6364d17c7339c6389d2da225aa1a01269564d7b9a42ae5ca59121ba25b3e}} compares standard design sizes. With four factors, cross each of the six pairs at low and high while the other two factors stay at zero. This gives 24 runs. Add three independent centre batches. The complete plan is shown in \hyperref[material-ad2e39a13d89a989e3cb8f51c4bfa40d22bf03f0b6d821edb91ee597f415c6be]{Table~\ref*{material-ad2e39a13d89a989e3cb8f51c4bfa40d22bf03f0b6d821edb91ee597f415c6be}} and \hyperref[material-4f207797887ce97fe635f8ee6a90af8afca8542d30200b5106043e87ea0aaf9c]{Table~\ref*{material-4f207797887ce97fe635f8ee6a90af8afca8542d30200b5106043e87ea0aaf9c}}.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-268b6364d17c7339c6389d2da225aa1a01269564d7b9a42ae5ca59121ba25b3e}
+\noindent\textbf{Table~\ref*{material-268b6364d17c7339c6389d2da225aa1a01269564d7b9a42ae5ca59121ba25b3e}.} Box–Behnken run counts\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}@{}}
+Factors & Outside centre & At centre & Total runs \\ \hline
+\endhead
+3 & 12 & 3 & 15 \\ \hline
+4 & 24 & 3 & 27 \\ \hline
+5 & 40 & 6 & 46 \\ \hline
+6 & 48 & 6 & 54 \\ \hline
+7 & 56 & 6 & 62 \\ \hline
+9 & 120 & 10 & 130 \\ \hline
+10 & 160 & 10 & 170 \\ \hline
+\end{longtable}
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-ad2e39a13d89a989e3cb8f51c4bfa40d22bf03f0b6d821edb91ee597f415c6be}
+\noindent\textbf{Table~\ref*{material-ad2e39a13d89a989e3cb8f51c4bfa40d22bf03f0b6d821edb91ee597f415c6be}.} Four-factor plan, runs 1–12\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}@{}}
+Run & A & B & C & D & Vary \\ \hline
+\endhead
+1 & \ensuremath{-}1 & \ensuremath{-}1 & 0 & 0 & A \ensuremath{\times} B \\ \hline
+2 & \ensuremath{-}1 & +1 & 0 & 0 & A \ensuremath{\times} B \\ \hline
+3 & +1 & \ensuremath{-}1 & 0 & 0 & A \ensuremath{\times} B \\ \hline
+4 & +1 & +1 & 0 & 0 & A \ensuremath{\times} B \\ \hline
+5 & \ensuremath{-}1 & 0 & \ensuremath{-}1 & 0 & A \ensuremath{\times} C \\ \hline
+6 & \ensuremath{-}1 & 0 & +1 & 0 & A \ensuremath{\times} C \\ \hline
+7 & +1 & 0 & \ensuremath{-}1 & 0 & A \ensuremath{\times} C \\ \hline
+8 & +1 & 0 & +1 & 0 & A \ensuremath{\times} C \\ \hline
+9 & \ensuremath{-}1 & 0 & 0 & \ensuremath{-}1 & A \ensuremath{\times} D \\ \hline
+10 & \ensuremath{-}1 & 0 & 0 & +1 & A \ensuremath{\times} D \\ \hline
+11 & +1 & 0 & 0 & \ensuremath{-}1 & A \ensuremath{\times} D \\ \hline
+12 & +1 & 0 & 0 & +1 & A \ensuremath{\times} D \\ \hline
+\end{longtable}
+\medskip
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-4f207797887ce97fe635f8ee6a90af8afca8542d30200b5106043e87ea0aaf9c}
+\noindent\textbf{Table~\ref*{material-4f207797887ce97fe635f8ee6a90af8afca8542d30200b5106043e87ea0aaf9c}.} Four-factor plan, runs 13–27\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}p{\dimexpr0.166667\linewidth-2\tabcolsep\relax}@{}}
+Run & A & B & C & D & Vary \\ \hline
+\endhead
+13 & 0 & \ensuremath{-}1 & \ensuremath{-}1 & 0 & B \ensuremath{\times} C \\ \hline
+14 & 0 & \ensuremath{-}1 & +1 & 0 & B \ensuremath{\times} C \\ \hline
+15 & 0 & +1 & \ensuremath{-}1 & 0 & B \ensuremath{\times} C \\ \hline
+16 & 0 & +1 & +1 & 0 & B \ensuremath{\times} C \\ \hline
+17 & 0 & \ensuremath{-}1 & 0 & \ensuremath{-}1 & B \ensuremath{\times} D \\ \hline
+18 & 0 & \ensuremath{-}1 & 0 & +1 & B \ensuremath{\times} D \\ \hline
+19 & 0 & +1 & 0 & \ensuremath{-}1 & B \ensuremath{\times} D \\ \hline
+20 & 0 & +1 & 0 & +1 & B \ensuremath{\times} D \\ \hline
+21 & 0 & 0 & \ensuremath{-}1 & \ensuremath{-}1 & C \ensuremath{\times} D \\ \hline
+22 & 0 & 0 & \ensuremath{-}1 & +1 & C \ensuremath{\times} D \\ \hline
+23 & 0 & 0 & +1 & \ensuremath{-}1 & C \ensuremath{\times} D \\ \hline
+24 & 0 & 0 & +1 & +1 & C \ensuremath{\times} D \\ \hline
+25 & 0 & 0 & 0 & 0 & Centre \\ \hline
+26 & 0 & 0 & 0 & 0 & Centre \\ \hline
+27 & 0 & 0 & 0 & 0 & Centre \\ \hline
+\end{longtable}
+\medskip
+
+Use \hyperref[material-86a24848af76ebe6219f8e8d454e480832cc6e19848de0cda3f96f6aa9b7bd63]{Fig.~\ref*{material-86a24848af76ebe6219f8e8d454e480832cc6e19848de0cda3f96f6aa9b7bd63}} to decide what to do next. Define the response and the feasible factor ranges first. When many effects are uncertain, screen at two levels and shortlist factors with practically important effects. If aliasing makes a result ambiguous, add targeted runs, such as a foldover where appropriate, before committing to follow-up settings. For effect estimation, use a full or suitably resolved fractional factorial. For local optimisation or suspected curvature with a few quantitative factors, consider Box–Behnken when its three levels and combinations are feasible. Central composite designs can also be useful, especially when augmenting a factorial. If the quadratic fit is adequate, select a setting and test its prediction in independent runs.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-86a24848af76ebe6219f8e8d454e480832cc6e19848de0cda3f96f6aa9b7bd63}
+\noindent\textbf{Fig.~\ref*{material-86a24848af76ebe6219f8e8d454e480832cc6e19848de0cda3f96f6aa9b7bd63}.} From screening to a follow-up design\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-ca7599e15d1e6414fff9a1b55e6a5a853c5abff74c283af23ebe1ae5ef1415c3.pdf}\end{center}
+
+\medskip
+
+\end{document}
