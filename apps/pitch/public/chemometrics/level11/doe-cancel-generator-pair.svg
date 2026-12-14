@@ -1,16 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240">
-  <rect x="14" y="12" width="692" height="216" rx="16" fill="#f3f8fb" stroke="#a7b9c7" stroke-width="2"/>
-  <rect x="68" y="54" width="43" height="43" rx="10" fill="#10698a"/>
-  <path d="M89 98v39" stroke="#10698a" stroke-width="4"/>
-  <rect x="176" y="54" width="43" height="43" rx="10" fill="#5c3a98"/>
-  <path d="M197 98v39" stroke="#5c3a98" stroke-width="4"/>
-  <rect x="284" y="54" width="43" height="43" rx="10" fill="#a14518"/>
-  <path d="M305 98v39" stroke="#a14518" stroke-width="4"/>
-  <rect x="392" y="54" width="43" height="43" rx="10" fill="#697883"/>
-  <rect x="68" y="139" width="43" height="43" rx="10" fill="#10698a"/>
-  <rect x="176" y="139" width="43" height="43" rx="10" fill="#5c3a98"/>
-  <rect x="284" y="139" width="43" height="43" rx="10" fill="#a14518"/>
-  <rect x="392" y="139" width="43" height="43" rx="10" fill="#26775a"/>
-  <path d="M475 119h65m-13-13 13 13-13 13" fill="none" stroke="#527283" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <g data-stage-motion="factor-column"><rect x="562" y="99" width="42" height="42" rx="10" fill="#697883"/><rect x="618" y="99" width="42" height="42" rx="10" fill="#26775a"/></g>
+  <rect x="10" y="10" width="700" height="220" rx="16" fill="#f3f8fb" stroke="#a7b9c7" stroke-width="2"/>
+  <path d="M43 112l16 16m0-16-16 16" stroke="#527283" stroke-width="4" stroke-linecap="round"/>
+  <!-- The dashed links pair up the factors that appear in both words. -->
+  <path d="M115 94v8m0 7v7m0 7v7m0 7v8 M200 94v8m0 7v7m0 7v7m0 7v8 M285 94v8m0 7v7m0 7v7m0 7v8" fill="none" stroke="#527283" stroke-width="3"/>
+  <g fill="#dceaf0" stroke="#527283" stroke-width="2">
+    <rect x="86" y="36" width="58" height="58" rx="10"/><rect x="86" y="145" width="58" height="58" rx="10"/>
+    <rect x="171" y="36" width="58" height="58" rx="10"/><rect x="171" y="145" width="58" height="58" rx="10"/>
+    <rect x="256" y="36" width="58" height="58" rx="10"/><rect x="256" y="145" width="58" height="58" rx="10"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="38" font-weight="700" text-anchor="middle" fill="#183847">
+    <text x="115" y="79">A</text><text x="115" y="188">A</text>
+    <text x="200" y="79">B</text><text x="200" y="188">B</text>
+    <text x="285" y="79">C</text><text x="285" y="188">C</text>
+  </g>
+  <rect x="341" y="36" width="58" height="58" rx="10" fill="#e8ddfb" stroke="#695097" stroke-width="2"/>
+  <rect x="341" y="145" width="58" height="58" rx="10" fill="#d0eee3" stroke="#26775a" stroke-width="2"/>
+  <path d="M434 120h72m-15-14 15 14-15 14" fill="none" stroke="#527283" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g data-stage-motion="factor-column">
+    <rect x="536" y="91" width="58" height="58" rx="10" fill="#e8ddfb" stroke="#695097" stroke-width="2"/>
+    <rect x="615" y="91" width="58" height="58" rx="10" fill="#d0eee3" stroke="#26775a" stroke-width="2"/>
+    <g font-family="system-ui, sans-serif" font-size="38" font-weight="700" text-anchor="middle" fill="#183847">
+      <text x="565" y="134">D</text><text x="644" y="134">E</text>
+    </g>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="38" font-weight="700" text-anchor="middle" fill="#183847">
+    <text x="370" y="79">D</text><text x="370" y="188">E</text>
+  </g>
 </svg>

@@ -4805,7 +4805,7 @@
 
   ex:l11-resolution-limit-target a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Try for resolution IV**\n\n- Both words need four letters\n- That forces both D and E to use ABC"@en .
 
-  ex:l11-resolution-limit-cancel a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Cancel the repeated letters**\n\n- ABCD × ABCE leaves DE\n- D and E are aliased even if a generator sign flips"@en .
+  ex:l11-resolution-limit-cancel a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Multiply the two words**\n\n- Each paired column is squared. Its entries are ±1, so every square is +1.\n- DE is the shortest word. D and E share the same column in this plan."@en .
 
   ex:l11-resolution-limit-failed a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "The shortest word comes from the product"@en ;
     cd:hasTableColumn ex:l11-resolution-limit-failed-c1, ex:l11-resolution-limit-failed-c2, ex:l11-resolution-limit-failed-c3 ; cd:hasTableRow ex:l11-resolution-limit-failed-r1, ex:l11-resolution-limit-failed-r2, ex:l11-resolution-limit-failed-r3 .
@@ -5804,8 +5804,8 @@
 
   ex:l11-resolution-limit-cancel-visual a cd:MediaAsset ;
     cd:authoredResource true ;
-    cd:alternativeText "Two rows of four tokens share their first three colours. Connecting these pairs leaves two unpaired tokens."@en ;
-    dct:description "Three repeated letters cancel · two letters remain"@en ;
+    cd:alternativeText "The words ABCD and ABCE are aligned. Dashed lines pair each repeated factor A, B and C. Each squared column is all ones, leaving D and E in the product."@en ;
+    dct:description "ABCD and ABCE share A, B and C. After squaring those columns, only D and E remain."@en ;
     cd:hasSource ex:l11-source-teaching ;
     cd:mediaType "image/svg+xml" ;
     cd:uri "/chemometrics/level11/doe-cancel-generator-pair.svg"^^xsd:anyURI .
