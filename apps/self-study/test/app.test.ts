@@ -417,7 +417,7 @@ test("generated Chemometrics runtime exposes section-aware 1.1 regions with exac
   const experimentalDesign = documentValue.sections[4];
   assert.ok(experimentalDesign?.id.endsWith("/offering-section-chemometrics-experimental-design"));
   assert.deepEqual(experimentalDesign.placementIds.map(id => id.split("/").at(-1)),
-    ["unit-placement-chemometrics-design-of-experiments-i"]);
+    ["unit-placement-chemometrics-design-of-experiments-i", "unit-placement-chemometrics-design-of-experiments-ii"]);
 });
 
 test("course-world projection stays generic and does not hardcode Chemometrics section labels", async () => {
