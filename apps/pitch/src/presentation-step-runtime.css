@@ -186,6 +186,8 @@ body[data-presentation-theme="dark"] .reveal .slides .pcd-authored-stage table.d
 
 .reveal .slides section[data-composition] table.data-table[data-component-kind][data-table-excerpt] {
   --pcd-excerpt-edge: color-mix(in srgb, var(--pcd-accent) 24%, var(--pcd-surface-strong));
+  --pcd-excerpt-edge-depth: 1.6rem;
+  --pcd-excerpt-edge-inset: calc(var(--pcd-excerpt-edge-depth) + .4rem);
   background: transparent;
   border: 0;
   box-shadow: none;
@@ -206,7 +208,7 @@ body[data-presentation-theme="dark"] .reveal .slides .pcd-authored-stage table.d
   tbody tr[data-table-excerpt-gap] > td {
     position: relative;
     border: 0;
-    padding: .87rem .5rem .35rem;
+    padding: var(--pcd-excerpt-edge-inset) .5rem .35rem;
     box-shadow: none;
     background: transparent;
     font-weight: normal;
@@ -217,7 +219,7 @@ body[data-presentation-theme="dark"] .reveal .slides .pcd-authored-stage table.d
     content: "";
     position: absolute;
     inset-inline: 0;
-    height: .65rem;
+    height: var(--pcd-excerpt-edge-depth);
     background: var(--pcd-excerpt-edge);
   }
   tbody tr[data-table-excerpt-gap] > td::before {
@@ -225,7 +227,7 @@ body[data-presentation-theme="dark"] .reveal .slides .pcd-authored-stage table.d
     clip-path: polygon(0 0, 100% 0, 100% 52%, 97% 73%, 94% 24%, 90% 94%, 87% 45%, 84% 71%, 81% 17%, 76% 88%, 74% 40%, 68% 98%, 65% 24%, 60% 83%, 56% 36%, 53% 58%, 49% 16%, 44% 88%, 41% 41%, 37% 70%, 33% 20%, 28% 100%, 24% 38%, 21% 64%, 18% 21%, 13% 86%, 9% 46%, 5% 72%, 2% 25%, 0 50%);
   }
   &[data-table-excerpt="middle"] tbody tr[data-table-excerpt-gap] > td {
-    padding-block-end: .87rem;
+    padding-block-end: var(--pcd-excerpt-edge-inset);
 
     &::after {
       inset-block-end: 0;
