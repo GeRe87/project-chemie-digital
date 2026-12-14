@@ -335,6 +335,29 @@ body[data-presentation-theme="dark"] figure[data-media-uri$="/uv-caffeine-batch.
     grid-column: 1 / -1;
     grid-row: 2;
   }
+
+  @media (min-width: 740px) {
+    &:has(> .pcd-stage-visual-material > table + figure:last-child) {
+      grid-template-rows: minmax(min-content, 1fr) auto auto;
+
+      > .pcd-stage-visual-material {
+        display: contents;
+      }
+      > .pcd-stage-visual-notes > .lead:first-child,
+      > .pcd-stage-visual-material > table {
+        align-self: center;
+      }
+      > .pcd-stage-visual-material > figure {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        justify-self: center;
+        width: min(100%, 53rem);
+      }
+      > .pcd-stage-visual-notes > [data-teaching-content-role="cd:teachingTakeaway"] {
+        grid-row: 3;
+      }
+    }
+  }
 }
 
 @media (max-width: 739px) {
