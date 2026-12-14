@@ -17,4 +17,15 @@
     ex:l11-scene-ten-factor-iii cd:stageVisual true .
     ex:l11-scene-ten-factor-iv cd:stageVisual true .
 
+    ex:l11-scene-budget cd:stageVisual true .
+    ex:l11-scene-plan cd:stageVisual true .
+    ex:l11-scene-balance cd:stageVisual true .
+    ex:l11-scene-orthogonality cd:stageVisual true .
+    ex:l11-scene-select-runs cd:stageVisual true .
+    ex:l11-scene-construct-eight-plans cd:stageVisual true .
+    ex:l11-scene-fraction-summary cd:stageVisual true .
+    ex:l11-scene-five-factor-half cd:stageVisual true .
+    ex:l11-scene-five-factor-quarter cd:stageVisual true .
+    ex:l11-scene-resolution-limit cd:stageVisual true .
+
 }

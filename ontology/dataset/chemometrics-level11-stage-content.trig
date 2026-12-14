@@ -5,7 +5,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://w3id.org/project-chemie-digital/graph/knowledge/level11-stage-content> {
-  ex:l11-budget-brief a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Four adjustable settings.** Temperature, reaction time, pH and oxidant dose.\nAn independent run costs €2,000 and uses one reactor day."@en .
+  ex:l11-budget-brief a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Four adjustable settings**\n\n- Temperature · reaction time · pH · oxidant dose\n- €2,000 and one reactor day per independent run"@en .
 
   ex:l11-budget-costs a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Cost of the full reactor plan"@en ;
     cd:hasTableColumn ex:l11-budget-costs-c1, ex:l11-budget-costs-c2 ;
@@ -41,7 +41,7 @@
 
   ex:l11-budget-budget a cd:MediaAsset ; cd:authoredResource true ; cd:alternativeText "Animated reactor with a stirrer and suspended particles."@en ; dct:description "Micropollutant treatment reactor."@en ; cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/budget.svg"^^xsd:anyURI .
 
-  ex:l11-plan-codes a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "−1 is the low setting and +1 is the high setting.\nA is temperature, B is reaction time, C is pH and D is oxidant dose."@en .
+  ex:l11-plan-codes a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**How to read the run sheet**\n\n- −1 is low, +1 is high\n- A temperature · B reaction time · C pH · D oxidant dose"@en .
 
   ex:l11-plan-runs a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "All 16 combinations in standard order"@en ;
     cd:hasTableColumn ex:l11-plan-runs-c1, ex:l11-plan-runs-c2, ex:l11-plan-runs-c3, ex:l11-plan-runs-c4, ex:l11-plan-runs-c5 ;
@@ -249,7 +249,7 @@
 
   ex:l11-plan-runs-r16-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
 
-  ex:l11-balance-case0 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**8 low · 8 high · balanced plan.** Simulated data.\nMSE 1.58 pp² and A sum 0."@en .
+  ex:l11-balance-case0 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**8 low · 8 high**\n\n- Balanced starting plan · A sum 0\n- Simulated campaign MSE 1.58 pp²"@en .
 
   ex:l11-balance-runs0 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Single campaign · Y is reduction (%)"@en ;
     cd:hasTableColumn ex:l11-balance-runs0-c1, ex:l11-balance-runs0-c2, ex:l11-balance-runs0-c3, ex:l11-balance-runs0-c4, ex:l11-balance-runs0-c5, ex:l11-balance-runs0-c6 ;
@@ -543,7 +543,7 @@
 
   ex:l11-balance-fit0-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0.31"@en .
 
-  ex:l11-balance-case1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**7 low · 9 high · new measurement in run 1.** Simulated data.\nMSE 1.69 pp² and A sum +2."@en .
+  ex:l11-balance-case1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**7 low · 9 high**\n\n- Flip and remeasure run 1 · A sum +2\n- Simulated campaign MSE 1.69 pp²"@en .
 
   ex:l11-balance-runs1 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Single campaign · Y is reduction (%)"@en ;
     cd:hasTableColumn ex:l11-balance-runs1-c1, ex:l11-balance-runs1-c2, ex:l11-balance-runs1-c3, ex:l11-balance-runs1-c4, ex:l11-balance-runs1-c5, ex:l11-balance-runs1-c6 ;
@@ -837,7 +837,7 @@
 
   ex:l11-balance-fit1-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0.33"@en .
 
-  ex:l11-balance-case2 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**5 low · 11 high · new measurements in runs 3 and 7.** Simulated data.\nMSE 1.53 pp² and A sum +6."@en .
+  ex:l11-balance-case2 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**5 low · 11 high**\n\n- Flip and remeasure runs 3 and 7 · A sum +6\n- Simulated campaign MSE 1.53 pp²"@en .
 
   ex:l11-balance-runs2 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Single campaign · Y is reduction (%)"@en ;
     cd:hasTableColumn ex:l11-balance-runs2-c1, ex:l11-balance-runs2-c2, ex:l11-balance-runs2-c3, ex:l11-balance-runs2-c4, ex:l11-balance-runs2-c5, ex:l11-balance-runs2-c6 ;
@@ -1131,7 +1131,7 @@
 
   ex:l11-balance-fit2-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0.34"@en .
 
-  ex:l11-balance-case3 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**2 low · 14 high · new measurements in runs 9, 11 and 15.** Simulated data.\nMSE 2.14 pp² and A sum +12."@en .
+  ex:l11-balance-case3 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**2 low · 14 high**\n\n- Flip and remeasure runs 9, 11 and 15 · A sum +12\n- Simulated campaign MSE 2.14 pp²"@en .
 
   ex:l11-balance-runs3 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Single campaign · Y is reduction (%)"@en ;
     cd:hasTableColumn ex:l11-balance-runs3-c1, ex:l11-balance-runs3-c2, ex:l11-balance-runs3-c3, ex:l11-balance-runs3-c4, ex:l11-balance-runs3-c5, ex:l11-balance-runs3-c6 ;
@@ -1425,7 +1425,7 @@
 
   ex:l11-balance-fit3-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0.37"@en .
 
-  ex:l11-balance-compare a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Same measurement noise in every plan.** The run standard deviation is fixed at 2 percentage points."@en .
+  ex:l11-balance-compare a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Same noise in every simulation**\n\n- Run SD fixed at 2 percentage points"@en .
 
   ex:l11-balance-precision a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Plan standard error for the A coefficient (pp)"@en ;
     cd:hasTableColumn ex:l11-balance-precision-c1, ex:l11-balance-precision-c2, ex:l11-balance-precision-c3 ;
@@ -1471,9 +1471,9 @@
 
   ex:l11-balance-balance-precision a cd:MediaAsset ; cd:authoredResource true ; cd:alternativeText "Four bars show increasing standard error."@en ; dct:description "High/low groups left to right are 8/8, 9/7, 11/5 and 14/2."@en ; cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/balance-precision.svg"^^xsd:anyURI .
 
-  ex:l11-balance-takeaway a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "Fewer low-temperature runs make A harder to estimate precisely."@en .
+  ex:l11-balance-takeaway a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Watch the uncertainty grow**\n\n- Fewer low runs make the temperature effect harder to estimate"@en .
 
-  ex:l11-balance-rules-rules0 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**1. Leave room to estimate noise.**"@en .
+  ex:l11-balance-rules-rules0 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**1. Leave room to estimate noise**\n\n- Runs must outnumber fitted coefficients"@en .
 
   ex:l11-balance-rules-independence0 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Repeated and independent patterns"@en ;
     cd:hasTableColumn ex:l11-balance-rules-independence0-c1, ex:l11-balance-rules-independence0-c2, ex:l11-balance-rules-independence0-c3 ;
@@ -1501,7 +1501,7 @@
 
   ex:l11-balance-rules-independence0-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
 
-  ex:l11-balance-rules-rules1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**1. Leave room to estimate noise.**"@en .
+  ex:l11-balance-rules-rules1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**1. Leave room to estimate noise**\n\n- Runs must outnumber fitted coefficients"@en .
 
   ex:l11-balance-rules-independence1 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Repeated and independent patterns"@en ;
     cd:hasTableColumn ex:l11-balance-rules-independence1-c1, ex:l11-balance-rules-independence1-c2, ex:l11-balance-rules-independence1-c3 ;
@@ -1529,9 +1529,9 @@
 
   ex:l11-balance-rules-independence1-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
 
-  ex:l11-balance-rules-balance1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**3. Aim for balanced factor columns.** Eight low settings contribute −8 and eight high settings contribute +8. Signed deviations about the midpoint add to zero."@en .
+  ex:l11-balance-rules-balance1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**3. Balance the settings**\n\n- Aim for signed deviations that sum to zero"@en .
 
-  ex:l11-design-checklist-rules0 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**1. Leave room to estimate noise.** Four runs minus three fitted coefficients leave one residual degree of freedom."@en .
+  ex:l11-design-checklist-rules0 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**1. Leave room to estimate noise**\n\n- 4 runs − 3 coefficients = 1 residual degree of freedom"@en .
 
   ex:l11-design-checklist-independence0 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Repeated and independent patterns"@en ;
     cd:hasTableColumn ex:l11-design-checklist-independence0-c1, ex:l11-design-checklist-independence0-c2, ex:l11-design-checklist-independence0-c3 ;
@@ -1559,11 +1559,11 @@
 
   ex:l11-design-checklist-independence0-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
 
-  ex:l11-design-checklist-balance0 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**3. Balance the factor columns.** Eight low settings contribute −8 and eight high settings contribute +8. The sum is zero."@en .
+  ex:l11-design-checklist-balance0 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**3. Balance each factor column**\n\n- Equal low and high counts give a sum of zero"@en .
 
-  ex:l11-design-checklist-rules1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**2. Keep the columns linearly independent.** For a two-level factor, the squared column repeats the intercept. The original factor with −1 and +1 can be estimated separately."@en .
+  ex:l11-design-checklist-rules1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**2. Keep the columns independent**\n\n- A squared two-level factor repeats the intercept"@en .
 
-  ex:l11-design-checklist-pairs a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**4. Check orthogonality pair by pair.** Multiply row by row and add the products as a design check."@en .
+  ex:l11-design-checklist-pairs a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**4. Check pairs for orthogonality**\n\n- Multiply signs row by row and add them\n- Orthogonal columns give a product sum of zero"@en .
 
   ex:l11-design-checklist-products a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Pairwise orthogonality check"@en ;
     cd:hasTableColumn ex:l11-design-checklist-products-c1, ex:l11-design-checklist-products-c2, ex:l11-design-checklist-products-c3 ;
@@ -1615,7 +1615,7 @@
 
   ex:l11-design-checklist-products-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
 
-  ex:l11-orthogonality-case0 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Start with all four A–B combinations equally often.** 8 same sign · 8 opposite.\nThe response is fitted with main effects. The last column checks the design."@en .
+  ex:l11-orthogonality-case0 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**8 same sign · 8 opposite**\n\n- All four A–B combinations occur equally often\n- A × B checks the plan. The model fits main effects."@en .
 
   ex:l11-orthogonality-runs0 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Single campaign with A · B check"@en ;
     cd:hasTableColumn ex:l11-orthogonality-runs0-c1, ex:l11-orthogonality-runs0-c2, ex:l11-orthogonality-runs0-c3, ex:l11-orthogonality-runs0-c4, ex:l11-orthogonality-runs0-c5, ex:l11-orthogonality-runs0-c6, ex:l11-orthogonality-runs0-c7 ;
@@ -1909,7 +1909,7 @@
 
   ex:l11-orthogonality-orthogonal-cloud-0 a cd:MediaAsset ; cd:authoredResource true ; cd:alternativeText "Scatterplot of simulated coefficient estimates and the table fit."@en ; dct:description "A estimate horizontally (1 to 7 pp), B vertically (0 to 6 pp). 300 of 10,000 campaigns shown. Table fit: A: 4.31 pp and B: 3.64 pp. Reference A = 4, B = 3. Plan SE for A and B: 0.50 pp. Run SD fixed at 2 pp."@en ; cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/orthogonal-cloud-0.svg"^^xsd:anyURI .
 
-  ex:l11-orthogonality-case1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Switch B in runs 2 and 3 · remeasure both runs.** 10 same sign · 6 opposite.\nThe response is fitted with main effects. The last column checks the design."@en .
+  ex:l11-orthogonality-case1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**10 same sign · 6 opposite**\n\n- Switch B and remeasure runs 2 and 3\n- Both factor columns stay balanced"@en .
 
   ex:l11-orthogonality-runs1 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Single campaign with A · B check"@en ;
     cd:hasTableColumn ex:l11-orthogonality-runs1-c1, ex:l11-orthogonality-runs1-c2, ex:l11-orthogonality-runs1-c3, ex:l11-orthogonality-runs1-c4, ex:l11-orthogonality-runs1-c5, ex:l11-orthogonality-runs1-c6, ex:l11-orthogonality-runs1-c7 ;
@@ -2203,7 +2203,7 @@
 
   ex:l11-orthogonality-orthogonal-cloud-1 a cd:MediaAsset ; cd:authoredResource true ; cd:alternativeText "Scatterplot of simulated coefficient estimates and the table fit."@en ; dct:description "A estimate horizontally (1 to 7 pp), B vertically (0 to 6 pp). 300 of 10,000 campaigns shown. Table fit: A: 4.22 pp and B: 3.40 pp. Reference A = 4, B = 3. Plan SE for A and B: 0.52 pp. Run SD fixed at 2 pp."@en ; cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/orthogonal-cloud-1.svg"^^xsd:anyURI .
 
-  ex:l11-orthogonality-case2 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Switch B in runs 6 and 7 · remeasure both runs.** 12 same sign · 4 opposite.\nThe response is fitted with main effects. The last column checks the design."@en .
+  ex:l11-orthogonality-case2 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**12 same sign · 4 opposite**\n\n- Switch B and remeasure runs 6 and 7\n- Both factor columns stay balanced"@en .
 
   ex:l11-orthogonality-runs2 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Single campaign with A · B check"@en ;
     cd:hasTableColumn ex:l11-orthogonality-runs2-c1, ex:l11-orthogonality-runs2-c2, ex:l11-orthogonality-runs2-c3, ex:l11-orthogonality-runs2-c4, ex:l11-orthogonality-runs2-c5, ex:l11-orthogonality-runs2-c6, ex:l11-orthogonality-runs2-c7 ;
@@ -2497,7 +2497,7 @@
 
   ex:l11-orthogonality-orthogonal-cloud-2 a cd:MediaAsset ; cd:authoredResource true ; cd:alternativeText "Scatterplot of simulated coefficient estimates and the table fit."@en ; dct:description "A estimate horizontally (1 to 7 pp), B vertically (0 to 6 pp). 300 of 10,000 campaigns shown. Table fit: A: 4.52 pp and B: 3.32 pp. Reference A = 4, B = 3. Plan SE for A and B: 0.58 pp. Run SD fixed at 2 pp."@en ; cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/orthogonal-cloud-2.svg"^^xsd:anyURI .
 
-  ex:l11-orthogonality-case3 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Switch B in runs 10 and 11 · remeasure both runs.** 14 same sign · 2 opposite.\nThe response is fitted with main effects. The last column checks the design."@en .
+  ex:l11-orthogonality-case3 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**14 same sign · 2 opposite**\n\n- Switch B and remeasure runs 10 and 11\n- Both factor columns stay balanced"@en .
 
   ex:l11-orthogonality-runs3 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Single campaign with A · B check"@en ;
     cd:hasTableColumn ex:l11-orthogonality-runs3-c1, ex:l11-orthogonality-runs3-c2, ex:l11-orthogonality-runs3-c3, ex:l11-orthogonality-runs3-c4, ex:l11-orthogonality-runs3-c5, ex:l11-orthogonality-runs3-c6, ex:l11-orthogonality-runs3-c7 ;
@@ -2791,7 +2791,7 @@
 
   ex:l11-orthogonality-orthogonal-cloud-3 a cd:MediaAsset ; cd:authoredResource true ; cd:alternativeText "Scatterplot of simulated coefficient estimates and the table fit."@en ; dct:description "A estimate horizontally (1 to 7 pp), B vertically (0 to 6 pp). 300 of 10,000 campaigns shown. Table fit: A: 4.95 pp and B: 2.90 pp. Reference A = 4, B = 3. Plan SE for A and B: 0.76 pp. Run SD fixed at 2 pp."@en ; cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/orthogonal-cloud-3.svg"^^xsd:anyURI .
 
-  ex:l11-orthogonality-compare a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "All four plans use 16 runs and the same measurement noise. Fewer opposite settings make the two effects harder to separate."@en .
+  ex:l11-orthogonality-compare a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Same 16 runs and measurement noise**\n\n- Fewer opposite settings make the two effects harder to separate"@en .
 
   ex:l11-orthogonality-settings a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Settings that help separate A and B"@en ;
     cd:hasTableColumn ex:l11-orthogonality-settings-c1, ex:l11-orthogonality-settings-c2, ex:l11-orthogonality-settings-c3 ;
@@ -2869,7 +2869,7 @@
 
   ex:l11-orthogonality-orthogonal-precision a cd:MediaAsset ; cd:authoredResource true ; cd:alternativeText "Four bars rise across the designs as fewer settings differ."@en ; dct:description "At 14:2 the standard error is about 50% larger than at 8:8."@en ; cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/orthogonal-precision.svg"^^xsd:anyURI .
 
-  ex:l11-select-runs-instructions a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**10 of 12,870 eight-run selections pass both checks.** Select the rows to keep and watch the sums update."@en .
+  ex:l11-select-runs-instructions a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Choose eight out of sixteen**\n\n- Watch the balance and pair totals update\n- Exactly 10 of 12,870 selections pass both checks"@en .
 
   ex:l11-select-runs-runs a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Four-factor full factorial run sheet"@en ; cd:factorialSelection true ;
     cd:hasTableColumn ex:l11-select-runs-runs-c1, ex:l11-select-runs-runs-c2, ex:l11-select-runs-runs-c3, ex:l11-select-runs-runs-c4, ex:l11-select-runs-runs-c5 ;
@@ -3077,7 +3077,7 @@
 
   ex:l11-select-runs-runs-r16-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-selection a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Keep the runs where D equals the product of A, B and C.**\nA is temperature, B is reaction time, C is pH and D is oxidant dose. Eight rows match and each main-effect column stays balanced."@en .
+  ex:l11-construct-eight-plans-selection a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Keep the eight rows with D = ABC**\n\n- A temperature · B time · C pH · D oxidant dose\n- All four main-effect columns remain balanced"@en .
 
   ex:l11-construct-eight-plans-full a cd:TableDefinition ; cd:authoredResource true ; cd:tableHighlightBrackets true ; skos:prefLabel "Select the fraction using the product of A, B and C"@en ;
     cd:hasTableColumn ex:l11-construct-eight-plans-full-c1, ex:l11-construct-eight-plans-full-c2, ex:l11-construct-eight-plans-full-c3, ex:l11-construct-eight-plans-full-c4, ex:l11-construct-eight-plans-full-c5, ex:l11-construct-eight-plans-full-c6, ex:l11-construct-eight-plans-full-c7 ;
@@ -3353,7 +3353,7 @@
 
   ex:l11-construct-eight-plans-full-r16-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "✓"@en .
 
-  ex:l11-construct-eight-plans-alias1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Build the interaction columns.** Multiply the appropriate factor settings within each retained row."@en .
+  ex:l11-construct-eight-plans-alias1 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Build the interaction columns**\n\n- Multiply the relevant factor codes in each retained row"@en .
 
   ex:l11-construct-eight-plans-fraction1 a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Four main effects and all eleven interaction columns"@en ;
     cd:hasTableColumn ex:l11-construct-eight-plans-fraction1-c1, ex:l11-construct-eight-plans-fraction1-c2, ex:l11-construct-eight-plans-fraction1-c3, ex:l11-construct-eight-plans-fraction1-c4, ex:l11-construct-eight-plans-fraction1-c5, ex:l11-construct-eight-plans-fraction1-c6, ex:l11-construct-eight-plans-fraction1-c7, ex:l11-construct-eight-plans-fraction1-c8, ex:l11-construct-eight-plans-fraction1-c9, ex:l11-construct-eight-plans-fraction1-c10, ex:l11-construct-eight-plans-fraction1-c11, ex:l11-construct-eight-plans-fraction1-c12, ex:l11-construct-eight-plans-fraction1-c13, ex:l11-construct-eight-plans-fraction1-c14, ex:l11-construct-eight-plans-fraction1-c15, ex:l11-construct-eight-plans-fraction1-c16, ex:l11-construct-eight-plans-fraction1-c17 ;
@@ -3681,7 +3681,7 @@
 
   ex:l11-construct-eight-plans-fraction1-r8-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 17 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-alias2 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Find the matching two-factor terms.** AB with CD, AC with BD and AD with BC share identical columns. This is aliasing."@en .
+  ex:l11-construct-eight-plans-alias2 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Match the two-factor terms**\n\n- AB with CD · AC with BD · AD with BC\n- Matching columns are aliases"@en .
 
   ex:l11-construct-eight-plans-fraction2 a cd:TableDefinition ; cd:authoredResource true ; cd:tableHighlightBrackets true ; skos:prefLabel "Four main effects and all eleven interaction columns"@en ;
     cd:hasTableColumn ex:l11-construct-eight-plans-fraction2-c1, ex:l11-construct-eight-plans-fraction2-c2, ex:l11-construct-eight-plans-fraction2-c3, ex:l11-construct-eight-plans-fraction2-c4, ex:l11-construct-eight-plans-fraction2-c5, ex:l11-construct-eight-plans-fraction2-c6, ex:l11-construct-eight-plans-fraction2-c7, ex:l11-construct-eight-plans-fraction2-c8, ex:l11-construct-eight-plans-fraction2-c9, ex:l11-construct-eight-plans-fraction2-c10, ex:l11-construct-eight-plans-fraction2-c11, ex:l11-construct-eight-plans-fraction2-c12, ex:l11-construct-eight-plans-fraction2-c13, ex:l11-construct-eight-plans-fraction2-c14, ex:l11-construct-eight-plans-fraction2-c15, ex:l11-construct-eight-plans-fraction2-c16, ex:l11-construct-eight-plans-fraction2-c17 ;
@@ -4009,7 +4009,7 @@
 
   ex:l11-construct-eight-plans-fraction2-r8-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 17 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-alias3 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Compare the main-effect columns.** A matches BCD, B matches ACD, C matches ABD, and D matches ABC. The intercept matches ABCD."@en .
+  ex:l11-construct-eight-plans-alias3 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Match the remaining columns**\n\n- A ↔ BCD · B ↔ ACD · C ↔ ABD · D ↔ ABC\n- The intercept matches ABCD"@en .
 
   ex:l11-construct-eight-plans-fraction3 a cd:TableDefinition ; cd:authoredResource true ; cd:tableHighlightBrackets true ; skos:prefLabel "Four main effects and all eleven interaction columns"@en ;
     cd:hasTableColumn ex:l11-construct-eight-plans-fraction3-c1, ex:l11-construct-eight-plans-fraction3-c2, ex:l11-construct-eight-plans-fraction3-c3, ex:l11-construct-eight-plans-fraction3-c4, ex:l11-construct-eight-plans-fraction3-c5, ex:l11-construct-eight-plans-fraction3-c6, ex:l11-construct-eight-plans-fraction3-c7, ex:l11-construct-eight-plans-fraction3-c8, ex:l11-construct-eight-plans-fraction3-c9, ex:l11-construct-eight-plans-fraction3-c10, ex:l11-construct-eight-plans-fraction3-c11, ex:l11-construct-eight-plans-fraction3-c12, ex:l11-construct-eight-plans-fraction3-c13, ex:l11-construct-eight-plans-fraction3-c14, ex:l11-construct-eight-plans-fraction3-c15, ex:l11-construct-eight-plans-fraction3-c16, ex:l11-construct-eight-plans-fraction3-c17 ;
@@ -4337,7 +4337,7 @@
 
   ex:l11-construct-eight-plans-fraction3-r8-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 17 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-interpret a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Merge identical columns.** Each pair has one sign pattern. For example, D and ABC now share a column, so the fit can estimate only the sum of their coefficients."@en .
+  ex:l11-construct-eight-plans-interpret a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**One column per alias pair**\n\n- A fit can estimate only the sum of the coefficients for D and ABC"@en .
 
   ex:l11-construct-eight-plans-merged a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "One column per alias pair"@en ;
     cd:hasTableColumn ex:l11-construct-eight-plans-merged-c1, ex:l11-construct-eight-plans-merged-c2, ex:l11-construct-eight-plans-merged-c3, ex:l11-construct-eight-plans-merged-c4, ex:l11-construct-eight-plans-merged-c5, ex:l11-construct-eight-plans-merged-c6, ex:l11-construct-eight-plans-merged-c7, ex:l11-construct-eight-plans-merged-c8, ex:l11-construct-eight-plans-merged-c9 ;
@@ -4441,7 +4441,7 @@
   ex:l11-construct-eight-plans-merged-r8-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
   ex:l11-construct-eight-plans-merged-r8-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
 
-  ex:l11-fraction-summary-doubling a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Each added two-level factor doubles the number of runs.** Cross every existing run with both levels of the new factor."@en .
+  ex:l11-fraction-summary-doubling a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**One more factor doubles the plan**\n\n- Cross each existing run with both levels of the new factor"@en .
 
   ex:l11-fraction-summary-run-counts a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Full factorial at two levels"@en ;
     cd:hasTableColumn ex:l11-fraction-summary-run-counts-c1, ex:l11-fraction-summary-run-counts-c2 ;
@@ -4475,7 +4475,7 @@
 
   ex:l11-fraction-summary-run-counts-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "32"@en .
 
-  ex:l11-fraction-summary-checks a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**A fractional factorial can avoid the extra doubling.** Select one level of D for each A–B–C combination.\n**Sum vector.** Add each factor column. Four zeros check the four balances.\n**Pair-product sum vector.** Multiply each pair row by row, then add. Six zeros check all six pairs."@en .
+  ex:l11-fraction-summary-checks a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Keep half the corners**\n\n- Choose one D level per A–B–C combination\n- Check the four column sums and six pair-product sums"@en .
 
   ex:l11-fraction-summary-fraction a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Four-factor example"@en ;
     cd:hasTableColumn ex:l11-fraction-summary-fraction-c1, ex:l11-fraction-summary-fraction-c2, ex:l11-fraction-summary-fraction-c3 ;
@@ -4503,7 +4503,7 @@
 
   ex:l11-fraction-summary-fraction-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "D follows the product of A, B and C"@en .
 
-  ex:l11-fraction-summary-price a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "The main-effect columns stay orthogonal to one another. Some interactions share the same patterns.\n**Three factors in the chemical design space.** Temperature A (blue), reaction time B (purple), pH C (orange). Filled corners are measured. Open corners are skipped."@en .
+  ex:l11-fraction-summary-price a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Which corners do we measure?**\n\n- Filled markers are measured, open ones are skipped\n- A temperature (blue) · B time (purple) · C pH (orange)"@en .
 
   ex:l11-fraction-summary-full-cube a cd:MediaAsset ; cd:authoredResource true ;
     cd:alternativeText "Three-factor design cube with all eight corners filled. Each corner combines a low or high level of temperature, reaction time and pH."@en ;
@@ -4517,11 +4517,11 @@
     cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ;
     cd:uri "/chemometrics/level11/three-factor-half-cube.svg"^^xsd:anyURI .
 
-  ex:l11-five-factor-quarter-build a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Select one quarter of the full plan.** Use D = AB and E = AC. Each rule halves the run count: 32 → 16 → 8."@en .
+  ex:l11-five-factor-quarter-build a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Use two selection rules**\n\n- D = AB and E = AC\n- 32 → 16 → 8 runs"@en .
 
-  ex:l11-five-factor-quarter-translate a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Turn each rule into a defining word.** Multiply by D and by E, respectively. Their squares are the column of ones, I."@en .
+  ex:l11-five-factor-quarter-translate a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Turn rules into defining words**\n\n- Multiply the first rule by D and the second by E"@en .
 
-  ex:l11-five-factor-quarter-combine a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Combine the two words.** ABD and ACE are both +1 in every row. Their product is also +1 and the two A factors cancel."@en .
+  ex:l11-five-factor-quarter-combine a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Multiply the two words**\n\n- The repeated A cancels because A² = 1"@en .
 
   ex:l11-five-factor-quarter-word-lengths a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "All nonempty defining words"@en ;
     cd:hasTableColumn ex:l11-five-factor-quarter-word-lengths-c1, ex:l11-five-factor-quarter-word-lengths-c2 ;
@@ -4549,7 +4549,7 @@
 
   ex:l11-five-factor-quarter-word-lengths-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "4"@en .
 
-  ex:l11-five-factor-quarter-resolution a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Three letters give resolution III.** ABD and ACE are the shortest words. Splitting ABD as D × AB explains the overlap between a main effect and a two-factor interaction."@en .
+  ex:l11-five-factor-quarter-resolution a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**The shortest words have three letters**\n\n- ABD and ACE give resolution III\n- ABD shows D and AB share a column"@en .
 
   ex:l11-five-factor-quarter-alias-columns a cd:TableDefinition ; cd:authoredResource true ; cd:tableHighlightBrackets true ; skos:prefLabel "Same signs across all 8 retained runs"@en ;
     cd:hasTableColumn ex:l11-five-factor-quarter-alias-columns-c1, ex:l11-five-factor-quarter-alias-columns-c2, ex:l11-five-factor-quarter-alias-columns-c3, ex:l11-five-factor-quarter-alias-columns-c4, ex:l11-five-factor-quarter-alias-columns-c5 ;
@@ -4608,9 +4608,9 @@
   ex:l11-five-factor-quarter-alias-columns-r8-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
   ex:l11-five-factor-quarter-alias-columns-r8-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
 
-  ex:l11-five-factor-quarter-alias-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Check what the regression can separate.** D shares a column with AB, and E shares one with AC. A main-effects fit can absorb those interactions into the fitted main effects."@en .
+  ex:l11-five-factor-quarter-alias-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Look for the shared columns**\n\n- D matches AB · E matches AC\n- Main-effect estimates can absorb these interactions"@en .
 
-  ex:l11-fraction-summary-budget-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Back at the reactor.** Keep eight corners from the four-factor plan and retain the three independent centre runs for the curvature check and a first estimate of repeatability."@en .
+  ex:l11-fraction-summary-budget-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Eight corners plus three centre runs**\n\n- Centre runs check curvature and give a first repeatability estimate"@en .
 
   ex:l11-fraction-summary-budget a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Reactor budget after choosing a half fraction"@en ;
     cd:hasTableColumn ex:l11-fraction-summary-budget-c1, ex:l11-fraction-summary-budget-c2 ;
@@ -4630,16 +4630,16 @@
   ex:l11-fraction-summary-budget-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Remaining from €24,000"@en .
   ex:l11-fraction-summary-budget-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "€2,000"@en .
 
-  ex:l11-fraction-summary-budget-limit a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**The price of the savings.** In this four-factor fraction the known temperature–time term AB shares a column with CD. If we need to tell those effects apart, we need additional runs."@en .
+  ex:l11-fraction-summary-budget-limit a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**What do we give up?**\n\n- Temperature × time (AB) overlaps CD\n- Extra runs can separate the two interactions"@en .
 
   ex:l11-balance-rules-degrees a cd:MediaAsset ; cd:authoredResource true ; cd:alternativeText "Four dots lead to three teal squares and one orange square."@en ; dct:description "4 runs → 3 fitted coefficients + 1 residual degree of freedom"@en ; cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/checklist-degrees.svg"^^xsd:anyURI .
 
   ex:l11-balance-rules-midpoint a cd:MediaAsset ; cd:authoredResource true ; cd:alternativeText "Two equal bars extend to opposite sides of the centre."@en ; dct:description "8 × (−1) = −8   •   midpoint 0   •   8 × (+1) = +8"@en ; cd:hasSource ex:l11-source-teaching ; cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/checklist-balance.svg"^^xsd:anyURI .
-  ex:l11-balance-rules-rank a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**2. Keep the columns linearly independent.** For a two-level factor, the squared column repeats the intercept. The original factor with −1 and +1 can be estimated separately."@en .
+  ex:l11-balance-rules-rank a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**2. Keep the columns independent**\n\n- At two levels, squaring a factor repeats the intercept"@en .
 
-  ex:l11-five-factor-half-idea a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Use the 4−1 idea again.** Before, D = ABC. Now keep the E setting that satisfies E = ABCD. That leaves 16 of the 32 runs."@en .
+  ex:l11-five-factor-half-idea a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Repeat the 4−1 construction**\n\n- Use E = ABCD to keep 16 of 32 runs"@en .
 
-  ex:l11-five-factor-half-alias-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Different effects, identical columns.** AB matches CDE and ABC matches DE in every retained run. The regression can estimate only the sum of the coefficients within each pair."@en .
+  ex:l11-five-factor-half-alias-intro a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Follow the coloured columns**\n\n- AB matches CDE · ABC matches DE\n- The fit estimates only the sum within each pair"@en .
 
   ex:l11-five-factor-half-aliases a cd:TableDefinition ; cd:authoredResource true ; cd:tableHighlightBrackets true ; skos:prefLabel "First four runs of the 5−1 plan"@en ;
     cd:hasTableColumn ex:l11-five-factor-half-aliases-c1, ex:l11-five-factor-half-aliases-c2, ex:l11-five-factor-half-aliases-c3, ex:l11-five-factor-half-aliases-c4, ex:l11-five-factor-half-aliases-c5 ; cd:hasTableRow ex:l11-five-factor-half-aliases-r1, ex:l11-five-factor-half-aliases-r2, ex:l11-five-factor-half-aliases-r3, ex:l11-five-factor-half-aliases-r4 .
@@ -4673,9 +4673,9 @@
   ex:l11-five-factor-half-aliases-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
   ex:l11-five-factor-half-aliases-r4-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
 
-  ex:l11-five-factor-half-planning-question a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Could a main effect share a column?** Two main effects might overlap. Or a main effect might overlap with a two-factor interaction, as in A = BC. Resolution flags the lowest orders of effect that can overlap."@en .
+  ex:l11-five-factor-half-planning-question a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**What kinds of effects can overlap?**\n\n- Resolution flags the lowest-order aliases"@en .
 
-  ex:l11-five-factor-half-order-pattern a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Look at the order of each effect.** A main effect has order 1, AB has order 2, and ABC has order 3. Add the two orders in each example to get the resolution shown."@en .
+  ex:l11-five-factor-half-order-pattern a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Count the factors in each term**\n\n- A has order 1, AB order 2, ABC order 3\n- Add the two orders in the table examples"@en .
 
   ex:l11-five-factor-half-levels a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "What can share a column?"@en ;
     cd:hasTableColumn ex:l11-five-factor-half-levels-c1, ex:l11-five-factor-half-levels-c2, ex:l11-five-factor-half-levels-c3 ; cd:hasTableRow ex:l11-five-factor-half-levels-r1, ex:l11-five-factor-half-levels-r2, ex:l11-five-factor-half-levels-r3, ex:l11-five-factor-half-levels-r4 .
@@ -4699,9 +4699,9 @@
   ex:l11-five-factor-half-levels-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "1 + 4 or 2 + 3"@en .
   ex:l11-five-factor-half-levels-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "A = BCDE or AB = CDE"@en .
 
-  ex:l11-five-factor-half-word-definition a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Give each factor a letter.** A and B denote the coded factor columns. AB is a word: multiply the columns row by row to form the interaction column."@en .
+  ex:l11-five-factor-half-word-definition a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Read the letters as columns**\n\n- AB means multiply A and B row by row"@en .
 
-  ex:l11-five-factor-half-four-word a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Find the shortest defining word.** For the fractions shown, look for a word that gives +1 in every row. In 4−1, D = ABC, so ABCD = D² = +1. ABCD is the only nonempty defining word. Four letters give resolution IV."@en .
+  ex:l11-five-factor-half-four-word a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Find the shortest defining word**\n\n- D = ABC gives ABCD = D² = +1\n- Four letters give resolution IV"@en .
 
   ex:l11-five-factor-half-four-signs a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Two runs from the 4−1 plan"@en ;
     cd:hasTableColumn ex:l11-five-factor-half-four-signs-c1, ex:l11-five-factor-half-four-signs-c2, ex:l11-five-factor-half-four-signs-c3, ex:l11-five-factor-half-four-signs-c4 ; cd:hasTableRow ex:l11-five-factor-half-four-signs-r1, ex:l11-five-factor-half-four-signs-r2 .
@@ -4720,15 +4720,15 @@
   ex:l11-five-factor-half-four-signs-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
   ex:l11-five-factor-half-four-signs-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
 
-  ex:l11-five-factor-half-word a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Apply the same rule to the 5−1 plan.** Multiply E = ABCD by E. Each entry of E squared is +1, so ABCDE is the only nonempty defining word."@en .
+  ex:l11-five-factor-half-word a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Now do the same for 5−1**\n\n- Multiply E = ABCD by E\n- Every E² equals +1"@en .
 
-  ex:l11-five-factor-half-consequence a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Five letters give resolution V.** Split ABCDE as AB × CDE or as ABC × DE. Each split identifies an alias pair."@en .
+  ex:l11-five-factor-half-consequence a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Five letters give resolution V**\n\n- Split ABCDE as AB × CDE or ABC × DE"@en .
 
-  ex:l11-five-factor-quarter-design-choice a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Choose according to what you need to estimate.** With 16 runs, the 5−1 plan keeps the five main effects and ten two-factor terms in separate columns. With 8 runs, the 5−2 plan is cheaper and can mix main effects with two-factor terms."@en .
+  ex:l11-five-factor-quarter-design-choice a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Choose the plan for the question**\n\n- 16 runs separate main effects and two-factor terms from one another\n- 8 runs cost less and can mix them"@en .
 
-  ex:l11-resolution-limit-basis a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Start with eight A–B–C combinations.** For a 5−2 plan, three factors form the full base plan. Pick one product of their columns to set D and another to set E."@en .
+  ex:l11-resolution-limit-basis a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Start with A, B and C**\n\n- Eight base combinations · one product each for D and E"@en .
 
-  ex:l11-resolution-limit-choose a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Keep five distinct main-effect columns.** Reuse of A, B or C aliases two main effects. Choose two different products from AB, AC, BC and ABC."@en .
+  ex:l11-resolution-limit-choose a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Keep the main effects distinct**\n\n- Choose two different products from AB, AC, BC and ABC"@en .
 
   ex:l11-resolution-limit-choices a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Which columns could set D and E?"@en ;
     cd:hasTableColumn ex:l11-resolution-limit-choices-c1, ex:l11-resolution-limit-choices-c2 ; cd:hasTableRow ex:l11-resolution-limit-choices-r1, ex:l11-resolution-limit-choices-r2, ex:l11-resolution-limit-choices-r3 .
@@ -4744,9 +4744,9 @@
   ex:l11-resolution-limit-choices-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "ABC"@en .
   ex:l11-resolution-limit-choices-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "A generator word of length 4"@en .
 
-  ex:l11-resolution-limit-substitute a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Fix D = ABC first.** Can we use D to build E? Substitute D before judging the new column."@en .
+  ex:l11-resolution-limit-substitute a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Fix D = ABC**\n\n- Replace D in each trial rule for E"@en .
 
-  ex:l11-resolution-limit-reject a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Check what is left.** A constant column repeats the intercept. A copy of C would tie two main effects together."@en .
+  ex:l11-resolution-limit-reject a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Look for a new pattern**\n\n- A constant repeats the intercept\n- A copy of C would tie two main effects together"@en .
 
   ex:l11-resolution-limit-dependent a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "After substituting D"@en ;
     cd:hasTableColumn ex:l11-resolution-limit-dependent-c1, ex:l11-resolution-limit-dependent-c2, ex:l11-resolution-limit-dependent-c3 ; cd:hasTableRow ex:l11-resolution-limit-dependent-r1, ex:l11-resolution-limit-dependent-r2 .
@@ -4762,9 +4762,9 @@
   ex:l11-resolution-limit-dependent-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "AB × ABC = A²B²C = C"@en .
   ex:l11-resolution-limit-dependent-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "E copies C"@en .
 
-  ex:l11-resolution-limit-numeric-first a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Work through the first row.** D = (−1) × (+1) × (−1) = +1. Then E = ABCD gives (−1) × (+1) × (−1) × (+1) = +1."@en .
+  ex:l11-resolution-limit-numeric-first a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Work through the first row**\n\n- D: (−1) × (+1) × (−1) = +1\n- ABCD: (−1) × (+1) × (−1) × (+1) = +1"@en .
 
-  ex:l11-resolution-limit-numeric-next a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Now try E = ABD.** The same row gives (−1) × (+1) × (+1) = −1, exactly the value of C. Change C in the next row and this version of E follows it."@en .
+  ex:l11-resolution-limit-numeric-next a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Now try E = ABD**\n\n- First row: (−1) × (+1) × (+1) = −1\n- As C changes, E follows it"@en .
 
   ex:l11-resolution-limit-numeric a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Four of the eight runs"@en ;
     cd:hasTableColumn ex:l11-resolution-limit-numeric-c1, ex:l11-resolution-limit-numeric-c2, ex:l11-resolution-limit-numeric-c3, ex:l11-resolution-limit-numeric-c4, ex:l11-resolution-limit-numeric-c5, ex:l11-resolution-limit-numeric-c6 ; cd:hasTableRow ex:l11-resolution-limit-numeric-r1, ex:l11-resolution-limit-numeric-r2, ex:l11-resolution-limit-numeric-r3, ex:l11-resolution-limit-numeric-r4 .
@@ -4803,9 +4803,9 @@
   ex:l11-resolution-limit-numeric-r4-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
   ex:l11-resolution-limit-numeric-r4-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
 
-  ex:l11-resolution-limit-target a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Try for resolution IV.** Both generator words need at least four letters. The only three-letter product of A, B and C is ABC, so try D = ABC and E = ABC."@en .
+  ex:l11-resolution-limit-target a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Try for resolution IV**\n\n- Both words need four letters\n- That forces both D and E to use ABC"@en .
 
-  ex:l11-resolution-limit-cancel a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Combine the two words.** In ABCD × ABCE, A, B and C each appear twice and cancel. The result is DE, so D and E are aliased. Changing a generator sign leaves the word length unchanged."@en .
+  ex:l11-resolution-limit-cancel a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Cancel the repeated letters**\n\n- ABCD × ABCE leaves DE\n- D and E are aliased even if a generator sign flips"@en .
 
   ex:l11-resolution-limit-failed a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "The shortest word comes from the product"@en ;
     cd:hasTableColumn ex:l11-resolution-limit-failed-c1, ex:l11-resolution-limit-failed-c2, ex:l11-resolution-limit-failed-c3 ; cd:hasTableRow ex:l11-resolution-limit-failed-r1, ex:l11-resolution-limit-failed-r2, ex:l11-resolution-limit-failed-r3 .
@@ -4825,9 +4825,9 @@
   ex:l11-resolution-limit-failed-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "DE"@en .
   ex:l11-resolution-limit-failed-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "2"@en .
 
-  ex:l11-resolution-limit-working a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Choose D = AB and E = AC.** The words are ABD and ACE. Their product is BCDE. The shortest words have three letters."@en .
+  ex:l11-resolution-limit-working a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Choose D = AB and E = AC**\n\n- The three words have lengths 3, 3 and 4"@en .
 
-  ex:l11-resolution-limit-maximum a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Resolution III is the maximum.** IV or higher would force D and E to use the same product. This choice reaches III. The five main effects have distinct columns. D still shares a column with AB, and E with AC."@en .
+  ex:l11-resolution-limit-maximum a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**III is the maximum**\n\n- IV would force the same product for D and E\n- The successful plan keeps all five main-effect columns distinct"@en .
 
   ex:l11-resolution-limit-compare a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Compare the complete word lists"@en ;
     cd:hasTableColumn ex:l11-resolution-limit-compare-c1, ex:l11-resolution-limit-compare-c2, ex:l11-resolution-limit-compare-c3 ; cd:hasTableRow ex:l11-resolution-limit-compare-r1, ex:l11-resolution-limit-compare-r2 .
@@ -5776,6 +5776,39 @@
     cd:hasSource ex:l11-source-teaching ;
     cd:mediaType "image/svg+xml" ;
     cd:uri "/chemometrics/level11/doe-one-column-per-pair.svg"^^xsd:anyURI .
+
+
+  ex:l11-opening-half-visual a cd:MediaAsset ;
+    cd:authoredResource true ;
+    cd:alternativeText "Sixteen filled tiles lead to a grid with eight filled and eight open tiles."@en ;
+    dct:description "From all sixteen runs to a half fraction"@en ;
+    cd:hasSource ex:l11-source-teaching ;
+    cd:mediaType "image/svg+xml" ;
+    cd:uri "/chemometrics/level11/doe-keep-half.svg"^^xsd:anyURI .
+
+  ex:l11-fraction-summary-doubling-visual a cd:MediaAsset ;
+    cd:authoredResource true ;
+    cd:alternativeText "Four panels show two, four, eight and sixteen selected runs."@en ;
+    dct:description "Every additional factor doubles the run count"@en ;
+    cd:hasSource ex:l11-source-teaching ;
+    cd:mediaType "image/svg+xml" ;
+    cd:uri "/chemometrics/level11/doe-factorial-doubling.svg"^^xsd:anyURI .
+
+  ex:l11-fraction-summary-cost-visual a cd:MediaAsset ;
+    cd:authoredResource true ;
+    cd:alternativeText "Three proportional bars show a full plan of 38,000 euros, a budget of 24,000 euros, and a half fraction plus centre runs at 22,000 euros."@en ;
+    dct:description "Full plan · budget · half fraction"@en ;
+    cd:hasSource ex:l11-source-teaching ;
+    cd:mediaType "image/svg+xml" ;
+    cd:uri "/chemometrics/level11/doe-reactor-costs.svg"^^xsd:anyURI .
+
+  ex:l11-resolution-limit-cancel-visual a cd:MediaAsset ;
+    cd:authoredResource true ;
+    cd:alternativeText "Two rows of four tokens share their first three colours. Connecting these pairs leaves two unpaired tokens."@en ;
+    dct:description "Three repeated letters cancel · two letters remain"@en ;
+    cd:hasSource ex:l11-source-teaching ;
+    cd:mediaType "image/svg+xml" ;
+    cd:uri "/chemometrics/level11/doe-cancel-generator-pair.svg"^^xsd:anyURI .
 
 
 }

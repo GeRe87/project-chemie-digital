@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240">
+  <rect x="8" y="18" width="164" height="204" rx="16" fill="#f3f8fb" stroke="#a7b9c7" stroke-width="2"/>
+  <g data-stage-motion="factor-column">
+  <rect x="31" y="55" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="63" y="55" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  </g>
+  <rect x="188" y="18" width="164" height="204" rx="16" fill="#f3f8fb" stroke="#a7b9c7" stroke-width="2"/>
+  <g data-stage-motion="factor-column">
+  <rect x="211" y="55" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="243" y="55" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="275" y="55" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="307" y="55" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  </g>
+  <rect x="368" y="18" width="164" height="204" rx="16" fill="#f3f8fb" stroke="#a7b9c7" stroke-width="2"/>
+  <g data-stage-motion="factor-column">
+  <rect x="391" y="55" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="423" y="55" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="455" y="55" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="487" y="55" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="391" y="87" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="423" y="87" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="455" y="87" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="487" y="87" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  </g>
+  <rect x="548" y="18" width="164" height="204" rx="16" fill="#f3f8fb" stroke="#a7b9c7" stroke-width="2"/>
+  <g data-stage-motion="factor-column">
+  <rect x="571" y="55" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="603" y="55" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="635" y="55" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="667" y="55" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="571" y="87" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="603" y="87" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="635" y="87" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="667" y="87" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="571" y="119" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="603" y="119" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="635" y="119" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="667" y="119" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="571" y="151" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="603" y="151" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="635" y="151" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  <rect x="667" y="151" width="20" height="20" rx="4" fill="#10698a" stroke="#10698a" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240">
+  <rect x="14" y="12" width="692" height="216" rx="16" fill="#f3f8fb" stroke="#a7b9c7" stroke-width="2"/>
+  <rect x="68" y="54" width="43" height="43" rx="10" fill="#10698a"/>
+  <path d="M89 98v39" stroke="#10698a" stroke-width="4"/>
+  <rect x="176" y="54" width="43" height="43" rx="10" fill="#5c3a98"/>
+  <path d="M197 98v39" stroke="#5c3a98" stroke-width="4"/>
+  <rect x="284" y="54" width="43" height="43" rx="10" fill="#a14518"/>
+  <path d="M305 98v39" stroke="#a14518" stroke-width="4"/>
+  <rect x="392" y="54" width="43" height="43" rx="10" fill="#697883"/>
+  <rect x="68" y="139" width="43" height="43" rx="10" fill="#10698a"/>
+  <rect x="176" y="139" width="43" height="43" rx="10" fill="#5c3a98"/>
+  <rect x="284" y="139" width="43" height="43" rx="10" fill="#a14518"/>
+  <rect x="392" y="139" width="43" height="43" rx="10" fill="#26775a"/>
+  <path d="M475 119h65m-13-13 13 13-13 13" fill="none" stroke="#527283" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g data-stage-motion="factor-column"><rect x="562" y="99" width="42" height="42" rx="10" fill="#697883"/><rect x="618" y="99" width="42" height="42" rx="10" fill="#26775a"/></g>
+</svg>

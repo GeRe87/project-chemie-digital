@@ -8,7 +8,7 @@
     ex:l11-step-opening a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 1 ;
-        cd:usesResource ex:l11-heading-opening ;
+        cd:usesResource ex:l11-heading-opening, ex:l11-opening-half-visual ;
         cd:usesScene ex:l11-scene-opening .
 
     ex:l11-step-budget a cd:PathStep ;
@@ -70,7 +70,7 @@
     ex:l11-step-fraction-summary a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 10 ;
-        cd:usesResource ex:l11-heading-fraction-summary, ex:l11-fraction-summary-doubling, ex:l11-fraction-summary-run-counts, ex:l11-fraction-summary-checks, ex:l11-fraction-summary-fraction, ex:l11-fraction-summary-price, ex:l11-fraction-summary-full-cube, ex:l11-fraction-summary-half-cube, ex:l11-fraction-summary-budget-intro, ex:l11-fraction-summary-budget, ex:l11-fraction-summary-budget-limit ;
+        cd:usesResource ex:l11-heading-fraction-summary, ex:l11-fraction-summary-doubling, ex:l11-fraction-summary-doubling-visual, ex:l11-fraction-summary-run-counts, ex:l11-fraction-summary-checks, ex:l11-fraction-summary-fraction, ex:l11-fraction-summary-price, ex:l11-fraction-summary-full-cube, ex:l11-fraction-summary-half-cube, ex:l11-fraction-summary-budget-intro, ex:l11-fraction-summary-cost-visual, ex:l11-fraction-summary-budget, ex:l11-fraction-summary-budget-limit ;
         cd:usesScene ex:l11-scene-fraction-summary .
 
     ex:l11-step-five-factor-half a cd:PathStep ;
@@ -88,7 +88,7 @@
     ex:l11-step-resolution-limit a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 13 ;
-        cd:usesResource ex:l11-heading-resolution-limit, ex:l11-resolution-limit-basis, ex:l11-resolution-limit-choose, ex:l11-resolution-limit-choices, ex:l11-resolution-limit-substitute, ex:l11-resolution-limit-reject, ex:l11-resolution-limit-dependent, ex:l11-resolution-limit-numeric-first, ex:l11-resolution-limit-numeric-next, ex:l11-resolution-limit-numeric, ex:l11-resolution-limit-target, ex:l11-resolution-limit-cancel, ex:l11-resolution-limit-failed, ex:l11-resolution-limit-working, ex:l11-resolution-limit-maximum, ex:l11-resolution-limit-compare, ex:l11-reference-fraction ;
+        cd:usesResource ex:l11-heading-resolution-limit, ex:l11-resolution-limit-basis, ex:l11-resolution-limit-choose, ex:l11-resolution-limit-choices, ex:l11-resolution-limit-substitute, ex:l11-resolution-limit-reject, ex:l11-resolution-limit-dependent, ex:l11-resolution-limit-numeric-first, ex:l11-resolution-limit-numeric-next, ex:l11-resolution-limit-numeric, ex:l11-resolution-limit-target, ex:l11-resolution-limit-cancel, ex:l11-resolution-limit-cancel-visual, ex:l11-resolution-limit-failed, ex:l11-resolution-limit-working, ex:l11-resolution-limit-maximum, ex:l11-resolution-limit-compare, ex:l11-reference-fraction ;
         cd:usesScene ex:l11-scene-resolution-limit .
 
     ex:l11-step-ten-factor-reactor a cd:PathStep ;
