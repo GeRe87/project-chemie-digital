@@ -525,28 +525,36 @@
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
         cd:position 7 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-construct-eight-plans-fraction2 .
 
+    ex:l11-item-construct-eight-plans-collapse-two-factor a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 8 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-construct-eight-plans-collapse-two-factor .
+
+    ex:l11-item-construct-eight-plans-partial a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 9 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-construct-eight-plans-partial .
+
     ex:l11-item-construct-eight-plans-alias3 a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 8 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-construct-eight-plans-alias3 .
+        cd:position 10 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-construct-eight-plans-alias3 .
 
     ex:l11-item-construct-eight-plans-fraction3 a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 9 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-construct-eight-plans-fraction3 .
+        cd:position 11 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-construct-eight-plans-fraction3 .
 
     ex:l11-item-construct-eight-plans-interpret a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 10 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-construct-eight-plans-interpret .
+        cd:position 12 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-construct-eight-plans-interpret .
 
     ex:l11-item-construct-eight-plans-merged a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 11 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-construct-eight-plans-merged .
+        cd:position 13 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-construct-eight-plans-merged .
 
     ex:l11-scene-construct-eight-plans a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-construct-eight-plans-heading, ex:l11-item-construct-eight-plans-selection, ex:l11-item-construct-eight-plans-full, ex:l11-item-construct-eight-plans-alias1, ex:l11-item-construct-eight-plans-fraction1, ex:l11-item-construct-eight-plans-alias2, ex:l11-item-construct-eight-plans-fraction2, ex:l11-item-construct-eight-plans-alias3, ex:l11-item-construct-eight-plans-fraction3, ex:l11-item-construct-eight-plans-interpret, ex:l11-item-construct-eight-plans-merged ;
+        cd:hasSceneItem ex:l11-item-construct-eight-plans-heading, ex:l11-item-construct-eight-plans-selection, ex:l11-item-construct-eight-plans-full, ex:l11-item-construct-eight-plans-alias1, ex:l11-item-construct-eight-plans-fraction1, ex:l11-item-construct-eight-plans-alias2, ex:l11-item-construct-eight-plans-fraction2, ex:l11-item-construct-eight-plans-collapse-two-factor, ex:l11-item-construct-eight-plans-partial, ex:l11-item-construct-eight-plans-alias3, ex:l11-item-construct-eight-plans-fraction3, ex:l11-item-construct-eight-plans-interpret, ex:l11-item-construct-eight-plans-merged ;
         cd:hasSource ex:l11-source-teaching ;
-        cd:narration "Calculate the product of A, B and C in each row and keep the eight that match D. The four main-effect columns stay balanced and pairwise orthogonal. Show the intercept and construct the eleven interaction columns. Match the sign patterns in the two-factor terms first, then compare the main effects with the three-factor terms. Each main effect matches its complementary three-factor term, and the intercept matches ABCD. Merge each pair of identical columns and keep both names in the header. Use D and ABC as an example: if both contribute, the reduced plan estimates only the sum of their coefficients."@en ;
+        cd:narration "Calculate the product of A, B and C in each row and keep the eight that match D. The four main-effect columns stay balanced and pairwise orthogonal. Show the intercept and construct the eleven interaction columns. Match the sign patterns in the two-factor terms first. Collapse each of those three pairs to one column and keep both names. With these columns already merged, compare the main effects with the three-factor terms. Each main effect matches its complementary three-factor term, and the intercept matches ABCD. Merge each pair of identical columns and keep both names in the header. Use D and ABC as an example: if both contribute, the reduced plan estimates only the sum of their coefficients."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
 

@@ -641,6 +641,15 @@ body[data-presentation-theme="dark"] figure[data-media-uri$="/uv-caffeine-batch.
   .reveal .slides section[data-authored-stage-scene] .pcd-authored-stage table.data-table[data-component-kind] th[data-table-multiline-label] {
     font-size: .85em;
   }
+  .reveal .slides section[data-authored-stage-scene] .pcd-stage-visual-material
+    > table.data-table[data-component-kind]:has(thead th:nth-child(14)):has(thead th[data-table-multiline-label]) {
+    min-width: 28rem;
+    font-size: .75rem;
+  }
+  .reveal .slides section[data-authored-stage-scene] .pcd-stage-visual-material
+    > table.data-table[data-component-kind]:has(thead th:nth-child(9):last-child) th:nth-child(2)[data-table-multiline-label] {
+    width: 13%;
+  }
 }
 
 

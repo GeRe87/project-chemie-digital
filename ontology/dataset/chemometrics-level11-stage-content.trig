@@ -4009,10 +4009,158 @@
 
   ex:l11-construct-eight-plans-fraction2-r8-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 17 ; cd:body "+1"@en .
 
+  ex:l11-construct-eight-plans-collapse-two-factor a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Keep one column per matched pair**\n\n- Keep both names above the shared sign pattern.\n- The other columns are still separate."@en .
+
+  ex:l11-construct-eight-plans-partial a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Three two-factor pairs become three columns"@en ;
+    cd:hasTableColumn ex:l11-construct-eight-plans-partial-c1, ex:l11-construct-eight-plans-partial-c2, ex:l11-construct-eight-plans-partial-c3, ex:l11-construct-eight-plans-partial-c4, ex:l11-construct-eight-plans-partial-c5, ex:l11-construct-eight-plans-partial-c6, ex:l11-construct-eight-plans-partial-c7, ex:l11-construct-eight-plans-partial-c8, ex:l11-construct-eight-plans-partial-c9, ex:l11-construct-eight-plans-partial-c13, ex:l11-construct-eight-plans-partial-c14, ex:l11-construct-eight-plans-partial-c15, ex:l11-construct-eight-plans-partial-c16, ex:l11-construct-eight-plans-partial-c17 ;
+    cd:hasTableRow ex:l11-construct-eight-plans-partial-r1, ex:l11-construct-eight-plans-partial-r2, ex:l11-construct-eight-plans-partial-r3, ex:l11-construct-eight-plans-partial-r4, ex:l11-construct-eight-plans-partial-r5, ex:l11-construct-eight-plans-partial-r6, ex:l11-construct-eight-plans-partial-r7, ex:l11-construct-eight-plans-partial-r8 .
+  ex:l11-construct-eight-plans-partial-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
+  ex:l11-construct-eight-plans-partial-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "1"@en .
+  ex:l11-construct-eight-plans-partial-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "A"@en .
+  ex:l11-construct-eight-plans-partial-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "B"@en .
+  ex:l11-construct-eight-plans-partial-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "C"@en .
+  ex:l11-construct-eight-plans-partial-c6 a cd:TableColumn ; cd:authoredResource true ; cd:position 6 ; skos:prefLabel "D"@en .
+  ex:l11-construct-eight-plans-partial-c7 a cd:TableColumn ; cd:authoredResource true ; cd:position 7 ; skos:prefLabel "AB\n& CD"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-construct-eight-plans-partial-c8 a cd:TableColumn ; cd:authoredResource true ; cd:position 8 ; skos:prefLabel "AC\n& BD"@en ; cd:tableHighlightGroup 2 .
+  ex:l11-construct-eight-plans-partial-c9 a cd:TableColumn ; cd:authoredResource true ; cd:position 9 ; skos:prefLabel "AD\n& BC"@en ; cd:tableHighlightGroup 3 .
+  ex:l11-construct-eight-plans-partial-c13 a cd:TableColumn ; cd:authoredResource true ; cd:position 10 ; skos:prefLabel "ABC"@en .
+  ex:l11-construct-eight-plans-partial-c14 a cd:TableColumn ; cd:authoredResource true ; cd:position 11 ; skos:prefLabel "ABD"@en .
+  ex:l11-construct-eight-plans-partial-c15 a cd:TableColumn ; cd:authoredResource true ; cd:position 12 ; skos:prefLabel "ACD"@en .
+  ex:l11-construct-eight-plans-partial-c16 a cd:TableColumn ; cd:authoredResource true ; cd:position 13 ; skos:prefLabel "BCD"@en .
+  ex:l11-construct-eight-plans-partial-c17 a cd:TableColumn ; cd:authoredResource true ; cd:position 14 ; skos:prefLabel "ABCD"@en .
+
+  ex:l11-construct-eight-plans-partial-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-construct-eight-plans-partial-r1-c1, ex:l11-construct-eight-plans-partial-r1-c2, ex:l11-construct-eight-plans-partial-r1-c3, ex:l11-construct-eight-plans-partial-r1-c4, ex:l11-construct-eight-plans-partial-r1-c5, ex:l11-construct-eight-plans-partial-r1-c6, ex:l11-construct-eight-plans-partial-r1-c7, ex:l11-construct-eight-plans-partial-r1-c8, ex:l11-construct-eight-plans-partial-r1-c9, ex:l11-construct-eight-plans-partial-r1-c13, ex:l11-construct-eight-plans-partial-r1-c14, ex:l11-construct-eight-plans-partial-r1-c15, ex:l11-construct-eight-plans-partial-r1-c16, ex:l11-construct-eight-plans-partial-r1-c17 .
+  ex:l11-construct-eight-plans-partial-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
+  ex:l11-construct-eight-plans-partial-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "1"@en .
+  ex:l11-construct-eight-plans-partial-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r1-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r1-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r1-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r1-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r1-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r1-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r1-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r1-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r1-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
+
+  ex:l11-construct-eight-plans-partial-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-construct-eight-plans-partial-r2-c1, ex:l11-construct-eight-plans-partial-r2-c2, ex:l11-construct-eight-plans-partial-r2-c3, ex:l11-construct-eight-plans-partial-r2-c4, ex:l11-construct-eight-plans-partial-r2-c5, ex:l11-construct-eight-plans-partial-r2-c6, ex:l11-construct-eight-plans-partial-r2-c7, ex:l11-construct-eight-plans-partial-r2-c8, ex:l11-construct-eight-plans-partial-r2-c9, ex:l11-construct-eight-plans-partial-r2-c13, ex:l11-construct-eight-plans-partial-r2-c14, ex:l11-construct-eight-plans-partial-r2-c15, ex:l11-construct-eight-plans-partial-r2-c16, ex:l11-construct-eight-plans-partial-r2-c17 .
+  ex:l11-construct-eight-plans-partial-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
+  ex:l11-construct-eight-plans-partial-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "1"@en .
+  ex:l11-construct-eight-plans-partial-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r2-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r2-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r2-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r2-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r2-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r2-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r2-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r2-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r2-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
+
+  ex:l11-construct-eight-plans-partial-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-construct-eight-plans-partial-r3-c1, ex:l11-construct-eight-plans-partial-r3-c2, ex:l11-construct-eight-plans-partial-r3-c3, ex:l11-construct-eight-plans-partial-r3-c4, ex:l11-construct-eight-plans-partial-r3-c5, ex:l11-construct-eight-plans-partial-r3-c6, ex:l11-construct-eight-plans-partial-r3-c7, ex:l11-construct-eight-plans-partial-r3-c8, ex:l11-construct-eight-plans-partial-r3-c9, ex:l11-construct-eight-plans-partial-r3-c13, ex:l11-construct-eight-plans-partial-r3-c14, ex:l11-construct-eight-plans-partial-r3-c15, ex:l11-construct-eight-plans-partial-r3-c16, ex:l11-construct-eight-plans-partial-r3-c17 .
+  ex:l11-construct-eight-plans-partial-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "6"@en .
+  ex:l11-construct-eight-plans-partial-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "1"@en .
+  ex:l11-construct-eight-plans-partial-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r3-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r3-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r3-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r3-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r3-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r3-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r3-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r3-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r3-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r3-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
+
+  ex:l11-construct-eight-plans-partial-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-construct-eight-plans-partial-r4-c1, ex:l11-construct-eight-plans-partial-r4-c2, ex:l11-construct-eight-plans-partial-r4-c3, ex:l11-construct-eight-plans-partial-r4-c4, ex:l11-construct-eight-plans-partial-r4-c5, ex:l11-construct-eight-plans-partial-r4-c6, ex:l11-construct-eight-plans-partial-r4-c7, ex:l11-construct-eight-plans-partial-r4-c8, ex:l11-construct-eight-plans-partial-r4-c9, ex:l11-construct-eight-plans-partial-r4-c13, ex:l11-construct-eight-plans-partial-r4-c14, ex:l11-construct-eight-plans-partial-r4-c15, ex:l11-construct-eight-plans-partial-r4-c16, ex:l11-construct-eight-plans-partial-r4-c17 .
+  ex:l11-construct-eight-plans-partial-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "7"@en .
+  ex:l11-construct-eight-plans-partial-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "1"@en .
+  ex:l11-construct-eight-plans-partial-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r4-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r4-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r4-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r4-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r4-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r4-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r4-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r4-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r4-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r4-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
+
+  ex:l11-construct-eight-plans-partial-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-construct-eight-plans-partial-r5-c1, ex:l11-construct-eight-plans-partial-r5-c2, ex:l11-construct-eight-plans-partial-r5-c3, ex:l11-construct-eight-plans-partial-r5-c4, ex:l11-construct-eight-plans-partial-r5-c5, ex:l11-construct-eight-plans-partial-r5-c6, ex:l11-construct-eight-plans-partial-r5-c7, ex:l11-construct-eight-plans-partial-r5-c8, ex:l11-construct-eight-plans-partial-r5-c9, ex:l11-construct-eight-plans-partial-r5-c13, ex:l11-construct-eight-plans-partial-r5-c14, ex:l11-construct-eight-plans-partial-r5-c15, ex:l11-construct-eight-plans-partial-r5-c16, ex:l11-construct-eight-plans-partial-r5-c17 .
+  ex:l11-construct-eight-plans-partial-r5-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "10"@en .
+  ex:l11-construct-eight-plans-partial-r5-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "1"@en .
+  ex:l11-construct-eight-plans-partial-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r5-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r5-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r5-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r5-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r5-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r5-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r5-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r5-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r5-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r5-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r5-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
+
+  ex:l11-construct-eight-plans-partial-r6 a cd:TableRow ; cd:authoredResource true ; cd:position 6 ; cd:hasTableCell ex:l11-construct-eight-plans-partial-r6-c1, ex:l11-construct-eight-plans-partial-r6-c2, ex:l11-construct-eight-plans-partial-r6-c3, ex:l11-construct-eight-plans-partial-r6-c4, ex:l11-construct-eight-plans-partial-r6-c5, ex:l11-construct-eight-plans-partial-r6-c6, ex:l11-construct-eight-plans-partial-r6-c7, ex:l11-construct-eight-plans-partial-r6-c8, ex:l11-construct-eight-plans-partial-r6-c9, ex:l11-construct-eight-plans-partial-r6-c13, ex:l11-construct-eight-plans-partial-r6-c14, ex:l11-construct-eight-plans-partial-r6-c15, ex:l11-construct-eight-plans-partial-r6-c16, ex:l11-construct-eight-plans-partial-r6-c17 .
+  ex:l11-construct-eight-plans-partial-r6-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "11"@en .
+  ex:l11-construct-eight-plans-partial-r6-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "1"@en .
+  ex:l11-construct-eight-plans-partial-r6-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r6-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r6-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r6-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r6-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r6-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r6-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r6-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r6-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r6-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r6-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r6-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
+
+  ex:l11-construct-eight-plans-partial-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-construct-eight-plans-partial-r7-c1, ex:l11-construct-eight-plans-partial-r7-c2, ex:l11-construct-eight-plans-partial-r7-c3, ex:l11-construct-eight-plans-partial-r7-c4, ex:l11-construct-eight-plans-partial-r7-c5, ex:l11-construct-eight-plans-partial-r7-c6, ex:l11-construct-eight-plans-partial-r7-c7, ex:l11-construct-eight-plans-partial-r7-c8, ex:l11-construct-eight-plans-partial-r7-c9, ex:l11-construct-eight-plans-partial-r7-c13, ex:l11-construct-eight-plans-partial-r7-c14, ex:l11-construct-eight-plans-partial-r7-c15, ex:l11-construct-eight-plans-partial-r7-c16, ex:l11-construct-eight-plans-partial-r7-c17 .
+  ex:l11-construct-eight-plans-partial-r7-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "13"@en .
+  ex:l11-construct-eight-plans-partial-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "1"@en .
+  ex:l11-construct-eight-plans-partial-r7-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r7-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r7-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r7-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r7-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r7-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r7-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r7-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r7-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r7-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r7-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-partial-r7-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
+
+  ex:l11-construct-eight-plans-partial-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-construct-eight-plans-partial-r8-c1, ex:l11-construct-eight-plans-partial-r8-c2, ex:l11-construct-eight-plans-partial-r8-c3, ex:l11-construct-eight-plans-partial-r8-c4, ex:l11-construct-eight-plans-partial-r8-c5, ex:l11-construct-eight-plans-partial-r8-c6, ex:l11-construct-eight-plans-partial-r8-c7, ex:l11-construct-eight-plans-partial-r8-c8, ex:l11-construct-eight-plans-partial-r8-c9, ex:l11-construct-eight-plans-partial-r8-c13, ex:l11-construct-eight-plans-partial-r8-c14, ex:l11-construct-eight-plans-partial-r8-c15, ex:l11-construct-eight-plans-partial-r8-c16, ex:l11-construct-eight-plans-partial-r8-c17 .
+  ex:l11-construct-eight-plans-partial-r8-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "16"@en .
+  ex:l11-construct-eight-plans-partial-r8-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "1"@en .
+  ex:l11-construct-eight-plans-partial-r8-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r8-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r8-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r8-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r8-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r8-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r8-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r8-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r8-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r8-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r8-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-partial-r8-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
+
   ex:l11-construct-eight-plans-alias3 a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Match the remaining columns**\n\n- A ↔ BCD · B ↔ ACD · C ↔ ABD · D ↔ ABC\n- The intercept matches ABCD"@en .
 
-  ex:l11-construct-eight-plans-fraction3 a cd:TableDefinition ; cd:authoredResource true ; cd:tableHighlightBrackets true ; skos:prefLabel "Four main effects and all eleven interaction columns"@en ;
-    cd:hasTableColumn ex:l11-construct-eight-plans-fraction3-c1, ex:l11-construct-eight-plans-fraction3-c2, ex:l11-construct-eight-plans-fraction3-c3, ex:l11-construct-eight-plans-fraction3-c4, ex:l11-construct-eight-plans-fraction3-c5, ex:l11-construct-eight-plans-fraction3-c6, ex:l11-construct-eight-plans-fraction3-c7, ex:l11-construct-eight-plans-fraction3-c8, ex:l11-construct-eight-plans-fraction3-c9, ex:l11-construct-eight-plans-fraction3-c10, ex:l11-construct-eight-plans-fraction3-c11, ex:l11-construct-eight-plans-fraction3-c12, ex:l11-construct-eight-plans-fraction3-c13, ex:l11-construct-eight-plans-fraction3-c14, ex:l11-construct-eight-plans-fraction3-c15, ex:l11-construct-eight-plans-fraction3-c16, ex:l11-construct-eight-plans-fraction3-c17 ;
+  ex:l11-construct-eight-plans-fraction3 a cd:TableDefinition ; cd:authoredResource true ; cd:tableHighlightBrackets true ; skos:prefLabel "The remaining matches in the reduced table"@en ;
+    cd:hasTableColumn ex:l11-construct-eight-plans-fraction3-c1, ex:l11-construct-eight-plans-fraction3-c2, ex:l11-construct-eight-plans-fraction3-c3, ex:l11-construct-eight-plans-fraction3-c4, ex:l11-construct-eight-plans-fraction3-c5, ex:l11-construct-eight-plans-fraction3-c6, ex:l11-construct-eight-plans-fraction3-c7, ex:l11-construct-eight-plans-fraction3-c8, ex:l11-construct-eight-plans-fraction3-c9, ex:l11-construct-eight-plans-fraction3-c13, ex:l11-construct-eight-plans-fraction3-c14, ex:l11-construct-eight-plans-fraction3-c15, ex:l11-construct-eight-plans-fraction3-c16, ex:l11-construct-eight-plans-fraction3-c17 ;
     cd:hasTableRow ex:l11-construct-eight-plans-fraction3-r1, ex:l11-construct-eight-plans-fraction3-r2, ex:l11-construct-eight-plans-fraction3-r3, ex:l11-construct-eight-plans-fraction3-r4, ex:l11-construct-eight-plans-fraction3-r5, ex:l11-construct-eight-plans-fraction3-r6, ex:l11-construct-eight-plans-fraction3-r7, ex:l11-construct-eight-plans-fraction3-r8 .
 
   ex:l11-construct-eight-plans-fraction3-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
@@ -4027,29 +4175,23 @@
 
   ex:l11-construct-eight-plans-fraction3-c6 a cd:TableColumn ; cd:authoredResource true ; cd:position 6 ; skos:prefLabel "D"@en ; cd:tableHighlightGroup 1 .
 
-  ex:l11-construct-eight-plans-fraction3-c7 a cd:TableColumn ; cd:authoredResource true ; cd:position 7 ; skos:prefLabel "AB"@en .
+  ex:l11-construct-eight-plans-fraction3-c7 a cd:TableColumn ; cd:authoredResource true ; cd:position 7 ; skos:prefLabel "AB\n& CD"@en .
 
-  ex:l11-construct-eight-plans-fraction3-c8 a cd:TableColumn ; cd:authoredResource true ; cd:position 8 ; skos:prefLabel "AC"@en .
+  ex:l11-construct-eight-plans-fraction3-c8 a cd:TableColumn ; cd:authoredResource true ; cd:position 8 ; skos:prefLabel "AC\n& BD"@en .
 
-  ex:l11-construct-eight-plans-fraction3-c9 a cd:TableColumn ; cd:authoredResource true ; cd:position 9 ; skos:prefLabel "AD"@en .
+  ex:l11-construct-eight-plans-fraction3-c9 a cd:TableColumn ; cd:authoredResource true ; cd:position 9 ; skos:prefLabel "AD\n& BC"@en .
 
-  ex:l11-construct-eight-plans-fraction3-c10 a cd:TableColumn ; cd:authoredResource true ; cd:position 10 ; skos:prefLabel "BC"@en .
+  ex:l11-construct-eight-plans-fraction3-c13 a cd:TableColumn ; cd:authoredResource true ; cd:position 10 ; skos:prefLabel "ABC"@en ; cd:tableHighlightGroup 1 .
 
-  ex:l11-construct-eight-plans-fraction3-c11 a cd:TableColumn ; cd:authoredResource true ; cd:position 11 ; skos:prefLabel "BD"@en .
+  ex:l11-construct-eight-plans-fraction3-c14 a cd:TableColumn ; cd:authoredResource true ; cd:position 11 ; skos:prefLabel "ABD"@en ; cd:tableHighlightGroup 5 .
 
-  ex:l11-construct-eight-plans-fraction3-c12 a cd:TableColumn ; cd:authoredResource true ; cd:position 12 ; skos:prefLabel "CD"@en .
+  ex:l11-construct-eight-plans-fraction3-c15 a cd:TableColumn ; cd:authoredResource true ; cd:position 12 ; skos:prefLabel "ACD"@en ; cd:tableHighlightGroup 4 .
 
-  ex:l11-construct-eight-plans-fraction3-c13 a cd:TableColumn ; cd:authoredResource true ; cd:position 13 ; skos:prefLabel "ABC"@en ; cd:tableHighlightGroup 1 .
+  ex:l11-construct-eight-plans-fraction3-c16 a cd:TableColumn ; cd:authoredResource true ; cd:position 13 ; skos:prefLabel "BCD"@en ; cd:tableHighlightGroup 3 .
 
-  ex:l11-construct-eight-plans-fraction3-c14 a cd:TableColumn ; cd:authoredResource true ; cd:position 14 ; skos:prefLabel "ABD"@en ; cd:tableHighlightGroup 5 .
+  ex:l11-construct-eight-plans-fraction3-c17 a cd:TableColumn ; cd:authoredResource true ; cd:position 14 ; skos:prefLabel "ABCD"@en ; cd:tableHighlightGroup 2 .
 
-  ex:l11-construct-eight-plans-fraction3-c15 a cd:TableColumn ; cd:authoredResource true ; cd:position 15 ; skos:prefLabel "ACD"@en ; cd:tableHighlightGroup 4 .
-
-  ex:l11-construct-eight-plans-fraction3-c16 a cd:TableColumn ; cd:authoredResource true ; cd:position 16 ; skos:prefLabel "BCD"@en ; cd:tableHighlightGroup 3 .
-
-  ex:l11-construct-eight-plans-fraction3-c17 a cd:TableColumn ; cd:authoredResource true ; cd:position 17 ; skos:prefLabel "ABCD"@en ; cd:tableHighlightGroup 2 .
-
-  ex:l11-construct-eight-plans-fraction3-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-construct-eight-plans-fraction3-r1-c1, ex:l11-construct-eight-plans-fraction3-r1-c2, ex:l11-construct-eight-plans-fraction3-r1-c3, ex:l11-construct-eight-plans-fraction3-r1-c4, ex:l11-construct-eight-plans-fraction3-r1-c5, ex:l11-construct-eight-plans-fraction3-r1-c6, ex:l11-construct-eight-plans-fraction3-r1-c7, ex:l11-construct-eight-plans-fraction3-r1-c8, ex:l11-construct-eight-plans-fraction3-r1-c9, ex:l11-construct-eight-plans-fraction3-r1-c10, ex:l11-construct-eight-plans-fraction3-r1-c11, ex:l11-construct-eight-plans-fraction3-r1-c12, ex:l11-construct-eight-plans-fraction3-r1-c13, ex:l11-construct-eight-plans-fraction3-r1-c14, ex:l11-construct-eight-plans-fraction3-r1-c15, ex:l11-construct-eight-plans-fraction3-r1-c16, ex:l11-construct-eight-plans-fraction3-r1-c17 .
+  ex:l11-construct-eight-plans-fraction3-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-construct-eight-plans-fraction3-r1-c1, ex:l11-construct-eight-plans-fraction3-r1-c2, ex:l11-construct-eight-plans-fraction3-r1-c3, ex:l11-construct-eight-plans-fraction3-r1-c4, ex:l11-construct-eight-plans-fraction3-r1-c5, ex:l11-construct-eight-plans-fraction3-r1-c6, ex:l11-construct-eight-plans-fraction3-r1-c7, ex:l11-construct-eight-plans-fraction3-r1-c8, ex:l11-construct-eight-plans-fraction3-r1-c9, ex:l11-construct-eight-plans-fraction3-r1-c13, ex:l11-construct-eight-plans-fraction3-r1-c14, ex:l11-construct-eight-plans-fraction3-r1-c15, ex:l11-construct-eight-plans-fraction3-r1-c16, ex:l11-construct-eight-plans-fraction3-r1-c17 .
 
   ex:l11-construct-eight-plans-fraction3-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
 
@@ -4069,23 +4211,17 @@
 
   ex:l11-construct-eight-plans-fraction3-r1-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r1-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r1-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r1-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r1-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r1-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r1-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r1-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r1-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r1-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r1-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r1-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 15 ; cd:body "−1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r1-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 16 ; cd:body "−1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r1-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 17 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-construct-eight-plans-fraction3-r2-c1, ex:l11-construct-eight-plans-fraction3-r2-c2, ex:l11-construct-eight-plans-fraction3-r2-c3, ex:l11-construct-eight-plans-fraction3-r2-c4, ex:l11-construct-eight-plans-fraction3-r2-c5, ex:l11-construct-eight-plans-fraction3-r2-c6, ex:l11-construct-eight-plans-fraction3-r2-c7, ex:l11-construct-eight-plans-fraction3-r2-c8, ex:l11-construct-eight-plans-fraction3-r2-c9, ex:l11-construct-eight-plans-fraction3-r2-c10, ex:l11-construct-eight-plans-fraction3-r2-c11, ex:l11-construct-eight-plans-fraction3-r2-c12, ex:l11-construct-eight-plans-fraction3-r2-c13, ex:l11-construct-eight-plans-fraction3-r2-c14, ex:l11-construct-eight-plans-fraction3-r2-c15, ex:l11-construct-eight-plans-fraction3-r2-c16, ex:l11-construct-eight-plans-fraction3-r2-c17 .
+  ex:l11-construct-eight-plans-fraction3-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-construct-eight-plans-fraction3-r2-c1, ex:l11-construct-eight-plans-fraction3-r2-c2, ex:l11-construct-eight-plans-fraction3-r2-c3, ex:l11-construct-eight-plans-fraction3-r2-c4, ex:l11-construct-eight-plans-fraction3-r2-c5, ex:l11-construct-eight-plans-fraction3-r2-c6, ex:l11-construct-eight-plans-fraction3-r2-c7, ex:l11-construct-eight-plans-fraction3-r2-c8, ex:l11-construct-eight-plans-fraction3-r2-c9, ex:l11-construct-eight-plans-fraction3-r2-c13, ex:l11-construct-eight-plans-fraction3-r2-c14, ex:l11-construct-eight-plans-fraction3-r2-c15, ex:l11-construct-eight-plans-fraction3-r2-c16, ex:l11-construct-eight-plans-fraction3-r2-c17 .
 
   ex:l11-construct-eight-plans-fraction3-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
 
@@ -4105,23 +4241,17 @@
 
   ex:l11-construct-eight-plans-fraction3-r2-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r2-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r2-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r2-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r2-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r2-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r2-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r2-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r2-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r2-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r2-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r2-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 15 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r2-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 16 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r2-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 17 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-construct-eight-plans-fraction3-r3-c1, ex:l11-construct-eight-plans-fraction3-r3-c2, ex:l11-construct-eight-plans-fraction3-r3-c3, ex:l11-construct-eight-plans-fraction3-r3-c4, ex:l11-construct-eight-plans-fraction3-r3-c5, ex:l11-construct-eight-plans-fraction3-r3-c6, ex:l11-construct-eight-plans-fraction3-r3-c7, ex:l11-construct-eight-plans-fraction3-r3-c8, ex:l11-construct-eight-plans-fraction3-r3-c9, ex:l11-construct-eight-plans-fraction3-r3-c10, ex:l11-construct-eight-plans-fraction3-r3-c11, ex:l11-construct-eight-plans-fraction3-r3-c12, ex:l11-construct-eight-plans-fraction3-r3-c13, ex:l11-construct-eight-plans-fraction3-r3-c14, ex:l11-construct-eight-plans-fraction3-r3-c15, ex:l11-construct-eight-plans-fraction3-r3-c16, ex:l11-construct-eight-plans-fraction3-r3-c17 .
+  ex:l11-construct-eight-plans-fraction3-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-construct-eight-plans-fraction3-r3-c1, ex:l11-construct-eight-plans-fraction3-r3-c2, ex:l11-construct-eight-plans-fraction3-r3-c3, ex:l11-construct-eight-plans-fraction3-r3-c4, ex:l11-construct-eight-plans-fraction3-r3-c5, ex:l11-construct-eight-plans-fraction3-r3-c6, ex:l11-construct-eight-plans-fraction3-r3-c7, ex:l11-construct-eight-plans-fraction3-r3-c8, ex:l11-construct-eight-plans-fraction3-r3-c9, ex:l11-construct-eight-plans-fraction3-r3-c13, ex:l11-construct-eight-plans-fraction3-r3-c14, ex:l11-construct-eight-plans-fraction3-r3-c15, ex:l11-construct-eight-plans-fraction3-r3-c16, ex:l11-construct-eight-plans-fraction3-r3-c17 .
 
   ex:l11-construct-eight-plans-fraction3-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "6"@en .
 
@@ -4141,23 +4271,17 @@
 
   ex:l11-construct-eight-plans-fraction3-r3-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r3-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r3-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r3-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r3-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r3-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r3-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r3-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r3-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r3-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r3-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r3-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 15 ; cd:body "−1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r3-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 16 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r3-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 17 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-construct-eight-plans-fraction3-r4-c1, ex:l11-construct-eight-plans-fraction3-r4-c2, ex:l11-construct-eight-plans-fraction3-r4-c3, ex:l11-construct-eight-plans-fraction3-r4-c4, ex:l11-construct-eight-plans-fraction3-r4-c5, ex:l11-construct-eight-plans-fraction3-r4-c6, ex:l11-construct-eight-plans-fraction3-r4-c7, ex:l11-construct-eight-plans-fraction3-r4-c8, ex:l11-construct-eight-plans-fraction3-r4-c9, ex:l11-construct-eight-plans-fraction3-r4-c10, ex:l11-construct-eight-plans-fraction3-r4-c11, ex:l11-construct-eight-plans-fraction3-r4-c12, ex:l11-construct-eight-plans-fraction3-r4-c13, ex:l11-construct-eight-plans-fraction3-r4-c14, ex:l11-construct-eight-plans-fraction3-r4-c15, ex:l11-construct-eight-plans-fraction3-r4-c16, ex:l11-construct-eight-plans-fraction3-r4-c17 .
+  ex:l11-construct-eight-plans-fraction3-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-construct-eight-plans-fraction3-r4-c1, ex:l11-construct-eight-plans-fraction3-r4-c2, ex:l11-construct-eight-plans-fraction3-r4-c3, ex:l11-construct-eight-plans-fraction3-r4-c4, ex:l11-construct-eight-plans-fraction3-r4-c5, ex:l11-construct-eight-plans-fraction3-r4-c6, ex:l11-construct-eight-plans-fraction3-r4-c7, ex:l11-construct-eight-plans-fraction3-r4-c8, ex:l11-construct-eight-plans-fraction3-r4-c9, ex:l11-construct-eight-plans-fraction3-r4-c13, ex:l11-construct-eight-plans-fraction3-r4-c14, ex:l11-construct-eight-plans-fraction3-r4-c15, ex:l11-construct-eight-plans-fraction3-r4-c16, ex:l11-construct-eight-plans-fraction3-r4-c17 .
 
   ex:l11-construct-eight-plans-fraction3-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "7"@en .
 
@@ -4177,23 +4301,17 @@
 
   ex:l11-construct-eight-plans-fraction3-r4-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r4-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r4-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r4-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r4-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r4-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r4-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r4-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r4-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r4-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r4-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r4-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 15 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r4-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 16 ; cd:body "−1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r4-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 17 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-construct-eight-plans-fraction3-r5-c1, ex:l11-construct-eight-plans-fraction3-r5-c2, ex:l11-construct-eight-plans-fraction3-r5-c3, ex:l11-construct-eight-plans-fraction3-r5-c4, ex:l11-construct-eight-plans-fraction3-r5-c5, ex:l11-construct-eight-plans-fraction3-r5-c6, ex:l11-construct-eight-plans-fraction3-r5-c7, ex:l11-construct-eight-plans-fraction3-r5-c8, ex:l11-construct-eight-plans-fraction3-r5-c9, ex:l11-construct-eight-plans-fraction3-r5-c10, ex:l11-construct-eight-plans-fraction3-r5-c11, ex:l11-construct-eight-plans-fraction3-r5-c12, ex:l11-construct-eight-plans-fraction3-r5-c13, ex:l11-construct-eight-plans-fraction3-r5-c14, ex:l11-construct-eight-plans-fraction3-r5-c15, ex:l11-construct-eight-plans-fraction3-r5-c16, ex:l11-construct-eight-plans-fraction3-r5-c17 .
+  ex:l11-construct-eight-plans-fraction3-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-construct-eight-plans-fraction3-r5-c1, ex:l11-construct-eight-plans-fraction3-r5-c2, ex:l11-construct-eight-plans-fraction3-r5-c3, ex:l11-construct-eight-plans-fraction3-r5-c4, ex:l11-construct-eight-plans-fraction3-r5-c5, ex:l11-construct-eight-plans-fraction3-r5-c6, ex:l11-construct-eight-plans-fraction3-r5-c7, ex:l11-construct-eight-plans-fraction3-r5-c8, ex:l11-construct-eight-plans-fraction3-r5-c9, ex:l11-construct-eight-plans-fraction3-r5-c13, ex:l11-construct-eight-plans-fraction3-r5-c14, ex:l11-construct-eight-plans-fraction3-r5-c15, ex:l11-construct-eight-plans-fraction3-r5-c16, ex:l11-construct-eight-plans-fraction3-r5-c17 .
 
   ex:l11-construct-eight-plans-fraction3-r5-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "10"@en .
 
@@ -4213,23 +4331,17 @@
 
   ex:l11-construct-eight-plans-fraction3-r5-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r5-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r5-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r5-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r5-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r5-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r5-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r5-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r5-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r5-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r5-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r5-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 15 ; cd:body "−1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r5-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 16 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r5-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 17 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r6 a cd:TableRow ; cd:authoredResource true ; cd:position 6 ; cd:hasTableCell ex:l11-construct-eight-plans-fraction3-r6-c1, ex:l11-construct-eight-plans-fraction3-r6-c2, ex:l11-construct-eight-plans-fraction3-r6-c3, ex:l11-construct-eight-plans-fraction3-r6-c4, ex:l11-construct-eight-plans-fraction3-r6-c5, ex:l11-construct-eight-plans-fraction3-r6-c6, ex:l11-construct-eight-plans-fraction3-r6-c7, ex:l11-construct-eight-plans-fraction3-r6-c8, ex:l11-construct-eight-plans-fraction3-r6-c9, ex:l11-construct-eight-plans-fraction3-r6-c10, ex:l11-construct-eight-plans-fraction3-r6-c11, ex:l11-construct-eight-plans-fraction3-r6-c12, ex:l11-construct-eight-plans-fraction3-r6-c13, ex:l11-construct-eight-plans-fraction3-r6-c14, ex:l11-construct-eight-plans-fraction3-r6-c15, ex:l11-construct-eight-plans-fraction3-r6-c16, ex:l11-construct-eight-plans-fraction3-r6-c17 .
+  ex:l11-construct-eight-plans-fraction3-r6 a cd:TableRow ; cd:authoredResource true ; cd:position 6 ; cd:hasTableCell ex:l11-construct-eight-plans-fraction3-r6-c1, ex:l11-construct-eight-plans-fraction3-r6-c2, ex:l11-construct-eight-plans-fraction3-r6-c3, ex:l11-construct-eight-plans-fraction3-r6-c4, ex:l11-construct-eight-plans-fraction3-r6-c5, ex:l11-construct-eight-plans-fraction3-r6-c6, ex:l11-construct-eight-plans-fraction3-r6-c7, ex:l11-construct-eight-plans-fraction3-r6-c8, ex:l11-construct-eight-plans-fraction3-r6-c9, ex:l11-construct-eight-plans-fraction3-r6-c13, ex:l11-construct-eight-plans-fraction3-r6-c14, ex:l11-construct-eight-plans-fraction3-r6-c15, ex:l11-construct-eight-plans-fraction3-r6-c16, ex:l11-construct-eight-plans-fraction3-r6-c17 .
 
   ex:l11-construct-eight-plans-fraction3-r6-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "11"@en .
 
@@ -4249,23 +4361,17 @@
 
   ex:l11-construct-eight-plans-fraction3-r6-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r6-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r6-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r6-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r6-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r6-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r6-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r6-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r6-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r6-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r6-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r6-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 15 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r6-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 16 ; cd:body "−1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r6-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 17 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-construct-eight-plans-fraction3-r7-c1, ex:l11-construct-eight-plans-fraction3-r7-c2, ex:l11-construct-eight-plans-fraction3-r7-c3, ex:l11-construct-eight-plans-fraction3-r7-c4, ex:l11-construct-eight-plans-fraction3-r7-c5, ex:l11-construct-eight-plans-fraction3-r7-c6, ex:l11-construct-eight-plans-fraction3-r7-c7, ex:l11-construct-eight-plans-fraction3-r7-c8, ex:l11-construct-eight-plans-fraction3-r7-c9, ex:l11-construct-eight-plans-fraction3-r7-c10, ex:l11-construct-eight-plans-fraction3-r7-c11, ex:l11-construct-eight-plans-fraction3-r7-c12, ex:l11-construct-eight-plans-fraction3-r7-c13, ex:l11-construct-eight-plans-fraction3-r7-c14, ex:l11-construct-eight-plans-fraction3-r7-c15, ex:l11-construct-eight-plans-fraction3-r7-c16, ex:l11-construct-eight-plans-fraction3-r7-c17 .
+  ex:l11-construct-eight-plans-fraction3-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-construct-eight-plans-fraction3-r7-c1, ex:l11-construct-eight-plans-fraction3-r7-c2, ex:l11-construct-eight-plans-fraction3-r7-c3, ex:l11-construct-eight-plans-fraction3-r7-c4, ex:l11-construct-eight-plans-fraction3-r7-c5, ex:l11-construct-eight-plans-fraction3-r7-c6, ex:l11-construct-eight-plans-fraction3-r7-c7, ex:l11-construct-eight-plans-fraction3-r7-c8, ex:l11-construct-eight-plans-fraction3-r7-c9, ex:l11-construct-eight-plans-fraction3-r7-c13, ex:l11-construct-eight-plans-fraction3-r7-c14, ex:l11-construct-eight-plans-fraction3-r7-c15, ex:l11-construct-eight-plans-fraction3-r7-c16, ex:l11-construct-eight-plans-fraction3-r7-c17 .
 
   ex:l11-construct-eight-plans-fraction3-r7-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "13"@en .
 
@@ -4285,23 +4391,17 @@
 
   ex:l11-construct-eight-plans-fraction3-r7-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r7-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r7-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r7-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-construct-eight-plans-fraction3-r7-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r7-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r7-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r7-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r7-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "−1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r7-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r7-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r7-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 15 ; cd:body "−1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r7-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 16 ; cd:body "−1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r7-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 17 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-construct-eight-plans-fraction3-r8-c1, ex:l11-construct-eight-plans-fraction3-r8-c2, ex:l11-construct-eight-plans-fraction3-r8-c3, ex:l11-construct-eight-plans-fraction3-r8-c4, ex:l11-construct-eight-plans-fraction3-r8-c5, ex:l11-construct-eight-plans-fraction3-r8-c6, ex:l11-construct-eight-plans-fraction3-r8-c7, ex:l11-construct-eight-plans-fraction3-r8-c8, ex:l11-construct-eight-plans-fraction3-r8-c9, ex:l11-construct-eight-plans-fraction3-r8-c10, ex:l11-construct-eight-plans-fraction3-r8-c11, ex:l11-construct-eight-plans-fraction3-r8-c12, ex:l11-construct-eight-plans-fraction3-r8-c13, ex:l11-construct-eight-plans-fraction3-r8-c14, ex:l11-construct-eight-plans-fraction3-r8-c15, ex:l11-construct-eight-plans-fraction3-r8-c16, ex:l11-construct-eight-plans-fraction3-r8-c17 .
+  ex:l11-construct-eight-plans-fraction3-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-construct-eight-plans-fraction3-r8-c1, ex:l11-construct-eight-plans-fraction3-r8-c2, ex:l11-construct-eight-plans-fraction3-r8-c3, ex:l11-construct-eight-plans-fraction3-r8-c4, ex:l11-construct-eight-plans-fraction3-r8-c5, ex:l11-construct-eight-plans-fraction3-r8-c6, ex:l11-construct-eight-plans-fraction3-r8-c7, ex:l11-construct-eight-plans-fraction3-r8-c8, ex:l11-construct-eight-plans-fraction3-r8-c9, ex:l11-construct-eight-plans-fraction3-r8-c13, ex:l11-construct-eight-plans-fraction3-r8-c14, ex:l11-construct-eight-plans-fraction3-r8-c15, ex:l11-construct-eight-plans-fraction3-r8-c16, ex:l11-construct-eight-plans-fraction3-r8-c17 .
 
   ex:l11-construct-eight-plans-fraction3-r8-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "16"@en .
 
@@ -4321,21 +4421,15 @@
 
   ex:l11-construct-eight-plans-fraction3-r8-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r8-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r8-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r8-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r8-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r8-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r8-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r8-c13 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r8-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 13 ; cd:body "+1"@en .
 
-  ex:l11-construct-eight-plans-fraction3-r8-c14 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r8-c15 a cd:TableCell ; cd:authoredResource true ; cd:position 15 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r8-c16 a cd:TableCell ; cd:authoredResource true ; cd:position 16 ; cd:body "+1"@en .
-
-  ex:l11-construct-eight-plans-fraction3-r8-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 17 ; cd:body "+1"@en .
+  ex:l11-construct-eight-plans-fraction3-r8-c17 a cd:TableCell ; cd:authoredResource true ; cd:position 14 ; cd:body "+1"@en .
 
   ex:l11-construct-eight-plans-interpret a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**One column per alias pair**\n\n- A fit can estimate only the sum of the coefficients for D and ABC"@en .
 
