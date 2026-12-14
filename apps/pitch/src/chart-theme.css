@@ -8,11 +8,11 @@
   --pcd-chart-text: #233c48;
   --pcd-chart-surface: #f7fbfc;
   --pcd-chart-shadow: color-mix(in srgb, #31586a 18%, transparent);
-  --pcd-chart-series-1: #4d91ad;
-  --pcd-chart-series-2: #61a488;
-  --pcd-chart-series-3: #8178b5;
-  --pcd-chart-series-4: #c98262;
-  --pcd-chart-series-5: #c7a94f;
+  --pcd-chart-series-1: var(--pcd-series-teal);
+  --pcd-chart-series-2: var(--pcd-series-green);
+  --pcd-chart-series-3: var(--pcd-series-violet);
+  --pcd-chart-series-4: var(--pcd-series-orange);
+  --pcd-chart-series-5: var(--pcd-series-gold);
 }
 
 /* Neutral diagrams follow the same light/dark tokens as the lecture surface. */
@@ -38,11 +38,6 @@ body[data-diagram-theme="eco-city"] {
   --pcd-chart-text: #083c49;
   --pcd-chart-surface: color-mix(in srgb, #eafafb 94%, transparent);
   --pcd-chart-shadow: rgb(3 73 86 / 0.18);
-  --pcd-chart-series-1: #4ebde1;
-  --pcd-chart-series-2: #5bcf9c;
-  --pcd-chart-series-3: #8e79dd;
-  --pcd-chart-series-4: #f49a69;
-  --pcd-chart-series-5: #f1c75e;
 }
 
 body[data-diagram-theme="eco-city"][data-presentation-theme="dark"] {
@@ -55,11 +50,6 @@ body[data-diagram-theme="eco-city"][data-presentation-theme="dark"] {
   --pcd-chart-text: #e8feff;
   --pcd-chart-surface: color-mix(in srgb, #0a2434 92%, transparent);
   --pcd-chart-shadow: rgb(34 224 235 / 0.20);
-  --pcd-chart-series-1: #54d8ff;
-  --pcd-chart-series-2: #5ce6ae;
-  --pcd-chart-series-3: #a48cff;
-  --pcd-chart-series-4: #ff9f78;
-  --pcd-chart-series-5: #ffd56b;
 }
 
 .retro-neon-chart-window {

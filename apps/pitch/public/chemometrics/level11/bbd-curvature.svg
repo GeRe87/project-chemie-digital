@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 392">
+  <title>Two candidate responses with the same low and high values</title>
+  <rect x="3" y="3" width="634" height="386" rx="22" fill="#f3f6ff" stroke="#a4b3ce" stroke-width="2"/>
+  <path d="M92 44V321H584" fill="none" stroke="#405478" stroke-width="3"/>
+  <path d="M140 255L535 125" fill="none" stroke="#6c45c4" stroke-width="6" stroke-dasharray="14 12" stroke-linecap="round"/>
+  <path d="M140 255Q337.5 -46 535 125" fill="none" stroke="#00799a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M337.5 72V321" stroke="#405478" stroke-width="2" opacity=".58" stroke-dasharray="6 8"/>
+  <circle cx="337.5" cy="190" r="8" fill="#f3f6ff" stroke="#6c45c4" stroke-width="4"/>
+  <circle cx="337.5" cy="72" r="9" fill="#f3f6ff" stroke="#00799a" stroke-width="4"/>
+  <circle cx="140" cy="255" r="9" fill="#152e4e"/><circle cx="535" cy="125" r="9" fill="#152e4e"/>
+  <g fill="#20375a" font-family="system-ui, sans-serif" font-size="24" font-weight="650" text-anchor="middle"><text x="140" y="357">−1</text><text x="337.5" y="357">0</text><text x="535" y="357">+1</text></g>
+</svg>

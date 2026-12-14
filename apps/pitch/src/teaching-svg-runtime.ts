@@ -105,7 +105,8 @@ export async function mountTeachingSvgMedia(root: ParentNode): Promise<() => voi
     const url = new URL(resolvePublicAssetUrl(uri), window.location.href);
     if (url.origin !== window.location.origin) continue;
     try {
-      const response = await fetch(url.href, { credentials: "omit", redirect: "error" });
+      // Private previews require the same session for SVGs as for the page.
+      const response = await fetch(url.href, { credentials: "same-origin", redirect: "error" });
       if (!response.ok) throw new Error("Local SVG unavailable");
       const text = await response.text();
       if (text.length > 200_000) throw new Error("SVG exceeds drawing budget");

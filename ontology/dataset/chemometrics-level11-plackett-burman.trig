@@ -1,0 +1,473 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/knowledge/level11-plackett-burman> {
+  ex:l11-ten-factor-compare-heading a cd:Interpretation ; cd:authoredResource true ; skos:prefLabel "Which plan answers our reactor question?"@en ; cd:body "Which plan answers our reactor question?"@en .
+  ex:l11-ten-factor-compare-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Same ten factors, three goals**\n\n- Start with the effects you need to separate.\n- All three plans add the same three centre runs."@en .
+  ex:l11-ten-factor-compare-table a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Three regular fractions for the caffeine reactor"@en ;
+    cd:hasTableColumn ex:l11-ten-factor-compare-table-c1, ex:l11-ten-factor-compare-table-c2, ex:l11-ten-factor-compare-table-c3 ;
+    cd:hasTableRow ex:l11-ten-factor-compare-table-r1, ex:l11-ten-factor-compare-table-r2, ex:l11-ten-factor-compare-table-r3 .
+  ex:l11-ten-factor-compare-table-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Resolution"@en .
+  ex:l11-ten-factor-compare-table-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "What can we separate?"@en .
+  ex:l11-ten-factor-compare-table-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Corner + centre runs"@en .
+  ex:l11-ten-factor-compare-table-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-ten-factor-compare-table-r1-c1, ex:l11-ten-factor-compare-table-r1-c2, ex:l11-ten-factor-compare-table-r1-c3 .
+  ex:l11-ten-factor-compare-table-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "III"@en .
+  ex:l11-ten-factor-compare-table-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "Main effects from each other. Assume small two-factor interactions."@en .
+  ex:l11-ten-factor-compare-table-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "16 + 3 = 19"@en .
+  ex:l11-ten-factor-compare-table-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-ten-factor-compare-table-r2-c1, ex:l11-ten-factor-compare-table-r2-c2, ex:l11-ten-factor-compare-table-r2-c3 .
+  ex:l11-ten-factor-compare-table-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "IV"@en .
+  ex:l11-ten-factor-compare-table-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "Main effects from two-factor interactions. Some pairs of interactions overlap."@en .
+  ex:l11-ten-factor-compare-table-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "32 + 3 = 35"@en .
+  ex:l11-ten-factor-compare-table-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-ten-factor-compare-table-r3-c1, ex:l11-ten-factor-compare-table-r3-c2, ex:l11-ten-factor-compare-table-r3-c3 .
+  ex:l11-ten-factor-compare-table-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "V"@en .
+  ex:l11-ten-factor-compare-table-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "All main effects and two-factor interactions from one another."@en .
+  ex:l11-ten-factor-compare-table-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "128 + 3 = 131"@en .
+  ex:l11-pb-intro-heading a cd:Interpretation ; cd:authoredResource true ;
+    skos:prefLabel "Plackett–Burman designs"@en ; cd:body "Plackett–Burman designs"@en .
+  ex:l11-pb-intro-line a cd:Interpretation ; cd:authoredResource true ;
+    cd:body "Screen ten reactor settings with a published design."@en .
+
+  ex:l11-pb-principle-heading a cd:Interpretation ; cd:authoredResource true ; skos:prefLabel "Plackett–Burman screening"@en ; cd:body "Plackett–Burman screening"@en .
+
+  ex:l11-pb-pair-plus-plus a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Both factors high**\n\n- Find the rows where both selected columns show +1."@en .
+  ex:l11-pb-pair-plus-minus a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**First factor high, second low**\n\n- Find +1 in the first selected column and −1 in the second."@en .
+  ex:l11-pb-pair-minus-plus a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**First factor low, second high**\n\n- Find −1 in the first selected column and +1 in the second."@en .
+  ex:l11-pb-pair-minus-minus a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Both factors low**\n\n- Find the rows where both selected columns show −1."@en .
+  ex:l11-pb-pair-all-balanced a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**The same balance for every pair**\n\n- Choose any two factors. Each of the four combinations occurs exactly three times."@en .
+  ex:l11-pb-matrix-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Resolution III screening in twelve runs**\n\n- These designs pack many factors into the same runs. Every high–low pair occurs three times here.\n- They use published patterns for particular run counts and factor capacities. Interactions can partly overlap main effects."@en .
+  ex:l11-pb-matrix-table a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Complete template · 12 runs and 11 factor columns"@en ;
+    cd:hasTableColumn ex:l11-pb-matrix-table-c1, ex:l11-pb-matrix-table-c2, ex:l11-pb-matrix-table-c3, ex:l11-pb-matrix-table-c4, ex:l11-pb-matrix-table-c5, ex:l11-pb-matrix-table-c6, ex:l11-pb-matrix-table-c7, ex:l11-pb-matrix-table-c8, ex:l11-pb-matrix-table-c9, ex:l11-pb-matrix-table-c10, ex:l11-pb-matrix-table-c11, ex:l11-pb-matrix-table-c12 ; cd:hasTableRow ex:l11-pb-matrix-table-r1, ex:l11-pb-matrix-table-r2, ex:l11-pb-matrix-table-r3, ex:l11-pb-matrix-table-r4, ex:l11-pb-matrix-table-r5, ex:l11-pb-matrix-table-r6, ex:l11-pb-matrix-table-r7, ex:l11-pb-matrix-table-r8, ex:l11-pb-matrix-table-r9, ex:l11-pb-matrix-table-r10, ex:l11-pb-matrix-table-r11, ex:l11-pb-matrix-table-r12 .
+  ex:l11-pb-matrix-table-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
+  ex:l11-pb-matrix-table-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "A"@en .
+  ex:l11-pb-matrix-table-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "B"@en .
+  ex:l11-pb-matrix-table-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "C"@en .
+  ex:l11-pb-matrix-table-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "D"@en .
+  ex:l11-pb-matrix-table-c6 a cd:TableColumn ; cd:authoredResource true ; cd:position 6 ; skos:prefLabel "E"@en .
+  ex:l11-pb-matrix-table-c7 a cd:TableColumn ; cd:authoredResource true ; cd:position 7 ; skos:prefLabel "F"@en .
+  ex:l11-pb-matrix-table-c8 a cd:TableColumn ; cd:authoredResource true ; cd:position 8 ; skos:prefLabel "G"@en .
+  ex:l11-pb-matrix-table-c9 a cd:TableColumn ; cd:authoredResource true ; cd:position 9 ; skos:prefLabel "H"@en .
+  ex:l11-pb-matrix-table-c10 a cd:TableColumn ; cd:authoredResource true ; cd:position 10 ; skos:prefLabel "I"@en .
+  ex:l11-pb-matrix-table-c11 a cd:TableColumn ; cd:authoredResource true ; cd:position 11 ; skos:prefLabel "J"@en .
+  ex:l11-pb-matrix-table-c12 a cd:TableColumn ; cd:authoredResource true ; cd:position 12 ; skos:prefLabel "K"@en .
+  ex:l11-pb-matrix-table-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-pb-matrix-table-r1-c1, ex:l11-pb-matrix-table-r1-c2, ex:l11-pb-matrix-table-r1-c3, ex:l11-pb-matrix-table-r1-c4, ex:l11-pb-matrix-table-r1-c5, ex:l11-pb-matrix-table-r1-c6, ex:l11-pb-matrix-table-r1-c7, ex:l11-pb-matrix-table-r1-c8, ex:l11-pb-matrix-table-r1-c9, ex:l11-pb-matrix-table-r1-c10, ex:l11-pb-matrix-table-r1-c11, ex:l11-pb-matrix-table-r1-c12 .
+  ex:l11-pb-matrix-table-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
+  ex:l11-pb-matrix-table-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r1-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r1-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r1-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r1-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r1-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r1-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r1-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-pb-matrix-table-r2-c1, ex:l11-pb-matrix-table-r2-c2, ex:l11-pb-matrix-table-r2-c3, ex:l11-pb-matrix-table-r2-c4, ex:l11-pb-matrix-table-r2-c5, ex:l11-pb-matrix-table-r2-c6, ex:l11-pb-matrix-table-r2-c7, ex:l11-pb-matrix-table-r2-c8, ex:l11-pb-matrix-table-r2-c9, ex:l11-pb-matrix-table-r2-c10, ex:l11-pb-matrix-table-r2-c11, ex:l11-pb-matrix-table-r2-c12 .
+  ex:l11-pb-matrix-table-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "2"@en .
+  ex:l11-pb-matrix-table-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r2-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r2-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r2-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r2-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r2-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r2-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r2-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-pb-matrix-table-r3-c1, ex:l11-pb-matrix-table-r3-c2, ex:l11-pb-matrix-table-r3-c3, ex:l11-pb-matrix-table-r3-c4, ex:l11-pb-matrix-table-r3-c5, ex:l11-pb-matrix-table-r3-c6, ex:l11-pb-matrix-table-r3-c7, ex:l11-pb-matrix-table-r3-c8, ex:l11-pb-matrix-table-r3-c9, ex:l11-pb-matrix-table-r3-c10, ex:l11-pb-matrix-table-r3-c11, ex:l11-pb-matrix-table-r3-c12 .
+  ex:l11-pb-matrix-table-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3"@en .
+  ex:l11-pb-matrix-table-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r3-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r3-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r3-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r3-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r3-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r3-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r3-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r3-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-pb-matrix-table-r4-c1, ex:l11-pb-matrix-table-r4-c2, ex:l11-pb-matrix-table-r4-c3, ex:l11-pb-matrix-table-r4-c4, ex:l11-pb-matrix-table-r4-c5, ex:l11-pb-matrix-table-r4-c6, ex:l11-pb-matrix-table-r4-c7, ex:l11-pb-matrix-table-r4-c8, ex:l11-pb-matrix-table-r4-c9, ex:l11-pb-matrix-table-r4-c10, ex:l11-pb-matrix-table-r4-c11, ex:l11-pb-matrix-table-r4-c12 .
+  ex:l11-pb-matrix-table-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
+  ex:l11-pb-matrix-table-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r4-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r4-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r4-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r4-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r4-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r4-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r4-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r4-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-pb-matrix-table-r5-c1, ex:l11-pb-matrix-table-r5-c2, ex:l11-pb-matrix-table-r5-c3, ex:l11-pb-matrix-table-r5-c4, ex:l11-pb-matrix-table-r5-c5, ex:l11-pb-matrix-table-r5-c6, ex:l11-pb-matrix-table-r5-c7, ex:l11-pb-matrix-table-r5-c8, ex:l11-pb-matrix-table-r5-c9, ex:l11-pb-matrix-table-r5-c10, ex:l11-pb-matrix-table-r5-c11, ex:l11-pb-matrix-table-r5-c12 .
+  ex:l11-pb-matrix-table-r5-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5"@en .
+  ex:l11-pb-matrix-table-r5-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r5-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r5-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r5-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r5-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r5-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r5-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r5-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r5-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r5-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r6 a cd:TableRow ; cd:authoredResource true ; cd:position 6 ; cd:hasTableCell ex:l11-pb-matrix-table-r6-c1, ex:l11-pb-matrix-table-r6-c2, ex:l11-pb-matrix-table-r6-c3, ex:l11-pb-matrix-table-r6-c4, ex:l11-pb-matrix-table-r6-c5, ex:l11-pb-matrix-table-r6-c6, ex:l11-pb-matrix-table-r6-c7, ex:l11-pb-matrix-table-r6-c8, ex:l11-pb-matrix-table-r6-c9, ex:l11-pb-matrix-table-r6-c10, ex:l11-pb-matrix-table-r6-c11, ex:l11-pb-matrix-table-r6-c12 .
+  ex:l11-pb-matrix-table-r6-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "6"@en .
+  ex:l11-pb-matrix-table-r6-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r6-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r6-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r6-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r6-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r6-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r6-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r6-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r6-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r6-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r6-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-pb-matrix-table-r7-c1, ex:l11-pb-matrix-table-r7-c2, ex:l11-pb-matrix-table-r7-c3, ex:l11-pb-matrix-table-r7-c4, ex:l11-pb-matrix-table-r7-c5, ex:l11-pb-matrix-table-r7-c6, ex:l11-pb-matrix-table-r7-c7, ex:l11-pb-matrix-table-r7-c8, ex:l11-pb-matrix-table-r7-c9, ex:l11-pb-matrix-table-r7-c10, ex:l11-pb-matrix-table-r7-c11, ex:l11-pb-matrix-table-r7-c12 .
+  ex:l11-pb-matrix-table-r7-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "7"@en .
+  ex:l11-pb-matrix-table-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r7-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r7-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r7-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r7-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r7-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r7-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r7-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r7-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r7-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r7-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-pb-matrix-table-r8-c1, ex:l11-pb-matrix-table-r8-c2, ex:l11-pb-matrix-table-r8-c3, ex:l11-pb-matrix-table-r8-c4, ex:l11-pb-matrix-table-r8-c5, ex:l11-pb-matrix-table-r8-c6, ex:l11-pb-matrix-table-r8-c7, ex:l11-pb-matrix-table-r8-c8, ex:l11-pb-matrix-table-r8-c9, ex:l11-pb-matrix-table-r8-c10, ex:l11-pb-matrix-table-r8-c11, ex:l11-pb-matrix-table-r8-c12 .
+  ex:l11-pb-matrix-table-r8-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "8"@en .
+  ex:l11-pb-matrix-table-r8-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r8-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r8-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r8-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r8-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r8-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r8-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r8-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r8-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r8-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r8-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r9 a cd:TableRow ; cd:authoredResource true ; cd:position 9 ; cd:hasTableCell ex:l11-pb-matrix-table-r9-c1, ex:l11-pb-matrix-table-r9-c2, ex:l11-pb-matrix-table-r9-c3, ex:l11-pb-matrix-table-r9-c4, ex:l11-pb-matrix-table-r9-c5, ex:l11-pb-matrix-table-r9-c6, ex:l11-pb-matrix-table-r9-c7, ex:l11-pb-matrix-table-r9-c8, ex:l11-pb-matrix-table-r9-c9, ex:l11-pb-matrix-table-r9-c10, ex:l11-pb-matrix-table-r9-c11, ex:l11-pb-matrix-table-r9-c12 .
+  ex:l11-pb-matrix-table-r9-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "9"@en .
+  ex:l11-pb-matrix-table-r9-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r9-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r9-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r9-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r9-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r9-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r9-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r9-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r9-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r9-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r9-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r10 a cd:TableRow ; cd:authoredResource true ; cd:position 10 ; cd:hasTableCell ex:l11-pb-matrix-table-r10-c1, ex:l11-pb-matrix-table-r10-c2, ex:l11-pb-matrix-table-r10-c3, ex:l11-pb-matrix-table-r10-c4, ex:l11-pb-matrix-table-r10-c5, ex:l11-pb-matrix-table-r10-c6, ex:l11-pb-matrix-table-r10-c7, ex:l11-pb-matrix-table-r10-c8, ex:l11-pb-matrix-table-r10-c9, ex:l11-pb-matrix-table-r10-c10, ex:l11-pb-matrix-table-r10-c11, ex:l11-pb-matrix-table-r10-c12 .
+  ex:l11-pb-matrix-table-r10-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "10"@en .
+  ex:l11-pb-matrix-table-r10-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r10-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r10-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r10-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r10-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r10-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r10-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r10-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r10-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r10-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r10-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r11 a cd:TableRow ; cd:authoredResource true ; cd:position 11 ; cd:hasTableCell ex:l11-pb-matrix-table-r11-c1, ex:l11-pb-matrix-table-r11-c2, ex:l11-pb-matrix-table-r11-c3, ex:l11-pb-matrix-table-r11-c4, ex:l11-pb-matrix-table-r11-c5, ex:l11-pb-matrix-table-r11-c6, ex:l11-pb-matrix-table-r11-c7, ex:l11-pb-matrix-table-r11-c8, ex:l11-pb-matrix-table-r11-c9, ex:l11-pb-matrix-table-r11-c10, ex:l11-pb-matrix-table-r11-c11, ex:l11-pb-matrix-table-r11-c12 .
+  ex:l11-pb-matrix-table-r11-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "11"@en .
+  ex:l11-pb-matrix-table-r11-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r11-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r11-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r11-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r11-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r11-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r11-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r11-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r11-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r11-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r11-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "−1"@en .
+  ex:l11-pb-matrix-table-r12 a cd:TableRow ; cd:authoredResource true ; cd:position 12 ; cd:hasTableCell ex:l11-pb-matrix-table-r12-c1, ex:l11-pb-matrix-table-r12-c2, ex:l11-pb-matrix-table-r12-c3, ex:l11-pb-matrix-table-r12-c4, ex:l11-pb-matrix-table-r12-c5, ex:l11-pb-matrix-table-r12-c6, ex:l11-pb-matrix-table-r12-c7, ex:l11-pb-matrix-table-r12-c8, ex:l11-pb-matrix-table-r12-c9, ex:l11-pb-matrix-table-r12-c10, ex:l11-pb-matrix-table-r12-c11, ex:l11-pb-matrix-table-r12-c12 .
+  ex:l11-pb-matrix-table-r12-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "12"@en .
+  ex:l11-pb-matrix-table-r12-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r12-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r12-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r12-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r12-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r12-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r12-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r12-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r12-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r12-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-pb-matrix-table-r12-c12 a cd:TableCell ; cd:authoredResource true ; cd:position 12 ; cd:body "+1"@en .
+
+  ex:l11-pb-reactor-heading a cd:Interpretation ; cd:authoredResource true ; skos:prefLabel "How do we screen the caffeine reactor?"@en ; cd:body "How do we screen the caffeine reactor?"@en .
+  ex:l11-pb-assign-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Map the ten reactor settings to A–J**\n\n- Use the 12-run template and leave K unused.\n- Run 1 starts with low UV (2 mW/cm²), high peroxide (9 mg/L) and short exposure (5 min)."@en .
+  ex:l11-pb-assign-table a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Factor codes for the 12-run plan"@en ;
+    cd:hasTableColumn ex:l11-pb-assign-table-c1, ex:l11-pb-assign-table-c2 ;
+    cd:hasTableRow ex:l11-pb-assign-table-r1, ex:l11-pb-assign-table-r2, ex:l11-pb-assign-table-r3, ex:l11-pb-assign-table-r4 .
+  ex:l11-pb-assign-table-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Reactor settings"@en .
+  ex:l11-pb-assign-table-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Columns"@en .
+  ex:l11-pb-assign-table-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-pb-assign-table-r1-c1, ex:l11-pb-assign-table-r1-c2 .
+  ex:l11-pb-assign-table-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Treatment"@en .
+  ex:l11-pb-assign-table-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "A UV irradiance · B H₂O₂ dose · C Exposure time · D Initial pH"@en .
+  ex:l11-pb-assign-table-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-pb-assign-table-r2-c1, ex:l11-pb-assign-table-r2-c2 .
+  ex:l11-pb-assign-table-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Water composition"@en .
+  ex:l11-pb-assign-table-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "E Bicarbonate · F Chloride · G Dissolved organic carbon"@en .
+  ex:l11-pb-assign-table-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-pb-assign-table-r3-c1, ex:l11-pb-assign-table-r3-c2 .
+  ex:l11-pb-assign-table-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Batch conditions"@en .
+  ex:l11-pb-assign-table-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "H Water temperature · I Stirring speed · J Initial caffeine"@en .
+  ex:l11-pb-assign-table-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-pb-assign-table-r4-c1, ex:l11-pb-assign-table-r4-c2 .
+  ex:l11-pb-assign-table-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Unused pattern"@en .
+  ex:l11-pb-assign-table-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "K · no setting assigned"@en .
+  ex:l11-pb-plan-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**12 screening runs + 3 centre runs**\n\n- −1 is low, +1 is high, and 0 is the midpoint. The centre runs are independent batches.\n- Randomise the order and measure caffeine removal."@en .
+  ex:l11-pb-plan-table a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Caffeine reactor · 15-run Plackett–Burman plan"@en ;
+    cd:hasTableColumn ex:l11-pb-plan-table-c1, ex:l11-pb-plan-table-c2, ex:l11-pb-plan-table-c3, ex:l11-pb-plan-table-c4, ex:l11-pb-plan-table-c5, ex:l11-pb-plan-table-c6, ex:l11-pb-plan-table-c7, ex:l11-pb-plan-table-c8, ex:l11-pb-plan-table-c9, ex:l11-pb-plan-table-c10, ex:l11-pb-plan-table-c11 ;
+    cd:hasTableRow ex:l11-pb-plan-table-r1, ex:l11-pb-plan-table-r2, ex:l11-pb-plan-table-r3, ex:l11-pb-plan-table-r4, ex:l11-pb-plan-table-r5, ex:l11-pb-plan-table-r6, ex:l11-pb-plan-table-r7, ex:l11-pb-plan-table-r8, ex:l11-pb-plan-table-r9, ex:l11-pb-plan-table-r10, ex:l11-pb-plan-table-r11, ex:l11-pb-plan-table-r12, ex:l11-pb-plan-table-r13, ex:l11-pb-plan-table-r14, ex:l11-pb-plan-table-r15 .
+  ex:l11-pb-plan-table-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
+  ex:l11-pb-plan-table-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "A"@en .
+  ex:l11-pb-plan-table-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "B"@en .
+  ex:l11-pb-plan-table-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "C"@en .
+  ex:l11-pb-plan-table-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "D"@en .
+  ex:l11-pb-plan-table-c6 a cd:TableColumn ; cd:authoredResource true ; cd:position 6 ; skos:prefLabel "E"@en .
+  ex:l11-pb-plan-table-c7 a cd:TableColumn ; cd:authoredResource true ; cd:position 7 ; skos:prefLabel "F"@en .
+  ex:l11-pb-plan-table-c8 a cd:TableColumn ; cd:authoredResource true ; cd:position 8 ; skos:prefLabel "G"@en .
+  ex:l11-pb-plan-table-c9 a cd:TableColumn ; cd:authoredResource true ; cd:position 9 ; skos:prefLabel "H"@en .
+  ex:l11-pb-plan-table-c10 a cd:TableColumn ; cd:authoredResource true ; cd:position 10 ; skos:prefLabel "I"@en .
+  ex:l11-pb-plan-table-c11 a cd:TableColumn ; cd:authoredResource true ; cd:position 11 ; skos:prefLabel "J"@en .
+  ex:l11-pb-plan-table-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-pb-plan-table-r1-c1, ex:l11-pb-plan-table-r1-c2, ex:l11-pb-plan-table-r1-c3, ex:l11-pb-plan-table-r1-c4, ex:l11-pb-plan-table-r1-c5, ex:l11-pb-plan-table-r1-c6, ex:l11-pb-plan-table-r1-c7, ex:l11-pb-plan-table-r1-c8, ex:l11-pb-plan-table-r1-c9, ex:l11-pb-plan-table-r1-c10, ex:l11-pb-plan-table-r1-c11 .
+  ex:l11-pb-plan-table-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
+  ex:l11-pb-plan-table-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r1-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r1-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r1-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r1-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r1-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r1-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-pb-plan-table-r2-c1, ex:l11-pb-plan-table-r2-c2, ex:l11-pb-plan-table-r2-c3, ex:l11-pb-plan-table-r2-c4, ex:l11-pb-plan-table-r2-c5, ex:l11-pb-plan-table-r2-c6, ex:l11-pb-plan-table-r2-c7, ex:l11-pb-plan-table-r2-c8, ex:l11-pb-plan-table-r2-c9, ex:l11-pb-plan-table-r2-c10, ex:l11-pb-plan-table-r2-c11 .
+  ex:l11-pb-plan-table-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "2"@en .
+  ex:l11-pb-plan-table-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r2-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r2-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r2-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r2-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r2-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r2-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-pb-plan-table-r3-c1, ex:l11-pb-plan-table-r3-c2, ex:l11-pb-plan-table-r3-c3, ex:l11-pb-plan-table-r3-c4, ex:l11-pb-plan-table-r3-c5, ex:l11-pb-plan-table-r3-c6, ex:l11-pb-plan-table-r3-c7, ex:l11-pb-plan-table-r3-c8, ex:l11-pb-plan-table-r3-c9, ex:l11-pb-plan-table-r3-c10, ex:l11-pb-plan-table-r3-c11 .
+  ex:l11-pb-plan-table-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3"@en .
+  ex:l11-pb-plan-table-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r3-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r3-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r3-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r3-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r3-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r3-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r3-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-pb-plan-table-r4-c1, ex:l11-pb-plan-table-r4-c2, ex:l11-pb-plan-table-r4-c3, ex:l11-pb-plan-table-r4-c4, ex:l11-pb-plan-table-r4-c5, ex:l11-pb-plan-table-r4-c6, ex:l11-pb-plan-table-r4-c7, ex:l11-pb-plan-table-r4-c8, ex:l11-pb-plan-table-r4-c9, ex:l11-pb-plan-table-r4-c10, ex:l11-pb-plan-table-r4-c11 .
+  ex:l11-pb-plan-table-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
+  ex:l11-pb-plan-table-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r4-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r4-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r4-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r4-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r4-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r4-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r4-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-pb-plan-table-r5-c1, ex:l11-pb-plan-table-r5-c2, ex:l11-pb-plan-table-r5-c3, ex:l11-pb-plan-table-r5-c4, ex:l11-pb-plan-table-r5-c5, ex:l11-pb-plan-table-r5-c6, ex:l11-pb-plan-table-r5-c7, ex:l11-pb-plan-table-r5-c8, ex:l11-pb-plan-table-r5-c9, ex:l11-pb-plan-table-r5-c10, ex:l11-pb-plan-table-r5-c11 .
+  ex:l11-pb-plan-table-r5-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5"@en .
+  ex:l11-pb-plan-table-r5-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r5-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r5-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r5-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r5-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r5-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r5-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r5-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r5-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r6 a cd:TableRow ; cd:authoredResource true ; cd:position 6 ; cd:hasTableCell ex:l11-pb-plan-table-r6-c1, ex:l11-pb-plan-table-r6-c2, ex:l11-pb-plan-table-r6-c3, ex:l11-pb-plan-table-r6-c4, ex:l11-pb-plan-table-r6-c5, ex:l11-pb-plan-table-r6-c6, ex:l11-pb-plan-table-r6-c7, ex:l11-pb-plan-table-r6-c8, ex:l11-pb-plan-table-r6-c9, ex:l11-pb-plan-table-r6-c10, ex:l11-pb-plan-table-r6-c11 .
+  ex:l11-pb-plan-table-r6-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "6"@en .
+  ex:l11-pb-plan-table-r6-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r6-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r6-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r6-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r6-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r6-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r6-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r6-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r6-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r6-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-pb-plan-table-r7-c1, ex:l11-pb-plan-table-r7-c2, ex:l11-pb-plan-table-r7-c3, ex:l11-pb-plan-table-r7-c4, ex:l11-pb-plan-table-r7-c5, ex:l11-pb-plan-table-r7-c6, ex:l11-pb-plan-table-r7-c7, ex:l11-pb-plan-table-r7-c8, ex:l11-pb-plan-table-r7-c9, ex:l11-pb-plan-table-r7-c10, ex:l11-pb-plan-table-r7-c11 .
+  ex:l11-pb-plan-table-r7-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "7"@en .
+  ex:l11-pb-plan-table-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r7-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r7-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r7-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r7-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r7-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r7-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r7-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r7-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r7-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-pb-plan-table-r8-c1, ex:l11-pb-plan-table-r8-c2, ex:l11-pb-plan-table-r8-c3, ex:l11-pb-plan-table-r8-c4, ex:l11-pb-plan-table-r8-c5, ex:l11-pb-plan-table-r8-c6, ex:l11-pb-plan-table-r8-c7, ex:l11-pb-plan-table-r8-c8, ex:l11-pb-plan-table-r8-c9, ex:l11-pb-plan-table-r8-c10, ex:l11-pb-plan-table-r8-c11 .
+  ex:l11-pb-plan-table-r8-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "8"@en .
+  ex:l11-pb-plan-table-r8-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r8-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r8-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r8-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r8-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r8-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r8-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r8-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r8-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r8-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r9 a cd:TableRow ; cd:authoredResource true ; cd:position 9 ; cd:hasTableCell ex:l11-pb-plan-table-r9-c1, ex:l11-pb-plan-table-r9-c2, ex:l11-pb-plan-table-r9-c3, ex:l11-pb-plan-table-r9-c4, ex:l11-pb-plan-table-r9-c5, ex:l11-pb-plan-table-r9-c6, ex:l11-pb-plan-table-r9-c7, ex:l11-pb-plan-table-r9-c8, ex:l11-pb-plan-table-r9-c9, ex:l11-pb-plan-table-r9-c10, ex:l11-pb-plan-table-r9-c11 .
+  ex:l11-pb-plan-table-r9-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "9"@en .
+  ex:l11-pb-plan-table-r9-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r9-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r9-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r9-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r9-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r9-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r9-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r9-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r9-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r9-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r10 a cd:TableRow ; cd:authoredResource true ; cd:position 10 ; cd:hasTableCell ex:l11-pb-plan-table-r10-c1, ex:l11-pb-plan-table-r10-c2, ex:l11-pb-plan-table-r10-c3, ex:l11-pb-plan-table-r10-c4, ex:l11-pb-plan-table-r10-c5, ex:l11-pb-plan-table-r10-c6, ex:l11-pb-plan-table-r10-c7, ex:l11-pb-plan-table-r10-c8, ex:l11-pb-plan-table-r10-c9, ex:l11-pb-plan-table-r10-c10, ex:l11-pb-plan-table-r10-c11 .
+  ex:l11-pb-plan-table-r10-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "10"@en .
+  ex:l11-pb-plan-table-r10-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r10-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r10-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r10-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r10-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r10-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r10-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r10-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r10-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r10-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r11 a cd:TableRow ; cd:authoredResource true ; cd:position 11 ; cd:hasTableCell ex:l11-pb-plan-table-r11-c1, ex:l11-pb-plan-table-r11-c2, ex:l11-pb-plan-table-r11-c3, ex:l11-pb-plan-table-r11-c4, ex:l11-pb-plan-table-r11-c5, ex:l11-pb-plan-table-r11-c6, ex:l11-pb-plan-table-r11-c7, ex:l11-pb-plan-table-r11-c8, ex:l11-pb-plan-table-r11-c9, ex:l11-pb-plan-table-r11-c10, ex:l11-pb-plan-table-r11-c11 .
+  ex:l11-pb-plan-table-r11-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "11"@en .
+  ex:l11-pb-plan-table-r11-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r11-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r11-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r11-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r11-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r11-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r11-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r11-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r11-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r11-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-pb-plan-table-r12 a cd:TableRow ; cd:authoredResource true ; cd:position 12 ; cd:hasTableCell ex:l11-pb-plan-table-r12-c1, ex:l11-pb-plan-table-r12-c2, ex:l11-pb-plan-table-r12-c3, ex:l11-pb-plan-table-r12-c4, ex:l11-pb-plan-table-r12-c5, ex:l11-pb-plan-table-r12-c6, ex:l11-pb-plan-table-r12-c7, ex:l11-pb-plan-table-r12-c8, ex:l11-pb-plan-table-r12-c9, ex:l11-pb-plan-table-r12-c10, ex:l11-pb-plan-table-r12-c11 .
+  ex:l11-pb-plan-table-r12-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "12"@en .
+  ex:l11-pb-plan-table-r12-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r12-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r12-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r12-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r12-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r12-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r12-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r12-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r12-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r12-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-pb-plan-table-r13 a cd:TableRow ; cd:authoredResource true ; cd:position 13 ; cd:hasTableCell ex:l11-pb-plan-table-r13-c1, ex:l11-pb-plan-table-r13-c2, ex:l11-pb-plan-table-r13-c3, ex:l11-pb-plan-table-r13-c4, ex:l11-pb-plan-table-r13-c5, ex:l11-pb-plan-table-r13-c6, ex:l11-pb-plan-table-r13-c7, ex:l11-pb-plan-table-r13-c8, ex:l11-pb-plan-table-r13-c9, ex:l11-pb-plan-table-r13-c10, ex:l11-pb-plan-table-r13-c11 .
+  ex:l11-pb-plan-table-r13-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "13"@en .
+  ex:l11-pb-plan-table-r13-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r13-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r13-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r13-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r13-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r13-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r13-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r13-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r13-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r13-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r14 a cd:TableRow ; cd:authoredResource true ; cd:position 14 ; cd:hasTableCell ex:l11-pb-plan-table-r14-c1, ex:l11-pb-plan-table-r14-c2, ex:l11-pb-plan-table-r14-c3, ex:l11-pb-plan-table-r14-c4, ex:l11-pb-plan-table-r14-c5, ex:l11-pb-plan-table-r14-c6, ex:l11-pb-plan-table-r14-c7, ex:l11-pb-plan-table-r14-c8, ex:l11-pb-plan-table-r14-c9, ex:l11-pb-plan-table-r14-c10, ex:l11-pb-plan-table-r14-c11 .
+  ex:l11-pb-plan-table-r14-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "14"@en .
+  ex:l11-pb-plan-table-r14-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r14-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r14-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r14-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r14-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r14-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r14-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r14-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r14-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r14-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r15 a cd:TableRow ; cd:authoredResource true ; cd:position 15 ; cd:hasTableCell ex:l11-pb-plan-table-r15-c1, ex:l11-pb-plan-table-r15-c2, ex:l11-pb-plan-table-r15-c3, ex:l11-pb-plan-table-r15-c4, ex:l11-pb-plan-table-r15-c5, ex:l11-pb-plan-table-r15-c6, ex:l11-pb-plan-table-r15-c7, ex:l11-pb-plan-table-r15-c8, ex:l11-pb-plan-table-r15-c9, ex:l11-pb-plan-table-r15-c10, ex:l11-pb-plan-table-r15-c11 .
+  ex:l11-pb-plan-table-r15-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "15"@en .
+  ex:l11-pb-plan-table-r15-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r15-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r15-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r15-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r15-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r15-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r15-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r15-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r15-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "0"@en .
+  ex:l11-pb-plan-table-r15-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "0"@en .
+  ex:l11-reference-pb a cd:MediaAsset ; cd:authoredResource true ;
+    cd:alternativeText "NIST/SEMATECH on Plackett–Burman designs"@en ; cd:hasSource ex:l11-source-pb ;
+    cd:mediaType "text/html" ; cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section3/pri335.htm"^^xsd:anyURI .
+  ex:l11-source-pb a cd:Source ; cd:authoredResource true ;
+    dct:creator "NIST/SEMATECH" ; dct:identifier "l11-nist-plackett-burman" ;
+    dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri335.htm> ; dct:title "Plackett–Burman designs"@en ;
+    cd:supportsResource ex:l11-scene-pb-intro, ex:l11-scene-pb-principle, ex:l11-scene-pb-reactor, ex:l11-reference-pb .
+  ex:l11-pb-catalog-heading a cd:Interpretation ; cd:authoredResource true ; skos:prefLabel "Plackett–Burman templates"@en ; cd:body "Plackett–Burman templates"@en .
+  ex:l11-pb-catalog-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Pick the run count before assigning factors**\n\n- Use a published sign matrix. The number of runs is a multiple of four.\n- An N-run pattern has N − 1 factor columns. Assign your factors to those columns and leave spare columns unused."@en .
+  ex:l11-pb-catalog-table a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Three tabulated sign matrices"@en ;
+    cd:hasTableColumn ex:l11-pb-catalog-table-c1, ex:l11-pb-catalog-table-c2, ex:l11-pb-catalog-table-c3 ; cd:hasTableRow ex:l11-pb-catalog-table-r1, ex:l11-pb-catalog-table-r2, ex:l11-pb-catalog-table-r3 .
+  ex:l11-pb-catalog-table-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Runs"@en .
+  ex:l11-pb-catalog-table-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Available factor columns"@en .
+  ex:l11-pb-catalog-table-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "NIST file"@en .
+  ex:l11-pb-catalog-table-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-pb-catalog-table-r1-c1, ex:l11-pb-catalog-table-r1-c2, ex:l11-pb-catalog-table-r1-c3 .
+  ex:l11-pb-catalog-table-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "12"@en .
+  ex:l11-pb-catalog-table-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "11"@en .
+  ex:l11-pb-catalog-table-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "PB12.DAT"@en .
+  ex:l11-pb-catalog-table-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-pb-catalog-table-r2-c1, ex:l11-pb-catalog-table-r2-c2, ex:l11-pb-catalog-table-r2-c3 .
+  ex:l11-pb-catalog-table-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "20"@en .
+  ex:l11-pb-catalog-table-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "19"@en .
+  ex:l11-pb-catalog-table-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "PB20.DAT"@en .
+  ex:l11-pb-catalog-table-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-pb-catalog-table-r3-c1, ex:l11-pb-catalog-table-r3-c2, ex:l11-pb-catalog-table-r3-c3 .
+  ex:l11-pb-catalog-table-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "24"@en .
+  ex:l11-pb-catalog-table-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "23"@en .
+  ex:l11-pb-catalog-table-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "PB24.DAT"@en .
+  ex:l11-reference-pb12 a cd:MediaAsset ; cd:authoredResource true ;
+    cd:alternativeText "NIST Dataplot · PB12.DAT"@en ; cd:hasSource ex:l11-source-pb12 ;
+    cd:mediaType "text/html" ; cd:uri "https://www.itl.nist.gov/div898/software/dataplot/dex/PB12.DAT"^^xsd:anyURI .
+  ex:l11-source-pb12 a cd:Source ; cd:authoredResource true ;
+    dct:creator "NIST" ; dct:identifier "l11-nist-pb12-matrix" ;
+    dct:source <https://www.itl.nist.gov/div898/software/dataplot/dex/PB12.DAT> ; dct:title "Dataplot Plackett–Burman 12-run design"@en ;
+    cd:supportsResource ex:l11-scene-pb-catalog, ex:l11-reference-pb12 .
+  ex:l11-reference-pb20 a cd:MediaAsset ; cd:authoredResource true ;
+    cd:alternativeText "NIST Dataplot · PB20.DAT"@en ; cd:hasSource ex:l11-source-pb20 ;
+    cd:mediaType "text/html" ; cd:uri "https://www.itl.nist.gov/div898/software/dataplot/dex/PB20.DAT"^^xsd:anyURI .
+  ex:l11-source-pb20 a cd:Source ; cd:authoredResource true ;
+    dct:creator "NIST" ; dct:identifier "l11-nist-pb20-matrix" ;
+    dct:source <https://www.itl.nist.gov/div898/software/dataplot/dex/PB20.DAT> ; dct:title "Dataplot Plackett–Burman 20-run design"@en ;
+    cd:supportsResource ex:l11-scene-pb-catalog, ex:l11-reference-pb20 .
+  ex:l11-reference-pb24 a cd:MediaAsset ; cd:authoredResource true ;
+    cd:alternativeText "NIST Dataplot · PB24.DAT"@en ; cd:hasSource ex:l11-source-pb24 ;
+    cd:mediaType "text/html" ; cd:uri "https://www.itl.nist.gov/div898/software/dataplot/dex/PB24.DAT"^^xsd:anyURI .
+  ex:l11-source-pb24 a cd:Source ; cd:authoredResource true ;
+    dct:creator "NIST" ; dct:identifier "l11-nist-pb24-matrix" ;
+    dct:source <https://www.itl.nist.gov/div898/software/dataplot/dex/PB24.DAT> ; dct:title "Dataplot Plackett–Burman 24-run design"@en ;
+    cd:supportsResource ex:l11-scene-pb-catalog, ex:l11-reference-pb24 .
+}

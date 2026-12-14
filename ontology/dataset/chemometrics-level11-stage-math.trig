@@ -5,6 +5,238 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://w3id.org/project-chemie-digital/graph/mathematics/level11-stage-math> {
+  ex:l11-ten-factor-iii-generator-count a cd:MathExpression ; cd:authoredResource true ; cd:latex "\\begin{gathered}k=b+m\\quad\\Longrightarrow\\quad m=k-b\\\\ k=10\\quad\\Longrightarrow\\quad m=10-b\\end{gathered}" ; cd:body "Count the factors that need a generator."@en ; dct:hasPart ex:l11-ten-factor-iii-generator-count-legend ; cd:hasSymbol ex:l11-ten-factor-iii-generator-count-symbol1, ex:l11-ten-factor-iii-generator-count-symbol2, ex:l11-ten-factor-iii-generator-count-symbol3, ex:l11-ten-factor-iii-generator-count-symbol4, ex:l11-ten-factor-iii-generator-count-symbol5 .
+
+  ex:l11-ten-factor-iii-generator-count-legend a cd:DefinitionList ; cd:authoredResource true ; cd:hasDefinitionListEntry ex:l11-ten-factor-iii-generator-count-entry1, ex:l11-ten-factor-iii-generator-count-entry2, ex:l11-ten-factor-iii-generator-count-entry3, ex:l11-ten-factor-iii-generator-count-entry4, ex:l11-ten-factor-iii-generator-count-entry5 .
+
+  ex:l11-ten-factor-iii-generator-count-symbol1 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "m" ; cd:symbol "m" ; cd:body "Number of generators, one per added factor."@en .
+
+  ex:l11-ten-factor-iii-generator-count-entry1 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-generator-count-symbol1 ; skos:prefLabel "m"@en ; cd:position 1 ; cd:body "Number of generators, one per added factor."@en .
+
+  ex:l11-ten-factor-iii-generator-count-symbol2 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "k" ; cd:symbol "k" ; cd:body "Total number of factors in the design. Here k is ten."@en .
+
+  ex:l11-ten-factor-iii-generator-count-entry2 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-generator-count-symbol2 ; skos:prefLabel "k"@en ; cd:position 2 ; cd:body "Total number of factors in the design. Here k is ten."@en .
+
+  ex:l11-ten-factor-iii-generator-count-symbol3 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b" ; cd:symbol "b" ; cd:body "Number of base factors whose low and high levels vary independently."@en .
+
+  ex:l11-ten-factor-iii-generator-count-entry3 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-generator-count-symbol3 ; skos:prefLabel "b"@en ; cd:position 3 ; cd:body "Number of base factors whose low and high levels vary independently."@en .
+
+  ex:l11-ten-factor-iii-generator-count-symbol4 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "=" ; cd:symbol "=" ; cd:body "Equals states equality. Plus adds the two parts. The arrow shows the rearrangement."@en .
+
+  ex:l11-ten-factor-iii-generator-count-entry4 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-generator-count-symbol4 ; skos:prefLabel "="@en ; cd:position 4 ; cd:body "Equals states equality. Plus adds the two parts. The arrow shows the rearrangement."@en .
+
+  ex:l11-ten-factor-iii-generator-count-symbol5 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "−" ; cd:symbol "−" ; cd:body "Subtract the base factors from the total."@en .
+
+  ex:l11-ten-factor-iii-generator-count-entry5 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-generator-count-symbol5 ; skos:prefLabel "−"@en ; cd:position 5 ; cd:body "Subtract the base factors from the total."@en .
+
+  ex:l11-ten-factor-iii-distinct-pairs a cd:MathExpression ; cd:authoredResource true ; cd:latex "\\begin{gathered}P=\\frac{b\\times(b-1)}{2}\\\\ P\\ge m=10-b\\end{gathered}" ; cd:body "Count unordered pairs of different base factors."@en ; dct:hasPart ex:l11-ten-factor-iii-distinct-pairs-legend ; cd:hasSymbol ex:l11-ten-factor-iii-distinct-pairs-symbol1, ex:l11-ten-factor-iii-distinct-pairs-symbol2, ex:l11-ten-factor-iii-distinct-pairs-symbol3, ex:l11-ten-factor-iii-distinct-pairs-symbol4, ex:l11-ten-factor-iii-distinct-pairs-symbol5, ex:l11-ten-factor-iii-distinct-pairs-symbol6 .
+
+  ex:l11-ten-factor-iii-distinct-pairs-legend a cd:DefinitionList ; cd:authoredResource true ; cd:hasDefinitionListEntry ex:l11-ten-factor-iii-distinct-pairs-entry1, ex:l11-ten-factor-iii-distinct-pairs-entry2, ex:l11-ten-factor-iii-distinct-pairs-entry3, ex:l11-ten-factor-iii-distinct-pairs-entry4, ex:l11-ten-factor-iii-distinct-pairs-entry5, ex:l11-ten-factor-iii-distinct-pairs-entry6 .
+
+  ex:l11-ten-factor-iii-distinct-pairs-symbol1 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "P" ; cd:symbol "P" ; cd:body "Number of distinct pairs available as generator products."@en .
+
+  ex:l11-ten-factor-iii-distinct-pairs-entry1 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-distinct-pairs-symbol1 ; skos:prefLabel "P"@en ; cd:position 1 ; cd:body "Number of distinct pairs available as generator products."@en .
+
+  ex:l11-ten-factor-iii-distinct-pairs-symbol2 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b" ; cd:symbol "b" ; cd:body "Number of base factors."@en .
+
+  ex:l11-ten-factor-iii-distinct-pairs-entry2 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-distinct-pairs-symbol2 ; skos:prefLabel "b"@en ; cd:position 2 ; cd:body "Number of base factors."@en .
+
+  ex:l11-ten-factor-iii-distinct-pairs-symbol3 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b − 1" ; cd:symbol "b − 1" ; cd:body "Number of other base factors each factor can pair with."@en .
+
+  ex:l11-ten-factor-iii-distinct-pairs-entry3 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-distinct-pairs-symbol3 ; skos:prefLabel "b − 1"@en ; cd:position 3 ; cd:body "Number of other base factors each factor can pair with."@en .
+
+  ex:l11-ten-factor-iii-distinct-pairs-symbol4 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "2" ; cd:symbol "2" ; cd:body "Each pair is counted twice before division. Divide by two."@en .
+
+  ex:l11-ten-factor-iii-distinct-pairs-entry4 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-distinct-pairs-symbol4 ; skos:prefLabel "2"@en ; cd:position 4 ; cd:body "Each pair is counted twice before division. Divide by two."@en .
+
+  ex:l11-ten-factor-iii-distinct-pairs-symbol5 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "Arithmetic" ; cd:symbol "Arithmetic" ; cd:body "Equals states equality. The × sign denotes multiplication. The minus sign denotes subtraction and the fraction bar denotes division."@en .
+
+  ex:l11-ten-factor-iii-distinct-pairs-entry5 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-distinct-pairs-symbol5 ; skos:prefLabel "Arithmetic"@en ; cd:position 5 ; cd:body "Equals states equality. The × sign denotes multiplication. The minus sign denotes subtraction and the fraction bar denotes division."@en .
+
+  ex:l11-ten-factor-iii-distinct-pairs-symbol6 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "m, 10, ≥" ; cd:symbol "m, 10, ≥" ; cd:body "m is the number of generators needed. Ten is the total number of factors. The greater-than-or-equal sign means we need at least as many pairs as generators."@en .
+
+  ex:l11-ten-factor-iii-distinct-pairs-entry6 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-distinct-pairs-symbol6 ; skos:prefLabel "m, 10, ≥"@en ; cd:position 6 ; cd:body "m is the number of generators needed. Ten is the total number of factors. The greater-than-or-equal sign means we need at least as many pairs as generators."@en .
+
+  ex:l11-ten-factor-iii-expand a cd:MathExpression ; cd:authoredResource true ; cd:latex "\\begin{aligned}\\frac{b\\times(b-1)}{2}&\\ge 10-b\\\\ b\\times(b-1)&\\ge 20-2\\times b\\\\ b^2+b-20&\\ge 0\\end{aligned}" ; cd:body "Turn the pair-count condition into a quadratic inequality."@en ; dct:hasPart ex:l11-ten-factor-iii-expand-legend ; cd:hasSymbol ex:l11-ten-factor-iii-expand-symbol1, ex:l11-ten-factor-iii-expand-symbol2, ex:l11-ten-factor-iii-expand-symbol3, ex:l11-ten-factor-iii-expand-symbol4, ex:l11-ten-factor-iii-expand-symbol5 .
+
+  ex:l11-ten-factor-iii-expand-legend a cd:DefinitionList ; cd:authoredResource true ; cd:hasDefinitionListEntry ex:l11-ten-factor-iii-expand-entry1, ex:l11-ten-factor-iii-expand-entry2, ex:l11-ten-factor-iii-expand-entry3, ex:l11-ten-factor-iii-expand-entry4, ex:l11-ten-factor-iii-expand-entry5 .
+
+  ex:l11-ten-factor-iii-expand-symbol1 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b" ; cd:symbol "b" ; cd:body "Number of base factors."@en .
+
+  ex:l11-ten-factor-iii-expand-entry1 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-expand-symbol1 ; skos:prefLabel "b"@en ; cd:position 1 ; cd:body "Number of base factors."@en .
+
+  ex:l11-ten-factor-iii-expand-symbol2 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "10, 20" ; cd:symbol "10, 20" ; cd:body "Ten is the number of factors. Twenty is twice ten."@en .
+
+  ex:l11-ten-factor-iii-expand-entry2 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-expand-symbol2 ; skos:prefLabel "10, 20"@en ; cd:position 2 ; cd:body "Ten is the number of factors. Twenty is twice ten."@en .
+
+  ex:l11-ten-factor-iii-expand-symbol3 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "2" ; cd:symbol "2" ; cd:body "Each unordered pair was counted twice. Multiplying both sides by two clears that denominator."@en .
+
+  ex:l11-ten-factor-iii-expand-entry3 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-expand-symbol3 ; skos:prefLabel "2"@en ; cd:position 3 ; cd:body "Each unordered pair was counted twice. Multiplying both sides by two clears that denominator."@en .
+
+  ex:l11-ten-factor-iii-expand-symbol4 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b²" ; cd:symbol "b²" ; cd:body "Square the base-factor count."@en .
+
+  ex:l11-ten-factor-iii-expand-entry4 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-expand-symbol4 ; skos:prefLabel "b²"@en ; cd:position 4 ; cd:body "Square the base-factor count."@en .
+
+  ex:l11-ten-factor-iii-expand-symbol5 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "Arithmetic" ; cd:symbol "Arithmetic" ; cd:body "The × sign multiplies, plus adds, minus subtracts, the fraction bar divides and ≥ means greater than or equal to. Zero is the comparison after moving all terms to the left."@en .
+
+  ex:l11-ten-factor-iii-expand-entry5 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-expand-symbol5 ; skos:prefLabel "Arithmetic"@en ; cd:position 5 ; cd:body "The × sign multiplies, plus adds, minus subtracts, the fraction bar divides and ≥ means greater than or equal to. Zero is the comparison after moving all terms to the left."@en .
+
+  ex:l11-ten-factor-iii-factor a cd:MathExpression ; cd:authoredResource true ; cd:latex "\\begin{gathered}(b-4)\\times(b+5)\\ge 0\\\\ b+5>0\\\\ b-4\\ge 0\\quad\\Longrightarrow\\quad b\\ge 4\\end{gathered}" ; cd:body "Factor the quadratic and keep the feasible base sizes."@en ; dct:hasPart ex:l11-ten-factor-iii-factor-legend ; cd:hasSymbol ex:l11-ten-factor-iii-factor-symbol1, ex:l11-ten-factor-iii-factor-symbol2, ex:l11-ten-factor-iii-factor-symbol3, ex:l11-ten-factor-iii-factor-symbol4 .
+
+  ex:l11-ten-factor-iii-factor-legend a cd:DefinitionList ; cd:authoredResource true ; cd:hasDefinitionListEntry ex:l11-ten-factor-iii-factor-entry1, ex:l11-ten-factor-iii-factor-entry2, ex:l11-ten-factor-iii-factor-entry3, ex:l11-ten-factor-iii-factor-entry4 .
+
+  ex:l11-ten-factor-iii-factor-symbol1 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b" ; cd:symbol "b" ; cd:body "Number of base factors, a nonnegative integer."@en .
+
+  ex:l11-ten-factor-iii-factor-entry1 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-factor-symbol1 ; skos:prefLabel "b"@en ; cd:position 1 ; cd:body "Number of base factors, a nonnegative integer."@en .
+
+  ex:l11-ten-factor-iii-factor-symbol2 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "4, 5" ; cd:symbol "4, 5" ; cd:body "Subtract four and add five to form the two factors. Their constant product is negative twenty and the cross terms sum to b."@en .
+
+  ex:l11-ten-factor-iii-factor-entry2 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-factor-symbol2 ; skos:prefLabel "4, 5"@en ; cd:position 2 ; cd:body "Subtract four and add five to form the two factors. Their constant product is negative twenty and the cross terms sum to b."@en .
+
+  ex:l11-ten-factor-iii-factor-symbol3 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "0, >, ≥" ; cd:symbol "0, >, ≥" ; cd:body "Test the product against zero. Greater than means positive when compared with zero. Greater than or equal to includes equality."@en .
+
+  ex:l11-ten-factor-iii-factor-entry3 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-factor-symbol3 ; skos:prefLabel "0, >, ≥"@en ; cd:position 3 ; cd:body "Test the product against zero. Greater than means positive when compared with zero. Greater than or equal to includes equality."@en .
+
+  ex:l11-ten-factor-iii-factor-symbol4 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "Arithmetic" ; cd:symbol "Arithmetic" ; cd:body "Parentheses group the factors. The × sign multiplies, plus adds, minus subtracts, and the arrow shows the consequence."@en .
+
+  ex:l11-ten-factor-iii-factor-entry4 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iii-factor-symbol4 ; skos:prefLabel "Arithmetic"@en ; cd:position 4 ; cd:body "Parentheses group the factors. The × sign multiplies, plus adds, minus subtracts, and the arrow shows the consequence."@en .
+
+  ex:l11-ten-factor-iv-distinct-triples a cd:MathExpression ; cd:authoredResource true ; cd:latex "T=\\frac{b\\times(b-1)\\times(b-2)}{6}" ; cd:body "Count each set of three base factors once."@en ; dct:hasPart ex:l11-ten-factor-iv-distinct-triples-legend ; cd:hasSymbol ex:l11-ten-factor-iv-distinct-triples-symbol1, ex:l11-ten-factor-iv-distinct-triples-symbol2, ex:l11-ten-factor-iv-distinct-triples-symbol3, ex:l11-ten-factor-iv-distinct-triples-symbol4, ex:l11-ten-factor-iv-distinct-triples-symbol5 .
+
+  ex:l11-ten-factor-iv-distinct-triples-legend a cd:DefinitionList ; cd:authoredResource true ; cd:hasDefinitionListEntry ex:l11-ten-factor-iv-distinct-triples-entry1, ex:l11-ten-factor-iv-distinct-triples-entry2, ex:l11-ten-factor-iv-distinct-triples-entry3, ex:l11-ten-factor-iv-distinct-triples-entry4, ex:l11-ten-factor-iv-distinct-triples-entry5 .
+
+  ex:l11-ten-factor-iv-distinct-triples-symbol1 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "T" ; cd:symbol "T" ; cd:body "Number of different triple products."@en .
+
+  ex:l11-ten-factor-iv-distinct-triples-entry1 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-distinct-triples-symbol1 ; skos:prefLabel "T"@en ; cd:position 1 ; cd:body "Number of different triple products."@en .
+
+  ex:l11-ten-factor-iv-distinct-triples-symbol2 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b" ; cd:symbol "b" ; cd:body "Number of base factors."@en .
+
+  ex:l11-ten-factor-iv-distinct-triples-entry2 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-distinct-triples-symbol2 ; skos:prefLabel "b"@en ; cd:position 2 ; cd:body "Number of base factors."@en .
+
+  ex:l11-ten-factor-iv-distinct-triples-symbol3 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b − 1, b − 2" ; cd:symbol "b − 1, b − 2" ; cd:body "Counts of remaining choices after choosing one and then two different factors."@en .
+
+  ex:l11-ten-factor-iv-distinct-triples-entry3 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-distinct-triples-symbol3 ; skos:prefLabel "b − 1, b − 2"@en ; cd:position 3 ; cd:body "Counts of remaining choices after choosing one and then two different factors."@en .
+
+  ex:l11-ten-factor-iv-distinct-triples-symbol4 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "6" ; cd:symbol "6" ; cd:body "Each set of three letters can be ordered in six ways. Dividing by six counts each set once."@en .
+
+  ex:l11-ten-factor-iv-distinct-triples-entry4 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-distinct-triples-symbol4 ; skos:prefLabel "6"@en ; cd:position 4 ; cd:body "Each set of three letters can be ordered in six ways. Dividing by six counts each set once."@en .
+
+  ex:l11-ten-factor-iv-distinct-triples-symbol5 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "Arithmetic" ; cd:symbol "Arithmetic" ; cd:body "The × sign multiplies, minus subtracts, the fraction bar denotes division and equals states equality."@en .
+
+  ex:l11-ten-factor-iv-distinct-triples-entry5 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-distinct-triples-symbol5 ; skos:prefLabel "Arithmetic"@en ; cd:position 5 ; cd:body "The × sign multiplies, minus subtracts, the fraction bar denotes division and equals states equality."@en .
+
+  ex:l11-ten-factor-iv-triple-need a cd:MathExpression ; cd:authoredResource true ; cd:latex "\\frac{b\\times(b-1)\\times(b-2)}{6}\\ \\ge\\ m=10-b" ; cd:body "Require at least one triple per generated factor."@en ; dct:hasPart ex:l11-ten-factor-iv-triple-need-legend ; cd:hasSymbol ex:l11-ten-factor-iv-triple-need-symbol1, ex:l11-ten-factor-iv-triple-need-symbol2, ex:l11-ten-factor-iv-triple-need-symbol3, ex:l11-ten-factor-iv-triple-need-symbol4, ex:l11-ten-factor-iv-triple-need-symbol5, ex:l11-ten-factor-iv-triple-need-symbol6 .
+
+  ex:l11-ten-factor-iv-triple-need-legend a cd:DefinitionList ; cd:authoredResource true ; cd:hasDefinitionListEntry ex:l11-ten-factor-iv-triple-need-entry1, ex:l11-ten-factor-iv-triple-need-entry2, ex:l11-ten-factor-iv-triple-need-entry3, ex:l11-ten-factor-iv-triple-need-entry4, ex:l11-ten-factor-iv-triple-need-entry5, ex:l11-ten-factor-iv-triple-need-entry6 .
+
+  ex:l11-ten-factor-iv-triple-need-symbol1 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "m, 10" ; cd:symbol "m, 10" ; cd:body "m is the number of generators needed and ten is the total number of factors."@en .
+
+  ex:l11-ten-factor-iv-triple-need-entry1 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-triple-need-symbol1 ; skos:prefLabel "m, 10"@en ; cd:position 1 ; cd:body "m is the number of generators needed and ten is the total number of factors."@en .
+
+  ex:l11-ten-factor-iv-triple-need-symbol2 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "≥" ; cd:symbol "≥" ; cd:body "The number of triples must be greater than or equal to the number of generators needed."@en .
+
+  ex:l11-ten-factor-iv-triple-need-entry2 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-triple-need-symbol2 ; skos:prefLabel "≥"@en ; cd:position 2 ; cd:body "The number of triples must be greater than or equal to the number of generators needed."@en .
+
+  ex:l11-ten-factor-iv-triple-need-symbol3 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b" ; cd:symbol "b" ; cd:body "Number of base factors."@en .
+
+  ex:l11-ten-factor-iv-triple-need-entry3 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-triple-need-symbol3 ; skos:prefLabel "b"@en ; cd:position 3 ; cd:body "Number of base factors."@en .
+
+  ex:l11-ten-factor-iv-triple-need-symbol4 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b − 1, b − 2" ; cd:symbol "b − 1, b − 2" ; cd:body "Counts of remaining choices after choosing one and then two different factors."@en .
+
+  ex:l11-ten-factor-iv-triple-need-entry4 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-triple-need-symbol4 ; skos:prefLabel "b − 1, b − 2"@en ; cd:position 4 ; cd:body "Counts of remaining choices after choosing one and then two different factors."@en .
+
+  ex:l11-ten-factor-iv-triple-need-symbol5 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "6" ; cd:symbol "6" ; cd:body "Each set of three letters can be ordered in six ways. Dividing by six counts each set once."@en .
+
+  ex:l11-ten-factor-iv-triple-need-entry5 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-triple-need-symbol5 ; skos:prefLabel "6"@en ; cd:position 5 ; cd:body "Each set of three letters can be ordered in six ways. Dividing by six counts each set once."@en .
+
+  ex:l11-ten-factor-iv-triple-need-symbol6 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "Arithmetic" ; cd:symbol "Arithmetic" ; cd:body "The × sign multiplies, minus subtracts, the fraction bar denotes division and equals states equality."@en .
+
+  ex:l11-ten-factor-iv-triple-need-entry6 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-triple-need-symbol6 ; skos:prefLabel "Arithmetic"@en ; cd:position 6 ; cd:body "The × sign multiplies, minus subtracts, the fraction bar denotes division and equals states equality."@en .
+
+  ex:l11-ten-factor-iv-expand a cd:MathExpression ; cd:authoredResource true ; cd:latex "\\begin{aligned}b\\times(b-1)\\times(b-2)&\\ge 60-6\\times b\\\\b^3-3\\times b^2+8\\times b-60&\\ge 0\\end{aligned}" ; cd:body "Clear the denominator and collect the terms."@en ; dct:hasPart ex:l11-ten-factor-iv-expand-legend ; cd:hasSymbol ex:l11-ten-factor-iv-expand-symbol1, ex:l11-ten-factor-iv-expand-symbol2, ex:l11-ten-factor-iv-expand-symbol3, ex:l11-ten-factor-iv-expand-symbol4, ex:l11-ten-factor-iv-expand-symbol5 .
+
+  ex:l11-ten-factor-iv-expand-legend a cd:DefinitionList ; cd:authoredResource true ; cd:hasDefinitionListEntry ex:l11-ten-factor-iv-expand-entry1, ex:l11-ten-factor-iv-expand-entry2, ex:l11-ten-factor-iv-expand-entry3, ex:l11-ten-factor-iv-expand-entry4, ex:l11-ten-factor-iv-expand-entry5 .
+
+  ex:l11-ten-factor-iv-expand-symbol1 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b" ; cd:symbol "b" ; cd:body "Number of base factors."@en .
+
+  ex:l11-ten-factor-iv-expand-entry1 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-expand-symbol1 ; skos:prefLabel "b"@en ; cd:position 1 ; cd:body "Number of base factors."@en .
+
+  ex:l11-ten-factor-iv-expand-symbol2 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b², b³" ; cd:symbol "b², b³" ; cd:body "Square and cube of the base-factor count."@en .
+
+  ex:l11-ten-factor-iv-expand-entry2 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-expand-symbol2 ; skos:prefLabel "b², b³"@en ; cd:position 2 ; cd:body "Square and cube of the base-factor count."@en .
+
+  ex:l11-ten-factor-iv-expand-symbol3 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "60, 6" ; cd:symbol "60, 6" ; cd:body "Six times ten is sixty. Six also multiplies b when the denominator is removed."@en .
+
+  ex:l11-ten-factor-iv-expand-entry3 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-expand-symbol3 ; skos:prefLabel "60, 6"@en ; cd:position 3 ; cd:body "Six times ten is sixty. Six also multiplies b when the denominator is removed."@en .
+
+  ex:l11-ten-factor-iv-expand-symbol4 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "3, 8, 0" ; cd:symbol "3, 8, 0" ; cd:body "Coefficients from expanding and collecting terms. Zero is the comparison threshold."@en .
+
+  ex:l11-ten-factor-iv-expand-entry4 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-expand-symbol4 ; skos:prefLabel "3, 8, 0"@en ; cd:position 4 ; cd:body "Coefficients from expanding and collecting terms. Zero is the comparison threshold."@en .
+
+  ex:l11-ten-factor-iv-expand-symbol5 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "Arithmetic" ; cd:symbol "Arithmetic" ; cd:body "The × sign multiplies, minus subtracts, plus adds, parentheses group terms, and ≥ means greater than or equal to."@en .
+
+  ex:l11-ten-factor-iv-expand-entry5 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-expand-symbol5 ; skos:prefLabel "Arithmetic"@en ; cd:position 5 ; cd:body "The × sign multiplies, minus subtracts, plus adds, parentheses group terms, and ≥ means greater than or equal to."@en .
+
+  ex:l11-ten-factor-iv-solve a cd:MathExpression ; cd:authoredResource true ; cd:latex "\\begin{gathered}(b-4)\\times(b^2+b+12)\\ge 12\\\\b-4\\ge\\frac{12}{b^2+b+12}>0\\\\b>4\\quad\\Longrightarrow\\quad b\\ge5\\end{gathered}" ; cd:body "Use the positive factor and the integer constraint to find the smallest base."@en ; dct:hasPart ex:l11-ten-factor-iv-solve-legend ; cd:hasSymbol ex:l11-ten-factor-iv-solve-symbol1, ex:l11-ten-factor-iv-solve-symbol2, ex:l11-ten-factor-iv-solve-symbol3, ex:l11-ten-factor-iv-solve-symbol4, ex:l11-ten-factor-iv-solve-symbol5 .
+
+  ex:l11-ten-factor-iv-solve-legend a cd:DefinitionList ; cd:authoredResource true ; cd:hasDefinitionListEntry ex:l11-ten-factor-iv-solve-entry1, ex:l11-ten-factor-iv-solve-entry2, ex:l11-ten-factor-iv-solve-entry3, ex:l11-ten-factor-iv-solve-entry4, ex:l11-ten-factor-iv-solve-entry5 .
+
+  ex:l11-ten-factor-iv-solve-symbol1 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b" ; cd:symbol "b" ; cd:body "Number of base factors, a nonnegative integer."@en .
+
+  ex:l11-ten-factor-iv-solve-entry1 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-solve-symbol1 ; skos:prefLabel "b"@en ; cd:position 1 ; cd:body "Number of base factors, a nonnegative integer."@en .
+
+  ex:l11-ten-factor-iv-solve-symbol2 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "4, 5" ; cd:symbol "4, 5" ; cd:body "Four is the reference base size. Five is the first integer that exceeds it."@en .
+
+  ex:l11-ten-factor-iv-solve-entry2 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-solve-symbol2 ; skos:prefLabel "4, 5"@en ; cd:position 2 ; cd:body "Four is the reference base size. Five is the first integer that exceeds it."@en .
+
+  ex:l11-ten-factor-iv-solve-symbol3 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b² + b + 12" ; cd:symbol "b² + b + 12" ; cd:body "The second factor, positive for all feasible base sizes."@en .
+
+  ex:l11-ten-factor-iv-solve-entry3 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-solve-symbol3 ; skos:prefLabel "b² + b + 12"@en ; cd:position 3 ; cd:body "The second factor, positive for all feasible base sizes."@en .
+
+  ex:l11-ten-factor-iv-solve-symbol4 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "12, 0" ; cd:symbol "12, 0" ; cd:body "Twelve remains on the right after regrouping. The resulting fraction is strictly greater than zero."@en .
+
+  ex:l11-ten-factor-iv-solve-entry4 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-solve-symbol4 ; skos:prefLabel "12, 0"@en ; cd:position 4 ; cd:body "Twelve remains on the right after regrouping. The resulting fraction is strictly greater than zero."@en .
+
+  ex:l11-ten-factor-iv-solve-symbol5 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "Arithmetic" ; cd:symbol "Arithmetic" ; cd:body "The × sign multiplies, minus subtracts, plus adds, the fraction bar divides, and the inequality signs compare values. The arrow shows the consequence for an integer base size."@en .
+
+  ex:l11-ten-factor-iv-solve-entry5 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-iv-solve-symbol5 ; skos:prefLabel "Arithmetic"@en ; cd:position 5 ; cd:body "The × sign multiplies, minus subtracts, plus adds, the fraction bar divides, and the inequality signs compare values. The arrow shows the consequence for an integer base size."@en .
+
+  ex:l11-resolution-ceiling-bound a cd:MathExpression ; cd:authoredResource true ; cd:latex "R\\ \\le\\ \\left\\lfloor \\frac{k\\times 2^{m-1}}{2^m-1}\\right\\rfloor" ; cd:body "Upper bound for a regular two-level fraction."@en ; dct:hasPart ex:l11-resolution-ceiling-bound-legend ; cd:hasSymbol ex:l11-resolution-ceiling-bound-symbol1, ex:l11-resolution-ceiling-bound-symbol2, ex:l11-resolution-ceiling-bound-symbol3, ex:l11-resolution-ceiling-bound-symbol4, ex:l11-resolution-ceiling-bound-symbol5, ex:l11-resolution-ceiling-bound-symbol6, ex:l11-resolution-ceiling-bound-symbol7, ex:l11-resolution-ceiling-bound-symbol8 .
+
+  ex:l11-resolution-ceiling-bound-legend a cd:DefinitionList ; cd:authoredResource true ; cd:hasDefinitionListEntry ex:l11-resolution-ceiling-bound-entry1, ex:l11-resolution-ceiling-bound-entry2, ex:l11-resolution-ceiling-bound-entry3, ex:l11-resolution-ceiling-bound-entry4, ex:l11-resolution-ceiling-bound-entry5, ex:l11-resolution-ceiling-bound-entry6, ex:l11-resolution-ceiling-bound-entry7, ex:l11-resolution-ceiling-bound-entry8 .
+
+  ex:l11-resolution-ceiling-bound-symbol1 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "R" ; cd:symbol "R" ; cd:body "Resolution, the length of the shortest nonempty defining word."@en .
+
+  ex:l11-resolution-ceiling-bound-entry1 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-resolution-ceiling-bound-symbol1 ; skos:prefLabel "R"@en ; cd:position 1 ; cd:body "Resolution, the length of the shortest nonempty defining word."@en .
+
+  ex:l11-resolution-ceiling-bound-symbol2 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "k" ; cd:symbol "k" ; cd:body "Total number of factors, including base and generated factors."@en .
+
+  ex:l11-resolution-ceiling-bound-entry2 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-resolution-ceiling-bound-symbol2 ; skos:prefLabel "k"@en ; cd:position 2 ; cd:body "Total number of factors, including base and generated factors."@en .
+
+  ex:l11-resolution-ceiling-bound-symbol3 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "m" ; cd:symbol "m" ; cd:body "Number of independent generators."@en .
+
+  ex:l11-resolution-ceiling-bound-entry3 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-resolution-ceiling-bound-symbol3 ; skos:prefLabel "m"@en ; cd:position 3 ; cd:body "Number of independent generators."@en .
+
+  ex:l11-resolution-ceiling-bound-symbol4 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "2^(m−1)" ; cd:symbol "2^(m−1)" ; cd:body "Number of words containing a letter that appears in the defining relation."@en .
+
+  ex:l11-resolution-ceiling-bound-entry4 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-resolution-ceiling-bound-symbol4 ; skos:prefLabel "2^(m−1)"@en ; cd:position 4 ; cd:body "Number of words containing a letter that appears in the defining relation."@en .
+
+  ex:l11-resolution-ceiling-bound-symbol5 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "2^m−1" ; cd:symbol "2^m−1" ; cd:body "Total number of nonempty defining words."@en .
+
+  ex:l11-resolution-ceiling-bound-entry5 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-resolution-ceiling-bound-symbol5 ; skos:prefLabel "2^m−1"@en ; cd:position 5 ; cd:body "Total number of nonempty defining words."@en .
+
+  ex:l11-resolution-ceiling-bound-symbol6 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "⌊ · ⌋" ; cd:symbol "⌊ · ⌋" ; cd:body "Round down to an integer (the floor function)."@en .
+
+  ex:l11-resolution-ceiling-bound-entry6 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-resolution-ceiling-bound-symbol6 ; skos:prefLabel "⌊ · ⌋"@en ; cd:position 6 ; cd:body "Round down to an integer (the floor function)."@en .
+
+  ex:l11-resolution-ceiling-bound-symbol7 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "≤" ; cd:symbol "≤" ; cd:body "Resolution is at most the value on the right."@en .
+
+  ex:l11-resolution-ceiling-bound-entry7 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-resolution-ceiling-bound-symbol7 ; skos:prefLabel "≤"@en ; cd:position 7 ; cd:body "Resolution is at most the value on the right."@en .
+
+  ex:l11-resolution-ceiling-bound-symbol8 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "Arithmetic" ; cd:symbol "Arithmetic" ; cd:body "The × sign means multiply. Divide by the number of words. Exponents are powers of two. The minus sign denotes subtraction."@en .
+
+  ex:l11-resolution-ceiling-bound-entry8 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-resolution-ceiling-bound-symbol8 ; skos:prefLabel "Arithmetic"@en ; cd:position 8 ; cd:body "The × sign means multiply. Divide by the number of words. Exponents are powers of two. The minus sign denotes subtraction."@en .
+
   ex:l11-five-factor-half-half-word a cd:MathExpression ; cd:authoredResource true ; cd:latex "E=ABCD;\\quad E^2=ABCDE;\\quad I=ABCDE" ; cd:body "Multiply both sides by E to get a defining word."@en ; dct:hasPart ex:l11-five-factor-half-half-word-legend ; cd:hasSymbol ex:l11-five-factor-half-half-word-symbol1, ex:l11-five-factor-half-half-word-symbol2, ex:l11-five-factor-half-half-word-symbol3, ex:l11-five-factor-half-half-word-symbol4, ex:l11-five-factor-half-half-word-symbol5, ex:l11-five-factor-half-half-word-symbol6, ex:l11-five-factor-half-half-word-symbol7 .
 
   ex:l11-five-factor-half-half-word-legend a cd:DefinitionList ; cd:authoredResource true ; cd:hasDefinitionListEntry ex:l11-five-factor-half-half-word-entry1, ex:l11-five-factor-half-half-word-entry2, ex:l11-five-factor-half-half-word-entry3, ex:l11-five-factor-half-half-word-entry4, ex:l11-five-factor-half-half-word-entry5, ex:l11-five-factor-half-half-word-entry6, ex:l11-five-factor-half-half-word-entry7 .
@@ -96,4 +328,110 @@
   ex:l11-five-factor-quarter-product-symbol7 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "2" ; cd:symbol "2" ; cd:body "The exponent means squaring."@en .
 
   ex:l11-five-factor-quarter-product-entry7 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-five-factor-quarter-product-symbol7 ; skos:prefLabel "2"@en ; cd:position 7 ; cd:body "The exponent means squaring."@en .
+
+  ex:l11-ten-factor-v-distinct-quartets a cd:MathExpression ; cd:authoredResource true ; cd:latex "Q=\\frac{b\\times(b-1)\\times(b-2)\\times(b-3)}{24}" ; cd:body "Count each quartet once."@en ; dct:hasPart ex:l11-ten-factor-v-distinct-quartets-legend ; cd:hasSymbol ex:l11-ten-factor-v-distinct-quartets-symbol1, ex:l11-ten-factor-v-distinct-quartets-symbol2, ex:l11-ten-factor-v-distinct-quartets-symbol3, ex:l11-ten-factor-v-distinct-quartets-symbol4, ex:l11-ten-factor-v-distinct-quartets-symbol5 .
+
+  ex:l11-ten-factor-v-distinct-quartets-legend a cd:DefinitionList ; cd:authoredResource true ; cd:hasDefinitionListEntry ex:l11-ten-factor-v-distinct-quartets-entry1, ex:l11-ten-factor-v-distinct-quartets-entry2, ex:l11-ten-factor-v-distinct-quartets-entry3, ex:l11-ten-factor-v-distinct-quartets-entry4, ex:l11-ten-factor-v-distinct-quartets-entry5 .
+
+  ex:l11-ten-factor-v-distinct-quartets-symbol1 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "Q" ; cd:symbol "Q" ; cd:body "Number of different quartet products."@en .
+
+  ex:l11-ten-factor-v-distinct-quartets-entry1 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-distinct-quartets-symbol1 ; skos:prefLabel "Q"@en ; cd:position 1 ; cd:body "Number of different quartet products."@en .
+
+  ex:l11-ten-factor-v-distinct-quartets-symbol2 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b" ; cd:symbol "b" ; cd:body "Number of base factors."@en .
+
+  ex:l11-ten-factor-v-distinct-quartets-entry2 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-distinct-quartets-symbol2 ; skos:prefLabel "b"@en ; cd:position 2 ; cd:body "Number of base factors."@en .
+
+  ex:l11-ten-factor-v-distinct-quartets-symbol3 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b − 1, b − 2, b − 3" ; cd:symbol "b − 1, b − 2, b − 3" ; cd:body "Number of choices left after taking one, two or three distinct base factors."@en .
+
+  ex:l11-ten-factor-v-distinct-quartets-entry3 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-distinct-quartets-symbol3 ; skos:prefLabel "b − 1, b − 2, b − 3"@en ; cd:position 3 ; cd:body "Number of choices left after taking one, two or three distinct base factors."@en .
+
+  ex:l11-ten-factor-v-distinct-quartets-symbol4 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "24" ; cd:symbol "24" ; cd:body "Number of orders of the same four letters. The fraction counts each quartet once."@en .
+
+  ex:l11-ten-factor-v-distinct-quartets-entry4 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-distinct-quartets-symbol4 ; skos:prefLabel "24"@en ; cd:position 4 ; cd:body "Number of orders of the same four letters. The fraction counts each quartet once."@en .
+
+  ex:l11-ten-factor-v-distinct-quartets-symbol5 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "×, −, =" ; cd:symbol "×, −, =" ; cd:body "Multiply, subtract and state equality."@en .
+
+  ex:l11-ten-factor-v-distinct-quartets-entry5 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-distinct-quartets-symbol5 ; skos:prefLabel "×, −, ="@en ; cd:position 5 ; cd:body "Multiply, subtract and state equality."@en .
+
+
+  ex:l11-ten-factor-v-quartet-need a cd:MathExpression ; cd:authoredResource true ; cd:latex "\\begin{gathered}Q\\ge m=10-b\\\\ b\\times(b-1)\\times(b-2)\\times(b-3)\\ge 24\\times(10-b)\\end{gathered}" ; cd:body "Clear the denominator to compare the quartet count with the generator count."@en ; dct:hasPart ex:l11-ten-factor-v-quartet-need-legend ; cd:hasSymbol ex:l11-ten-factor-v-quartet-need-symbol1, ex:l11-ten-factor-v-quartet-need-symbol2, ex:l11-ten-factor-v-quartet-need-symbol3, ex:l11-ten-factor-v-quartet-need-symbol4, ex:l11-ten-factor-v-quartet-need-symbol5, ex:l11-ten-factor-v-quartet-need-symbol6, ex:l11-ten-factor-v-quartet-need-symbol7 .
+
+  ex:l11-ten-factor-v-quartet-need-legend a cd:DefinitionList ; cd:authoredResource true ; cd:hasDefinitionListEntry ex:l11-ten-factor-v-quartet-need-entry1, ex:l11-ten-factor-v-quartet-need-entry2, ex:l11-ten-factor-v-quartet-need-entry3, ex:l11-ten-factor-v-quartet-need-entry4, ex:l11-ten-factor-v-quartet-need-entry5, ex:l11-ten-factor-v-quartet-need-entry6, ex:l11-ten-factor-v-quartet-need-entry7 .
+
+  ex:l11-ten-factor-v-quartet-need-symbol1 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "Q" ; cd:symbol "Q" ; cd:body "Number of different quartet products."@en .
+
+  ex:l11-ten-factor-v-quartet-need-entry1 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-quartet-need-symbol1 ; skos:prefLabel "Q"@en ; cd:position 1 ; cd:body "Number of different quartet products."@en .
+
+  ex:l11-ten-factor-v-quartet-need-symbol2 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b" ; cd:symbol "b" ; cd:body "Number of base factors."@en .
+
+  ex:l11-ten-factor-v-quartet-need-entry2 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-quartet-need-symbol2 ; skos:prefLabel "b"@en ; cd:position 2 ; cd:body "Number of base factors."@en .
+
+  ex:l11-ten-factor-v-quartet-need-symbol3 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b − 1, b − 2, b − 3" ; cd:symbol "b − 1, b − 2, b − 3" ; cd:body "Number of choices left after taking one, two or three distinct base factors."@en .
+
+  ex:l11-ten-factor-v-quartet-need-entry3 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-quartet-need-symbol3 ; skos:prefLabel "b − 1, b − 2, b − 3"@en ; cd:position 3 ; cd:body "Number of choices left after taking one, two or three distinct base factors."@en .
+
+  ex:l11-ten-factor-v-quartet-need-symbol4 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "24" ; cd:symbol "24" ; cd:body "Number of orders of the same four letters. The fraction counts each quartet once."@en .
+
+  ex:l11-ten-factor-v-quartet-need-entry4 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-quartet-need-symbol4 ; skos:prefLabel "24"@en ; cd:position 4 ; cd:body "Number of orders of the same four letters. The fraction counts each quartet once."@en .
+
+  ex:l11-ten-factor-v-quartet-need-symbol5 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "×, −, =" ; cd:symbol "×, −, =" ; cd:body "Multiply, subtract and state equality."@en .
+
+  ex:l11-ten-factor-v-quartet-need-entry5 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-quartet-need-symbol5 ; skos:prefLabel "×, −, ="@en ; cd:position 5 ; cd:body "Multiply, subtract and state equality."@en .
+
+  ex:l11-ten-factor-v-quartet-need-symbol6 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "m, 10" ; cd:symbol "m, 10" ; cd:body "Number of generators and total number of factors."@en .
+
+  ex:l11-ten-factor-v-quartet-need-entry6 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-quartet-need-symbol6 ; skos:prefLabel "m, 10"@en ; cd:position 6 ; cd:body "Number of generators and total number of factors."@en .
+
+  ex:l11-ten-factor-v-quartet-need-symbol7 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "≥" ; cd:symbol "≥" ; cd:body "The quartet count must cover all generators. Multiplying both sides by the positive 24 keeps the inequality direction."@en .
+
+  ex:l11-ten-factor-v-quartet-need-entry7 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-quartet-need-symbol7 ; skos:prefLabel "≥"@en ; cd:position 7 ; cd:body "The quartet count must cover all generators. Multiplying both sides by the positive 24 keeps the inequality direction."@en .
+
+  ex:l11-ten-factor-v-solve a cd:MathExpression ; cd:authoredResource true ; cd:latex "\\begin{gathered}b^4-6b^3+11b^2+18b-240\\ge 0\\\\ (b-5)\\times[b^2\\times(b-1)+6b+48]\\ge 0\\\\ b-5\\ge 0\\quad\\Rightarrow\\quad b\\ge 5\\end{gathered}" ; cd:body "Solve the quartet-count inequality for the number of base factors."@en ; dct:hasPart ex:l11-ten-factor-v-solve-legend ; cd:hasSymbol ex:l11-ten-factor-v-solve-symbol1, ex:l11-ten-factor-v-solve-symbol2, ex:l11-ten-factor-v-solve-symbol3, ex:l11-ten-factor-v-solve-symbol4 .
+
+  ex:l11-ten-factor-v-solve-legend a cd:DefinitionList ; cd:authoredResource true ; cd:hasDefinitionListEntry ex:l11-ten-factor-v-solve-entry1, ex:l11-ten-factor-v-solve-entry2, ex:l11-ten-factor-v-solve-entry3, ex:l11-ten-factor-v-solve-entry4 .
+
+  ex:l11-ten-factor-v-solve-symbol1 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b" ; cd:symbol "b" ; cd:body "Number of base factors. For a quartet, at least four base factors must be available."@en .
+
+  ex:l11-ten-factor-v-solve-entry1 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-solve-symbol1 ; skos:prefLabel "b"@en ; cd:position 1 ; cd:body "Number of base factors. For a quartet, at least four base factors must be available."@en .
+
+  ex:l11-ten-factor-v-solve-symbol2 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "b − 5" ; cd:symbol "b − 5" ; cd:body "The factor whose sign decides the inequality. The second factor is positive for b at least four."@en .
+
+  ex:l11-ten-factor-v-solve-entry2 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-solve-symbol2 ; skos:prefLabel "b − 5"@en ; cd:position 2 ; cd:body "The factor whose sign decides the inequality. The second factor is positive for b at least four."@en .
+
+  ex:l11-ten-factor-v-solve-symbol3 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "≥, 0, ⇒" ; cd:symbol "≥, 0, ⇒" ; cd:body "Compare each expression with zero, then use the sign of the product to obtain the bound."@en .
+
+  ex:l11-ten-factor-v-solve-entry3 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-solve-symbol3 ; skos:prefLabel "≥, 0, ⇒"@en ; cd:position 3 ; cd:body "Compare each expression with zero, then use the sign of the product to obtain the bound."@en .
+
+  ex:l11-ten-factor-v-solve-symbol4 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "×, −, +, powers" ; cd:symbol "×, −, +, powers" ; cd:body "Multiply, subtract, add and repeat multiplication."@en .
+
+  ex:l11-ten-factor-v-solve-entry4 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-solve-symbol4 ; skos:prefLabel "×, −, +, powers"@en ; cd:position 4 ; cd:body "Multiply, subtract, add and repeat multiplication."@en .
+
+  ex:l11-ten-factor-v-five-bound a cd:MathExpression ; cd:authoredResource true ; cd:latex "\\begin{gathered}R\\le\\left\\lfloor\\frac{k\\times 2^{m-1}}{2^m-1}\\right\\rfloor\\\\[.4em] R\\le\\left\\lfloor\\frac{10\\times 2^{5-1}}{2^5-1}\\right\\rfloor=\\left\\lfloor\\frac{160}{31}\\right\\rfloor=5\\end{gathered}" ; cd:body "Insert ten total factors and five generators into the resolution bound."@en ; dct:hasPart ex:l11-ten-factor-v-five-bound-legend ; cd:hasSymbol ex:l11-ten-factor-v-five-bound-symbol1, ex:l11-ten-factor-v-five-bound-symbol2, ex:l11-ten-factor-v-five-bound-symbol3, ex:l11-ten-factor-v-five-bound-symbol4, ex:l11-ten-factor-v-five-bound-symbol5, ex:l11-ten-factor-v-five-bound-symbol6 .
+
+  ex:l11-ten-factor-v-five-bound-legend a cd:DefinitionList ; cd:authoredResource true ; cd:hasDefinitionListEntry ex:l11-ten-factor-v-five-bound-entry1, ex:l11-ten-factor-v-five-bound-entry2, ex:l11-ten-factor-v-five-bound-entry3, ex:l11-ten-factor-v-five-bound-entry4, ex:l11-ten-factor-v-five-bound-entry5, ex:l11-ten-factor-v-five-bound-entry6 .
+
+  ex:l11-ten-factor-v-five-bound-symbol1 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "R" ; cd:symbol "R" ; cd:body "Resolution, the length of the shortest nonempty defining word."@en .
+
+  ex:l11-ten-factor-v-five-bound-entry1 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-five-bound-symbol1 ; skos:prefLabel "R"@en ; cd:position 1 ; cd:body "Resolution, the length of the shortest nonempty defining word."@en .
+
+  ex:l11-ten-factor-v-five-bound-symbol2 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "k, m" ; cd:symbol "k, m" ; cd:body "Total number of factors and number of independent generators."@en .
+
+  ex:l11-ten-factor-v-five-bound-entry2 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-five-bound-symbol2 ; skos:prefLabel "k, m"@en ; cd:position 2 ; cd:body "Total number of factors and number of independent generators."@en .
+
+  ex:l11-ten-factor-v-five-bound-symbol3 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "2ᵐ − 1" ; cd:symbol "2ᵐ − 1" ; cd:body "Number of nonempty products of the generators."@en .
+
+  ex:l11-ten-factor-v-five-bound-entry3 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-five-bound-symbol3 ; skos:prefLabel "2ᵐ − 1"@en ; cd:position 3 ; cd:body "Number of nonempty products of the generators."@en .
+
+  ex:l11-ten-factor-v-five-bound-symbol4 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "2ᵐ⁻¹" ; cd:symbol "2ᵐ⁻¹" ; cd:body "Number of defining words that contain each letter that occurs."@en .
+
+  ex:l11-ten-factor-v-five-bound-entry4 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-five-bound-symbol4 ; skos:prefLabel "2ᵐ⁻¹"@en ; cd:position 4 ; cd:body "Number of defining words that contain each letter that occurs."@en .
+
+  ex:l11-ten-factor-v-five-bound-symbol5 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "⌊ · ⌋, ≤" ; cd:symbol "⌊ · ⌋, ≤" ; cd:body "Round down. The resulting integer bounds the resolution from above."@en .
+
+  ex:l11-ten-factor-v-five-bound-entry5 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-five-bound-symbol5 ; skos:prefLabel "⌊ · ⌋, ≤"@en ; cd:position 5 ; cd:body "Round down. The resulting integer bounds the resolution from above."@en .
+
+  ex:l11-ten-factor-v-five-bound-symbol6 a cd:MathSymbol ; cd:authoredResource true ; cd:mathNotation "×, −, fraction bar" ; cd:symbol "×, −, fraction bar" ; cd:body "Multiply, subtract and divide."@en .
+
+  ex:l11-ten-factor-v-five-bound-entry6 a cd:DefinitionListEntry ; cd:authoredResource true ; dct:references ex:l11-ten-factor-v-five-bound-symbol6 ; skos:prefLabel "×, −, fraction bar"@en ; cd:position 6 ; cd:body "Multiply, subtract and divide."@en .
+
 }

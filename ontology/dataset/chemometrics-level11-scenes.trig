@@ -13,14 +13,10 @@
         cd:selectionPath "skos:prefLabel@en" ;
         cd:selectsResource ex:l11-heading-opening .
 
-    ex:l11-item-opening-half-visual a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
-        cd:position 2 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-opening-half-visual .
-
     ex:l11-scene-opening a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-opening-heading, ex:l11-item-opening-half-visual ;
+        cd:hasSceneItem ex:l11-item-opening-heading ;
         cd:hasSource ex:l11-source-teaching ;
         cd:narration "In DOE I we crossed the factor settings and found a temperature–time interaction. Now we have more candidate factors and fewer reactor runs to spend."@en ;
         cd:teachingSceneType cd:TitleSlide .
@@ -554,7 +550,7 @@
         cd:focusConcept ex:l11-topic ;
         cd:hasSceneItem ex:l11-item-construct-eight-plans-heading, ex:l11-item-construct-eight-plans-selection, ex:l11-item-construct-eight-plans-full, ex:l11-item-construct-eight-plans-alias1, ex:l11-item-construct-eight-plans-fraction1, ex:l11-item-construct-eight-plans-alias2, ex:l11-item-construct-eight-plans-fraction2, ex:l11-item-construct-eight-plans-collapse-two-factor, ex:l11-item-construct-eight-plans-partial, ex:l11-item-construct-eight-plans-alias3, ex:l11-item-construct-eight-plans-fraction3, ex:l11-item-construct-eight-plans-interpret, ex:l11-item-construct-eight-plans-merged ;
         cd:hasSource ex:l11-source-teaching ;
-        cd:narration "Calculate the product of A, B and C in each row and keep the eight that match D. The four main-effect columns stay balanced and pairwise orthogonal. Show the intercept and construct the eleven interaction columns. Match the sign patterns in the two-factor terms first. Collapse each of those three pairs to one column and keep both names. With these columns already merged, compare the main effects with the three-factor terms. Each main effect matches its complementary three-factor term, and the intercept matches ABCD. Merge each pair of identical columns and keep both names in the header. Use D and ABC as an example: if both contribute, the reduced plan estimates only the sum of their coefficients."@en ;
+        cd:narration "Introduce the generator D = ABC as the rule that sets the coded level of D. In a row with A and B at −1 and C at +1, the product sets D to +1. Keep the eight rows where D matches this rule. The four main-effect columns stay balanced and pairwise orthogonal. Show the intercept and construct the eleven interaction columns. Match the sign patterns in the two-factor terms first. Collapse each of those three pairs to one column and keep both names. With these columns already merged, compare the main effects with the three-factor terms. Each main effect matches its complementary three-factor term, and the intercept matches ABCD. Merge each pair of identical columns and keep both names in the header. Use D and ABC as an example: if both contribute, the reduced plan estimates only the sum of their coefficients."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
 
@@ -761,12 +757,21 @@
         cd:position 27 ; cd:onlyAtStage 9 ; cd:selectionPath "cd:hasTableRow" ;
         cd:selectsResource ex:l11-five-factor-half-merged ; cd:tableExcerptHeadRows 4 .
 
+    ex:l11-item-l11-five-factor-half-short-generator-explanation a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 28 ; cd:onlyAtStage 10 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-short-generator-explanation .
+
+    ex:l11-item-l11-five-factor-half-short-generator-aliases a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 29 ; cd:onlyAtStage 10 ; cd:selectionPath "cd:hasTableRow" ;
+        cd:selectsResource ex:l11-five-factor-half-short-generator-aliases ; cd:tableExcerptHeadRows 4 ; cd:tableExcerptTailRows 2 .
+
     ex:l11-scene-five-factor-half a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-five-factor-half-heading, ex:l11-item-five-factor-half-idea, ex:l11-item-five-factor-half-full, ex:l11-item-five-factor-half-alias-intro, ex:l11-item-five-factor-half-aliases, ex:l11-item-five-factor-half-intro-first-two-factor, ex:l11-item-five-factor-half-match-first-two-factor, ex:l11-item-five-factor-half-intro-more-two-factor, ex:l11-item-five-factor-half-match-more-two-factor, ex:l11-item-five-factor-half-intro-intercept, ex:l11-item-five-factor-half-match-intercept, ex:l11-item-five-factor-half-intro-merged, ex:l11-item-five-factor-half-merged, ex:l11-item-five-factor-half-compare-intro, ex:l11-item-five-factor-half-compare, ex:l11-item-five-factor-half-hierarchy-visual, ex:l11-item-five-factor-half-hierarchy, ex:l11-item-five-factor-half-planning-question, ex:l11-item-five-factor-half-order-pattern, ex:l11-item-five-factor-half-levels, ex:l11-item-five-factor-half-word-definition, ex:l11-item-five-factor-half-four-word, ex:l11-item-five-factor-half-four-signs, ex:l11-item-five-factor-half-word, ex:l11-item-five-factor-half-half-word, ex:l11-item-five-factor-half-consequence, ex:l11-item-five-factor-half-word-lengths ;
+        cd:hasSceneItem ex:l11-item-five-factor-half-heading, ex:l11-item-five-factor-half-idea, ex:l11-item-five-factor-half-full, ex:l11-item-five-factor-half-alias-intro, ex:l11-item-five-factor-half-aliases, ex:l11-item-five-factor-half-intro-first-two-factor, ex:l11-item-five-factor-half-match-first-two-factor, ex:l11-item-five-factor-half-intro-more-two-factor, ex:l11-item-five-factor-half-match-more-two-factor, ex:l11-item-five-factor-half-intro-intercept, ex:l11-item-five-factor-half-match-intercept, ex:l11-item-five-factor-half-intro-merged, ex:l11-item-five-factor-half-merged, ex:l11-item-five-factor-half-compare-intro, ex:l11-item-five-factor-half-compare, ex:l11-item-five-factor-half-hierarchy-visual, ex:l11-item-five-factor-half-hierarchy, ex:l11-item-five-factor-half-planning-question, ex:l11-item-five-factor-half-order-pattern, ex:l11-item-five-factor-half-levels, ex:l11-item-five-factor-half-word-definition, ex:l11-item-five-factor-half-four-word, ex:l11-item-five-factor-half-four-signs, ex:l11-item-five-factor-half-word, ex:l11-item-five-factor-half-half-word, ex:l11-item-five-factor-half-consequence, ex:l11-item-five-factor-half-word-lengths, ex:l11-item-l11-five-factor-half-short-generator-explanation, ex:l11-item-l11-five-factor-half-short-generator-aliases ;
         cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
-        cd:narration "Start with all 16 runs and 32 effect columns. Match and merge the main-effect pairs, then the two-factor pairs in two groups and finally the intercept pair. Compare the alias patterns in the 4−1 and 5−1 plans. In 5−1, two-factor terms have three-factor partners, so all ten have distinct columns. If CDE is negligible, the shared pattern estimates AB. Introduce resolution to describe the difference between the plans. Give factors letter names and multiply columns row by row. Use D squared to find ABCD in the 4−1 plan, then E squared to find ABCDE in the 5−1 plan."@en ;
+        cd:narration "Start with all 16 runs and 32 effect columns. Match and merge the main-effect pairs, then the two-factor pairs in two groups and finally the intercept pair. Compare the alias patterns in the 4−1 and 5−1 plans. In 5−1, two-factor terms have three-factor partners, so all ten have distinct columns. If CDE is negligible, the shared pattern estimates AB. Introduce resolution to describe the difference between the plans. Give factors letter names and multiply columns row by row. Use D squared to find ABCD in the 4−1 plan, then E squared to find ABCDE in the 5−1 plan. Keep the same run count and try E = ABC. The shorter word ABCE brings back aliases between two-factor terms, such as AB and CE."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
 
@@ -930,6 +935,65 @@
         cd:narration "Fix A, B and C as the three base factors and choose product columns for D and E. Set D equal to ABC temporarily. Substitute it into ABCD and ABD to see why the first makes E constant and the second copies C. Work through the first numeric row and show what happens when C switches level. Aim for resolution IV. Each generator word would need all three base factors, so combine ABCD and ABCE. The product DE aliases the two main effects. Return to D equals AB and E equals AC. The shortest word has length three, so III is the maximum for this regular eight-run plan."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
+    ex:l11-item-resolution-ceiling-heading a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-resolution-ceiling-heading .
+
+    ex:l11-item-resolution-ceiling-compare a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-ceiling-compare .
+
+    ex:l11-item-resolution-ceiling-maxima a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-resolution-ceiling-maxima .
+
+    ex:l11-item-resolution-ceiling-general a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-ceiling-general .
+
+    ex:l11-item-resolution-ceiling-bound a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-resolution-ceiling-bound .
+
+    ex:l11-item-resolution-ceiling-use a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-resolution-ceiling-use .
+
+    ex:l11-item-resolution-ceiling-reference a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 7 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-fraction .
+
+    ex:l11-scene-resolution-ceiling a cd:SceneDefinition ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-resolution-ceiling-heading, ex:l11-item-resolution-ceiling-compare, ex:l11-item-resolution-ceiling-maxima, ex:l11-item-resolution-ceiling-general, ex:l11-item-resolution-ceiling-bound, ex:l11-item-resolution-ceiling-use, ex:l11-item-resolution-ceiling-reference ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
+        cd:narration "Compare the half and quarter fractions. With one generator, use every factor in the only word. With two generators, their product gives the third word. Each letter can appear in at most two of the three words. Extend this counting idea to all generator products. The upper bound rules out impossible targets. An actual generator set tells us which resolution we have reached."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-ten-factor-intro-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-ten-factor-intro .
+
+    ex:l11-item-ten-factor-intro-summary a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-summary-ten-factor-intro .
+
+    ex:l11-scene-ten-factor-intro a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-ten-factor-intro-heading, ex:l11-item-ten-factor-intro-summary ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:narration "Ten factors at two levels would take 1,024 runs in a full factorial. We will use the caffeine example to decide which effects a smaller design needs to distinguish."@en ;
+        cd:teachingSceneType cd:ChapterSlide .
+
     ex:l11-item-ten-factor-reactor-heading a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
         cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-heading-ten-factor-reactor .
@@ -1006,261 +1070,640 @@
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
         cd:position 19 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-reactor-main-question .
 
-    ex:l11-item-ten-factor-reactor-interaction-question a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 20 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-reactor-interaction-question .
-
     ex:l11-item-ten-factor-reactor-questions a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 21 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-reactor-questions .
+        cd:position 20 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-reactor-questions .
 
     ex:l11-item-ten-factor-reactor-reference a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
-        cd:position 22 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-caffeine-uv .
+        cd:position 21 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-caffeine-uv .
 
     ex:l11-scene-ten-factor-reactor a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-ten-factor-reactor-heading, ex:l11-item-ten-factor-reactor-reactor, ex:l11-item-ten-factor-reactor-measure, ex:l11-item-ten-factor-reactor-diagram, ex:l11-item-ten-factor-reactor-treatment, ex:l11-item-ten-factor-reactor-coding, ex:l11-item-ten-factor-reactor-treatment-graphic, ex:l11-item-ten-factor-reactor-treatment-levels, ex:l11-item-ten-factor-reactor-water, ex:l11-item-ten-factor-reactor-water-graphic, ex:l11-item-ten-factor-reactor-water-levels, ex:l11-item-ten-factor-reactor-batch, ex:l11-item-ten-factor-reactor-batch-graphic, ex:l11-item-ten-factor-reactor-batch-levels, ex:l11-item-ten-factor-reactor-example, ex:l11-item-ten-factor-reactor-budget, ex:l11-item-ten-factor-reactor-response-graphic, ex:l11-item-ten-factor-reactor-response, ex:l11-item-ten-factor-reactor-main-question, ex:l11-item-ten-factor-reactor-interaction-question, ex:l11-item-ten-factor-reactor-questions, ex:l11-item-ten-factor-reactor-reference ;
+        cd:hasSceneItem ex:l11-item-ten-factor-reactor-heading, ex:l11-item-ten-factor-reactor-reactor, ex:l11-item-ten-factor-reactor-measure, ex:l11-item-ten-factor-reactor-diagram, ex:l11-item-ten-factor-reactor-treatment, ex:l11-item-ten-factor-reactor-coding, ex:l11-item-ten-factor-reactor-treatment-graphic, ex:l11-item-ten-factor-reactor-treatment-levels, ex:l11-item-ten-factor-reactor-water, ex:l11-item-ten-factor-reactor-water-graphic, ex:l11-item-ten-factor-reactor-water-levels, ex:l11-item-ten-factor-reactor-batch, ex:l11-item-ten-factor-reactor-batch-graphic, ex:l11-item-ten-factor-reactor-batch-levels, ex:l11-item-ten-factor-reactor-example, ex:l11-item-ten-factor-reactor-budget, ex:l11-item-ten-factor-reactor-response-graphic, ex:l11-item-ten-factor-reactor-response, ex:l11-item-ten-factor-reactor-main-question, ex:l11-item-ten-factor-reactor-questions, ex:l11-item-ten-factor-reactor-reference ;
         cd:hasSource ex:l11-source-teaching, ex:l11-source-caffeine-uv ;
-        cd:narration "Follow one batch from untreated water to the final caffeine measurement. Introduce the settings in treatment, water and batch groups. Calculate one example response. Use the two planning questions to distinguish screening a setting from studying a joint effect."@en ;
+        cd:narration "Follow one batch from untreated water to the final caffeine measurement. Introduce the settings in treatment, water and batch groups. Calculate one example response. Define three planning tasks. Use resolution III to screen main effects when two-factor interactions are small. Use IV to keep main effects separate when two-factor interactions may matter. Use V to estimate the two-factor terms separately."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
     ex:l11-item-ten-factor-iii-heading a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
         cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-heading-ten-factor-iii .
 
-    ex:l11-item-ten-factor-iii-pattern a cd:SceneItem ;
+    ex:l11-item-ten-factor-iii-target a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-pattern .
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-target .
 
-    ex:l11-item-ten-factor-iii-extra a cd:SceneItem ;
+    ex:l11-item-ten-factor-iii-generator-count a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-ten-factor-iii-generator-count .
+
+    ex:l11-item-ten-factor-iii-pair-count a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-extra .
+        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-pair-count .
 
-    ex:l11-item-ten-factor-iii-pattern-table a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 4 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iii-pattern-table .
+    ex:l11-item-ten-factor-iii-distinct-pairs a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-ten-factor-iii-distinct-pairs .
 
-    ex:l11-item-ten-factor-iii-question a cd:SceneItem ;
+    ex:l11-item-ten-factor-iii-expand-note a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-question .
+        cd:position 6 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-expand-note .
 
-    ex:l11-item-ten-factor-iii-capacity a cd:SceneItem ;
+    ex:l11-item-ten-factor-iii-expand a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-ten-factor-iii-expand .
+
+    ex:l11-item-ten-factor-iii-factor-note a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-capacity .
+        cd:position 8 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-factor-note .
 
-    ex:l11-item-ten-factor-iii-capacity-graphic a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
-        cd:position 7 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-ten-factor-iii-capacity-graphic .
+    ex:l11-item-ten-factor-iii-factor a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 9 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-ten-factor-iii-factor .
 
-    ex:l11-item-ten-factor-iii-capacity-table a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 8 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iii-capacity-table .
-
-    ex:l11-item-ten-factor-iii-assign-one a cd:SceneItem ;
+    ex:l11-item-ten-factor-iii-build a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 9 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-assign-one .
-
-    ex:l11-item-ten-factor-iii-assign-next a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 10 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-assign-next .
-
-    ex:l11-item-ten-factor-iii-assign-table a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 11 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iii-assign-table .
-
-    ex:l11-item-ten-factor-iii-choose a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 12 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-choose .
-
-    ex:l11-item-ten-factor-iii-worked a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 13 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-worked .
+        cd:position 10 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-build .
 
     ex:l11-item-ten-factor-iii-rules a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 14 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iii-rules .
+        cd:position 11 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iii-rules .
 
-    ex:l11-item-ten-factor-iii-decode a cd:SceneItem ;
+    ex:l11-item-ten-factor-iii-alias-plan-note a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 15 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-decode .
+        cd:position 12 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-alias-plan-note .
 
-    ex:l11-item-ten-factor-iii-bicarb a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 16 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-bicarb .
-
-    ex:l11-item-ten-factor-iii-recipe a cd:SceneItem ;
+    ex:l11-item-ten-factor-iii-plan a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 17 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iii-recipe .
-
-    ex:l11-item-ten-factor-iii-sheet-one a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 18 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-sheet-one .
-
-    ex:l11-item-ten-factor-iii-runs-one a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 19 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iii-runs-one .
-
-    ex:l11-item-ten-factor-iii-sheet-two a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 20 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iii-sheet-two .
-
-    ex:l11-item-ten-factor-iii-runs-two a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 21 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iii-runs-two .
+        cd:position 13 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iii-plan ; cd:tableExcerptHeadRows 4 ; cd:tableExcerptTailRows 3 .
 
     ex:l11-item-ten-factor-iii-reference a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
-        cd:position 22 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-fraction .
+        cd:position 14 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-fraction .
 
     ex:l11-scene-ten-factor-iii a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-ten-factor-iii-heading, ex:l11-item-ten-factor-iii-pattern, ex:l11-item-ten-factor-iii-extra, ex:l11-item-ten-factor-iii-pattern-table, ex:l11-item-ten-factor-iii-question, ex:l11-item-ten-factor-iii-capacity, ex:l11-item-ten-factor-iii-capacity-graphic, ex:l11-item-ten-factor-iii-capacity-table, ex:l11-item-ten-factor-iii-assign-one, ex:l11-item-ten-factor-iii-assign-next, ex:l11-item-ten-factor-iii-assign-table, ex:l11-item-ten-factor-iii-choose, ex:l11-item-ten-factor-iii-worked, ex:l11-item-ten-factor-iii-rules, ex:l11-item-ten-factor-iii-decode, ex:l11-item-ten-factor-iii-bicarb, ex:l11-item-ten-factor-iii-recipe, ex:l11-item-ten-factor-iii-sheet-one, ex:l11-item-ten-factor-iii-runs-one, ex:l11-item-ten-factor-iii-sheet-two, ex:l11-item-ten-factor-iii-runs-two, ex:l11-item-ten-factor-iii-reference ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-ten-factor-iii-heading, ex:l11-item-ten-factor-iii-target, ex:l11-item-ten-factor-iii-generator-count, ex:l11-item-ten-factor-iii-pair-count, ex:l11-item-ten-factor-iii-distinct-pairs, ex:l11-item-ten-factor-iii-expand-note, ex:l11-item-ten-factor-iii-expand, ex:l11-item-ten-factor-iii-factor-note, ex:l11-item-ten-factor-iii-factor, ex:l11-item-ten-factor-iii-build, ex:l11-item-ten-factor-iii-rules, ex:l11-item-ten-factor-iii-alias-plan-note, ex:l11-item-ten-factor-iii-plan, ex:l11-item-ten-factor-iii-reference ;
         cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
-        cd:narration "Show a four-run grid for UV and peroxide and build the third sign pattern by multiplication. Count the available patterns and choose sixteen runs. Assign the bicarbonate pattern one row at a time before assigning the other columns. Translate the first row back to laboratory settings and read both pages of runs."@en ;
+        cd:narration "Start with ten factors. Count the needed generators as ten minus the number of base factors. Count the distinct pair products that the base can supply. Solve the inequality for the base size by clearing the denominator and factoring the quadratic. Check that the factor b plus five is positive. Choose the smallest base of four factors. Cross the two levels of A through D to get sixteen corner rows and use six generators to fill E through J. Read the two-factor aliases in the column labels. Add three independent centre batches with all factors at their midpoint."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
     ex:l11-item-ten-factor-iv-heading a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
-        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-heading-ten-factor-iv .
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-ten-factor-iv-heading .
 
-    ex:l11-item-ten-factor-iv-ambiguity a cd:SceneItem ;
+    ex:l11-item-ten-factor-iv-target a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-ambiguity .
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-target .
 
-    ex:l11-item-ten-factor-iv-same-output a cd:SceneItem ;
+    ex:l11-item-ten-factor-iv-generator-count a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-ten-factor-iii-generator-count .
+
+    ex:l11-item-ten-factor-iv-count-note a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-same-output .
+        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-count-note .
 
-    ex:l11-item-ten-factor-iv-initial-graphic a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
-        cd:position 4 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-ten-factor-iv-initial-graphic .
+    ex:l11-item-ten-factor-iv-distinct-triples a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-ten-factor-iv-distinct-triples .
 
-    ex:l11-item-ten-factor-iv-initial-predictions a cd:SceneItem ;
+    ex:l11-item-ten-factor-iv-need-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-need-note .
+
+    ex:l11-item-ten-factor-iv-triple-need a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-ten-factor-iv-triple-need .
+
+    ex:l11-item-ten-factor-iv-expand-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 8 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-expand-note .
+
+    ex:l11-item-ten-factor-iv-expand a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 9 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-ten-factor-iv-expand .
+
+    ex:l11-item-ten-factor-iv-solve-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 10 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-solve-note .
+
+    ex:l11-item-ten-factor-iv-solve a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 11 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-ten-factor-iv-solve .
+
+    ex:l11-item-ten-factor-iv-options-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 12 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-options-note .
+
+    ex:l11-item-ten-factor-iv-triple-options a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 5 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iv-initial-predictions .
+        cd:position 13 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iv-triple-options .
 
-    ex:l11-item-ten-factor-iv-mirror a cd:SceneItem ;
+    ex:l11-item-ten-factor-iv-build a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-mirror .
-
-    ex:l11-item-ten-factor-iv-contrast a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 7 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-contrast .
-
-    ex:l11-item-ten-factor-iv-mirror-row a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 8 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iv-mirror-row .
-
-    ex:l11-item-ten-factor-iv-compare-physical a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 9 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-compare-physical .
-
-    ex:l11-item-ten-factor-iv-separate-bicarb a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 10 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-separate-bicarb .
-
-    ex:l11-item-ten-factor-iv-mirror-settings a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 11 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iv-mirror-settings .
-
-    ex:l11-item-ten-factor-iv-split-output a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 12 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-split-output .
-
-    ex:l11-item-ten-factor-iv-use-all a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 13 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-use-all .
-
-    ex:l11-item-ten-factor-iv-mirror-graphic a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
-        cd:position 14 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-ten-factor-iv-mirror-graphic .
-
-    ex:l11-item-ten-factor-iv-mirror-predictions a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 15 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iv-mirror-predictions .
-
-    ex:l11-item-ten-factor-iv-pair-example a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 16 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-pair-example .
-
-    ex:l11-item-ten-factor-iv-pair-rule a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 17 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-pair-rule .
-
-    ex:l11-item-ten-factor-iv-pair-examples a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 18 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iv-pair-examples .
-
-    ex:l11-item-ten-factor-iv-bound a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 19 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-bound .
-
-    ex:l11-item-ten-factor-iv-capacity a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 20 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-capacity .
-
-    ex:l11-item-ten-factor-iv-slots-graphic a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
-        cd:position 21 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-ten-factor-iv-slots-graphic .
-
-    ex:l11-item-ten-factor-iv-capacity-table a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 22 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iv-capacity-table .
-
-    ex:l11-item-ten-factor-iv-base a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 23 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-base .
-
-    ex:l11-item-ten-factor-iv-odd a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 24 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-odd .
+        cd:position 14 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-build .
 
     ex:l11-item-ten-factor-iv-rules a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 25 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iv-rules .
+        cd:position 15 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iv-rules .
 
-    ex:l11-item-ten-factor-iv-sheet-one a cd:SceneItem ;
+    ex:l11-item-ten-factor-iv-plan-note a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 26 ; cd:onlyAtStage 7 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-sheet-one .
+        cd:position 16 ; cd:onlyAtStage 7 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-plan-note .
 
-    ex:l11-item-ten-factor-iv-runs-one a cd:SceneItem ;
+    ex:l11-item-ten-factor-iv-plan a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 27 ; cd:onlyAtStage 7 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iv-runs-one .
-
-    ex:l11-item-ten-factor-iv-sheet-two a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 28 ; cd:onlyAtStage 8 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-sheet-two .
-
-    ex:l11-item-ten-factor-iv-runs-two a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 29 ; cd:onlyAtStage 8 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iv-runs-two .
-
-    ex:l11-item-ten-factor-iv-interpret a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 30 ; cd:onlyAtStage 9 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-interpret .
-
-    ex:l11-item-ten-factor-iv-follow-up a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 31 ; cd:onlyAtStage 9 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-iv-follow-up .
-
-    ex:l11-item-ten-factor-iv-decision a cd:SceneItem ;
-        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 32 ; cd:onlyAtStage 9 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iv-decision .
+        cd:position 17 ; cd:onlyAtStage 7 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-iv-plan ; cd:tableExcerptHeadRows 4 ; cd:tableExcerptTailRows 3 .
 
     ex:l11-item-ten-factor-iv-reference a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
-        cd:position 33 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-fraction .
+        cd:position 18 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-ten-factor-iv .
 
     ex:l11-scene-ten-factor-iv a cd:SceneDefinition ;
-        cd:authoredResource true ;
-        cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-ten-factor-iv-heading, ex:l11-item-ten-factor-iv-ambiguity, ex:l11-item-ten-factor-iv-same-output, ex:l11-item-ten-factor-iv-initial-graphic, ex:l11-item-ten-factor-iv-initial-predictions, ex:l11-item-ten-factor-iv-mirror, ex:l11-item-ten-factor-iv-contrast, ex:l11-item-ten-factor-iv-mirror-row, ex:l11-item-ten-factor-iv-compare-physical, ex:l11-item-ten-factor-iv-separate-bicarb, ex:l11-item-ten-factor-iv-mirror-settings, ex:l11-item-ten-factor-iv-split-output, ex:l11-item-ten-factor-iv-use-all, ex:l11-item-ten-factor-iv-mirror-graphic, ex:l11-item-ten-factor-iv-mirror-predictions, ex:l11-item-ten-factor-iv-pair-example, ex:l11-item-ten-factor-iv-pair-rule, ex:l11-item-ten-factor-iv-pair-examples, ex:l11-item-ten-factor-iv-bound, ex:l11-item-ten-factor-iv-capacity, ex:l11-item-ten-factor-iv-slots-graphic, ex:l11-item-ten-factor-iv-capacity-table, ex:l11-item-ten-factor-iv-base, ex:l11-item-ten-factor-iv-odd, ex:l11-item-ten-factor-iv-rules, ex:l11-item-ten-factor-iv-sheet-one, ex:l11-item-ten-factor-iv-runs-one, ex:l11-item-ten-factor-iv-sheet-two, ex:l11-item-ten-factor-iv-runs-two, ex:l11-item-ten-factor-iv-interpret, ex:l11-item-ten-factor-iv-follow-up, ex:l11-item-ten-factor-iv-decision, ex:l11-item-ten-factor-iv-reference ;
-        cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
-        cd:narration "Start with two explanations that predict the same removal in all sixteen original runs. Flip the settings to build mirror batches. The bicarbonate sign changes and the UV by peroxide product stays. Show how that splits the predictions. Then explain why sixteen regular runs cannot keep ten such main effects clear, verify the thirty-two-run construction, and compare the practical choices."@en ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-ten-factor-iv-heading, ex:l11-item-ten-factor-iv-target, ex:l11-item-ten-factor-iv-generator-count, ex:l11-item-ten-factor-iv-count-note, ex:l11-item-ten-factor-iv-distinct-triples, ex:l11-item-ten-factor-iv-need-note, ex:l11-item-ten-factor-iv-triple-need, ex:l11-item-ten-factor-iv-expand-note, ex:l11-item-ten-factor-iv-expand, ex:l11-item-ten-factor-iv-solve-note, ex:l11-item-ten-factor-iv-solve, ex:l11-item-ten-factor-iv-options-note, ex:l11-item-ten-factor-iv-triple-options, ex:l11-item-ten-factor-iv-build, ex:l11-item-ten-factor-iv-rules, ex:l11-item-ten-factor-iv-plan-note, ex:l11-item-ten-factor-iv-plan, ex:l11-item-ten-factor-iv-reference ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-ten-factor-iv ;
+        cd:narration "Use the same steps as for resolution III. Each added main factor needs a different three-factor product. Count triples by choosing three different base factors and dividing by the six possible orders. Compare the number of triples with ten minus the number of base factors. Clear the denominator and regroup the cubic around four. Its positive second factor forces b to exceed four. List the ten triples from five base factors. Any five distinct triples work. Compare the alias of AB under two selections. Assign five generators and fill the thirty-two corner runs and three centre batches."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
 
+    ex:l11-item-ten-factor-v-heading a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-ten-factor-v-heading .
+
+    ex:l11-item-ten-factor-v-target a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-v-target .
+
+    ex:l11-item-ten-factor-v-generator-count a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-ten-factor-iii-generator-count .
+
+    ex:l11-item-ten-factor-v-count-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-v-count-note .
+
+    ex:l11-item-ten-factor-v-distinct-quartets a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-ten-factor-v-distinct-quartets .
+
+    ex:l11-item-ten-factor-v-need-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-v-need-note .
+
+    ex:l11-item-ten-factor-v-quartet-need a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-ten-factor-v-quartet-need .
+
+    ex:l11-item-ten-factor-v-solve-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 8 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-v-solve-note .
+
+    ex:l11-item-ten-factor-v-solve a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 9 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-ten-factor-v-solve .
+
+    ex:l11-item-ten-factor-v-five-bound-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 10 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-v-five-bound-note .
+
+    ex:l11-item-ten-factor-v-five-bound a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
+        cd:position 11 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-ten-factor-v-five-bound .
+
+    ex:l11-item-ten-factor-v-reference a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 12 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-ten-factor-iv .
+
+    ex:l11-scene-ten-factor-v a cd:SceneDefinition ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-ten-factor-v-heading, ex:l11-item-ten-factor-v-target, ex:l11-item-ten-factor-v-generator-count, ex:l11-item-ten-factor-v-count-note, ex:l11-item-ten-factor-v-distinct-quartets, ex:l11-item-ten-factor-v-need-note, ex:l11-item-ten-factor-v-quartet-need, ex:l11-item-ten-factor-v-solve-note, ex:l11-item-ten-factor-v-solve, ex:l11-item-ten-factor-v-five-bound-note, ex:l11-item-ten-factor-v-five-bound, ex:l11-item-ten-factor-v-reference ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-ten-factor-iv ;
+        cd:narration "Count quartets and solve for b. With five bases we have enough quartets on paper and the general upper bound allows resolution V. Next check which quartets can be used together."@en ; cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-ten-factor-v-compat-heading a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-ten-factor-v-compat-heading .
+
+    ex:l11-item-ten-factor-v-cancel-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-v-cancel-note .
+
+    ex:l11-item-ten-factor-v-cancel-table a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-v-cancel-table .
+
+    ex:l11-item-ten-factor-v-five-words-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-v-five-words-note .
+
+    ex:l11-item-ten-factor-v-five-words a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-v-five-words ; cd:tableExcerptHeadRows 4 ; cd:tableExcerptTailRows 2 .
+
+    ex:l11-item-ten-factor-v-five-options-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-v-five-options-note .
+
+    ex:l11-item-ten-factor-v-five-options a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-v-five-options .
+
+    ex:l11-item-ten-factor-v-omissions-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 8 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-v-omissions-note .
+
+    ex:l11-item-ten-factor-v-omissions-table a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 9 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-v-omissions-table .
+
+    ex:l11-item-ten-factor-v-six-options-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 10 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-v-six-options-note .
+
+    ex:l11-item-ten-factor-v-six-options a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 11 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-v-six-options .
+
+    ex:l11-item-ten-factor-v-base-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 12 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-v-base-note .
+
+    ex:l11-item-ten-factor-v-base-check a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 13 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-v-base-check .
+
+    ex:l11-item-ten-factor-v-compatibility-reference a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 14 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-ten-factor-iv .
+
+    ex:l11-scene-ten-factor-v-compatibility a cd:SceneDefinition ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-ten-factor-v-compat-heading, ex:l11-item-ten-factor-v-cancel-note, ex:l11-item-ten-factor-v-cancel-table, ex:l11-item-ten-factor-v-five-words-note, ex:l11-item-ten-factor-v-five-words, ex:l11-item-ten-factor-v-five-options-note, ex:l11-item-ten-factor-v-five-options, ex:l11-item-ten-factor-v-omissions-note, ex:l11-item-ten-factor-v-omissions-table, ex:l11-item-ten-factor-v-six-options-note, ex:l11-item-ten-factor-v-six-options, ex:l11-item-ten-factor-v-base-note, ex:l11-item-ten-factor-v-base-check, ex:l11-item-ten-factor-v-compatibility-reference ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-ten-factor-iv ;
+        cd:narration "Follow the three shared letters in FG. Their squares leave DE, which makes the columns identical on every run. Mark omitted letters for six bases. A fourth pair must overlap because the first three already use all six letters. These two limits lead to seven base factors."@en ; cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-ten-factor-v-build-heading a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-ten-factor-v-build-heading .
+
+    ex:l11-item-ten-factor-v-options-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-v-options-note .
+
+    ex:l11-item-ten-factor-v-options a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-v-options .
+
+    ex:l11-item-ten-factor-v-build a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-v-build .
+
+    ex:l11-item-ten-factor-v-rules a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-v-rules .
+
+    ex:l11-item-ten-factor-v-verify a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-v-verify .
+
+    ex:l11-item-ten-factor-v-words a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-v-words .
+
+    ex:l11-item-ten-factor-v-plan-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 8 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-v-plan-note .
+
+    ex:l11-item-ten-factor-v-plan a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 9 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-v-plan ; cd:tableExcerptHeadRows 4 ; cd:tableExcerptTailRows 3 .
+
+    ex:l11-item-ten-factor-v-plan-reference a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 10 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-ten-factor-iv .
+
+    ex:l11-scene-ten-factor-v-plan a cd:SceneDefinition ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-ten-factor-v-build-heading, ex:l11-item-ten-factor-v-options-note, ex:l11-item-ten-factor-v-options, ex:l11-item-ten-factor-v-build, ex:l11-item-ten-factor-v-rules, ex:l11-item-ten-factor-v-verify, ex:l11-item-ten-factor-v-words, ex:l11-item-ten-factor-v-plan-note, ex:l11-item-ten-factor-v-plan, ex:l11-item-ten-factor-v-plan-reference ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-ten-factor-iv ;
+        cd:narration "With seven base factors, choose three compatible quartets. Check every defining word and finish the 128 corner runs with three independent centre runs."@en ; cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-ten-factor-compare-heading a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-ten-factor-compare-heading .
+
+    ex:l11-item-ten-factor-compare-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-ten-factor-compare-note .
+
+    ex:l11-item-ten-factor-compare-table a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-ten-factor-compare-table .
+
+    ex:l11-scene-ten-factor-compare a cd:SceneDefinition ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-ten-factor-compare-heading, ex:l11-item-ten-factor-compare-note, ex:l11-item-ten-factor-compare-table ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:narration "Compare the three regular fractions using the same ten reactor factors and three centre batches. Ask whether a screening decision could use fewer than sixteen corner runs."@en ; cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-pb-intro-heading a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-pb-intro-heading .
+
+    ex:l11-item-pb-intro-line a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-pb-intro-line .
+
+    ex:l11-scene-pb-intro a cd:SceneDefinition ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-pb-intro-heading, ex:l11-item-pb-intro-line ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-pb ;
+        cd:narration "Introduce Plackett–Burman as a two-level screening design for the caffeine reactor."@en ;
+        cd:teachingSceneType cd:ChapterSlide .
+
+    ex:l11-item-pb-principle-heading a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-pb-principle-heading .
+
+    ex:l11-item-pb-matrix-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-pb-matrix-note .
+
+    ex:l11-item-pb-matrix-table a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-pb-matrix-table .
+
+    ex:l11-item-pb-pair-plus-plus a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-pb-pair-plus-plus .
+
+    ex:l11-item-pb-pair-plus-minus a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-pb-pair-plus-minus .
+
+    ex:l11-item-pb-pair-minus-plus a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-pb-pair-minus-plus .
+
+    ex:l11-item-pb-pair-minus-minus a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-pb-pair-minus-minus .
+
+    ex:l11-item-pb-pair-all-balanced a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 8 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-pb-pair-all-balanced .
+
+    ex:l11-item-pb-principle-reference a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 9 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-pb .
+
+    ex:l11-scene-pb-principle a cd:SceneDefinition ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-pb-principle-heading, ex:l11-item-pb-matrix-note, ex:l11-item-pb-matrix-table, ex:l11-item-pb-pair-plus-plus, ex:l11-item-pb-pair-plus-minus, ex:l11-item-pb-pair-minus-plus, ex:l11-item-pb-pair-minus-minus, ex:l11-item-pb-pair-all-balanced, ex:l11-item-pb-principle-reference ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-pb ;
+        cd:narration "Introduce Plackett–Burman designs as resolution III screening designs with partial aliasing. Eleven factors share twelve runs because every pair is balanced. Choose the appropriate published template before assigning the reactor settings."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-pb-catalog-heading a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-pb-catalog-heading .
+
+    ex:l11-item-pb-catalog-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-pb-catalog-note .
+
+    ex:l11-item-pb-catalog-table a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-pb-catalog-table .
+
+    ex:l11-item-pb-catalog-reference-12 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 4 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-pb12 .
+
+    ex:l11-item-pb-catalog-reference-20 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 5 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-pb20 .
+
+    ex:l11-item-pb-catalog-reference-24 a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 6 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-pb24 .
+
+    ex:l11-scene-pb-catalog a cd:SceneDefinition ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-pb-catalog-heading, ex:l11-item-pb-catalog-note, ex:l11-item-pb-catalog-table, ex:l11-item-pb-catalog-reference-12, ex:l11-item-pb-catalog-reference-20, ex:l11-item-pb-catalog-reference-24 ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-pb12, ex:l11-source-pb20, ex:l11-source-pb24 ;
+        cd:narration "Choose among published matrices according to how many factor columns you need. The run count is a multiple of four. For our ten factors, the twelve-run pattern provides eleven columns and leaves one spare."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-pb-reactor-heading a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-pb-reactor-heading .
+
+    ex:l11-item-pb-assign-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-pb-assign-note .
+
+    ex:l11-item-pb-assign-table a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-pb-assign-table .
+
+    ex:l11-item-pb-plan-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-pb-plan-note .
+
+    ex:l11-item-pb-plan-table a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-pb-plan-table .
+
+    ex:l11-item-pb-reactor-reference a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 6 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-pb .
+
+    ex:l11-scene-pb-reactor a cd:SceneDefinition ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-pb-reactor-heading, ex:l11-item-pb-assign-note, ex:l11-item-pb-assign-table, ex:l11-item-pb-plan-note, ex:l11-item-pb-plan-table, ex:l11-item-pb-reactor-reference ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-pb ;
+        cd:narration "Assign the existing factors to columns A through J and leave the last pattern unused. Plan twelve independent corner batches and three centre batches. Record caffeine removal for each batch."@en ; cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-bbd-intro-heading a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-bbd-intro-heading .
+
+    ex:l11-item-bbd-intro-line a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-bbd-intro-line .
+
+    ex:l11-scene-bbd-intro a cd:SceneDefinition ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-bbd-intro-heading, ex:l11-item-bbd-intro-line ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-bbd ;
+        cd:narration "Introduce the next task after a screening campaign: measure a response surface inside the range of three promising factors."@en ; cd:teachingSceneType cd:ChapterSlide .
+
+    ex:l11-item-bbd-curvature-heading a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-bbd-curvature-heading .
+
+    ex:l11-item-bbd-endpoint-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-bbd-endpoint-note .
+
+    ex:l11-item-bbd-curvature-figure a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-bbd-curvature .
+
+    ex:l11-item-bbd-ranges-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-bbd-ranges-note .
+
+    ex:l11-item-bbd-ranges-table a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-bbd-ranges-table .
+
+    ex:l11-item-bbd-curvature-reference a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 6 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-bbd .
+
+    ex:l11-scene-bbd-curvature a cd:SceneDefinition ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-bbd-curvature-heading, ex:l11-item-bbd-endpoint-note, ex:l11-item-bbd-curvature-figure, ex:l11-item-bbd-ranges-note, ex:l11-item-bbd-ranges-table, ex:l11-item-bbd-curvature-reference ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-bbd ;
+        cd:narration "Both illustrated trends are consistent with the two end points. A middle level helps resolve curvature. Define a follow-up experiment using UV irradiance, peroxide dose and exposure time."@en ; cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-bbd-geometry-heading a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-bbd-geometry-heading .
+
+    ex:l11-item-bbd-pair-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-bbd-pair-note .
+
+    ex:l11-item-bbd-pair-slice a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-bbd-pair-slice .
+
+    ex:l11-item-bbd-cube-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-bbd-cube-note .
+
+    ex:l11-item-bbd-cube a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-bbd-cube .
+
+    ex:l11-item-bbd-plan-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-bbd-plan-note .
+
+    ex:l11-item-bbd-plan-table a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-bbd-plan-table .
+
+    ex:l11-item-bbd-geometry-reference a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 8 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-bbd .
+
+    ex:l11-scene-bbd-geometry a cd:SceneDefinition ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-bbd-geometry-heading, ex:l11-item-bbd-pair-note, ex:l11-item-bbd-pair-slice, ex:l11-item-bbd-cube-note, ex:l11-item-bbd-cube, ex:l11-item-bbd-plan-note, ex:l11-item-bbd-plan-table, ex:l11-item-bbd-geometry-reference ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-bbd ;
+        cd:narration "Hold exposure time at its centre and locate four UV and peroxide combinations on the cube edges. Repeat for the other pairs and add three independent centre batches. Read the resulting run sheet."@en ; cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-bbd-interpret-heading a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-bbd-interpret-heading .
+
+    ex:l11-item-bbd-model-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-bbd-model-note .
+
+    ex:l11-item-bbd-model-table a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-bbd-model-table .
+
+    ex:l11-item-bbd-decision-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-bbd-decision-note .
+
+    ex:l11-item-bbd-decision-table a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-bbd-decision-table .
+
+    ex:l11-item-bbd-interpret-reference a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 6 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-bbd .
+
+    ex:l11-scene-bbd-interpret a cd:SceneDefinition ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-bbd-interpret-heading, ex:l11-item-bbd-model-note, ex:l11-item-bbd-model-table, ex:l11-item-bbd-decision-note, ex:l11-item-bbd-decision-table, ex:l11-item-bbd-interpret-reference ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-bbd ;
+        cd:narration "Explain the ten coefficients, degrees of freedom and confirmation batches. Revisit how the follow-up answers a different question from the screening design."@en ; cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-bbd-run-counts-heading a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-bbd-run-counts-heading .
+
+    ex:l11-item-bbd-run-counts-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-bbd-run-counts-note .
+
+    ex:l11-item-bbd-run-counts-table a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-bbd-run-counts-table .
+
+    ex:l11-item-bbd-run-counts-counts a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 4 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-bbd-counts .
+
+    ex:l11-scene-bbd-run-counts a cd:SceneDefinition ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-bbd-run-counts-heading, ex:l11-item-bbd-run-counts-note, ex:l11-item-bbd-run-counts-table, ex:l11-item-bbd-run-counts-counts ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-bbd-counts ;
+        cd:narration "Compare standard run counts and separate centre runs from other design points."@en ; cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-bbd-four-factor-heading a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-bbd-four-factor-heading .
+
+    ex:l11-item-bbd-four-factor-note a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-bbd-four-factor-note .
+
+    ex:l11-item-bbd-four-factor-first a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-bbd-four-factor-first .
+
+    ex:l11-item-bbd-four-factor-last a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 4 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-bbd-four-factor-last .
+
+    ex:l11-item-bbd-four-factor-counts a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 5 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-bbd-counts .
+
+    ex:l11-scene-bbd-four-factor a cd:SceneDefinition ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-bbd-four-factor-heading, ex:l11-item-bbd-four-factor-note, ex:l11-item-bbd-four-factor-first, ex:l11-item-bbd-four-factor-last, ex:l11-item-bbd-four-factor-counts ;
+        cd:hasSource ex:l11-source-teaching, ex:l11-source-bbd-counts ;
+        cd:narration "Read all six groups of four runs and the three repeated centre runs."@en ; cd:teachingSceneType cd:UseCaseSlide .
+
+    ex:l11-item-doe-decision-tree-heading a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:HeadingRole ; cd:language "en" ;
+        cd:position 1 ; cd:selectionPath "skos:prefLabel@en" ; cd:selectsResource ex:l11-doe-decision-tree-heading .
+
+    ex:l11-item-doe-decision-tree-visual a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 2 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-doe-decision-tree .
+
+    ex:l11-item-doe-decision-tree-reference a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:MediaRole ; cd:language "en" ;
+        cd:position 3 ; cd:selectionPath "cd:uri" ; cd:selectsResource ex:l11-reference-doe-selection .
+
+    ex:l11-scene-doe-decision-tree a cd:SceneDefinition ;
+        cd:authoredResource true ; cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-doe-decision-tree-heading, ex:l11-item-doe-decision-tree-visual, ex:l11-item-doe-decision-tree-reference ;
+        cd:hasSource ex:l11-source-doe-selection, ex:l11-source-bbd ;
+        cd:narration "Ask what must be learned about the response. In the reactor example, a screen of ten factors can shortlist UV, peroxide dose and exposure time. Follow up ambiguous effects, or move to three feasible levels for local optimisation. Confirm the proposed settings in fresh runs."@en ;
+        cd:teachingSceneType cd:UseCaseSlide .
 }

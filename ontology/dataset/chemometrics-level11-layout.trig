@@ -16,6 +16,16 @@
     ex:l11-scene-ten-factor-reactor cd:stageVisual true .
     ex:l11-scene-ten-factor-iii cd:stageVisual true .
     ex:l11-scene-ten-factor-iv cd:stageVisual true .
+    ex:l11-scene-ten-factor-v cd:stageVisual true .
+    ex:l11-scene-ten-factor-v-compatibility cd:stageVisual true .
+    ex:l11-scene-ten-factor-v-plan cd:stageVisual true .
+    ex:l11-scene-pb-principle cd:stageVisual true .
+    ex:l11-scene-pb-reactor cd:stageVisual true .
+    ex:l11-scene-bbd-curvature cd:stageVisual true .
+    ex:l11-scene-bbd-geometry cd:stageVisual true .
+    ex:l11-scene-bbd-interpret cd:stageVisual true .
+    ex:l11-scene-bbd-run-counts cd:stageVisual true .
+    ex:l11-scene-bbd-four-factor cd:stageVisual true .
 
     ex:l11-scene-budget cd:stageVisual true .
     ex:l11-scene-plan cd:stageVisual true .
@@ -27,5 +37,6 @@
     ex:l11-scene-five-factor-half cd:stageVisual true .
     ex:l11-scene-five-factor-quarter cd:stageVisual true .
     ex:l11-scene-resolution-limit cd:stageVisual true .
+    ex:l11-scene-resolution-ceiling cd:stageVisual true .
 
 }

@@ -1,0 +1,53 @@
+.reveal .slides .pcd-authored-stage table.data-table[data-quartet-selection] {
+  tbody td {
+    padding: .18em;
+    text-align: center;
+  }
+
+  button {
+    border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+    border-radius: .26em;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    padding: .24em .44em;
+    cursor: pointer;
+  }
+
+  tbody button { width: 100%; }
+  button:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+  button:disabled { cursor: default; }
+  button:not(:disabled):hover { border-color: currentColor; }
+
+  [data-quartet-state="selected"] button {
+    background: var(--pcd-positive-sign-fill, #80ccdd);
+    border-color: transparent;
+    color: #141d2e;
+  }
+
+  [data-quartet-state="blocked"] button {
+    background: color-mix(in srgb, currentColor 7%, transparent);
+    color: color-mix(in srgb, var(--pcd-foreground) 62%, var(--pcd-panel-background, var(--pcd-surface)));
+    border-color: transparent;
+    text-decoration: line-through;
+  }
+
+  .pcd-quartet-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .3em .65em;
+    flex-wrap: wrap;
+    font-size: .85em;
+  }
+
+  .pcd-quartet-controls p { margin: 0; }
+}
+@media (max-width: 740px) {
+  .reveal .slides .pcd-authored-stage table.data-table[data-quartet-selection] tbody button {
+    white-space: nowrap;
+    font-size: .79rem;
+    padding: .5em .1em;
+    min-height: 2rem;
+  }
+}

@@ -1,0 +1,503 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://w3id.org/project-chemie-digital/graph/knowledge/level11-resolution-iv> {
+  ex:l11-ten-factor-iv-heading a cd:Interpretation ; cd:authoredResource true ; skos:prefLabel "How do we build a resolution IV plan?"@en ; cd:body "How do we build a resolution IV plan?"@en .
+
+  ex:l11-ten-factor-iv-target a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**From pairs to triples**\n\n- In resolution III an added main effect shares a column with a two-factor term.\n- For resolution IV choose a three-factor term for each added main effect. With ten factors we still need ten minus b generators."@en .
+
+  ex:l11-ten-factor-iv-count-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Count distinct triples**\n\n- Choose three different base factors. ABC and all its reorderings are the same product.\n- Each triple appears in six orders. Divide by six to count it once."@en .
+
+  ex:l11-ten-factor-iv-need-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Can the base supply enough triples?**\n\n- Each generator needs a different triple.\n- Insert the generator count: the number of triples must be at least ten minus b."@en .
+
+  ex:l11-ten-factor-iv-expand-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Collect the terms in b**\n\n- Multiply both sides by 6 to clear the denominator.\n- Expand the product and bring the terms to the left."@en .
+
+  ex:l11-ten-factor-iv-solve-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Use four as the reference**\n\n- Group the terms around b − 4, using the base size from resolution III.\n- The second factor is positive. After dividing, b − 4 must be positive, so b is at least 5."@en .
+
+  ex:l11-ten-factor-iv-options-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Which triples can we use?**\n\n- Any five different triples work. They may share letters.\n- ABC, ABD, ABE, ACD and ACE are one valid choice.\n- In this order AB shares with CF, DG and EH. Our plan gives AB & FH & GI."@en .
+
+  ex:l11-ten-factor-iv-triple-options a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Ten available triples from A–E"@en ;
+    cd:hasTableColumn ex:l11-ten-factor-iv-triple-options-c1, ex:l11-ten-factor-iv-triple-options-c2 ; cd:hasTableRow ex:l11-ten-factor-iv-triple-options-r1, ex:l11-ten-factor-iv-triple-options-r2, ex:l11-ten-factor-iv-triple-options-r3 .
+  ex:l11-ten-factor-iv-triple-options-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "First letter"@en .
+  ex:l11-ten-factor-iv-triple-options-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Distinct triples"@en .
+  ex:l11-ten-factor-iv-triple-options-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-ten-factor-iv-triple-options-r1-c1, ex:l11-ten-factor-iv-triple-options-r1-c2 .
+  ex:l11-ten-factor-iv-triple-options-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "A"@en .
+  ex:l11-ten-factor-iv-triple-options-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "ABC, ABD, ABE, ACD, ACE, ADE"@en .
+  ex:l11-ten-factor-iv-triple-options-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-ten-factor-iv-triple-options-r2-c1, ex:l11-ten-factor-iv-triple-options-r2-c2 .
+  ex:l11-ten-factor-iv-triple-options-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "B"@en .
+  ex:l11-ten-factor-iv-triple-options-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "BCD, BCE, BDE"@en .
+  ex:l11-ten-factor-iv-triple-options-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-ten-factor-iv-triple-options-r3-c1, ex:l11-ten-factor-iv-triple-options-r3-c2 .
+  ex:l11-ten-factor-iv-triple-options-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "C"@en .
+  ex:l11-ten-factor-iv-triple-options-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "CDE"@en .
+
+  ex:l11-ten-factor-iv-build a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Plan 32 corner runs + 3 centre runs**\n\n- With five base factors, choose five of the ten available triples for F–J.\n- The shortest defining word is four letters. For example, F = BCE gives BCEF."@en .
+
+  ex:l11-ten-factor-iv-rules a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Five distinct triples generate F–J"@en ;
+    cd:hasTableColumn ex:l11-ten-factor-iv-rules-c1, ex:l11-ten-factor-iv-rules-c2, ex:l11-ten-factor-iv-rules-c3 ;
+    cd:hasTableRow ex:l11-ten-factor-iv-rules-r1, ex:l11-ten-factor-iv-rules-r2, ex:l11-ten-factor-iv-rules-r3, ex:l11-ten-factor-iv-rules-r4, ex:l11-ten-factor-iv-rules-r5 .
+  ex:l11-ten-factor-iv-rules-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Factor"@en .
+  ex:l11-ten-factor-iv-rules-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Product"@en .
+  ex:l11-ten-factor-iv-rules-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Defining word"@en .
+  ex:l11-ten-factor-iv-rules-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-ten-factor-iv-rules-r1-c1, ex:l11-ten-factor-iv-rules-r1-c2, ex:l11-ten-factor-iv-rules-r1-c3 .
+  ex:l11-ten-factor-iv-rules-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "F"@en .
+  ex:l11-ten-factor-iv-rules-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "BCE"@en .
+  ex:l11-ten-factor-iv-rules-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "BCEF"@en .
+  ex:l11-ten-factor-iv-rules-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-ten-factor-iv-rules-r2-c1, ex:l11-ten-factor-iv-rules-r2-c2, ex:l11-ten-factor-iv-rules-r2-c3 .
+  ex:l11-ten-factor-iv-rules-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "G"@en .
+  ex:l11-ten-factor-iv-rules-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "BDE"@en .
+  ex:l11-ten-factor-iv-rules-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "BDEG"@en .
+  ex:l11-ten-factor-iv-rules-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-ten-factor-iv-rules-r3-c1, ex:l11-ten-factor-iv-rules-r3-c2, ex:l11-ten-factor-iv-rules-r3-c3 .
+  ex:l11-ten-factor-iv-rules-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "H"@en .
+  ex:l11-ten-factor-iv-rules-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "ACE"@en .
+  ex:l11-ten-factor-iv-rules-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "ACEH"@en .
+  ex:l11-ten-factor-iv-rules-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-ten-factor-iv-rules-r4-c1, ex:l11-ten-factor-iv-rules-r4-c2, ex:l11-ten-factor-iv-rules-r4-c3 .
+  ex:l11-ten-factor-iv-rules-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "I"@en .
+  ex:l11-ten-factor-iv-rules-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "ADE"@en .
+  ex:l11-ten-factor-iv-rules-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "ADEI"@en .
+  ex:l11-ten-factor-iv-rules-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-ten-factor-iv-rules-r5-c1, ex:l11-ten-factor-iv-rules-r5-c2, ex:l11-ten-factor-iv-rules-r5-c3 .
+  ex:l11-ten-factor-iv-rules-r5-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "J"@en .
+  ex:l11-ten-factor-iv-rules-r5-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "ACD"@en .
+  ex:l11-ten-factor-iv-rules-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "ACDJ"@en .
+
+  ex:l11-ten-factor-iv-plan-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Fill the design row by row**\n\n- For each corner run, use the five generator products to fill F–J. Their headers show the chosen three-factor partners.\n- Set every factor to zero for the three independent centre runs."@en .
+
+  ex:l11-ten-factor-iv-plan a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Resolution IV plan · 32 corners + 3 centre runs"@en ;
+    cd:hasTableColumn ex:l11-ten-factor-iv-plan-c1, ex:l11-ten-factor-iv-plan-c2, ex:l11-ten-factor-iv-plan-c3, ex:l11-ten-factor-iv-plan-c4, ex:l11-ten-factor-iv-plan-c5, ex:l11-ten-factor-iv-plan-c6, ex:l11-ten-factor-iv-plan-c7, ex:l11-ten-factor-iv-plan-c8, ex:l11-ten-factor-iv-plan-c9, ex:l11-ten-factor-iv-plan-c10, ex:l11-ten-factor-iv-plan-c11 ;
+    cd:hasTableRow ex:l11-ten-factor-iv-plan-r1, ex:l11-ten-factor-iv-plan-r2, ex:l11-ten-factor-iv-plan-r3, ex:l11-ten-factor-iv-plan-r4, ex:l11-ten-factor-iv-plan-r5, ex:l11-ten-factor-iv-plan-r6, ex:l11-ten-factor-iv-plan-r7,
+      ex:l11-ten-factor-iv-plan-r8, ex:l11-ten-factor-iv-plan-r9, ex:l11-ten-factor-iv-plan-r10, ex:l11-ten-factor-iv-plan-r11, ex:l11-ten-factor-iv-plan-r12, ex:l11-ten-factor-iv-plan-r13, ex:l11-ten-factor-iv-plan-r14,
+      ex:l11-ten-factor-iv-plan-r15, ex:l11-ten-factor-iv-plan-r16, ex:l11-ten-factor-iv-plan-r17, ex:l11-ten-factor-iv-plan-r18, ex:l11-ten-factor-iv-plan-r19, ex:l11-ten-factor-iv-plan-r20, ex:l11-ten-factor-iv-plan-r21,
+      ex:l11-ten-factor-iv-plan-r22, ex:l11-ten-factor-iv-plan-r23, ex:l11-ten-factor-iv-plan-r24, ex:l11-ten-factor-iv-plan-r25, ex:l11-ten-factor-iv-plan-r26, ex:l11-ten-factor-iv-plan-r27, ex:l11-ten-factor-iv-plan-r28,
+      ex:l11-ten-factor-iv-plan-r29, ex:l11-ten-factor-iv-plan-r30, ex:l11-ten-factor-iv-plan-r31, ex:l11-ten-factor-iv-plan-r32, ex:l11-ten-factor-iv-plan-r33, ex:l11-ten-factor-iv-plan-r34, ex:l11-ten-factor-iv-plan-r35 .
+  ex:l11-ten-factor-iv-plan-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
+  ex:l11-ten-factor-iv-plan-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "A"@en .
+  ex:l11-ten-factor-iv-plan-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "B"@en .
+  ex:l11-ten-factor-iv-plan-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "C"@en .
+  ex:l11-ten-factor-iv-plan-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "D"@en .
+  ex:l11-ten-factor-iv-plan-c6 a cd:TableColumn ; cd:authoredResource true ; cd:position 6 ; skos:prefLabel "E"@en .
+  ex:l11-ten-factor-iv-plan-c7 a cd:TableColumn ; cd:authoredResource true ; cd:position 7 ; skos:prefLabel "F\n& BCE"@en .
+  ex:l11-ten-factor-iv-plan-c8 a cd:TableColumn ; cd:authoredResource true ; cd:position 8 ; skos:prefLabel "G\n& BDE"@en .
+  ex:l11-ten-factor-iv-plan-c9 a cd:TableColumn ; cd:authoredResource true ; cd:position 9 ; skos:prefLabel "H\n& ACE"@en .
+  ex:l11-ten-factor-iv-plan-c10 a cd:TableColumn ; cd:authoredResource true ; cd:position 10 ; skos:prefLabel "I\n& ADE"@en .
+  ex:l11-ten-factor-iv-plan-c11 a cd:TableColumn ; cd:authoredResource true ; cd:position 11 ; skos:prefLabel "J\n& ACD"@en .
+  ex:l11-ten-factor-iv-plan-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r1-c1, ex:l11-ten-factor-iv-plan-r1-c2, ex:l11-ten-factor-iv-plan-r1-c3, ex:l11-ten-factor-iv-plan-r1-c4, ex:l11-ten-factor-iv-plan-r1-c5, ex:l11-ten-factor-iv-plan-r1-c6, ex:l11-ten-factor-iv-plan-r1-c7, ex:l11-ten-factor-iv-plan-r1-c8, ex:l11-ten-factor-iv-plan-r1-c9, ex:l11-ten-factor-iv-plan-r1-c10, ex:l11-ten-factor-iv-plan-r1-c11 .
+  ex:l11-ten-factor-iv-plan-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
+  ex:l11-ten-factor-iv-plan-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r1-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r1-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r1-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r1-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r1-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r1-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r2-c1, ex:l11-ten-factor-iv-plan-r2-c2, ex:l11-ten-factor-iv-plan-r2-c3, ex:l11-ten-factor-iv-plan-r2-c4, ex:l11-ten-factor-iv-plan-r2-c5, ex:l11-ten-factor-iv-plan-r2-c6, ex:l11-ten-factor-iv-plan-r2-c7, ex:l11-ten-factor-iv-plan-r2-c8, ex:l11-ten-factor-iv-plan-r2-c9, ex:l11-ten-factor-iv-plan-r2-c10, ex:l11-ten-factor-iv-plan-r2-c11 .
+  ex:l11-ten-factor-iv-plan-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "2"@en .
+  ex:l11-ten-factor-iv-plan-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r2-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r2-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r2-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r2-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r2-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r2-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r3-c1, ex:l11-ten-factor-iv-plan-r3-c2, ex:l11-ten-factor-iv-plan-r3-c3, ex:l11-ten-factor-iv-plan-r3-c4, ex:l11-ten-factor-iv-plan-r3-c5, ex:l11-ten-factor-iv-plan-r3-c6, ex:l11-ten-factor-iv-plan-r3-c7, ex:l11-ten-factor-iv-plan-r3-c8, ex:l11-ten-factor-iv-plan-r3-c9, ex:l11-ten-factor-iv-plan-r3-c10, ex:l11-ten-factor-iv-plan-r3-c11 .
+  ex:l11-ten-factor-iv-plan-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3"@en .
+  ex:l11-ten-factor-iv-plan-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r3-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r3-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r3-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r3-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r3-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r3-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r3-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r4-c1, ex:l11-ten-factor-iv-plan-r4-c2, ex:l11-ten-factor-iv-plan-r4-c3, ex:l11-ten-factor-iv-plan-r4-c4, ex:l11-ten-factor-iv-plan-r4-c5, ex:l11-ten-factor-iv-plan-r4-c6, ex:l11-ten-factor-iv-plan-r4-c7, ex:l11-ten-factor-iv-plan-r4-c8, ex:l11-ten-factor-iv-plan-r4-c9, ex:l11-ten-factor-iv-plan-r4-c10, ex:l11-ten-factor-iv-plan-r4-c11 .
+  ex:l11-ten-factor-iv-plan-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
+  ex:l11-ten-factor-iv-plan-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r4-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r4-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r4-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r4-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r4-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r4-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r4-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r5-c1, ex:l11-ten-factor-iv-plan-r5-c2, ex:l11-ten-factor-iv-plan-r5-c3, ex:l11-ten-factor-iv-plan-r5-c4, ex:l11-ten-factor-iv-plan-r5-c5, ex:l11-ten-factor-iv-plan-r5-c6, ex:l11-ten-factor-iv-plan-r5-c7, ex:l11-ten-factor-iv-plan-r5-c8, ex:l11-ten-factor-iv-plan-r5-c9, ex:l11-ten-factor-iv-plan-r5-c10, ex:l11-ten-factor-iv-plan-r5-c11 .
+  ex:l11-ten-factor-iv-plan-r5-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5"@en .
+  ex:l11-ten-factor-iv-plan-r5-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r5-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r5-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r5-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r5-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r5-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r5-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r5-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r5-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r6 a cd:TableRow ; cd:authoredResource true ; cd:position 6 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r6-c1, ex:l11-ten-factor-iv-plan-r6-c2, ex:l11-ten-factor-iv-plan-r6-c3, ex:l11-ten-factor-iv-plan-r6-c4, ex:l11-ten-factor-iv-plan-r6-c5, ex:l11-ten-factor-iv-plan-r6-c6, ex:l11-ten-factor-iv-plan-r6-c7, ex:l11-ten-factor-iv-plan-r6-c8, ex:l11-ten-factor-iv-plan-r6-c9, ex:l11-ten-factor-iv-plan-r6-c10, ex:l11-ten-factor-iv-plan-r6-c11 .
+  ex:l11-ten-factor-iv-plan-r6-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "6"@en .
+  ex:l11-ten-factor-iv-plan-r6-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r6-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r6-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r6-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r6-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r6-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r6-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r6-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r6-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r6-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r7-c1, ex:l11-ten-factor-iv-plan-r7-c2, ex:l11-ten-factor-iv-plan-r7-c3, ex:l11-ten-factor-iv-plan-r7-c4, ex:l11-ten-factor-iv-plan-r7-c5, ex:l11-ten-factor-iv-plan-r7-c6, ex:l11-ten-factor-iv-plan-r7-c7, ex:l11-ten-factor-iv-plan-r7-c8, ex:l11-ten-factor-iv-plan-r7-c9, ex:l11-ten-factor-iv-plan-r7-c10, ex:l11-ten-factor-iv-plan-r7-c11 .
+  ex:l11-ten-factor-iv-plan-r7-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "7"@en .
+  ex:l11-ten-factor-iv-plan-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r7-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r7-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r7-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r7-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r7-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r7-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r7-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r7-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r7-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r8-c1, ex:l11-ten-factor-iv-plan-r8-c2, ex:l11-ten-factor-iv-plan-r8-c3, ex:l11-ten-factor-iv-plan-r8-c4, ex:l11-ten-factor-iv-plan-r8-c5, ex:l11-ten-factor-iv-plan-r8-c6, ex:l11-ten-factor-iv-plan-r8-c7, ex:l11-ten-factor-iv-plan-r8-c8, ex:l11-ten-factor-iv-plan-r8-c9, ex:l11-ten-factor-iv-plan-r8-c10, ex:l11-ten-factor-iv-plan-r8-c11 .
+  ex:l11-ten-factor-iv-plan-r8-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "8"@en .
+  ex:l11-ten-factor-iv-plan-r8-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r8-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r8-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r8-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r8-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r8-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r8-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r8-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r8-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r8-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r9 a cd:TableRow ; cd:authoredResource true ; cd:position 9 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r9-c1, ex:l11-ten-factor-iv-plan-r9-c2, ex:l11-ten-factor-iv-plan-r9-c3, ex:l11-ten-factor-iv-plan-r9-c4, ex:l11-ten-factor-iv-plan-r9-c5, ex:l11-ten-factor-iv-plan-r9-c6, ex:l11-ten-factor-iv-plan-r9-c7, ex:l11-ten-factor-iv-plan-r9-c8, ex:l11-ten-factor-iv-plan-r9-c9, ex:l11-ten-factor-iv-plan-r9-c10, ex:l11-ten-factor-iv-plan-r9-c11 .
+  ex:l11-ten-factor-iv-plan-r9-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "9"@en .
+  ex:l11-ten-factor-iv-plan-r9-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r9-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r9-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r9-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r9-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r9-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r9-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r9-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r9-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r9-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r10 a cd:TableRow ; cd:authoredResource true ; cd:position 10 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r10-c1, ex:l11-ten-factor-iv-plan-r10-c2, ex:l11-ten-factor-iv-plan-r10-c3, ex:l11-ten-factor-iv-plan-r10-c4, ex:l11-ten-factor-iv-plan-r10-c5, ex:l11-ten-factor-iv-plan-r10-c6, ex:l11-ten-factor-iv-plan-r10-c7, ex:l11-ten-factor-iv-plan-r10-c8, ex:l11-ten-factor-iv-plan-r10-c9, ex:l11-ten-factor-iv-plan-r10-c10, ex:l11-ten-factor-iv-plan-r10-c11 .
+  ex:l11-ten-factor-iv-plan-r10-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "10"@en .
+  ex:l11-ten-factor-iv-plan-r10-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r10-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r10-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r10-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r10-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r10-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r10-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r10-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r10-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r10-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r11 a cd:TableRow ; cd:authoredResource true ; cd:position 11 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r11-c1, ex:l11-ten-factor-iv-plan-r11-c2, ex:l11-ten-factor-iv-plan-r11-c3, ex:l11-ten-factor-iv-plan-r11-c4, ex:l11-ten-factor-iv-plan-r11-c5, ex:l11-ten-factor-iv-plan-r11-c6, ex:l11-ten-factor-iv-plan-r11-c7, ex:l11-ten-factor-iv-plan-r11-c8, ex:l11-ten-factor-iv-plan-r11-c9, ex:l11-ten-factor-iv-plan-r11-c10, ex:l11-ten-factor-iv-plan-r11-c11 .
+  ex:l11-ten-factor-iv-plan-r11-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "11"@en .
+  ex:l11-ten-factor-iv-plan-r11-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r11-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r11-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r11-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r11-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r11-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r11-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r11-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r11-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r11-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r12 a cd:TableRow ; cd:authoredResource true ; cd:position 12 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r12-c1, ex:l11-ten-factor-iv-plan-r12-c2, ex:l11-ten-factor-iv-plan-r12-c3, ex:l11-ten-factor-iv-plan-r12-c4, ex:l11-ten-factor-iv-plan-r12-c5, ex:l11-ten-factor-iv-plan-r12-c6, ex:l11-ten-factor-iv-plan-r12-c7, ex:l11-ten-factor-iv-plan-r12-c8, ex:l11-ten-factor-iv-plan-r12-c9, ex:l11-ten-factor-iv-plan-r12-c10, ex:l11-ten-factor-iv-plan-r12-c11 .
+  ex:l11-ten-factor-iv-plan-r12-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "12"@en .
+  ex:l11-ten-factor-iv-plan-r12-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r12-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r12-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r12-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r12-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r12-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r12-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r12-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r12-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r12-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r13 a cd:TableRow ; cd:authoredResource true ; cd:position 13 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r13-c1, ex:l11-ten-factor-iv-plan-r13-c2, ex:l11-ten-factor-iv-plan-r13-c3, ex:l11-ten-factor-iv-plan-r13-c4, ex:l11-ten-factor-iv-plan-r13-c5, ex:l11-ten-factor-iv-plan-r13-c6, ex:l11-ten-factor-iv-plan-r13-c7, ex:l11-ten-factor-iv-plan-r13-c8, ex:l11-ten-factor-iv-plan-r13-c9, ex:l11-ten-factor-iv-plan-r13-c10, ex:l11-ten-factor-iv-plan-r13-c11 .
+  ex:l11-ten-factor-iv-plan-r13-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "13"@en .
+  ex:l11-ten-factor-iv-plan-r13-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r13-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r13-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r13-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r13-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r13-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r13-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r13-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r13-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r13-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r14 a cd:TableRow ; cd:authoredResource true ; cd:position 14 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r14-c1, ex:l11-ten-factor-iv-plan-r14-c2, ex:l11-ten-factor-iv-plan-r14-c3, ex:l11-ten-factor-iv-plan-r14-c4, ex:l11-ten-factor-iv-plan-r14-c5, ex:l11-ten-factor-iv-plan-r14-c6, ex:l11-ten-factor-iv-plan-r14-c7, ex:l11-ten-factor-iv-plan-r14-c8, ex:l11-ten-factor-iv-plan-r14-c9, ex:l11-ten-factor-iv-plan-r14-c10, ex:l11-ten-factor-iv-plan-r14-c11 .
+  ex:l11-ten-factor-iv-plan-r14-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "14"@en .
+  ex:l11-ten-factor-iv-plan-r14-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r14-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r14-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r14-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r14-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r14-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r14-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r14-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r14-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r14-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r15 a cd:TableRow ; cd:authoredResource true ; cd:position 15 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r15-c1, ex:l11-ten-factor-iv-plan-r15-c2, ex:l11-ten-factor-iv-plan-r15-c3, ex:l11-ten-factor-iv-plan-r15-c4, ex:l11-ten-factor-iv-plan-r15-c5, ex:l11-ten-factor-iv-plan-r15-c6, ex:l11-ten-factor-iv-plan-r15-c7, ex:l11-ten-factor-iv-plan-r15-c8, ex:l11-ten-factor-iv-plan-r15-c9, ex:l11-ten-factor-iv-plan-r15-c10, ex:l11-ten-factor-iv-plan-r15-c11 .
+  ex:l11-ten-factor-iv-plan-r15-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "15"@en .
+  ex:l11-ten-factor-iv-plan-r15-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r15-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r15-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r15-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r15-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r15-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r15-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r15-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r15-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r15-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r16 a cd:TableRow ; cd:authoredResource true ; cd:position 16 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r16-c1, ex:l11-ten-factor-iv-plan-r16-c2, ex:l11-ten-factor-iv-plan-r16-c3, ex:l11-ten-factor-iv-plan-r16-c4, ex:l11-ten-factor-iv-plan-r16-c5, ex:l11-ten-factor-iv-plan-r16-c6, ex:l11-ten-factor-iv-plan-r16-c7, ex:l11-ten-factor-iv-plan-r16-c8, ex:l11-ten-factor-iv-plan-r16-c9, ex:l11-ten-factor-iv-plan-r16-c10, ex:l11-ten-factor-iv-plan-r16-c11 .
+  ex:l11-ten-factor-iv-plan-r16-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "16"@en .
+  ex:l11-ten-factor-iv-plan-r16-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r16-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r16-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r16-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r16-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r16-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r16-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r16-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r16-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r16-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r17 a cd:TableRow ; cd:authoredResource true ; cd:position 17 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r17-c1, ex:l11-ten-factor-iv-plan-r17-c2, ex:l11-ten-factor-iv-plan-r17-c3, ex:l11-ten-factor-iv-plan-r17-c4, ex:l11-ten-factor-iv-plan-r17-c5, ex:l11-ten-factor-iv-plan-r17-c6, ex:l11-ten-factor-iv-plan-r17-c7, ex:l11-ten-factor-iv-plan-r17-c8, ex:l11-ten-factor-iv-plan-r17-c9, ex:l11-ten-factor-iv-plan-r17-c10, ex:l11-ten-factor-iv-plan-r17-c11 .
+  ex:l11-ten-factor-iv-plan-r17-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "17"@en .
+  ex:l11-ten-factor-iv-plan-r17-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r17-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r17-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r17-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r17-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r17-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r17-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r17-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r17-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r17-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r18 a cd:TableRow ; cd:authoredResource true ; cd:position 18 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r18-c1, ex:l11-ten-factor-iv-plan-r18-c2, ex:l11-ten-factor-iv-plan-r18-c3, ex:l11-ten-factor-iv-plan-r18-c4, ex:l11-ten-factor-iv-plan-r18-c5, ex:l11-ten-factor-iv-plan-r18-c6, ex:l11-ten-factor-iv-plan-r18-c7, ex:l11-ten-factor-iv-plan-r18-c8, ex:l11-ten-factor-iv-plan-r18-c9, ex:l11-ten-factor-iv-plan-r18-c10, ex:l11-ten-factor-iv-plan-r18-c11 .
+  ex:l11-ten-factor-iv-plan-r18-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "18"@en .
+  ex:l11-ten-factor-iv-plan-r18-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r18-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r18-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r18-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r18-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r18-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r18-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r18-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r18-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r18-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r19 a cd:TableRow ; cd:authoredResource true ; cd:position 19 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r19-c1, ex:l11-ten-factor-iv-plan-r19-c2, ex:l11-ten-factor-iv-plan-r19-c3, ex:l11-ten-factor-iv-plan-r19-c4, ex:l11-ten-factor-iv-plan-r19-c5, ex:l11-ten-factor-iv-plan-r19-c6, ex:l11-ten-factor-iv-plan-r19-c7, ex:l11-ten-factor-iv-plan-r19-c8, ex:l11-ten-factor-iv-plan-r19-c9, ex:l11-ten-factor-iv-plan-r19-c10, ex:l11-ten-factor-iv-plan-r19-c11 .
+  ex:l11-ten-factor-iv-plan-r19-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "19"@en .
+  ex:l11-ten-factor-iv-plan-r19-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r19-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r19-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r19-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r19-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r19-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r19-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r19-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r19-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r19-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r20 a cd:TableRow ; cd:authoredResource true ; cd:position 20 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r20-c1, ex:l11-ten-factor-iv-plan-r20-c2, ex:l11-ten-factor-iv-plan-r20-c3, ex:l11-ten-factor-iv-plan-r20-c4, ex:l11-ten-factor-iv-plan-r20-c5, ex:l11-ten-factor-iv-plan-r20-c6, ex:l11-ten-factor-iv-plan-r20-c7, ex:l11-ten-factor-iv-plan-r20-c8, ex:l11-ten-factor-iv-plan-r20-c9, ex:l11-ten-factor-iv-plan-r20-c10, ex:l11-ten-factor-iv-plan-r20-c11 .
+  ex:l11-ten-factor-iv-plan-r20-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "20"@en .
+  ex:l11-ten-factor-iv-plan-r20-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r20-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r20-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r20-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r20-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r20-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r20-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r20-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r20-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r20-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r21 a cd:TableRow ; cd:authoredResource true ; cd:position 21 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r21-c1, ex:l11-ten-factor-iv-plan-r21-c2, ex:l11-ten-factor-iv-plan-r21-c3, ex:l11-ten-factor-iv-plan-r21-c4, ex:l11-ten-factor-iv-plan-r21-c5, ex:l11-ten-factor-iv-plan-r21-c6, ex:l11-ten-factor-iv-plan-r21-c7, ex:l11-ten-factor-iv-plan-r21-c8, ex:l11-ten-factor-iv-plan-r21-c9, ex:l11-ten-factor-iv-plan-r21-c10, ex:l11-ten-factor-iv-plan-r21-c11 .
+  ex:l11-ten-factor-iv-plan-r21-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "21"@en .
+  ex:l11-ten-factor-iv-plan-r21-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r21-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r21-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r21-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r21-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r21-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r21-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r21-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r21-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r21-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r22 a cd:TableRow ; cd:authoredResource true ; cd:position 22 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r22-c1, ex:l11-ten-factor-iv-plan-r22-c2, ex:l11-ten-factor-iv-plan-r22-c3, ex:l11-ten-factor-iv-plan-r22-c4, ex:l11-ten-factor-iv-plan-r22-c5, ex:l11-ten-factor-iv-plan-r22-c6, ex:l11-ten-factor-iv-plan-r22-c7, ex:l11-ten-factor-iv-plan-r22-c8, ex:l11-ten-factor-iv-plan-r22-c9, ex:l11-ten-factor-iv-plan-r22-c10, ex:l11-ten-factor-iv-plan-r22-c11 .
+  ex:l11-ten-factor-iv-plan-r22-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "22"@en .
+  ex:l11-ten-factor-iv-plan-r22-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r22-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r22-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r22-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r22-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r22-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r22-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r22-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r22-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r22-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r23 a cd:TableRow ; cd:authoredResource true ; cd:position 23 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r23-c1, ex:l11-ten-factor-iv-plan-r23-c2, ex:l11-ten-factor-iv-plan-r23-c3, ex:l11-ten-factor-iv-plan-r23-c4, ex:l11-ten-factor-iv-plan-r23-c5, ex:l11-ten-factor-iv-plan-r23-c6, ex:l11-ten-factor-iv-plan-r23-c7, ex:l11-ten-factor-iv-plan-r23-c8, ex:l11-ten-factor-iv-plan-r23-c9, ex:l11-ten-factor-iv-plan-r23-c10, ex:l11-ten-factor-iv-plan-r23-c11 .
+  ex:l11-ten-factor-iv-plan-r23-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "23"@en .
+  ex:l11-ten-factor-iv-plan-r23-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r23-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r23-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r23-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r23-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r23-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r23-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r23-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r23-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r23-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r24 a cd:TableRow ; cd:authoredResource true ; cd:position 24 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r24-c1, ex:l11-ten-factor-iv-plan-r24-c2, ex:l11-ten-factor-iv-plan-r24-c3, ex:l11-ten-factor-iv-plan-r24-c4, ex:l11-ten-factor-iv-plan-r24-c5, ex:l11-ten-factor-iv-plan-r24-c6, ex:l11-ten-factor-iv-plan-r24-c7, ex:l11-ten-factor-iv-plan-r24-c8, ex:l11-ten-factor-iv-plan-r24-c9, ex:l11-ten-factor-iv-plan-r24-c10, ex:l11-ten-factor-iv-plan-r24-c11 .
+  ex:l11-ten-factor-iv-plan-r24-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "24"@en .
+  ex:l11-ten-factor-iv-plan-r24-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r24-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r24-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r24-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r24-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r24-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r24-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r24-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r24-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r24-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r25 a cd:TableRow ; cd:authoredResource true ; cd:position 25 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r25-c1, ex:l11-ten-factor-iv-plan-r25-c2, ex:l11-ten-factor-iv-plan-r25-c3, ex:l11-ten-factor-iv-plan-r25-c4, ex:l11-ten-factor-iv-plan-r25-c5, ex:l11-ten-factor-iv-plan-r25-c6, ex:l11-ten-factor-iv-plan-r25-c7, ex:l11-ten-factor-iv-plan-r25-c8, ex:l11-ten-factor-iv-plan-r25-c9, ex:l11-ten-factor-iv-plan-r25-c10, ex:l11-ten-factor-iv-plan-r25-c11 .
+  ex:l11-ten-factor-iv-plan-r25-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "25"@en .
+  ex:l11-ten-factor-iv-plan-r25-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r25-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r25-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r25-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r25-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r25-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r25-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r25-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r25-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r25-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r26 a cd:TableRow ; cd:authoredResource true ; cd:position 26 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r26-c1, ex:l11-ten-factor-iv-plan-r26-c2, ex:l11-ten-factor-iv-plan-r26-c3, ex:l11-ten-factor-iv-plan-r26-c4, ex:l11-ten-factor-iv-plan-r26-c5, ex:l11-ten-factor-iv-plan-r26-c6, ex:l11-ten-factor-iv-plan-r26-c7, ex:l11-ten-factor-iv-plan-r26-c8, ex:l11-ten-factor-iv-plan-r26-c9, ex:l11-ten-factor-iv-plan-r26-c10, ex:l11-ten-factor-iv-plan-r26-c11 .
+  ex:l11-ten-factor-iv-plan-r26-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "26"@en .
+  ex:l11-ten-factor-iv-plan-r26-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r26-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r26-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r26-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r26-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r26-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r26-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r26-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r26-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r26-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r27 a cd:TableRow ; cd:authoredResource true ; cd:position 27 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r27-c1, ex:l11-ten-factor-iv-plan-r27-c2, ex:l11-ten-factor-iv-plan-r27-c3, ex:l11-ten-factor-iv-plan-r27-c4, ex:l11-ten-factor-iv-plan-r27-c5, ex:l11-ten-factor-iv-plan-r27-c6, ex:l11-ten-factor-iv-plan-r27-c7, ex:l11-ten-factor-iv-plan-r27-c8, ex:l11-ten-factor-iv-plan-r27-c9, ex:l11-ten-factor-iv-plan-r27-c10, ex:l11-ten-factor-iv-plan-r27-c11 .
+  ex:l11-ten-factor-iv-plan-r27-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "27"@en .
+  ex:l11-ten-factor-iv-plan-r27-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r27-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r27-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r27-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r27-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r27-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r27-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r27-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r27-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r27-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r28 a cd:TableRow ; cd:authoredResource true ; cd:position 28 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r28-c1, ex:l11-ten-factor-iv-plan-r28-c2, ex:l11-ten-factor-iv-plan-r28-c3, ex:l11-ten-factor-iv-plan-r28-c4, ex:l11-ten-factor-iv-plan-r28-c5, ex:l11-ten-factor-iv-plan-r28-c6, ex:l11-ten-factor-iv-plan-r28-c7, ex:l11-ten-factor-iv-plan-r28-c8, ex:l11-ten-factor-iv-plan-r28-c9, ex:l11-ten-factor-iv-plan-r28-c10, ex:l11-ten-factor-iv-plan-r28-c11 .
+  ex:l11-ten-factor-iv-plan-r28-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "28"@en .
+  ex:l11-ten-factor-iv-plan-r28-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r28-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r28-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r28-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r28-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r28-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r28-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r28-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r28-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r28-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r29 a cd:TableRow ; cd:authoredResource true ; cd:position 29 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r29-c1, ex:l11-ten-factor-iv-plan-r29-c2, ex:l11-ten-factor-iv-plan-r29-c3, ex:l11-ten-factor-iv-plan-r29-c4, ex:l11-ten-factor-iv-plan-r29-c5, ex:l11-ten-factor-iv-plan-r29-c6, ex:l11-ten-factor-iv-plan-r29-c7, ex:l11-ten-factor-iv-plan-r29-c8, ex:l11-ten-factor-iv-plan-r29-c9, ex:l11-ten-factor-iv-plan-r29-c10, ex:l11-ten-factor-iv-plan-r29-c11 .
+  ex:l11-ten-factor-iv-plan-r29-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "29"@en .
+  ex:l11-ten-factor-iv-plan-r29-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r29-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r29-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r29-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r29-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r29-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r29-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r29-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r29-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r29-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r30 a cd:TableRow ; cd:authoredResource true ; cd:position 30 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r30-c1, ex:l11-ten-factor-iv-plan-r30-c2, ex:l11-ten-factor-iv-plan-r30-c3, ex:l11-ten-factor-iv-plan-r30-c4, ex:l11-ten-factor-iv-plan-r30-c5, ex:l11-ten-factor-iv-plan-r30-c6, ex:l11-ten-factor-iv-plan-r30-c7, ex:l11-ten-factor-iv-plan-r30-c8, ex:l11-ten-factor-iv-plan-r30-c9, ex:l11-ten-factor-iv-plan-r30-c10, ex:l11-ten-factor-iv-plan-r30-c11 .
+  ex:l11-ten-factor-iv-plan-r30-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "30"@en .
+  ex:l11-ten-factor-iv-plan-r30-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r30-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r30-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r30-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r30-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r30-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r30-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r30-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r30-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r30-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r31 a cd:TableRow ; cd:authoredResource true ; cd:position 31 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r31-c1, ex:l11-ten-factor-iv-plan-r31-c2, ex:l11-ten-factor-iv-plan-r31-c3, ex:l11-ten-factor-iv-plan-r31-c4, ex:l11-ten-factor-iv-plan-r31-c5, ex:l11-ten-factor-iv-plan-r31-c6, ex:l11-ten-factor-iv-plan-r31-c7, ex:l11-ten-factor-iv-plan-r31-c8, ex:l11-ten-factor-iv-plan-r31-c9, ex:l11-ten-factor-iv-plan-r31-c10, ex:l11-ten-factor-iv-plan-r31-c11 .
+  ex:l11-ten-factor-iv-plan-r31-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "31"@en .
+  ex:l11-ten-factor-iv-plan-r31-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r31-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r31-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r31-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r31-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r31-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r31-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r31-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r31-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r31-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "−1"@en .
+  ex:l11-ten-factor-iv-plan-r32 a cd:TableRow ; cd:authoredResource true ; cd:position 32 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r32-c1, ex:l11-ten-factor-iv-plan-r32-c2, ex:l11-ten-factor-iv-plan-r32-c3, ex:l11-ten-factor-iv-plan-r32-c4, ex:l11-ten-factor-iv-plan-r32-c5, ex:l11-ten-factor-iv-plan-r32-c6, ex:l11-ten-factor-iv-plan-r32-c7, ex:l11-ten-factor-iv-plan-r32-c8, ex:l11-ten-factor-iv-plan-r32-c9, ex:l11-ten-factor-iv-plan-r32-c10, ex:l11-ten-factor-iv-plan-r32-c11 .
+  ex:l11-ten-factor-iv-plan-r32-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "32"@en .
+  ex:l11-ten-factor-iv-plan-r32-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r32-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r32-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r32-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r32-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r32-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r32-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r32-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r32-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r32-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "+1"@en .
+  ex:l11-ten-factor-iv-plan-r33 a cd:TableRow ; cd:authoredResource true ; cd:position 33 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r33-c1, ex:l11-ten-factor-iv-plan-r33-c2, ex:l11-ten-factor-iv-plan-r33-c3, ex:l11-ten-factor-iv-plan-r33-c4, ex:l11-ten-factor-iv-plan-r33-c5, ex:l11-ten-factor-iv-plan-r33-c6, ex:l11-ten-factor-iv-plan-r33-c7, ex:l11-ten-factor-iv-plan-r33-c8, ex:l11-ten-factor-iv-plan-r33-c9, ex:l11-ten-factor-iv-plan-r33-c10, ex:l11-ten-factor-iv-plan-r33-c11 .
+  ex:l11-ten-factor-iv-plan-r33-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "33"@en .
+  ex:l11-ten-factor-iv-plan-r33-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r33-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r33-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r33-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r33-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r33-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r33-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r33-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r33-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r33-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r34 a cd:TableRow ; cd:authoredResource true ; cd:position 34 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r34-c1, ex:l11-ten-factor-iv-plan-r34-c2, ex:l11-ten-factor-iv-plan-r34-c3, ex:l11-ten-factor-iv-plan-r34-c4, ex:l11-ten-factor-iv-plan-r34-c5, ex:l11-ten-factor-iv-plan-r34-c6, ex:l11-ten-factor-iv-plan-r34-c7, ex:l11-ten-factor-iv-plan-r34-c8, ex:l11-ten-factor-iv-plan-r34-c9, ex:l11-ten-factor-iv-plan-r34-c10, ex:l11-ten-factor-iv-plan-r34-c11 .
+  ex:l11-ten-factor-iv-plan-r34-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "34"@en .
+  ex:l11-ten-factor-iv-plan-r34-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r34-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r34-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r34-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r34-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r34-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r34-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r34-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r34-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r34-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r35 a cd:TableRow ; cd:authoredResource true ; cd:position 35 ; cd:hasTableCell ex:l11-ten-factor-iv-plan-r35-c1, ex:l11-ten-factor-iv-plan-r35-c2, ex:l11-ten-factor-iv-plan-r35-c3, ex:l11-ten-factor-iv-plan-r35-c4, ex:l11-ten-factor-iv-plan-r35-c5, ex:l11-ten-factor-iv-plan-r35-c6, ex:l11-ten-factor-iv-plan-r35-c7, ex:l11-ten-factor-iv-plan-r35-c8, ex:l11-ten-factor-iv-plan-r35-c9, ex:l11-ten-factor-iv-plan-r35-c10, ex:l11-ten-factor-iv-plan-r35-c11 .
+  ex:l11-ten-factor-iv-plan-r35-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "35"@en .
+  ex:l11-ten-factor-iv-plan-r35-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r35-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r35-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r35-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r35-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r35-c7 a cd:TableCell ; cd:authoredResource true ; cd:position 7 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r35-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r35-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r35-c10 a cd:TableCell ; cd:authoredResource true ; cd:position 10 ; cd:body "0"@en .
+  ex:l11-ten-factor-iv-plan-r35-c11 a cd:TableCell ; cd:authoredResource true ; cd:position 11 ; cd:body "0"@en .
+}

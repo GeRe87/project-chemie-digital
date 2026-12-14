@@ -20,7 +20,7 @@ const glyphs:Record<string,string>={
   'ε':'\\varepsilon','κ':'\\kappa','δ':'\\delta','θ':'\\theta','λ':'\\lambda','ρ':'\\rho','Ω':'\\Omega','β':'\\beta',
   '∈':'\\in','ℝ':'\\mathbb{R}','ℤ':'\\mathbb{Z}','ℂ':'\\mathbb{C}','×':'\\times','³':'{}^3','≠':'\\ne','→':'\\to',
   '∑':'\\sum','∛':'\\sqrt[3]{\\vphantom{x}}','𝜇':'\\mu','⊙':'\\odot','ᵀ':'{}^{\\mathsf T}',
-  '⁰':'{}^0','⁵':'{}^5','⁶':'{}^6','⁷':'{}^7','⁸':'{}^8','⁹':'{}^9','⁺':'{}^+',
+  'ᵏ':'{}^k','ᵐ':'{}^m','▸':'\\blacktriangleright','⁰':'{}^0','⁵':'{}^5','⁶':'{}^6','⁷':'{}^7','⁸':'{}^8','⁹':'{}^9','⁺':'{}^+',
   '₄':'{}_4','₆':'{}_6','₇':'{}_7','₈':'{}_8',
   'ₙ':'{}_n','ₘ':'{}_m','ₚ':'{}_p','ₛ':'{}_s','ₜ':'{}_t','ₓ':'{}_x',
   '₊':'{}_+','₋':'{}_-','γ':'\\gamma',
@@ -44,7 +44,7 @@ export function latexText(text:string):string {
 const mathCommands=new Set(['! ',',',';','Gamma','Phi','approx','bar','begin','cdot','cdots','chi','end','exp','frac','ge','infty','int','le','left','ln','mathcal','mathrm','mu','nu','operatorname','pi','qquad','quad','right','sigma','sim','sqrt','sum','text','varphi','phi','alpha','beta','delta','epsilon','varepsilon','theta','lambda','rho','tau','gamma','Delta','Sigma','times','pm','in','to','underbrace','overbrace','Bigl','Bigr','eta','overline','vert','mid','Pr','tfrac','dfrac','mathbf','mathbb','hat','widehat','log','lvert','rvert','vec','substack','limits','neq','ne','leq','geq','dots','equiv']);
 export function latexMath(expression:string):string {
   const additional=new Set(['prod','min','max','kappa','lceil','rceil','lfloor','rfloor','ldots','boxed','Longrightarrow','overset','phantom','textstyle','tilde','xrightarrow',
-    'Longleftrightarrow','bigl','bigr','longrightarrow','mathsf','odot','partial','sinh','textcolor','top','vdots']);
+    'Longleftrightarrow','Rightarrow','bigl','bigr','longrightarrow','mathsf','odot','partial','sinh','textcolor','top','vdots']);
   for(const match of expression.matchAll(/\\([A-Za-z]+|.)/gs)){
     if(!['\\',',',';','!','{','}','|',' ','%'].includes(match[1]!)&&!mathCommands.has(match[1]!)&&!additional.has(match[1]!))throw new Error(`Unsupported/unsafe math command: ${match[0]}`);
     const argument=expression.slice(match.index!+match[0].length);
@@ -127,10 +127,14 @@ function plot(panel:ExperimentPanel,height='6.5cm',showLegend=true,barHalfWidth?
   return `\\begin{center}\n\\begin{tikzpicture}\n\\begin{axis}[${options.join(',\n')}]\n${traces}\n${markers}\n\\end{axis}\n\\end{tikzpicture}\n\\end{center}\n${panel.inset?plot(panel.inset,'5cm'):''}`;
 }
 
+const wideTable=(block:Extract<SceneBlock,{kind:'table'}>):boolean =>
+  block.columns.length>=15 || (block.columns.length>=9 && block.columns.some(column=>column.label.includes('\n')));
 function table(block:Extract<SceneBlock,{kind:'table'}>):string {
   const columns='@{}'+block.columns.map(()=>'p{\\dimexpr'+(1/block.columns.length).toFixed(6)+'\\linewidth-2\\tabcolsep\\relax}').join('')+'@{}';
-  const row=(cells:readonly string[])=>cells.map(cell=>latexInline(cell)).join(' & ')+' \\\\ \\hline\n';
-  return `\\begin{longtable}{${columns}}\n${row(block.columns.map(column=>column.label))}\\endhead\n${block.rows.map(item=>row(item.cells.map(cell=>cell.text))).join('')}\\end{longtable}`;
+  const cellLatex=(cell:string)=>cell.split('\n').map(line=>latexInline(line)).join('\\newline{}');
+  const row=(cells:readonly string[])=>cells.map(cellLatex).join(' & ')+' \\\\ \\hline\n';
+  const compact=wideTable(block);
+  return (compact?'\\begingroup\\small\\setlength{\\tabcolsep}{2pt}\n':'')+`\\begin{longtable}{${columns}}\n${row(block.columns.map(column=>column.label))}\\endhead\n${block.rows.map(item=>row(item.cells.map(cell=>cell.text))).join('')}\\end{longtable}`+(compact?'\n\\endgroup':'');
 }
 
 const displayMath=(expression:string)=>`\\begin{center}\\begin{adjustbox}{max width=\\linewidth}$\\displaystyle ${latexMath(expression)}$\\end{adjustbox}\\end{center}\n`;
@@ -365,7 +369,8 @@ export function renderLatexScript(script:ThematicScript):string {
           if(block.kind!=='media-reference')throw new Error('Expected a web source');
           return `\\par\\noindent\\refstepcounter{source}\\label{${label}}\\textbf{${names.source}~\\ref*{${label}}.} ${webSourceLink(block.uri,block.alternativeText)}\\par\n`;
         }
-        const landscape=material.blocks.some(b=>b.kind==='chart'&&b.chartType==='observations'&&b.view==='moments');
+        const landscape=material.blocks.some(b=>b.kind==='table' ? wideTable(b)
+          : b.kind==='chart'&&b.chartType==='observations'&&b.view==='moments');
         const longEquation=entry.category==='equation'&&material.blocks.some(b=>b.kind==='math'&&b.derivation);
         // A samepage environment still permits breaks between paragraphs of a
         // legend. Box ordinary formula units so equation and full legend travel

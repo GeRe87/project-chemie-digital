@@ -37,6 +37,8 @@ import "./presentation-clock.css";
 import "./presentation-laser-pointer.css";
 import "./presentation-step-runtime.css";
 import { mountTeachingFactorialSelection } from "./teaching-factorial-selection.ts";
+import { mountQuartetSelection } from "./quartet-selection.ts";
+import { mountScreeningPairStages } from "./screening-pair-stages.ts";
 import "./teaching-primitives.css";
 import "./teaching-surfaces.css";
 import "./teaching-layouts.css";
@@ -199,6 +201,8 @@ const destroyTeachingMedia = await mountTeachingSvgMedia(root);
 const unmountFactorialTables = slidesPdf ? [] : Array.from(
   root.querySelectorAll<HTMLTableElement>('table[data-factorial-selection="true"]'), mountTeachingFactorialSelection,
 );
+const unmountQuartetSelection = slidesPdf ? () => {} : mountQuartetSelection(root);
+const unmountScreeningPairStages = mountScreeningPairStages(root, !slidesPdf);
 mountAuthoredSvgStages(root, slidesPdf);
 mountStagedTeachingSvg(root, documents, slidesPdf);
 if (!slidesPdf) mountAnovaTableBuild(root, documents);
@@ -438,6 +442,7 @@ if (slidesPdf) {
   const unmountPdfToolbar = mountSlidesPdfToolbar(root);
   mountPageLifecycle(window, { destroy() {
     unmountPdfToolbar();
+    unmountScreeningPairStages();
     destroyTeachingMedia();
     unmountLectureTitles.forEach(unmount => unmount());
     unmountSceneViewTabs();
@@ -689,6 +694,8 @@ mountPageLifecycle(window, {
   codeRuntime?.destroy();
   destroyTeachingMedia();
   for (const unmount of unmountFactorialTables) unmount();
+  unmountQuartetSelection();
+  unmountScreeningPairStages();
   deck.off("slidechanged", syncPresentationVideos);
   deck.off("slidechanged", syncFullMediaMode);
   deck.off("slidechanged", syncNavigationMode);

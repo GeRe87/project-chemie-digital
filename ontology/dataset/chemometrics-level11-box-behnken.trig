@@ -1,0 +1,450 @@
+@prefix cd: <https://w3id.org/project-chemie-digital/ontology/> .
+@prefix ex: <https://w3id.org/project-chemie-digital/resource/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/project-chemie-digital/graph/knowledge/level11-box-behnken> {
+  ex:l11-bbd-intro-heading a cd:Interpretation ; cd:authoredResource true ; skos:prefLabel "Box–Behnken designs"@en ; cd:body "Box–Behnken designs"@en .
+  ex:l11-bbd-intro-line a cd:Interpretation ; cd:authoredResource true ; cd:body "From screening reactor settings to modelling the response surface."@en .
+  ex:l11-bbd-curvature-heading a cd:Interpretation ; cd:authoredResource true ; skos:prefLabel "Could the best setting lie in the middle?"@en ; cd:body "Could the best setting lie in the middle?"@en .
+  ex:l11-bbd-endpoint-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Two levels can hide a bend**\n\n- Both curves agree at the low and high settings.\n- A middle setting helps distinguish a bend from a straight trend."@en .
+  ex:l11-bbd-curvature a cd:MediaAsset ; cd:authoredResource true ;
+    cd:alternativeText "A dashed straight line and a solid curved line share both endpoints but differ at the centre."@en ; dct:description "Two possible trends in caffeine removal as UV irradiance changes. The curves are illustrative."@en ;
+    cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/bbd-curvature.svg"^^xsd:anyURI .
+  ex:l11-bbd-ranges-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Follow up three promising settings**\n\n- Suppose we select UV irradiance, peroxide dose and exposure time after screening.\n- Keep the seven other reactor factors at fixed reference settings."@en .
+  ex:l11-bbd-ranges-table a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Three levels for each selected factor"@en ;
+    cd:hasTableColumn ex:l11-bbd-ranges-table-c1, ex:l11-bbd-ranges-table-c2, ex:l11-bbd-ranges-table-c3, ex:l11-bbd-ranges-table-c4 ;
+    cd:hasTableRow ex:l11-bbd-ranges-table-r1, ex:l11-bbd-ranges-table-r2, ex:l11-bbd-ranges-table-r3 .
+  ex:l11-bbd-ranges-table-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Factor"@en .
+  ex:l11-bbd-ranges-table-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "−1"@en .
+  ex:l11-bbd-ranges-table-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "0"@en .
+  ex:l11-bbd-ranges-table-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "+1"@en .
+  ex:l11-bbd-ranges-table-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-bbd-ranges-table-r1-c1, ex:l11-bbd-ranges-table-r1-c2, ex:l11-bbd-ranges-table-r1-c3, ex:l11-bbd-ranges-table-r1-c4 .
+  ex:l11-bbd-ranges-table-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "A · UV irradiance"@en .
+  ex:l11-bbd-ranges-table-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "2 mW/cm²"@en .
+  ex:l11-bbd-ranges-table-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "3 mW/cm²"@en .
+  ex:l11-bbd-ranges-table-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "4 mW/cm²"@en .
+  ex:l11-bbd-ranges-table-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-bbd-ranges-table-r2-c1, ex:l11-bbd-ranges-table-r2-c2, ex:l11-bbd-ranges-table-r2-c3, ex:l11-bbd-ranges-table-r2-c4 .
+  ex:l11-bbd-ranges-table-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "B · H₂O₂ dose"@en .
+  ex:l11-bbd-ranges-table-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "3 mg/L"@en .
+  ex:l11-bbd-ranges-table-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "6 mg/L"@en .
+  ex:l11-bbd-ranges-table-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "9 mg/L"@en .
+  ex:l11-bbd-ranges-table-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-bbd-ranges-table-r3-c1, ex:l11-bbd-ranges-table-r3-c2, ex:l11-bbd-ranges-table-r3-c3, ex:l11-bbd-ranges-table-r3-c4 .
+  ex:l11-bbd-ranges-table-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "C · Exposure time"@en .
+  ex:l11-bbd-ranges-table-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "5 min"@en .
+  ex:l11-bbd-ranges-table-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "10 min"@en .
+  ex:l11-bbd-ranges-table-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "15 min"@en .
+  ex:l11-bbd-geometry-heading a cd:Interpretation ; cd:authoredResource true ; skos:prefLabel "Where do we run the reactor?"@en ; cd:body "Where do we run the reactor?"@en .
+  ex:l11-bbd-pair-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Vary two factors at a time**\n\n- Hold exposure time at 10 min. Try all four high–low combinations of UV and peroxide.\n- These four runs sit halfway along the edges that are parallel to C."@en .
+  ex:l11-bbd-pair-slice a cd:MediaAsset ; cd:authoredResource true ;
+    cd:alternativeText "The four marked edge midpoints form a square in the central C slice."@en ; dct:description "Four UV–peroxide combinations at C = 0."@en ;
+    cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/bbd-pair-slice.svg"^^xsd:anyURI .
+  ex:l11-bbd-cube-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Repeat with each pair**\n\n- Then vary A and C at B = 0, and B and C at A = 0.\n- Three pairs give 12 edge midpoints. Run three independent batches at the centre."@en .
+  ex:l11-bbd-cube a cd:MediaAsset ; cd:authoredResource true ;
+    cd:alternativeText "Twelve coloured edge midpoints surround a single dark dot at the centre. Cube corners are hollow."@en ; dct:description "Three sets of four edge runs. The centre dot represents three independent batches."@en ;
+    cd:mediaType "image/svg+xml" ; cd:uri "/chemometrics/level11/bbd-cube.svg"^^xsd:anyURI .
+  ex:l11-bbd-plan-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Plan 15 batches**\n\n- Translate each code to its physical setting. The first run uses 2 mW/cm², 3 mg/L H₂O₂ and 10 min.\n- Randomise the batch order. Record caffeine removal for every run."@en .
+  ex:l11-bbd-plan-table a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Caffeine reactor · design order"@en ;
+    cd:hasTableColumn ex:l11-bbd-plan-table-c1, ex:l11-bbd-plan-table-c2, ex:l11-bbd-plan-table-c3, ex:l11-bbd-plan-table-c4, ex:l11-bbd-plan-table-c5 ;
+    cd:hasTableRow ex:l11-bbd-plan-table-r1, ex:l11-bbd-plan-table-r2, ex:l11-bbd-plan-table-r3, ex:l11-bbd-plan-table-r4, ex:l11-bbd-plan-table-r5, ex:l11-bbd-plan-table-r6, ex:l11-bbd-plan-table-r7, ex:l11-bbd-plan-table-r8, ex:l11-bbd-plan-table-r9, ex:l11-bbd-plan-table-r10, ex:l11-bbd-plan-table-r11, ex:l11-bbd-plan-table-r12, ex:l11-bbd-plan-table-r13, ex:l11-bbd-plan-table-r14, ex:l11-bbd-plan-table-r15 .
+  ex:l11-bbd-plan-table-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
+  ex:l11-bbd-plan-table-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "A"@en .
+  ex:l11-bbd-plan-table-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "B"@en .
+  ex:l11-bbd-plan-table-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "C"@en .
+  ex:l11-bbd-plan-table-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "Vary"@en .
+  ex:l11-bbd-plan-table-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-bbd-plan-table-r1-c1, ex:l11-bbd-plan-table-r1-c2, ex:l11-bbd-plan-table-r1-c3, ex:l11-bbd-plan-table-r1-c4, ex:l11-bbd-plan-table-r1-c5 .
+  ex:l11-bbd-plan-table-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
+  ex:l11-bbd-plan-table-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-bbd-plan-table-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-bbd-plan-table-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "A and B"@en .
+  ex:l11-bbd-plan-table-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-bbd-plan-table-r2-c1, ex:l11-bbd-plan-table-r2-c2, ex:l11-bbd-plan-table-r2-c3, ex:l11-bbd-plan-table-r2-c4, ex:l11-bbd-plan-table-r2-c5 .
+  ex:l11-bbd-plan-table-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "2"@en .
+  ex:l11-bbd-plan-table-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-bbd-plan-table-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-bbd-plan-table-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "A and B"@en .
+  ex:l11-bbd-plan-table-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-bbd-plan-table-r3-c1, ex:l11-bbd-plan-table-r3-c2, ex:l11-bbd-plan-table-r3-c3, ex:l11-bbd-plan-table-r3-c4, ex:l11-bbd-plan-table-r3-c5 .
+  ex:l11-bbd-plan-table-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3"@en .
+  ex:l11-bbd-plan-table-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-bbd-plan-table-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-bbd-plan-table-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r3-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "A and B"@en .
+  ex:l11-bbd-plan-table-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-bbd-plan-table-r4-c1, ex:l11-bbd-plan-table-r4-c2, ex:l11-bbd-plan-table-r4-c3, ex:l11-bbd-plan-table-r4-c4, ex:l11-bbd-plan-table-r4-c5 .
+  ex:l11-bbd-plan-table-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
+  ex:l11-bbd-plan-table-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-bbd-plan-table-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-bbd-plan-table-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r4-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "A and B"@en .
+  ex:l11-bbd-plan-table-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-bbd-plan-table-r5-c1, ex:l11-bbd-plan-table-r5-c2, ex:l11-bbd-plan-table-r5-c3, ex:l11-bbd-plan-table-r5-c4, ex:l11-bbd-plan-table-r5-c5 .
+  ex:l11-bbd-plan-table-r5-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5"@en .
+  ex:l11-bbd-plan-table-r5-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-bbd-plan-table-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r5-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-bbd-plan-table-r5-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "A and C"@en .
+  ex:l11-bbd-plan-table-r6 a cd:TableRow ; cd:authoredResource true ; cd:position 6 ; cd:hasTableCell ex:l11-bbd-plan-table-r6-c1, ex:l11-bbd-plan-table-r6-c2, ex:l11-bbd-plan-table-r6-c3, ex:l11-bbd-plan-table-r6-c4, ex:l11-bbd-plan-table-r6-c5 .
+  ex:l11-bbd-plan-table-r6-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "6"@en .
+  ex:l11-bbd-plan-table-r6-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-bbd-plan-table-r6-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r6-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-bbd-plan-table-r6-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "A and C"@en .
+  ex:l11-bbd-plan-table-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-bbd-plan-table-r7-c1, ex:l11-bbd-plan-table-r7-c2, ex:l11-bbd-plan-table-r7-c3, ex:l11-bbd-plan-table-r7-c4, ex:l11-bbd-plan-table-r7-c5 .
+  ex:l11-bbd-plan-table-r7-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "7"@en .
+  ex:l11-bbd-plan-table-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-bbd-plan-table-r7-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r7-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-bbd-plan-table-r7-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "A and C"@en .
+  ex:l11-bbd-plan-table-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-bbd-plan-table-r8-c1, ex:l11-bbd-plan-table-r8-c2, ex:l11-bbd-plan-table-r8-c3, ex:l11-bbd-plan-table-r8-c4, ex:l11-bbd-plan-table-r8-c5 .
+  ex:l11-bbd-plan-table-r8-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "8"@en .
+  ex:l11-bbd-plan-table-r8-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-bbd-plan-table-r8-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r8-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-bbd-plan-table-r8-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "A and C"@en .
+  ex:l11-bbd-plan-table-r9 a cd:TableRow ; cd:authoredResource true ; cd:position 9 ; cd:hasTableCell ex:l11-bbd-plan-table-r9-c1, ex:l11-bbd-plan-table-r9-c2, ex:l11-bbd-plan-table-r9-c3, ex:l11-bbd-plan-table-r9-c4, ex:l11-bbd-plan-table-r9-c5 .
+  ex:l11-bbd-plan-table-r9-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "9"@en .
+  ex:l11-bbd-plan-table-r9-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r9-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-bbd-plan-table-r9-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-bbd-plan-table-r9-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "B and C"@en .
+  ex:l11-bbd-plan-table-r10 a cd:TableRow ; cd:authoredResource true ; cd:position 10 ; cd:hasTableCell ex:l11-bbd-plan-table-r10-c1, ex:l11-bbd-plan-table-r10-c2, ex:l11-bbd-plan-table-r10-c3, ex:l11-bbd-plan-table-r10-c4, ex:l11-bbd-plan-table-r10-c5 .
+  ex:l11-bbd-plan-table-r10-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "10"@en .
+  ex:l11-bbd-plan-table-r10-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r10-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-bbd-plan-table-r10-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-bbd-plan-table-r10-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "B and C"@en .
+  ex:l11-bbd-plan-table-r11 a cd:TableRow ; cd:authoredResource true ; cd:position 11 ; cd:hasTableCell ex:l11-bbd-plan-table-r11-c1, ex:l11-bbd-plan-table-r11-c2, ex:l11-bbd-plan-table-r11-c3, ex:l11-bbd-plan-table-r11-c4, ex:l11-bbd-plan-table-r11-c5 .
+  ex:l11-bbd-plan-table-r11-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "11"@en .
+  ex:l11-bbd-plan-table-r11-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r11-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-bbd-plan-table-r11-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-bbd-plan-table-r11-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "B and C"@en .
+  ex:l11-bbd-plan-table-r12 a cd:TableRow ; cd:authoredResource true ; cd:position 12 ; cd:hasTableCell ex:l11-bbd-plan-table-r12-c1, ex:l11-bbd-plan-table-r12-c2, ex:l11-bbd-plan-table-r12-c3, ex:l11-bbd-plan-table-r12-c4, ex:l11-bbd-plan-table-r12-c5 .
+  ex:l11-bbd-plan-table-r12-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "12"@en .
+  ex:l11-bbd-plan-table-r12-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r12-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-bbd-plan-table-r12-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-bbd-plan-table-r12-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "B and C"@en .
+  ex:l11-bbd-plan-table-r13 a cd:TableRow ; cd:authoredResource true ; cd:position 13 ; cd:hasTableCell ex:l11-bbd-plan-table-r13-c1, ex:l11-bbd-plan-table-r13-c2, ex:l11-bbd-plan-table-r13-c3, ex:l11-bbd-plan-table-r13-c4, ex:l11-bbd-plan-table-r13-c5 .
+  ex:l11-bbd-plan-table-r13-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "13"@en .
+  ex:l11-bbd-plan-table-r13-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r13-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r13-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r13-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "Centre"@en .
+  ex:l11-bbd-plan-table-r14 a cd:TableRow ; cd:authoredResource true ; cd:position 14 ; cd:hasTableCell ex:l11-bbd-plan-table-r14-c1, ex:l11-bbd-plan-table-r14-c2, ex:l11-bbd-plan-table-r14-c3, ex:l11-bbd-plan-table-r14-c4, ex:l11-bbd-plan-table-r14-c5 .
+  ex:l11-bbd-plan-table-r14-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "14"@en .
+  ex:l11-bbd-plan-table-r14-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r14-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r14-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r14-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "Centre"@en .
+  ex:l11-bbd-plan-table-r15 a cd:TableRow ; cd:authoredResource true ; cd:position 15 ; cd:hasTableCell ex:l11-bbd-plan-table-r15-c1, ex:l11-bbd-plan-table-r15-c2, ex:l11-bbd-plan-table-r15-c3, ex:l11-bbd-plan-table-r15-c4, ex:l11-bbd-plan-table-r15-c5 .
+  ex:l11-bbd-plan-table-r15-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "15"@en .
+  ex:l11-bbd-plan-table-r15-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r15-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r15-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-plan-table-r15-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "Centre"@en .
+  ex:l11-bbd-interpret-heading a cd:Interpretation ; cd:authoredResource true ; skos:prefLabel "What can we learn from the 15 runs?"@en ; cd:body "What can we learn from the 15 runs?"@en .
+  ex:l11-bbd-model-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Fit a quadratic response surface**\n\n- Estimate one baseline, three slopes, three curvature terms and three pairwise interactions.\n- Fifteen runs give five residual degrees of freedom. The centre replicates contribute two for pure error."@en .
+  ex:l11-bbd-model-table a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Ten terms in the reactor model"@en ;
+    cd:hasTableColumn ex:l11-bbd-model-table-c1, ex:l11-bbd-model-table-c2 ;
+    cd:hasTableRow ex:l11-bbd-model-table-r1, ex:l11-bbd-model-table-r2, ex:l11-bbd-model-table-r3, ex:l11-bbd-model-table-r4 .
+  ex:l11-bbd-model-table-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Terms"@en .
+  ex:l11-bbd-model-table-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "What they describe"@en .
+  ex:l11-bbd-model-table-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-bbd-model-table-r1-c1, ex:l11-bbd-model-table-r1-c2 .
+  ex:l11-bbd-model-table-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
+  ex:l11-bbd-model-table-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "Removal at the centre settings"@en .
+  ex:l11-bbd-model-table-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-bbd-model-table-r2-c1, ex:l11-bbd-model-table-r2-c2 .
+  ex:l11-bbd-model-table-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "A, B, C"@en .
+  ex:l11-bbd-model-table-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "Slopes at the centre"@en .
+  ex:l11-bbd-model-table-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-bbd-model-table-r3-c1, ex:l11-bbd-model-table-r3-c2 .
+  ex:l11-bbd-model-table-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "A², B², C²"@en .
+  ex:l11-bbd-model-table-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "Curvature along each factor axis"@en .
+  ex:l11-bbd-model-table-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-bbd-model-table-r4-c1, ex:l11-bbd-model-table-r4-c2 .
+  ex:l11-bbd-model-table-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "AB, AC, BC"@en .
+  ex:l11-bbd-model-table-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "How the slope of one factor changes with another"@en .
+  ex:l11-bbd-decision-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Confirm the chosen setting**\n\n- Choose a promising setting within the sampled region and test it in fresh batches.\n- The three-factor cube corners were unmeasured. Use the model with care near those corners."@en .
+  ex:l11-bbd-decision-table a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Two designs with different purposes"@en ;
+    cd:hasTableColumn ex:l11-bbd-decision-table-c1, ex:l11-bbd-decision-table-c2 ;
+    cd:hasTableRow ex:l11-bbd-decision-table-r1, ex:l11-bbd-decision-table-r2, ex:l11-bbd-decision-table-r3 .
+  ex:l11-bbd-decision-table-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Design"@en .
+  ex:l11-bbd-decision-table-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Reactor question"@en .
+  ex:l11-bbd-decision-table-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-bbd-decision-table-r1-c1, ex:l11-bbd-decision-table-r1-c2 .
+  ex:l11-bbd-decision-table-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Plackett–Burman"@en .
+  ex:l11-bbd-decision-table-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "Which of the ten factors are worth following up?"@en .
+  ex:l11-bbd-decision-table-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-bbd-decision-table-r2-c1, ex:l11-bbd-decision-table-r2-c2 .
+  ex:l11-bbd-decision-table-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Box–Behnken"@en .
+  ex:l11-bbd-decision-table-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "How does removal change across the three selected factors?"@en .
+  ex:l11-bbd-decision-table-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-bbd-decision-table-r3-c1, ex:l11-bbd-decision-table-r3-c2 .
+  ex:l11-bbd-decision-table-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "Confirmation batches"@en .
+  ex:l11-bbd-decision-table-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "Does the proposed setting deliver the predicted removal?"@en .
+  ex:l11-reference-bbd a cd:MediaAsset ; cd:authoredResource true ;
+    cd:alternativeText "NIST/SEMATECH on Box–Behnken designs"@en ; cd:hasSource ex:l11-source-bbd ;
+    cd:mediaType "text/html" ; cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section3/pri3362.htm"^^xsd:anyURI .
+  ex:l11-source-bbd a cd:Source ; cd:authoredResource true ;
+    dct:creator "NIST/SEMATECH" ; dct:identifier "l11-nist-box-behnken" ;
+    dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri3362.htm> ; dct:title "Box–Behnken designs"@en ;
+    cd:supportsResource ex:l11-scene-bbd-intro, ex:l11-scene-bbd-curvature, ex:l11-scene-bbd-geometry, ex:l11-scene-bbd-interpret, ex:l11-reference-bbd .
+  ex:l11-bbd-run-counts-heading a cd:Interpretation ; cd:authoredResource true ; skos:prefLabel "How many runs does Box–Behnken need?"@en ; cd:body "How many runs does Box–Behnken need?"@en .
+
+  ex:l11-bbd-run-counts-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Budget for centre runs**\n\n- Repeat the all-zero setting in independent batches. The number of centre runs affects the total.\n- With four factors, six pairs give four runs each. Add three centre runs for 27."@en .
+
+  ex:l11-bbd-run-counts-table a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Box–Behnken designs without blocking"@en ;
+    cd:hasTableColumn ex:l11-bbd-run-counts-table-c1, ex:l11-bbd-run-counts-table-c2, ex:l11-bbd-run-counts-table-c3, ex:l11-bbd-run-counts-table-c4 ;
+    cd:hasTableRow ex:l11-bbd-run-counts-table-r1, ex:l11-bbd-run-counts-table-r2, ex:l11-bbd-run-counts-table-r3, ex:l11-bbd-run-counts-table-r4, ex:l11-bbd-run-counts-table-r5, ex:l11-bbd-run-counts-table-r6, ex:l11-bbd-run-counts-table-r7 .
+  ex:l11-bbd-run-counts-table-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Factors"@en .
+  ex:l11-bbd-run-counts-table-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Outside centre"@en .
+  ex:l11-bbd-run-counts-table-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "At centre"@en .
+  ex:l11-bbd-run-counts-table-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "Total runs"@en .
+  ex:l11-bbd-run-counts-table-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-bbd-run-counts-table-r1-c1, ex:l11-bbd-run-counts-table-r1-c2, ex:l11-bbd-run-counts-table-r1-c3, ex:l11-bbd-run-counts-table-r1-c4 .
+  ex:l11-bbd-run-counts-table-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3"@en .
+  ex:l11-bbd-run-counts-table-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "12"@en .
+  ex:l11-bbd-run-counts-table-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "3"@en .
+  ex:l11-bbd-run-counts-table-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "15"@en .
+  ex:l11-bbd-run-counts-table-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-bbd-run-counts-table-r2-c1, ex:l11-bbd-run-counts-table-r2-c2, ex:l11-bbd-run-counts-table-r2-c3, ex:l11-bbd-run-counts-table-r2-c4 .
+  ex:l11-bbd-run-counts-table-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
+  ex:l11-bbd-run-counts-table-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "24"@en .
+  ex:l11-bbd-run-counts-table-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "3"@en .
+  ex:l11-bbd-run-counts-table-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "27"@en .
+  ex:l11-bbd-run-counts-table-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-bbd-run-counts-table-r3-c1, ex:l11-bbd-run-counts-table-r3-c2, ex:l11-bbd-run-counts-table-r3-c3, ex:l11-bbd-run-counts-table-r3-c4 .
+  ex:l11-bbd-run-counts-table-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5"@en .
+  ex:l11-bbd-run-counts-table-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "40"@en .
+  ex:l11-bbd-run-counts-table-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "6"@en .
+  ex:l11-bbd-run-counts-table-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "46"@en .
+  ex:l11-bbd-run-counts-table-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-bbd-run-counts-table-r4-c1, ex:l11-bbd-run-counts-table-r4-c2, ex:l11-bbd-run-counts-table-r4-c3, ex:l11-bbd-run-counts-table-r4-c4 .
+  ex:l11-bbd-run-counts-table-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "6"@en .
+  ex:l11-bbd-run-counts-table-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "48"@en .
+  ex:l11-bbd-run-counts-table-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "6"@en .
+  ex:l11-bbd-run-counts-table-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "54"@en .
+
+  ex:l11-bbd-run-counts-table-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-bbd-run-counts-table-r5-c1, ex:l11-bbd-run-counts-table-r5-c2, ex:l11-bbd-run-counts-table-r5-c3, ex:l11-bbd-run-counts-table-r5-c4 .
+  ex:l11-bbd-run-counts-table-r5-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "7"@en .
+  ex:l11-bbd-run-counts-table-r5-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "56"@en .
+  ex:l11-bbd-run-counts-table-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "6"@en .
+  ex:l11-bbd-run-counts-table-r5-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "62"@en .
+  ex:l11-bbd-run-counts-table-r6 a cd:TableRow ; cd:authoredResource true ; cd:position 6 ; cd:hasTableCell ex:l11-bbd-run-counts-table-r6-c1, ex:l11-bbd-run-counts-table-r6-c2, ex:l11-bbd-run-counts-table-r6-c3, ex:l11-bbd-run-counts-table-r6-c4 .
+  ex:l11-bbd-run-counts-table-r6-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "9"@en .
+  ex:l11-bbd-run-counts-table-r6-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "120"@en .
+  ex:l11-bbd-run-counts-table-r6-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "10"@en .
+  ex:l11-bbd-run-counts-table-r6-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "130"@en .
+  ex:l11-bbd-run-counts-table-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-bbd-run-counts-table-r7-c1, ex:l11-bbd-run-counts-table-r7-c2, ex:l11-bbd-run-counts-table-r7-c3, ex:l11-bbd-run-counts-table-r7-c4 .
+  ex:l11-bbd-run-counts-table-r7-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "10"@en .
+  ex:l11-bbd-run-counts-table-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "160"@en .
+  ex:l11-bbd-run-counts-table-r7-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "10"@en .
+  ex:l11-bbd-run-counts-table-r7-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "170"@en .
+
+  ex:l11-bbd-four-factor-heading a cd:Interpretation ; cd:authoredResource true ; skos:prefLabel "What does the four-factor plan look like?"@en ; cd:body "What does the four-factor plan look like?"@en .
+
+  ex:l11-bbd-four-factor-note a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Six pairs and three centre runs**\n\n- Set the two factors named in each group to all four low–high combinations (−1 and +1). Keep the other two at their midpoint (0)."@en .
+
+  ex:l11-bbd-four-factor-first a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Runs 1–12"@en ;
+    cd:hasTableColumn ex:l11-bbd-four-factor-first-c1, ex:l11-bbd-four-factor-first-c2, ex:l11-bbd-four-factor-first-c3, ex:l11-bbd-four-factor-first-c4, ex:l11-bbd-four-factor-first-c5, ex:l11-bbd-four-factor-first-c6 ;
+    cd:hasTableRow ex:l11-bbd-four-factor-first-r1, ex:l11-bbd-four-factor-first-r2, ex:l11-bbd-four-factor-first-r3, ex:l11-bbd-four-factor-first-r4, ex:l11-bbd-four-factor-first-r5, ex:l11-bbd-four-factor-first-r6, ex:l11-bbd-four-factor-first-r7, ex:l11-bbd-four-factor-first-r8, ex:l11-bbd-four-factor-first-r9, ex:l11-bbd-four-factor-first-r10, ex:l11-bbd-four-factor-first-r11, ex:l11-bbd-four-factor-first-r12 .
+  ex:l11-bbd-four-factor-first-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
+  ex:l11-bbd-four-factor-first-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "A"@en .
+  ex:l11-bbd-four-factor-first-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "B"@en .
+  ex:l11-bbd-four-factor-first-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "C"@en .
+  ex:l11-bbd-four-factor-first-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "D"@en .
+  ex:l11-bbd-four-factor-first-c6 a cd:TableColumn ; cd:authoredResource true ; cd:position 6 ; skos:prefLabel "Vary"@en .
+  ex:l11-bbd-four-factor-first-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-bbd-four-factor-first-r1-c1, ex:l11-bbd-four-factor-first-r1-c2, ex:l11-bbd-four-factor-first-r1-c3, ex:l11-bbd-four-factor-first-r1-c4, ex:l11-bbd-four-factor-first-r1-c5, ex:l11-bbd-four-factor-first-r1-c6 .
+  ex:l11-bbd-four-factor-first-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "1"@en .
+  ex:l11-bbd-four-factor-first-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-first-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-first-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r1-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "A × B"@en .
+  ex:l11-bbd-four-factor-first-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-bbd-four-factor-first-r2-c1, ex:l11-bbd-four-factor-first-r2-c2, ex:l11-bbd-four-factor-first-r2-c3, ex:l11-bbd-four-factor-first-r2-c4, ex:l11-bbd-four-factor-first-r2-c5, ex:l11-bbd-four-factor-first-r2-c6 .
+  ex:l11-bbd-four-factor-first-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "2"@en .
+  ex:l11-bbd-four-factor-first-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-first-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-first-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r2-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "A × B"@en .
+  ex:l11-bbd-four-factor-first-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-bbd-four-factor-first-r3-c1, ex:l11-bbd-four-factor-first-r3-c2, ex:l11-bbd-four-factor-first-r3-c3, ex:l11-bbd-four-factor-first-r3-c4, ex:l11-bbd-four-factor-first-r3-c5, ex:l11-bbd-four-factor-first-r3-c6 .
+  ex:l11-bbd-four-factor-first-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3"@en .
+  ex:l11-bbd-four-factor-first-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-first-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-first-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r3-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r3-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "A × B"@en .
+  ex:l11-bbd-four-factor-first-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-bbd-four-factor-first-r4-c1, ex:l11-bbd-four-factor-first-r4-c2, ex:l11-bbd-four-factor-first-r4-c3, ex:l11-bbd-four-factor-first-r4-c4, ex:l11-bbd-four-factor-first-r4-c5, ex:l11-bbd-four-factor-first-r4-c6 .
+  ex:l11-bbd-four-factor-first-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
+  ex:l11-bbd-four-factor-first-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-first-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-first-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r4-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r4-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "A × B"@en .
+  ex:l11-bbd-four-factor-first-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-bbd-four-factor-first-r5-c1, ex:l11-bbd-four-factor-first-r5-c2, ex:l11-bbd-four-factor-first-r5-c3, ex:l11-bbd-four-factor-first-r5-c4, ex:l11-bbd-four-factor-first-r5-c5, ex:l11-bbd-four-factor-first-r5-c6 .
+  ex:l11-bbd-four-factor-first-r5-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5"@en .
+  ex:l11-bbd-four-factor-first-r5-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-first-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r5-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-first-r5-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r5-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "A × C"@en .
+  ex:l11-bbd-four-factor-first-r6 a cd:TableRow ; cd:authoredResource true ; cd:position 6 ; cd:hasTableCell ex:l11-bbd-four-factor-first-r6-c1, ex:l11-bbd-four-factor-first-r6-c2, ex:l11-bbd-four-factor-first-r6-c3, ex:l11-bbd-four-factor-first-r6-c4, ex:l11-bbd-four-factor-first-r6-c5, ex:l11-bbd-four-factor-first-r6-c6 .
+  ex:l11-bbd-four-factor-first-r6-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "6"@en .
+  ex:l11-bbd-four-factor-first-r6-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-first-r6-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r6-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-first-r6-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r6-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "A × C"@en .
+  ex:l11-bbd-four-factor-first-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-bbd-four-factor-first-r7-c1, ex:l11-bbd-four-factor-first-r7-c2, ex:l11-bbd-four-factor-first-r7-c3, ex:l11-bbd-four-factor-first-r7-c4, ex:l11-bbd-four-factor-first-r7-c5, ex:l11-bbd-four-factor-first-r7-c6 .
+  ex:l11-bbd-four-factor-first-r7-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "7"@en .
+  ex:l11-bbd-four-factor-first-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-first-r7-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r7-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-first-r7-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r7-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "A × C"@en .
+  ex:l11-bbd-four-factor-first-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-bbd-four-factor-first-r8-c1, ex:l11-bbd-four-factor-first-r8-c2, ex:l11-bbd-four-factor-first-r8-c3, ex:l11-bbd-four-factor-first-r8-c4, ex:l11-bbd-four-factor-first-r8-c5, ex:l11-bbd-four-factor-first-r8-c6 .
+  ex:l11-bbd-four-factor-first-r8-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "8"@en .
+  ex:l11-bbd-four-factor-first-r8-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-first-r8-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r8-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-first-r8-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r8-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "A × C"@en .
+  ex:l11-bbd-four-factor-first-r9 a cd:TableRow ; cd:authoredResource true ; cd:position 9 ; cd:hasTableCell ex:l11-bbd-four-factor-first-r9-c1, ex:l11-bbd-four-factor-first-r9-c2, ex:l11-bbd-four-factor-first-r9-c3, ex:l11-bbd-four-factor-first-r9-c4, ex:l11-bbd-four-factor-first-r9-c5, ex:l11-bbd-four-factor-first-r9-c6 .
+  ex:l11-bbd-four-factor-first-r9-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "9"@en .
+  ex:l11-bbd-four-factor-first-r9-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-first-r9-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r9-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r9-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-first-r9-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "A × D"@en .
+  ex:l11-bbd-four-factor-first-r10 a cd:TableRow ; cd:authoredResource true ; cd:position 10 ; cd:hasTableCell ex:l11-bbd-four-factor-first-r10-c1, ex:l11-bbd-four-factor-first-r10-c2, ex:l11-bbd-four-factor-first-r10-c3, ex:l11-bbd-four-factor-first-r10-c4, ex:l11-bbd-four-factor-first-r10-c5, ex:l11-bbd-four-factor-first-r10-c6 .
+  ex:l11-bbd-four-factor-first-r10-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "10"@en .
+  ex:l11-bbd-four-factor-first-r10-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-first-r10-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r10-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r10-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-first-r10-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "A × D"@en .
+  ex:l11-bbd-four-factor-first-r11 a cd:TableRow ; cd:authoredResource true ; cd:position 11 ; cd:hasTableCell ex:l11-bbd-four-factor-first-r11-c1, ex:l11-bbd-four-factor-first-r11-c2, ex:l11-bbd-four-factor-first-r11-c3, ex:l11-bbd-four-factor-first-r11-c4, ex:l11-bbd-four-factor-first-r11-c5, ex:l11-bbd-four-factor-first-r11-c6 .
+  ex:l11-bbd-four-factor-first-r11-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "11"@en .
+  ex:l11-bbd-four-factor-first-r11-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-first-r11-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r11-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r11-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-first-r11-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "A × D"@en .
+  ex:l11-bbd-four-factor-first-r12 a cd:TableRow ; cd:authoredResource true ; cd:position 12 ; cd:hasTableCell ex:l11-bbd-four-factor-first-r12-c1, ex:l11-bbd-four-factor-first-r12-c2, ex:l11-bbd-four-factor-first-r12-c3, ex:l11-bbd-four-factor-first-r12-c4, ex:l11-bbd-four-factor-first-r12-c5, ex:l11-bbd-four-factor-first-r12-c6 .
+  ex:l11-bbd-four-factor-first-r12-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "12"@en .
+  ex:l11-bbd-four-factor-first-r12-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-first-r12-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r12-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-first-r12-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-first-r12-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "A × D"@en .
+
+  ex:l11-bbd-four-factor-last a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Runs 13–27"@en ;
+    cd:hasTableColumn ex:l11-bbd-four-factor-last-c1, ex:l11-bbd-four-factor-last-c2, ex:l11-bbd-four-factor-last-c3, ex:l11-bbd-four-factor-last-c4, ex:l11-bbd-four-factor-last-c5, ex:l11-bbd-four-factor-last-c6 ;
+    cd:hasTableRow ex:l11-bbd-four-factor-last-r1, ex:l11-bbd-four-factor-last-r2, ex:l11-bbd-four-factor-last-r3, ex:l11-bbd-four-factor-last-r4, ex:l11-bbd-four-factor-last-r5, ex:l11-bbd-four-factor-last-r6, ex:l11-bbd-four-factor-last-r7, ex:l11-bbd-four-factor-last-r8, ex:l11-bbd-four-factor-last-r9, ex:l11-bbd-four-factor-last-r10, ex:l11-bbd-four-factor-last-r11, ex:l11-bbd-four-factor-last-r12, ex:l11-bbd-four-factor-last-r13, ex:l11-bbd-four-factor-last-r14, ex:l11-bbd-four-factor-last-r15 .
+  ex:l11-bbd-four-factor-last-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Run"@en .
+  ex:l11-bbd-four-factor-last-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "A"@en .
+  ex:l11-bbd-four-factor-last-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "B"@en .
+  ex:l11-bbd-four-factor-last-c4 a cd:TableColumn ; cd:authoredResource true ; cd:position 4 ; skos:prefLabel "C"@en .
+  ex:l11-bbd-four-factor-last-c5 a cd:TableColumn ; cd:authoredResource true ; cd:position 5 ; skos:prefLabel "D"@en .
+  ex:l11-bbd-four-factor-last-c6 a cd:TableColumn ; cd:authoredResource true ; cd:position 6 ; skos:prefLabel "Vary"@en .
+  ex:l11-bbd-four-factor-last-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-bbd-four-factor-last-r1-c1, ex:l11-bbd-four-factor-last-r1-c2, ex:l11-bbd-four-factor-last-r1-c3, ex:l11-bbd-four-factor-last-r1-c4, ex:l11-bbd-four-factor-last-r1-c5, ex:l11-bbd-four-factor-last-r1-c6 .
+  ex:l11-bbd-four-factor-last-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "13"@en .
+  ex:l11-bbd-four-factor-last-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-last-r1-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-last-r1-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r1-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "B × C"@en .
+  ex:l11-bbd-four-factor-last-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-bbd-four-factor-last-r2-c1, ex:l11-bbd-four-factor-last-r2-c2, ex:l11-bbd-four-factor-last-r2-c3, ex:l11-bbd-four-factor-last-r2-c4, ex:l11-bbd-four-factor-last-r2-c5, ex:l11-bbd-four-factor-last-r2-c6 .
+  ex:l11-bbd-four-factor-last-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "14"@en .
+  ex:l11-bbd-four-factor-last-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-last-r2-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-last-r2-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r2-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "B × C"@en .
+  ex:l11-bbd-four-factor-last-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-bbd-four-factor-last-r3-c1, ex:l11-bbd-four-factor-last-r3-c2, ex:l11-bbd-four-factor-last-r3-c3, ex:l11-bbd-four-factor-last-r3-c4, ex:l11-bbd-four-factor-last-r3-c5, ex:l11-bbd-four-factor-last-r3-c6 .
+  ex:l11-bbd-four-factor-last-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "15"@en .
+  ex:l11-bbd-four-factor-last-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-last-r3-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-last-r3-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r3-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "B × C"@en .
+  ex:l11-bbd-four-factor-last-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-bbd-four-factor-last-r4-c1, ex:l11-bbd-four-factor-last-r4-c2, ex:l11-bbd-four-factor-last-r4-c3, ex:l11-bbd-four-factor-last-r4-c4, ex:l11-bbd-four-factor-last-r4-c5, ex:l11-bbd-four-factor-last-r4-c6 .
+  ex:l11-bbd-four-factor-last-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "16"@en .
+  ex:l11-bbd-four-factor-last-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-last-r4-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-last-r4-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r4-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "B × C"@en .
+  ex:l11-bbd-four-factor-last-r5 a cd:TableRow ; cd:authoredResource true ; cd:position 5 ; cd:hasTableCell ex:l11-bbd-four-factor-last-r5-c1, ex:l11-bbd-four-factor-last-r5-c2, ex:l11-bbd-four-factor-last-r5-c3, ex:l11-bbd-four-factor-last-r5-c4, ex:l11-bbd-four-factor-last-r5-c5, ex:l11-bbd-four-factor-last-r5-c6 .
+  ex:l11-bbd-four-factor-last-r5-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "17"@en .
+  ex:l11-bbd-four-factor-last-r5-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r5-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-last-r5-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r5-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-last-r5-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "B × D"@en .
+  ex:l11-bbd-four-factor-last-r6 a cd:TableRow ; cd:authoredResource true ; cd:position 6 ; cd:hasTableCell ex:l11-bbd-four-factor-last-r6-c1, ex:l11-bbd-four-factor-last-r6-c2, ex:l11-bbd-four-factor-last-r6-c3, ex:l11-bbd-four-factor-last-r6-c4, ex:l11-bbd-four-factor-last-r6-c5, ex:l11-bbd-four-factor-last-r6-c6 .
+  ex:l11-bbd-four-factor-last-r6-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "18"@en .
+  ex:l11-bbd-four-factor-last-r6-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r6-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-last-r6-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r6-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-last-r6-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "B × D"@en .
+  ex:l11-bbd-four-factor-last-r7 a cd:TableRow ; cd:authoredResource true ; cd:position 7 ; cd:hasTableCell ex:l11-bbd-four-factor-last-r7-c1, ex:l11-bbd-four-factor-last-r7-c2, ex:l11-bbd-four-factor-last-r7-c3, ex:l11-bbd-four-factor-last-r7-c4, ex:l11-bbd-four-factor-last-r7-c5, ex:l11-bbd-four-factor-last-r7-c6 .
+  ex:l11-bbd-four-factor-last-r7-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "19"@en .
+  ex:l11-bbd-four-factor-last-r7-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r7-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-last-r7-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r7-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-last-r7-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "B × D"@en .
+  ex:l11-bbd-four-factor-last-r8 a cd:TableRow ; cd:authoredResource true ; cd:position 8 ; cd:hasTableCell ex:l11-bbd-four-factor-last-r8-c1, ex:l11-bbd-four-factor-last-r8-c2, ex:l11-bbd-four-factor-last-r8-c3, ex:l11-bbd-four-factor-last-r8-c4, ex:l11-bbd-four-factor-last-r8-c5, ex:l11-bbd-four-factor-last-r8-c6 .
+  ex:l11-bbd-four-factor-last-r8-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "20"@en .
+  ex:l11-bbd-four-factor-last-r8-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r8-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-last-r8-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r8-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-last-r8-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "B × D"@en .
+  ex:l11-bbd-four-factor-last-r9 a cd:TableRow ; cd:authoredResource true ; cd:position 9 ; cd:hasTableCell ex:l11-bbd-four-factor-last-r9-c1, ex:l11-bbd-four-factor-last-r9-c2, ex:l11-bbd-four-factor-last-r9-c3, ex:l11-bbd-four-factor-last-r9-c4, ex:l11-bbd-four-factor-last-r9-c5, ex:l11-bbd-four-factor-last-r9-c6 .
+  ex:l11-bbd-four-factor-last-r9-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "21"@en .
+  ex:l11-bbd-four-factor-last-r9-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r9-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r9-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-last-r9-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-last-r9-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "C × D"@en .
+  ex:l11-bbd-four-factor-last-r10 a cd:TableRow ; cd:authoredResource true ; cd:position 10 ; cd:hasTableCell ex:l11-bbd-four-factor-last-r10-c1, ex:l11-bbd-four-factor-last-r10-c2, ex:l11-bbd-four-factor-last-r10-c3, ex:l11-bbd-four-factor-last-r10-c4, ex:l11-bbd-four-factor-last-r10-c5, ex:l11-bbd-four-factor-last-r10-c6 .
+  ex:l11-bbd-four-factor-last-r10-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "22"@en .
+  ex:l11-bbd-four-factor-last-r10-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r10-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r10-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-last-r10-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-last-r10-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "C × D"@en .
+  ex:l11-bbd-four-factor-last-r11 a cd:TableRow ; cd:authoredResource true ; cd:position 11 ; cd:hasTableCell ex:l11-bbd-four-factor-last-r11-c1, ex:l11-bbd-four-factor-last-r11-c2, ex:l11-bbd-four-factor-last-r11-c3, ex:l11-bbd-four-factor-last-r11-c4, ex:l11-bbd-four-factor-last-r11-c5, ex:l11-bbd-four-factor-last-r11-c6 .
+  ex:l11-bbd-four-factor-last-r11-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "23"@en .
+  ex:l11-bbd-four-factor-last-r11-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r11-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r11-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-last-r11-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "−1"@en .
+  ex:l11-bbd-four-factor-last-r11-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "C × D"@en .
+  ex:l11-bbd-four-factor-last-r12 a cd:TableRow ; cd:authoredResource true ; cd:position 12 ; cd:hasTableCell ex:l11-bbd-four-factor-last-r12-c1, ex:l11-bbd-four-factor-last-r12-c2, ex:l11-bbd-four-factor-last-r12-c3, ex:l11-bbd-four-factor-last-r12-c4, ex:l11-bbd-four-factor-last-r12-c5, ex:l11-bbd-four-factor-last-r12-c6 .
+  ex:l11-bbd-four-factor-last-r12-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "24"@en .
+  ex:l11-bbd-four-factor-last-r12-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r12-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r12-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-last-r12-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "+1"@en .
+  ex:l11-bbd-four-factor-last-r12-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "C × D"@en .
+  ex:l11-bbd-four-factor-last-r13 a cd:TableRow ; cd:authoredResource true ; cd:position 13 ; cd:hasTableCell ex:l11-bbd-four-factor-last-r13-c1, ex:l11-bbd-four-factor-last-r13-c2, ex:l11-bbd-four-factor-last-r13-c3, ex:l11-bbd-four-factor-last-r13-c4, ex:l11-bbd-four-factor-last-r13-c5, ex:l11-bbd-four-factor-last-r13-c6 .
+  ex:l11-bbd-four-factor-last-r13-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "25"@en .
+  ex:l11-bbd-four-factor-last-r13-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r13-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r13-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r13-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r13-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "Centre"@en .
+  ex:l11-bbd-four-factor-last-r14 a cd:TableRow ; cd:authoredResource true ; cd:position 14 ; cd:hasTableCell ex:l11-bbd-four-factor-last-r14-c1, ex:l11-bbd-four-factor-last-r14-c2, ex:l11-bbd-four-factor-last-r14-c3, ex:l11-bbd-four-factor-last-r14-c4, ex:l11-bbd-four-factor-last-r14-c5, ex:l11-bbd-four-factor-last-r14-c6 .
+  ex:l11-bbd-four-factor-last-r14-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "26"@en .
+  ex:l11-bbd-four-factor-last-r14-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r14-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r14-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r14-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r14-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "Centre"@en .
+  ex:l11-bbd-four-factor-last-r15 a cd:TableRow ; cd:authoredResource true ; cd:position 15 ; cd:hasTableCell ex:l11-bbd-four-factor-last-r15-c1, ex:l11-bbd-four-factor-last-r15-c2, ex:l11-bbd-four-factor-last-r15-c3, ex:l11-bbd-four-factor-last-r15-c4, ex:l11-bbd-four-factor-last-r15-c5, ex:l11-bbd-four-factor-last-r15-c6 .
+  ex:l11-bbd-four-factor-last-r15-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "27"@en .
+  ex:l11-bbd-four-factor-last-r15-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r15-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r15-c4 a cd:TableCell ; cd:authoredResource true ; cd:position 4 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r15-c5 a cd:TableCell ; cd:authoredResource true ; cd:position 5 ; cd:body "0"@en .
+  ex:l11-bbd-four-factor-last-r15-c6 a cd:TableCell ; cd:authoredResource true ; cd:position 6 ; cd:body "Centre"@en .
+
+  ex:l11-reference-bbd-counts a cd:MediaAsset ; cd:authoredResource true ; cd:alternativeText "SigmaZone Box–Behnken run counts"@en ; cd:hasSource ex:l11-source-bbd-counts ; cd:mediaType "text/html" ; cd:uri "https://help.sigmazone.com/quantum-xl/v18/doe/create-designs/box-behnken-designs/math-details/"^^xsd:anyURI .
+  ex:l11-source-bbd-counts a cd:Source ; cd:authoredResource true ; dct:creator "SigmaZone" ; dct:identifier "l11-sigmazone-box-behnken-counts" ; dct:title "Summary of Box-Behnken designs"@en ; dct:source <https://help.sigmazone.com/quantum-xl/v18/doe/create-designs/box-behnken-designs/math-details/> ; cd:supportsResource ex:l11-scene-bbd-run-counts, ex:l11-scene-bbd-four-factor, ex:l11-reference-bbd-counts .
+}

@@ -256,48 +256,27 @@ html:not(.print-pdf) .reveal .slides section[data-composition] > [data-authored-
   stroke-linejoin: round;
 }
 
-/* Category and content colors share theme-aware tones and preserve text contrast. */
+/* Category and content colors share the presentation palette. */
 .reveal :is([data-teaching-category], [data-teaching-content-role]) {
-  --pcd-teaching-color: var(--pcd-teaching-light, #21677c);
+  --pcd-teaching-color: var(--pcd-accent);
 }
-body[data-presentation-theme="dark"] .reveal :is([data-teaching-category], [data-teaching-content-role]) {
-  --pcd-teaching-color: var(--pcd-teaching-dark, #8dd2e6);
-}
-.reveal [data-teaching-category="cd:TitleSlide"] {
-  --pcd-teaching-light: #286aa3;
-  --pcd-teaching-dark: #9dc9f4;
-}
-.reveal [data-teaching-content-role="cd:teachingObservation"] {
-  --pcd-teaching-light: #4846a0;
-  --pcd-teaching-dark: #b6b3ff;
-}
-.reveal :is([data-teaching-category="cd:ChapterSlide"], [data-teaching-content-role="cd:teachingPartialAnswer"]) {
-  --pcd-teaching-light: #7551a2;
-  --pcd-teaching-dark: #ccb1f0;
+.reveal :is([data-teaching-category="cd:ChapterSlide"], [data-teaching-content-role="cd:teachingPartialAnswer"], [data-teaching-content-role="cd:teachingObservation"]) {
+  --pcd-teaching-color: var(--pcd-series-violet);
 }
 .reveal :is([data-teaching-category="cd:UseCaseSlide"], [data-teaching-content-role="cd:teachingHint"]) {
-  --pcd-teaching-light: #94600e;
-  --pcd-teaching-dark: #e8c27c;
+  --pcd-teaching-color: var(--pcd-series-gold);
 }
 .reveal :is([data-teaching-category="cd:ExplorationSlide"], [data-teaching-content-role="cd:guidingQuestion"]) {
-  --pcd-teaching-light: #157184;
-  --pcd-teaching-dark: #83d1de;
-}
-.reveal [data-teaching-category="cd:DerivationSlide"] {
-  --pcd-teaching-light: #4c6589;
-  --pcd-teaching-dark: #adc4e7;
+  --pcd-teaching-color: var(--pcd-series-teal);
 }
 .reveal [data-teaching-category="cd:WorkedCalculationSlide"] {
-  --pcd-teaching-light: #a04e37;
-  --pcd-teaching-dark: #efb09c;
+  --pcd-teaching-color: var(--pcd-series-orange);
 }
 .reveal :is([data-teaching-category="cd:InterpretationSlide"], [data-teaching-content-role="cd:answerResource"]) {
-  --pcd-teaching-light: #2e7656;
-  --pcd-teaching-dark: #9ad5b7;
+  --pcd-teaching-color: var(--pcd-series-green);
 }
 .reveal [data-teaching-content-role="cd:teachingTakeaway"] {
-  --pcd-teaching-light: #8b526f;
-  --pcd-teaching-dark: #e2b1cd;
+  --pcd-teaching-color: var(--pcd-series-pink);
 }
 .reveal .slides section[data-composition] [data-teaching-content-role],
 .reveal .slides section[data-composition] .pcd-slide-footer > .pcd-footer-observation[data-teaching-content-role] {
@@ -305,7 +284,7 @@ body[data-presentation-theme="dark"] .reveal :is([data-teaching-category], [data
   border: 0;
   border-inline-start: 3px solid var(--pcd-teaching-color);
   border-radius: 0 5px 5px 0;
-  background: color-mix(in srgb, var(--pcd-teaching-color) 9%, var(--pcd-panel-background));
+  background: color-mix(in srgb, var(--pcd-teaching-color) 15%, var(--pcd-panel-background));
   color: var(--pcd-foreground);
 }
 .reveal [data-teaching-content-role] .lecture-takeaway-label {

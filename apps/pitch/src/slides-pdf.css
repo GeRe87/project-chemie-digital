@@ -85,3 +85,13 @@ html.print-pdf .reveal .pdf-page section[data-composition-profile="scenario-data
 }
 /* Captioned panoramic figures reserve space for the complete printed legend. */
 html.print-pdf .reveal .slides .pdf-page .media-reference[data-media-aspect="panoramic"]:has(> .media-caption) > img { max-height:18rem!important;object-fit:contain; }
+
+html.print-pdf .reveal .slides .pdf-page section[data-authored-stage-scene] .pcd-stage-checklist-card figure.media-reference > svg {
+  max-height: 7rem;
+}
+html.print-pdf .reveal .pdf-page .media-reference[data-media-uri$="/doe-decision-tree.svg"] > img {
+  width: auto !important;
+  max-width: 100% !important;
+  max-height: 690px !important;
+  margin-inline: auto;
+}

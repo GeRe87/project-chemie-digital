@@ -30,14 +30,29 @@
         dct:identifier "l11-nist-fraction" ;
         dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri3344.htm> ;
         dct:title "Fractional factorial design specifications and design resolution"@en ;
-        cd:supportsResource ex:l11-definition, ex:l11-reference-fraction, ex:l11-scene-plan, ex:l11-scene-resolution-limit, ex:l11-scene-ten-factor-iii, ex:l11-scene-ten-factor-iv .
+        cd:supportsResource ex:l11-definition, ex:l11-reference-fraction, ex:l11-scene-plan, ex:l11-scene-resolution-limit, ex:l11-scene-resolution-ceiling, ex:l11-scene-ten-factor-iii .
+
+    ex:l11-reference-ten-factor-iv a cd:MediaAsset ;
+        cd:authoredResource true ;
+        cd:alternativeText "NIST/SEMATECH: Designs for up to ten factors"@en ;
+        cd:hasSource ex:l11-source-ten-factor-iv ;
+        cd:mediaType "text/html" ;
+        cd:uri "https://www.itl.nist.gov/div898/handbook/pri/section3/pri3347.htm"^^xsd:anyURI .
+
+    ex:l11-source-ten-factor-iv a cd:Source ;
+        cd:authoredResource true ;
+        dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l11-nist-ten-factor-designs" ;
+        dct:source <https://www.itl.nist.gov/div898/handbook/pri/section3/pri3347.htm> ;
+        dct:title "Summary tables of useful fractional factorial designs"@en ;
+        cd:supportsResource ex:l11-reference-ten-factor-iv, ex:l11-scene-ten-factor-iv, ex:l11-scene-ten-factor-v, ex:l11-scene-ten-factor-v-compatibility, ex:l11-scene-ten-factor-v-plan .
 
     ex:l11-source-teaching a cd:Source ;
         cd:authoredResource true ;
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l11-original-reactor-screening" ;
         dct:title "Original reactor screening illustrations and hypothetical contrasts"@en ;
-        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-scene-balance-rules, ex:l11-scene-orthogonality, ex:l11-scene-design-checklist, ex:l11-scene-select-runs, ex:l11-scene-construct-eight-plans, ex:l11-scene-fraction-summary, ex:l11-scene-five-factor-half-intro, ex:l11-scene-five-factor-half, ex:l11-scene-five-factor-quarter-intro, ex:l11-scene-five-factor-quarter, ex:l11-scene-resolution-limit, ex:l11-scene-ten-factor-reactor, ex:l11-scene-ten-factor-iii, ex:l11-scene-ten-factor-iv .
+        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-scene-balance-rules, ex:l11-scene-orthogonality, ex:l11-scene-design-checklist, ex:l11-scene-select-runs, ex:l11-scene-construct-eight-plans, ex:l11-scene-fraction-summary, ex:l11-scene-five-factor-half-intro, ex:l11-scene-five-factor-half, ex:l11-scene-five-factor-quarter-intro, ex:l11-scene-five-factor-quarter, ex:l11-scene-resolution-limit, ex:l11-scene-ten-factor-reactor, ex:l11-scene-ten-factor-iii .
 
     ex:l11-heading-opening a cd:Interpretation ;
         cd:authoredResource true ;
@@ -168,14 +183,17 @@
 
     ex:l11-heading-ten-factor-iii a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "How do we build a 16-run screen?"@en ;
-        cd:body "How do we build a 16-run screen?"@en .
+        skos:prefLabel "How do we build a resolution III plan?"@en ;
+        cd:body "How do we build a resolution III plan?"@en .
 
-    ex:l11-heading-ten-factor-iv a cd:Interpretation ;
+
+    ex:l11-heading-ten-factor-intro a cd:Interpretation ;
         cd:authoredResource true ;
-        skos:prefLabel "When do we need 32 runs?"@en ;
-        cd:body "When do we need 32 runs?"@en .
+        skos:prefLabel "A ten-factor design"@en .
 
+    ex:l11-summary-ten-factor-intro a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "Two levels per factor · 1,024 runs in the full plan"@en .
 
     ex:l11-heading-ten-factor-reactor a cd:Interpretation ;
         cd:authoredResource true ;
@@ -197,4 +215,24 @@
         dct:title "Degradation kinetics of caffeine in water by UV/H₂O₂ and UV/TiO₂"@en ;
         cd:supportsResource ex:l11-scene-ten-factor-reactor, ex:l11-reference-caffeine-uv .
 
+
+    ex:l11-doe-decision-tree-heading a cd:Interpretation ;
+        cd:authoredResource true ; skos:prefLabel "Which DOE should we run next?"@en ;
+        cd:body "Which DOE should we run next?"@en .
+    ex:l11-doe-decision-tree a cd:MediaAsset ;
+        cd:authoredResource true ; cd:mediaType "image/svg+xml" ;
+        cd:uri "/chemometrics/level11/doe-decision-tree.svg"^^xsd:anyURI ;
+        cd:alternativeText "Define the response and feasible ranges. Screen many uncertain factors and clarify ambiguous effects. For estimating effects choose a factorial design with suitable resolution. For local optimisation with a few quantitative factors at three feasible levels, fit a Box–Behnken response surface and confirm with independent runs."@en ;
+        cd:hasSource ex:l11-source-doe-selection .
+    ex:l11-reference-doe-selection a cd:MediaAsset ;
+        cd:authoredResource true ; cd:mediaType "text/html" ;
+        cd:uri "https://itl.nist.gov/div898/handbook/pri/section3/pri33.htm"^^xsd:anyURI ;
+        cd:alternativeText "NIST/SEMATECH on choosing an experimental design"@en ;
+        cd:hasSource ex:l11-source-doe-selection .
+    ex:l11-source-doe-selection a cd:Source ;
+        cd:authoredResource true ; dct:creator "NIST/SEMATECH" ;
+        dct:identifier "l11-nist-select-design" ;
+        dct:title "How do you select an experimental design?"@en ;
+        dct:source <https://itl.nist.gov/div898/handbook/pri/section3/pri33.htm> ;
+        cd:supportsResource ex:l11-doe-decision-tree, ex:l11-scene-doe-decision-tree, ex:l11-reference-doe-selection .
 }

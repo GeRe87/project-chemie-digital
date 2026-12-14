@@ -6,6 +6,7 @@
   --pcd-panel-border: 2px solid var(--pcd-border);
   --pcd-panel-background: var(--pcd-surface-strong);
   --pcd-panel-padding: .75rem;
+  --pcd-panel-tint: color-mix(in srgb, var(--pcd-accent) 15%, var(--pcd-panel-background));
 }
 .reveal :is(.definition-list-entry, .formula-with-legend, [data-component-kind="info-surface"], [data-component-kind="prompt"], [data-component-kind="visual"], .code-function-workbench) {
   box-sizing: border-box;
@@ -21,8 +22,20 @@
   padding: var(--pcd-panel-padding);
   box-shadow: var(--pcd-panel-shadow);
 }
+.reveal [data-component-kind="info-surface"] {
+  background: var(--pcd-panel-tint);
+}
 .reveal table.data-table[data-component-kind="data-surface"] {
   box-shadow: var(--pcd-panel-shadow);
+}
+.reveal .slides section[data-composition] table.data-table[data-component-kind="data-surface"] > caption {
+  background: var(--pcd-accent);
+  color: var(--pcd-accent-foreground);
+}
+.reveal .slides section[data-composition] table.data-table[data-component-kind="data-surface"]
+  > thead > tr:not([data-table-excerpt-headers]) > th:not([data-table-highlight]) {
+  background: var(--pcd-table-header);
+  color: var(--pcd-table-header-text);
 }
 /* A scrollport clips a shadow at its edge, even when its table fits. */
 html:not(.print-pdf) .reveal .slides section[data-composition]

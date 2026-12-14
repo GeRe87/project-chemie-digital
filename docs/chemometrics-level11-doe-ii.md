@@ -2,7 +2,7 @@
 
 The reactor study asks whether a smaller design can still answer the screening question.
 
-## Opening sequence
+## Teaching sequence
 
 | Scene | Learner action |
 | --- | --- |
@@ -18,6 +18,14 @@ The reactor study asks whether a smaller design can still answer the screening q
 | From full factorial to fractional factorial | Summarize run counts, balance and pairwise orthogonality. |
 | How does the 5−1 plan work? | Transfer the half fraction and read resolution V from its defining word. |
 | What changes in the 5−2 plan? | Apply two selection rules, combine defining words and interpret resolution III. |
+| Ten factors in the caffeine reactor | Choose resolutions III, IV or V based on the effects the plan must separate, then build each run sheet. |
+| Plackett–Burman screening | Pick any two columns and trace the four balanced sign combinations in 12 runs. |
+| Box–Behnken designs | Use three levels for curvature, compare run budgets and inspect the complete four-factor design. |
+| Which DOE should we run next? | Decide whether to screen, estimate effects or fit a local response surface. Confirm proposed settings in independent runs. |
+
+DOE II follows DOE I in the Experimental Design section of the Chemometrics
+Overworld. The island illustration combines a screening matrix and a response
+surface. The title slide uses the course title alone.
 
 ## Local preview
 
@@ -30,3 +38,18 @@ npm --workspace @project-chemie-digital/pitch exec -- vite --host 127.0.0.1 --po
 ~~~
 
 [Interactive preview](http://127.0.0.1:5328/authoring.html?preview=authoring-level11-doe-ii&view=deck&viewport=native-portrait) · [Static preview](http://127.0.0.1:5328/authoring-level11-doe-ii-static.html)
+
+
+## Script and release
+
+Generate the preview as above, then compile and verify the LaTeX script:
+
+~~~powershell
+npm run script:pdf -- --runtime apps/pitch/public/authoring-level11-doe-ii-runtime.json --out-dir apps/pitch/public/script-pdf
+npm run script:pdf -- --runtime apps/pitch/public/authoring-level11-doe-ii-runtime.json --out-dir apps/pitch/public/script-pdf --check
+~~~
+
+The production builder compiles script PDFs and LaTeX bundles for the included
+offering, including DOE II. The slide handout is available through **Slides PDF**.
+Use the [course deployment workflow](deployment/chemometrics.md) to build and
+verify the complete Overworld before publishing.
