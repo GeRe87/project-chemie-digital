@@ -103,6 +103,10 @@ function isSymbolList(block) {
             });
             assert.equal(await symbols.count(), 1, 'An authored symbol legend must have a visible disclosure.');
             const summary = symbols.locator('summary');
+            const stage = await summary.evaluate(element => Number(element.closest('[data-authored-stage]')?.getAttribute('data-authored-stage') ?? 0));
+            for (let step = 0; step < stage && !(await summary.isVisible()); step++) {
+              await page.keyboard.press('ArrowRight');
+            }
             const tabId = await summary.evaluate(element => element.closest('[role="tabpanel"]')?.getAttribute('aria-labelledby'));
             if (tabId) {
               const tab = page.locator(`[role="tab"][id="${tabId}"]`);
@@ -116,9 +120,17 @@ function isSymbolList(block) {
               assert(!await symbols.evaluate(element => element.open), 'Symbols must close from the keyboard.');
             }
             await page.keyboard.press('Enter');
-            assert(await symbols.evaluate(element => element.open), 'Symbols must open from the keyboard.');
-            const renderedIds = await symbols.locator('.definition-list-entry').evaluateAll(entries => entries.map(entry => entry.dataset.definitionEntryId));
+            const dialog = page.locator('dialog.pcd-symbol-dialog[open]');
+            const modal = await dialog.isVisible();
+            assert(modal || await symbols.evaluate(element => element.open), 'Symbols must open from the keyboard.');
+            const renderedIds = await (modal ? dialog : symbols).locator('.definition-list-entry')
+              .evaluateAll(entries => entries.map(entry => entry.dataset.definitionEntryId));
             assert.deepEqual(renderedIds, legend.entries.map(entry => entry.id), 'Every authored symbol entry must be rendered in order.');
+            if (modal) {
+              await page.keyboard.press('Escape');
+              await dialog.waitFor({ state: 'hidden' });
+              await page.waitForFunction(element => document.activeElement === element, await summary.elementHandle());
+            }
             report.symbolLegendChecks++;
           }
         }
