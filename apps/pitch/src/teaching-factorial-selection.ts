@@ -173,7 +173,7 @@ export function mountTeachingFactorialSelection(target: SVGSVGElement | HTMLTabl
       : meetsGoal ? (balanceOnly ? "Eight runs pass both checks." : "Eight runs meet the screening goal.")
       : balanced && orthogonal ? "Both checks pass. Can you reach eight runs?"
       : "Aim for eight runs with all totals at zero.";
-    const signed = (value: number) => !rows.length ? "—"
+    const signed = (value: number) => !rows.length ? "–"
       : value === 0 ? "0" : (value > 0 ? "+" : "−") + Math.abs(value);
     const coupled = new Set(PAIRS.flatMap((pair, i) => mainDots[i].value === 0 ? [] : pair));
     for (const [i, header] of headers.entries()) {
@@ -190,11 +190,11 @@ export function mountTeachingFactorialSelection(target: SVGSVGElement | HTMLTabl
       cell.parentElement!.toggleAttribute("data-coupled", value !== 0);
     }
     if (!balanceOnly) {
-      values[0].textContent = rows.length ? rank + " / 5 (including intercept)" : "—";
+      values[0].textContent = rows.length ? rank + " / 5 (including intercept)" : "–";
       const conflicts = mainPairDots.filter(({ value }) => value !== 0);
-      values[1].textContent = !rows.length ? "—" : conflicts.length
+      values[1].textContent = !rows.length ? "–" : conflicts.length
         ? conflicts.length + " nonzero · " + conflicts[0].name + " = " + conflicts[0].value : "All zero";
-      values[2].textContent = rows.length ? aliases.join(" · ") || "None" : "—";
+      values[2].textContent = rows.length ? aliases.join(" · ") || "None" : "–";
     }
   }
   for (const input of inputs) input.addEventListener("change", refresh);

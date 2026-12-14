@@ -5,7 +5,6 @@ import { mountTeachingSvgOrbit } from "./teaching-svg-orbit.ts";
 import { mountTeachingSvgTilt } from "./teaching-svg-tilt.ts";
 import { mountTeachingSvgParameter, validTeachingParameterAttribute } from "./teaching-svg-parameter.ts";
 import { mountTeachingFactorialSelection } from "./teaching-factorial-selection.ts";
-import "./teaching-factorial-selection.css";
 import type { SceneBlock } from "../../../packages/core/src/scene-document.ts";
 
 /** Only explicit authored media, including media inside semantic groups. */

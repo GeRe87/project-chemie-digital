@@ -61,6 +61,7 @@ CHEMOMETRICS_ROWS = [
     (90, str(EX["unit-placement-chemometrics-linear-regression"]), str(EX["learning-unit-linear-regression-foundations"])),
     (100, str(EX["unit-placement-chemometrics-regression-uncertainty"]), str(EX["l9-unit"])),
     (110, str(EX["unit-placement-chemometrics-design-of-experiments-i"]), str(EX["l10-unit"])),
+    (120, str(EX["unit-placement-chemometrics-design-of-experiments-ii"]), str(EX["l11-unit"])),
 ]
 
 SECTION_SPECS = [
@@ -106,7 +107,7 @@ SECTION_SPECS = [
         EX["offering-section-chemometrics-experimental-design"],
         "Experimental Design",
         "Downhill-simplex optimization and design of experiments including factorial, fractional and response-surface designs.",
-        (EX["unit-placement-chemometrics-design-of-experiments-i"],),
+        (EX["unit-placement-chemometrics-design-of-experiments-i"], EX["unit-placement-chemometrics-design-of-experiments-ii"]),
     ),
 ]
 

@@ -1,5 +1,3 @@
-import "./screening-pair-stages.css";
-
 const signPairs = [
   ["+1", "+1"],
   ["+1", "−1"],

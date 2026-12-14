@@ -1,5 +1,3 @@
-import "./quartet-selection.css";
-
 const selectionGoals = new Map([
   ["ex:l11-ten-factor-v-five-options", 5],
   ["ex:l11-ten-factor-v-six-options", 4],

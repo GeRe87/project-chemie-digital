@@ -117,7 +117,19 @@ class SelfStudyCourseBundleTests(unittest.TestCase):
         self.assertTrue(any(script["id"] == f"{EX}l10-script"
                             and script["pathId"] == level10_path and script["pathGraphId"] == level10_graph
                             for script in artifact["thematicScripts"]))
-        expected_renderable_count = 11 if introduction_id in placements else 10
+        doe_ii_path = f"{EX}l11-path"
+        doe_ii_graph = f"{GRAPH}paths/level11-doe-ii"
+        self.assertIn((doe_ii_path, doe_ii_graph), binding_pairs)
+        doe_ii = next(unit for unit in document["units"] if unit["id"] == f"{EX}l11-unit")
+        self.assertEqual("/course-world/design-of-experiments-ii.svg", doe_ii["thumbnail"]["uri"])
+        doe_ii_scenes = next(doc["scenes"] for doc in artifact["sceneDocuments"] if doc["id"] == "ex:l11-path--scene-document")
+        self.assertEqual(35, len(doe_ii_scenes))
+        self.assertEqual(["prose"], [block["kind"] for block in doe_ii_scenes[0]["blocks"]])
+        self.assertEqual("ex:l11-scene-doe-decision-tree--scene", doe_ii_scenes[-1]["id"])
+        self.assertTrue(any(script["id"] == f"{EX}l11-script"
+                            and script["pathId"] == doe_ii_path and script["pathGraphId"] == doe_ii_graph
+                            for script in artifact["thematicScripts"]))
+        expected_renderable_count = 12 if introduction_id in placements else 11
         self.assertEqual(
             expected_renderable_count,
             len(artifact["sceneDocuments"]),
