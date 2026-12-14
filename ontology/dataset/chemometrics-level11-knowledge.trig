@@ -37,7 +37,7 @@
         dct:creator "Project Chemie Digital" ;
         dct:identifier "l11-original-reactor-screening" ;
         dct:title "Original reactor screening illustrations and hypothetical contrasts"@en ;
-        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-scene-balance-rules, ex:l11-scene-orthogonality, ex:l11-scene-design-checklist, ex:l11-scene-select-runs, ex:l11-scene-construct-eight-plans, ex:l11-scene-fraction-summary, ex:l11-scene-five-factor-half, ex:l11-scene-five-factor-quarter, ex:l11-scene-resolution-limit, ex:l11-scene-ten-factor-reactor, ex:l11-scene-ten-factor-iii, ex:l11-scene-ten-factor-iv .
+        cd:supportsResource ex:l11-scene-opening, ex:l11-scene-budget, ex:l11-scene-plan, ex:l11-scene-balance, ex:l11-scene-balance-rules, ex:l11-scene-orthogonality, ex:l11-scene-design-checklist, ex:l11-scene-select-runs, ex:l11-scene-construct-eight-plans, ex:l11-scene-fraction-summary, ex:l11-scene-five-factor-half-intro, ex:l11-scene-five-factor-half, ex:l11-scene-five-factor-quarter-intro, ex:l11-scene-five-factor-quarter, ex:l11-scene-resolution-limit, ex:l11-scene-ten-factor-reactor, ex:l11-scene-ten-factor-iii, ex:l11-scene-ten-factor-iv .
 
     ex:l11-heading-opening a cd:Interpretation ;
         cd:authoredResource true ;
@@ -133,11 +133,27 @@
         cd:body "From full factorial to fractional factorial"@en .
 
 
+    ex:l11-heading-five-factor-half-intro a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "The 5−1 plan"@en .
+
+    ex:l11-summary-five-factor-half-intro a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "Five factors · Half fraction · 16 of 32 runs"@en .
+
     ex:l11-heading-five-factor-half a cd:Interpretation ;
         cd:authoredResource true ;
         skos:prefLabel "How does the 5−1 plan work?"@en ;
         cd:body "How does the 5−1 plan work?"@en .
 
+
+    ex:l11-heading-five-factor-quarter-intro a cd:Interpretation ;
+        cd:authoredResource true ;
+        skos:prefLabel "The 5−2 plan"@en .
+
+    ex:l11-summary-five-factor-quarter-intro a cd:Interpretation ;
+        cd:authoredResource true ;
+        cd:body "Five factors · Quarter fraction · 8 of 32 runs"@en .
 
     ex:l11-heading-five-factor-quarter a cd:Interpretation ;
         cd:authoredResource true ;

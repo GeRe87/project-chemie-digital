@@ -73,39 +73,51 @@
         cd:usesResource ex:l11-heading-fraction-summary, ex:l11-fraction-summary-doubling, ex:l11-fraction-summary-doubling-visual, ex:l11-fraction-summary-run-counts, ex:l11-fraction-summary-checks, ex:l11-fraction-summary-fraction, ex:l11-fraction-summary-price, ex:l11-fraction-summary-full-cube, ex:l11-fraction-summary-half-cube, ex:l11-fraction-summary-budget-intro, ex:l11-fraction-summary-cost-visual, ex:l11-fraction-summary-budget, ex:l11-fraction-summary-budget-limit ;
         cd:usesScene ex:l11-scene-fraction-summary .
 
-    ex:l11-step-five-factor-half a cd:PathStep ;
+    ex:l11-step-five-factor-half-intro a cd:PathStep ;
         cd:authoredResource true ;
         cd:position 11 ;
+        cd:usesResource ex:l11-heading-five-factor-half-intro, ex:l11-summary-five-factor-half-intro ;
+        cd:usesScene ex:l11-scene-five-factor-half-intro .
+
+    ex:l11-step-five-factor-half a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 12 ;
         cd:usesResource ex:l11-heading-five-factor-half, ex:l11-five-factor-half-idea, ex:l11-five-factor-half-alias-intro, ex:l11-five-factor-half-aliases, ex:l11-five-factor-half-planning-question, ex:l11-five-factor-half-order-pattern, ex:l11-five-factor-half-levels, ex:l11-five-factor-half-word-definition, ex:l11-five-factor-half-four-word, ex:l11-five-factor-half-four-signs, ex:l11-five-factor-half-word, ex:l11-five-factor-half-half-word, ex:l11-five-factor-half-consequence ;
         cd:usesScene ex:l11-scene-five-factor-half .
 
+    ex:l11-step-five-factor-quarter-intro a cd:PathStep ;
+        cd:authoredResource true ;
+        cd:position 13 ;
+        cd:usesResource ex:l11-heading-five-factor-quarter-intro, ex:l11-summary-five-factor-quarter-intro ;
+        cd:usesScene ex:l11-scene-five-factor-quarter-intro .
+
     ex:l11-step-five-factor-quarter a cd:PathStep ;
         cd:authoredResource true ;
-        cd:position 12 ;
+        cd:position 14 ;
         cd:usesResource ex:l11-heading-five-factor-quarter, ex:l11-five-factor-quarter-build, ex:l11-five-factor-quarter-alias-intro, ex:l11-five-factor-quarter-alias-columns, ex:l11-five-factor-quarter-translate, ex:l11-five-factor-quarter-quarter-words, ex:l11-five-factor-quarter-combine, ex:l11-five-factor-quarter-product, ex:l11-five-factor-quarter-resolution, ex:l11-five-factor-quarter-word-lengths, ex:l11-five-factor-quarter-design-choice ;
         cd:usesScene ex:l11-scene-five-factor-quarter .
 
     ex:l11-step-resolution-limit a cd:PathStep ;
         cd:authoredResource true ;
-        cd:position 13 ;
+        cd:position 15 ;
         cd:usesResource ex:l11-heading-resolution-limit, ex:l11-resolution-limit-basis, ex:l11-resolution-limit-choose, ex:l11-resolution-limit-choices, ex:l11-resolution-limit-substitute, ex:l11-resolution-limit-reject, ex:l11-resolution-limit-dependent, ex:l11-resolution-limit-numeric-first, ex:l11-resolution-limit-numeric-next, ex:l11-resolution-limit-numeric, ex:l11-resolution-limit-target, ex:l11-resolution-limit-cancel, ex:l11-resolution-limit-cancel-visual, ex:l11-resolution-limit-failed, ex:l11-resolution-limit-working, ex:l11-resolution-limit-maximum, ex:l11-resolution-limit-compare, ex:l11-reference-fraction ;
         cd:usesScene ex:l11-scene-resolution-limit .
 
     ex:l11-step-ten-factor-reactor a cd:PathStep ;
         cd:authoredResource true ;
-        cd:position 14 ;
+        cd:position 16 ;
         cd:usesResource ex:l11-heading-ten-factor-reactor, ex:l11-ten-factor-reactor-reactor, ex:l11-ten-factor-reactor-measure, ex:l11-ten-factor-reactor-diagram, ex:l11-ten-factor-reactor-treatment, ex:l11-ten-factor-reactor-coding, ex:l11-ten-factor-reactor-treatment-graphic, ex:l11-ten-factor-reactor-treatment-levels, ex:l11-ten-factor-reactor-water, ex:l11-ten-factor-reactor-water-graphic, ex:l11-ten-factor-reactor-water-levels, ex:l11-ten-factor-reactor-batch, ex:l11-ten-factor-reactor-batch-graphic, ex:l11-ten-factor-reactor-batch-levels, ex:l11-ten-factor-reactor-example, ex:l11-ten-factor-reactor-budget, ex:l11-ten-factor-reactor-response-graphic, ex:l11-ten-factor-reactor-response, ex:l11-ten-factor-reactor-main-question, ex:l11-ten-factor-reactor-interaction-question, ex:l11-ten-factor-reactor-questions, ex:l11-reference-caffeine-uv ;
         cd:usesScene ex:l11-scene-ten-factor-reactor .
 
     ex:l11-step-ten-factor-iii a cd:PathStep ;
         cd:authoredResource true ;
-        cd:position 15 ;
+        cd:position 17 ;
         cd:usesResource ex:l11-heading-ten-factor-iii, ex:l11-ten-factor-iii-pattern, ex:l11-ten-factor-iii-extra, ex:l11-ten-factor-iii-pattern-table, ex:l11-ten-factor-iii-question, ex:l11-ten-factor-iii-capacity, ex:l11-ten-factor-iii-capacity-graphic, ex:l11-ten-factor-iii-capacity-table, ex:l11-ten-factor-iii-assign-one, ex:l11-ten-factor-iii-assign-next, ex:l11-ten-factor-iii-assign-table, ex:l11-ten-factor-iii-choose, ex:l11-ten-factor-iii-worked, ex:l11-ten-factor-iii-rules, ex:l11-ten-factor-iii-decode, ex:l11-ten-factor-iii-bicarb, ex:l11-ten-factor-iii-recipe, ex:l11-ten-factor-iii-sheet-one, ex:l11-ten-factor-iii-runs-one, ex:l11-ten-factor-iii-sheet-two, ex:l11-ten-factor-iii-runs-two, ex:l11-reference-fraction ;
         cd:usesScene ex:l11-scene-ten-factor-iii .
 
     ex:l11-step-ten-factor-iv a cd:PathStep ;
         cd:authoredResource true ;
-        cd:position 16 ;
+        cd:position 18 ;
         cd:usesResource ex:l11-heading-ten-factor-iv, ex:l11-ten-factor-iv-ambiguity, ex:l11-ten-factor-iv-same-output, ex:l11-ten-factor-iv-initial-graphic, ex:l11-ten-factor-iv-initial-predictions, ex:l11-ten-factor-iv-mirror, ex:l11-ten-factor-iv-contrast, ex:l11-ten-factor-iv-mirror-row, ex:l11-ten-factor-iv-compare-physical, ex:l11-ten-factor-iv-separate-bicarb, ex:l11-ten-factor-iv-mirror-settings, ex:l11-ten-factor-iv-split-output, ex:l11-ten-factor-iv-use-all, ex:l11-ten-factor-iv-mirror-graphic, ex:l11-ten-factor-iv-mirror-predictions, ex:l11-ten-factor-iv-pair-example, ex:l11-ten-factor-iv-pair-rule, ex:l11-ten-factor-iv-pair-examples, ex:l11-ten-factor-iv-bound, ex:l11-ten-factor-iv-capacity, ex:l11-ten-factor-iv-slots-graphic, ex:l11-ten-factor-iv-capacity-table, ex:l11-ten-factor-iv-base, ex:l11-ten-factor-iv-odd, ex:l11-ten-factor-iv-rules, ex:l11-ten-factor-iv-sheet-one, ex:l11-ten-factor-iv-runs-one, ex:l11-ten-factor-iv-sheet-two, ex:l11-ten-factor-iv-runs-two, ex:l11-ten-factor-iv-interpret, ex:l11-ten-factor-iv-follow-up, ex:l11-ten-factor-iv-decision, ex:l11-reference-fraction ;
         cd:usesScene ex:l11-scene-ten-factor-iv .
 
@@ -115,7 +127,7 @@
         skos:prefLabel "Design of Experiments II"@en ;
         cd:forLearningUnit ex:l11-unit ;
         cd:forTopic ex:l11-topic ;
-        cd:hasStep ex:l11-step-opening, ex:l11-step-budget, ex:l11-step-plan, ex:l11-step-balance, ex:l11-step-balance-rules, ex:l11-step-orthogonality, ex:l11-step-design-checklist, ex:l11-step-select-runs, ex:l11-step-construct-eight-plans, ex:l11-step-fraction-summary, ex:l11-step-five-factor-half, ex:l11-step-five-factor-quarter, ex:l11-step-resolution-limit, ex:l11-step-ten-factor-reactor, ex:l11-step-ten-factor-iii, ex:l11-step-ten-factor-iv .
+        cd:hasStep ex:l11-step-opening, ex:l11-step-budget, ex:l11-step-plan, ex:l11-step-balance, ex:l11-step-balance-rules, ex:l11-step-orthogonality, ex:l11-step-design-checklist, ex:l11-step-select-runs, ex:l11-step-construct-eight-plans, ex:l11-step-fraction-summary, ex:l11-step-five-factor-half-intro, ex:l11-step-five-factor-half, ex:l11-step-five-factor-quarter-intro, ex:l11-step-five-factor-quarter, ex:l11-step-resolution-limit, ex:l11-step-ten-factor-reactor, ex:l11-step-ten-factor-iii, ex:l11-step-ten-factor-iv .
 }
 
 <https://w3id.org/project-chemie-digital/graph/specifications/course-scale> {

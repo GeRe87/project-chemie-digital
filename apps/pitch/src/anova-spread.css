@@ -182,22 +182,22 @@ body[data-presentation-theme="dark"] figure:is([data-media-uri^="/chemometrics/l
 }
 
 /* Chapter dividers reuse the lecture frame and set one question below the heading. */
-.reveal .slides section[data-chapter-divider="true"][data-composition] {
+.reveal .slides section:is([data-chapter-divider="true"], [id^="ex:l11-scene-"]:has(> [data-teaching-category="cd:ChapterSlide"]))[data-composition] {
   display: grid !important;
   align-content: center;
   justify-items: start;
   text-align: left;
   gap: clamp(.65rem, 2vw, 1.4rem);
 }
-body[data-presentation-readability] .reveal .slides section[data-chapter-divider="true"][data-composition][data-composition-main-count] > [data-composition-region="heading"] {
+body[data-presentation-readability] .reveal .slides section:is([data-chapter-divider="true"], [id^="ex:l11-scene-"]:has(> [data-teaching-category="cd:ChapterSlide"]))[data-composition][data-composition-main-count] > [data-composition-region="heading"] {
   margin: 0;
   padding-inline-start: .34em;
   border-inline-start: .07em solid var(--pcd-accent);
-  font-size: clamp(3.35rem, 5vw, 5.5rem) !important;
+  font-size: var(--pcd-chapter-heading-size, clamp(3.35rem, 5vw, 5.5rem)) !important;
   line-height: 1.05;
   text-wrap: balance;
 }
-body[data-presentation-readability] .reveal .slides section[data-chapter-divider="true"] > .lead {
+body[data-presentation-readability] .reveal .slides section:is([data-chapter-divider="true"], [id^="ex:l11-scene-"]:has(> [data-teaching-category="cd:ChapterSlide"])) > .lead {
   margin: 0;
   padding: 0 0 0 .8em;
   box-shadow: none;
@@ -205,7 +205,18 @@ body[data-presentation-readability] .reveal .slides section[data-chapter-divider
   border: 0;
   background: transparent;
   color: var(--pcd-foreground);
-  font-size: clamp(1.85rem, 2.2vw, 2.2rem);
+  font-size: var(--pcd-chapter-summary-size, clamp(1.85rem, 2.2vw, 2.2rem));
+}
+
+.reveal .slides section[id^="ex:l11-scene-"]:has(> [data-teaching-category="cd:ChapterSlide"]) {
+  --pcd-chapter-heading-size: clamp(2.35rem, 5vw, 5.5rem);
+  --pcd-chapter-summary-size: clamp(1.15rem, 2.2vw, 2.2rem);
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto;
+}
+.reveal .slides section[id^="ex:l11-scene-"]:has(> [data-teaching-category="cd:ChapterSlide"]) > .lead p {
+  margin: 0;
+  font-size: inherit;
 }
 
 figure:is([data-media-uri="/chemometrics/level7-anova-two-way-table.svg"], [data-media-uri="/chemometrics/level7-anova-additive-table.svg"])[data-svg-stage-active="2"] [data-svg-stage="1"] > rect,

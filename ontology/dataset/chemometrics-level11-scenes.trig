@@ -624,6 +624,30 @@
         cd:teachingSceneType cd:UseCaseSlide .
 
 
+    ex:l11-item-five-factor-half-intro-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-five-factor-half-intro .
+
+    ex:l11-item-five-factor-half-intro-summary a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-summary-five-factor-half-intro .
+
+    ex:l11-scene-five-factor-half-intro a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-five-factor-half-intro-heading, ex:l11-item-five-factor-half-intro-summary ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:narration "A full two-level design with five factors takes 32 runs. The 5−1 plan keeps 16."@en ;
+        cd:teachingSceneType cd:ChapterSlide .
+
     ex:l11-item-five-factor-half-heading a cd:SceneItem ;
         cd:authoredResource true ;
         cd:communicativeRole cd:HeadingRole ;
@@ -688,6 +712,30 @@
         cd:narration "Transfer the 4−1 rule to the 5−1 plan. Compare AB with CDE and ABC with DE. Introduce resolution as a way to flag which orders can share a column. Give factors letter names and multiply columns row by row. Use D squared to find ABCD in the 4−1 plan, then E squared to find ABCDE in the 5−1 plan."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
+
+    ex:l11-item-five-factor-quarter-intro-heading a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:HeadingRole ;
+        cd:language "en" ;
+        cd:position 1 ;
+        cd:selectionPath "skos:prefLabel@en" ;
+        cd:selectsResource ex:l11-heading-five-factor-quarter-intro .
+
+    ex:l11-item-five-factor-quarter-intro-summary a cd:SceneItem ;
+        cd:authoredResource true ;
+        cd:communicativeRole cd:StatementRole ;
+        cd:language "en" ;
+        cd:position 2 ;
+        cd:selectionPath "cd:body" ;
+        cd:selectsResource ex:l11-summary-five-factor-quarter-intro .
+
+    ex:l11-scene-five-factor-quarter-intro a cd:SceneDefinition ;
+        cd:authoredResource true ;
+        cd:focusConcept ex:l11-topic ;
+        cd:hasSceneItem ex:l11-item-five-factor-quarter-intro-heading, ex:l11-item-five-factor-quarter-intro-summary ;
+        cd:hasSource ex:l11-source-teaching ;
+        cd:narration "A full two-level design with five factors takes 32 runs. The 5−2 plan keeps 8."@en ;
+        cd:teachingSceneType cd:ChapterSlide .
 
     ex:l11-item-five-factor-quarter-heading a cd:SceneItem ;
         cd:authoredResource true ;

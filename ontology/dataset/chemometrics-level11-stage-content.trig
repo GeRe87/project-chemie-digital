@@ -4535,39 +4535,49 @@
   ex:l11-construct-eight-plans-merged-r8-c8 a cd:TableCell ; cd:authoredResource true ; cd:position 8 ; cd:body "+1"@en .
   ex:l11-construct-eight-plans-merged-r8-c9 a cd:TableCell ; cd:authoredResource true ; cd:position 9 ; cd:body "+1"@en .
 
-  ex:l11-fraction-summary-doubling a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**One more factor doubles the plan**\n\n- Cross each existing run with both levels of the new factor"@en .
+  ex:l11-fraction-summary-doubling a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Full plan or half fraction?**\n\n- The full plan crosses every setting with both levels of the next factor.\n- A half fraction keeps half of those runs."@en .
 
-  ex:l11-fraction-summary-run-counts a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Full factorial at two levels"@en ;
-    cd:hasTableColumn ex:l11-fraction-summary-run-counts-c1, ex:l11-fraction-summary-run-counts-c2 ;
+  ex:l11-fraction-summary-run-counts a cd:TableDefinition ; cd:authoredResource true ; skos:prefLabel "Full and half-fraction designs at two levels"@en ;
+    cd:hasTableColumn ex:l11-fraction-summary-run-counts-c1, ex:l11-fraction-summary-run-counts-c2, ex:l11-fraction-summary-run-counts-c3 ;
     cd:hasTableRow ex:l11-fraction-summary-run-counts-r1, ex:l11-fraction-summary-run-counts-r2, ex:l11-fraction-summary-run-counts-r3, ex:l11-fraction-summary-run-counts-r4 .
 
-  ex:l11-fraction-summary-run-counts-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Factors"@en .
+  ex:l11-fraction-summary-run-counts-c1 a cd:TableColumn ; cd:authoredResource true ; cd:position 1 ; skos:prefLabel "Factors (k)"@en .
 
-  ex:l11-fraction-summary-run-counts-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Runs"@en .
+  ex:l11-fraction-summary-run-counts-c2 a cd:TableColumn ; cd:authoredResource true ; cd:position 2 ; skos:prefLabel "Full plan (2ᵏ)"@en .
 
-  ex:l11-fraction-summary-run-counts-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-fraction-summary-run-counts-r1-c1, ex:l11-fraction-summary-run-counts-r1-c2 .
+  ex:l11-fraction-summary-run-counts-c3 a cd:TableColumn ; cd:authoredResource true ; cd:position 3 ; skos:prefLabel "Half fraction (2ᵏ⁻¹)"@en ; cd:tableHighlightGroup 1 .
+
+  ex:l11-fraction-summary-run-counts-r1 a cd:TableRow ; cd:authoredResource true ; cd:position 1 ; cd:hasTableCell ex:l11-fraction-summary-run-counts-r1-c1, ex:l11-fraction-summary-run-counts-r1-c2, ex:l11-fraction-summary-run-counts-r1-c3 .
 
   ex:l11-fraction-summary-run-counts-r1-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "2"@en .
 
   ex:l11-fraction-summary-run-counts-r1-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "4"@en .
 
-  ex:l11-fraction-summary-run-counts-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-fraction-summary-run-counts-r2-c1, ex:l11-fraction-summary-run-counts-r2-c2 .
+  ex:l11-fraction-summary-run-counts-r1-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "2"@en .
+
+  ex:l11-fraction-summary-run-counts-r2 a cd:TableRow ; cd:authoredResource true ; cd:position 2 ; cd:hasTableCell ex:l11-fraction-summary-run-counts-r2-c1, ex:l11-fraction-summary-run-counts-r2-c2, ex:l11-fraction-summary-run-counts-r2-c3 .
 
   ex:l11-fraction-summary-run-counts-r2-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "3"@en .
 
   ex:l11-fraction-summary-run-counts-r2-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "8"@en .
 
-  ex:l11-fraction-summary-run-counts-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-fraction-summary-run-counts-r3-c1, ex:l11-fraction-summary-run-counts-r3-c2 .
+  ex:l11-fraction-summary-run-counts-r2-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "4"@en .
+
+  ex:l11-fraction-summary-run-counts-r3 a cd:TableRow ; cd:authoredResource true ; cd:position 3 ; cd:hasTableCell ex:l11-fraction-summary-run-counts-r3-c1, ex:l11-fraction-summary-run-counts-r3-c2, ex:l11-fraction-summary-run-counts-r3-c3 .
 
   ex:l11-fraction-summary-run-counts-r3-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "4"@en .
 
   ex:l11-fraction-summary-run-counts-r3-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "16"@en .
 
-  ex:l11-fraction-summary-run-counts-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-fraction-summary-run-counts-r4-c1, ex:l11-fraction-summary-run-counts-r4-c2 .
+  ex:l11-fraction-summary-run-counts-r3-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "8"@en .
+
+  ex:l11-fraction-summary-run-counts-r4 a cd:TableRow ; cd:authoredResource true ; cd:position 4 ; cd:hasTableCell ex:l11-fraction-summary-run-counts-r4-c1, ex:l11-fraction-summary-run-counts-r4-c2, ex:l11-fraction-summary-run-counts-r4-c3 .
 
   ex:l11-fraction-summary-run-counts-r4-c1 a cd:TableCell ; cd:authoredResource true ; cd:position 1 ; cd:body "5"@en .
 
   ex:l11-fraction-summary-run-counts-r4-c2 a cd:TableCell ; cd:authoredResource true ; cd:position 2 ; cd:body "32"@en .
+
+  ex:l11-fraction-summary-run-counts-r4-c3 a cd:TableCell ; cd:authoredResource true ; cd:position 3 ; cd:body "16"@en .
 
   ex:l11-fraction-summary-checks a cd:Interpretation ; cd:authoredResource true ; cd:bodyFormat "markdown" ; cd:body "**Keep half the corners**\n\n- Choose one D level per A–B–C combination\n- Check the four column sums and six pair-product sums"@en .
 
@@ -5882,8 +5892,8 @@
 
   ex:l11-fraction-summary-doubling-visual a cd:MediaAsset ;
     cd:authoredResource true ;
-    cd:alternativeText "Four panels show two, four, eight and sixteen selected runs."@en ;
-    dct:description "Every additional factor doubles the run count"@en ;
+    cd:alternativeText "For two, three, four and five factors, the four panels show 4, 8, 16 and 32 marks in total. Exactly half the marks in each panel are filled."@en ;
+    dct:description "All marks count towards the full plan. Filled marks show how many runs a half fraction keeps."@en ;
     cd:hasSource ex:l11-source-teaching ;
     cd:mediaType "image/svg+xml" ;
     cd:uri "/chemometrics/level11/doe-factorial-doubling.svg"^^xsd:anyURI .
