@@ -24,6 +24,17 @@
 .reveal table.data-table[data-component-kind="data-surface"] {
   box-shadow: var(--pcd-panel-shadow);
 }
+/* A scrollport clips a shadow at its edge, even when its table fits. */
+html:not(.print-pdf) .reveal .slides section[data-composition]
+  :is(.pcd-stage-visual-material, .pcd-comparable-table-panel, [data-composition-region-container="main"]):has(> table.data-table[data-component-kind="data-surface"]) {
+  padding: .7rem;
+}
+@media (min-width: 740px) {
+  html:not(.print-pdf) .reveal .slides section[data-composition]
+    .pcd-stage-visual-material:has(> table.data-table[data-component-kind="data-surface"]) {
+    margin-block: -.5rem;
+  }
+}
 .reveal .definition-list-term {
   color: var(--pcd-foreground);
   font-family: Arial, Helvetica, sans-serif;
