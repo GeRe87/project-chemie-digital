@@ -208,9 +208,7 @@ function isSymbolList(block) {
     const staticContext = await browser.newContext({ javaScriptEnabled: false });
     const fallback = await staticContext.newPage();
     monitor(fallback, { javaScriptDisabled: true });
-    // The static shell may preload the manifest even with JavaScript disabled.
-    // Wait for that request before leaving the shell for the static course.
-    await fallback.goto(base.href, { waitUntil: 'networkidle' });
+    await fallback.goto(base.href);
     await Promise.all([
       fallback.waitForURL(new URL('./course-runtime/static-course.html', base).href, { waitUntil: 'load' }),
       fallback.getByRole('link', { name: 'Open static course content' }).click(),
@@ -242,11 +240,18 @@ function isSymbolList(block) {
     // Fault injection uses a separate page so expected failures cannot hide
     // accidental HTTP or runtime errors in the successful course checks above.
     const failure = await context.newPage();
-    await failure.route('**/course-runtime/manifest.json', route => route.fulfill({ status: 503, body: 'Deliberate release-gate failure' }));
+    const injectedManifest = new URL('./course-runtime/manifest.json', base).href;
+    await failure.route(injectedManifest, route => route.fulfill({ status: 503, body: 'Deliberate release-gate failure' }));
+    const failedLoadFinished = failure.waitForEvent('requestfinished', {
+      predicate: request => request.url() === injectedManifest,
+    });
     await failure.goto(base.href);
     const alert = failure.locator('.pcd-bootstrap-status[data-state="error"]'); await alert.waitFor();
     assert.equal(await alert.getByRole('link', { name: 'Open static course content' }).getAttribute('href'), './course-runtime/static-course.html');
-    await failure.unroute('**/course-runtime/manifest.json');
+    // A non-OK response can display the error before its body has arrived.
+    // Finish the injected request before monitoring the clean retry.
+    await failedLoadFinished;
+    await failure.unroute(injectedManifest);
     monitor(failure); // All requests and errors from successful Retry are checked too.
     await alert.getByRole('button', { name: 'Retry loading' }).click();
     await failure.locator('.pitch-course-world').waitFor({ state: 'visible' });
