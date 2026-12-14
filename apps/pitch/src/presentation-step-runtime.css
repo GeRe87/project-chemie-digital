@@ -532,6 +532,70 @@ body[data-presentation-theme="dark"] figure[data-media-uri$="/uv-caffeine-batch.
   }
 }
 
+@media (min-width: 900px) and (orientation: landscape) {
+  /* Use the same canvas for each stage, including scenes without a footer. */
+  html:not(.print-pdf) body[data-presentation-view="deck"] .reveal .slides
+    section[data-authored-stage-scene]:has(> :is([data-stage-visual], [data-stage-checklist])) {
+    display: flex !important;
+    height: 100%;
+  }
+
+  /* Give short worked examples a centered reading area within that canvas. */
+  :where(html:not(.print-pdf) body[data-presentation-view="deck"]) .reveal .slides
+    :where(section:not(:has(.pcd-stage-visual-material tbody tr:nth-child(11))))
+    .pcd-authored-stage[data-stage-visual]:not(:has(figure[data-media-uri$="/budget.svg"], table tbody tr:nth-child(9), table thead th:nth-child(9), table ~ table, .pcd-factorial-selection)) {
+    grid-template-rows: minmax(min-content, 1fr);
+    padding-block-end: 2rem;
+
+    > :is(.pcd-stage-visual-notes, .pcd-stage-visual-material) {
+      align-content: safe center;
+    }
+    .pcd-stage-visual-notes > .lead {
+      font-size: 1.5rem;
+      padding: .8rem 1rem;
+    }
+  }
+  :where(html:not(.print-pdf) body[data-presentation-view="deck"]) .reveal .slides section[data-authored-stage-scene]
+    .pcd-stage-visual-material:has(> table:only-child):not(:has(tbody tr:nth-child(9), thead th:nth-child(9))) > table.data-table[data-component-kind] {
+    font-size: 1.5rem;
+    min-height: 21rem;
+  }
+  :where(html:not(.print-pdf) body[data-presentation-view="deck"]) .reveal .slides section[data-authored-stage-scene]
+    .pcd-stage-visual-material:has(> table:only-child):not(:has(tbody tr:nth-child(9), thead th:nth-child(9))) > table.data-table[data-component-kind] :is(th, tbody td) {
+    padding-block: .7em;
+  }
+  :where(html:not(.print-pdf) body[data-presentation-view="deck"]) .reveal .slides section[data-authored-stage-scene]
+    .pcd-stage-visual-material:has(> table:only-child):not(:has(tbody tr:nth-child(6), thead th:nth-child(9))) > table.data-table[data-component-kind] {
+    font-size: 1.65rem;
+    min-height: 25rem;
+  }
+  :where(html:not(.print-pdf) body[data-presentation-view="deck"]) .reveal .slides
+    .pcd-stage-visual-material:has(> figure + table:last-child):not(:has(> figure ~ figure, figure[data-media-uri$="/budget.svg"], tbody tr:nth-child(9), thead th:nth-child(9)))
+    > figure > :is(img, svg) {
+    max-height: 19rem;
+  }
+
+  :where(html:not(.print-pdf) body[data-presentation-view="deck"]) .reveal .slides section[data-authored-stage-scene]
+    .pcd-stage-visual-material:has(> table:only-child):not(:has(tfoot, thead th:nth-child(9))) > table.data-table[data-component-kind]:has(tbody tr:nth-child(11)) :is(th, tbody td),
+  :where(html:not(.print-pdf) body[data-presentation-view="deck"]) .reveal .slides
+    .pcd-authored-stage .pcd-factorial-selection .pcd-factorial-runs :is(td, th) {
+    padding-block: .34em;
+  }
+
+  :where(html:not(.print-pdf) body[data-presentation-view="deck"]) .reveal .slides section[data-authored-stage-scene] .pcd-authored-stage[data-stage-checklist] {
+    gap: 1rem;
+    padding-block-start: 1.5rem;
+  }
+  :where(html:not(.print-pdf) body[data-presentation-view="deck"]) .reveal .slides
+    .pcd-stage-checklist-card {
+    min-height: 14rem;
+  }
+  :where(html:not(.print-pdf) body[data-presentation-view="deck"]) .reveal .slides section[data-authored-stage-scene]
+    .pcd-authored-stage[data-stage-checklist] figure.media-reference > :is(img, svg) {
+    max-height: 6rem;
+  }
+}
+
 @media (max-width: 740px) {
   .reveal .slides .pcd-stage-visual-material:has(> table) figure[data-media-uri$="/budget.svg"] > :is(img, svg) {
     max-height: 10.5rem;
