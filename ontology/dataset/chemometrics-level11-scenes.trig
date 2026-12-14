@@ -660,56 +660,100 @@
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
         cd:position 2 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-idea .
 
+    ex:l11-item-five-factor-half-full a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-full .
+
     ex:l11-item-five-factor-half-alias-intro a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 3 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-alias-intro .
+        cd:position 4 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-alias-intro .
 
     ex:l11-item-five-factor-half-aliases a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 4 ; cd:onlyAtStage 0 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-aliases .
+        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-aliases .
+
+    ex:l11-item-five-factor-half-intro-first-two-factor a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 6 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-intro-first-two-factor .
+
+    ex:l11-item-five-factor-half-match-first-two-factor a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 7 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-match-first-two-factor .
+
+    ex:l11-item-five-factor-half-intro-more-two-factor a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 8 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-intro-more-two-factor .
+
+    ex:l11-item-five-factor-half-match-more-two-factor a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 9 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-match-more-two-factor .
+
+    ex:l11-item-five-factor-half-intro-intercept a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 10 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-intro-intercept .
+
+    ex:l11-item-five-factor-half-match-intercept a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 11 ; cd:onlyAtStage 4 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-match-intercept .
+
+    ex:l11-item-five-factor-half-intro-merged a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 12 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-intro-merged .
+
+    ex:l11-item-five-factor-half-merged a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 13 ; cd:onlyAtStage 5 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-merged .
+
+    ex:l11-item-five-factor-half-compare-intro a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
+        cd:position 14 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-compare-intro .
+
+    ex:l11-item-five-factor-half-compare a cd:SceneItem ;
+        cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
+        cd:position 15 ; cd:onlyAtStage 6 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-compare .
 
     ex:l11-item-five-factor-half-planning-question a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 5 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-planning-question .
+        cd:position 16 ; cd:onlyAtStage 7 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-planning-question .
 
     ex:l11-item-five-factor-half-order-pattern a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 6 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-order-pattern .
+        cd:position 17 ; cd:onlyAtStage 7 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-order-pattern .
 
     ex:l11-item-five-factor-half-levels a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 7 ; cd:onlyAtStage 1 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-levels .
+        cd:position 18 ; cd:onlyAtStage 7 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-levels .
 
     ex:l11-item-five-factor-half-word-definition a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 8 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-word-definition .
+        cd:position 19 ; cd:onlyAtStage 8 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-word-definition .
 
     ex:l11-item-five-factor-half-four-word a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 9 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-four-word .
+        cd:position 20 ; cd:onlyAtStage 8 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-four-word .
 
     ex:l11-item-five-factor-half-four-signs a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:TableRole ; cd:language "en" ;
-        cd:position 10 ; cd:onlyAtStage 2 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-four-signs .
+        cd:position 21 ; cd:onlyAtStage 8 ; cd:selectionPath "cd:hasTableRow" ; cd:selectsResource ex:l11-five-factor-half-four-signs .
 
     ex:l11-item-five-factor-half-word a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 11 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-word .
+        cd:position 22 ; cd:onlyAtStage 9 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-word .
 
     ex:l11-item-five-factor-half-half-word a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:FormulaRole ; cd:language "en" ;
-        cd:position 12 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-five-factor-half-half-word .
+        cd:position 23 ; cd:onlyAtStage 9 ; cd:selectionPath "cd:latex" ; cd:selectsResource ex:l11-five-factor-half-half-word .
 
     ex:l11-item-five-factor-half-consequence a cd:SceneItem ;
         cd:authoredResource true ; cd:communicativeRole cd:StatementRole ; cd:language "en" ;
-        cd:position 13 ; cd:onlyAtStage 3 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-consequence .
+        cd:position 24 ; cd:onlyAtStage 9 ; cd:selectionPath "cd:body" ; cd:selectsResource ex:l11-five-factor-half-consequence .
 
     ex:l11-scene-five-factor-half a cd:SceneDefinition ;
         cd:authoredResource true ;
         cd:focusConcept ex:l11-topic ;
-        cd:hasSceneItem ex:l11-item-five-factor-half-heading, ex:l11-item-five-factor-half-idea, ex:l11-item-five-factor-half-alias-intro, ex:l11-item-five-factor-half-aliases, ex:l11-item-five-factor-half-planning-question, ex:l11-item-five-factor-half-order-pattern, ex:l11-item-five-factor-half-levels, ex:l11-item-five-factor-half-word-definition, ex:l11-item-five-factor-half-four-word, ex:l11-item-five-factor-half-four-signs, ex:l11-item-five-factor-half-word, ex:l11-item-five-factor-half-half-word, ex:l11-item-five-factor-half-consequence ;
+        cd:hasSceneItem ex:l11-item-five-factor-half-heading, ex:l11-item-five-factor-half-idea, ex:l11-item-five-factor-half-full, ex:l11-item-five-factor-half-alias-intro, ex:l11-item-five-factor-half-aliases, ex:l11-item-five-factor-half-intro-first-two-factor, ex:l11-item-five-factor-half-match-first-two-factor, ex:l11-item-five-factor-half-intro-more-two-factor, ex:l11-item-five-factor-half-match-more-two-factor, ex:l11-item-five-factor-half-intro-intercept, ex:l11-item-five-factor-half-match-intercept, ex:l11-item-five-factor-half-intro-merged, ex:l11-item-five-factor-half-merged, ex:l11-item-five-factor-half-compare-intro, ex:l11-item-five-factor-half-compare, ex:l11-item-five-factor-half-planning-question, ex:l11-item-five-factor-half-order-pattern, ex:l11-item-five-factor-half-levels, ex:l11-item-five-factor-half-word-definition, ex:l11-item-five-factor-half-four-word, ex:l11-item-five-factor-half-four-signs, ex:l11-item-five-factor-half-word, ex:l11-item-five-factor-half-half-word, ex:l11-item-five-factor-half-consequence ;
         cd:hasSource ex:l11-source-teaching, ex:l11-source-fraction ;
-        cd:narration "Transfer the 4−1 rule to the 5−1 plan. Compare AB with CDE and ABC with DE. Introduce resolution as a way to flag which orders can share a column. Give factors letter names and multiply columns row by row. Use D squared to find ABCD in the 4−1 plan, then E squared to find ABCDE in the 5−1 plan."@en ;
+        cd:narration "Start with all 16 runs and 32 effect columns. Match and merge the main-effect pairs, then the two-factor pairs in two groups and finally the intercept pair. Compare the alias patterns in the 4−1 and 5−1 plans. In 5−1, two-factor terms have three-factor partners, so all ten have distinct columns. Introduce resolution to describe that difference. Give factors letter names and multiply columns row by row. Use D squared to find ABCD in the 4−1 plan, then E squared to find ABCDE in the 5−1 plan."@en ;
         cd:teachingSceneType cd:UseCaseSlide .
 
 

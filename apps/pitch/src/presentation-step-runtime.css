@@ -381,6 +381,20 @@ body[data-presentation-theme="dark"] figure[data-media-uri$="/uv-caffeine-batch.
   .reveal .slides section[data-authored-stage-scene] .pcd-stage-visual-material table.data-table[data-component-kind]:has(tbody tr:nth-child(11)) :is(th, tbody td) {
     padding-block: .17em;
   }
+  .reveal .slides section[data-authored-stage-scene] .pcd-stage-visual-material
+    > table.data-table[data-component-kind]:has(tbody tr:nth-child(16)):has(thead th:nth-child(17)) {
+    font-size: .95rem;
+    table-layout: auto;
+  }
+  .reveal .slides section[data-authored-stage-scene] .pcd-stage-visual-material
+    > table.data-table[data-component-kind]:has(tbody tr:nth-child(16)):has(thead th:nth-child(28)) {
+    font-size: .77rem;
+  }
+  .reveal .slides section[data-authored-stage-scene] .pcd-stage-visual-material
+    > table.data-table[data-component-kind]:has(tbody tr:nth-child(16)):has(thead th:nth-child(17)) :is(th, tbody td) {
+    padding-block: .32em;
+    padding-inline: .2em;
+  }
   .pcd-stage-visual-material:has(> figure):has(> table ~ table):not(:has(tbody tr:nth-child(11))) {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
   }
@@ -645,6 +659,20 @@ body[data-presentation-theme="dark"] figure[data-media-uri$="/uv-caffeine-batch.
     > table.data-table[data-component-kind]:has(thead th:nth-child(14)):has(thead th[data-table-multiline-label]) {
     min-width: 28rem;
     font-size: .75rem;
+  }
+  .reveal .slides section[data-authored-stage-scene] .pcd-stage-visual-material
+    > table.data-table[data-component-kind]:has(tbody tr:nth-child(16)):has(thead th:nth-child(17)) {
+    min-width: 39rem;
+    font-size: .75rem;
+    table-layout: auto;
+  }
+  .reveal .slides section[data-authored-stage-scene] .pcd-stage-visual-material
+    > table.data-table[data-component-kind]:has(tbody tr:nth-child(16)):has(thead th:nth-child(28)) {
+    min-width: 58rem;
+  }
+  .reveal .slides section[data-authored-stage-scene] .pcd-stage-visual-material
+    > table.data-table[data-component-kind]:has(tbody tr:nth-child(16)):has(thead th:nth-child(28)) th {
+    font-size: .68rem;
   }
   .reveal .slides section[data-authored-stage-scene] .pcd-stage-visual-material
     > table.data-table[data-component-kind]:has(thead th:nth-child(9):last-child) th:nth-child(2)[data-table-multiline-label] {
