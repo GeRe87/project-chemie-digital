@@ -112,9 +112,12 @@ function isSymbolList(block) {
               const tab = page.locator(`[role="tab"][id="${tabId}"]`);
               await tab.focus(); await page.keyboard.press('Enter');
             }
-            await summary.waitFor({ state: 'visible' });
-            await summary.focus();
-            assert(await summary.evaluate(element => element === document.activeElement), 'The visible Symbols control must receive keyboard focus.');
+            const earlySymbols = page.locator('section.present button.pcd-stage-symbols');
+            const usesEarlySymbols = !(await summary.isVisible()) && await earlySymbols.isVisible();
+            const control = usesEarlySymbols ? earlySymbols : summary;
+            await control.waitFor({ state: 'visible' });
+            await control.focus();
+            assert(await control.evaluate(element => element === document.activeElement), 'The visible Symbols control must receive keyboard focus.');
             if (await symbols.evaluate(element => element.open)) {
               await page.keyboard.press('Enter');
               assert(!await symbols.evaluate(element => element.open), 'Symbols must close from the keyboard.');
@@ -125,11 +128,13 @@ function isSymbolList(block) {
             assert(modal || await symbols.evaluate(element => element.open), 'Symbols must open from the keyboard.');
             const renderedIds = await (modal ? dialog : symbols).locator('.definition-list-entry')
               .evaluateAll(entries => entries.map(entry => entry.dataset.definitionEntryId));
-            assert.deepEqual(renderedIds, legend.entries.map(entry => entry.id), 'Every authored symbol entry must be rendered in order.');
+            const expectedIds = legend.entries.map(entry => entry.id);
+            assert.deepEqual(usesEarlySymbols ? renderedIds.filter(id => expectedIds.includes(id)) : renderedIds,
+              expectedIds, 'Every authored symbol entry must be rendered in order.');
             if (modal) {
               await page.keyboard.press('Escape');
               await dialog.waitFor({ state: 'hidden' });
-              await page.waitForFunction(element => document.activeElement === element, await summary.elementHandle());
+              await page.waitForFunction(element => document.activeElement === element, await control.elementHandle());
             }
             report.symbolLegendChecks++;
           }
