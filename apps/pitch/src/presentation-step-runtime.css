@@ -304,6 +304,11 @@ body[data-presentation-theme="dark"] figure[data-media-uri$="/uv-caffeine-batch.
   max-height: 11rem;
 }
 
+.reveal .slides .pcd-stage-visual-material:has(> figure[data-media-uri$="/budget.svg"]) > table :is(th, td):last-child {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
 .pcd-stage-visual-material > figure {
   order: -1;
 }
@@ -398,12 +403,37 @@ body[data-presentation-theme="dark"] figure[data-media-uri$="/uv-caffeine-batch.
   .reveal .slides .pcd-stage-visual-material:has(> figure + figure) figure > :is(img, svg) {
     max-height: 17rem;
   }
-  .pcd-stage-visual-material:has(> figure[data-media-uri$="/budget.svg"]) {
-    grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
-    align-items: center;
+  .reveal .slides .pcd-authored-stage[data-stage-visual]:has(.pcd-stage-visual-material > figure[data-media-uri$="/budget.svg"]) {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+    grid-template-areas:
+      "reactor notes"
+      "reactor costs";
+    align-content: safe center;
+    column-gap: 3rem;
+    row-gap: 1.2rem;
+    width: min(100%, 73rem);
+    margin-inline: auto;
+  }
+  .reveal .slides .pcd-authored-stage[data-stage-visual]:has(figure[data-media-uri$="/budget.svg"]) .pcd-stage-visual-material {
+    display: contents;
+  }
+  .reveal .slides .pcd-authored-stage[data-stage-visual]:has(figure[data-media-uri$="/budget.svg"]) .pcd-stage-visual-notes {
+    grid-area: notes;
+    align-self: end;
+  }
+  .reveal .slides .pcd-stage-visual-material:has(> figure[data-media-uri$="/budget.svg"]) > table {
+    grid-area: costs;
+    align-self: start;
+  }
+  .reveal .slides .pcd-stage-visual-material > figure[data-media-uri$="/budget.svg"] {
+    grid-area: reactor;
+    align-self: center;
   }
   .reveal .slides .pcd-stage-visual-material:has(> table) figure[data-media-uri$="/budget.svg"] > :is(img, svg) {
-    max-height: 18rem;
+    width: 100%;
+    height: 28rem;
+    max-height: none;
+    object-fit: contain;
   }
   .reveal .slides .pcd-authored-stage:is(
     :has(> .lead:first-child + .lead + table:last-child),
@@ -503,6 +533,10 @@ body[data-presentation-theme="dark"] figure[data-media-uri$="/uv-caffeine-batch.
 }
 
 @media (max-width: 740px) {
+  .reveal .slides .pcd-stage-visual-material:has(> table) figure[data-media-uri$="/budget.svg"] > :is(img, svg) {
+    max-height: 10.5rem;
+    object-fit: contain;
+  }
   .reveal .slides .pcd-authored-stage[data-stage-visual] { padding-inline-end: 1.1rem; }
   .pcd-stage-visual-material { grid-row: 1; }
   .reveal .slides .pcd-authored-stage .lead { font-size: 1rem; }
