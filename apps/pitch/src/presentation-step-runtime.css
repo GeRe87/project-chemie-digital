@@ -168,6 +168,22 @@ html:not(.print-pdf) .reveal .slides section[data-composition="main-aside-note"]
   box-shadow: inset 0 0 0 2px #e28d33;
 }
 
+.reveal .slides .pcd-authored-stage table.data-table[data-component-kind][data-resource-id~="ex:l11-five-factor-half-merged"] {
+  --pcd-positive-sign-fill: #c3e3f6;
+  --pcd-negative-sign-fill: #ffddbd;
+
+  tbody td[data-table-sign="positive"] {
+    background-color: var(--pcd-positive-sign-fill);
+  }
+  tbody td[data-table-sign="negative"] {
+    background-color: var(--pcd-negative-sign-fill);
+  }
+}
+body[data-presentation-theme="dark"] .reveal .slides .pcd-authored-stage table.data-table[data-component-kind][data-resource-id~="ex:l11-five-factor-half-merged"] {
+  --pcd-positive-sign-fill: #20506a;
+  --pcd-negative-sign-fill: #613a23;
+}
+
 .reveal .slides section[data-authored-stage-scene] .pcd-authored-stage[data-stage-checklist] {
   --pcd-checklist-red: #b52838;
   grid-template-columns: minmax(0, 1fr);

@@ -457,6 +457,8 @@ function appendBlock(
         const group = block.columns[index]?.highlightGroup;
         if (group !== undefined) cell.setAttribute("data-table-highlight", String(group));
         if (cellValue.changed) cell.setAttribute("data-table-cell-changed", "true");
+        if (cellValue.text === "+1") cell.setAttribute("data-table-sign", "positive");
+        if (cellValue.text === "−1" || cellValue.text === "-1") cell.setAttribute("data-table-sign", "negative");
         cell.textContent = cellValue.text;
         sourceAttributes(cell, cellValue.source);
         rowElement.appendChild(cell);
