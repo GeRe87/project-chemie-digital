@@ -8609,6 +8609,14 @@
     cd:mediaType "image/svg+xml" ;
     cd:uri "/chemometrics/level11/doe-reactor-costs.svg"^^xsd:anyURI .
 
+  ex:l11-five-factor-half-hierarchy-visual a cd:MediaAsset ;
+    cd:authoredResource true ;
+    cd:alternativeText "In 4−1, the shared column combines AB and CD, shown as solid tiles. In 5−1, it combines AB and CDE. CDE has a dashed outline to show the assumption that its contribution is negligible."@en ;
+    dct:description "The outline marks the assumption that CDE contributes negligibly."@en ;
+    cd:hasSource ex:l11-source-teaching ;
+    cd:mediaType "image/svg+xml" ;
+    cd:uri "/chemometrics/level11/doe-alias-hierarchy.svg"^^xsd:anyURI .
+
   ex:l11-resolution-limit-cancel-visual a cd:MediaAsset ;
     cd:authoredResource true ;
     cd:alternativeText "The words ABCD and ABCE are aligned. Dashed lines pair each repeated factor A, B and C. Each squared column is all ones, leaving D and E in the product."@en ;

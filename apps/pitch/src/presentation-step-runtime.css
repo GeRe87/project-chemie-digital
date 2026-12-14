@@ -324,6 +324,13 @@ body[data-presentation-theme="dark"] figure[data-media-uri$="/uv-caffeine-batch.
   > .pcd-stage-visual-material {
     align-self: start;
   }
+  > .pcd-stage-visual-material > table ~ figure {
+    order: 0;
+
+    > .media-caption {
+      display: block;
+    }
+  }
   > .pcd-stage-visual-notes > [data-teaching-content-role="cd:teachingTakeaway"] {
     grid-column: 1 / -1;
     grid-row: 2;
@@ -334,6 +341,9 @@ body[data-presentation-theme="dark"] figure[data-media-uri$="/uv-caffeine-batch.
   .reveal .slides .pcd-authored-stage[data-stage-visual]:has(> .pcd-stage-visual-notes > [data-teaching-content-role="cd:teachingTakeaway"]:nth-child(2):last-child) {
     grid-template-rows: max-content max-content minmax(max-content, 1fr);
 
+    > .pcd-stage-visual-material > table ~ figure > .media-caption {
+      font-size: .95rem;
+    }
     > .pcd-stage-visual-notes > [data-teaching-content-role="cd:teachingTakeaway"] {
       grid-row: 3;
       align-self: end;
