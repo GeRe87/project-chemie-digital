@@ -6,10 +6,33 @@ const jump = document.querySelector("#jump");
 const previous = document.querySelector("#back");
 const next = document.querySelector("#forward");
 const counter = document.querySelector("#counter");
-const colors = ["#5133a1", "#08796d", "#9d3e1a", "#285b99", "#945088", "#516124"];
-const ink = "#271940";
-const muted = "#544868";
-const grid = "#ded4ee";
+const themeButton = document.querySelector("#theme");
+const progress = document.querySelector(".progress");
+const series = ["violet", "teal", "orange", "green", "pink", "gold"];
+let colors, ink, muted, grid;
+let redraw;
+
+function setTheme(theme) {
+  document.body.dataset.presentationTheme = theme;
+  const dark = theme === "dark";
+  themeButton.title = dark ? "Light mode" : "Dark mode";
+  themeButton.setAttribute("aria-label", themeButton.title);
+  themeButton.firstElementChild.textContent = dark ? "☾" : "☼";
+  const style = getComputedStyle(document.body);
+  colors = series.map(name => style.getPropertyValue(`--pcd-series-${name}`).trim());
+  ink = style.getPropertyValue("--pcd-foreground").trim();
+  muted = style.getPropertyValue("--pcd-muted").trim();
+  grid = style.getPropertyValue("--pcd-border").trim();
+  redraw?.();
+}
+themeButton.addEventListener("click", () => {
+  const theme = document.body.dataset.presentationTheme === "light" ? "dark" : "light";
+  const url = new URL(location.href);
+  url.searchParams.set("theme", theme);
+  history.replaceState(null, "", url);
+  setTheme(theme);
+});
+setTheme(new URLSearchParams(location.search).get("theme") === "dark" ? "dark" : "light");
 const waterZ = standardise(lecture.water);
 const pairSamples = [
   {label: "A", values: [0, 0]}, {label: "B", values: [4, 4]}, {label: "C", values: [6, 0]},
@@ -68,7 +91,7 @@ function segment(context, points, color = ink, width = 2, dash = []) {
 }
 
 function text(context, value, x, y, { color = ink, align = "left", size = 17 } = {}) {
-  context.font = `650 ${size}px system-ui, sans-serif`;
+  context.font = `650 ${size}px Arial, Helvetica, sans-serif`;
   context.fillStyle = color;
   context.textAlign = align;
   context.fillText(value, x, y);
@@ -105,7 +128,7 @@ function scatter(plot, points, options) {
   if (options.route) {
     const { end, metric } = options.route;
     const points = metric === "manhattan" ? [[0, 0], [end[0], 0], end] : [[0, 0], end];
-    segment(c, points.map(([a, b]) => [x(a), y(b)]), "#08796d", 3, metric === "minkowski" ? [5, 5] : []);
+    segment(c, points.map(([a, b]) => [x(a), y(b)]), colors[1], 3, metric === "minkowski" ? [5, 5] : []);
   }
   for (const sample of points) {
     const [a, b] = sample.values;
@@ -153,6 +176,7 @@ function metricFigure(container, type) {
     announcement.textContent = `A–B: ${values[0]}    A–C: ${values[1]}${p > 2 ? "    Dashed line identifies the selected pair." : ""}`;
   }
   update();
+  return update;
 }
 
 function profileFigure(container) {
@@ -162,20 +186,25 @@ function profileFigure(container) {
   const profiles = [[1, 3, 2, 4], [2, 6, 4, 8], [4, 2, 3, 1]];
   const x = index => 62 + index * 168;
   const y = value => 240 - value * 24;
-  for (let n = 0; n <= 8; n += 2) {
-    segment(c, [[62, y(n)], [w - 26, y(n)]], grid, 1);
-    text(c, n, 49, y(n) + 4, {align: "right", size: 13});
+  function update() {
+    c.clearRect(0, 0, w, h);
+    for (let n = 0; n <= 8; n += 2) {
+      segment(c, [[62, y(n)], [w - 26, y(n)]], grid, 1);
+      text(c, n, 49, y(n) + 4, {align: "right", size: 13});
+    }
+    profiles.forEach((values, i) => {
+      const points = values.map((value, j) => [x(j), y(value)]);
+      segment(c, points, colors[i], 3, i === 2 ? [6, 4] : []);
+      points.forEach(([a, b]) => dot(c, a, b, colors[i], 5));
+      text(c, ["A", "B", "C"][i], points[3][0] + 14, points[3][1] + 5, {color: colors[i]});
+    });
+    for (let i = 0; i < 4; i += 1) text(c, i + 1, x(i), 260, {align: "center", size: 13});
+    text(c, "Wavelength channel", w / 2, h - 11, {align: "center", size: 15});
+    text(c, "Signal (arbitrary units)", 62, 24, {size: 14});
   }
-  profiles.forEach((values, i) => {
-    const points = values.map((value, j) => [x(j), y(value)]);
-    segment(c, points, colors[i], 3, i === 2 ? [6, 4] : []);
-    points.forEach(([a, b]) => dot(c, a, b, colors[i], 5));
-    text(c, ["A", "B", "C"][i], points[3][0] + 14, points[3][1] + 5, {color: colors[i]});
-  });
-  for (let i = 0; i < 4; i += 1) text(c, i + 1, x(i), 260, {align: "center", size: 13});
-  text(c, "Wavelength channel", w / 2, h - 11, {align: "center", size: 15});
-  text(c, "Signal (arbitrary units)", 62, 24, {size: 14});
   container.append(figure);
+  update();
+  return update;
 }
 
 function waterFigure(container, scaling) {
@@ -190,7 +219,9 @@ function waterFigure(container, scaling) {
   }
   container.append(figure);
   if (scaling) container.append(status);
-  function update(mode) {
+  let currentMode = "raw";
+  function update(mode = currentMode) {
+    currentMode = mode;
     const points = mode === "standard" ? waterZ : mode === "micro" ? lecture.water.map(sample => ({
       ...sample, values: [sample.values[0], 1000 * sample.values[1]],
     })) : lecture.water;
@@ -198,7 +229,8 @@ function waterFigure(container, scaling) {
     const pair = closestPair(points);
     status.textContent = `Closest pair by Euclidean distance: ${pair.label} (${format(pair.distance)}).`;
   }
-  update("raw");
+  update();
+  return update;
 }
 
 function palette(groups) {
@@ -294,7 +326,7 @@ function tree(plot, stage, root, limit, cut, revealed, reversed) {
   for (const label of leaves) {
     text(c, label, slots.get(label), base + 23, {align: "center", color: cut !== undefined && !revealed ? ink : map.get(label), size: 14});
   }
-  if (cut !== undefined) segment(c, [[left, y(cut)], [w - 10, y(cut)]], "#ae4734", 2, [7, 5]);
+  if (cut !== undefined) segment(c, [[left, y(cut)], [w - 10, y(cut)]], colors[2], 2, [7, 5]);
   plot.drawing.setAttribute("aria-label", cut === undefined
     ? `Dendrogram at ${stage.groups.length} active clusters`
     : `Dendrogram with a cut at height ${format(cut)}`);
@@ -367,7 +399,7 @@ function hcaFigure(container, type) {
     controls.append(label, reveal);
     if (type === "rotation") controls.append(button("Rotate branches", () => { reversed = !reversed; update(); }));
     table.hidden = true;
-    gridBox.style.gridTemplateColumns = "minmax(0, 1fr)";
+    gridBox.classList.add("cut-grid");
   }
   function update() {
     const points = transfer ? (transformed ? waterZ : lecture.water) : lecture.line;
@@ -400,6 +432,7 @@ function hcaFigure(container, type) {
     }
   }
   update();
+  return update;
 }
 
 const hcaVisuals = new Set(["start", "first", "linkage", "build", "last", "cut3", "cut5", "rotation", "transfer"]);
@@ -410,41 +443,57 @@ function render(index) {
   const slide = node("article", undefined, `slide ${entry.visual}`);
   const title = node("h1", entry.title);
   title.tabIndex = -1;
-  slide.append(node("p", entry.section, "section"), title);
-  const content = node("div", undefined, hcaVisuals.has(entry.visual) ? "content hca" : "content");
-  const prose = node("div", undefined, "prose");
-  entry.body.split("\n").forEach(line => prose.append(node("p", line)));
-  if (entry.legend) {
-    const legend = node("details");
-    legend.append(node("summary", "Symbols and conventions"), node("p", entry.legend));
-    prose.append(legend);
+  slide.append(title);
+  const notes = node("details", undefined, "notes");
+  const notesLabel = node("summary");
+  notesLabel.setAttribute("aria-label", "Teaching notes");
+  notesLabel.title = "Teaching notes";
+  const notesIcon = node("span", "✓", "notes-icon");
+  notesIcon.setAttribute("aria-hidden", "true");
+  notesLabel.append(notesIcon);
+  notes.append(notesLabel, node("p", entry.notes));
+  slide.append(notes);
+
+  redraw = undefined;
+  if (entry.visual === "cover") {
+    const date = entry.body.split("\n").at(-1);
+    slide.append(node("p", `Level 12 · ${entry.section} · ${date}`, "cover-context"));
+  } else {
+    const content = node("div", undefined, hcaVisuals.has(entry.visual) ? "content hca" : "content");
+    const prose = node("div", undefined, "prose");
+    const points = node("ul");
+    entry.body.split("\n").forEach(line => points.append(node("li", line)));
+    prose.append(points);
+    if (entry.legend) {
+      const legend = node("details");
+      legend.append(node("summary", "Symbols and conventions"), node("p", entry.legend));
+      prose.append(legend);
+    }
+    content.append(prose);
+    if (entry.visual !== "recap") {
+      const visual = node("section", undefined, "visual");
+      visual.setAttribute("aria-label", "Interactive illustration");
+      content.append(visual);
+      if (metricVisuals.has(entry.visual)) redraw = metricFigure(visual, entry.visual);
+      else if (entry.visual === "profiles") redraw = profileFigure(visual);
+      else if (entry.visual === "water" || entry.visual === "scaling") redraw = waterFigure(visual, entry.visual === "scaling");
+      else if (hcaVisuals.has(entry.visual)) redraw = hcaFigure(visual, entry.visual);
+    }
+    slide.append(content);
+    if (entry.source) {
+      const source = node("a", "Method reference ↗", "source");
+      source.href = entry.source;
+      source.target = "_blank";
+      source.rel = "noopener noreferrer";
+      slide.append(source);
+    }
   }
-  if (entry.source) {
-    const source = node("a", "Method reference", "source");
-    source.href = entry.source;
-    source.target = "_blank";
-    source.rel = "noopener noreferrer";
-    prose.append(source);
-  }
-  const notes = node("details");
-  notes.append(node("summary", "Teaching notes"), node("p", entry.notes));
-  prose.append(notes);
-  content.append(prose);
-  if (!["cover", "recap"].includes(entry.visual)) {
-    const visual = node("section", undefined, "visual");
-    visual.setAttribute("aria-label", "Interactive illustration");
-    content.append(visual);
-    if (metricVisuals.has(entry.visual)) metricFigure(visual, entry.visual);
-    else if (entry.visual === "profiles") profileFigure(visual);
-    else if (entry.visual === "water" || entry.visual === "scaling") waterFigure(visual, entry.visual === "scaling");
-    else if (hcaVisuals.has(entry.visual)) hcaFigure(visual, entry.visual);
-  }
-  slide.append(content);
   deck.replaceChildren(slide);
   jump.value = String(index);
   previous.disabled = index === 0;
   next.disabled = index === lecture.slides.length - 1;
   counter.textContent = `Slide ${index + 1} of ${lecture.slides.length}`;
+  progress.style.setProperty("--progress", `${100 * (index + 1) / lecture.slides.length}%`);
   window.scrollTo(0, 0);
 }
 
@@ -478,6 +527,7 @@ full.addEventListener("click", async () => {
   else await document.documentElement.requestFullscreen();
 });
 document.addEventListener("fullscreenchange", () => {
-  full.textContent = document.fullscreenElement ? "Exit full screen" : "Full screen";
+  full.title = document.fullscreenElement ? "Exit full screen" : "Full screen";
+  full.setAttribute("aria-label", full.title);
 });
 readHash();

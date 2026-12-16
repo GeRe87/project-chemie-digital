@@ -1,0 +1,409 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  --pcd-page-bg: #ffffff;
+  --pcd-surface: #f8f5ff;
+  --pcd-surface-strong: #ffffff;
+  --pcd-foreground: #172026;
+  --pcd-muted: #4d5a63;
+  --pcd-accent: #5325c3;
+  --pcd-marker-question: var(--pcd-accent);
+  --pcd-marker-statement: #a63d00;
+  --pcd-marker-neutral: #a70d68;
+  --pcd-accent-foreground: #ffffff;
+  --pcd-focus: #9b4d00;
+  --pcd-border: #b6a2dc;
+  --pcd-table-header: #5530b3;
+  --pcd-table-header-text: #ffffff;
+  --pcd-table-band: #d3a9ff;
+  --pcd-positive-sign-fill: #61cfff;
+  --pcd-negative-sign-fill: #ffad52;
+  --pcd-series-teal: #00756b;
+  --pcd-series-green: #14773e;
+  --pcd-series-violet: #6b29c9;
+  --pcd-series-orange: #ad4600;
+  --pcd-series-pink: #af176d;
+  --pcd-series-gold: #8c6000;
+  --pcd-panel-shadow: 0 .22rem .65rem rgb(24 52 68 / .18);
+  --pcd-panel-cut-shadow: drop-shadow(0 .15rem .24rem rgb(24 52 68 / .18));
+  --pcd-alert-bg: #fff8ef;
+  --pcd-reveal-background: radial-gradient(circle at 10% 10%, #f3eaff 0, transparent 32%), #ffffff;
+  --pcd-graph-runtime-bg: linear-gradient(170deg, #f8fbfd 0%, #f2f7fa 100%);
+  --pcd-graph-svg-bg: radial-gradient(circle at 16% 18%, #ffffff 0%, #eef4f8 85%);
+  --pcd-graph-edge: #5f7786;
+  --pcd-graph-label: #20303a;
+  --pcd-graph-node-label: #15262e;
+  --pcd-graph-related: #7d4e00;
+  --pcd-world-panel-bg: rgba(255, 255, 255, 0.80);
+  --pcd-world-panel-scroll-bg: rgba(255, 255, 255, 0.92);
+  --pcd-world-panel-border: rgba(0, 90, 120, 0.20);
+  --pcd-world-panel-shadow: 0 20px 64px rgba(44, 89, 112, 0.18);
+  --pcd-world-shell-bg: rgba(243, 246, 248, 0.90);
+  --pcd-world-shell-scroll-bg: rgba(243, 246, 248, 0.97);
+  --pcd-world-vignette: radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.02) 0%, rgba(195, 228, 242, 0.06) 62%, rgba(67, 120, 145, 0.14) 100%), linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(91, 147, 172, 0.08));
+  color: var(--pcd-foreground);
+  background: var(--pcd-page-bg);
+}
+
+:root:has(body[data-presentation-theme="dark"]),
+body[data-presentation-theme="dark"] {
+  --pcd-page-bg: #07101f;
+  --pcd-surface: #1d1634;
+  --pcd-surface-strong: #161128;
+  --pcd-foreground: #f6fbff;
+  --pcd-muted: #b4c8d4;
+  --pcd-accent: #c4a4ff;
+  --pcd-marker-statement: #ffb052;
+  --pcd-marker-neutral: #ff8ccb;
+  --pcd-accent-foreground: #07101f;
+  --pcd-focus: #ffb45c;
+  --pcd-border: #8062b0;
+  --pcd-table-header: #442488;
+  --pcd-table-header-text: #faf4ff;
+  --pcd-table-band: #6337a9;
+  --pcd-positive-sign-fill: #075d8f;
+  --pcd-negative-sign-fill: #953900;
+  --pcd-series-teal: #28ead6;
+  --pcd-series-green: #68ed84;
+  --pcd-series-violet: #c39bff;
+  --pcd-series-orange: #ffad61;
+  --pcd-series-pink: #ff80c3;
+  --pcd-series-gold: #ffd44f;
+  --pcd-panel-shadow: 0 0 .78rem rgb(177 112 255 / .27);
+  --pcd-panel-cut-shadow: drop-shadow(0 0 .28rem rgb(177 112 255 / .28));
+  --pcd-alert-bg: #291d16;
+  --pcd-reveal-background: radial-gradient(circle at 12% 8%, #132d42 0, transparent 34%), #07101f;
+  --pcd-graph-runtime-bg: linear-gradient(170deg, #132336 0%, #0b1625 100%);
+  --pcd-graph-svg-bg: radial-gradient(circle at 16% 18%, #172b3e 0%, #0a1421 85%);
+  --pcd-graph-edge: #9ab5c4;
+  --pcd-graph-label: #f0f8fc;
+  --pcd-graph-node-label: #f6fbff;
+  --pcd-graph-related: #ffc86f;
+  --pcd-world-panel-bg: rgba(5, 8, 16, 0.76);
+  --pcd-world-panel-scroll-bg: rgba(5, 8, 16, 0.86);
+  --pcd-world-panel-border: rgba(98, 239, 255, 0.28);
+  --pcd-world-panel-shadow:
+    0 0 10px rgba(98, 239, 255, 0.28),
+    0 0 24px rgba(98, 239, 255, 0.22),
+    0 0 46px rgba(98, 239, 255, 0.16),
+    0 0 72px rgba(154, 120, 255, 0.13),
+    0 0 108px rgba(98, 239, 255, 0.08);
+  --pcd-world-shell-bg: rgba(5, 8, 16, 0.84);
+  --pcd-world-shell-scroll-bg: rgba(5, 8, 16, 0.95);
+  --pcd-world-vignette: radial-gradient(circle at 50% 42%, rgba(1, 6, 14, 0.08) 0%, rgba(1, 6, 14, 0.24) 58%, rgba(1, 6, 14, 0.58) 100%), linear-gradient(180deg, rgba(3, 8, 18, 0.10), rgba(3, 8, 18, 0.42));
+}
+
+body[data-presentation-theme="dark"] { color-scheme: dark; }
+body[data-presentation-theme="light"] { color-scheme: light; }
+
+body {
+  color: var(--pcd-foreground);
+  background: var(--pcd-page-bg);
+}
+
+/* Reveal's viewport and scroll pages must follow the selected presentation
+   theme even when the animated background is disabled. */
+body[data-presentation-theme]:not(.pcd-background-active) { background: var(--pcd-page-bg); }
+body[data-presentation-theme]:not(.pcd-background-active) .scroll-page { background: var(--pcd-page-bg) !important; }
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  z-index: 20;
+  background: var(--pcd-surface-strong);
+  color: var(--pcd-foreground);
+  padding: 0.75rem;
+  outline: 3px solid var(--pcd-focus);
+}
+
+.reveal {
+  background: var(--pcd-reveal-background);
+  color: var(--pcd-foreground);
+}
+
+.reveal .slides section {
+  box-sizing: border-box;
+  text-align: left;
+  padding: 3.2rem 4rem;
+}
+
+.reveal h2 {
+  font-size: 2.15em;
+  line-height: 1.05;
+  margin: 0 0 0.7em;
+  color: var(--pcd-accent);
+}
+
+.reveal .eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-weight: 700;
+  color: var(--pcd-muted);
+}
+
+.reveal .lead {
+  font-size: 1.03em;
+  line-height: 1.45;
+  max-width: 52ch;
+}
+
+.consequence {
+  margin-top: 1.4rem;
+  padding: 1rem 1.2rem;
+  border-left: 0.35rem solid var(--pcd-accent);
+  background: var(--pcd-surface);
+  font-weight: 700;
+}
+
+.visual-sequence {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 1.5rem 0;
+}
+
+.visual-node {
+  padding: 0.75rem 1rem;
+  border: 2px solid var(--pcd-accent);
+  border-radius: 999px;
+  background: var(--pcd-surface-strong);
+}
+
+.visual-node:not(:last-child)::after {
+  content: "->";
+  margin-left: 1rem;
+  color: var(--pcd-muted);
+}
+
+.reveal a:focus,
+.reveal button:focus,
+#view-switch-shell button:focus,
+#view-switch-shell input:focus,
+#view-switch-shell select:focus,
+#graph-shell-panel [tabindex="0"]:focus {
+  outline: 3px solid var(--pcd-focus);
+  outline-offset: 4px;
+}
+
+#view-switch-shell {
+  position: relative;
+  z-index: 30;
+  padding: 0.75rem 1rem;
+  background: var(--pcd-surface);
+  color: var(--pcd-foreground);
+  border-bottom: 1px solid var(--pcd-border);
+}
+
+.graph-shell-controls,
+.graph-mode-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+#view-switch-shell button {
+  font: inherit;
+  font-weight: 700;
+  padding: 0.6rem 0.9rem;
+  border: 2px solid var(--pcd-accent);
+  border-radius: 0.35rem;
+  background: var(--pcd-surface-strong);
+  color: var(--pcd-accent);
+  cursor: pointer;
+}
+
+#graph-shell-panel {
+  max-width: 78rem;
+  margin: 1rem auto;
+  padding: 1.2rem 1.5rem;
+  background: var(--pcd-surface-strong);
+  color: var(--pcd-foreground);
+  border: 1px solid var(--pcd-border);
+  border-radius: 0.6rem;
+}
+
+#graph-shell-panel h1 {
+  color: var(--pcd-accent);
+  margin-top: 0;
+}
+
+.graph-static-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 700;
+}
+
+#graph-summary {
+  margin-top: 1rem;
+}
+
+#graph-summary h2 {
+  margin-top: 0;
+}
+
+#graph-summary section {
+  margin: 1.5rem 0;
+}
+
+#graph-summary li {
+  margin: 0.8rem 0;
+}
+
+#graph-summary code {
+  overflow-wrap: anywhere;
+}
+
+[role="alert"] {
+  border-left: 0.35rem solid var(--pcd-focus);
+  padding: 0.75rem;
+  margin-top: 0.75rem;
+  background: var(--pcd-alert-bg);
+}
+
+#graph-visual {
+  margin-top: 1rem;
+}
+
+.d3-graph-runtime,
+.d3-flow-runtime {
+  color: var(--pcd-foreground);
+  background: var(--pcd-graph-runtime-bg);
+  border: 1px solid var(--pcd-border);
+  border-radius: var(--pcd-surface-radius, 0);
+  padding: 0.75rem;
+}
+
+.d3-graph-figure,
+.d3-flow-figure {
+  margin: 0;
+}
+
+.d3-graph-caption,
+.d3-flow-caption {
+  margin-top: 0.5rem;
+  color: var(--pcd-muted);
+  font-size: 0.95rem;
+}
+
+.d3-graph-svg,
+.d3-flow-svg {
+  width: 100%;
+  min-height: 24rem;
+  display: block;
+  color: var(--pcd-foreground);
+  background: var(--pcd-graph-svg-bg);
+}
+
+.d3-edge {
+  stroke: var(--pcd-graph-edge);
+  stroke-width: 2.2;
+}
+
+.d3-edge-arrow {
+  fill: var(--pcd-graph-edge);
+}
+
+.d3-edge-label {
+  fill: var(--pcd-graph-label);
+  font-size: 0.82rem;
+  text-anchor: middle;
+  paint-order: stroke;
+  stroke: var(--pcd-surface-strong);
+  stroke-width: 4px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.d3-node-shape {
+  fill: var(--pcd-surface-strong);
+  stroke-width: 2.5;
+}
+
+.d3-node-shape-selected {
+  stroke: var(--pcd-accent);
+}
+
+.d3-node-shape-related {
+  stroke: var(--pcd-graph-related);
+  stroke-dasharray: 7 4;
+}
+
+.d3-node-ring {
+  fill: none;
+  stroke: var(--pcd-accent);
+  stroke-width: 1.8;
+}
+
+.d3-node-label {
+  fill: var(--pcd-graph-node-label);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.d3-node-active .d3-node-shape,
+.d3-node:focus .d3-node-shape {
+  stroke-width: 3.2;
+}
+
+/* Definition entries always retain their box and reading-order grouping. */
+.reveal .definition-list > .definition-list-entry {
+  display: flex;
+  flex-direction: column;
+}
+
+.definition-list-description[data-adaptive-point-spacing="true"] {
+  display: flex;
+  flex-direction: column;
+}
+
+.definition-list-description[data-adaptive-point-spacing="true"] > .definition-list-points {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.definition-list-point {
+  display: block;
+  flex: 0 0 auto;
+}
+
+.definition-list-point-spacer {
+  --pcd-point-gap-min: 2.4rem;
+  --pcd-point-gap-max: 3.2rem;
+  display: block;
+  flex: 1 1 var(--pcd-point-gap-min);
+  min-height: var(--pcd-point-gap-min);
+  max-height: var(--pcd-point-gap-max);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (max-width: 900px) {
+  .reveal .slides section {
+    padding: 2rem;
+  }
+
+  #graph-shell-panel {
+    padding: 1rem;
+  }
+
+  .d3-graph-svg,
+  .d3-flow-svg {
+    min-height: 18rem;
+  }
+}

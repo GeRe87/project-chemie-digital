@@ -5,21 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>Hierarchical Cluster Analysis | Chemometrics</title>
+  <link rel="stylesheet" href="./course-theme.css">
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./deck.js"></script>
 </head>
-<body>
-  <header class="top">
-    <span>CHEMOMETRICS</span>
-    <label>Go to slide <select id="jump" aria-label="Go to slide"></select></label>
-    <button id="fullscreen" type="button">Full screen</button>
-  </header>
+<body data-presentation-theme="light">
+  <div class="course-background" aria-hidden="true"></div>
   <main id="deck" aria-label="Lecture presentation"></main>
+  <aside class="tools" aria-label="Presentation tools">
+    <button id="theme" type="button" aria-label="Dark mode" title="Dark mode"><span aria-hidden="true">☼</span></button>
+    <button id="fullscreen" type="button" aria-label="Full screen" title="Full screen"><span aria-hidden="true">⛶</span></button>
+  </aside>
   <footer class="navigation" aria-label="Slide navigation">
-    <button id="back" type="button">← Previous</button>
-    <span id="counter" role="status"></span>
-    <button id="forward" type="button">Next →</button>
+    <a class="overworld" href="../../">Course Overworld</a>
+    <span id="counter" role="status" class="sr-only"></span>
+    <select id="jump" aria-label="Go to slide"></select>
+    <button id="back" type="button" aria-label="Previous slide"><span aria-hidden="true"></span></button>
+    <button id="forward" type="button" aria-label="Next slide"><span aria-hidden="true"></span></button>
   </footer>
+  <div class="progress" aria-hidden="true"></div>
   <noscript>Enable JavaScript to open the interactive lecture preview.</noscript>
 </body>
 </html>
