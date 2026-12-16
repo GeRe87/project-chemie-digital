@@ -8,6 +8,8 @@ export default {
       "legend": "",
       "notes": "0–2 min. Recall the experimental design lecture. There we set the conditions in advance. Here the instrument gives us measurements for samples whose grouping is unknown.",
       "source": "",
+      "category": "cd:TitleSlide",
+      "categoryLabel": "Title slide",
       "position": 1
     },
     {
@@ -18,6 +20,8 @@ export default {
       "legend": "",
       "notes": "2–8 min. Give students a minute to choose a pair and explain it to a neighbour. Invite two different answers. The water data throughout the session are illustrative.",
       "source": "",
+      "category": "cd:UseCaseSlide",
+      "categoryLabel": "Use-case introduction",
       "position": 2
     },
     {
@@ -28,6 +32,8 @@ export default {
       "legend": "",
       "notes": "8–11 min. Show both routes. Ask why the straight route is shorter here and when the two distances coincide.",
       "source": "",
+      "category": "cd:ExplorationSlide",
+      "categoryLabel": "Exploration",
       "position": 3
     },
     {
@@ -38,6 +44,8 @@ export default {
       "legend": "A, B and C denote sample points in a two-feature space. Each ordered pair gives the two feature values. Vertical bars mean absolute value. Coordinates are in illustrative feature units.",
       "notes": "11–15 min. Ask students to compute the distance from A to C before switching the selected pair. It is 6, so Manhattan places C closer.",
       "source": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/dist.html",
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
       "position": 4
     },
     {
@@ -48,6 +56,8 @@ export default {
       "legend": "A, B and C are sample points. The squared terms are the squared differences in the two feature coordinates. √ is the positive square root. Coordinates are in illustrative feature units.",
       "notes": "15–19 min. Ask students to predict whether the nearest neighbour changes before showing the distances. Use the same coordinates on both slides.",
       "source": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/dist.html",
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
       "position": 5
     },
     {
@@ -58,6 +68,8 @@ export default {
       "legend": "x and y are sample vectors. xᵢ and yᵢ are their values for feature i. Σᵢ sums over all features, vertical bars give absolute differences, and p ≥ 1 is the exponent. The outer power 1/p takes the p-th root. dₚ is the resulting distance in the illustrative feature units.",
       "notes": "19–22 min. Let students calculate or estimate p = 3. Discuss how larger p gives greater weight to the largest coordinate difference.",
       "source": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/dist.html",
+      "category": "cd:DerivationSlide",
+      "categoryLabel": "Derivation",
       "position": 6
     },
     {
@@ -68,6 +80,8 @@ export default {
       "legend": "r is the Pearson correlation across corresponding channels. The maximum possible r is +1, the minimum is −1. 1 − r is unitless and is undefined for a constant profile. Signal is shown in arbitrary units.",
       "notes": "22–27 min. Discuss whether absolute signal or shape is relevant to the chemical question. C reverses A’s profile around a constant, so their correlation is −1 and the dissimilarity is 2. B and A are distinct in signal magnitude.",
       "source": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.distance.correlation.html",
+      "category": "cd:InterpretationSlide",
+      "categoryLabel": "Interpretation",
       "position": 7
     },
     {
@@ -78,6 +92,8 @@ export default {
       "legend": "",
       "notes": "27–30 min. Use the buttons to compare the closest pair in each representation. Each axis is independently fitted to the display range. Read the stated nearest pair, since visual panel proportions do not define the metric. Discuss when a feature deserves more weight.",
       "source": "",
+      "category": "cd:ExplorationSlide",
+      "categoryLabel": "Exploration",
       "position": 8
     },
     {
@@ -88,6 +104,8 @@ export default {
       "legend": "",
       "notes": "30–35 min. Have students compute distances A–C and D–E from the number line, then compare them to the table. The diagonal is omitted because a cluster is never merged with itself.",
       "source": "",
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
       "position": 9
     },
     {
@@ -98,6 +116,8 @@ export default {
       "legend": "",
       "notes": "35–40 min. Point to the joined labels, the highlighted candidate distances and the branch at height 1. Let pairs of students propose a rule before introducing the names.",
       "source": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/hclust.html",
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
       "position": 10
     },
     {
@@ -108,6 +128,8 @@ export default {
       "legend": "",
       "notes": "40–45 min. Ask how the rule generalises when both clusters contain multiple samples. Use the selected row to compare both linkage distances.",
       "source": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/hclust.html",
+      "category": "cd:DerivationSlide",
+      "categoryLabel": "Derivation",
       "position": 11
     },
     {
@@ -118,6 +140,8 @@ export default {
       "legend": "",
       "notes": "45–54 min. Let the class call the next pair and its height for each step. Finish complete linkage, then reset and replay single linkage to compare the heights. Discuss why the vertical coordinate carries the merge information.",
       "source": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/hclust.html",
+      "category": "cd:ExplorationSlide",
+      "categoryLabel": "Exploration",
       "position": 12
     },
     {
@@ -128,6 +152,8 @@ export default {
       "legend": "",
       "notes": "54–60 min. Give two minutes for a prediction. A and E are the farthest pair across the clusters, so the final height is 10. Ask why taking the closest endpoints would give 4 instead.",
       "source": "",
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
       "position": 13
     },
     {
@@ -138,6 +164,8 @@ export default {
       "legend": "",
       "notes": "60–68 min. Before revealing the groups, use the tree to collect answers. The three groups are AB, C and DE. The cut is between merge heights 2 and 4.",
       "source": "",
+      "category": "cd:InterpretationSlide",
+      "categoryLabel": "Interpretation",
       "position": 14
     },
     {
@@ -148,6 +176,8 @@ export default {
       "legend": "",
       "notes": "68–75 min. At height 5, the groups are ABC and DE. Move above and below the merge at 4. Dendrogram heights describe distances under the chosen linkage. They do not measure statistical significance.",
       "source": "",
+      "category": "cd:InterpretationSlide",
+      "categoryLabel": "Interpretation",
       "position": 15
     },
     {
@@ -158,6 +188,8 @@ export default {
       "legend": "",
       "notes": "75–78 min. Rotate the left and right branches. Point to their changed display order and the unchanged hierarchy.",
       "source": "",
+      "category": "cd:InterpretationSlide",
+      "categoryLabel": "Interpretation",
       "position": 16
     },
     {
@@ -168,6 +200,8 @@ export default {
       "legend": "",
       "notes": "78–87 min. Use the toggle to show standardised distances. Ask how a third feature would change the distance calculation and what would remain the same in the agglomeration. A high-dimensional distance matrix still has one row and column per sample.",
       "source": "",
+      "category": "cd:UseCaseSlide",
+      "categoryLabel": "Use-case introduction",
       "position": 17
     },
     {
@@ -178,6 +212,8 @@ export default {
       "legend": "",
       "notes": "87–90 min. Collect a scaling or distance example, a linkage example and a cut height. Keep the two-group HCA partition for the k-means comparison after the 15-minute break.",
       "source": "",
+      "category": "cd:InterpretationSlide",
+      "categoryLabel": "Interpretation",
       "position": 18
     }
   ],

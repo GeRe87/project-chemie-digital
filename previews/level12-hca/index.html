@@ -9,9 +9,11 @@
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./deck.js"></script>
 </head>
-<body data-presentation-theme="light">
+<body data-presentation-theme="dark" data-diagram-theme="eco-city" data-presentation-readability="lecture">
   <div class="course-background" aria-hidden="true"></div>
-  <main id="deck" aria-label="Lecture presentation"></main>
+  <div class="reveal">
+    <main id="deck" aria-label="Lecture presentation"></main>
+  </div>
   <aside class="tools" aria-label="Presentation tools">
     <button id="theme" type="button" aria-label="Dark mode" title="Dark mode"><span aria-hidden="true">☼</span></button>
     <button id="fullscreen" type="button" aria-label="Full screen" title="Full screen"><span aria-hidden="true">⛶</span></button>
@@ -20,9 +22,15 @@
     <a class="overworld" href="../../">Course Overworld</a>
     <span id="counter" role="status" class="sr-only"></span>
     <select id="jump" aria-label="Go to slide"></select>
+    <button id="open-notes" type="button" aria-haspopup="dialog">Notes</button>
     <button id="back" type="button" aria-label="Previous slide"><span aria-hidden="true"></span></button>
     <button id="forward" type="button" aria-label="Next slide"><span aria-hidden="true"></span></button>
   </footer>
+  <dialog id="teaching-notes" aria-labelledby="notes-heading">
+    <h2 id="notes-heading">Teaching notes</h2>
+    <p id="notes-text"></p>
+    <form method="dialog"><button type="submit">Close</button></form>
+  </dialog>
   <div class="progress" aria-hidden="true"></div>
   <noscript>Enable JavaScript to open the interactive lecture preview.</noscript>
 </body>

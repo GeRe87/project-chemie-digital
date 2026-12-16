@@ -1,4 +1,5 @@
 import lecture from "./lecture.js";
+import { createTeachingCategory } from "./teaching-category.mjs";
 import { closestPair, cutTree, hierarchy, minkowski, standardise } from "./hca.js";
 
 const deck = document.querySelector("#deck");
@@ -8,7 +9,12 @@ const next = document.querySelector("#forward");
 const counter = document.querySelector("#counter");
 const themeButton = document.querySelector("#theme");
 const progress = document.querySelector(".progress");
-const series = ["violet", "teal", "orange", "green", "pink", "gold"];
+const notes = document.querySelector("#teaching-notes");
+const notesText = document.querySelector("#notes-text");
+document.querySelector("#open-notes").addEventListener("click", () => notes.showModal());
+
+const series = ["--pcd-accent", "--pcd-chart-series-2", "--pcd-chart-series-4",
+  "--pcd-chart-series-3", "--pcd-marker-statement", "--pcd-marker-neutral"];
 let colors, ink, muted, grid;
 let redraw;
 
@@ -19,10 +25,13 @@ function setTheme(theme) {
   themeButton.setAttribute("aria-label", themeButton.title);
   themeButton.firstElementChild.textContent = dark ? "☾" : "☼";
   const style = getComputedStyle(document.body);
-  colors = series.map(name => style.getPropertyValue(`--pcd-series-${name}`).trim());
-  ink = style.getPropertyValue("--pcd-foreground").trim();
-  muted = style.getPropertyValue("--pcd-muted").trim();
-  grid = style.getPropertyValue("--pcd-border").trim();
+  ink = style.getPropertyValue("--pcd-chart-text").trim();
+  colors = series.map(name => {
+    const color = style.getPropertyValue(name).trim();
+    return dark ? color : `color-mix(in srgb, ${color} 60%, ${ink})`;
+  });
+  muted = style.getPropertyValue("--pcd-chart-axis").trim();
+  grid = style.getPropertyValue("--pcd-chart-grid").trim();
   redraw?.();
 }
 themeButton.addEventListener("click", () => {
@@ -32,7 +41,7 @@ themeButton.addEventListener("click", () => {
   history.replaceState(null, "", url);
   setTheme(theme);
 });
-setTheme(new URLSearchParams(location.search).get("theme") === "dark" ? "dark" : "light");
+setTheme(new URLSearchParams(location.search).get("theme") === "light" ? "light" : "dark");
 const waterZ = standardise(lecture.water);
 const pairSamples = [
   {label: "A", values: [0, 0]}, {label: "B", values: [4, 4]}, {label: "C", values: [6, 0]},
@@ -444,25 +453,23 @@ function render(index) {
   const title = node("h1", entry.title);
   title.tabIndex = -1;
   slide.append(title);
-  const notes = node("details", undefined, "notes");
-  const notesLabel = node("summary");
-  notesLabel.setAttribute("aria-label", "Teaching notes");
-  notesLabel.title = "Teaching notes";
-  const notesIcon = node("span", "✓", "notes-icon");
-  notesIcon.setAttribute("aria-hidden", "true");
-  notesLabel.append(notesIcon);
-  notes.append(notesLabel, node("p", entry.notes));
-  slide.append(notes);
+  slide.append(createTeachingCategory(document, entry.category, entry.categoryLabel));
+  notesText.textContent = entry.visual === "cover"
+    ? `Level 12 · ${entry.section} · ${entry.body.split("\n").at(-1)}\n\n${entry.notes}`
+    : entry.notes;
 
   redraw = undefined;
-  if (entry.visual === "cover") {
-    const date = entry.body.split("\n").at(-1);
-    slide.append(node("p", `Level 12 · ${entry.section} · ${date}`, "cover-context"));
-  } else {
+  if (entry.visual !== "cover") {
     const content = node("div", undefined, hcaVisuals.has(entry.visual) ? "content hca" : "content");
-    const prose = node("div", undefined, "prose");
-    const points = node("ul");
-    entry.body.split("\n").forEach(line => points.append(node("li", line)));
+    const prose = node("div", undefined, "lead prose");
+    const points = node("ul", undefined, "teaching-points");
+    for (const line of entry.body.split("\n")) {
+      const item = node("li");
+      const marker = node("span", undefined, "teaching-point-marker");
+      marker.setAttribute("aria-hidden", "true");
+      item.append(marker, line);
+      points.append(item);
+    }
     prose.append(points);
     if (entry.legend) {
       const legend = node("details");
@@ -481,11 +488,13 @@ function render(index) {
     }
     slide.append(content);
     if (entry.source) {
-      const source = node("a", "Method reference ↗", "source");
+      const source = node("a", "Method reference ↗", "reference-link");
       source.href = entry.source;
       source.target = "_blank";
       source.rel = "noopener noreferrer";
-      slide.append(source);
+      const references = node("div", undefined, "scene-references");
+      references.append(source);
+      slide.append(references);
     }
   }
   deck.replaceChildren(slide);
@@ -516,7 +525,7 @@ previous.addEventListener("click", () => go(current - 1));
 next.addEventListener("click", () => go(current + 1));
 window.addEventListener("hashchange", readHash);
 document.addEventListener("keydown", event => {
-  if (event.ctrlKey || event.altKey || event.metaKey || event.target.closest("input, select, button, summary, a")) return;
+  if (notes.open || event.ctrlKey || event.altKey || event.metaKey || event.target.closest("input, select, button, summary, a")) return;
   if (["ArrowRight", "PageDown", " "].includes(event.key)) { event.preventDefault(); go(current + 1); }
   if (["ArrowLeft", "PageUp"].includes(event.key)) { event.preventDefault(); go(current - 1); }
 });
