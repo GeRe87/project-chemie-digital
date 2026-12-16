@@ -9,92 +9,148 @@ export default {
       "source": "",
       "category": "cd:TitleSlide",
       "categoryLabel": "Title slide",
+      "route": "1",
       "position": 1
+    },
+    {
+      "title": "What makes data multivariate?",
+      "section": "From samples to data",
+      "visual": "variables",
+      "body": "A variable is a characteristic we measure on each object or sample. Here we measure concentrations in water samples.\nThe names count measured variables. Uni- means one. Multi- means several. With two measured variables, each sample has two coordinates.",
+      "notes": "2–5 min. Start with nitrate on its own. Add chloride to the same samples. Ask whether collecting more water samples, while still measuring only nitrate, would make the data multivariate.",
+      "source": "",
+      "category": "cd:ChapterSlide",
+      "categoryLabel": "Chapter slide",
+      "route": "variables",
+      "position": 2
+    },
+    {
+      "title": "How do we arrange sample measurements?",
+      "section": "From samples to data",
+      "visual": "sample-table",
+      "body": "When each variable gives one number per sample, put samples in rows and variables in columns. The sample ID labels the row.\nRead across a row to get the sample’s feature vector. The whole table of numbers is a matrix, a two-axis array.",
+      "notes": "5–8 min. Read sample B as the pair (5, 56). Point out the two different meanings of dimension. The matrix has a sample axis and a feature axis. Each sample has two coordinates, or two feature dimensions.",
+      "source": "",
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
+      "route": "sample-table",
+      "position": 3
+    },
+    {
+      "title": "What if each observation is an image?",
+      "section": "From samples to data",
+      "visual": "image-tensor",
+      "body": "A colour image has a grid of pixels. Each pixel stores three numbers for red, green and blue.\nTo locate a number, choose the row, column and channel. Keeping those three axes gives a tensor, a multidimensional array.\nA collection of same-size images adds an image axis.",
+      "notes": "8–11 min. Choose a pixel and inspect its three values. Switch between the channel views and track the same position. An image collection with equal-sized images adds an image axis.",
+      "source": "",
+      "category": "cd:UseCaseSlide",
+      "categoryLabel": "Use-case introduction",
+      "route": "image-tensor",
+      "position": 4
     },
     {
       "title": "Which water samples would you group?",
       "section": "Opening",
       "visual": "water",
       "body": "Each point is a water sample. Each axis is a measured concentration.\nWhich two samples would you group first? What makes them similar?",
-      "notes": "2–8 min. Give students a minute to choose a pair and explain it to a neighbour. Invite two different answers. The water data throughout the session are illustrative.",
+      "notes": "11–13 min. Give students a minute to choose a pair and explain it to a neighbour. Invite two different answers. The water data throughout the session are illustrative.",
       "source": "",
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
-      "position": 2
+      "route": "2",
+      "position": 5
+    },
+    {
+      "title": "How can distance describe similarity?",
+      "section": "From samples to distances",
+      "visual": "similarity",
+      "body": "Compare sample B with A, C and D. Start with nitrate, then include chloride.\nA distance combines differences across the selected variables into one number for each pair. A smaller distance means the pair is more similar under that rule.",
+      "notes": "13–16 min. Ask why A and C tie on nitrate alone and why D is closest when both features enter the straight-line distance. The rank describes closeness under this choice of variables, units and distance. Introduce distance rules next.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
+      "category": "cd:ExplorationSlide",
+      "categoryLabel": "Exploration",
+      "route": "similarity",
+      "position": 6
     },
     {
       "title": "A distance gives us a rule for comparing samples",
       "section": "Distances",
       "visual": "metrics",
       "body": "Start with A and B. Travel along the axes, or take the straight route.\nUse the controls to compare both distances for the same pair.",
-      "notes": "8–11 min. Show both routes. Ask why the straight route is shorter here and when the two distances coincide.",
+      "notes": "16–18 min. Show both routes. Ask why the straight route is shorter here and when the two distances coincide.",
       "source": "",
       "category": "cd:ExplorationSlide",
       "categoryLabel": "Exploration",
-      "position": 3
+      "route": "3",
+      "position": 7
     },
     {
       "title": "Manhattan distance adds the absolute differences",
       "section": "Distances",
       "visual": "manhattan",
       "body": "$A=(0,0)$ and $B=(4,4)$.\nWhich is closer to $A$ by this rule, $B$ or $C=(6,0)$?",
-      "notes": "11–15 min. Ask students to compute the distance from A to C before switching the selected pair. It is 6, so Manhattan places C closer.",
+      "notes": "18–21 min. Ask students to compute the distance from A to C before switching the selected pair. It is 6, so Manhattan places C closer.",
       "source": "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/mandis.htm",
       "formula": "\\lvert 4-0\\rvert + \\lvert 4-0\\rvert = 8",
       "legend": "A, B and C denote sample points in a two-feature space. Each ordered pair gives the two feature values. Vertical bars mean absolute value. Coordinates are in illustrative feature units.",
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
-      "position": 4
+      "route": "4",
+      "position": 8
     },
     {
       "title": "Euclidean distance measures the straight route",
       "section": "Distances",
       "visual": "euclidean",
       "body": "$A=(0,0)$ and $B=(4,4)$.\nFrom $A$ to $C$ the straight-line distance is $6$. Which sample is closer now?",
-      "notes": "15–19 min. Ask students to predict whether the nearest neighbour changes before showing the distances. Use the same coordinates on both slides.",
+      "notes": "21–24 min. Ask students to predict whether the nearest neighbour changes before showing the distances. Use the same coordinates on both slides.",
       "source": "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/eucldist.htm",
       "formula": "\\sqrt{4^2+4^2}=\\sqrt{32}\\approx 5.66",
       "legend": "A, B and C are sample points. The squared terms are the squared differences in the two feature coordinates. √ is the positive square root. The approximation sign indicates rounding to two decimal places. Coordinates are in illustrative feature units.",
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
-      "position": 5
+      "route": "5",
+      "position": 9
     },
     {
       "title": "Minkowski puts both rules on one scale",
       "section": "Distances",
       "visual": "minkowski",
       "body": "Set $p=1$ for Manhattan and $p=2$ for Euclidean. Try $p=3$ and compare both neighbours of $A$.",
-      "notes": "19–22 min. Let students calculate or estimate p = 3. Discuss how larger p gives greater weight to the largest coordinate difference.",
+      "notes": "24–26 min. Let students calculate or estimate p = 3. Discuss how larger p gives greater weight to the largest coordinate difference.",
       "source": "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/minkdist.htm",
       "formula": "d_p(x,y)=\\left(\\sum_i \\lvert x_i-y_i\\rvert^p\\right)^{1/p}",
       "legend": "x and y are sample vectors. xᵢ and yᵢ are their values for feature i. Σᵢ sums over all features, vertical bars give absolute differences, and p ≥ 1 is the exponent. The outer power 1/p takes the p-th root. dₚ is the resulting distance in the illustrative feature units.",
       "category": "cd:DerivationSlide",
       "categoryLabel": "Derivation",
-      "position": 6
+      "route": "6",
+      "position": 10
     },
     {
       "title": "Correlation compares the shape of two profiles",
       "section": "Distances",
       "visual": "profiles",
       "body": "Compare profiles $A$ and $B$ across four wavelength channels. $B$ has twice the signal of $A$ at every channel.\nFor $A$ and $B$, $r=1$ and $d=0$. Compare $A$ and $C$ next.",
-      "notes": "22–27 min. Discuss whether absolute signal or shape is relevant to the chemical question. C reverses A’s profile around a constant, so their correlation is −1 and the dissimilarity is 2. B and A are distinct in signal magnitude.",
+      "notes": "26–28 min. Discuss whether absolute signal or shape is relevant to the chemical question. C reverses A’s profile around a constant, so their correlation is −1 and the dissimilarity is 2. B and A are distinct in signal magnitude.",
       "source": "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/pear_dis.htm",
       "formula": "d=1-r",
       "legend": "$d$ is the Pearson dissimilarity. r is the Pearson correlation across corresponding channels. The maximum possible r is +1, the minimum is −1. 1 − r is unitless and is undefined for a constant profile. NIST Dataplot reports half of the dissimilarity used here. Both conventions rank the pairs in the same order. Signal is shown in arbitrary units.",
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
-      "position": 7
+      "route": "7",
+      "position": 11
     },
     {
       "title": "Scaling can change the closest pair",
       "section": "Distances",
       "visual": "scaling",
       "body": "Express the chloride values in mg/L, then in µg/L. The water samples are the same.\nCompare raw Euclidean distances with distances after standardising each feature.",
-      "notes": "27–30 min. Use the buttons to compare the closest pair in each representation. Each axis is independently fitted to the display range. Read the stated nearest pair, since visual panel proportions do not define the metric. Discuss when a feature deserves more weight.",
+      "notes": "28–30 min. Use the buttons to compare the closest pair in each representation. Each axis is independently fitted to the display range. Read the stated nearest pair, since visual panel proportions do not define the metric. Discuss when a feature deserves more weight.",
       "source": "",
       "category": "cd:ExplorationSlide",
       "categoryLabel": "Exploration",
-      "position": 8
+      "route": "8",
+      "position": 12
     },
     {
       "title": "Five samples give us a complete distance matrix",
@@ -105,7 +161,8 @@ export default {
       "source": "",
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
-      "position": 9
+      "route": "9",
+      "position": 13
     },
     {
       "title": "The first merge introduces a new question",
@@ -116,7 +173,8 @@ export default {
       "source": "https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
-      "position": 10
+      "route": "10",
+      "position": 14
     },
     {
       "title": "Linkage defines the distance between two clusters",
@@ -127,7 +185,8 @@ export default {
       "source": "https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
       "category": "cd:DerivationSlide",
       "categoryLabel": "Derivation",
-      "position": 11
+      "route": "11",
+      "position": 15
     },
     {
       "title": "Build the dendrogram one merge at a time",
@@ -138,7 +197,8 @@ export default {
       "source": "https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
       "category": "cd:ExplorationSlide",
       "categoryLabel": "Exploration",
-      "position": 12
+      "route": "12",
+      "position": 16
     },
     {
       "title": "Predict the last complete-linkage height",
@@ -149,7 +209,8 @@ export default {
       "source": "",
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
-      "position": 13
+      "route": "13",
+      "position": 17
     },
     {
       "title": "A horizontal cut defines a partition",
@@ -160,7 +221,8 @@ export default {
       "source": "",
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
-      "position": 14
+      "route": "14",
+      "position": 18
     },
     {
       "title": "A higher cut keeps more merges",
@@ -171,7 +233,8 @@ export default {
       "source": "",
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
-      "position": 15
+      "route": "15",
+      "position": 19
     },
     {
       "title": "Read the tree by its branches",
@@ -182,7 +245,8 @@ export default {
       "source": "",
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
-      "position": 16
+      "route": "16",
+      "position": 20
     },
     {
       "title": "With two features, each sample is a point",
@@ -193,7 +257,8 @@ export default {
       "source": "",
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
-      "position": 17
+      "route": "17",
+      "position": 21
     },
     {
       "title": "What choices shaped the clustering?",
@@ -204,7 +269,8 @@ export default {
       "source": "",
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
-      "position": 18
+      "route": "18",
+      "position": 22
     }
   ],
   "water": [

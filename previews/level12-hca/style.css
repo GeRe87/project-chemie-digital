@@ -127,9 +127,40 @@ canvas { display: block; width: 100%; height: auto; }
 .matrix th, .matrix td { padding: .42rem .2rem; border: 1px solid var(--pcd-border); }
 .matrix th { color: var(--pcd-accent); background: color-mix(in srgb, var(--pcd-accent) 15%, var(--pcd-surface-strong)); }
 .matrix td { background: var(--pcd-surface-strong); }
-.matrix tr:nth-child(even) td:not(.minimum, .updated) { background: var(--pcd-surface); }
+.matrix tr:nth-child(even):not(.selected-sample) td:not(.minimum, .updated) { background: var(--pcd-surface); }
 .matrix td.minimum { background: color-mix(in srgb, var(--pcd-chart-series-2) 32%, var(--pcd-surface-strong)); font-weight: 800; }
 .matrix td.updated { background: color-mix(in srgb, var(--pcd-marker-neutral) 24%, var(--pcd-surface-strong)); }
+.teaching-table th, .teaching-table td {
+  padding: clamp(.35rem, 1.15vh, .85rem) .35rem;
+  font-size: clamp(.92rem, 1.7vw, 1.35rem);
+}
+.teaching-table .selected-sample td {
+  background: color-mix(in srgb, var(--pcd-accent) 19%, var(--pcd-surface-strong));
+  font-weight: 700;
+}
+.teaching-table .excluded-feature { color: var(--pcd-muted); }
+.pixel-figure { padding: clamp(.65rem, 2vh, 1.1rem); }
+.pixel-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .3rem;
+  max-width: min(100%, 56vh);
+  margin-inline: auto;
+}
+.pixel-grid .pixel {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: 1px solid var(--pcd-border);
+  border-radius: .18rem;
+  padding: 0;
+  color: #fff;
+  font-weight: 700;
+  text-shadow: 0 0 3px #000, 0 1px 3px #000;
+}
+.pixel-grid .pixel[aria-pressed="true"] { outline: 3px solid var(--pcd-accent); outline-offset: 1px; }
+.pixel-grid .pixel:focus-visible { outline: 3px solid var(--pcd-focus); outline-offset: 1px; }
+.array-shape { margin: .85rem 0 0; text-align: center; font-weight: 700; }
 .table-wrap { min-width: 0; overflow-x: auto; }
 .slide .scene-references { align-self: flex-start; margin-top: .75rem; }
 .slide .reference-link { display: inline-block; padding: .25rem .45rem; font-weight: 700; }

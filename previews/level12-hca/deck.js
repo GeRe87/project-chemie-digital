@@ -1,7 +1,7 @@
 import katex from "./katex/katex.mjs";
 import lecture from "./lecture.js";
 import { createTeachingCategory } from "./teaching-category.mjs";
-import { closestPair, cutTree, hierarchy, minkowski, standardise } from "./hca.js";
+import { closestPair, cutTree, euclidean, hierarchy, minkowski, standardise } from "./hca.js";
 
 const deck = document.querySelector("#deck");
 const previous = document.querySelector("#back");
@@ -251,6 +251,149 @@ function waterFigure(container, scaling) {
   return update;
 }
 
+const waterFeatures = ["Nitrate (mg/L)", "Chloride (mg/L)"];
+const examplePixels = [
+  [[224, 242, 239], [90, 177, 224], [224, 242, 239], [224, 242, 239]],
+  [[90, 177, 224], [40, 121, 186], [90, 177, 224], [224, 242, 239]],
+  [[224, 242, 239], [36, 98, 167], [224, 242, 239], [224, 242, 239]],
+];
+
+function teachingTable(caption, headers) {
+  const table = node("table", undefined, "matrix teaching-table");
+  const head = table.createTHead().insertRow();
+  table.createCaption().textContent = caption;
+  for (const header of headers) {
+    const cell = node("th", header);
+    cell.scope = "col";
+    head.append(cell);
+  }
+  table.createTBody();
+  return table;
+}
+
+function sampleTableFigure(container, compareVariables) {
+  const controls = node("div", undefined, "controls");
+  const table = teachingTable("Measurements from the same water samples", ["Sample", ...waterFeatures]);
+  const status = node("p", undefined, "announce");
+  status.setAttribute("aria-live", "polite");
+  let showBoth = !compareVariables;
+  let sample = lecture.water[1];
+  if (compareVariables) {
+    choice(controls, "Measurements shown", [["one", "Nitrate only"], ["both", "Nitrate and chloride"]], "one", value => {
+      showBoth = value === "both";
+      update();
+    });
+  } else {
+    choice(controls, "Read sample", lecture.water.map(row => [row.label, row.label]), sample.label, value => {
+      sample = lecture.water.find(row => row.label === value);
+      update();
+    });
+  }
+  const body = table.tBodies[0];
+  const rows = lecture.water.map(water => {
+    const row = body.insertRow();
+    const label = node("th", water.label);
+    label.scope = "row";
+    row.append(label);
+    for (const value of water.values) row.insertCell().textContent = value;
+    return row;
+  });
+  const chloride = [table.tHead.rows[0], ...rows].map(row => row.cells[2]);
+  container.append(controls, table, status);
+
+  function update() {
+    chloride.forEach(cell => { cell.hidden = !showBoth; });
+    rows.forEach((row, index) => {
+      row.classList.toggle("selected-sample", !compareVariables && lecture.water[index] === sample);
+    });
+    status.textContent = compareVariables
+      ? showBoth ? "Multivariate · 6 samples, 2 measured variables per sample." : "Univariate · 6 samples, 1 measured variable per sample."
+      : `Sample ${sample.label} has coordinates (${sample.values.join(", ")}) in mg/L. The numeric array has 6 rows × 2 columns.`;
+  }
+  update();
+}
+
+function imageTensorFigure(container) {
+  const controls = node("div", undefined, "controls");
+  const figure = node("div", undefined, "figure pixel-figure");
+  const pixels = node("div", undefined, "pixel-grid");
+  const shape = node("p", "3 rows × 4 columns × 3 channels", "array-shape");
+  const status = node("p", undefined, "announce");
+  status.setAttribute("aria-live", "polite");
+  const channels = ["Red", "Green", "Blue"];
+  let channel = -1;
+  let selected = 5;
+  choice(controls, "Image view", [["-1", "RGB image"], ...channels.map((name, index) => [String(index), name + " channel"])],
+    "-1", value => { channel = Number(value); update(); });
+  const cells = examplePixels.flat().map((rgb, index) => {
+    const row = Math.floor(index / 4) + 1;
+    const column = index % 4 + 1;
+    const cell = button("", () => { selected = index; update(); });
+    cell.className = "pixel";
+    pixels.append(cell);
+    return { cell, row, column, rgb };
+  });
+  figure.append(pixels, shape);
+  container.append(controls, figure, status);
+
+  function update() {
+    cells.forEach(({ cell, row, column, rgb }, index) => {
+      const shown = channel < 0 ? rgb : rgb.map((value, i) => i === channel ? value : 0);
+      cell.style.backgroundColor = `rgb(${shown.join(",")})`;
+      cell.textContent = channel < 0 ? "" : rgb[channel];
+      cell.setAttribute("aria-pressed", String(selected === index));
+      cell.setAttribute("aria-label", `Row ${row}, column ${column}, ${channel < 0 ? "RGB " + rgb.join(", ") : channels[channel] + " " + rgb[channel]}`);
+    });
+    const {row, column, rgb} = cells[selected];
+    const location = `Row ${row}, column ${column}`;
+    status.textContent = channel < 0
+      ? `${location} · Red ${rgb[0]}, green ${rgb[1]}, blue ${rgb[2]}. Each channel ranges from 0 to 255.`
+      : `${location}, ${channels[channel].toLowerCase()} channel · ${rgb[channel]}.`;
+  }
+  update();
+}
+
+function similarityFigure(container) {
+  const controls = node("div", undefined, "controls");
+  const table = teachingTable("Distances from sample B (mg/L)", ["Pair", "Nitrate gap", "Chloride gap", "Distance"]);
+  const status = node("p", undefined, "announce");
+  status.setAttribute("aria-live", "polite");
+  const reference = lecture.water.find(sample => sample.label === "B");
+  const candidates = lecture.water.filter(sample => ["A", "C", "D"].includes(sample.label));
+  choice(controls, "Distance uses", [["one", "Nitrate only"], ["both", "Nitrate and chloride"]], "one", update);
+  container.append(controls, table, status);
+
+  function update(mode) {
+    const features = mode === "one" ? 1 : 2;
+    const distances = candidates.map(sample => ({
+      name: sample.label,
+      gaps: sample.values.map((value, index) => Math.abs(value - reference.values[index])),
+      distance: euclidean(reference.values.slice(0, features), sample.values.slice(0, features)),
+    })).sort((a, b) => a.distance - b.distance);
+    const nearest = distances[0].distance;
+    table.tHead.rows[0].cells[2].textContent = features === 1 ? "Chloride gap (excluded)" : "Chloride gap";
+    table.tBodies[0].replaceChildren();
+    for (const {name, gaps, distance} of distances) {
+      const row = table.tBodies[0].insertRow();
+      const label = node("th", "B–" + name);
+      label.scope = "row";
+      row.append(label);
+      row.insertCell().textContent = format(gaps[0]);
+      const chloride = row.insertCell();
+      chloride.textContent = format(gaps[1]);
+      chloride.classList.toggle("excluded-feature", features === 1);
+      const cell = row.insertCell();
+      cell.textContent = format(distance);
+      if (distance === nearest) cell.classList.add("minimum");
+    }
+    const names = distances.filter(pair => pair.distance === nearest).map(pair => pair.name);
+    status.textContent = names.length > 1
+      ? `${names.join(" and ")} tie as most similar to B using nitrate alone (distance ${format(nearest)} mg/L).`
+      : `${names[0]} is most similar to B among these candidates using both variables (straight-line distance ${format(nearest)} mg/L).`;
+  }
+  update("one");
+}
+
 function palette(groups) {
   const result = new Map();
   groups.forEach((group, i) => group.members.forEach(sample => result.set(sample.label, colors[i % colors.length])));
@@ -494,6 +637,9 @@ function render(index) {
       visual.setAttribute("aria-label", "Interactive illustration");
       content.append(visual);
       if (metricVisuals.has(entry.visual)) redraw = metricFigure(visual, entry.visual);
+      else if (entry.visual === "variables" || entry.visual === "sample-table") sampleTableFigure(visual, entry.visual === "variables");
+      else if (entry.visual === "image-tensor") imageTensorFigure(visual);
+      else if (entry.visual === "similarity") similarityFigure(visual);
       else if (entry.visual === "profiles") redraw = profileFigure(visual);
       else if (entry.visual === "water" || entry.visual === "scaling") redraw = waterFigure(visual, entry.visual === "scaling");
       else if (hcaVisuals.has(entry.visual)) redraw = hcaFigure(visual, entry.visual);
@@ -519,12 +665,12 @@ function render(index) {
 
 let current = 0;
 function readHash() {
-  const requested = Number(location.hash.replace("#", ""));
-  current = Number.isInteger(requested) && requested > 0 && requested <= lecture.slides.length ? requested - 1 : 0;
+  const route = location.hash.slice(1);
+  current = Math.max(0, lecture.slides.findIndex(slide => slide.route === route));
   render(current);
 }
 function go(index) {
-  if (index >= 0 && index < lecture.slides.length) location.hash = String(index + 1);
+  if (index >= 0 && index < lecture.slides.length) location.hash = lecture.slides[index].route;
 }
 previous.addEventListener("click", () => go(current - 1));
 next.addEventListener("click", () => go(current + 1));
