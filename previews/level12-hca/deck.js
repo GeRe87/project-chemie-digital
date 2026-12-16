@@ -1,3 +1,4 @@
+import katex from "./katex/katex.mjs";
 import lecture from "./lecture.js";
 import { createTeachingCategory } from "./teaching-category.mjs";
 import { closestPair, cutTree, hierarchy, minkowski, standardise } from "./hca.js";
@@ -46,6 +47,19 @@ function node(tag, value, css) {
   const element = document.createElement(tag);
   if (value !== undefined) element.textContent = value;
   if (css) element.className = css;
+  return element;
+}
+
+function appendMathText(element, content) {
+  content.split(/\$([^$]+)\$/u).forEach((part, index) => {
+    if (index % 2 === 0) {
+      element.append(part);
+    } else {
+      const math = node("span");
+      katex.render(part, math);
+      element.append(math);
+    }
+  });
   return element;
 }
 
@@ -459,13 +473,19 @@ function render(index) {
       const item = node("li");
       const marker = node("span", undefined, "teaching-point-marker");
       marker.setAttribute("aria-hidden", "true");
-      item.append(marker, line);
+      item.append(marker);
+      appendMathText(item, line);
       points.append(item);
+    }
+    if (entry.formula) {
+      const formula = node("div", undefined, "math-display");
+      katex.render(entry.formula, formula, { displayMode: true });
+      prose.append(formula);
     }
     prose.append(points);
     if (entry.legend) {
       const legend = node("details");
-      legend.append(node("summary", "Symbols and conventions"), node("p", entry.legend));
+      legend.append(node("summary", "Symbols and conventions"), appendMathText(node("p"), entry.legend));
       prose.append(legend);
     }
     content.append(prose);
