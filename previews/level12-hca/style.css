@@ -1,0 +1,87 @@
+:root {
+  color-scheme: light;
+  font: 16px/1.48 system-ui, sans-serif;
+  --paper: #fff;
+  --canvas: #f3eff9;
+  --ink: #1d1535;
+  --muted: #564d68;
+  --accent: #5030a0;
+  --line: #ded3ef;
+  --wash: #f5effd;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--canvas); }
+button, select, input { font: inherit; }
+button, select {
+  color: var(--ink); background: white; border: 1px solid #aa97cc;
+  border-radius: .55rem; padding: .42rem .75rem;
+}
+button { cursor: pointer; }
+button:disabled { opacity: .46; cursor: default; }
+button[aria-pressed="true"], #forward { color: white; border-color: var(--accent); background: var(--accent); }
+a { color: var(--accent); }
+:focus-visible { outline: 3px solid #08786d; outline-offset: 3px; }
+.top, .navigation {
+  display: flex; align-items: center; gap: .75rem; justify-content: space-between;
+  max-width: 90rem; margin: auto; padding: .65rem clamp(.8rem, 3vw, 2.4rem);
+}
+.top > span { color: var(--accent); font-size: .82rem; font-weight: 850; letter-spacing: .12em; }
+.top label { margin-left: auto; display: flex; align-items: center; gap: .5rem; }
+.top select { min-width: 7rem; max-width: min(39vw, 25rem); }
+.navigation { position: sticky; bottom: 0; background: var(--canvas); }
+main { max-width: 90rem; margin: auto; padding: 0 clamp(.65rem, 2vw, 1.65rem); }
+.slide {
+  background: var(--paper); border: 1px solid var(--line); border-radius: .95rem;
+  padding: clamp(1.05rem, 3vw, 2.75rem); min-height: calc(100dvh - 8rem);
+}
+.section { margin: 0 0 .45rem; color: var(--accent); font-weight: 750; }
+h1 { margin: 0 0 1.2rem; font-size: clamp(1.8rem, 3.65vw, 3.65rem); line-height: 1.08; letter-spacing: -.038em; }
+h2 { font-size: 1.06rem; margin: .15rem 0 .55rem; }
+.content { display: grid; grid-template-columns: minmax(13rem, 1fr) minmax(0, 2.2fr); gap: clamp(.85rem, 3vw, 2.6rem); }
+.prose { font-size: clamp(1.05rem, 1.55vw, 1.45rem); }
+.prose p { margin: 0 0 .85rem; }
+.visual { min-width: 0; }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin-bottom: .65rem; }
+.controls label { font-weight: 650; }
+.controls input { width: min(16rem, 52vw); }
+.figure {
+  background: #f9f7fe; border: 1px solid var(--line); border-radius: .75rem;
+  padding: .5rem; min-width: 0;
+}
+canvas { display: block; width: 100%; height: auto; }
+.diagram-grid { display: grid; grid-template-columns: minmax(11rem, 1fr) minmax(0, 1.3fr); gap: .55rem; }
+.transfer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+.hca { grid-template-columns: minmax(12rem, .85fr) minmax(0, 3fr); }
+.number-line { margin-bottom: .55rem; }
+.announce { padding: .55rem .7rem; color: #3a245f; background: var(--wash); border-radius: .45rem; margin: .55rem 0 0; }
+.matrix { width: 100%; border-collapse: separate; border-spacing: 0; font-variant-numeric: tabular-nums; text-align: center; }
+.matrix caption { text-align: left; padding: .25rem .25rem .5rem; font-weight: 750; }
+.matrix th, .matrix td { padding: .35rem .18rem; border: 1px solid white; }
+.matrix th { background: #ece3f8; }
+.matrix td { background: #fff; }
+.matrix .minimum { background: #c5f1e7; color: #064e46; font-weight: 800; }
+.matrix .updated { background: #f0defd; }
+.table-wrap { min-width: 0; overflow-x: auto; }
+details { margin: .65rem 0; color: var(--muted); font-size: .96rem; }
+summary { cursor: pointer; font-weight: 710; }
+.source { font-size: .9rem; margin-top: .8rem; }
+.cover { display: grid; align-content: center; background: #251445; color: #fff; }
+.cover .section { color: #e1ccff; }
+.cover h1 { max-width: 14ch; font-size: clamp(3rem, 8vw, 7rem); margin-block: .6rem 1.5rem; }
+.cover .prose { color: #f2e7fb; }
+.cover details { color: #f2e7fb; }
+.recap .prose { font-size: clamp(1.2rem, 2.4vw, 2.2rem); max-width: 32ch; }
+.recap .content { display: block; }
+@media (max-width: 850px) {
+  .content, .hca { grid-template-columns: 1fr; }
+  .slide { min-height: 0; }
+}
+@media (max-width: 520px) {
+  .top > span { display: none; }
+  .top label { margin-left: 0; }
+  .diagram-grid { grid-template-columns: 1fr; }
+  .top, .navigation { gap: .4rem; }
+}
+@media print {
+  .top, .navigation, .controls, details { display: none; }
+}

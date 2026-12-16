@@ -1,0 +1,483 @@
+import lecture from "./lecture.js";
+import { closestPair, cutTree, hierarchy, minkowski, standardise } from "./hca.js";
+
+const deck = document.querySelector("#deck");
+const jump = document.querySelector("#jump");
+const previous = document.querySelector("#back");
+const next = document.querySelector("#forward");
+const counter = document.querySelector("#counter");
+const colors = ["#5133a1", "#08796d", "#9d3e1a", "#285b99", "#945088", "#516124"];
+const ink = "#271940";
+const muted = "#544868";
+const grid = "#ded4ee";
+const waterZ = standardise(lecture.water);
+const pairSamples = [
+  {label: "A", values: [0, 0]}, {label: "B", values: [4, 4]}, {label: "C", values: [6, 0]},
+];
+
+function node(tag, value, css) {
+  const element = document.createElement(tag);
+  if (value !== undefined) element.textContent = value;
+  if (css) element.className = css;
+  return element;
+}
+
+function button(text, handler) {
+  const element = node("button", text);
+  element.type = "button";
+  element.addEventListener("click", handler);
+  return element;
+}
+
+function choice(parent, label, entries, value, handler) {
+  const wrapper = node("label", label + " ");
+  const select = node("select");
+  for (const [id, title] of entries) {
+    const option = node("option", title);
+    option.value = id;
+    select.append(option);
+  }
+  select.value = value;
+  select.addEventListener("change", () => handler(select.value));
+  wrapper.append(select);
+  parent.append(wrapper);
+  return select;
+}
+
+function canvas(container, label, width, height) {
+  const drawing = node("canvas");
+  drawing.width = width * 2;
+  drawing.height = height * 2;
+  drawing.setAttribute("role", "img");
+  drawing.setAttribute("aria-label", label);
+  const context = drawing.getContext("2d");
+  context.scale(2, 2);
+  context.lineJoin = "round";
+  container.append(drawing);
+  return { drawing, context, width, height };
+}
+
+function segment(context, points, color = ink, width = 2, dash = []) {
+  context.beginPath();
+  context.strokeStyle = color;
+  context.lineWidth = width;
+  context.setLineDash(dash);
+  points.forEach(([x, y], i) => i ? context.lineTo(x, y) : context.moveTo(x, y));
+  context.stroke();
+  context.setLineDash([]);
+}
+
+function text(context, value, x, y, { color = ink, align = "left", size = 17 } = {}) {
+  context.font = `650 ${size}px system-ui, sans-serif`;
+  context.fillStyle = color;
+  context.textAlign = align;
+  context.fillText(value, x, y);
+}
+
+function dot(context, x, y, color, radius = 7) {
+  context.fillStyle = color;
+  context.beginPath();
+  context.arc(x, y, radius, 0, Math.PI * 2);
+  context.fill();
+}
+
+function format(value) {
+  return Number.isInteger(value) ? String(value) : value.toFixed(2);
+}
+
+function scatter(plot, points, options) {
+  const {context: c, width: w, height: h} = plot;
+  const margin = 52;
+  const x = value => margin + (value - options.x[0]) * (w - margin - 24) / (options.x[1] - options.x[0]);
+  const y = value => h - margin - (value - options.y[0]) * (h - margin - 25) / (options.y[1] - options.y[0]);
+  c.clearRect(0, 0, w, h);
+  for (let i = 0; i <= 4; i += 1) {
+    const xv = options.x[0] + (options.x[1] - options.x[0]) * i / 4;
+    const yv = options.y[0] + (options.y[1] - options.y[0]) * i / 4;
+    segment(c, [[x(xv), 25], [x(xv), h - margin]], grid, 1);
+    segment(c, [[margin, y(yv)], [w - 24, y(yv)]], grid, 1);
+    text(c, format(xv), x(xv), h - margin + 18, {align: "center", size: 12, color: muted});
+    text(c, format(yv), margin - 6, y(yv) + 4, {align: "right", size: 12, color: muted});
+  }
+  segment(c, [[margin, 25], [margin, h - margin], [w - 24, h - margin]], muted, 1.5);
+  text(c, options.xLabel, (w + margin) / 2, h - 9, {align: "center", size: 14});
+  text(c, options.yLabel, margin, 17, {size: 14});
+  if (options.route) {
+    const { end, metric } = options.route;
+    const points = metric === "manhattan" ? [[0, 0], [end[0], 0], end] : [[0, 0], end];
+    segment(c, points.map(([a, b]) => [x(a), y(b)]), "#08796d", 3, metric === "minkowski" ? [5, 5] : []);
+  }
+  for (const sample of points) {
+    const [a, b] = sample.values;
+    const color = options.groupColors?.get(sample.label) ?? colors[0];
+    dot(c, x(a), y(b), color);
+    text(c, sample.label, x(a) + 10, y(b) - 8, {color});
+  }
+}
+
+function waterOptions(mode) {
+  if (mode === "standard") {
+    return { x: [-2, 2], y: [-2, 2], xLabel: "Nitrate (z-score)", yLabel: "Chloride (z-score)" };
+  }
+  return { x: [0, 20], y: [0, mode === "micro" ? 80000 : 80], xLabel: "Nitrate (mg/L)",
+    yLabel: mode === "micro" ? "Chloride (µg/L)" : "Chloride (mg/L)" };
+}
+
+function metricFigure(container, type) {
+  const controls = node("div", undefined, "controls");
+  const figure = node("div", undefined, "figure");
+  const announcement = node("p", undefined, "announce");
+  announcement.setAttribute("aria-live", "polite");
+  container.append(controls, figure, announcement);
+  const plot = canvas(figure, "Coordinate plot with sample points A, B and C", 650, 310);
+  let metric = ["manhattan", "euclidean", "minkowski"].includes(type) ? type : "manhattan";
+  let power = type === "minkowski" ? 3 : 1;
+  let end = 1;
+  if (type === "metrics") {
+    choice(controls, "Route", [["manhattan", "Manhattan"], ["euclidean", "Euclidean"]], metric,
+      value => { metric = value; update(); });
+  }
+  choice(controls, "Pair", [["1", "A and B"], ["2", "A and C"]], "1",
+    value => { end = Number(value); update(); });
+  if (type === "minkowski") {
+    choice(controls, "Exponent p", [["1", "1"], ["2", "2"], ["3", "3"], ["5", "5"]], String(power),
+      value => { power = Number(value); update(); });
+  }
+  function update() {
+    const p = metric === "manhattan" ? 1 : metric === "euclidean" ? 2 : power;
+    scatter(plot, pairSamples, {
+      x: [-.5, 7.5], y: [-.5, 5.5], xLabel: "Feature 1", yLabel: "Feature 2",
+      route: { end: pairSamples[end].values, metric: p === 1 ? "manhattan" : p === 2 ? "euclidean" : "minkowski" },
+    });
+    const values = pairSamples.slice(1).map(sample => format(minkowski(pairSamples[0].values, sample.values, p)));
+    announcement.textContent = `A–B: ${values[0]}    A–C: ${values[1]}${p > 2 ? "    Dashed line identifies the selected pair." : ""}`;
+  }
+  update();
+}
+
+function profileFigure(container) {
+  const figure = node("div", undefined, "figure");
+  const plot = canvas(figure, "Four wavelength channels showing profiles A, B and C", 650, 300);
+  const {context: c, width: w, height: h} = plot;
+  const profiles = [[1, 3, 2, 4], [2, 6, 4, 8], [4, 2, 3, 1]];
+  const x = index => 62 + index * 168;
+  const y = value => 240 - value * 24;
+  for (let n = 0; n <= 8; n += 2) {
+    segment(c, [[62, y(n)], [w - 26, y(n)]], grid, 1);
+    text(c, n, 49, y(n) + 4, {align: "right", size: 13});
+  }
+  profiles.forEach((values, i) => {
+    const points = values.map((value, j) => [x(j), y(value)]);
+    segment(c, points, colors[i], 3, i === 2 ? [6, 4] : []);
+    points.forEach(([a, b]) => dot(c, a, b, colors[i], 5));
+    text(c, ["A", "B", "C"][i], points[3][0] + 14, points[3][1] + 5, {color: colors[i]});
+  });
+  for (let i = 0; i < 4; i += 1) text(c, i + 1, x(i), 260, {align: "center", size: 13});
+  text(c, "Wavelength channel", w / 2, h - 11, {align: "center", size: 15});
+  text(c, "Signal (arbitrary units)", 62, 24, {size: 14});
+  container.append(figure);
+}
+
+function waterFigure(container, scaling) {
+  const controls = node("div", undefined, "controls");
+  const figure = node("div", undefined, "figure");
+  const plot = canvas(figure, "Scatterplot of illustrative water samples", 650, 340);
+  const status = node("p", undefined, "announce");
+  if (scaling) {
+    choice(controls, "Distance input", [["raw", "mg/L for both"], ["micro", "Chloride in µg/L"],
+      ["standard", "Both features standardised"]], "raw", update);
+    container.append(controls);
+  }
+  container.append(figure);
+  if (scaling) container.append(status);
+  function update(mode) {
+    const points = mode === "standard" ? waterZ : mode === "micro" ? lecture.water.map(sample => ({
+      ...sample, values: [sample.values[0], 1000 * sample.values[1]],
+    })) : lecture.water;
+    scatter(plot, points, waterOptions(mode));
+    const pair = closestPair(points);
+    status.textContent = `Closest pair by Euclidean distance: ${pair.label} (${format(pair.distance)}).`;
+  }
+  update("raw");
+}
+
+function palette(groups) {
+  const result = new Map();
+  groups.forEach((group, i) => group.members.forEach(sample => result.set(sample.label, colors[i % colors.length])));
+  return result;
+}
+
+function numberLine(plot, groups) {
+  const {context: c, width: w, height: h} = plot;
+  const x = value => 30 + value * (w - 60) / 10;
+  const y = h / 2;
+  const map = palette(groups);
+  c.clearRect(0, 0, w, h);
+  segment(c, [[28, y], [w - 28, y]], muted, 2);
+  for (const sample of lecture.line) {
+    const value = sample.values[0];
+    const color = map.get(sample.label);
+    dot(c, x(value), y, color);
+    text(c, sample.label, x(value), y - 10, {color, align: "center", size: 14});
+    text(c, value, x(value), y + 22, {color: muted, align: "center", size: 14});
+  }
+}
+
+function matrixTable(target, stage, maskMinimum = false) {
+  const table = node("table", undefined, "matrix");
+  const size = stage.groups.length;
+  table.append(node("caption", `${size} × ${size} distance matrix`));
+  const header = node("tr");
+  header.append(node("th", ""));
+  stage.groups.forEach(group => {
+    const cell = node("th", group.label);
+    cell.scope = "col";
+    header.append(cell);
+  });
+  const head = node("thead");
+  head.append(header);
+  table.append(head);
+  const body = node("tbody");
+  stage.matrix.forEach((values, i) => {
+    const row = node("tr");
+    const label = node("th", stage.groups[i].label);
+    label.scope = "row";
+    row.append(label);
+    values.forEach((value, j) => {
+      const minimum = stage.next && ((i === stage.next.i && j === stage.next.j) || (j === stage.next.i && i === stage.next.j));
+      const updated = stage.created && i !== j && [stage.groups[i], stage.groups[j]].includes(stage.created);
+      const displayed = value === null ? "—" : minimum && maskMinimum ? "?" : format(value);
+      const cell = node("td", displayed, minimum ? "minimum" : updated ? "updated" : "");
+      if (minimum && !maskMinimum) cell.setAttribute("aria-label", `Smallest active distance: ${format(value)}`);
+      row.append(cell);
+    });
+    body.append(row);
+  });
+  table.append(body);
+  target.replaceChildren(table);
+}
+
+function tree(plot, stage, root, limit, cut, revealed, reversed) {
+  const {context: c, width: w, height: h} = plot;
+  const left = 43;
+  const base = h - 40;
+  const max = Math.max(root.height, cut ?? 0, 1);
+  const y = height => base - height / max * (base - 20);
+  const slots = new Map();
+  const leaves = [];
+  function visit(branch) {
+    if (!branch.left) leaves.push(branch.label);
+    else {
+      visit(reversed ? branch.right : branch.left);
+      visit(reversed ? branch.left : branch.right);
+    }
+  }
+  visit(root);
+  leaves.forEach((label, index) => slots.set(label, left + 24 + index * (w - left - 49) / Math.max(1, leaves.length - 1)));
+  c.clearRect(0, 0, w, h);
+  segment(c, [[left, 15], [left, base], [w - 10, base]], muted, 1.5);
+  for (const value of [...new Set([0, ...limit])].sort((a, b) => a - b)) {
+    if (value > max) continue;
+    segment(c, [[left - 4, y(value)], [w - 10, y(value)]], grid, 1);
+    text(c, format(value), left - 7, y(value) + 4, {align: "right", size: 12});
+  }
+  const groups = cut !== undefined && revealed ? cutTree(root, cut) : stage.groups;
+  const map = palette(groups);
+  function branch(node) {
+    if (!node.left) return slots.get(node.label);
+    const a = branch(node.left);
+    const b = branch(node.right);
+    segment(c, [[a, y(node.left.height)], [a, y(node.height)], [b, y(node.height)], [b, y(node.right.height)]], ink, 2.4);
+    return (a + b) / 2;
+  }
+  stage.groups.forEach(branch);
+  for (const label of leaves) {
+    text(c, label, slots.get(label), base + 23, {align: "center", color: cut !== undefined && !revealed ? ink : map.get(label), size: 14});
+  }
+  if (cut !== undefined) segment(c, [[left, y(cut)], [w - 10, y(cut)]], "#ae4734", 2, [7, 5]);
+  plot.drawing.setAttribute("aria-label", cut === undefined
+    ? `Dendrogram at ${stage.groups.length} active clusters`
+    : `Dendrogram with a cut at height ${format(cut)}`);
+}
+
+function hcaFigure(container, type) {
+  const transfer = type === "transfer";
+  const isCut = ["cut3", "cut5", "rotation"].includes(type);
+  const initial = {start: 0, first: 1, linkage: 1, build: 0, last: 3};
+  let step = initial[type] ?? (transfer ? 0 : 4);
+  let method = "complete";
+  let transformed = false;
+  let revealed = false;
+  let reversed = false;
+  let cut = type === "cut5" ? 5 : 3;
+  const controls = node("div", undefined, "controls");
+  const status = node("p", undefined, "announce");
+  status.setAttribute("aria-live", "polite");
+  const top = node("div", undefined, "figure number-line");
+  const overview = canvas(top, transfer ? "Water samples in two dimensions" : "Five samples on a number line",
+    transfer ? 440 : 640, transfer ? 285 : 65);
+  const gridBox = node("div", undefined, "diagram-grid");
+  const table = node("div", undefined, "table-wrap");
+  const treeFrame = node("div", undefined, "figure");
+  const dendrogram = canvas(treeFrame, "Dendrogram", 390, 285);
+  if (transfer) {
+    const matrixDetails = node("details");
+    matrixDetails.append(node("summary", "Show distance matrix"), table);
+    gridBox.classList.add("transfer-grid");
+    gridBox.append(top, treeFrame);
+    container.append(controls, gridBox, status, matrixDetails);
+  } else {
+    gridBox.append(table, treeFrame);
+    container.append(controls, top, gridBox, status);
+  }
+  let back;
+  let forward;
+  let reveal;
+  if (["linkage", "build"].includes(type)) {
+    choice(controls, "Linkage", [["complete", "Complete"], ["single", "Single"]], method, value => {
+      method = value;
+      step = initial[type];
+      update();
+    });
+  }
+  if (transfer) {
+    choice(controls, "Features", [["raw", "Raw concentrations"], ["standard", "Standardised"]], "raw", value => {
+      transformed = value === "standard";
+      step = 0;
+      update();
+    });
+  }
+  if (["build", "last", "transfer"].includes(type)) {
+    back = button("Previous merge", () => { step -= 1; update(); });
+    forward = button("Next merge", () => { step += 1; update(); });
+    controls.append(back, forward);
+    if (transfer) controls.append(button("Show two groups", () => { step = lecture.water.length - 2; update(); }));
+  }
+  if (isCut) {
+    const label = node("label", "Cut height ");
+    const range = node("input");
+    range.type = "range";
+    range.min = 0;
+    range.max = 10.5;
+    range.step = 0.1;
+    range.value = cut;
+    range.addEventListener("input", () => { cut = Number(range.value); update(); });
+    label.append(range);
+    reveal = button("Show groups", () => { revealed = !revealed; update(); });
+    controls.append(label, reveal);
+    if (type === "rotation") controls.append(button("Rotate branches", () => { reversed = !reversed; update(); }));
+    table.hidden = true;
+    gridBox.style.gridTemplateColumns = "minmax(0, 1fr)";
+  }
+  function update() {
+    const points = transfer ? (transformed ? waterZ : lecture.water) : lecture.line;
+    const stages = hierarchy(points, method);
+    const stage = stages[step];
+    const root = stages.at(-1).created;
+    const active = isCut && revealed ? cutTree(root, cut) : stage.groups;
+    if (transfer) {
+      scatter(overview, points, { ...waterOptions(transformed ? "standard" : "raw"), groupColors: palette(active) });
+    } else {
+      numberLine(overview, isCut && !revealed ? stages[0].groups : active);
+    }
+    if (!isCut) matrixTable(table, stage, type === "last" && step === 3);
+    const heights = transfer ? [root.height / 2, root.height] : [2, 4, 6, 8, 10];
+    tree(dendrogram, stage, root, heights, isCut ? cut : undefined, revealed, reversed);
+    if (back) back.disabled = step === 0;
+    if (forward) forward.disabled = step === stages.length - 1;
+    if (reveal) reveal.textContent = revealed ? "Hide groups" : "Show groups";
+    if (isCut) {
+      status.textContent = `Cut at ${format(cut)}${revealed ? ` · ${active.length} groups: ${active.map(group => group.label).join(" / ")}.` : " · Trace the branches before revealing."}`;
+    } else if (type === "first" || type === "linkage") {
+      status.textContent = type === "first" ? "A–C = 4 and B–C = 3. Which value should go into the new matrix?"
+        : `AB–C = ${method === "complete" ? 4 : 3} under ${method} linkage. Updated distances have a violet background.`;
+    } else if (type === "last" && step === 3) {
+      status.textContent = "Two groups remain. Use the farthest cross-cluster pair to verify the matrix entry.";
+    } else {
+      status.textContent = stage.created
+        ? `Merged ${stage.created.left.label} and ${stage.created.right.label} at height ${format(stage.created.height)}. ${stage.groups.length} active groups.`
+        : `${stage.groups.length} active groups. The highlighted entries mark the next pair.`;
+    }
+  }
+  update();
+}
+
+const hcaVisuals = new Set(["start", "first", "linkage", "build", "last", "cut3", "cut5", "rotation", "transfer"]);
+const metricVisuals = new Set(["metrics", "manhattan", "euclidean", "minkowski"]);
+
+function render(index) {
+  const entry = lecture.slides[index];
+  const slide = node("article", undefined, `slide ${entry.visual}`);
+  const title = node("h1", entry.title);
+  title.tabIndex = -1;
+  slide.append(node("p", entry.section, "section"), title);
+  const content = node("div", undefined, hcaVisuals.has(entry.visual) ? "content hca" : "content");
+  const prose = node("div", undefined, "prose");
+  entry.body.split("\n").forEach(line => prose.append(node("p", line)));
+  if (entry.legend) {
+    const legend = node("details");
+    legend.append(node("summary", "Symbols and conventions"), node("p", entry.legend));
+    prose.append(legend);
+  }
+  if (entry.source) {
+    const source = node("a", "Method reference", "source");
+    source.href = entry.source;
+    source.target = "_blank";
+    source.rel = "noopener noreferrer";
+    prose.append(source);
+  }
+  const notes = node("details");
+  notes.append(node("summary", "Teaching notes"), node("p", entry.notes));
+  prose.append(notes);
+  content.append(prose);
+  if (!["cover", "recap"].includes(entry.visual)) {
+    const visual = node("section", undefined, "visual");
+    visual.setAttribute("aria-label", "Interactive illustration");
+    content.append(visual);
+    if (metricVisuals.has(entry.visual)) metricFigure(visual, entry.visual);
+    else if (entry.visual === "profiles") profileFigure(visual);
+    else if (entry.visual === "water" || entry.visual === "scaling") waterFigure(visual, entry.visual === "scaling");
+    else if (hcaVisuals.has(entry.visual)) hcaFigure(visual, entry.visual);
+  }
+  slide.append(content);
+  deck.replaceChildren(slide);
+  jump.value = String(index);
+  previous.disabled = index === 0;
+  next.disabled = index === lecture.slides.length - 1;
+  counter.textContent = `Slide ${index + 1} of ${lecture.slides.length}`;
+  window.scrollTo(0, 0);
+}
+
+let current = 0;
+function readHash() {
+  const requested = Number(location.hash.replace("#", ""));
+  current = Number.isInteger(requested) && requested > 0 && requested <= lecture.slides.length ? requested - 1 : 0;
+  render(current);
+}
+function go(index) {
+  if (index >= 0 && index < lecture.slides.length) location.hash = String(index + 1);
+}
+lecture.slides.forEach((slide, index) => {
+  const option = node("option", `${index + 1}. ${slide.title}`);
+  option.value = String(index);
+  jump.append(option);
+});
+jump.addEventListener("change", () => go(Number(jump.value)));
+previous.addEventListener("click", () => go(current - 1));
+next.addEventListener("click", () => go(current + 1));
+window.addEventListener("hashchange", readHash);
+document.addEventListener("keydown", event => {
+  if (event.ctrlKey || event.altKey || event.metaKey || event.target.closest("input, select, button, summary, a")) return;
+  if (["ArrowRight", "PageDown", " "].includes(event.key)) { event.preventDefault(); go(current + 1); }
+  if (["ArrowLeft", "PageUp"].includes(event.key)) { event.preventDefault(); go(current - 1); }
+});
+const full = document.querySelector("#fullscreen");
+full.hidden = !document.fullscreenEnabled;
+full.addEventListener("click", async () => {
+  if (document.fullscreenElement) await document.exitFullscreen();
+  else await document.documentElement.requestFullscreen();
+});
+document.addEventListener("fullscreenchange", () => {
+  full.textContent = document.fullscreenElement ? "Exit full screen" : "Full screen";
+});
+readHash();
