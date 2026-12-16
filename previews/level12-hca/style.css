@@ -65,11 +65,11 @@ h1 {
   border-left: 4px solid var(--pcd-accent);
   border-radius: 9px;
 }
-.reveal .lead.prose { padding: .8em .72em; font-size: clamp(17px, min(1.58vw, 2.7vh), 29px); line-height: 1.3; }
+.reveal .lead.prose { container-type: inline-size; padding: .8em .72em; font-size: clamp(17px, min(1.58vw, 2.7vh), 29px); line-height: 1.3; }
 .prose .teaching-points { margin: 0; }
 .prose .teaching-points li:first-child { margin-top: 0; }
 .prose .teaching-points li:last-child { margin-bottom: 0; }
-.prose .math-display { min-width: 0; overflow-x: auto; font-size: .9em; }
+.prose .math-display { min-width: 0; overflow-x: auto; font-size: clamp(.68em, 6cqi, .9em); }
 .prose .math-display .katex-display { margin: .15em 0 .65em; }
 .prose details { margin-top: .65em; font-size: .85em; }
 .prose details p { margin: .55em 0 0; }
