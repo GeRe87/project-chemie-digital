@@ -131,17 +131,6 @@ canvas { display: block; width: 100%; height: auto; }
 .table-wrap { min-width: 0; overflow-x: auto; }
 .slide .scene-references { align-self: flex-start; margin-top: .75rem; }
 .slide .reference-link { display: inline-block; padding: .25rem .45rem; font-weight: 700; }
-#teaching-notes {
-  width: min(36rem, calc(100vw - 2rem));
-  padding: clamp(1rem, 3vw, 1.7rem);
-  border: 1px solid var(--pcd-border);
-  border-radius: .45rem;
-  color: var(--pcd-foreground);
-  background: var(--pcd-surface-strong);
-}
-#teaching-notes::backdrop { background: rgb(5 8 16 / 58%); }
-#teaching-notes h2 { margin: 0; color: var(--pcd-accent); }
-#teaching-notes p { line-height: 1.45; white-space: pre-line; }
 .cover { justify-content: center; }
 .cover h1 { font-size: clamp(37px, min(6vw, 10vh), 98px); margin-bottom: 0; }
 .recap .content { grid-template-columns: minmax(0, 54rem); }
@@ -153,7 +142,7 @@ canvas { display: block; width: 100%; height: auto; }
   pointer-events: none;
 }
 .navigation > :not(.sr-only) { pointer-events: auto; }
-.navigation select { margin-left: auto; max-width: min(30vw, 18rem); }
+
 .overworld { font-size: .96rem; text-decoration: none; white-space: nowrap; }
 .navigation :is(#back, #forward) {
   display: grid; place-items: center;
@@ -162,6 +151,7 @@ canvas { display: block; width: 100%; height: auto; }
   color: var(--pcd-accent);
 }
 .navigation :is(#back, #forward) span { width: 1.15rem; height: 1.15rem; border-right: 4px solid; border-top: 4px solid; transform: rotate(45deg); }
+.navigation #back { margin-inline-start: auto; }
 .navigation #back span { transform: rotate(-135deg); }
 .progress {
   position: fixed; bottom: 0; left: 0; height: 3px;
@@ -174,19 +164,15 @@ canvas { display: block; width: 100%; height: auto; }
   :root { --frame-side: 12px; --frame-top: 44px; --frame-bottom: 56px; }
   .content, .hca { grid-template-columns: 1fr; align-content: start; gap: .9rem; }
   .tools { grid-auto-flow: column; }
-  .navigation { background: var(--pcd-surface-strong); border: 1px solid var(--pcd-border); border-radius: .4rem; padding: .15rem; }
-  .navigation select { max-width: min(35vw, 14rem); }
 }
 @media (max-width: 510px) {
   .diagram-grid { grid-template-columns: 1fr; }
-  .navigation select { flex: 1; min-width: 0; font-size: .85rem; }
-  #open-notes { font-size: .82rem; padding-inline: .35rem; }
   .navigation { gap: .2rem; }
   .overworld { font-size: .82rem; padding-inline: .35rem; }
 }
 @media (prefers-reduced-motion: reduce) { .progress { transition: none; } }
 @media print {
-  .course-background, .tools, .navigation, .progress, .controls, details, #teaching-notes { display: none; }
+  .course-background, .tools, .navigation, .progress, .controls, details { display: none; }
   #deck { margin: 0; }
   .slide { min-height: 0; box-shadow: none; }
 }

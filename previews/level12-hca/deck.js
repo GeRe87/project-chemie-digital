@@ -3,16 +3,11 @@ import { createTeachingCategory } from "./teaching-category.mjs";
 import { closestPair, cutTree, hierarchy, minkowski, standardise } from "./hca.js";
 
 const deck = document.querySelector("#deck");
-const jump = document.querySelector("#jump");
 const previous = document.querySelector("#back");
 const next = document.querySelector("#forward");
 const counter = document.querySelector("#counter");
 const themeButton = document.querySelector("#theme");
 const progress = document.querySelector(".progress");
-const notes = document.querySelector("#teaching-notes");
-const notesText = document.querySelector("#notes-text");
-document.querySelector("#open-notes").addEventListener("click", () => notes.showModal());
-
 const series = ["--pcd-accent", "--pcd-chart-series-2", "--pcd-chart-series-4",
   "--pcd-chart-series-3", "--pcd-marker-statement", "--pcd-marker-neutral"];
 let colors, ink, muted, grid;
@@ -454,9 +449,6 @@ function render(index) {
   title.tabIndex = -1;
   slide.append(title);
   slide.append(createTeachingCategory(document, entry.category, entry.categoryLabel));
-  notesText.textContent = entry.visual === "cover"
-    ? `Level 12 · ${entry.section} · ${entry.body.split("\n").at(-1)}\n\n${entry.notes}`
-    : entry.notes;
 
   redraw = undefined;
   if (entry.visual !== "cover") {
@@ -488,7 +480,7 @@ function render(index) {
     }
     slide.append(content);
     if (entry.source) {
-      const source = node("a", "Method reference ↗", "reference-link");
+      const source = node("a", "NIST Dataplot ↗", "reference-link");
       source.href = entry.source;
       source.target = "_blank";
       source.rel = "noopener noreferrer";
@@ -498,7 +490,6 @@ function render(index) {
     }
   }
   deck.replaceChildren(slide);
-  jump.value = String(index);
   previous.disabled = index === 0;
   next.disabled = index === lecture.slides.length - 1;
   counter.textContent = `Slide ${index + 1} of ${lecture.slides.length}`;
@@ -515,17 +506,11 @@ function readHash() {
 function go(index) {
   if (index >= 0 && index < lecture.slides.length) location.hash = String(index + 1);
 }
-lecture.slides.forEach((slide, index) => {
-  const option = node("option", `${index + 1}. ${slide.title}`);
-  option.value = String(index);
-  jump.append(option);
-});
-jump.addEventListener("change", () => go(Number(jump.value)));
 previous.addEventListener("click", () => go(current - 1));
 next.addEventListener("click", () => go(current + 1));
 window.addEventListener("hashchange", readHash);
 document.addEventListener("keydown", event => {
-  if (notes.open || event.ctrlKey || event.altKey || event.metaKey || event.target.closest("input, select, button, summary, a")) return;
+  if (event.ctrlKey || event.altKey || event.metaKey || event.target.closest("input, select, button, summary, a")) return;
   if (["ArrowRight", "PageDown", " "].includes(event.key)) { event.preventDefault(); go(current + 1); }
   if (["ArrowLeft", "PageUp"].includes(event.key)) { event.preventDefault(); go(current - 1); }
 });

@@ -43,7 +43,7 @@ export default {
       "body": "A = (0, 0), B = (4, 4)\n|4 − 0| + |4 − 0| = 8\nWhich is closer to A by this rule, B or C = (6, 0)?",
       "legend": "A, B and C denote sample points in a two-feature space. Each ordered pair gives the two feature values. Vertical bars mean absolute value. Coordinates are in illustrative feature units.",
       "notes": "11–15 min. Ask students to compute the distance from A to C before switching the selected pair. It is 6, so Manhattan places C closer.",
-      "source": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/dist.html",
+      "source": "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/mandis.htm",
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "position": 4
@@ -55,7 +55,7 @@ export default {
       "body": "A = (0, 0), B = (4, 4)\n√(4² + 4²) = √32 ≈ 5.66\nFrom A to C the straight-line distance is 6. Which sample is closer now?",
       "legend": "A, B and C are sample points. The squared terms are the squared differences in the two feature coordinates. √ is the positive square root. Coordinates are in illustrative feature units.",
       "notes": "15–19 min. Ask students to predict whether the nearest neighbour changes before showing the distances. Use the same coordinates on both slides.",
-      "source": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/dist.html",
+      "source": "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/eucldist.htm",
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "position": 5
@@ -67,7 +67,7 @@ export default {
       "body": "dₚ(x, y) = (Σᵢ |xᵢ − yᵢ|ᵖ)¹⁄ᵖ\nSet p = 1 for Manhattan and p = 2 for Euclidean. Try p = 3 and compare both neighbours of A.",
       "legend": "x and y are sample vectors. xᵢ and yᵢ are their values for feature i. Σᵢ sums over all features, vertical bars give absolute differences, and p ≥ 1 is the exponent. The outer power 1/p takes the p-th root. dₚ is the resulting distance in the illustrative feature units.",
       "notes": "19–22 min. Let students calculate or estimate p = 3. Discuss how larger p gives greater weight to the largest coordinate difference.",
-      "source": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/dist.html",
+      "source": "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/minkdist.htm",
       "category": "cd:DerivationSlide",
       "categoryLabel": "Derivation",
       "position": 6
@@ -77,9 +77,9 @@ export default {
       "section": "Distances",
       "visual": "profiles",
       "body": "Compare profiles A and B across four wavelength channels. B has twice A’s signal at every channel.\nPearson dissimilarity is 1 − r. A and B have r = 1, so their dissimilarity is zero. Compare A and C next.",
-      "legend": "r is the Pearson correlation across corresponding channels. The maximum possible r is +1, the minimum is −1. 1 − r is unitless and is undefined for a constant profile. Signal is shown in arbitrary units.",
+      "legend": "r is the Pearson correlation across corresponding channels. The maximum possible r is +1, the minimum is −1. 1 − r is unitless and is undefined for a constant profile. NIST Dataplot reports half of the dissimilarity used here. Both conventions rank the pairs in the same order. Signal is shown in arbitrary units.",
       "notes": "22–27 min. Discuss whether absolute signal or shape is relevant to the chemical question. C reverses A’s profile around a constant, so their correlation is −1 and the dissimilarity is 2. B and A are distinct in signal magnitude.",
-      "source": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.distance.correlation.html",
+      "source": "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/pear_dis.htm",
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "position": 7
@@ -115,7 +115,7 @@ export default {
       "body": "A and B merge at distance 1.\nNow AB has two members. How far is the new cluster AB from C?",
       "legend": "",
       "notes": "35–40 min. Point to the joined labels, the highlighted candidate distances and the branch at height 1. Let pairs of students propose a rule before introducing the names.",
-      "source": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/hclust.html",
+      "source": "https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "position": 10
@@ -127,7 +127,7 @@ export default {
       "body": "From AB to C, the sample distances are 4 and 3.\nSingle linkage uses the nearest pair and gives 3. Complete linkage uses the farthest pair and gives 4.\nApply the chosen rule to every pair of active clusters.",
       "legend": "",
       "notes": "40–45 min. Ask how the rule generalises when both clusters contain multiple samples. Use the selected row to compare both linkage distances.",
-      "source": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/hclust.html",
+      "source": "https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
       "category": "cd:DerivationSlide",
       "categoryLabel": "Derivation",
       "position": 11
@@ -139,7 +139,7 @@ export default {
       "body": "Predict the next merge from the highlighted minimum. Then advance one step.\nWatch the new row and column in the matrix and the branch at the same distance in the tree.",
       "legend": "",
       "notes": "45–54 min. Let the class call the next pair and its height for each step. Finish complete linkage, then reset and replay single linkage to compare the heights. Discuss why the vertical coordinate carries the merge information.",
-      "source": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/hclust.html",
+      "source": "https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
       "category": "cd:ExplorationSlide",
       "categoryLabel": "Exploration",
       "position": 12
