@@ -74,7 +74,6 @@ h1 {
 .prose details { margin-top: .65em; font-size: .85em; }
 .prose details p { margin: .55em 0 0; }
 details summary { cursor: pointer; font-weight: 700; }
-.illustrated-notes { display: grid; gap: clamp(.85rem, 2.4vh, 1.5rem); min-width: 0; }
 .slide-illustration {
   display: block;
   width: 100%;
@@ -244,8 +243,6 @@ canvas { display: block; width: 100%; height: auto; }
   :root { --frame-side: 12px; --frame-top: 44px; --frame-bottom: 56px; }
   .content, .hca { grid-template-columns: 1fr; align-content: start; gap: .9rem; }
   .tools { grid-auto-flow: column; }
-  .illustrated-notes { display: contents; }
-  .illustrated-notes > .slide-illustration { grid-row: 3; }
   .recap .slide-illustration { height: 12rem; }
 }
 @media (max-width: 510px) {

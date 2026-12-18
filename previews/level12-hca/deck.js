@@ -758,6 +758,7 @@ function render(index) {
       if (entry.visual === "recap") {
         content.append(prose, illustration);
       } else {
+        content.dataset.compositionProfile = "illustrated-table";
         const notes = node("div", undefined, "illustrated-notes");
         notes.append(prose, illustration);
         content.append(notes);
