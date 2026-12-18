@@ -207,6 +207,10 @@ export default {
       "body": "Repeat the same panel on the same samples. Each round gives a new sample-by-variable matrix.\nKeep the matrices as layers. Each value is indexed by sample, variable and round.",
       "notes": "42–44 min. Point to the three labelled layers and count 10 × 7 × 3. Only the first layer represents the measurements seen so far.",
       "source": "",
+      "illustration": {
+        "file": "measurement-cube.svg",
+        "alt": "Three sample-by-variable matrices stack into a data cube with 10 samples, 7 variables and 3 measurement rounds."
+      },
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "data-cube",
@@ -216,8 +220,8 @@ export default {
       "title": "Data tensor. Keep the axes that describe the object",
       "section": "Organising data",
       "visual": "image-tensor",
-      "body": "A colour image stores red, green and blue values at each pixel. To locate one number, pick a row, column and channel.\nA tensor is a multidimensional array. In a collection of same-size images, add a fourth axis for the image.",
-      "notes": "44–46 min. Select a pixel and inspect its three values. Switch between channels and track the same position. Then return to data with one row per sample for the first clustering example.",
+      "body": "One RGB image is also a data cube. Three axes locate a value: row, column and colour channel.\nStack images of the same size and add an image axis. Now there are four axes. Tensor is the general term for arrays like these.",
+      "notes": "44–46 min. Connect the image cube to the measurement cube. Select a pixel and follow it across channels. Explain that cube describes the three axes even when their lengths differ. Then return to data with one row per sample for the first clustering example.",
       "source": "",
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",

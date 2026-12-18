@@ -150,13 +150,13 @@ canvas { display: block; width: 100%; height: auto; }
 .water-table-wrap { max-width: 100%; overflow-x: auto; }
 .water-table-wrap th, .water-table-wrap td { padding-block: clamp(.24rem, .57vh, .45rem); font-size: clamp(.82rem, 1.45vw, 1.18rem); }
 .seven-features .water-table-wrap th, .sample-table .water-table-wrap th { overflow-wrap: anywhere; }
-.site-summary, .cube-layers {
+.site-summary {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: .55rem;
   margin-bottom: .65rem;
 }
-.site-summary .figure, .cube-layer { display: grid; gap: .3rem; text-align: center; }
+.site-summary .figure { display: grid; gap: .3rem; text-align: center; }
 .site-summary .figure {
   border-block-start: 4px solid var(--site-color);
   background: color-mix(in srgb, var(--site-color) 20%, var(--pcd-surface-strong));
@@ -165,24 +165,10 @@ canvas { display: block; width: 100%; height: auto; }
 .site-summary .figure:nth-child(1) { --site-color: var(--pcd-chart-series-1); }
 .site-summary .figure:nth-child(2) { --site-color: var(--pcd-chart-series-2); }
 .site-summary .figure:nth-child(3) { --site-color: var(--pcd-chart-series-3); }
-.cube-grid {
-  display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
-  gap: 2px;
-  margin-block: .4rem;
-}
-.cube-grid span {
-  aspect-ratio: 1.65;
-  background: color-mix(in srgb, var(--pcd-accent) 32%, var(--pcd-surface-strong));
-}
-.cube-layer:nth-child(2) .cube-grid span {
-  background: color-mix(in srgb, var(--pcd-chart-series-2) 32%, var(--pcd-surface-strong));
-}
-.cube-layer:nth-child(3) .cube-grid span {
-  background: color-mix(in srgb, var(--pcd-chart-series-3) 36%, var(--pcd-surface-strong));
-}
+.cube-figure { margin: 0; }
+.cube-figure .slide-illustration { height: min(57vh, 29rem); }
 @media (max-width: 510px) {
-  .site-summary .figure, .cube-layer { font-size: .75rem; overflow-wrap: anywhere; }
+  .site-summary .figure { font-size: .75rem; overflow-wrap: anywhere; }
   .anova .teaching-table th, .anova .teaching-table td { font-size: .73rem; padding-inline: .2rem; }
 }
 .pixel-figure { padding: clamp(.65rem, 2vh, 1.1rem); }

@@ -387,19 +387,6 @@ function nitrateTukeyFigure(container) {
   return update;
 }
 
-function dataCubeFigure(container) {
-  const cube = node("div", undefined, "cube-layers");
-  for (let round = 1; round <= 3; round += 1) {
-    const layer = node("div", undefined, "figure cube-layer");
-    const grid = node("div", undefined, "cube-grid");
-    grid.setAttribute("aria-hidden", "true");
-    for (let i = 0; i < 70; i += 1) grid.append(node("span"));
-    layer.append(node("strong", `Round ${round}`), grid, node("span", "10 samples × 7 variables"));
-    cube.append(layer);
-  }
-  container.append(cube, node("p", "Data cube shape · 10 samples × 7 variables × 3 rounds", "announce"));
-}
-
 function waterDistanceMatrixFigure(container) {
   const samples = water.slice(0, 4);
   const labels = samples.map(sample => sample.label);
@@ -751,12 +738,15 @@ function render(index) {
       legend.append(node("summary", "Symbols and conventions"), appendMathText(node("p"), entry.legend));
       prose.append(legend);
     }
+    let illustration;
     if (entry.illustration) {
-      const illustration = node("img", undefined, "slide-illustration");
+      illustration = node("img", undefined, "slide-illustration");
       illustration.src = "./illustrations/" + entry.illustration.file;
       illustration.alt = entry.illustration.alt;
       if (entry.visual === "recap") {
         content.append(prose, illustration);
+      } else if (entry.visual === "data-cube") {
+        content.append(prose);
       } else {
         content.dataset.compositionProfile = "illustrated-table";
         const notes = node("div", undefined, "illustrated-notes");
@@ -768,14 +758,18 @@ function render(index) {
     }
     if (entry.visual !== "recap") {
       const visual = node("section", undefined, "visual");
-      visual.setAttribute("aria-label", "Interactive illustration");
+      visual.setAttribute("aria-label", entry.visual === "data-cube" ? "Data cube diagram" : "Interactive illustration");
       content.append(visual);
       if (metricVisuals.has(entry.visual)) redraw = metricFigure(visual, entry.visual);
       else if (["nitrate", "seven-features", "sample-table"].includes(entry.visual)) sampleTableFigure(visual, entry.visual);
       else if (entry.visual === "anova") nitrateAnovaFigure(visual);
       else if (entry.visual === "tukey") redraw = nitrateTukeyFigure(visual);
       else if (entry.visual === "distance-matrix") waterDistanceMatrixFigure(visual);
-      else if (entry.visual === "data-cube") dataCubeFigure(visual);
+      else if (entry.visual === "data-cube") {
+        const figure = node("figure", undefined, "figure cube-figure");
+        figure.append(illustration);
+        visual.append(figure);
+      }
       else if (entry.visual === "image-tensor") imageTensorFigure(visual);
       else if (entry.visual === "similarity") similarityFigure(visual);
       else if (entry.visual === "profiles") redraw = profileFigure(visual);

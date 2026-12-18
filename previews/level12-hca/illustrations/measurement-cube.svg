@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370">
+  <style>
+    .dimension { fill: #503c32; }
+    .dimension-line { stroke: #765447; }
+    @media (prefers-color-scheme: dark) {
+      .dimension { fill: #f3deca; }
+      .dimension-line { stroke: #d7ad95; }
+    }
+  </style>
+  <g stroke="#6b4b42" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M115 112h278l120-84H235Z" fill="#ecaf93"/>
+    <path d="M393 112l120-84v184l-120 84Z" fill="#83b9b0"/>
+    <path d="M115 112h278v184H115Z" fill="#ead1b4"/>
+  </g>
+  <g fill="none" stroke="#754f42" stroke-width="1" opacity=".58">
+    <path d="M154.714 112v184 M194.429 112v184 M234.143 112v184 M273.857 112v184 M313.571 112v184 M353.286 112v184 M115 130.4h278 M115 148.8h278 M115 167.2h278 M115 185.6h278 M115 204h278 M115 222.4h278 M115 240.8h278 M115 259.2h278 M115 277.6h278"/>
+    <path d="M154.714 112l120 -84 M194.429 112l120 -84 M234.143 112l120 -84 M273.857 112l120 -84 M313.571 112l120 -84 M353.286 112l120 -84"/>
+    <path d="M393 130.4l120 -84 M393 148.8l120 -84 M393 167.2l120 -84 M393 185.6l120 -84 M393 204l120 -84 M393 222.4l120 -84 M393 240.8l120 -84 M393 259.2l120 -84 M393 277.6l120 -84"/>
+  </g>
+  <g fill="none" stroke="#723d35" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M155 84h278v184 M195 56h278v184"/>
+  </g>
+  <g class="dimension-line" fill="none" stroke-width="2" stroke-linecap="round">
+    <path d="M99 117V291m-5-174h10m-10 174h10"/>
+    <path d="M120 314H388m-268-5v10m268-10v10"/>
+    <path d="m407 310 120-84m-123 79 6 10m114-94 6 10"/>
+  </g>
+  <g class="dimension" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="21" text-anchor="middle">
+    <text x="77" y="205" transform="rotate(-90 77 205)">10 samples</text>
+    <text x="254" y="344">7 variables</text>
+    <text x="501" y="288" transform="rotate(-35 501 288)">3 rounds</text>
+  </g>
+</svg>
