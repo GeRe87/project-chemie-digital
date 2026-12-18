@@ -1,8 +1,17 @@
+.reveal {
+  --lecture-panel-radius: 9px;
+}
+
+/* Clip the outer edge, including the caption, without changing the table grid. */
+.reveal table:is(.data-table, .matrix, [data-component-kind="data-surface"]):not([data-table-excerpt]) {
+  border-radius: var(--lecture-panel-radius);
+  clip-path: inset(0 round var(--lecture-panel-radius));
+}
+
 /* A note and illustration form one column. The evidence table is its peer. */
 [data-composition-profile="illustrated-table"] {
   --lecture-column-gap: clamp(1rem, 3.1vw, 4rem);
   --lecture-stack-gap: clamp(.65rem, 1.65vh, 1rem);
-  --lecture-panel-radius: 9px;
 }
 
 [data-composition-profile="illustrated-table"] > :is(.illustrated-notes, [data-composition-region-container="primary"]) {
