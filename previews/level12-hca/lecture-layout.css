@@ -2,10 +2,44 @@
   --lecture-panel-radius: 9px;
 }
 
-/* Clip the outer edge, including the caption, without changing the table grid. */
+/* Each band rounds over the colour of the band above it. Keep collapsed cell borders. */
 .reveal table:is(.data-table, .matrix, [data-component-kind="data-surface"]):not([data-table-excerpt]) {
-  border-radius: var(--lecture-panel-radius);
-  clip-path: inset(0 round var(--lecture-panel-radius));
+  --lecture-table-radius: 16px;
+  --lecture-table-outer-top: var(--lecture-table-radius);
+  clip-path: inset(0 round var(--lecture-table-outer-top) var(--lecture-table-outer-top)
+    var(--lecture-table-radius) var(--lecture-table-radius));
+
+  &:has(> caption) { --lecture-table-outer-top: 0px; }
+
+  > caption {
+    border-start-start-radius: var(--lecture-table-radius);
+    border-start-end-radius: var(--lecture-table-radius);
+  }
+
+  &:has(> caption) > thead > tr:first-child {
+    --lecture-band-underlay: var(--lecture-caption, var(--pcd-accent));
+  }
+
+  &:has(> thead) > tbody:first-of-type > tr:first-child {
+    --lecture-band-underlay: var(--pcd-table-header, var(--pcd-accent));
+  }
+
+  > :is(thead, tbody:first-of-type) > tr:first-child {
+    background-image:
+      radial-gradient(circle at bottom right, transparent calc(var(--lecture-table-radius) - .5px),
+        var(--lecture-band-underlay, transparent) var(--lecture-table-radius)),
+      radial-gradient(circle at bottom left, transparent calc(var(--lecture-table-radius) - .5px),
+        var(--lecture-band-underlay, transparent) var(--lecture-table-radius));
+    background-position: top left, top right;
+    background-repeat: no-repeat;
+    background-size: var(--lecture-table-radius) var(--lecture-table-radius);
+
+    > :nth-child(1 of :is(th, td):not([hidden])) { --lecture-cell-left: var(--lecture-table-radius); }
+    > :nth-last-child(1 of :is(th, td):not([hidden])) { --lecture-cell-right: var(--lecture-table-radius); }
+    > :is(:nth-child(1 of :is(th, td):not([hidden])), :nth-last-child(1 of :is(th, td):not([hidden]))) {
+      clip-path: inset(0 round var(--lecture-cell-left, 0px) var(--lecture-cell-right, 0px) 0 0);
+    }
+  }
 }
 
 /* A note and illustration form one column. The evidence table is its peer. */
