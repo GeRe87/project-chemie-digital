@@ -1,76 +1,87 @@
 @media screen {
-  /* Five accent families. Each mode sets its own text and surface tones. */
+  /* Reference palette: cream, greige, terracotta, petrol and brick. */
   body[data-lecture-palette][data-presentation-readability][data-presentation-theme="light"] {
-    --lecture-indigo: #404baf;
-    --lecture-violet: #714aa8;
-    --lecture-teal: #08796a;
-    --lecture-amber: #9b5506;
-    --lecture-coral: #aa405d;
-    --pcd-surface: #f5f5fa;
-    --pcd-surface-strong: #fff;
-    --pcd-accent-foreground: #fff;
-    --pcd-table-header: #4653a9;
-    --lecture-caption: #684897;
-    --pcd-positive-sign-fill: #80dbc8;
-    --pcd-negative-sign-fill: #f3c384;
-    --lecture-chart-surface: #f4f4fc;
-    --pcd-chart-axis: #4a5272;
-    --pcd-chart-text: #242a43;
+    --lecture-brick: #8c3030;
+    --lecture-greige: #63584b;
+    --lecture-divider: #b2a897;
+    --lecture-teal: #116c6d;
+    --lecture-cream: #785529;
+    --lecture-terracotta: #9c4127;
+    --pcd-surface: #eae2d8;
+    --pcd-surface-strong: #fbf6ed;
+    --pcd-foreground: #30251f;
+    --pcd-muted: #645348;
+    --pcd-accent-foreground: #fffaf3;
+    --pcd-table-header: #a6462c;
+    --lecture-caption: #8c3030;
+    --pcd-positive-sign-fill: color-mix(in srgb, #197f7f 38%, #eae2d8);
+    --pcd-negative-sign-fill: color-mix(in srgb, #cc5f3a 46%, #eae2d8);
+    --lecture-chart-surface: #f4ebe0;
+    --pcd-chart-axis: #655749;
+    --pcd-chart-text: #312620;
+    --pcd-world-panel-bg: rgb(251 246 237 / 86%);
+    --pcd-world-panel-scroll-bg: rgb(251 246 237 / 95%);
+    --pcd-world-panel-shadow: 0 20px 52px rgb(94 60 41 / 20%);
   }
 
   body[data-lecture-palette][data-presentation-readability][data-presentation-theme="dark"] {
-    --lecture-indigo: #a7adf7;
-    --lecture-violet: #c7a8ec;
-    --lecture-teal: #66d8bf;
-    --lecture-amber: #f3bd76;
-    --lecture-coral: #f297ae;
-    --pcd-surface: #202338;
-    --pcd-surface-strong: #16192b;
-    --pcd-accent-foreground: #1c182d;
-    --pcd-table-header: #404a91;
-    --lecture-caption: #573c7a;
-    --pcd-positive-sign-fill: #21695e;
-    --pcd-negative-sign-fill: #86541c;
-    --lecture-chart-surface: #20243c;
-    --pcd-chart-axis: #b7c0e0;
-    --pcd-chart-text: #eef0fc;
-    --pcd-world-panel-shadow: 0 0 34px rgb(112 115 205 / 24%), 0 0 56px rgb(139 93 183 / 15%);
+    --lecture-brick: #ef9991;
+    --lecture-greige: #c3b9ab;
+    --lecture-divider: #a0907f;
+    --lecture-teal: #77c9c4;
+    --lecture-cream: #efd5aa;
+    --lecture-terracotta: #ffb18e;
+    --pcd-surface: #302622;
+    --pcd-surface-strong: #231b18;
+    --pcd-foreground: #f7ede2;
+    --pcd-muted: #ceb9aa;
+    --pcd-accent-foreground: #2a1c17;
+    --pcd-table-header: #93452d;
+    --lecture-caption: #723536;
+    --pcd-positive-sign-fill: #216868;
+    --pcd-negative-sign-fill: #85422e;
+    --lecture-chart-surface: #302622;
+    --pcd-chart-axis: #cbb8a4;
+    --pcd-chart-text: #f5eadd;
+    --pcd-world-panel-bg: rgb(35 27 24 / 86%);
+    --pcd-world-panel-scroll-bg: rgb(35 27 24 / 95%);
+    --pcd-world-panel-shadow: 0 0 32px rgb(204 95 58 / 22%), 0 0 56px rgb(140 48 48 / 16%);
   }
 
   body[data-lecture-palette][data-presentation-readability][data-presentation-theme] {
-    --pcd-accent: var(--lecture-indigo);
-    --pcd-focus: var(--lecture-coral);
-    --pcd-marker-statement: var(--lecture-amber);
-    --pcd-marker-neutral: var(--lecture-coral);
-    --pcd-border: color-mix(in srgb, var(--lecture-indigo) 34%, var(--pcd-surface-strong));
-    --pcd-table-header-text: #fff;
-    --pcd-table-band: color-mix(in srgb, var(--lecture-violet) 45%, var(--pcd-surface-strong));
+    --pcd-accent: var(--lecture-brick);
+    --pcd-focus: var(--lecture-terracotta);
+    --pcd-marker-statement: var(--lecture-cream);
+    --pcd-marker-neutral: var(--lecture-terracotta);
+    --pcd-border: color-mix(in srgb, var(--lecture-divider) 54%, var(--pcd-surface-strong));
+    --pcd-table-header-text: #fffaf3;
+    --pcd-table-band: color-mix(in srgb, var(--lecture-greige) 45%, var(--pcd-surface-strong));
     --pcd-chart-surface: var(--lecture-chart-surface);
-    --pcd-chart-window-border: var(--lecture-indigo);
+    --pcd-chart-window-border: var(--lecture-brick);
     --pcd-chart-window-highlight: var(--lecture-teal);
     --pcd-chart-header-from: var(--pcd-table-header);
     --pcd-chart-header-to: var(--lecture-caption);
     --pcd-chart-grid: color-mix(in srgb, var(--pcd-chart-axis) 25%, transparent);
-    --pcd-chart-shadow: color-mix(in srgb, var(--lecture-violet) 22%, transparent);
-    --pcd-chart-series-1: var(--lecture-indigo);
+    --pcd-chart-shadow: color-mix(in srgb, var(--lecture-greige) 22%, transparent);
+    --pcd-chart-series-1: var(--lecture-brick);
     --pcd-chart-series-2: var(--lecture-teal);
-    --pcd-chart-series-3: var(--lecture-violet);
-    --pcd-chart-series-4: var(--lecture-amber);
-    --pcd-chart-series-5: var(--lecture-coral);
+    --pcd-chart-series-3: var(--lecture-greige);
+    --pcd-chart-series-4: var(--lecture-cream);
+    --pcd-chart-series-5: var(--lecture-terracotta);
     --pcd-series-teal: var(--lecture-teal);
-    --pcd-series-green: var(--lecture-indigo);
-    --pcd-series-violet: var(--lecture-violet);
-    --pcd-series-orange: var(--lecture-amber);
-    --pcd-series-pink: var(--lecture-coral);
-    --pcd-series-gold: var(--lecture-amber);
+    --pcd-series-green: var(--lecture-brick);
+    --pcd-series-violet: var(--lecture-greige);
+    --pcd-series-orange: var(--lecture-cream);
+    --pcd-series-pink: var(--lecture-terracotta);
+    --pcd-series-gold: var(--lecture-cream);
   }
 
-  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:TitleSlide"]) { --lecture-panel-accent: var(--lecture-indigo); }
-  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:ChapterSlide"]) { --lecture-panel-accent: var(--lecture-violet); }
-  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:UseCaseSlide"]) { --lecture-panel-accent: var(--lecture-amber); }
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:TitleSlide"]) { --lecture-panel-accent: var(--lecture-brick); }
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:ChapterSlide"]) { --lecture-panel-accent: var(--lecture-brick); }
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:UseCaseSlide"]) { --lecture-panel-accent: var(--lecture-cream); }
   body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:ExplorationSlide"]) { --lecture-panel-accent: var(--lecture-teal); }
-  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:DerivationSlide"]) { --lecture-panel-accent: var(--lecture-violet); }
-  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:WorkedCalculationSlide"]) { --lecture-panel-accent: var(--lecture-coral); }
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:DerivationSlide"]) { --lecture-panel-accent: var(--lecture-greige); }
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:WorkedCalculationSlide"]) { --lecture-panel-accent: var(--lecture-terracotta); }
   body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:InterpretationSlide"]) { --lecture-panel-accent: var(--lecture-teal); }
 
   body[data-lecture-palette][data-presentation-theme] .reveal :is(.slides section, .slide) > :is(h1, h2, [data-composition-region="heading"] h2) {
@@ -86,18 +97,18 @@
     --pcd-teaching-color: var(--lecture-teal);
   }
   body[data-lecture-palette][data-presentation-theme] .reveal [data-teaching-content-role="cd:teachingHint"] {
-    --pcd-teaching-color: var(--lecture-amber);
+    --pcd-teaching-color: var(--lecture-cream);
   }
   body[data-lecture-palette][data-presentation-theme] .reveal [data-teaching-content-role="cd:teachingObservation"] {
-    --pcd-teaching-color: var(--lecture-indigo);
+    --pcd-teaching-color: var(--lecture-brick);
   }
   body[data-lecture-palette][data-presentation-theme] .reveal :is([data-teaching-content-role="cd:teachingPartialAnswer"], [data-teaching-content-role="cd:teachingTakeaway"]) {
-    --pcd-teaching-color: var(--lecture-violet);
+    --pcd-teaching-color: var(--lecture-greige);
   }
 
   body[data-lecture-palette][data-presentation-readability][data-presentation-theme] .scene-references {
-    --pcd-reference-button-fill: var(--lecture-coral);
-    --pcd-reference-button-hover: color-mix(in srgb, var(--lecture-coral) 88%, var(--pcd-accent-foreground));
+    --pcd-reference-button-fill: var(--lecture-terracotta);
+    --pcd-reference-button-hover: color-mix(in srgb, var(--lecture-terracotta) 88%, var(--pcd-accent-foreground));
     --pcd-reference-button-text: var(--pcd-accent-foreground);
   }
 
@@ -106,14 +117,14 @@
   }
 
   body[data-lecture-palette] .reveal :is(.slides section[data-composition], .slide) :is(.lead.prose, .pcd-stage-visual-notes > .lead, blockquote.lead):not([data-teaching-content-role]) {
-    background-color: color-mix(in srgb, var(--lecture-panel-accent, var(--lecture-violet)) 15%, var(--pcd-surface-strong));
-    border-inline-start: 4px solid var(--lecture-panel-accent, var(--lecture-violet));
+    background-color: color-mix(in srgb, var(--lecture-panel-accent, var(--lecture-greige)) 15%, var(--pcd-surface-strong));
+    border-inline-start: 4px solid var(--lecture-panel-accent, var(--lecture-greige));
   }
 
   body[data-lecture-palette][data-presentation-theme] .reveal :is(.slides section[data-composition], .slide) :is(.data-table, .matrix) > caption {
     border-color: var(--lecture-caption);
     background-color: var(--lecture-caption);
-    color: #fff;
+    color: var(--pcd-table-header-text);
   }
 
   body[data-lecture-palette][data-presentation-theme] .reveal :is(.slides section[data-composition], .slide) :is(.data-table, .matrix) > thead > tr:not([data-table-excerpt-headers]) > th:not([data-table-highlight]) {
@@ -127,7 +138,7 @@
   }
 
   body[data-lecture-palette] .reveal .announce {
-    background-color: color-mix(in srgb, var(--lecture-violet) 20%, var(--pcd-surface-strong));
-    border-inline-start-color: var(--lecture-violet);
+    background-color: color-mix(in srgb, var(--lecture-greige) 20%, var(--pcd-surface-strong));
+    border-inline-start-color: var(--lecture-greige);
   }
 }
