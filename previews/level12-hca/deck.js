@@ -751,7 +751,20 @@ function render(index) {
       legend.append(node("summary", "Symbols and conventions"), appendMathText(node("p"), entry.legend));
       prose.append(legend);
     }
-    content.append(prose);
+    if (entry.illustration) {
+      const illustration = node("img", undefined, "slide-illustration");
+      illustration.src = "./illustrations/" + entry.illustration.file;
+      illustration.alt = entry.illustration.alt;
+      if (entry.visual === "recap") {
+        content.append(prose, illustration);
+      } else {
+        const notes = node("div", undefined, "illustrated-notes");
+        notes.append(prose, illustration);
+        content.append(notes);
+      }
+    } else {
+      content.append(prose);
+    }
     if (entry.visual !== "recap") {
       const visual = node("section", undefined, "visual");
       visual.setAttribute("aria-label", "Interactive illustration");

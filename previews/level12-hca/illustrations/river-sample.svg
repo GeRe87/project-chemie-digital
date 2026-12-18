@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <defs>
+    <linearGradient id="river" x2="1" y2="1">
+      <stop stop-color="#35e4e6"/>
+      <stop offset="1" stop-color="#2274ef"/>
+    </linearGradient>
+  </defs>
+  <rect x="7" y="12" width="346" height="174" rx="26" fill="#dfebfd" stroke="#718af0" stroke-width="2"/>
+  <path d="M8 106 54 68l24 14 35-30 47 37 26-21 62 39h105v53a25 25 0 0 1-25 25H33a25 25 0 0 1-25-25Z" fill="#6ed9af"/>
+  <path d="M8 141c44-24 64-14 109-24 58-13 81-13 112 6 26 15 71 8 124 1v36a25 25 0 0 1-25 25H33a25 25 0 0 1-25-25Z" fill="url(#river)"/>
+  <path d="M24 153c38-13 63-7 96-15m48-5c31-3 40 4 58 13m26 18c26 2 50-2 82-8" fill="none" stroke="#cffbff" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#21735c">
+    <path d="m31 95 13-27 13 27h-9v17H40V95Z"/>
+    <path d="m73 103 12-25 12 25h-8v13h-8v-13Z"/>
+    <path d="m196 97 12-25 12 25h-8v15h-8V97Z"/>
+  </g>
+  <circle cx="149" cy="47" r="13" fill="#ffbc5d"/>
+  <g stroke="#243f91" stroke-width="3" stroke-linejoin="round">
+    <path d="M267 76h25v18c0 11 8 13 8 23v43a9 9 0 0 1-9 9h-23a9 9 0 0 1-9-9v-43c0-10 8-12 8-23Z" fill="#effaff"/>
+    <path d="M260 127c13-8 25 6 40 0v33a9 9 0 0 1-9 9h-23a9 9 0 0 1-8-9Z" fill="#5edfe8"/>
+    <rect x="264" y="66" width="31" height="13" rx="4" fill="#7546e0"/>
+    <rect x="266" y="135" width="27" height="18" rx="2" fill="#fff" stroke="none"/>
+    <path d="M271 141h17m-17 6h11" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <path d="M310 101c5-7 9-13 9-13s9 10 9 16a9 9 0 0 1-18 0Z" fill="#22bfd6" stroke="#243f91" stroke-width="2"/>
+</svg>

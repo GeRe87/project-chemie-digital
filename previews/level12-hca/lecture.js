@@ -19,6 +19,10 @@ export default {
       "body": "Our task is to use cluster analysis to group ten water samples by similarity.\nStart with nitrate alone. Where do you see gaps between values?",
       "notes": "2–5 min. Show the table without site labels. Ask students to suggest three bands. These are illustrated data. Reveal the independently defined sites on the next slide.",
       "source": "",
+      "illustration": {
+        "file": "river-sample.svg",
+        "alt": "A capped bottle beside a river illustrates collecting a water sample for nitrate analysis."
+      },
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "variables",
@@ -55,6 +59,10 @@ export default {
       "body": "Nitrate alone is univariate. Add six other variables for the same ten samples and the data become multivariate.\nOne-way ANOVA addresses one response at a time and needs group labels. Seven separate tests still leave us without a joint measure of similarity.",
       "notes": "12–16 min. Expand the table from one to seven measurements. Show that samples can agree in nitrate but differ in another variable. Explain that jointly testing predefined groups is a different question from discovering groups.",
       "source": "",
+      "illustration": {
+        "file": "water-analysis.svg",
+        "alt": "Sample tubes and an instrument illustrate several measurements from the same water sample."
+      },
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "seven-features",
@@ -171,6 +179,10 @@ export default {
       "body": "Place the same samples along the rows and columns. A cell gives the distance between its row sample and its column sample.\nRead B–D and D–B. They agree because distance is symmetric. Each sample has zero distance to itself.",
       "notes": "35–39 min. Use four of the ten water samples to show the distance matrix. Select a pair and connect its two mirrored positions. Then distinguish this pair-by-pair table from the original measurements.",
       "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
+      "illustration": {
+        "file": "sample-distance.svg",
+        "alt": "A double-headed arrow connects two bottles. Either order describes the same sample pair."
+      },
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "distance-matrix",
@@ -327,6 +339,10 @@ export default {
       "body": "Name one choice that changes the sample distances.\nName one choice that changes the merge order.\nName the choice that turns the tree into groups.",
       "notes": "87–90 min. Collect a scaling or distance example, a linkage example and a cut height. Keep the two-group HCA partition for the k-means comparison after the 15-minute break.",
       "source": "",
+      "illustration": {
+        "file": "clustering-recap.svg",
+        "alt": "A measurement table leads to a symmetric pairwise distance matrix, then to a dendrogram with a horizontal cut."
+      },
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "18",

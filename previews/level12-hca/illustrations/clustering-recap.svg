@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 245">
+  <g stroke-width="2">
+    <rect x="9" y="33" width="155" height="169" rx="21" fill="#e7f2ff" stroke="#7ea8f4"/>
+    <rect x="222" y="33" width="155" height="169" rx="21" fill="#f3e7ff" stroke="#b37ceb"/>
+    <rect x="435" y="33" width="155" height="169" rx="21" fill="#e2faf3" stroke="#70cab1"/>
+  </g>
+  <g fill="#3043a0">
+    <rect x="31" y="61" width="111" height="16" rx="4"/>
+    <path d="M31 88h15v14H31zm31 0h80v14H62zm-31 23h15v14H31zm31 0h80v14H62zm-31 23h15v14H31zm31 0h80v14H62zm-31 23h15v14H31zm31 0h80v14H62z" opacity=".25"/>
+    <rect x="62" y="111" width="80" height="14" rx="3" fill="#35b8ef"/>
+  </g>
+  <g>
+    <path d="M246 61h26v26h-26zm35 35h26v26h-26zm35 35h26v26h-26z" fill="#a67ce3"/>
+    <path d="M281 61h26v26h-26zm-35 35h26v26h-26z" fill="#ffb55f"/>
+    <path d="M316 61h26v26h-26zm-70 70h26v26h-26z" fill="#d9baf7"/>
+    <path d="M316 96h26v26h-26zm-35 35h26v26h-26z" fill="#c592ef"/>
+  </g>
+  <g fill="none" stroke="#007f64" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M461 169v-39h32v39m36 0v-52h34v52m-86-39V75h69v42"/>
+    <path d="M449 101h128" stroke="#a031af" stroke-width="3" stroke-dasharray="6 6"/>
+  </g>
+  <g fill="none" stroke="#6357ce" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M179 117h27m-9-9 9 9-9 9m195-9h27m-9-9 9 9-9 9"/>
+  </g>
+  <g fill="#202c61" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle">
+    <text x="86" y="188">Measurements</text>
+    <text x="300" y="188">Distance matrix</text>
+    <text x="513" y="188">Dendrogram</text>
+  </g>
+</svg>
