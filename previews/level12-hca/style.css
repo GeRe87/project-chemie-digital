@@ -149,6 +149,14 @@ canvas { display: block; width: 100%; height: auto; }
   margin-bottom: .65rem;
 }
 .site-summary .figure, .cube-layer { display: grid; gap: .3rem; text-align: center; }
+.site-summary .figure {
+  border-block-start: 4px solid var(--site-color);
+  background: color-mix(in srgb, var(--site-color) 20%, var(--pcd-surface-strong));
+}
+.site-summary .figure strong { color: var(--site-color); }
+.site-summary .figure:nth-child(1) { --site-color: var(--pcd-chart-series-1); }
+.site-summary .figure:nth-child(2) { --site-color: var(--pcd-chart-series-2); }
+.site-summary .figure:nth-child(3) { --site-color: var(--pcd-chart-series-3); }
 .cube-grid {
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 1fr));

@@ -1,0 +1,118 @@
+@media screen {
+  body[data-lecture-palette][data-presentation-readability][data-presentation-theme="light"] {
+    --pcd-accent: #233bc8;
+    --pcd-accent-foreground: #fff;
+    --pcd-marker-statement: #9c3d00;
+    --pcd-marker-neutral: #a41980;
+    --pcd-focus: #ad176c;
+    --pcd-border: #b6bcef;
+    --pcd-table-header: #243ed0;
+    --pcd-table-header-text: #fff;
+    --pcd-table-band: #d3a6ff;
+    --pcd-positive-sign-fill: #2de1d6;
+    --pcd-negative-sign-fill: #ffaf45;
+    --lecture-caption: #6b20bb;
+    --lecture-chart-surface: #f2f5ff;
+    --lecture-blue: #233bc8;
+    --lecture-cyan: #006c91;
+    --lecture-green: #006e4b;
+    --lecture-violet: #6f23bf;
+    --lecture-orange: #a74300;
+    --lecture-pink: #a81979;
+    --lecture-gold: #805100;
+    --pcd-chart-axis: #374779;
+    --pcd-chart-text: #172343;
+    --pcd-chart-series-1: #245cdb;
+    --pcd-chart-series-2: #007f5c;
+    --pcd-chart-series-3: #7f39d9;
+    --pcd-chart-series-4: #be4b00;
+    --pcd-chart-series-5: #966000;
+  }
+
+  body[data-lecture-palette][data-presentation-readability][data-presentation-theme="dark"] {
+    --pcd-accent: #acbcff;
+    --pcd-accent-foreground: #10152a;
+    --pcd-marker-statement: #ffab4a;
+    --pcd-marker-neutral: #ff78d0;
+    --pcd-focus: #ffe365;
+    --pcd-border: #5e67a0;
+    --pcd-table-header: #303eaf;
+    --pcd-table-header-text: #fff;
+    --pcd-table-band: #702bb4;
+    --pcd-positive-sign-fill: #006c70;
+    --pcd-negative-sign-fill: #a14105;
+    --lecture-caption: #761fc3;
+    --lecture-chart-surface: #181f44;
+    --lecture-blue: #94acff;
+    --lecture-cyan: #57eaff;
+    --lecture-green: #5cf69c;
+    --lecture-violet: #c788ff;
+    --lecture-orange: #ff9a4c;
+    --lecture-pink: #ff79d2;
+    --lecture-gold: #ffd35a;
+    --pcd-chart-axis: #b8c5ff;
+    --pcd-chart-text: #f1f3ff;
+    --pcd-chart-series-1: #55dfff;
+    --pcd-chart-series-2: #59f299;
+    --pcd-chart-series-3: #c080ff;
+    --pcd-chart-series-4: #ff9842;
+    --pcd-chart-series-5: #ffdc52;
+    --pcd-world-panel-shadow: 0 0 32px rgb(75 116 255 / 28%), 0 0 58px rgb(162 65 255 / 17%);
+  }
+
+  body[data-lecture-palette][data-presentation-readability][data-presentation-theme] {
+    --pcd-chart-surface: var(--lecture-chart-surface);
+    --pcd-chart-window-border: var(--lecture-blue);
+    --pcd-chart-window-highlight: var(--lecture-cyan);
+    --pcd-chart-header-from: var(--pcd-table-header);
+    --pcd-chart-header-to: var(--lecture-caption);
+    --pcd-chart-grid: color-mix(in srgb, var(--pcd-chart-axis) 25%, transparent);
+    --pcd-chart-shadow: color-mix(in srgb, var(--lecture-violet) 22%, transparent);
+  }
+
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:TitleSlide"]) { --lecture-panel-accent: var(--lecture-blue); }
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:ChapterSlide"]) { --lecture-panel-accent: var(--lecture-violet); }
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:UseCaseSlide"]) { --lecture-panel-accent: var(--lecture-gold); }
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:ExplorationSlide"]) { --lecture-panel-accent: var(--lecture-cyan); }
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:DerivationSlide"]) { --lecture-panel-accent: var(--lecture-pink); }
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:WorkedCalculationSlide"]) { --lecture-panel-accent: var(--lecture-orange); }
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:InterpretationSlide"]) { --lecture-panel-accent: var(--lecture-green); }
+
+  body[data-lecture-palette][data-presentation-theme] .reveal :is(.slides section, .slide) > :is(h1, h2, [data-composition-region="heading"] h2) {
+    color: var(--lecture-panel-accent, var(--pcd-accent));
+  }
+
+  body[data-lecture-palette] .reveal .pcd-teaching-category {
+    --pcd-teaching-color: var(--lecture-panel-accent, var(--pcd-accent));
+  }
+
+  body[data-lecture-palette] .reveal .pcd-teaching-category::before {
+    background: color-mix(in srgb, var(--pcd-teaching-color) 45%, transparent);
+  }
+
+  body[data-lecture-palette] .reveal :is(.slides section[data-composition], .slide) :is(.lead.prose, .pcd-stage-visual-notes > .lead, blockquote.lead):not([data-teaching-content-role]) {
+    background-color: color-mix(in srgb, var(--lecture-panel-accent, var(--lecture-violet)) 15%, var(--pcd-surface-strong));
+    border-inline-start: 4px solid var(--lecture-panel-accent, var(--lecture-violet));
+  }
+
+  body[data-lecture-palette][data-presentation-theme] .reveal :is(.slides section[data-composition], .slide) :is(.data-table, .matrix) > caption {
+    border-color: var(--lecture-caption);
+    background-color: var(--lecture-caption);
+    color: #fff;
+  }
+
+  body[data-lecture-palette][data-presentation-theme] .reveal :is(.slides section[data-composition], .slide) :is(.data-table, .matrix) > thead > tr:not([data-table-excerpt-headers]) > th:not([data-table-highlight]) {
+    background-color: var(--pcd-table-header);
+    color: var(--pcd-table-header-text);
+  }
+
+  body[data-lecture-palette] .reveal .matrix td.minimum {
+    background-color: color-mix(in srgb, var(--lecture-green) 44%, var(--pcd-surface-strong));
+    color: var(--pcd-foreground);
+  }
+
+  body[data-lecture-palette] .reveal .announce {
+    background-color: color-mix(in srgb, var(--lecture-violet) 20%, var(--pcd-surface-strong));
+    border-inline-start-color: var(--lecture-violet);
+  }
+}

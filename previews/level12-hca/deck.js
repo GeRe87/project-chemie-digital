@@ -9,7 +9,7 @@ const next = document.querySelector("#forward");
 const counter = document.querySelector("#counter");
 const themeButton = document.querySelector("#theme");
 const progress = document.querySelector(".progress");
-const series = ["--pcd-accent", "--pcd-chart-series-2", "--pcd-chart-series-4",
+const series = ["--pcd-chart-series-1", "--pcd-chart-series-2", "--pcd-chart-series-4",
   "--pcd-chart-series-3", "--pcd-marker-statement", "--pcd-marker-neutral"];
 let colors, ink, muted, grid;
 let redraw;
@@ -24,7 +24,7 @@ function setTheme(theme) {
   ink = style.getPropertyValue("--pcd-chart-text").trim();
   colors = series.map(name => {
     const color = style.getPropertyValue(name).trim();
-    return dark ? color : `color-mix(in srgb, ${color} 60%, ${ink})`;
+    return dark ? color : `color-mix(in srgb, ${color} 85%, ${ink})`;
   });
   muted = style.getPropertyValue("--pcd-chart-axis").trim();
   grid = style.getPropertyValue("--pcd-chart-grid").trim();
