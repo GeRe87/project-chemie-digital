@@ -38,7 +38,8 @@ themeButton.addEventListener("click", () => {
   setTheme(theme);
 });
 setTheme(new URLSearchParams(location.search).get("theme") === "light" ? "light" : "dark");
-const waterZ = standardise(lecture.water);
+const water = lecture.water.map(sample => ({ ...sample, values: sample.values.slice(0, 2) }));
+const waterZ = standardise(water);
 const pairSamples = [
   {label: "A", values: [0, 0]}, {label: "B", values: [4, 4]}, {label: "C", values: [6, 0]},
 ];
@@ -160,7 +161,7 @@ function waterOptions(mode) {
   if (mode === "standard") {
     return { x: [-2, 2], y: [-2, 2], xLabel: "Nitrate (z-score)", yLabel: "Chloride (z-score)" };
   }
-  return { x: [0, 20], y: [0, mode === "micro" ? 80000 : 80], xLabel: "Nitrate (mg/L)",
+  return { x: [0, 30], y: [0, mode === "micro" ? 80000 : 80], xLabel: "Nitrate (mg/L)",
     yLabel: mode === "micro" ? "Chloride (µg/L)" : "Chloride (mg/L)" };
 }
 
@@ -240,9 +241,9 @@ function waterFigure(container, scaling) {
   let currentMode = "raw";
   function update(mode = currentMode) {
     currentMode = mode;
-    const points = mode === "standard" ? waterZ : mode === "micro" ? lecture.water.map(sample => ({
+    const points = mode === "standard" ? waterZ : mode === "micro" ? water.map(sample => ({
       ...sample, values: [sample.values[0], 1000 * sample.values[1]],
-    })) : lecture.water;
+    })) : water;
     scatter(plot, points, waterOptions(mode));
     const pair = closestPair(points);
     status.textContent = `Closest pair by Euclidean distance: ${pair.label} (${format(pair.distance)}).`;
@@ -251,7 +252,10 @@ function waterFigure(container, scaling) {
   return update;
 }
 
-const waterFeatures = ["Nitrate (mg/L)", "Chloride (mg/L)"];
+const waterFeatures = [
+  "Nitrate (mg/L)", "Chloride (mg/L)", "Sulfate (mg/L)", "Phosphate (mg/L)",
+  "Conductivity (µS/cm)", "pH", "Turbidity (NTU)",
+];
 const examplePixels = [
   [[224, 242, 239], [90, 177, 224], [224, 242, 239], [224, 242, 239]],
   [[90, 177, 224], [40, 121, 186], [90, 177, 224], [224, 242, 239]],
@@ -271,46 +275,162 @@ function teachingTable(caption, headers) {
   return table;
 }
 
-function sampleTableFigure(container, compareVariables) {
+function sampleTableFigure(container, view) {
   const controls = node("div", undefined, "controls");
-  const table = teachingTable("Measurements from the same water samples", ["Sample", ...waterFeatures]);
+  const table = teachingTable("Illustrative water samples", ["Sample", ...waterFeatures]);
+  const body = table.tBodies[0];
   const status = node("p", undefined, "announce");
   status.setAttribute("aria-live", "polite");
-  let showBoth = !compareVariables;
-  let sample = lecture.water[1];
-  if (compareVariables) {
-    choice(controls, "Measurements shown", [["one", "Nitrate only"], ["both", "Nitrate and chloride"]], "one", value => {
-      showBoth = value === "both";
+  let showAll = view === "sample-table";
+  let sample = "B";
+  if (view === "seven-features") {
+    choice(controls, "Measurements shown", [["one", "Nitrate only"], ["all", "All seven variables"]], "one", value => {
+      showAll = value === "all";
       update();
     });
-  } else {
-    choice(controls, "Read sample", lecture.water.map(row => [row.label, row.label]), sample.label, value => {
-      sample = lecture.water.find(row => row.label === value);
+  } else if (view === "sample-table") {
+    choice(controls, "Read sample", lecture.water.map(row => [row.label, row.label]), sample, value => {
+      sample = value;
       update();
     });
   }
-  const body = table.tBodies[0];
-  const rows = lecture.water.map(water => {
+  for (const {label, values} of lecture.water) {
     const row = body.insertRow();
-    const label = node("th", water.label);
-    label.scope = "row";
-    row.append(label);
-    for (const value of water.values) row.insertCell().textContent = value;
-    return row;
-  });
-  const chloride = [table.tHead.rows[0], ...rows].map(row => row.cells[2]);
-  container.append(controls, table, status);
+    const name = node("th", label);
+    name.scope = "row";
+    row.append(name);
+    values.forEach(value => { row.insertCell().textContent = value; });
+  }
+  if (view !== "nitrate") container.append(controls);
+  const viewport = node("div", undefined, "water-table-wrap");
+  viewport.append(table);
+  container.append(viewport);
+  if (view !== "nitrate") container.append(status);
 
   function update() {
-    chloride.forEach(cell => { cell.hidden = !showBoth; });
-    rows.forEach((row, index) => {
-      row.classList.toggle("selected-sample", !compareVariables && lecture.water[index] === sample);
-    });
-    status.textContent = compareVariables
-      ? showBoth ? "Multivariate · 6 samples, 2 measured variables per sample." : "Univariate · 6 samples, 1 measured variable per sample."
-      : `Sample ${sample.label} has coordinates (${sample.values.join(", ")}) in mg/L. The numeric array has 6 rows × 2 columns.`;
+    for (const row of table.rows) {
+      for (const cell of [...row.cells].slice(2)) cell.hidden = !showAll;
+    }
+    for (const [index, row] of [...body.rows].entries()) {
+      row.classList.toggle("selected-sample", view === "sample-table" && lecture.water[index].label === sample);
+    }
+    status.textContent = view === "sample-table"
+      ? `Read sample ${sample} from left to right. Its feature vector has seven values. The data matrix has ten rows and seven measurement columns.`
+      : showAll ? "Multivariate · Seven measured variables per sample." : "Univariate · One measured variable per sample.";
   }
   update();
+}
+
+function nitrateAnovaFigure(container) {
+  const table = teachingTable("One-way ANOVA for nitrate", ["Source", "DF", "SS", "MS", "F", "p"]);
+  const groups = Object.entries(Object.groupBy(lecture.water, sample => sample.site));
+  const mean = values => values.reduce((total, value) => total + value, 0) / values.length;
+  const nitrate = lecture.water.map(sample => sample.values[0]);
+  const grand = mean(nitrate);
+  const estimates = groups.map(([site, samples]) => {
+    const values = samples.map(sample => sample.values[0]);
+    return {site, samples, values, mean: mean(values)};
+  });
+  const between = estimates.reduce((total, group) => total + group.values.length * (group.mean - grand) ** 2, 0);
+  const within = estimates.reduce((total, group) => total + group.values.reduce((ss, value) => ss + (value - group.mean) ** 2, 0), 0);
+  const dfBetween = groups.length - 1;
+  const dfWithin = nitrate.length - groups.length;
+  const msBetween = between / dfBetween;
+  const msWithin = within / dfWithin;
+  const rows = [
+    ["Sampling site", dfBetween, format(between), format(msBetween), format(msBetween / msWithin), lecture.nitrateAnovaP.toExponential(2)],
+    ["Residual", dfWithin, format(within), format(msWithin), "—", "—"],
+    ["Total", nitrate.length - 1, format(between + within), "—", "—", "—"],
+  ];
+  rows.forEach(([label, ...values]) => {
+    const row = table.tBodies[0].insertRow();
+    const name = node("th", label);
+    name.scope = "row";
+    row.append(name);
+    values.forEach(value => { row.insertCell().textContent = value; });
+  });
+  const sites = node("div", undefined, "site-summary");
+  estimates.forEach(group => {
+    const card = node("div", undefined, "figure");
+    card.append(node("strong", group.site), node("span", `Samples ${group.samples.map(sample => sample.label).join(", ")}`),
+      node("span", `Mean ${format(group.mean)} mg/L`));
+    sites.append(card);
+  });
+  container.append(sites, table);
+}
+
+function nitrateTukeyFigure(container) {
+  const figure = node("div", undefined, "figure");
+  const comparisons = lecture.nitrateTukey;
+  const description = comparisons.map(({label, estimate, lower, upper}) =>
+    `${label}: difference ${format(estimate)}, interval ${format(lower)} to ${format(upper)} mg/L.`).join(" ");
+  const {context: c, width: w} = canvas(figure, `Tukey–Kramer simultaneous 95% confidence intervals. ${description}`, 680, 285);
+  container.append(figure, node("p", "Points show differences in site means. Bars show simultaneous 95% confidence intervals.", "announce"));
+  const x = value => 200 + (value + 1) * (w - 240) / 24;
+  function update() {
+    c.clearRect(0, 0, w, 285);
+    for (const tick of [0, 5, 10, 15, 20]) {
+      segment(c, [[x(tick), 26], [x(tick), 214]], tick === 0 ? muted : grid, tick === 0 ? 2 : 1, tick === 0 ? [4, 4] : []);
+      text(c, tick, x(tick), 235, {align: "center", size: 15});
+    }
+    for (const [index, {label, estimate, lower, upper}] of comparisons.entries()) {
+      const y = 55 + index * 64;
+      text(c, label, 10, y + 5, {size: 16});
+      segment(c, [[x(lower), y], [x(upper), y]], colors[0], 3);
+      for (const bound of [lower, upper]) segment(c, [[x(bound), y - 6], [x(bound), y + 6]], colors[0], 2);
+      dot(c, x(estimate), y, colors[0], 6);
+      text(c, `[${format(lower)}, ${format(upper)}]`, x(estimate), y + 22, {align: "center", size: 13});
+    }
+    text(c, "Difference in mean nitrate (mg/L)", 420, 272, {align: "center", size: 16});
+  }
+  update();
+  return update;
+}
+
+function dataCubeFigure(container) {
+  const cube = node("div", undefined, "cube-layers");
+  for (let round = 1; round <= 3; round += 1) {
+    const layer = node("div", undefined, "figure cube-layer");
+    const grid = node("div", undefined, "cube-grid");
+    grid.setAttribute("aria-hidden", "true");
+    for (let i = 0; i < 70; i += 1) grid.append(node("span"));
+    layer.append(node("strong", `Round ${round}`), grid, node("span", "10 samples × 7 variables"));
+    cube.append(layer);
+  }
+  container.append(cube, node("p", "Data cube shape · 10 samples × 7 variables × 3 rounds", "announce"));
+}
+
+function waterDistanceMatrixFigure(container) {
+  const samples = water.slice(0, 4);
+  const labels = samples.map(sample => sample.label);
+  const table = teachingTable("Euclidean distances from nitrate and chloride (mg/L)", ["Sample", ...labels]);
+  const controls = node("div", undefined, "controls");
+  const status = node("p", undefined, "announce");
+  status.setAttribute("aria-live", "polite");
+  const pairs = samples.flatMap((left, index) => samples.slice(index + 1).map(right => left.label + right.label));
+  choice(controls, "Find pair", pairs.map(pair => [pair, [...pair].join("–")]), "BD", update);
+  const cells = samples.map(left => {
+    const row = table.tBodies[0].insertRow();
+    const label = node("th", left.label);
+    label.scope = "row";
+    row.append(label);
+    return samples.map(right => {
+      const distance = euclidean(left.values, right.values);
+      const cell = row.insertCell();
+      cell.textContent = format(distance);
+      return { cell, distance, key: left.label + right.label };
+    });
+  }).flat();
+  container.append(controls, table, status);
+  function update(pair) {
+    const [left, right] = pair;
+    const distance = cells.find(value => value.key === pair).distance;
+    cells.forEach(({cell,key}) => {
+      cell.classList.toggle("minimum", key === pair || key === right + left);
+    });
+    status.textContent = `${left}–${right} and ${right}–${left} both give ${format(distance)} mg/L.`;
+  }
+  update("BD");
 }
 
 function imageTensorFigure(container) {
@@ -358,8 +478,8 @@ function similarityFigure(container) {
   const table = teachingTable("Distances from sample B (mg/L)", ["Pair", "Nitrate gap", "Chloride gap", "Distance"]);
   const status = node("p", undefined, "announce");
   status.setAttribute("aria-live", "polite");
-  const reference = lecture.water.find(sample => sample.label === "B");
-  const candidates = lecture.water.filter(sample => ["A", "C", "D"].includes(sample.label));
+  const reference = water.find(sample => sample.label === "B");
+  const candidates = water.filter(sample => ["A", "C", "D"].includes(sample.label));
   choice(controls, "Distance uses", [["one", "Nitrate only"], ["both", "Nitrate and chloride"]], "one", update);
   container.append(controls, table, status);
 
@@ -544,7 +664,7 @@ function hcaFigure(container, type) {
     back = button("Previous merge", () => { step -= 1; update(); });
     forward = button("Next merge", () => { step += 1; update(); });
     controls.append(back, forward);
-    if (transfer) controls.append(button("Show two groups", () => { step = lecture.water.length - 2; update(); }));
+    if (transfer) controls.append(button("Show two groups", () => { step = water.length - 2; update(); }));
   }
   if (isCut) {
     const label = node("label", "Cut height ");
@@ -563,7 +683,7 @@ function hcaFigure(container, type) {
     gridBox.classList.add("cut-grid");
   }
   function update() {
-    const points = transfer ? (transformed ? waterZ : lecture.water) : lecture.line;
+    const points = transfer ? (transformed ? waterZ : water) : lecture.line;
     const stages = hierarchy(points, method);
     const stage = stages[step];
     const root = stages.at(-1).created;
@@ -637,7 +757,11 @@ function render(index) {
       visual.setAttribute("aria-label", "Interactive illustration");
       content.append(visual);
       if (metricVisuals.has(entry.visual)) redraw = metricFigure(visual, entry.visual);
-      else if (entry.visual === "variables" || entry.visual === "sample-table") sampleTableFigure(visual, entry.visual === "variables");
+      else if (["nitrate", "seven-features", "sample-table"].includes(entry.visual)) sampleTableFigure(visual, entry.visual);
+      else if (entry.visual === "anova") nitrateAnovaFigure(visual);
+      else if (entry.visual === "tukey") redraw = nitrateTukeyFigure(visual);
+      else if (entry.visual === "distance-matrix") waterDistanceMatrixFigure(visual);
+      else if (entry.visual === "data-cube") dataCubeFigure(visual);
       else if (entry.visual === "image-tensor") imageTensorFigure(visual);
       else if (entry.visual === "similarity") similarityFigure(visual);
       else if (entry.visual === "profiles") redraw = profileFigure(visual);
@@ -646,7 +770,8 @@ function render(index) {
     }
     slide.append(content);
     if (entry.source) {
-      const source = node("a", "NIST Dataplot ↗", "reference-link");
+      const label = new URL(entry.source).pathname.includes("/handbook/") ? "NIST/SEMATECH Handbook" : "NIST Dataplot";
+      const source = node("a", label + " ↗", "reference-link");
       source.href = entry.source;
       source.target = "_blank";
       source.rel = "noopener noreferrer";
