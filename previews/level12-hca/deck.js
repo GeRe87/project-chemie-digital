@@ -10,7 +10,7 @@ const counter = document.querySelector("#counter");
 const themeButton = document.querySelector("#theme");
 const progress = document.querySelector(".progress");
 const series = ["--pcd-chart-series-1", "--pcd-chart-series-2", "--pcd-chart-series-4",
-  "--pcd-chart-series-3", "--pcd-marker-statement", "--pcd-marker-neutral"];
+  "--pcd-chart-series-3", "--pcd-chart-series-5"];
 let colors, ink, muted, grid;
 let redraw;
 

@@ -1,93 +1,108 @@
 @media screen {
+  /* Five accent families. Each mode sets its own text and surface tones. */
   body[data-lecture-palette][data-presentation-readability][data-presentation-theme="light"] {
-    --pcd-accent: #233bc8;
+    --lecture-indigo: #404baf;
+    --lecture-violet: #714aa8;
+    --lecture-teal: #08796a;
+    --lecture-amber: #9b5506;
+    --lecture-coral: #aa405d;
+    --pcd-surface: #f5f5fa;
+    --pcd-surface-strong: #fff;
     --pcd-accent-foreground: #fff;
-    --pcd-marker-statement: #9c3d00;
-    --pcd-marker-neutral: #a41980;
-    --pcd-focus: #ad176c;
-    --pcd-border: #b6bcef;
-    --pcd-table-header: #243ed0;
-    --pcd-table-header-text: #fff;
-    --pcd-table-band: #d3a6ff;
-    --pcd-positive-sign-fill: #2de1d6;
-    --pcd-negative-sign-fill: #ffaf45;
-    --lecture-caption: #6b20bb;
-    --lecture-chart-surface: #f2f5ff;
-    --lecture-blue: #233bc8;
-    --lecture-cyan: #006c91;
-    --lecture-green: #006e4b;
-    --lecture-violet: #6f23bf;
-    --lecture-orange: #a74300;
-    --lecture-pink: #a81979;
-    --lecture-gold: #805100;
-    --pcd-chart-axis: #374779;
-    --pcd-chart-text: #172343;
-    --pcd-chart-series-1: #245cdb;
-    --pcd-chart-series-2: #007f5c;
-    --pcd-chart-series-3: #7f39d9;
-    --pcd-chart-series-4: #be4b00;
-    --pcd-chart-series-5: #966000;
+    --pcd-table-header: #4653a9;
+    --lecture-caption: #684897;
+    --pcd-positive-sign-fill: #80dbc8;
+    --pcd-negative-sign-fill: #f3c384;
+    --lecture-chart-surface: #f4f4fc;
+    --pcd-chart-axis: #4a5272;
+    --pcd-chart-text: #242a43;
   }
 
   body[data-lecture-palette][data-presentation-readability][data-presentation-theme="dark"] {
-    --pcd-accent: #acbcff;
-    --pcd-accent-foreground: #10152a;
-    --pcd-marker-statement: #ffab4a;
-    --pcd-marker-neutral: #ff78d0;
-    --pcd-focus: #ffe365;
-    --pcd-border: #5e67a0;
-    --pcd-table-header: #303eaf;
-    --pcd-table-header-text: #fff;
-    --pcd-table-band: #702bb4;
-    --pcd-positive-sign-fill: #006c70;
-    --pcd-negative-sign-fill: #a14105;
-    --lecture-caption: #761fc3;
-    --lecture-chart-surface: #181f44;
-    --lecture-blue: #94acff;
-    --lecture-cyan: #57eaff;
-    --lecture-green: #5cf69c;
-    --lecture-violet: #c788ff;
-    --lecture-orange: #ff9a4c;
-    --lecture-pink: #ff79d2;
-    --lecture-gold: #ffd35a;
-    --pcd-chart-axis: #b8c5ff;
-    --pcd-chart-text: #f1f3ff;
-    --pcd-chart-series-1: #55dfff;
-    --pcd-chart-series-2: #59f299;
-    --pcd-chart-series-3: #c080ff;
-    --pcd-chart-series-4: #ff9842;
-    --pcd-chart-series-5: #ffdc52;
-    --pcd-world-panel-shadow: 0 0 32px rgb(75 116 255 / 28%), 0 0 58px rgb(162 65 255 / 17%);
+    --lecture-indigo: #a7adf7;
+    --lecture-violet: #c7a8ec;
+    --lecture-teal: #66d8bf;
+    --lecture-amber: #f3bd76;
+    --lecture-coral: #f297ae;
+    --pcd-surface: #202338;
+    --pcd-surface-strong: #16192b;
+    --pcd-accent-foreground: #1c182d;
+    --pcd-table-header: #404a91;
+    --lecture-caption: #573c7a;
+    --pcd-positive-sign-fill: #21695e;
+    --pcd-negative-sign-fill: #86541c;
+    --lecture-chart-surface: #20243c;
+    --pcd-chart-axis: #b7c0e0;
+    --pcd-chart-text: #eef0fc;
+    --pcd-world-panel-shadow: 0 0 34px rgb(112 115 205 / 24%), 0 0 56px rgb(139 93 183 / 15%);
   }
 
   body[data-lecture-palette][data-presentation-readability][data-presentation-theme] {
+    --pcd-accent: var(--lecture-indigo);
+    --pcd-focus: var(--lecture-coral);
+    --pcd-marker-statement: var(--lecture-amber);
+    --pcd-marker-neutral: var(--lecture-coral);
+    --pcd-border: color-mix(in srgb, var(--lecture-indigo) 34%, var(--pcd-surface-strong));
+    --pcd-table-header-text: #fff;
+    --pcd-table-band: color-mix(in srgb, var(--lecture-violet) 45%, var(--pcd-surface-strong));
     --pcd-chart-surface: var(--lecture-chart-surface);
-    --pcd-chart-window-border: var(--lecture-blue);
-    --pcd-chart-window-highlight: var(--lecture-cyan);
+    --pcd-chart-window-border: var(--lecture-indigo);
+    --pcd-chart-window-highlight: var(--lecture-teal);
     --pcd-chart-header-from: var(--pcd-table-header);
     --pcd-chart-header-to: var(--lecture-caption);
     --pcd-chart-grid: color-mix(in srgb, var(--pcd-chart-axis) 25%, transparent);
     --pcd-chart-shadow: color-mix(in srgb, var(--lecture-violet) 22%, transparent);
+    --pcd-chart-series-1: var(--lecture-indigo);
+    --pcd-chart-series-2: var(--lecture-teal);
+    --pcd-chart-series-3: var(--lecture-violet);
+    --pcd-chart-series-4: var(--lecture-amber);
+    --pcd-chart-series-5: var(--lecture-coral);
+    --pcd-series-teal: var(--lecture-teal);
+    --pcd-series-green: var(--lecture-indigo);
+    --pcd-series-violet: var(--lecture-violet);
+    --pcd-series-orange: var(--lecture-amber);
+    --pcd-series-pink: var(--lecture-coral);
+    --pcd-series-gold: var(--lecture-amber);
   }
 
-  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:TitleSlide"]) { --lecture-panel-accent: var(--lecture-blue); }
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:TitleSlide"]) { --lecture-panel-accent: var(--lecture-indigo); }
   body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:ChapterSlide"]) { --lecture-panel-accent: var(--lecture-violet); }
-  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:UseCaseSlide"]) { --lecture-panel-accent: var(--lecture-gold); }
-  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:ExplorationSlide"]) { --lecture-panel-accent: var(--lecture-cyan); }
-  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:DerivationSlide"]) { --lecture-panel-accent: var(--lecture-pink); }
-  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:WorkedCalculationSlide"]) { --lecture-panel-accent: var(--lecture-orange); }
-  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:InterpretationSlide"]) { --lecture-panel-accent: var(--lecture-green); }
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:UseCaseSlide"]) { --lecture-panel-accent: var(--lecture-amber); }
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:ExplorationSlide"]) { --lecture-panel-accent: var(--lecture-teal); }
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:DerivationSlide"]) { --lecture-panel-accent: var(--lecture-violet); }
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:WorkedCalculationSlide"]) { --lecture-panel-accent: var(--lecture-coral); }
+  body[data-lecture-palette] .reveal :is(.slide, section):has(> [data-teaching-category="cd:InterpretationSlide"]) { --lecture-panel-accent: var(--lecture-teal); }
 
   body[data-lecture-palette][data-presentation-theme] .reveal :is(.slides section, .slide) > :is(h1, h2, [data-composition-region="heading"] h2) {
     color: var(--lecture-panel-accent, var(--pcd-accent));
   }
 
-  body[data-lecture-palette] .reveal .pcd-teaching-category {
+  body[data-lecture-palette][data-presentation-theme] .reveal .pcd-teaching-category {
     --pcd-teaching-color: var(--lecture-panel-accent, var(--pcd-accent));
   }
 
-  body[data-lecture-palette] .reveal .pcd-teaching-category::before {
-    background: color-mix(in srgb, var(--pcd-teaching-color) 45%, transparent);
+  body[data-lecture-palette][data-presentation-theme] .reveal [data-teaching-content-role="cd:guidingQuestion"],
+  body[data-lecture-palette][data-presentation-theme] .reveal [data-teaching-content-role="cd:answerResource"] {
+    --pcd-teaching-color: var(--lecture-teal);
+  }
+  body[data-lecture-palette][data-presentation-theme] .reveal [data-teaching-content-role="cd:teachingHint"] {
+    --pcd-teaching-color: var(--lecture-amber);
+  }
+  body[data-lecture-palette][data-presentation-theme] .reveal [data-teaching-content-role="cd:teachingObservation"] {
+    --pcd-teaching-color: var(--lecture-indigo);
+  }
+  body[data-lecture-palette][data-presentation-theme] .reveal :is([data-teaching-content-role="cd:teachingPartialAnswer"], [data-teaching-content-role="cd:teachingTakeaway"]) {
+    --pcd-teaching-color: var(--lecture-violet);
+  }
+
+  body[data-lecture-palette][data-presentation-readability][data-presentation-theme] .scene-references {
+    --pcd-reference-button-fill: var(--lecture-coral);
+    --pcd-reference-button-hover: color-mix(in srgb, var(--lecture-coral) 88%, var(--pcd-accent-foreground));
+    --pcd-reference-button-text: var(--pcd-accent-foreground);
+  }
+
+  body[data-lecture-palette][data-presentation-theme] .reveal .pcd-teaching-category::before {
+    background: color-mix(in srgb, var(--pcd-teaching-color) 30%, transparent);
   }
 
   body[data-lecture-palette] .reveal :is(.slides section[data-composition], .slide) :is(.lead.prose, .pcd-stage-visual-notes > .lead, blockquote.lead):not([data-teaching-content-role]) {
@@ -107,7 +122,7 @@
   }
 
   body[data-lecture-palette] .reveal .matrix td.minimum {
-    background-color: color-mix(in srgb, var(--lecture-green) 44%, var(--pcd-surface-strong));
+    background-color: color-mix(in srgb, var(--lecture-teal) 44%, var(--pcd-surface-strong));
     color: var(--pcd-foreground);
   }
 
