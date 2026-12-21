@@ -13,6 +13,7 @@ const series = ["--pcd-chart-series-1", "--pcd-chart-series-2", "--pcd-chart-ser
   "--pcd-chart-series-3", "--pcd-chart-series-5"];
 let colors, ink, muted, grid;
 let redraw;
+let plotObserver;
 
 function setTheme(theme) {
   document.body.dataset.presentationTheme = theme;
@@ -40,6 +41,9 @@ themeButton.addEventListener("click", () => {
 setTheme(new URLSearchParams(location.search).get("theme") === "light" ? "light" : "dark");
 const water = lecture.water.map(sample => ({ ...sample, values: sample.values.slice(0, 2) }));
 const waterZ = standardise(water);
+const comparisonSamples = water.slice(0, 4);
+const reference = comparisonSamples.find(sample => sample.label === "B");
+const gapsFromB = sample => sample.values.map((value, i) => Math.abs(value - reference.values[i]));
 const pairSamples = [
   {label: "A", values: [0, 0]}, {label: "B", values: [4, 4]}, {label: "C", values: [6, 0]},
 ];
@@ -99,6 +103,24 @@ function canvas(container, label, width, height) {
   return { drawing, context, width, height };
 }
 
+// Only the primary plot adapts to its column. The composite HCA views use
+// coordinated drawing sizes for the tree, matrix and number line.
+function columnPlot(container, label, width, height) {
+  const plot = canvas(container, label, width, height);
+  const {drawing, context} = plot;
+  drawing.style.aspectRatio = `${width} / ${height}`;
+  plotObserver = new ResizeObserver(([{contentRect: box}]) => {
+    if (!drawing.isConnected || !box.width || !box.height) return;
+    plot.height = Math.round(width * box.height / box.width);
+    drawing.height = 2 * plot.height;
+    context.setTransform(2, 0, 0, 2, 0, 0);
+    context.lineJoin = "round";
+    redraw?.();
+  });
+  plotObserver.observe(drawing);
+  return plot;
+}
+
 function segment(context, points, color = ink, width = 2, dash = []) {
   context.beginPath();
   context.strokeStyle = color;
@@ -133,12 +155,13 @@ function scatter(plot, points, options) {
   const x = value => margin + (value - options.x[0]) * (w - margin - 24) / (options.x[1] - options.x[0]);
   const y = value => h - margin - (value - options.y[0]) * (h - margin - 25) / (options.y[1] - options.y[0]);
   c.clearRect(0, 0, w, h);
-  for (let i = 0; i <= 4; i += 1) {
-    const xv = options.x[0] + (options.x[1] - options.x[0]) * i / 4;
-    const yv = options.y[0] + (options.y[1] - options.y[0]) * i / 4;
+  const ticks = ([a, b]) => Array.from({length: 5}, (_, i) => a + (b - a) * i / 4);
+  for (const xv of options.xTicks ?? ticks(options.x)) {
     segment(c, [[x(xv), 25], [x(xv), h - margin]], grid, 1);
-    segment(c, [[margin, y(yv)], [w - 24, y(yv)]], grid, 1);
     text(c, format(xv), x(xv), h - margin + 18, {align: "center", size: 12, color: muted});
+  }
+  for (const yv of options.yTicks ?? ticks(options.y)) {
+    segment(c, [[margin, y(yv)], [w - 24, y(yv)]], grid, 1);
     text(c, format(yv), margin - 6, y(yv) + 4, {align: "right", size: 12, color: muted});
   }
   segment(c, [[margin, 25], [margin, h - margin], [w - 24, h - margin]], muted, 1.5);
@@ -152,8 +175,10 @@ function scatter(plot, points, options) {
   for (const sample of points) {
     const [a, b] = sample.values;
     const color = options.groupColors?.get(sample.label) ?? colors[0];
-    dot(c, x(a), y(b), color);
-    text(c, sample.label, x(a) + 10, y(b) - 8, {color});
+    const selected = sample === options.focus;
+    const [dx, dy] = options.offsets?.[sample.label] ?? [10, -8];
+    dot(c, x(a), y(b), color, selected ? 9 : 5);
+    text(c, sample.label, x(a) + dx, y(b) + dy, {color, align: dx < 0 ? "right" : "left"});
   }
 }
 
@@ -161,17 +186,71 @@ function waterOptions(mode) {
   if (mode === "standard") {
     return { x: [-2, 2], y: [-2, 2], xLabel: "Nitrate (z-score)", yLabel: "Chloride (z-score)" };
   }
-  return { x: [0, 30], y: [0, mode === "micro" ? 80000 : 80], xLabel: "Nitrate (mg/L)",
+  return { x: [0, 30], xTicks: [0, 5, 10, 15, 20, 25, 30], y: [0, mode === "micro" ? 80000 : 80], xLabel: "Nitrate (mg/L)",
     yLabel: mode === "micro" ? "Chloride (µg/L)" : "Chloride (mg/L)" };
 }
 
-function metricFigure(container, type) {
+// Supplemental charts read the same values as the main plot. CSS supplies both palettes.
+function svgElement(parent, tag, attributes, value) {
+  const element = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [key, val] of Object.entries(attributes)) element.setAttribute(key, val);
+  if (value !== undefined) element.textContent = value;
+  parent.append(element);
+  return element;
+}
+
+function supportChart(notes, description, height = 190) {
+  return svgElement(notes, "svg", {
+    class: "support-chart", viewBox: `0 0 360 ${height}`, role: "img", "aria-label": description,
+  });
+}
+
+function comparisonBars(notes, title, rows) {
+  const chart = supportChart(notes, title + ". " + rows.map(([label, value]) => label + " " + format(value)).join(", "));
+  svgElement(chart, "text", {x: 18, y: 30, "font-weight": 700}, title);
+  const max = Math.max(...rows.map(([, value]) => value));
+  const left = rows.some(([label]) => label.length > 4) ? 128 : 64;
+  const right = 340 - Math.max(64, format(max).length * 10 + 12);
+  rows.forEach(([label, value, colorIndex], i) => {
+    const y = 42 + (i + .5) * 136 / rows.length;
+    svgElement(chart, "text", {x: 18, y: y + 6}, label);
+    svgElement(chart, "rect", {x: left, y: y - 10, width: (right - left) * value / max, height: 20,
+      rx: 3, fill: `var(${series[colorIndex ?? i]})`});
+    svgElement(chart, "text", {x: 340, y: y + 6, "text-anchor": "end", "font-weight": 700}, format(value));
+  });
+  return chart;
+}
+
+function distanceTriangle(notes) {
+  const sample = comparisonSamples.find(row => row.label === "D");
+  const [dx, dy] = gapsFromB(sample);
+  const length = format(euclidean(reference.values, sample.values));
+  const chart = supportChart(notes, `B to D. A nitrate gap of ${dx} and a chloride gap of ${dy} give a distance of ${length} mg/L.`);
+  svgElement(chart, "text", {x: 18, y: 30, "font-weight": 700}, "Distance from B to D");
+  const rise = 210 * dy / dx;
+  const top = 128 - rise;
+  svgElement(chart, "path", {d: `M36 128H246V${top}Z`, stroke: "var(--pcd-chart-axis)",
+    fill: "var(--lecture-teal)", "fill-opacity": .13, "stroke-width": 2, "stroke-dasharray": "5 3"});
+  svgElement(chart, "path", {d: "M234 128v-12h12", stroke: "var(--pcd-chart-axis)", fill: "none", "stroke-width": 2});
+  svgElement(chart, "path", {d: `M36 128L246 ${top}`, stroke: "var(--lecture-teal)", "stroke-width": 4});
+  for (const [x, y, label] of [[36, 128, "B"], [246, top, "D"]]) {
+    svgElement(chart, "circle", {cx: x, cy: y, r: 6, fill: "var(--lecture-teal)"});
+    svgElement(chart, "text", {x, y: y - 16, "text-anchor": "middle", "font-weight": 700}, label);
+  }
+  svgElement(chart, "text", {x: 141, y: 166, "text-anchor": "middle"}, `Nitrate  ${dx} mg/L`);
+  svgElement(chart, "text", {x: 260, y: 98}, "Chloride");
+  svgElement(chart, "text", {x: 260, y: 120}, `${dy} mg/L`);
+  svgElement(chart, "text", {x: 141, y: 78, "text-anchor": "middle", "font-weight": 700,
+    transform: `rotate(${-Math.atan2(dy, dx) * 180 / Math.PI} 141 98)`}, `${length} mg/L`);
+}
+
+function metricFigure(container, type, notes) {
   const controls = node("div", undefined, "controls");
   const figure = node("div", undefined, "figure");
   const announcement = node("p", undefined, "announce");
   announcement.setAttribute("aria-live", "polite");
   container.append(controls, figure, announcement);
-  const plot = canvas(figure, "Coordinate plot with sample points A, B and C", 650, 310);
+  const plot = columnPlot(figure, "Coordinate plot with sample points A, B and C", 650, 410);
   let metric = ["manhattan", "euclidean", "minkowski"].includes(type) ? type : "manhattan";
   let power = type === "minkowski" ? 3 : 1;
   let end = 1;
@@ -185,27 +264,41 @@ function metricFigure(container, type) {
     choice(controls, "Exponent p", [["1", "1"], ["2", "2"], ["3", "3"], ["5", "5"]], String(power),
       value => { power = Number(value); update(); });
   }
+  let bars;
   function update() {
     const p = metric === "manhattan" ? 1 : metric === "euclidean" ? 2 : power;
+    // Keep unit steps equally long on both axes at every aspect ratio.
+    const ratio = (plot.width - 76) / (plot.height - 77);
+    const xSpan = Math.max(7, 5 * ratio);
+    const ySpan = xSpan / ratio;
     scatter(plot, pairSamples, {
-      x: [-.5, 7.5], y: [-.5, 5.5], xLabel: "Feature 1", yLabel: "Feature 2",
+      x: [3 - xSpan / 2, 3 + xSpan / 2], y: [2 - ySpan / 2, 2 + ySpan / 2],
+      xTicks: [0, 1, 2, 3, 4, 5, 6], yTicks: [0, 1, 2, 3, 4],
+      xLabel: "Feature 1", yLabel: "Feature 2", offsets: {A: [-10, -8]},
       route: { end: pairSamples[end].values, metric: p === 1 ? "manhattan" : p === 2 ? "euclidean" : "minkowski" },
     });
-    const values = pairSamples.slice(1).map(sample => format(minkowski(pairSamples[0].values, sample.values, p)));
-    announcement.textContent = `A–B: ${values[0]}    A–C: ${values[1]}${p > 2 ? "    Dashed line identifies the selected pair." : ""}`;
+    const values = pairSamples.slice(1).map(sample => minkowski(pairSamples[0].values, sample.values, p));
+    bars?.remove();
+    bars = comparisonBars(notes, "Distance from A", [["A–B", values[0]], ["A–C", values[1]]]);
+    const difference = format(Math.abs(values[0] - values[1]));
+    announcement.textContent = (values[0] === values[1] ? "B and C are equally far from A."
+      : `${values[0] < values[1] ? "B" : "C"} is closer to A by ${difference} units.`)
+      + (p > 2 ? " The dashed line marks the selected pair." : "");
   }
   update();
   return update;
 }
 
-function profileFigure(container) {
+function profileFigure(container, notes) {
   const figure = node("div", undefined, "figure");
-  const plot = canvas(figure, "Four wavelength channels showing profiles A, B and C", 650, 300);
-  const {context: c, width: w, height: h} = plot;
+  container.append(figure);
+  const plot = columnPlot(figure, "Four wavelength channels showing profiles A, B and C", 650, 400);
   const profiles = [[1, 3, 2, 4], [2, 6, 4, 8], [4, 2, 3, 1]];
-  const x = index => 62 + index * 168;
-  const y = value => 240 - value * 24;
+  comparisonBars(notes, "Signal at channel 4", profiles.map((values, i) => ["ABC"[i], values[3]]));
   function update() {
+    const {context: c, width: w, height: h} = plot;
+    const x = index => 62 + index * (w - 112) / 3;
+    const y = value => h - 58 - value * (h - 106) / 8;
     c.clearRect(0, 0, w, h);
     for (let n = 0; n <= 8; n += 2) {
       segment(c, [[62, y(n)], [w - 26, y(n)]], grid, 1);
@@ -217,19 +310,17 @@ function profileFigure(container) {
       points.forEach(([a, b]) => dot(c, a, b, colors[i], 5));
       text(c, ["A", "B", "C"][i], points[3][0] + 14, points[3][1] + 5, {color: colors[i]});
     });
-    for (let i = 0; i < 4; i += 1) text(c, i + 1, x(i), 260, {align: "center", size: 13});
+    for (let i = 0; i < 4; i += 1) text(c, i + 1, x(i), h - 38, {align: "center", size: 13});
     text(c, "Wavelength channel", w / 2, h - 11, {align: "center", size: 15});
     text(c, "Signal (arbitrary units)", 62, 24, {size: 14});
   }
-  container.append(figure);
   update();
   return update;
 }
 
-function waterFigure(container, scaling) {
+function waterFigure(container, scaling, notes) {
   const controls = node("div", undefined, "controls");
   const figure = node("div", undefined, "figure");
-  const plot = canvas(figure, "Scatterplot of illustrative water samples", 650, 340);
   const status = node("p", undefined, "announce");
   if (scaling) {
     choice(controls, "Distance input", [["raw", "mg/L for both"], ["micro", "Chloride in µg/L"],
@@ -237,15 +328,27 @@ function waterFigure(container, scaling) {
     container.append(controls);
   }
   container.append(figure);
+  const plot = columnPlot(figure, "Nitrate and chloride concentrations in ten water samples", 650, 440);
   if (scaling) container.append(status);
+  else measurementTables(notes);
   let currentMode = "raw";
+  let bars;
   function update(mode = currentMode) {
     currentMode = mode;
     const points = mode === "standard" ? waterZ : mode === "micro" ? water.map(sample => ({
       ...sample, values: [sample.values[0], 1000 * sample.values[1]],
     })) : water;
-    scatter(plot, points, waterOptions(mode));
     const pair = closestPair(points);
+    const groupColors = scaling ? new Map([...pair.label].map(label => [label, colors[1]])) : new Map(water.map(sample => [
+      sample.label, sample === reference ? colors[1] : comparisonSamples.includes(sample) ? colors[0] : muted,
+    ]));
+    scatter(plot, points, {...waterOptions(mode), groupColors, focus: scaling ? undefined : reference,
+      offsets: {B: [-14, 6], D: [-10, 6], F: [9, 12], G: [-10, 7], H: [-8, -8], I: [9, 13], J: [9, -5]}});
+    if (!scaling) return;
+    bars?.remove();
+    const values = new Map(points.map(sample => [sample.label, sample.values]));
+    bars = comparisonBars(notes, "Distances on the current scale", ["AC", "BD", "HI"].map(([left, right]) =>
+      [left + "–" + right, euclidean(values.get(left), values.get(right)), left + right === pair.label ? 1 : 0]));
     status.textContent = `Closest pair by Euclidean distance: ${pair.label} (${format(pair.distance)}).`;
   }
   update();
@@ -275,20 +378,17 @@ function teachingTable(caption, headers) {
   return table;
 }
 
-function sampleTableFigure(container, view) {
+function sampleTableFigure(container, view, secondStage) {
   const controls = node("div", undefined, "controls");
-  const table = teachingTable("Illustrative water samples", ["Sample", ...waterFeatures]);
+  const showAll = view === "sample-table" || secondStage;
+  const caption = view !== "seven-features" ? "Illustrative water samples"
+    : showAll ? "2/2   Seven variables per sample" : "1/2   Nitrate only";
+  const table = teachingTable(caption, ["Sample", ...(showAll ? waterFeatures : waterFeatures.slice(0, 1))]);
   const body = table.tBodies[0];
   const status = node("p", undefined, "announce");
   status.setAttribute("aria-live", "polite");
-  let showAll = view === "sample-table";
   let sample = "B";
-  if (view === "seven-features") {
-    choice(controls, "Measurements shown", [["one", "Nitrate only"], ["all", "All seven variables"]], "one", value => {
-      showAll = value === "all";
-      update();
-    });
-  } else if (view === "sample-table") {
+  if (view === "sample-table") {
     choice(controls, "Read sample", lecture.water.map(row => [row.label, row.label]), sample, value => {
       sample = value;
       update();
@@ -299,24 +399,21 @@ function sampleTableFigure(container, view) {
     const name = node("th", label);
     name.scope = "row";
     row.append(name);
-    values.forEach(value => { row.insertCell().textContent = value; });
+    (showAll ? values : values.slice(0, 1)).forEach(value => { row.insertCell().textContent = value; });
   }
-  if (view !== "nitrate") container.append(controls);
   const viewport = node("div", undefined, "water-table-wrap");
+  if (view === "seven-features") viewport.classList.add("staged-table");
   viewport.append(table);
+  if (view === "sample-table") container.append(controls);
   container.append(viewport);
-  if (view !== "nitrate") container.append(status);
+  if (view !== "sample-table") return;
+  container.append(status);
 
   function update() {
-    for (const row of table.rows) {
-      for (const cell of [...row.cells].slice(2)) cell.hidden = !showAll;
-    }
     for (const [index, row] of [...body.rows].entries()) {
-      row.classList.toggle("selected-sample", view === "sample-table" && lecture.water[index].label === sample);
+      row.classList.toggle("selected-sample", lecture.water[index].label === sample);
     }
-    status.textContent = view === "sample-table"
-      ? `Read sample ${sample} from left to right. Its feature vector has seven values. The data matrix has ten rows and seven measurement columns.`
-      : showAll ? "Multivariate · Seven measured variables per sample." : "Univariate · One measured variable per sample.";
+    status.textContent = `Read sample ${sample} from left to right. Its feature vector has seven values. The data matrix has ten rows and seven measurement columns.`;
   }
   update();
 }
@@ -359,29 +456,34 @@ function nitrateAnovaFigure(container) {
   container.append(sites, table);
 }
 
-function nitrateTukeyFigure(container) {
+function nitrateTukeyFigure(container, notes) {
   const figure = node("div", undefined, "figure");
+  container.append(figure, node("p", "Points show differences in site means. Bars show simultaneous 95% confidence intervals.", "announce"));
+  const sites = Object.entries(Object.groupBy(lecture.water, sample => sample.site));
+  comparisonBars(notes, "Mean nitrate (mg/L)", sites.map(([site, rows]) =>
+    [site, rows.reduce((sum, row) => sum + row.values[0], 0) / rows.length]));
   const comparisons = lecture.nitrateTukey;
   const description = comparisons.map(({label, estimate, lower, upper}) =>
     `${label}: difference ${format(estimate)}, interval ${format(lower)} to ${format(upper)} mg/L.`).join(" ");
-  const {context: c, width: w} = canvas(figure, `Tukey–Kramer simultaneous 95% confidence intervals. ${description}`, 680, 285);
-  container.append(figure, node("p", "Points show differences in site means. Bars show simultaneous 95% confidence intervals.", "announce"));
+  const plot = columnPlot(figure, `Tukey–Kramer simultaneous 95% confidence intervals. ${description}`, 680, 400);
+  const {context: c, width: w} = plot;
   const x = value => 200 + (value + 1) * (w - 240) / 24;
   function update() {
-    c.clearRect(0, 0, w, 285);
+    const h = plot.height;
+    c.clearRect(0, 0, w, h);
     for (const tick of [0, 5, 10, 15, 20]) {
-      segment(c, [[x(tick), 26], [x(tick), 214]], tick === 0 ? muted : grid, tick === 0 ? 2 : 1, tick === 0 ? [4, 4] : []);
-      text(c, tick, x(tick), 235, {align: "center", size: 15});
+      segment(c, [[x(tick), 18], [x(tick), h - 64]], tick === 0 ? muted : grid, tick === 0 ? 2 : 1, tick === 0 ? [4, 4] : []);
+      text(c, tick, x(tick), h - 43, {align: "center", size: 15});
     }
     for (const [index, {label, estimate, lower, upper}] of comparisons.entries()) {
-      const y = 55 + index * 64;
+      const y = 12 + (index + .5) * (h - 82) / comparisons.length;
       text(c, label, 10, y + 5, {size: 16});
       segment(c, [[x(lower), y], [x(upper), y]], colors[0], 3);
       for (const bound of [lower, upper]) segment(c, [[x(bound), y - 6], [x(bound), y + 6]], colors[0], 2);
       dot(c, x(estimate), y, colors[0], 6);
       text(c, `[${format(lower)}, ${format(upper)}]`, x(estimate), y + 22, {align: "center", size: 13});
     }
-    text(c, "Difference in mean nitrate (mg/L)", 420, 272, {align: "center", size: 16});
+    text(c, "Difference in mean nitrate (mg/L)", 420, h - 13, {align: "center", size: 16});
   }
   update();
   return update;
@@ -460,45 +562,78 @@ function imageTensorFigure(container) {
   update();
 }
 
-function similarityFigure(container) {
-  const controls = node("div", undefined, "controls");
-  const table = teachingTable("Distances from sample B (mg/L)", ["Pair", "Nitrate gap", "Chloride gap", "Distance"]);
-  const status = node("p", undefined, "announce");
-  status.setAttribute("aria-live", "polite");
-  const reference = water.find(sample => sample.label === "B");
-  const candidates = water.filter(sample => ["A", "C", "D"].includes(sample.label));
-  choice(controls, "Distance uses", [["one", "Nitrate only"], ["both", "Nitrate and chloride"]], "one", update);
-  container.append(controls, table, status);
+function firstMeasurementRound(notes) {
+  const sample = lecture.water.find(row => row.label === reference.label);
+  const value = sample.values[0] + " mg/L";
+  const chart = supportChart(notes, `Round 1. Sample B, nitrate in the first column, ${value}.`, 218);
+  svgElement(chart, "text", {x: 18, y: 30, "font-weight": 700}, "Round 1");
+  lecture.water.forEach((row, i) => {
+    const y = 44 + 16 * i;
+    row.values.forEach((_, j) => {
+      const selected = row === sample && j === 0;
+      svgElement(chart, "rect", {x: 18 + j * 23, y, width: 21, height: 14, rx: 1,
+        fill: selected ? "var(--lecture-teal)" : "var(--lecture-divider)", opacity: selected ? 1 : .45});
+    });
+    if (row === sample) {
+      svgElement(chart, "path", {d: `M29 ${y + 7}H196`, stroke: "var(--lecture-teal)", "stroke-width": 2});
+      for (const [k, label] of ["Sample B", "Nitrate", value].entries()) {
+        svgElement(chart, "text", {x: 206, y: y + 13 + 26 * k, "font-weight": k === 1 ? 400 : 700}, label);
+      }
+    }
+  });
+}
 
-  function update(mode) {
-    const features = mode === "one" ? 1 : 2;
-    const distances = candidates.map(sample => ({
-      name: sample.label,
-      gaps: sample.values.map((value, index) => Math.abs(value - reference.values[index])),
-      distance: euclidean(reference.values.slice(0, features), sample.values.slice(0, features)),
-    })).sort((a, b) => a.distance - b.distance);
-    const nearest = distances[0].distance;
-    table.tHead.rows[0].cells[2].textContent = features === 1 ? "Chloride gap (excluded)" : "Chloride gap";
-    table.tBodies[0].replaceChildren();
-    for (const {name, gaps, distance} of distances) {
+function measurementTables(notes) {
+  const tables = node("div", undefined, "measurement-tables");
+  for (const [index, title] of waterFeatures.slice(0, 2).entries()) {
+    const table = teachingTable(title, ["Sample", ...comparisonSamples.map(sample => sample.label)]);
+    for (const [label, read] of [["Level", sample => sample.values[index]], ["Gap to B", sample => gapsFromB(sample)[index]]]) {
       const row = table.tBodies[0].insertRow();
-      const label = node("th", "B–" + name);
-      label.scope = "row";
-      row.append(label);
+      const name = node("th", label);
+      name.scope = "row";
+      row.append(name);
+      for (const sample of comparisonSamples) {
+        const cell = row.insertCell();
+        cell.textContent = read(sample);
+        if (sample === reference) cell.classList.add("reference-value");
+      }
+    }
+    tables.append(table);
+  }
+  notes.append(tables);
+}
+
+function similarityFigure(container) {
+  const stack = node("div", undefined, "distance-tables");
+  const pairs = comparisonSamples.filter(sample => sample !== reference).map(sample => ({
+    label: "B–" + sample.label,
+    gaps: gapsFromB(sample),
+    distance: euclidean(reference.values, sample.values),
+  }));
+  for (const both of [false, true]) {
+    const caption = both ? "Nitrate and chloride (mg/L)" : "Nitrate only (mg/L)";
+    const table = teachingTable(caption, ["Pair", "Nitrate gap", "Chloride gap", "Distance"]);
+    const nearest = Math.min(...pairs.map(pair => both ? pair.distance : pair.gaps[0]));
+    for (const {label, gaps, distance} of pairs) {
+      const row = table.tBodies[0].insertRow();
+      const name = node("th", label);
+      name.scope = "row";
+      row.append(name);
       row.insertCell().textContent = format(gaps[0]);
       const chloride = row.insertCell();
-      chloride.textContent = format(gaps[1]);
-      chloride.classList.toggle("excluded-feature", features === 1);
-      const cell = row.insertCell();
-      cell.textContent = format(distance);
-      if (distance === nearest) cell.classList.add("minimum");
+      chloride.textContent = both ? format(gaps[1]) : "—";
+      if (!both) chloride.setAttribute("aria-label", "Chloride excluded");
+      const value = both ? distance : gaps[0];
+      const result = row.insertCell();
+      result.textContent = format(value);
+      if (value === nearest) {
+        result.classList.add("minimum");
+        result.append(node("span", " (nearest)", "sr-only"));
+      }
     }
-    const names = distances.filter(pair => pair.distance === nearest).map(pair => pair.name);
-    status.textContent = names.length > 1
-      ? `${names.join(" and ")} tie as most similar to B using nitrate alone (distance ${format(nearest)} mg/L).`
-      : `${names[0]} is most similar to B among these candidates using both variables (straight-line distance ${format(nearest)} mg/L).`;
+    stack.append(table);
   }
-  update("one");
+  container.append(stack);
 }
 
 function palette(groups) {
@@ -706,7 +841,9 @@ function hcaFigure(container, type) {
 const hcaVisuals = new Set(["start", "first", "linkage", "build", "last", "cut3", "cut5", "rotation", "transfer"]);
 const metricVisuals = new Set(["metrics", "manhattan", "euclidean", "minkowski"]);
 
-function render(index) {
+function render(index, secondStage) {
+  plotObserver?.disconnect();
+  plotObserver = undefined;
   const entry = lecture.slides[index];
   const slide = node("article", undefined, `slide ${entry.visual}`);
   const title = node("h1", entry.title);
@@ -719,7 +856,7 @@ function render(index) {
     const content = node("div", undefined, hcaVisuals.has(entry.visual) ? "content hca" : "content");
     const prose = node("div", undefined, "lead prose");
     const points = node("ul", undefined, "teaching-points");
-    for (const line of entry.body.split("\n")) {
+    for (const line of (secondStage ? entry.nextBody : entry.body).split("\n")) {
       const item = node("li");
       const marker = node("span", undefined, "teaching-point-marker");
       marker.setAttribute("aria-hidden", "true");
@@ -738,44 +875,44 @@ function render(index) {
       legend.append(node("summary", "Symbols and conventions"), appendMathText(node("p"), entry.legend));
       prose.append(legend);
     }
-    let illustration;
+    const notes = node("div", undefined, "illustrated-notes");
+    notes.append(prose);
+    const visual = node("section", undefined, "visual");
+    const type = entry.visual;
+    visual.setAttribute("aria-label", entry.title);
     if (entry.illustration) {
-      illustration = node("img", undefined, "slide-illustration");
+      const illustration = node("img", undefined, "slide-illustration");
       illustration.src = "./illustrations/" + entry.illustration.file;
       illustration.alt = entry.illustration.alt;
-      if (entry.visual === "recap") {
-        content.append(prose, illustration);
-      } else if (entry.visual === "data-cube") {
-        content.append(prose);
-      } else {
-        content.dataset.compositionProfile = "illustrated-table";
-        const notes = node("div", undefined, "illustrated-notes");
-        notes.append(prose, illustration);
-        content.append(notes);
-      }
-    } else {
-      content.append(prose);
-    }
-    if (entry.visual !== "recap") {
-      const visual = node("section", undefined, "visual");
-      visual.setAttribute("aria-label", entry.visual === "data-cube" ? "Data cube diagram" : "Interactive illustration");
-      content.append(visual);
-      if (metricVisuals.has(entry.visual)) redraw = metricFigure(visual, entry.visual);
-      else if (["nitrate", "seven-features", "sample-table"].includes(entry.visual)) sampleTableFigure(visual, entry.visual);
-      else if (entry.visual === "anova") nitrateAnovaFigure(visual);
-      else if (entry.visual === "tukey") redraw = nitrateTukeyFigure(visual);
-      else if (entry.visual === "distance-matrix") waterDistanceMatrixFigure(visual);
-      else if (entry.visual === "data-cube") {
-        const figure = node("figure", undefined, "figure cube-figure");
+      if (type === "recap" || type === "data-cube") {
+        const figure = node("figure", undefined, "figure");
         figure.append(illustration);
         visual.append(figure);
+      } else {
+        notes.append(illustration);
       }
-      else if (entry.visual === "image-tensor") imageTensorFigure(visual);
-      else if (entry.visual === "similarity") similarityFigure(visual);
-      else if (entry.visual === "profiles") redraw = profileFigure(visual);
-      else if (entry.visual === "water" || entry.visual === "scaling") redraw = waterFigure(visual, entry.visual === "scaling");
-      else if (hcaVisuals.has(entry.visual)) redraw = hcaFigure(visual, entry.visual);
     }
+    if (metricVisuals.has(type)) redraw = metricFigure(visual, type, notes);
+    else if (["nitrate", "seven-features", "sample-table"].includes(type)) sampleTableFigure(visual, type, secondStage);
+    else if (type === "anova") nitrateAnovaFigure(visual);
+    else if (type === "tukey") redraw = nitrateTukeyFigure(visual, notes);
+    else if (type === "distance-matrix") waterDistanceMatrixFigure(visual);
+    else if (type === "data-cube") firstMeasurementRound(notes);
+    else if (type === "image-tensor") imageTensorFigure(visual);
+    else if (type === "similarity") {
+      distanceTriangle(notes);
+      similarityFigure(visual);
+    }
+    else if (type === "profiles") redraw = profileFigure(visual, notes);
+    else if (type === "water" || type === "scaling") redraw = waterFigure(visual, type === "scaling", notes);
+    else if (hcaVisuals.has(type)) redraw = hcaFigure(visual, type);
+
+    if (visual.querySelector(":scope > .figure:not(.number-line) > :is(canvas, img)")) {
+      content.dataset.compositionProfile = "info-visual";
+    } else if (notes.childElementCount > 1) {
+      content.dataset.compositionProfile = "illustrated-table";
+    }
+    content.append(notes.childElementCount > 1 ? notes : prose, visual);
     slide.append(content);
     if (entry.source) {
       const label = new URL(entry.source).pathname.includes("/handbook/") ? "NIST/SEMATECH Handbook" : "NIST Dataplot";
@@ -789,27 +926,38 @@ function render(index) {
     }
   }
   deck.replaceChildren(slide);
-  previous.disabled = index === 0;
-  next.disabled = index === lecture.slides.length - 1;
-  counter.textContent = `Slide ${index + 1} of ${lecture.slides.length}`;
+  previous.disabled = index === 0 && !secondStage;
+  next.disabled = index === lecture.slides.length - 1 && (!entry.nextBody || secondStage);
+  const stageLabel = entry.nextBody ? `, step ${secondStage ? 2 : 1} of 2` : "";
+  counter.textContent = `Slide ${index + 1} of ${lecture.slides.length}${stageLabel}`;
   progress.style.setProperty("--progress", `${100 * (index + 1) / lecture.slides.length}%`);
   window.scrollTo(0, 0);
 }
 
 let current = 0;
+let secondStage = false;
 function readHash() {
-  const route = location.hash.slice(1);
+  const [route, step] = location.hash.slice(1).split("/");
   current = Math.max(0, lecture.slides.findIndex(slide => slide.route === route));
-  render(current);
+  secondStage = Boolean(lecture.slides[current].nextBody && step === "2");
+  render(current, secondStage);
 }
 function go(index) {
-  if (index >= 0 && index < lecture.slides.length) location.hash = lecture.slides[index].route;
+  const back = index < current;
+  const entry = lecture.slides[current];
+  if (entry.nextBody && (back ? secondStage : !secondStage)) {
+    location.hash = entry.route + (back ? "" : "/2");
+  } else if (lecture.slides[index]) {
+    const target = lecture.slides[index];
+    location.hash = target.route + (back && target.nextBody ? "/2" : "");
+  }
 }
 previous.addEventListener("click", () => go(current - 1));
 next.addEventListener("click", () => go(current + 1));
 window.addEventListener("hashchange", readHash);
 document.addEventListener("keydown", event => {
-  if (event.ctrlKey || event.altKey || event.metaKey || event.target.closest("input, select, button, summary, a")) return;
+  if (event.ctrlKey || event.altKey || event.metaKey || event.target.closest("input, select, button:not(#back, #forward), summary, a")) return;
+  if (event.key === " " && event.target.closest("button")) return;
   if (["ArrowRight", "PageDown", " "].includes(event.key)) { event.preventDefault(); go(current + 1); }
   if (["ArrowLeft", "PageUp"].includes(event.key)) { event.preventDefault(); go(current - 1); }
 });

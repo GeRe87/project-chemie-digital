@@ -56,9 +56,10 @@ export default {
       "title": "The same samples now have seven measurements",
       "section": "From one variable to many",
       "visual": "seven-features",
-      "body": "Nitrate alone is univariate. Add six other variables for the same ten samples and the data become multivariate.\nOne-way ANOVA addresses one response at a time and needs group labels. Seven separate tests still leave us without a joint measure of similarity.",
+      "body": "We measured nitrate in ten water samples. One variable per sample makes this a univariate data set.\nANOVA compared the mean nitrate concentrations at three known sites. Can we group the samples without the site labels?",
       "notes": "12–16 min. Expand the table from one to seven measurements. Show that samples can agree in nitrate but differ in another variable. Explain that jointly testing predefined groups is a different question from discovering groups.",
       "source": "",
+      "nextBody": "We now have seven measurements for each of the same ten samples. The data are multivariate.\nSeven separate ANOVAs would still need group labels. How can we measure similarity across all seven variables?",
       "illustration": {
         "file": "water-analysis.svg",
         "alt": "Sample tubes and an instrument illustrate several measurements from the same water sample."
@@ -72,7 +73,7 @@ export default {
       "title": "How do we compare two samples on several variables?",
       "section": "From samples to distances",
       "visual": "water",
-      "body": "Start with two of our seven variables. On the plot, each water sample has a nitrate coordinate and a chloride coordinate.\nLook at B. Which sample is most similar if you consider nitrate alone? What changes when you include chloride?",
+      "body": "Each point represents one sample. Read nitrate across the plot and chloride up the plot.\nCompare B with A, C and D. Which samples are closest to B on each axis?",
       "notes": "16–18 min. Project the same ten samples onto two variables. Focus attention on B relative to A, C and D.",
       "source": "",
       "category": "cd:UseCaseSlide",
@@ -84,7 +85,7 @@ export default {
       "title": "How can distance describe similarity?",
       "section": "From samples to distances",
       "visual": "similarity",
-      "body": "Compare sample B with A, C and D. Start with nitrate, then include chloride.\nA distance combines differences across the selected variables into one number for each pair. A smaller distance means the pair is more similar under that rule. The same idea extends to all seven variables.",
+      "body": "A smaller distance means greater similarity. On nitrate alone, A and C tie as B’s nearest neighbours.\nInclude chloride and D is closest to B. The straight line combines both gaps into one distance.",
       "notes": "18–21 min. Ask why A and C tie on nitrate alone and why D is closest when both features enter the straight-line distance. The rank describes closeness under this choice of variables, units and distance. Introduce distance rules next.",
       "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
       "category": "cd:ExplorationSlide",
@@ -161,11 +162,11 @@ export default {
       "position": 12
     },
     {
-      "title": "Scaling can change the closest pair",
+      "title": "Scaling can change the order of distances",
       "section": "Distances",
       "visual": "scaling",
-      "body": "Express the chloride values in mg/L, then in µg/L. The water samples are the same.\nCompare raw Euclidean distances with distances after standardising each feature.",
-      "notes": "32–35 min. Use the buttons to compare the closest pair in each representation. Each axis is independently fitted to the display range. Read the stated nearest pair, since visual panel proportions do not define the metric. Discuss when a feature deserves more weight.",
+      "body": "Which pair is closer, A–C or B–D? Change the chloride unit from mg/L to µg/L and compare the bars.\nNow standardise both variables. Which pair is closer now?",
+      "notes": "32–35 min. B–D is closer than A–C with the raw values. Standardising both variables reverses that order. H–I remains the closest pair overall. Each axis fits the display independently, so read distances from the bars. Discuss when a feature deserves more weight.",
       "source": "",
       "category": "cd:ExplorationSlide",
       "categoryLabel": "Exploration",
@@ -205,7 +206,7 @@ export default {
       "section": "Organising data",
       "visual": "data-cube",
       "body": "Repeat the same panel on the same samples. Each round gives a new sample-by-variable matrix.\nKeep the matrices as layers. Each value is indexed by sample, variable and round.",
-      "notes": "42–44 min. Point to the three labelled layers and count 10 × 7 × 3. Only the first layer represents the measurements seen so far.",
+      "notes": "42–44 min. Find the first nitrate reading for B in the second row of the first layer. Point to the three labelled layers and count 10 × 7 × 3. Only the first layer represents the measurements seen so far.",
       "source": "",
       "illustration": {
         "file": "measurement-cube.svg",

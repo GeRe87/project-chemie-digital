@@ -42,13 +42,14 @@
   }
 }
 
-/* A note and illustration form one column. The evidence table is its peer. */
-[data-composition-profile="illustrated-table"] {
+/* A note and its supporting graphic form one column beside the main evidence. */
+:is([data-composition-profile="illustrated-table"], [data-composition-profile="info-visual"]) {
   --lecture-column-gap: clamp(1rem, 3.1vw, 4rem);
   --lecture-stack-gap: clamp(.65rem, 1.65vh, 1rem);
 }
 
-[data-composition-profile="illustrated-table"] > :is(.illustrated-notes, [data-composition-region-container="primary"]) {
+:is([data-composition-profile="illustrated-table"], [data-composition-profile="info-visual"]) > .illustrated-notes,
+[data-composition-profile="illustrated-table"] > [data-composition-region-container="primary"] {
   display: flex;
   flex-direction: column;
   align-items: stretch;
@@ -57,14 +58,16 @@
   align-self: stretch;
 }
 
-[data-composition-profile="illustrated-table"] > :is(.illustrated-notes, [data-composition-region-container="primary"]) > * {
+.content > .illustrated-notes > *,
+[data-composition-profile="illustrated-table"] > [data-composition-region-container="primary"] > * {
   inline-size: 100%;
   max-inline-size: none;
   margin: 0;
   border-radius: var(--lecture-panel-radius);
 }
 
-[data-composition-profile="illustrated-table"] > :is(.illustrated-notes, [data-composition-region-container="primary"]) > :is(img, figure) {
+.content > .illustrated-notes > :is(img, figure),
+[data-composition-profile="illustrated-table"] > [data-composition-region-container="primary"] > :is(img, figure) {
   display: block;
   margin-block-start: auto;
   block-size: auto;
@@ -99,11 +102,79 @@
 
 .reveal .slides section[data-composition-profile="illustrated-table"] > [data-composition-region-container="secondary"] {
   display: grid;
+  gap: var(--lecture-stack-gap);
   min-inline-size: 0;
   overflow-x: auto;
 }
 
-@media (min-width: 851px) {
+/* Stretch only an unaccompanied plot in a two-column region. Keep legends
+   and controls at their natural size and preserve the SVG viewBox. */
+@media screen and (min-width: 901px) {
+  html:not(.print-pdf) .reveal .slides section[data-composition="learning-stage"]:has(> [data-composition-region-container="primary"]):has(> [data-composition-region-container="secondary"]):not(
+    [data-composition-profile="visual-media"],
+    [data-composition-profile="visual-formula"]:has([data-diagram-type="flow"], [data-media-aspect="panoramic"])
+  )
+    > :is([data-composition-region-container="primary"], [data-composition-region-container="secondary"]):has(> :is([data-component-kind="visual"], .media-reference):only-child) {
+    align-self: stretch;
+    min-height: 0;
+    > :only-child {
+      margin: 0;
+      height: 100%;
+      min-height: 0;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    > .media-reference, .d3-chart-host > .d3-chart-figure {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      box-sizing: border-box;
+    }
+    > .media-reference > :is(img, svg), .d3-chart-figure > .d3-chart-svg {
+      /* Keep the intrinsic contribution for rows that size to content. */
+      flex: 1 1 auto;
+      min-height: 0;
+      width: 100%;
+      object-fit: contain;
+    }
+  }
+  html:not(.print-pdf) .reveal .slides section[data-composition-profile="info-visual"]
+    > [data-composition-region-container="primary"]:has(> .media-reference:nth-child(2):last-child) {
+    align-self: stretch;
+    gap: var(--lecture-stack-gap);
+    > .media-reference {
+      flex: 1 1 0;
+      min-height: 0;
+      width: 100%;
+      margin: 0;
+      border-radius: var(--lecture-panel-radius);
+    }
+    > .media-reference :is(img, svg) { width: 100%; height: 100%; object-fit: contain; }
+  }
+}
+
+@media screen and (min-width: 851px) {
+  .content[data-composition-profile="info-visual"] > .visual {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    min-height: 0;
+    > .figure {
+      display: flex;
+      flex-direction: column;
+      flex: 1 1 0;
+      min-block-size: 14rem;
+      margin: 0;
+      > :is(canvas, img) {
+        flex: 1 1 0;
+        width: 100%;
+        height: 0;
+        min-height: 0;
+        object-fit: contain;
+      }
+    }
+  }
+
   .content[data-composition-profile="illustrated-table"] {
     grid-template-areas:
       ". controls"
@@ -119,14 +190,18 @@
   .content[data-composition-profile="illustrated-table"] > .illustrated-notes { grid-area: notes; }
   .content[data-composition-profile="illustrated-table"] > .visual { display: contents; }
   .content[data-composition-profile="illustrated-table"] > .visual > .controls { grid-area: controls; }
-  .content[data-composition-profile="illustrated-table"] > .visual > :is(.water-table-wrap, table) { grid-area: evidence; }
+  .content[data-composition-profile="illustrated-table"] > .visual > :is(.water-table-wrap, .distance-tables, table) { grid-area: evidence; }
+  .content[data-composition-profile="illustrated-table"]:has(.distance-tables, .staged-table) {
+    align-content: stretch;
+    grid-template-rows: auto 1fr auto;
+  }
   .content[data-composition-profile="illustrated-table"] > .visual > .announce { grid-area: status; }
   .content[data-composition-profile="illustrated-table"] .water-table-wrap { display: grid; }
 }
 
 @media (max-width: 850px) {
-  .content[data-composition-profile="illustrated-table"] > .illustrated-notes { display: contents; }
-  .content[data-composition-profile="illustrated-table"] > .illustrated-notes > img { grid-row: 3; }
+  .content > .illustrated-notes { display: contents; }
+  .content > .illustrated-notes > :is(img, .support-chart) { grid-row: 3; }
   .reveal .slides section[data-composition-profile="illustrated-table"] { grid-template: auto auto auto auto / minmax(0, 1fr); align-content: start; }
   .reveal .slides section[data-composition-profile="illustrated-table"] > [data-composition-region-container="primary"] { grid-area: 2 / 1; }
   .reveal .slides section[data-composition-profile="illustrated-table"] > [data-composition-region-container="secondary"] { grid-area: 3 / 1; }
