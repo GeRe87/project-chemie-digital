@@ -967,49 +967,98 @@ export default {
       "position": 30
     },
     {
-      "title": "What does one more group cost?",
-      "body": "Recall linear regression with group indicators. For one response y, each fixed group has one fitted mean. A water profile has ten coordinates, so each new centre needs ten means.",
-      "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc433.htm",
+      "title": "How many groups would we find without labels?",
+      "body": "Start with one mean profile for all 100 samples. Each autoscaled variable contributes 99 to the within-cluster sum of squares (WSS). We will fit k = 1 to 10, with 50 starts at each k.",
+      "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
       "takeaway": "",
-      "stepKey": "parameters",
-      "section": "From ANOVA to model comparison",
+      "stepKey": "baseline",
+      "section": "How starting centres affect the fit",
       "visual": "walkthrough",
-      "notes": "121–126 min. In a one-way model without an intercept there is one parameter per fixed group for a scalar response. Our ten-dimensional clustering has ten coordinates per centre plus learned memberships. Ordinary F inference on its own input is invalid. The new response is simulated separately. The planned reduced model pools C1 and C2 of the fixed five-cluster solution. Assume independent normal errors with equal variance. First illustrate this single planned contrast at 5%. Next consider the same data with a family of nine planned contrasts.",
+      "notes": "121–126 min. Ask the class to set aside the HCA result. Define the rule before looking at the scores. Compare k = 1 to 10 on all ten autoscaled measurements. For the global check use the maximum CH for k = 2 to 10 under a one-cloud model, with alpha 0.05. Keep k = 1 unless this reference is rejected. Otherwise take the largest CH, choosing smaller k on an exact tie. Give each k the same 50 reproducible starts. Each start draws distinct rows, with a matching prefix across k. Use only the measurements. The demonstrations of starts 1 and 3 allow us to compare memberships without knowing the source groups. For ARI count pairs together in both fits, subtract chance agreement under fixed group sizes, then divide by the maximum above chance. ARI can be negative. Average all 1225 run pairs per k, excluding the trivial one-group solution. Exact repeats of the best grouping are stricter than high ARI. See Kuncheva and Vetrov (2006), doi 10.1109/TPAMI.2006.226.",
       "steps": [
         {
-          "title": "What can a nested F-test tell us?",
-          "body": "K-means used the ten measurements to form the groups. Testing those same values would reuse the evidence. Freeze the five groups and specify one comparison before measuring a new response.",
-          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc433.htm",
+          "title": "Two starts can swap group numbers",
+          "body": "Fit two centres from two different sets of starting samples. Follow the bands. All 60 samples on one side and all 40 on the other stay together. The group numbers swap.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957665#page=31",
           "takeaway": "",
-          "stepKey": "plan"
+          "stepKey": "swap"
         },
         {
-          "title": "Do C1 and C2 have the same mean alkalinity?",
-          "body": "Simulate one extra lab result per sample. Fit a shared mean for C1 and C2 and separate means for C3, C4 and C5. Add the squared vertical residuals to get the error sum of squares, SSE.",
-          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc433.htm",
+          "title": "How often do two centres give the same answer?",
+          "body": "Run K-means to convergence from 50 sets of randomly chosen rows. Keep the lowest WSS. Count how often the same samples end up together, even if the group numbers change.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
           "takeaway": "",
-          "stepKey": "pooled"
+          "stepKey": "fit2"
         },
         {
-          "title": "One extra coefficient gives C2 its own mean",
-          "body": "Release the equality constraint. C1 and C2 now each have a mean. C3 to C5 stay unchanged. Compare the reduction in SSE with the cost of one additional parameter.",
-          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc433.htm",
+          "title": "At three centres the memberships change",
+          "body": "Compare starts 1 and 3 again. This time one group splits and two others merge. The adjusted Rand index (ARI) measures agreement after allowing for chance.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957665#page=31",
           "takeaway": "",
-          "stepKey": "split"
+          "stepKey": "change"
         },
         {
-          "title": "Is the reduction large relative to the residual noise?",
-          "body": "Divide the gain per extra parameter by the residual variance of the five-mean model. With independent normal errors of equal variance, compare F with the 5% critical value.",
-          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc433.htm",
+          "title": "How much does the start matter at k = 3?",
+          "body": "Follow the lowest WSS as each run finishes. Start 7 improves on the first six. Only 12 of the 50 starts reach the same best grouping.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
           "takeaway": "",
-          "stepKey": "test"
+          "stepKey": "fit3"
         },
         {
-          "title": "The two groups differ in mean alkalinity",
-          "body": "The test supports separate means for C1 and C2 in this simulation. It answers one planned question about alkalinity. We still need to decide how many groups describe the original profiles.",
-          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc433.htm",
+          "title": "Try four centres across the same 50 starts",
+          "body": "Each dot is the final WSS of one run. The lowest line tells us how compact the best fit is. The spread of the dots shows how much the starting samples matter.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
           "takeaway": "",
-          "stepKey": "result"
+          "stepKey": "fit4"
+        },
+        {
+          "title": "Do more centres always make the fit less stable?",
+          "body": "Five centres reproduce the best grouping more often than four. Compare the last column. A single run could still give a much higher WSS.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
+          "takeaway": "",
+          "stepKey": "fit5"
+        },
+        {
+          "title": "What changes with a sixth centre?",
+          "body": "The minimum WSS falls again. Only four starts reach that same best grouping. A smaller WSS and repeatable membership answer different questions.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
+          "takeaway": "",
+          "stepKey": "fit6"
+        },
+        {
+          "title": "Repeat the search at seven centres",
+          "body": "Let every sample move to its nearest centre at every iteration. Each fit starts from the original measurements, so the seven groups need no labels from the six-group fit.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
+          "takeaway": "",
+          "stepKey": "fit7"
+        },
+        {
+          "title": "Several fits can have almost the same WSS",
+          "body": "At eight centres the best grouping appears only once. Similar WSS values can hide differences in membership. Which samples still stay together?",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
+          "takeaway": "",
+          "stepKey": "fit8"
+        },
+        {
+          "title": "Nine centres give another drop in WSS",
+          "body": "The table keeps the smallest and largest WSS across starts. A single starting configuration could give a misleading result.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
+          "takeaway": "",
+          "stepKey": "fit9"
+        },
+        {
+          "title": "Ten centres complete the search",
+          "body": "We now have 500 fits. A centre can move closer to a few samples when we add more centres. The smallest WSS alone gives us little reason to stop.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
+          "takeaway": "",
+          "stepKey": "fit10"
+        },
+        {
+          "title": "Which memberships survive a change of start?",
+          "body": "Compare all pairs of starts at the same k. Average their ARI. Two centres give the most consistent memberships here. To assess stability on new samples we would need to resample or repeat the study.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957665#page=31",
+          "takeaway": "",
+          "stepKey": "stability"
         }
       ],
       "category": "cd:WorkedCalculationSlide",
@@ -1018,84 +1067,49 @@ export default {
       "position": 31
     },
     {
-      "title": "Can we test every split from one to ten groups?",
-      "body": "Fix a nested sequence using only the water profiles. Each split adds one alkalinity mean. Use the ten-group model to estimate noise for all nine tests. Divide 0.05 by nine to control the chance of any false rejection.",
-      "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+      "title": "How much does each extra centre save?",
+      "body": "Compare the best fit at each k. The fifth centre reduces WSS by about 97. The sixth saves about 23. How can we weigh this gain against the cost of fitting more centres?",
+      "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
       "takeaway": "",
-      "stepKey": "plan",
-      "section": "Testing a sequence of fixed splits",
+      "stepKey": "wss",
+      "section": "A global comparison of model sizes",
       "visual": "walkthrough",
-      "notes": "126–131 min. Revisit the simulation with nine planned contrasts. Use only the original profiles to define the splits. Begin with the two water families. Keep C4 and C5 together at k = 3 and reserve C1 vs C2 for k = 5. Then bisect each original cluster once with two-means in descending order of within-group profile WSS. Each split adds one orthogonal contrast for the separate alkalinity response. Estimate error within the ten finest groups to exclude any remaining between-group differences. This gives a common 90 residual degrees of freedom. Assume independent Gaussian errors with constant variance and a correct full mean model. Compare each raw p-value with 0.05/9. Even a non-significant parent may contain a significant child. Do not select k by the last rejection.",
+      "notes": "126–131 min. WSS is the sum of squared Euclidean distances to the fitted means. B = W₁ − Wₖ is the sum of squared distances from centres to the grand mean, weighted by group size. The Caliński–Harabasz variance ratio uses k − 1 and n − k, exactly the terms in the one-way ANOVA analogy. k = 1 has no between-group degrees of freedom. Compare all nine eligible scores, including later rises. Learned memberships invalidate ordinary F critical values. See Caliński and Harabasz (1974), doi 10.1080/03610927408827101, and Chen and Witten (2023), JMLR 24(152). For each single-start search use the corresponding start at every k. Frequency of winning with one start is a diagnostic of the optimisation, not a vote on the number of groups.",
       "steps": [
         {
-          "title": "Start with one mean for all 100 samples",
-          "body": "The dots show the separate alkalinity measurements. The horizontal line gives the fitted mean. Each new split replaces one horizontal line with two.",
-          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+          "title": "How does the ANOVA idea apply here?",
+          "body": "Subtract the remaining WSS from the original total. Divide the between-group and within-group sums by their degrees of freedom. Their ratio is the Caliński–Harabasz index (CH).",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
           "takeaway": "",
-          "stepKey": "k1"
+          "stepKey": "ratio"
         },
         {
-          "title": "The first two families have similar mean alkalinity",
-          "body": "Compare C1 and C2 together with C3 to C5 together. The gain is small. Would stopping at this first inconclusive result hide differences within a family?",
-          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+          "title": "When would we keep just one centre?",
+          "body": "Extra centres must explain more variation to keep the same CH score. At k = 1 the ratio is undefined. We keep one centre unless our highest score exceeds what we would expect from a single Gaussian population.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
           "takeaway": "",
-          "stepKey": "k2"
+          "stepKey": "rule"
         },
         {
-          "title": "Three groups reveal a difference inside the second family",
-          "body": "Separate C3 from C4 and C5. Their alkalinity means differ sharply. Combining high and low values in one family had masked that difference.",
-          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+          "title": "Would we stop after the score falls at three?",
+          "body": "A high CH means the centres are far apart relative to the spread inside groups. Two centres beat three. We still have seven candidates to check.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
           "takeaway": "",
-          "stepKey": "k3"
+          "stepKey": "early"
         },
         {
-          "title": "C4 and C5 also differ in alkalinity",
-          "body": "Give C4 and C5 their own means. The p-value again falls below the threshold for nine comparisons. C1 and C2 still share one mean.",
-          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+          "title": "Which k has the highest pseudo-F score?",
+          "body": "The score rises again and peaks at five, just above two. K-means chose these memberships from the same data, so an ordinary F table cannot give us a valid p-value.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
           "takeaway": "",
-          "stepKey": "k4"
+          "stepKey": "scan"
         },
         {
-          "title": "The split between C1 and C2 still matters",
-          "body": "The gain in SSE is the same as in our single test. Here the denominator uses all ten groups, so F changes slightly. The difference survives the stricter threshold.",
-          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+          "title": "Could one starting set change our choice?",
+          "body": "Take one start at every k and record which k wins. Repeat this 50 times. Now compare with the curve obtained by keeping the lowest WSS across all starts at each k.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
           "takeaway": "",
-          "stepKey": "k5"
-        },
-        {
-          "title": "Does splitting C4 into two groups help?",
-          "body": "C4 has the largest within-group WSS across the ten original measurements. A two-centre fit splits it into C4a and C4b. Their mean alkalinities are almost identical.",
-          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
-          "takeaway": "",
-          "stepKey": "k6"
-        },
-        {
-          "title": "Next we split C3",
-          "body": "We continue with the planned comparisons even after an inconclusive result. This split reduces the error a little. The two alkalinity means are still close.",
-          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
-          "takeaway": "",
-          "stepKey": "k7"
-        },
-        {
-          "title": "Now we split C2",
-          "body": "The fit gains another free mean. SSE falls again, but the improvement is small compared with the estimated noise in the lab measurement.",
-          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
-          "takeaway": "",
-          "stepKey": "k8"
-        },
-        {
-          "title": "Splitting C1 also gives little improvement",
-          "body": "The two child groups have similar mean alkalinity. A large p-value alone cannot prove that their true means are equal.",
-          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
-          "takeaway": "",
-          "stepKey": "k9"
-        },
-        {
-          "title": "Which of the nine splits mattered for alkalinity?",
-          "body": "Only the steps to three, four and five means pass the threshold. Stopping after the first test would have missed all three. To choose k for the water profiles, evaluate their distances directly.",
-          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
-          "takeaway": "",
-          "stepKey": "k10"
+          "stepKey": "oneStart"
         }
       ],
       "category": "cd:WorkedCalculationSlide",
@@ -1104,33 +1118,40 @@ export default {
       "position": 32
     },
     {
-      "title": "How many centres do the water profiles need?",
-      "body": "Fit K-means freely for each k from 1 to 10 on the original ten variables. Keep the lowest WSS from 20 starts per k. Adding a sixth centre buys much less than adding the fifth.",
-      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+      "title": "How large could the best score be in one cloud?",
+      "body": "Simulate 199 data sets with ten independent normal variables. Autoscale each one. Repeat all 50 starts at every k and save the largest CH from each search. This includes the effect of trying several k values.",
+      "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
       "takeaway": "",
-      "stepKey": "wss",
-      "section": "Choosing the number of clusters",
+      "stepKey": "reference",
+      "section": "Checking the global result",
       "visual": "walkthrough",
-      "notes": "131–135 min. Fit k = 1 to 10 from 20 starting sets for each k. Keep the lowest WSS for each. Silhouettes require at least two groups. Each silhouette uses distances between samples. Values near one indicate separation. Negative values favour another group. Two groups score higher than three, but stopping there would miss five. Compare the peak with the bend in WSS. Neither is a significance test. Check sensitivity to preprocessing and repeat on new data.",
+      "notes": "131–135 min. The teaching rule uses a Monte Carlo test of the maximum CH against one explicitly specified reference. Assume independent samples with ten independent Gaussian variables and standardise every data set separately. The coordinates come from one population under this null. Repeat the full scan, including the same 50 initialisations, in each of 199 reference data sets. For b simulated maxima at least as large as observed use (1 + b) / 200. This is a demonstration with preselected settings on simulated water profiles. Distinguish testing a reference distribution from estimating k. Rejection can also be caused by correlation or non-normality. A realistic null must represent such structure when it is expected. See Hennig and Lin (2015), doi 10.1007/s11222-015-9566-5, for the general approach. This example uses a fixed independent Gaussian null and a maximum CH statistic. The silhouette is a diagnostic only. Check robustness under resampling and chemical relevance on new samples.",
       "steps": [
         {
-          "title": "Does sample 005 fit its own group?",
-          "body": "At k = 5, average the distances to all other samples in its own group to get a. For b, take the smallest average distance to a different group. A high positive silhouette favours the current group.",
+          "title": "Does the water result exceed the reference scores?",
+          "body": "Count simulated maxima at least as large as ours. Include the observed search once in the rank. The p-value tests the assumed single cloud. It cannot establish how many groups exist.",
+          "source": "https://www.itl.nist.gov/div898/handbook/prc/section1/prc131.htm",
+          "takeaway": "",
+          "stepKey": "global"
+        },
+        {
+          "title": "Does sample 005 fit its assigned group?",
+          "body": "Take the fit with the highest CH. Find the mean distance a from sample 005 to the other samples in its group. Then find b, the smallest mean distance to any other group.",
           "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
           "takeaway": "",
           "stepKey": "silhouette"
         },
         {
-          "title": "Which k gives the best average separation?",
-          "body": "The profiles separate better at k = 2 than at k = 3. Yet the third group revealed a difference in alkalinity. The silhouette measures separation in the original profiles alone.",
+          "title": "Do the sample distances support the same choice?",
+          "body": "Average the silhouettes of all 100 samples. Values near one indicate good separation. The mean is higher for two groups than for three and reaches its maximum at five.",
           "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
           "takeaway": "",
           "stepKey": "compare"
         },
         {
-          "title": "Five groups describe these water profiles well",
-          "body": "The WSS curve bends near five, and the mean silhouette peaks there. Six is close. Keep five as a working model and check whether the profiles recur in new samples.",
-          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "title": "How many water profiles would we report?",
+          "body": "Keep one centre unless the global test rejects the reference at 5%. Otherwise choose the largest CH. Five wins narrowly. Two gives a more repeatable broad grouping, so check both on fresh samples.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
           "takeaway": "",
           "stepKey": "choice"
         }

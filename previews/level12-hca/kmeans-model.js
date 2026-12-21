@@ -1,5 +1,5 @@
 import { euclidean } from "./hca.js";
-import { zSamples } from "./water100.js";
+import { zSamples, wss } from "./water100.js";
 
 function randomSequence(seed) {
   return () => {
@@ -32,9 +32,13 @@ function fillEmptyGroups(assignment, counts, distances) {
   });
 }
 
+function checkCount(n, k) {
+  if (!Number.isInteger(k) || k < 1 || k > n) throw new RangeError("Choose 1 to n centres.");
+}
+
 // Keep every table used in a Lloyd iteration. The WSS belongs to the new means.
 export function fitKMeans(samples, k, seed = 12) {
-  if (!Number.isInteger(k) || k < 1 || k > samples.length) throw new RangeError("Choose 1 to n centres.");
+  checkCount(samples.length, k);
   return fitFromRows(samples, drawRows(samples.length, k, seed));
 }
 
@@ -89,9 +93,7 @@ export const waterOrder = drawRows(zSamples.length, zSamples.length, 1703);
 
 export function fitWaterDemo(samples) {
   if (samples.length !== waterOrder.length) throw new RangeError("The water demo needs the full sample set.");
-  // Draw from the shuffled table, then index by original row so the external
-  // assay and the silhouettes stay paired with the right sample. Number the
-  // centres consistently with the later C1 vs C2 comparison.
+  // Draw from the shuffled table, then keep the demo's display numbering.
   const drawn = drawRows(samples.length, 5, 6048).map(position => waterOrder[position]);
   return fitFromRows(samples, [2,3,1,4,0].map(j => drawn[j]));
 }
@@ -116,19 +118,71 @@ function meanSilhouette(distances, {assignment, counts}) {
   return sum / distances.length;
 }
 
-export const starts = 20;
+// Count unordered sample pairs in the same group in each fit and in both.
+// The group numbers may differ even when the memberships are identical.
+export function adjustedRand(a, b) {
+  if (a.length !== b.length) throw new RangeError("Both fits must contain the same samples.");
+  if (a.length < 2) return 1;
+  const rows = new Map(), cols = new Map(), cells = new Map();
+  function add(counts, key) {
+    const previous = counts.get(key) ?? 0;
+    counts.set(key, previous + 1);
+    return previous; // Each earlier member forms one new pair with this sample.
+  }
+  let left = 0, right = 0, both = 0;
+  for (let i = 0; i < a.length; i++) {
+    left += add(rows, a[i]);
+    right += add(cols, b[i]);
+    if (!cells.has(a[i])) cells.set(a[i], new Map());
+    both += add(cells.get(a[i]), b[i]);
+  }
+  const pairs = a.length * (a.length - 1) / 2;
+  const expected = left * right / pairs;
+  const maximum = (left + right) / 2;
+  return maximum === expected ? 1 : (both - expected) / (maximum - expected);
+}
+
+function agreement(runs, best) {
+  let sum = 0, hits = 1;
+  for (let i = 0; i < runs.length; i++) {
+    const a = runs[i].assignment;
+    for (let j = 0; j < i; j++) {
+      const b = runs[j].assignment;
+      const score = adjustedRand(a, b);
+      sum += score;
+      if (score === 1 && (a === best || b === best)) hits++;
+    }
+  }
+  return {hits, ari: sum / (runs.length * (runs.length - 1) / 2)};
+}
+
+export const starts = 50;
 export function compareCounts(samples, ks) {
-  // The multi-start validation is independent of the two teaching examples.
-  const waterSeed = 73151182;
+  if (!ks.length) return [];
+  const n = samples.length;
+  for (const k of ks) checkCount(n, k);
+  const total = wss([{members: samples}]);
   const distances = samples.map(s => samples.map(t => euclidean(s.values, t.values)));
-  const random = randomSequence(waterSeed);
-  const seeds = Array.from({length: starts}, (_, i) => i ? random() * 4294967296 : waterSeed);
+  // Reuse a start across k, reserving a separate block of draws for every restart.
+  const stride = Math.max(10, ...ks);
+  let seed = 73151182;
+  const random = randomSequence(seed);
+  const seeds = Array.from({length: starts}, () => {
+    const initial = seed;
+    for (let i = 0; i < stride; i++) seed = random() * 4294967296;
+    return initial;
+  });
   return ks.map(k => {
     let fit;
+    const runs = [];
     for (const seed of seeds) {
-      const current = fitKMeans(samples, k, seed);
+      const current = fitFromRows(samples, drawRows(n, k, seed));
+      runs.push({wss: current.final.wss, assignment: current.final.assignment, seeds: current.seeds});
       if (!fit || current.final.wss < fit.final.wss) fit = current;
     }
-    return {k, fit, silhouette: meanSilhouette(distances, fit.final)};
+    const {hits, ari} = k === 1 ? {hits: runs.length, ari: null} : agreement(runs, fit.final.assignment);
+    const within = fit.final.wss;
+    const ch = k > 1 && k < n && within > 0 ? ((total - within) / (k - 1)) / (within / (n - k)) : null;
+    return {k, fit, silhouette: meanSilhouette(distances, fit.final), runs, hits, ari, ch};
   });
 }
