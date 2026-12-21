@@ -109,7 +109,7 @@
 
 /* Stretch only an unaccompanied plot in a two-column region. Keep legends
    and controls at their natural size and preserve the SVG viewBox. */
-@media screen and (min-width: 901px) {
+@media print, screen and (min-width: 901px) {
   html:not(.print-pdf) .reveal .slides section[data-composition="learning-stage"]:has(> [data-composition-region-container="primary"]):has(> [data-composition-region-container="secondary"]):not(
     [data-composition-profile="visual-media"],
     [data-composition-profile="visual-formula"]:has([data-diagram-type="flow"], [data-media-aspect="panoramic"])
@@ -153,7 +153,7 @@
   }
 }
 
-@media screen and (min-width: 851px) {
+@media print, screen and (min-width: 851px) {
   .content[data-composition-profile="info-visual"] > .visual {
     display: flex;
     flex-direction: column;
@@ -199,7 +199,7 @@
   .content[data-composition-profile="illustrated-table"] .water-table-wrap { display: grid; }
 }
 
-@media (max-width: 850px) {
+@media screen and (max-width: 850px) {
   .content > .illustrated-notes { display: contents; }
   .content > .illustrated-notes > :is(img, .support-chart) { grid-row: 3; }
   .reveal .slides section[data-composition-profile="illustrated-table"] { grid-template: auto auto auto auto / minmax(0, 1fr); align-content: start; }

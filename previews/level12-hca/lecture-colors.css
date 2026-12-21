@@ -1,4 +1,4 @@
-@media screen {
+@media all {
   /* Reference palette: cream, greige, terracotta, petrol and brick. */
   body[data-lecture-palette][data-presentation-readability][data-presentation-theme="light"] {
     --lecture-brick: #8c3030;

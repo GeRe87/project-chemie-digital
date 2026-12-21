@@ -186,4 +186,16 @@ M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">�
 <p class="reading" id="l12-ref-lloyd"><strong>Source 11.</strong> <a href="https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36">Mueller, Kusne and Ramprasad, Eq. 59 (PDF p. 36) ↗</a></p>
 <p class="reading" id="l12-ref-ari"><strong>Source 12.</strong> <a href="https://nvlpubs.nist.gov/nistpubs/ir/2022/NIST.IR.8415.pdf#page=144">NIST IR 8415, Eqs. 5-3 to 5-5 (PDF p. 144) ↗</a></p>
 <p class="reading" id="l12-ref-ch"><strong>Source 13.</strong> <a href="https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5">NIST publication 957908, Eq. 5 (PDF p. 5) ↗</a></p></section>
-</main></body></html>
+</main>
+<script>
+  // Return to the exact stage, even after following references in the text.
+  const query = new URLSearchParams(location.search);
+  const route = query.get("slide");
+  const slides = new URL("./", location.href);
+  if (query.get("theme") === "light") slides.searchParams.set("theme", "light");
+  if (query.get("view") === "deck") slides.searchParams.set("view", "deck");
+  for (const link of document.querySelectorAll("a.slides")) link.search = slides.search;
+  if (route && document.getElementById("slide-" + route.split("/")[0])) slides.hash = route;
+  document.querySelector("nav a").href = slides.href;
+</script>
+</body></html>

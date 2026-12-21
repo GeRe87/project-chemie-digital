@@ -8,8 +8,13 @@ import { drawTable } from "./kmeans-table.js";
 import { drawScatter } from "./kmeans-scatter.js";
 import { drawValidation } from "./cluster-validation.js";
 import { distanceFigure, svgElement } from "./distance-figures.js";
+import { mountScroll, mountPrint } from "./scroll.js";
 
 const deck = document.querySelector("#deck");
+const params = new URLSearchParams(location.search);
+const printing = params.has("print-pdf");
+const scrolling = !printing && params.get("view") !== "deck";
+const pages = [];
 const previous = document.querySelector("#back");
 const next = document.querySelector("#forward");
 const counter = document.querySelector("#counter");
@@ -24,9 +29,13 @@ let plotObserver;
 function setTheme(theme) {
   document.body.dataset.presentationTheme = theme;
   const dark = theme === "dark";
-  themeButton.title = dark ? "Light mode" : "Dark mode";
+  themeButton.title = dark ? "Switch to light mode" : "Switch to dark mode";
   themeButton.setAttribute("aria-label", themeButton.title);
-  themeButton.firstElementChild.textContent = dark ? "☾" : "☼";
+  themeButton.setAttribute("aria-pressed", String(!dark));
+  const world = new URL("../../", location.href);
+  if (!dark) world.searchParams.set("theme", "light");
+  if (!scrolling) world.searchParams.set("view", "deck");
+  document.querySelector(".overworld").href = world;
   const style = getComputedStyle(document.body);
   ink = style.getPropertyValue("--pcd-chart-text").trim();
   colors = series.map(name => {
@@ -44,7 +53,7 @@ themeButton.addEventListener("click", () => {
   history.replaceState(null, "", url);
   setTheme(theme);
 });
-setTheme(new URLSearchParams(location.search).get("theme") === "light" ? "light" : "dark");
+setTheme(printing || params.get("theme") === "light" ? "light" : "dark");
 const comparisonSamples = lecture.water.slice(0, 4).map(sample => ({ ...sample, values: sample.values.slice(0, 2) }));
 
 function node(tag, value, css) {
@@ -310,7 +319,7 @@ const metricVisuals = new Set(["metrics", "manhattan", "euclidean", "minkowski",
 function addNotation(slide, footer, entry) {
   const dialog = node("dialog", undefined, "walk-notation");
   const heading = node("h2", "Symbols and conventions");
-  heading.id = "notation-title";
+  heading.id = "notation-title-" + entry.route;
   dialog.setAttribute("aria-labelledby", heading.id);
   const close = node("button", "Close");
   close.addEventListener("click", () => dialog.close());
@@ -326,25 +335,22 @@ function addNotation(slide, footer, entry) {
   slide.append(dialog);
 }
 
-function render(index, step) {
-  plotObserver?.disconnect();
-  plotObserver = undefined;
+function renderSlide(index, step, container) {
   const slideData = lecture.slides[index];
   const stepCount = lastStep(index) + 1;
   const entry = {...slideData, ...slideData.steps?.[step - 1], step, stepCount};
-  document.querySelector("#reader").href = "./script.html" + (index ? "#slide-" + entry.route : "");
   const slide = node("article", undefined, `slide ${entry.visual}`);
   const title = node("h1", entry.title);
   title.tabIndex = -1;
   slide.append(title);
   slide.append(createTeachingCategory(document, entry.category, entry.categoryLabel));
 
-  redraw = undefined;
   if (entry.visual !== "walkthrough") stopWalk();
   if (entry.visual === "walkthrough") {
     const footer = node("div", undefined, "scene-references");
-    const previousKey = deck.querySelector(".walk-host")?.dataset.step;
+    const previousKey = container.querySelector(".walk-host")?.dataset.step;
     stagedScene(slide, footer, entry, slideData.stepKey, previousKey, (host, animate) => {
+      if (printing) animate = false;
       if (entry.route === "hca") drawWalk(host, entry, comparisonSamples, animate);
       else if (entry.route.startsWith("kmeans-")) {
         host.classList.add("analysis", "analysis-" + entry.route);
@@ -410,7 +416,10 @@ function render(index, step) {
     }
     else if (["nitrate", "seven-features"].includes(type)) sampleTableFigure(visual, type, step === 1);
     else if (type === "anova") nitrateAnovaFigure(visual);
-    else if (type === "tukey") redraw = nitrateTukeyFigure(visual, notes);
+    else if (type === "tukey") {
+      plotObserver?.disconnect();
+      redraw = nitrateTukeyFigure(visual, notes);
+    }
     else if (type === "distance-matrix") waterDistanceMatrixFigure(visual);
     else if (cutVisuals.has(type)) cutFigure(visual, type, comparisonSamples);
 
@@ -438,13 +447,27 @@ function render(index, step) {
     references.prepend(source);
     slide.append(references);
   }
-  deck.replaceChildren(slide);
+  container.replaceChildren(slide);
+  container.dataset.step = step;
+}
+
+function render(index, step, fromScroll = false) {
+  const slot = pages[index] ?? deck;
+  const slideData = lecture.slides[index];
+  const stepCount = lastStep(index) + 1;
+  if (!scrolling || Number(slot.dataset.step) !== step || !fromScroll) renderSlide(index, step, slot);
+  pages.forEach(page => { page.inert = page !== slot; });
+  const reader = new URL("./script.html", location.href);
+  reader.search = location.search;
+  reader.searchParams.set("slide", slideData.route + (step ? "/" + (step + 1) : ""));
+  if (index) reader.hash = "slide-" + slideData.route;
+  document.querySelector("#reader").href = reader;
   previous.disabled = index === 0 && step === 0;
   next.disabled = index === lecture.slides.length - 1 && step === lastStep(index);
   const stageLabel = stepCount > 1 ? `, step ${step + 1} of ${stepCount}` : "";
   counter.textContent = `Slide ${index + 1} of ${lecture.slides.length}${stageLabel}`;
   progress.style.setProperty("--progress", `${100 * (index + (step + 1) / stepCount) / lecture.slides.length}%`);
-  window.scrollTo(0, 0);
+  if (!fromScroll) slot.scrollIntoView({block:"start", behavior:"instant"});
 }
 
 let current = 0;
@@ -461,6 +484,14 @@ function readHash() {
   currentStep = Number.isInteger(step) && step > 0 && step <= lastStep(current) ? step : 0;
   render(current, currentStep);
 }
+
+function selectPage(index) {
+  stopWalk();
+  current = index;
+  currentStep = Number(pages[index].dataset.step);
+  history.replaceState(null, "", "#" + lecture.slides[index].route + (currentStep ? "/" + (currentStep + 1) : ""));
+  render(current, currentStep, true);
+}
 function go(index) {
   stopWalk();
   const back = index < current;
@@ -475,9 +506,23 @@ previous.addEventListener("click", () => go(current - 1));
 next.addEventListener("click", () => go(current + 1));
 window.addEventListener("hashchange", readHash);
 matchMedia("(max-width: 700px)").addEventListener("change", () => {
-  if (deck.querySelector(".analysis")) render(current, currentStep);
+  if (printing) return;
+  if (scrolling) {
+    pages.forEach((page, index) => {
+      if (page.querySelector(".analysis")) renderSlide(index, Number(page.dataset.step), page);
+    });
+    pages[current].scrollIntoView();
+  } else if (deck.querySelector(".analysis")) render(current, currentStep);
 });
 document.addEventListener("keydown", event => {
+  if (printing || document.querySelector("dialog[open]")) return;
+  if (event.altKey && event.code === "KeyT") { event.preventDefault(); themeButton.click(); return; }
+  if (event.altKey && event.code === "KeyB") {
+    event.preventDefault();
+    const body = document.body;
+    body.dataset.background = body.dataset.background === "off" ? "on" : "off";
+    return;
+  }
   if (event.ctrlKey || event.altKey || event.metaKey || event.target.closest("input, select, button:not(#back, #forward, .distance-switches button, .walk-control), summary, a")) return;
   if (event.key === " " && event.target.closest("button")) return;
   if (["ArrowRight", "PageDown", " "].includes(event.key)) { event.preventDefault(); go(current + 1); }
@@ -493,4 +538,15 @@ document.addEventListener("fullscreenchange", () => {
   full.title = document.fullscreenElement ? "Exit full screen" : "Full screen";
   full.setAttribute("aria-label", full.title);
 });
-readHash();
+if (scrolling || printing) {
+  for (const [index, entry] of lecture.slides.entries()) {
+    const page = node("div", undefined, "slide-page");
+    page.dataset.route = entry.route;
+    pages.push(page);
+    renderSlide(index, printing ? lastStep(index) : 0, page);
+  }
+  deck.replaceChildren(...pages);
+  if (printing) mountPrint(pages);
+  else mountScroll(pages, () => current, direction => go(current + direction), selectPage);
+}
+if (!printing) readHash();

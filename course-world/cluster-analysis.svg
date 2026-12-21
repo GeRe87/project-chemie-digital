@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Cluster analysis laboratory island</title>
+  <desc id="desc">Five coloured sample tubes stand beside a dendrogram. Ten samples form five matching pairs, which join into two larger groups.</desc>
+  <path d="M75 332 218 459 477 522 729 456 887 331 493 429Z" fill="#20495a"/>
+  <path d="m218 459 158-49 101 112 102-115 150 49-252 66Z" fill="#327084"/>
+  <ellipse cx="481" cy="320" rx="411" ry="108" fill="#77cbbb"/>
+  <path d="M90 351q392 163 781-3" fill="none" stroke="#197f7f" stroke-width="12"/>
+  <ellipse cx="470" cy="353" rx="324" ry="32" fill="#1d6971" opacity=".42"/>
+  <path d="M576 311h104l26 44H550Z" fill="#1d4058"/>
+  <path d="M535 357h186" stroke="#1d4058" stroke-width="14" stroke-linecap="round"/>
+  <rect x="393" y="51" width="470" height="275" rx="25" fill="#f8efe2" stroke="#1d4058" stroke-width="9"/>
+  <rect x="412" y="70" width="432" height="234" rx="12" fill="#142e45"/>
+  <g fill="none" stroke="#e9f4f3" stroke-width="10" stroke-linejoin="round">
+    <path d="M495 168V103H710V147M455 219V168H535V204M650 214V147H770V179M730 227V179H810V208"/>
+    <path d="M440 271V219H470V271" stroke="#ff8274"/>
+    <path d="M520 271V204H550V271" stroke="#ffc356"/>
+    <path d="M635 271V214H665V271" stroke="#61e3ac"/>
+    <path d="M715 271V227H745V271" stroke="#60c5ff"/>
+    <path d="M795 271V208H825V271" stroke="#ca9fff"/>
+  </g>
+  <g fill="#ff8274"><circle cx="440" cy="271" r="11"/><circle cx="470" cy="271" r="11"/></g>
+  <g fill="#ffc356"><circle cx="520" cy="271" r="11"/><circle cx="550" cy="271" r="11"/></g>
+  <g fill="#61e3ac"><circle cx="635" cy="271" r="11"/><circle cx="665" cy="271" r="11"/></g>
+  <g fill="#60c5ff"><circle cx="715" cy="271" r="11"/><circle cx="745" cy="271" r="11"/></g>
+  <g fill="#ca9fff"><circle cx="795" cy="271" r="11"/><circle cx="825" cy="271" r="11"/></g>
+  <g transform="translate(12 0) scale(.91 1)">
+  <g fill="#f4fcfb" stroke="#1d4058" stroke-width="7">
+    <path d="M117 149h36v153a18 18 0 0 1-36 0Z"/>
+    <path d="M172 149h36v153a18 18 0 0 1-36 0Z"/>
+    <path d="M227 149h36v153a18 18 0 0 1-36 0Z"/>
+    <path d="M282 149h36v153a18 18 0 0 1-36 0Z"/>
+    <path d="M337 149h36v153a18 18 0 0 1-36 0Z"/>
+  </g>
+  <path d="M121 190h28v112a14 14 0 0 1-28 0Z" fill="#ff8274"/>
+  <path d="M176 203h28v99a14 14 0 0 1-28 0Z" fill="#ffc356"/>
+  <path d="M231 183h28v119a14 14 0 0 1-28 0Z" fill="#61e3ac"/>
+  <path d="M286 196h28v106a14 14 0 0 1-28 0Z" fill="#60c5ff"/>
+  <path d="M341 189h28v113a14 14 0 0 1-28 0Z" fill="#ca9fff"/>
+  <path d="M128 255v39m55-39v39m55-39v39m55-39v39m55-39v39" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".68"/>
+  <path d="M114 147h42m13 0h42m13 0h42m13 0h42m13 0h42" stroke="#1d4058" stroke-width="12" stroke-linecap="round"/>
+  <path d="M104 228H386V342H104Z" fill="none" stroke="#1d4058" stroke-width="13" stroke-linejoin="round"/>
+  <rect x="92" y="218" width="306" height="24" rx="9" stroke="#1d4058" stroke-width="7" fill="#f8efe2"/>
+  <rect x="87" y="335" width="316" height="25" rx="10" fill="#1d4058"/>
+  </g>
+  <path d="M226 410h74m-19 22h52m304-21h82" fill="none" stroke="#d3fff2" stroke-width="6" stroke-linecap="round"/>
+</svg>

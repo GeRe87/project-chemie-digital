@@ -3,7 +3,6 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
   <title>Hierarchical Cluster Analysis and K-means | Chemometrics</title>
   <link rel="stylesheet" href="./course-theme.css">
   <link rel="stylesheet" href="./katex/katex.min.css">
@@ -11,25 +10,43 @@
   <script type="module" src="./deck.js"></script>
   <link rel="stylesheet" href="./lecture-colors.css">
   <link rel="stylesheet" href="./lecture-layout.css">
+  <link rel="stylesheet" href="./scroll.css">
 </head>
 <body data-lecture-palette data-presentation-theme="dark" data-diagram-theme="eco-city" data-presentation-readability="lecture">
   <div class="course-background" aria-hidden="true"></div>
   <div class="reveal">
     <main id="deck" aria-label="Lecture presentation"></main>
   </div>
-  <aside class="tools" aria-label="Presentation tools">
-    <button id="theme" type="button" aria-label="Dark mode" title="Dark mode"><span aria-hidden="true">☼</span></button>
-    <button id="fullscreen" type="button" aria-label="Full screen" title="Full screen"><span aria-hidden="true">⛶</span></button>
+  <aside class="pcd-screen-controls tools" aria-label="Presentation tools">
+    <button id="theme" class="pcd-theme-toggle" type="button" aria-pressed="false" aria-label="Switch to light mode" title="Switch to light mode">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M9 18h6m-5 3h4M8 14a6 6 0 1 1 8 0c-1 1-1 2-1 2H9s0-1-1-2Z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M12 1v2M3 5l2 2M21 5l-2 2M1 12h2M21 12h2" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+    </button>
+    <a id="reader" class="pcd-script-toggle" href="./script.html" aria-label="Switch to script" title="Switch to script">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 3h12l4 4v14H4Z M8 9h8M8 13h8M8 17h6" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      </svg>
+    </a>
+    <a id="print" class="pcd-slides-pdf-link" href="?print-pdf&amp;view=deck" target="_blank" rel="noopener" aria-label="Open slides for printing: one slide per landscape page" title="Print / Save slides as PDF">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zm11-3h1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+    <button id="fullscreen" type="button" aria-label="Full screen" title="Full screen">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
   </aside>
-  <footer class="navigation" aria-label="Slide navigation">
-    <a class="overworld" href="../../"><span class="course-word">Course </span>Overworld</a>
-    <a class="overworld" id="reader" href="./script.html" target="_blank" rel="noopener">Script</a>
-    <a class="overworld" href="./level12-script.pdf" target="_blank" rel="noopener" aria-label="Lecture script PDF">PDF</a>
+  <nav class="pcd-presentation-navigation navigation" aria-label="Presentation navigation">
+    <a class="pcd-return-world overworld" href="../../"><span class="course-word">Course </span>Overworld</a>
     <span id="counter" role="status" class="sr-only"></span>
     <button id="back" type="button" aria-label="Previous slide"><span aria-hidden="true"></span></button>
     <button id="forward" type="button" aria-label="Next slide"><span aria-hidden="true"></span></button>
-  </footer>
+  </nav>
   <div class="progress" aria-hidden="true"></div>
-  <noscript>Enable JavaScript to open the interactive lecture preview.</noscript>
+  <noscript>Enable JavaScript for the interactive lecture or <a href="./script.html">read the course script</a>.</noscript>
 </body>
 </html>

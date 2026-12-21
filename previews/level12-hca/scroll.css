@@ -1,0 +1,33 @@
+@media screen {
+  html.lecture-scroll { scroll-snap-type: y mandatory; }
+  .lecture-scroll #deck { margin-block: 0; }
+  .lecture-scroll .slide-page {
+    padding-block: var(--frame-top) var(--frame-bottom);
+    min-height: 100dvh;
+    scroll-snap-align: start;
+  }
+  [data-background="off"] .course-background { background-image: none; }
+  .print-bar {
+    position: sticky; top: 0; z-index: 20; padding: .6rem 1rem;
+    display: flex; justify-content: center; gap: 2rem; align-items: center;
+    background: var(--pcd-surface-strong);
+  }
+  .print-bar a { color: var(--pcd-accent); }
+  .lecture-print .slide-page { margin: 1rem auto; }
+}
+.lecture-print :is(.course-background, .pcd-screen-controls, .navigation, .progress, .walk-tools, .notation-button) { display: none; }
+.lecture-print #deck { margin: 0; }
+.lecture-print .slide-page {
+  display: grid; place-items: center;
+  grid-template: 100% / 100%;
+  width: 15.9in; height: 9.9in;
+  break-inside: avoid;
+}
+.lecture-print .slide-page + .slide-page { break-before: page; }
+.lecture-print .slide { width: 100%; min-height: 9.8in; box-shadow: none; border: 0; }
+@page { size: 16in 10in; margin: 0; }
+@media print {
+  .lecture-print, .lecture-print body { min-height: 0; print-color-adjust: exact; }
+  .print-bar { display: none; }
+  .lecture-print .slide-page { overflow: hidden; }
+}
