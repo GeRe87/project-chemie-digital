@@ -196,112 +196,6 @@ export default {
       "position": 12
     },
     {
-      "title": "Mahalanobis distance accounts for joint variation",
-      "body": "When two signals usually rise together, a rise in one and a fall in the other is unusual.\nEach ellipse joins points at equal distance from A. A step along the long axis counts less than an equally long step across it.",
-      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
-      "takeaway": "P and Q are equally far from A in a straight line. The change towards Q is twice as large relative to the usual variation.",
-      "stepKey": "",
-      "formula": "\\begin{aligned}\\Delta&=y-x\\\\d_M(x,y)&=\\sqrt{\\Delta^{\\mathsf{T}}S^{-1}\\Delta}\\end{aligned}",
-      "legend": "The sample covariance matrix $S$ describes how the signals vary in reference measurements. Its inverse weights the differences. We assume a positive definite matrix. The superscript $\\mathsf{T}$ denotes transpose.",
-      "section": "Distances",
-      "visual": "mahalanobis-rule",
-      "notes": "30–31 min. Compare two steps of equal Euclidean length along the principal axes. Explain covariance with the two signals moving together. Using an identity covariance would give Euclidean distance.",
-      "category": "cd:DerivationSlide",
-      "categoryLabel": "Derivation",
-      "route": "mahalanobis",
-      "position": 13
-    },
-    {
-      "title": "Where does the covariance matrix come from?",
-      "body": "We need to know how the three signals usually vary together. We use five separate reference measurements, R1 to R5.\nEach row records all three channels on the same reference sample.",
-      "source": "https://www.itl.nist.gov/div898/handbook/pmc/section5/pmc541.htm",
-      "takeaway": "Each column has mean 4. We will use the same reference set for every sample pair.",
-      "stepKey": "reference",
-      "formula": "\\bar x_1=\\frac{7+1+5+3+4}{5}=4",
-      "legend": "Use representative reference data measured in the same units as A, B and C. These five rows are illustrative. Three profiles alone cannot give a full-rank covariance for three variables.",
-      "section": "Distances",
-      "visual": "mahalanobis",
-      "notes": "31–39 min. Follow R1 through the centring and the cross-products. Select matrix cells to verify their values. Use the same inverse for A–B and A–C. Finish by comparing the two ellipses.",
-      "steps": [
-        {
-          "title": "How far is each reading from its column mean?",
-          "body": "Subtract the mean of each channel down its column. A positive value means the reading is above that channel’s average.\nFor R1 the readings are 7, 5 and 5.",
-          "source": "https://www.itl.nist.gov/div898/handbook/pmc/section5/pmc541.htm",
-          "takeaway": "R1 becomes (3, 1, 1). The deviations in each column now sum to zero.",
-          "stepKey": "deviations",
-          "formula": "\\begin{aligned}u&=x_1-4\\\\v&=x_2-4\\\\w&=x_3-4\\end{aligned}",
-          "legend": "The letters u, v and w denote the centred readings for the same reference row. This is column centring across measurements."
-        },
-        {
-          "title": "Which signals rise and fall together?",
-          "body": "Square the deviations to measure the spread of each channel. Multiply paired deviations to measure how they vary together.\nIn R2 both deviations are negative. Their product is positive.",
-          "source": "https://www.itl.nist.gov/div898/handbook/pmc/section5/pmc541.htm",
-          "takeaway": "The first two channels move in the same direction. Their products add to 12. Each column of squares adds to 20.",
-          "stepKey": "products",
-          "formula": "\\begin{aligned}(-3)^2&=9\\\\(-3)\\times(-1)&=3\\end{aligned}",
-          "legend": "Each product uses two values in the same row. The total of the products, divided by the sample degrees of freedom, gives the covariance."
-        },
-        {
-          "title": "How do the sums become a covariance matrix?",
-          "body": "Divide each sum by $n-1=4$ because we estimated the means from five observations.\nThe diagonal gives variances. Off the diagonal, each cell describes a pair of channels.",
-          "source": "https://www.itl.nist.gov/div898/handbook/pmc/section5/pmc541.htm",
-          "takeaway": "Select a cell to trace its value back to the five reference measurements.",
-          "stepKey": "covariance",
-          "formula": "s_{jk}=\\frac{\\sum_{i=1}^{n}z_{ij}z_{ik}}{n-1}",
-          "legend": "Here $z_{ij}$ denotes the deviation of measurement $i$ from the mean of channel $j$. For channel 1, $z_{i1}=u_i$. For channels 2 and 3 use $v_i$ and $w_i$. Swapping the two columns leaves the product unchanged."
-        },
-        {
-          "title": "Why do we use the inverse matrix?",
-          "body": "The two signals often move together, so a change along that direction should count less. The inverse covariance supplies the weights.\nChannel 3 has zero covariance with both others. We can invert the first two channels as a block.",
-          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
-          "takeaway": "Swap the two diagonal entries of the block, reverse the off-diagonal signs and divide by 16. The reciprocal of 1 stays 1.",
-          "stepKey": "inverse",
-          "formula": "\\det\\begin{pmatrix}5&3\\\\3&5\\end{pmatrix}=25-9=16",
-          "legend": "The denominator 16 is the determinant of the upper block. Multiplying $S$ by $S^{-1}$ gives the identity matrix. An ordinary inverse requires a nonsingular covariance matrix."
-        },
-        {
-          "title": "How does the inverse weight the change from A to B?",
-          "body": "Subtract A from B. Each of the first two channels rises by 4, while channel 3 stays at 4.\nMultiply each row of the inverse matrix by the column of differences.",
-          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
-          "takeaway": "The common rise in channels 1 and 2 gives the weighted vector $q=(0.5,0.5,0)^{\\mathsf{T}}$.",
-          "stepKey": "weight",
-          "formula": "\\begin{aligned}\\Delta&=B-A=(4,4,0)^{\\mathsf{T}}\\\\q&=S^{-1}\\Delta\\end{aligned}",
-          "legend": "The difference vector is a column. Each weighted entry is a row of $S^{-1}$ multiplied by that column. The third term is zero here."
-        },
-        {
-          "title": "How do we get one distance from three weights?",
-          "body": "Multiply each original gap by its weighted value. Add the three products to get the squared distance.\nTake the square root to obtain the distance from A to B.",
-          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
-          "takeaway": "The squared distance is 4. The Mahalanobis distance is 2.",
-          "stepKey": "dot",
-          "formula": "\\begin{aligned}d_M^2&=\\Delta^{\\mathsf{T}}q\\\\d_M&=\\sqrt{2+2+0}=2\\end{aligned}",
-          "legend": "The dot product is $\\Delta_1 q_1+\\Delta_2 q_2+\\Delta_3 q_3$. Only the final sum must be nonnegative."
-        },
-        {
-          "title": "What changes when only one signal rises?",
-          "body": "For C, only channel 1 increases. Apply exactly the same inverse covariance as before.\nThe second weight is negative, but its contribution vanishes because the second gap is zero.",
-          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
-          "takeaway": "$d_M(A,C)=\\sqrt{6\\times 1.875+0+0}=\\sqrt{11.25}\\approx 3.354$.",
-          "stepKey": "contrast",
-          "formula": "\\begin{aligned}\\Delta&=C-A=(6,0,0)^{\\mathsf{T}}\\\\q&=S^{-1}\\Delta\\end{aligned}",
-          "legend": "Here $q=(30,-18,0)^{\\mathsf{T}}/16$. The negative second entry is a cross-term from the inverse, not a negative distance."
-        },
-        {
-          "title": "Which change is more unusual?",
-          "body": "The reference measurements show that channels 1 and 2 usually rise together. B follows that pattern.\nOnly channel 1 rises in C. That puts C on the outer ellipse.",
-          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
-          "takeaway": "B is closer to A. Both distances use the same five reference measurements.",
-          "stepKey": "result",
-          "formula": "\\begin{aligned}d_M(A,B)&=2\\\\d_M(A,C)&\\approx3.354\\end{aligned}",
-          "legend": "The ellipses show equal Mahalanobis distances in the plane where the third signal stays at 4. The contours are centred on A."
-        }
-      ],
-      "category": "cd:WorkedCalculationSlide",
-      "categoryLabel": "Worked calculation",
-      "route": "mahalanobis-example",
-      "position": 14
-    },
-    {
       "title": "Which sample is closer to A?",
       "body": "Compare the two numbers within each row. Each rule has its own scale.\nManhattan favours C. The straight line favours B. Pearson favours C because A and B have opposite profile shapes.",
       "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
@@ -309,16 +203,16 @@ export default {
       "stepKey": "",
       "section": "Distances",
       "visual": "distance-comparison",
-      "notes": "39–41 min. Compare rankings within rows. On the next step return to the three chemical measurements of water samples A, B and C. Estimate the covariance from all ten water samples using these three variables. C is closer under all five rules in this case.",
+      "notes": "30–35 min. Compare rankings within rows. Ask why the signal profiles give different neighbours. Return to the water samples and identify which concentration gap dominates the Euclidean distance.",
       "steps": [
         {
-          "body": "Now compare the original water samples using nitrate, chloride and sulfate in mg/L. All five rules favour C.\nFor Mahalanobis distance we estimate the covariance from all ten water samples."
+          "body": "Now compare nitrate, chloride and sulfate in the water samples. All four rules put C closer to A.\nChloride differs by 24 mg/L between A and B, but only 9 mg/L between A and C. How much should that gap count?"
         }
       ],
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "distance-comparison",
-      "position": 15
+      "position": 13
     },
     {
       "title": "Preprocessing starts with each measurement column",
@@ -330,13 +224,13 @@ export default {
       "legend": "The input has ten rows and three columns. $n=10$ and $s_j$ uses $n-1=9$ degrees of freedom. A, B and C are the three samples displayed.",
       "section": "Distances",
       "visual": "preprocessing",
-      "notes": "41–46 min. Compare A–B with A–C under four ways of treating each column. End by switching to B–C and B–D to see a change in rank. All preprocessing uses the ten water samples.",
+      "notes": "35–46 min. Compare A–B with A–C under four ways of treating each column. Let students calculate the nitrate z-score for A and predict which distances will change. End by switching to B–C and B–D to see a change in rank. All preprocessing uses the ten water samples.",
       "steps": [
         {
           "title": "Centring moves the origin of each column",
           "body": "Subtract each column mean from all ten readings in that column. Its new mean is zero, and its spread stays the same.\nAll pairwise gaps stay the same. The shape of a sample profile can still change.",
           "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrscal.htm",
-          "takeaway": "Pearson changes because we subtract a different mean for each analyte. The other four distances stay the same.",
+          "takeaway": "Pearson changes because we subtract a different mean for each analyte. The other three distances stay the same.",
           "stepKey": "centred",
           "formula": "\\begin{aligned}x'_{ij}&=x_{ij}-\\bar x_j\\\\x'_{A,1}&=4-14.8=-10.8\\end{aligned}",
           "legend": "Column centring across samples differs from the row centring inside Pearson correlation. A common shift of both samples cancels in each coordinate difference."
@@ -345,7 +239,7 @@ export default {
           "title": "Scaling changes how much each variable counts",
           "body": "Start again with the raw values. Divide each reading by its column’s standard deviation. Each column now has unit standard deviation.\nA gap of one means one standard deviation for that analyte.",
           "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrscal.htm",
-          "takeaway": "We also recompute the covariance from the scaled data. With this adjustment the Mahalanobis distances stay the same.",
+          "takeaway": "The chloride gap between A and B is 24 mg/L. Dividing by 19.64 mg/L gives a gap of about 1.22 standard deviations.",
           "stepKey": "scaled",
           "formula": "\\begin{aligned}x'_{ij}&=\\frac{x_{ij}}{s_j}\\\\x'_{A,1}&=\\frac{4}{8.23}\\approx 0.486\\end{aligned}",
           "legend": "Here scaling means division by the sample standard deviation without subtracting the mean. This requires nonzero spread in each column. Calculations use unrounded values."
@@ -357,7 +251,7 @@ export default {
           "takeaway": "The Euclidean gaps match those after scaling alone. Pearson can change again because centring changes the profiles.",
           "stepKey": "auto",
           "formula": "\\begin{aligned}z_{ij}&=\\frac{x_{ij}-\\bar x_j}{s_j}\\\\z_{A,1}&=\\frac{4-14.8}{8.23}\\approx-1.312\\end{aligned}",
-          "legend": "Autoscaling here means a z-score for each variable across the ten samples. The covariance matrix for these z-scores is the correlation matrix of the three variables. Calculations use unrounded values."
+          "legend": "Autoscaling here means a z-score for each variable across the ten samples. A z-score of 1 places a reading one standard deviation above its column mean. Calculations use unrounded values."
         },
         {
           "title": "Can preprocessing change the nearest neighbour?",
@@ -372,7 +266,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "preprocessing",
-      "position": 16
+      "position": 14
     },
     {
       "title": "Scaling can change the order of distances",
@@ -386,7 +280,7 @@ export default {
       "category": "cd:ExplorationSlide",
       "categoryLabel": "Exploration",
       "route": "8",
-      "position": 17
+      "position": 15
     },
     {
       "title": "One distance for every pair of samples",
@@ -404,7 +298,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "distance-matrix",
-      "position": 18
+      "position": 16
     },
     {
       "title": "Data matrix. Samples by variables",
@@ -418,7 +312,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "sample-table",
-      "position": 19
+      "position": 17
     },
     {
       "title": "Data cube. Add a measurement round",
@@ -436,7 +330,7 @@ export default {
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "data-cube",
-      "position": 20
+      "position": 18
     },
     {
       "title": "Data tensor. Keep the axes that describe the object",
@@ -450,7 +344,7 @@ export default {
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "image-tensor",
-      "position": 21
+      "position": 19
     },
     {
       "title": "Start HCA with five samples",
@@ -464,7 +358,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "9",
-      "position": 22
+      "position": 20
     },
     {
       "title": "The first merge introduces a new question",
@@ -478,7 +372,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "10",
-      "position": 23
+      "position": 21
     },
     {
       "title": "Linkage defines the distance between two clusters",
@@ -492,7 +386,7 @@ export default {
       "category": "cd:DerivationSlide",
       "categoryLabel": "Derivation",
       "route": "11",
-      "position": 24
+      "position": 22
     },
     {
       "title": "Build the dendrogram one merge at a time",
@@ -506,7 +400,7 @@ export default {
       "category": "cd:ExplorationSlide",
       "categoryLabel": "Exploration",
       "route": "12",
-      "position": 25
+      "position": 23
     },
     {
       "title": "Predict the last complete-linkage height",
@@ -520,7 +414,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "13",
-      "position": 26
+      "position": 24
     },
     {
       "title": "A horizontal cut defines a partition",
@@ -534,7 +428,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "14",
-      "position": 27
+      "position": 25
     },
     {
       "title": "A higher cut keeps more merges",
@@ -548,7 +442,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "15",
-      "position": 28
+      "position": 26
     },
     {
       "title": "Read the tree by its branches",
@@ -562,7 +456,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "16",
-      "position": 29
+      "position": 27
     },
     {
       "title": "With two features, each sample is a point",
@@ -576,7 +470,7 @@ export default {
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "17",
-      "position": 30
+      "position": 28
     },
     {
       "title": "What choices shaped the clustering?",
@@ -594,7 +488,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "18",
-      "position": 31
+      "position": 29
     }
   ],
   "signals": [
@@ -622,33 +516,6 @@ export default {
         4.0
       ]
     }
-  ],
-  "referenceSignals": [
-    [
-      7.0,
-      5.0,
-      5.0
-    ],
-    [
-      1.0,
-      3.0,
-      5.0
-    ],
-    [
-      5.0,
-      7.0,
-      3.0
-    ],
-    [
-      3.0,
-      1.0,
-      3.0
-    ],
-    [
-      4.0,
-      4.0,
-      4.0
-    ]
   ],
   "water": [
     {

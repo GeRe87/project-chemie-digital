@@ -91,13 +91,12 @@ export function mahalanobis(x, y, S) {
   return Math.hypot(...z);
 }
 
-export function distanceRows([a, b, c], S) {
+export function distanceRows([a, b, c]) {
   const measures = [
     ["manhattan", (x, y) => minkowski(x, y, 1)],
     ["euclidean", euclidean],
     ["minkowski", (x, y) => minkowski(x, y, 3)],
     ["pearson", pearsonDistance],
-    ["mahalanobis", (x, y) => mahalanobis(x, y, S)],
   ];
   return measures.map(([key, measure]) => ({key, ab: measure(a, b), ac: measure(a, c)}));
 }

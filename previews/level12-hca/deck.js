@@ -750,7 +750,7 @@ function hcaFigure(container, type) {
 
 const hcaVisuals = new Set(["start", "first", "linkage", "build", "last", "cut3", "cut5", "rotation", "transfer"]);
 const metricVisuals = new Set(["metrics", "manhattan", "euclidean", "minkowski", "preprocessing",
-  "profiles", "mahalanobis", "distance-comparison"]);
+  "profiles", "distance-comparison"]);
 
 function render(index, step) {
   plotObserver?.disconnect();
@@ -876,7 +876,7 @@ previous.addEventListener("click", () => go(current - 1));
 next.addEventListener("click", () => go(current + 1));
 window.addEventListener("hashchange", readHash);
 document.addEventListener("keydown", event => {
-  if (event.ctrlKey || event.altKey || event.metaKey || event.target.closest("input, select, button:not(#back, #forward, .distance-switches button, .cov-cell), summary, a")) return;
+  if (event.ctrlKey || event.altKey || event.metaKey || event.target.closest("input, select, button:not(#back, #forward, .distance-switches button), summary, a")) return;
   if (event.key === " " && event.target.closest("button")) return;
   if (["ArrowRight", "PageDown", " "].includes(event.key)) { event.preventDefault(); go(current + 1); }
   if (["ArrowLeft", "PageUp"].includes(event.key)) { event.preventDefault(); go(current - 1); }
