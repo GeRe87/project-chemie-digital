@@ -203,7 +203,7 @@ export default {
       "stepKey": "spectra",
       "section": "Distances",
       "visual": "distance-comparison",
-      "notes": "30–35 min. First change only the distance rule for P, Q and R. Then switch to a different data set, water samples A, B and C. Finally keep the water data fixed and vary only the units. Mixed-unit raw distances show how the numerical scale weights each variable. Compare within each row.",
+      "notes": "30–33 min. First change only the distance rule for P, Q and R. Then switch to a different data set, water samples A, B and C. Finally keep the water data fixed and vary only the units. Mixed-unit raw distances show how the numerical scale weights each variable. Compare within each row.",
       "steps": [
         {
           "title": "Back to the water samples. Is B or C closer to A?",
@@ -235,7 +235,7 @@ export default {
       "legend": "The input has ten rows and three columns. $n=10$ and $s_j$ uses $n-1=9$ degrees of freedom. The distance tables compare samples A, B and C.",
       "section": "Distances",
       "visual": "preprocessing",
-      "notes": "35–46 min. Compare A–B with A–C under four ways of treating each column. Let students calculate the nitrate z-score for A and predict which distances will change. End by switching to B–C and B–D to see a change in rank. All preprocessing uses the ten water samples.",
+      "notes": "33–39 min. Compare A–B with A–C under four ways of treating each column. Let students calculate the nitrate z-score for A and predict which distances will change. End by switching to B–C and B–D to see a change in rank. All preprocessing uses the ten water samples.",
       "steps": [
         {
           "title": "Centring moves the origin of each column",
@@ -287,7 +287,7 @@ export default {
       "stepKey": "",
       "section": "Distances",
       "visual": "distance-matrix",
-      "notes": "46–49 min. Use four of the ten water samples to show the distance matrix. Select a pair and connect its two mirrored positions. Then distinguish this pair-by-pair table from the original measurements.",
+      "notes": "39–41 min. Use four of the ten water samples to show the distance matrix. Select a pair and connect its two mirrored positions. Then distinguish this pair-by-pair table from the original measurements.",
       "illustration": {
         "file": "sample-distance.svg",
         "alt": "A double-headed arrow connects two bottles. Either order describes the same sample pair."
@@ -305,7 +305,7 @@ export default {
       "stepKey": "diagonal",
       "section": "Agglomerative HCA",
       "visual": "walkthrough",
-      "notes": "49–72 min. Rebuild the same matrix from water samples A to D. Ask students to predict each result before advancing. After the first bridge calculate the two new distances together. Average linkage gives equal weight to each original cross-pair. Keep full precision until display. Trace the second bridge and the last average, then ask why the algorithm stops at a single zero.",
+      "notes": "41–60 min. Rebuild the same matrix from water samples A to D. Ask students to predict each result before advancing. After the first bridge calculate the two new distances together. Average linkage gives equal weight to each original cross-pair. Keep full precision until display. Trace the second bridge and the last average, then ask why the algorithm stops at a single zero.",
       "steps": [
         {
           "title": "Calculate the distance between A and B",
@@ -454,7 +454,7 @@ export default {
       "stepKey": "",
       "section": "Read the dendrogram",
       "visual": "cut8",
-      "notes": "72–76 min. At 8, the groups are A, C and BD. The cut is between 7.28 and 9.22.",
+      "notes": "60–62 min. At 8, the groups are A, C and BD. The cut is between 7.28 and 9.22.",
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "14",
@@ -468,7 +468,7 @@ export default {
       "stepKey": "",
       "section": "Read the dendrogram",
       "visual": "cut12",
-      "notes": "76–80 min. At 12, the groups are AC and BD. Vary the cut around 9.22 and 21.07. Merge heights describe distances under the chosen linkage.",
+      "notes": "62–64 min. At 12, the groups are AC and BD. Vary the cut around 9.22 and 21.07. Merge heights describe distances under the chosen linkage.",
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "15",
@@ -482,35 +482,229 @@ export default {
       "stepKey": "",
       "section": "Read the dendrogram",
       "visual": "rotation",
-      "notes": "80–82 min. Rotate the left and right branches. Point to their changed display order and the unchanged hierarchy.",
+      "notes": "64–65 min. Rotate the left and right branches. Point to their changed display order and the unchanged hierarchy.",
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "16",
       "position": 19
     },
     {
-      "title": "From four water samples to ten",
-      "body": "Extend the same average-linkage procedure to all ten water samples. Keep nitrate and chloride as the two variables.\nAdvance the analysis and compare a two-group cut with the clusters in the scatterplot.",
+      "title": "What can we see in 100 raw water samples?",
+      "body": "Conductivity and iron account for 98% of the raw squared variation in these units. The tree mixes samples from all five simulated groups, even though each group has similar scatter.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+      "takeaway": "",
+      "stepKey": "raw",
+      "section": "100 simulated water samples",
+      "visual": "walkthrough",
+      "notes": "65–68 min. The same 100 simulated profiles have ten variables each. Each colour marks one of the five known source groups, never an input to clustering. Conductivity and iron together account for 98.2% of the total raw sum of squared deviations in the units shown. At k = 5 every raw cluster contains samples from all five sources. Discuss how the choice of units changes Euclidean distances. Autoscaling gives every column unit sample variance. It can amplify noise in other datasets.",
+      "steps": [
+        {
+          "title": "Autoscaling reveals the five groups",
+          "body": "Centre each column and divide by its standard deviation. In the new tree each colour has its own branch. The root mean square (RMS) distance to each group centre shows similar scatter.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "scaled"
+        }
+      ],
+      "category": "cd:UseCaseSlide",
+      "categoryLabel": "Use-case introduction",
+      "route": "water-100",
+      "position": 20
+    },
+    {
+      "title": "How many clusters do we need?",
+      "body": "A high cut crosses two branches. These two meta-clusters contain 40 and 60 water samples. Is that enough detail for our question?",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+      "takeaway": "",
+      "stepKey": "families",
+      "section": "How many clusters?",
+      "visual": "walkthrough",
+      "notes": "68–70 min. Let students propose a cut. Both levels are meaningful in this simulation. The broad split identifies two chemical families. The lower cut separates five profiles. Group size is unrelated to vertical height. The spread shown is the root mean squared distance to each group centroid in z units.",
+      "steps": [
+        {
+          "title": "A lower cut separates five water profiles",
+          "body": "Follow the same two branches down. The first splits into two groups and the second into three. Each group contains 20 samples. Which cuts give us useful information?",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "profiles"
+        }
+      ],
+      "category": "cd:InterpretationSlide",
+      "categoryLabel": "Interpretation",
+      "route": "cluster-count",
+      "position": 21
+    },
+    {
+      "title": "How much variation remains within each cluster?",
+      "body": "Cut the tree into k groups. For each sample, square its distance to its group centre. Add these values to get the within-cluster sum of squares (WSS). Start with one group.",
+      "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=920918#page=7",
+      "takeaway": "",
+      "stepKey": "one",
+      "section": "Choosing a cut",
+      "visual": "walkthrough",
+      "notes": "70–74 min. Keep the same average-linkage tree. For each k, take its k clusters, find their centroids and sum squared distances to them. These are nested cuts, not independently fitted k-means solutions. Invite a prediction before the next point. A bend is a visual heuristic, not a significance test.",
+      "steps": [
+        {
+          "title": "The first split nearly halves the variation",
+          "body": "Move the cut down to two groups. On average, samples now lie closer to their own group centre. The large drop in WSS supports the two broad families.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=920918#page=7",
+          "takeaway": "",
+          "stepKey": "two"
+        },
+        {
+          "title": "What do we gain by splitting the families?",
+          "body": "Lower the cut through three, four and five groups. Each additional split still removes a substantial amount of variation.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=920918#page=7",
+          "takeaway": "",
+          "stepKey": "five"
+        },
+        {
+          "title": "The elbow marks diminishing returns",
+          "body": "Compare the drop from four to five groups with the drop from five to six. The curve flattens near five. Two gives a broad description, while five retains the finer profiles.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=920918#page=7",
+          "takeaway": "",
+          "stepKey": "tail"
+        }
+      ],
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
+      "route": "elbow",
+      "position": 22
+    },
+    {
+      "title": "How far can we move a cut without changing k?",
+      "body": "Read the tree from the top down. Call the highest merge h₁, the next h₂, and so on. The gap between two successive heights gives the range of cuts that keep the same groups.",
+      "source": "https://www.nist.gov/system/files/documents/mml/8-3_TDegen_APD_IV.pdf#page=16",
+      "takeaway": "",
+      "stepKey": "start",
+      "section": "Choosing a cut",
+      "visual": "walkthrough",
+      "notes": "74–77 min. Read the finished tree from the top. Number the merge heights in descending order. The interval between heights k−1 and k gives k groups. This example compares absolute gaps and also reports their relative sizes. The workshop reference discusses the relative version. Gaps are descriptive and depend on the linkage and scale. The displayed heights are rounded after calculation.",
+      "steps": [
+        {
+          "title": "The first wide gap keeps two clusters",
+          "body": "Between h₁ and h₂ the cut crosses two branches. Move it anywhere in the shaded band and every sample stays in its original family.",
+          "source": "https://www.nist.gov/system/files/documents/mml/8-3_TDegen_APD_IV.pdf#page=16",
+          "takeaway": "",
+          "stepKey": "two"
+        },
+        {
+          "title": "The next two cuts occupy narrow gaps",
+          "body": "The next three merges lie close together. Only a narrow range of heights gives exactly three groups, and the interval for four is narrower still.",
+          "source": "https://www.nist.gov/system/files/documents/mml/8-3_TDegen_APD_IV.pdf#page=16",
+          "takeaway": "",
+          "stepKey": "middle"
+        },
+        {
+          "title": "A second wide gap keeps five clusters",
+          "body": "A cut between h₄ and h₅ crosses five branches. Both two and five persist over wide intervals. Choose the level that answers the chemical question.",
+          "source": "https://www.nist.gov/system/files/documents/mml/8-3_TDegen_APD_IV.pdf#page=16",
+          "takeaway": "",
+          "stepKey": "five"
+        }
+      ],
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
+      "route": "height-gaps",
+      "position": 23
+    },
+    {
+      "title": "Single linkage uses the minimum distance",
+      "body": "We now compare seven points on a grid. Three groups remain. C and F are the closest neighbours across groups, so one short link joins ABC to FG.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+      "takeaway": "",
+      "stepKey": "single",
+      "section": "Linkage rules",
+      "visual": "walkthrough",
+      "notes": "77–83 min. All four trees use the same seven points and Euclidean geometry. Compare the next merge after ABC, DE and FG have formed. Minimum and single mean the same thing, as do maximum and complete. Average uses all cross-pairs. The height in the Ward tree is the increase in within-cluster SSE, not the square root convention used in some software.",
+      "steps": [
+        {
+          "title": "Complete linkage uses the maximum distance",
+          "body": "For each candidate merge, find the largest distance across the two groups. Choose the smallest of these maxima. DE now joins FG.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "complete"
+        },
+        {
+          "title": "Average linkage uses every cross-pair",
+          "body": "For ABC and DE, compare each of the three points with both points in DE. The mean of these six distances is the lowest of the three candidate means.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "average"
+        },
+        {
+          "title": "Ward’s method minimises the increase in WSS",
+          "body": "Try each merge and measure how much it increases the sum of squared distances to the group centres. Ward accounts for both group sizes. The axis now shows the increase in WSS.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "ward"
+        }
+      ],
+      "category": "cd:DerivationSlide",
+      "categoryLabel": "Derivation",
+      "route": "linkage",
+      "position": 24
+    },
+    {
+      "title": "Two-way HCA starts with a heatmap",
+      "body": "Each row is one water sample. Each column is a measurement. Teal means below that variable’s mean and red means above it. Read one row across to see its chemical profile.",
+      "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936389#page=5",
+      "takeaway": "",
+      "stepKey": "matrix",
+      "section": "Two-way hierarchical clustering",
+      "visual": "walkthrough",
+      "notes": "83–87 min. Use the same 100 by 10 autoscaled matrix. Cluster row profiles and then the ten variable vectors, both with Euclidean distance and average linkage. Reordering preserves every observation. The trees have different distance scales. Hover or tap a cell to inspect a value. End with a chemical interpretation of group 2. A shared pattern does not establish a causal link.",
+      "steps": [
+        {
+          "title": "First, bring similar samples together",
+          "body": "Use all ten measurements to compare samples. Move each row to its position in the sample tree on the left. The five groups now form horizontal bands.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936389#page=5",
+          "takeaway": "",
+          "stepKey": "rows"
+        },
+        {
+          "title": "Then bring similar measurements together",
+          "body": "Compare each pair of columns across all 100 samples. Build a second tree above the heatmap and move entire columns together. Every cell keeps its original value.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936389#page=5",
+          "takeaway": "",
+          "stepKey": "columns"
+        },
+        {
+          "title": "Which measurements distinguish group 2?",
+          "body": "Follow the second band across to pH and dissolved oxygen. Both tend to be high in these 20 samples. The side tree identifies the samples and the top tree links the two measurements.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936389#page=5",
+          "takeaway": "",
+          "stepKey": "read"
+        }
+      ],
+      "category": "cd:UseCaseSlide",
+      "categoryLabel": "Use-case introduction",
+      "route": "two-way",
+      "position": 25
+    },
+    {
+      "title": "Try the original ten water samples",
+      "body": "Return to the ten water samples from the start. Use average linkage with nitrate and chloride.\nAdvance the analysis and compare a two-group cut with the clusters in the scatterplot.",
       "source": "",
       "takeaway": "",
       "stepKey": "",
       "section": "Transfer to multivariate data",
       "visual": "transfer",
-      "notes": "82–87 min. Use the toggle to show standardised distances. Ask how a third feature would change the distance calculation and what would remain the same in the agglomeration. A high-dimensional distance matrix still has one row and column per sample.",
+      "notes": "87–89 min. Use the toggle to show standardised distances. Ask how a third feature would change the distance calculation and what would remain the same in the agglomeration. A high-dimensional distance matrix still has one row and column per sample.",
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "17",
-      "position": 20
+      "position": 26
     },
     {
       "title": "What choices shaped the clustering?",
-      "body": "How does the choice of variables affect the distances?\nHow does average linkage use the original pairs?\nWhat determines how many groups we read from the tree?",
+      "body": "How does the choice of variables affect the distances?\nWhich linkage rule fits your question?\nWhat determines how many groups we read from the tree?",
       "source": "",
       "takeaway": "",
       "stepKey": "",
       "section": "Before the break",
       "visual": "recap",
-      "notes": "87–90 min. Collect a scaling or distance example, a linkage example and a cut height. Keep the two-group HCA partition for the k-means comparison after the 15-minute break.",
+      "notes": "89–90 min. Collect a scaling or distance example, a linkage example and a cut height. Keep the two-group HCA partition for the k-means comparison after the 15-minute break.",
       "illustration": {
         "file": "clustering-recap.svg",
         "alt": "A measurement table leads to a symmetric pairwise distance matrix, then to a dendrogram with a horizontal cut."
@@ -518,7 +712,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "18",
-      "position": 21
+      "position": 27
     }
   ],
   "signals": [

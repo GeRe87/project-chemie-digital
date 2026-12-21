@@ -507,6 +507,38 @@ canvas { display: block; width: 100%; height: auto; }
   .walk-frame { flex: none; aspect-ratio: 560/354; }
 }
 
+.analysis .analysis-wide { grid-template-columns: minmax(0, 1fr); }
+.analysis .walk-explanation {
+  grid-template-columns: minmax(0, 61fr) minmax(0, 39fr);
+  font-size: clamp(16px, min(1.43vw, 2.5vh), 26px);
+}
+.analysis .walk-equation .katex-display { font-size: min(4.65cqi, 1.24em); }
+.analysis .walk-frame { min-height: 0; min-width: 0; }
+.analysis .walk-panels { min-height: 240px; }
+.analysis .walk-equation { padding-block: .6em; }
+.analysis .walk-heading { font-size: clamp(16px, min(1.55vw, 2.8vh), 30px); }
+.analysis .walk-heading span { font-size: .76em; }
+.linkage-figure { display: flex; flex: 1; min-height: 0; }
+.linkage-figure .walk-explanation { grid-template-columns: repeat(2, minmax(0, 1fr)); min-height: 4.25em; padding-block: .18em; }
+.linkage-interpretation {
+  margin: 0;
+  font-size: clamp(16px, min(1.48vw, 2.62vh), 26px);
+  line-height: 1.26;
+  min-height: 2.52em;
+}
+@media (max-width: 850px) {
+  .analysis .walk-explanation { grid-template-columns: minmax(0, 1fr); }
+  .analysis .walk-heading { flex-wrap: wrap; column-gap: .5em; }
+  .analysis .walk-equation { min-height: 3.2em; }
+  .analysis .walk-panels { flex: none; }
+  .analysis .analysis-chart .walk-frame { flex: none; aspect-ratio: var(--chart-ratio); }
+  .analysis .walk-frame { max-height: none; }
+}
+@media (max-width: 700px) {
+  .analysis .walk-panels { min-height: 0; }
+  .analysis .walk-explanation { font-size: 15px; }
+}
+
 @media (prefers-reduced-motion: reduce) { .progress { transition: none; } }
 @media print {
   .course-background, .tools, .navigation, .progress, .controls, details { display: none; }

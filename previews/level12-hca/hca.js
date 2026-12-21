@@ -29,7 +29,16 @@ export function closestPair(samples) {
 }
 
 export function hierarchy(samples, method) {
+  // Distances between unmerged groups never change. Cache them for the large tree.
+  const cache = new Map();
+  const centroid = group => group.members[0].values.map((_, j) =>
+    group.members.reduce((sum, s) => sum + s.values[j], 0) / group.members.length);
   const distance = (left, right) => {
+    if (method === "ward") {
+      // Use the increase in within-cluster SSE itself as the vertical scale.
+      const a = left.members.length, b = right.members.length;
+      return a * b / (a + b) * euclidean(centroid(left), centroid(right)) ** 2;
+    }
     const distances = left.members.flatMap(a => right.members.map(b => euclidean(a.values, b.values)));
     // UPGMA gives each original cross-cluster sample pair equal weight.
     if (method === "average") return distances.reduce((sum, d) => sum + d, 0) / distances.length;
@@ -39,13 +48,19 @@ export function hierarchy(samples, method) {
   const stages = [];
   let created;
   while (groups.length) {
-    const matrix = groups.map(left => groups.map(right => left === right ? null : distance(left, right)));
+    const matrix = groups.map(group => {
+      if (!cache.has(group)) cache.set(group, new Map());
+      return Array(groups.length).fill(null);
+    });
     let best;
     for (const [i, left] of groups.entries()) {
       for (let j = i + 1; j < groups.length; j += 1) {
-        const height = matrix[i][j];
+        const right = groups[j];
+        const row = cache.get(left);
+        if (!row.has(right)) row.set(right, distance(left, right));
+        const height = row.get(right);
+        matrix[i][j] = matrix[j][i] = height;
         if (!best || height < best.node.height) {
-          const right = groups[j];
           const members = [...left.members, ...right.members].sort((a, b) => a.label.localeCompare(b.label));
           best = { i, j, node: { label: members.map(sample => sample.label).join(""), members, height, left, right } };
         }

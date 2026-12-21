@@ -2,7 +2,8 @@ import katex from "./katex/katex.mjs";
 import lecture from "./lecture.js";
 import { createTeachingCategory } from "./teaching-category.mjs";
 import { euclidean, hierarchy, standardise } from "./hca.js";
-import { walkthrough, cutFigure, stopWalk } from "./hca-walkthrough.js";
+import { stagedScene, drawWalk, cutFigure, stopWalk } from "./hca-walkthrough.js";
+import { drawAnalysis } from "./hca-analysis.js";
 import { distanceFigure, svgElement } from "./distance-figures.js";
 
 const deck = document.querySelector("#deck");
@@ -487,7 +488,11 @@ function render(index, step) {
   if (entry.visual !== "walkthrough") stopWalk();
   if (entry.visual === "walkthrough") {
     const footer = node("div", undefined, "scene-references");
-    walkthrough(slide, footer, entry, comparisonSamples, deck.querySelector(".walk-host")?.dataset.step);
+    const previousKey = deck.querySelector(".walk-host")?.dataset.step;
+    stagedScene(slide, footer, entry, slideData.stepKey, previousKey, (host, animate) => {
+      if (entry.route === "hca") drawWalk(host, entry, comparisonSamples, animate);
+      else drawAnalysis(host, entry, animate);
+    });
     slide.append(footer);
   } else if (entry.visual !== "cover") {
     const content = node("div", undefined, (cutVisuals.has(entry.visual) || entry.visual === "transfer") ? "content hca" : "content");
@@ -551,7 +556,10 @@ function render(index, step) {
     slide.append(content);
   }
   if (entry.source) {
-    const label = /\/(handbook|pmc)\//.test(new URL(entry.source).pathname) ? "NIST/SEMATECH Handbook" : "NIST Dataplot";
+    const path = new URL(entry.source).pathname;
+    const label = /\/(handbook|pmc)\//.test(path) ? "NIST/SEMATECH Handbook" :
+      path.includes("publication/") ? "NIST publication" :
+      path.endsWith(".pdf") ? "T. Degen · NIST workshop" : "NIST Dataplot";
     const source = node("a", label + " ↗", "reference-link");
     source.href = entry.source;
     source.target = "_blank";
@@ -594,6 +602,9 @@ function go(index) {
 previous.addEventListener("click", () => go(current - 1));
 next.addEventListener("click", () => go(current + 1));
 window.addEventListener("hashchange", readHash);
+matchMedia("(max-width: 700px)").addEventListener("change", () => {
+  if (deck.querySelector(".analysis")) render(current, currentStep);
+});
 document.addEventListener("keydown", event => {
   if (event.ctrlKey || event.altKey || event.metaKey || event.target.closest("input, select, button:not(#back, #forward, .distance-switches button, .walk-control), summary, a")) return;
   if (event.key === " " && event.target.closest("button")) return;

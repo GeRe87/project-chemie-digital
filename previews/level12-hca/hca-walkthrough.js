@@ -340,7 +340,8 @@ function carryHeight(panels, node) {
   });
 }
 
-function drawWalk(parent, entry, samples, stages, animate) {
+export function drawWalk(parent, entry, samples, animate) {
+  const stages = hierarchy(samples, "average");
   parent.replaceChildren();
   const state = walkState(entry, samples, stages);
   const {mode, filled, next, stage, groups, pair} = state;
@@ -383,11 +384,10 @@ export function stopWalk() {
   expected = undefined;
 }
 
-export function walkthrough(parent, footer, entry, samples, previousKey) {
-  const stages = hierarchy(samples, "average");
-  const automatic = expected === entry.stepKey;
+export function stagedScene(parent, footer, entry, firstKey, previousKey, draw) {
+  const automatic = expected === entry.route + "/" + entry.stepKey;
   stopWalk();
-  const keys = ["diagonal", ...entry.steps.map(item => item.stepKey)];
+  const keys = [firstKey, ...entry.steps.map(item => item.stepKey)];
   const last = keys.length - 1;
   const target = step => entry.route + (step ? "/" + (step + 1) : "");
   const advance = step => { location.hash = target(step); };
@@ -412,13 +412,14 @@ export function walkthrough(parent, footer, entry, samples, previousKey) {
   control(tools, "Replay step", () => {
     stopWalk();
     play.textContent = "Play";
-    drawWalk(host, entry, samples, stages, true);
+    host.replaceChildren();
+    draw(host, true);
   });
   function run() {
     play.textContent = "Pause";
     const next = entry.step < last ? entry.step + 1 : 0;
-    expected = keys[next];
-    timer = setTimeout(() => advance(next), entry.step === last ? 0 : 4900);
+    expected = entry.route + "/" + keys[next];
+    timer = setTimeout(() => advance(next), entry.step === last ? 0 : entry.route === "hca" ? 4900 : 7500);
   }
   const play = control(tools, "Play", () => {
     if (expected) {
@@ -429,7 +430,7 @@ export function walkthrough(parent, footer, entry, samples, previousKey) {
   if (automatic && entry.step < last) run();
   // Backward and arbitrary jumps show the finished frame immediately.
   const animate = !previousKey || keys.indexOf(previousKey) === entry.step - 1;
-  drawWalk(host, entry, samples, stages, animate);
+  draw(host, animate);
 }
 
 export function cutFigure(panel, type, samples) {
