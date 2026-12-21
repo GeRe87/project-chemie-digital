@@ -674,7 +674,7 @@ export default {
       "stepKey": "matrix",
       "section": "Two-way hierarchical clustering",
       "visual": "walkthrough",
-      "notes": "82–86 min. Use the same 100 by 10 autoscaled matrix. Cluster row profiles and then the ten variable vectors, both with Euclidean distance and average linkage. Reordering preserves every observation. The trees have different distance scales. Hover or tap a cell to inspect a value. Compare the group means in the original units. The column tree places similar profiles together. It does not rank variables by importance or identify causes.",
+      "notes": "82–86 min. Use the same 100 by 10 autoscaled matrix. Cluster row profiles and then the ten variable vectors, both with Euclidean distance and average linkage. Reordering preserves every observation. The trees have different distance scales. Hover or tap a cell to inspect a value. The column tree places similar profiles together. It does not rank variables by importance or identify causes.",
       "steps": [
         {
           "title": "First, bring similar samples together",
@@ -689,13 +689,6 @@ export default {
           "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936389#page=5",
           "takeaway": "",
           "stepKey": "columns"
-        },
-        {
-          "title": "Group 2 has the highest mean pH and oxygen level",
-          "body": "The side tree groups 20 samples together. The red block shows what they share. The table compares their pH and dissolved oxygen with the other groups in the original units.",
-          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936389#page=5",
-          "takeaway": "",
-          "stepKey": "read"
         }
       ],
       "category": "cd:UseCaseSlide",

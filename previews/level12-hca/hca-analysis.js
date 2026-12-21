@@ -386,30 +386,6 @@ function deltas(parent, k, previous, moving) {
   text(scene, 275, 348, "A wider gap allows more cut heights.", muted, 18);
 }
 
-
-const originals = new Map(samples.map(s => [s.label, s.values]));
-const meanReading = (members, j) => members.reduce((s, sample) => s + originals.get(sample.label)[j], 0) / members.length;
-
-function groupMeans(scene, narrow, moving) {
-  const panel = svg(scene, "g", {"data-panel":"means",
-    transform:narrow ? "translate(625 618) scale(1.3) translate(-982 -260)" : ""});
-  text(panel, 982, 174, "Group means", ink, 19, "middle", 750);
-  const x = [907, 968, 1045];
-  ["Group", "pH", "O₂ (mg/L)"].forEach((v, j) => text(panel, x[j], 207, v, muted, 16));
-  groups(5).forEach(({members}, i) => {
-    const row = svg(panel, "g", {"data-group":i + 1});
-    const y = 239 + i * 33;
-    if (i === 1) rect(row, 880, y - 16, 209, 32, blend(brick, 16), 4);
-    text(row, x[0], y, "G" + (i + 1), ink, 17);
-    [5, 9].forEach((v, j) => {
-      const mean = meanReading(members, v);
-      text(row, x[j + 1], y, fmt(mean), i === 1 ? brick : ink, 18, "middle", i === 1 ? 800 : 540);
-    });
-    if (moving) appear(row, 780 + 130 * i);
-  });
-  return panel;
-}
-
 function heatmap(parent, step, moving) {
   const cols = variables.map((name, j) => ({label: name.split(" ")[0], j,
     values: zSamples.map(sample => sample.values[j])}));
@@ -417,10 +393,9 @@ function heatmap(parent, step, moving) {
   const rows = step >= 1 ? leaves : zSamples;
   const order = step >= 2 ? sorted(colTree) : cols;
   const narrow = matchMedia("(max-width: 700px)").matches;
-  const scene = chart(parent, "100 samples × 10 variables", "Autoscaled values", narrow ? 875 : 1100, narrow ? (step === 3 ? 795 : 657) : 420,
+  const scene = chart(parent, "100 samples × 10 variables", "Autoscaled values", narrow ? 875 : 1100, narrow ? 657 : 420,
     "Teal represents negative z-scores and red represents positive z-scores. " +
-    ["Original row and column order.", "Sample tree on the left.", "Sample tree and variable tree.",
-      "Group two has high pH and high dissolved oxygen."][step]);
+    ["Original row and column order.", "Sample tree on the left.", "Sample tree and variable tree."][step]);
   const top = 117, left = 173, w = 64, h = narrow ? 3.6 : 2.85, right = left + 10 * w;
   const x = col => left + (order.indexOf(col) + .5) * w;
   const y = s => top + (rows.indexOf(s) + .5) * h;
@@ -497,22 +472,15 @@ function heatmap(parent, step, moving) {
       if (moving && step === 1) appear(divider, 1280);
     }
   }
-  if (step === 3) {
-    const box = svg(scene, "rect", {x: Math.min(x(cols[5]), x(cols[9])) - w / 2, y: top + 20 * h, width: 2 * w, height: 20 * h,
-      fill: "none", stroke: ink, "stroke-width": 3.5, rx: 3});
-    if (moving) trace(box, 180, 1100);
-  }
   const legend = svg(scene, "g", {transform: narrow ? "translate(215 463) scale(1.3) translate(-982 0)" : ""});
   text(legend, 982, 56, "Standard score z", ink, 20);
   array(100).forEach(i => rect(legend, 888 + 1.88*i, 80, 2.1, 21, colour((i - 49.5) / 24.75)));
   ["−2", "0", "+2"].forEach((v, i) => text(legend, 895 + i * 88, 123, v, muted, 17));
   if (!narrow) line(scene, 886, 153, 1078, 153);
   const selection = svg(scene, "rect", {fill:"none", stroke: ink, "stroke-width":2, width:w - 2, height:6, visibility:"hidden"});
-  const meansPanel = step === 3 ? groupMeans(scene, narrow, moving) : null;
   const inspect = svg(scene, "g", {"aria-live":"polite",
     transform:narrow ? "translate(628 570) scale(1.25) translate(-982 -240)" : ""});
   function show(i, j) {
-    meansPanel?.setAttribute("visibility", "hidden");
     inspect.replaceChildren();
     const s = rows[i], c = order[j];
     text(inspect, 982, 194, "Sample " + s.label, ink, 21);
@@ -526,10 +494,8 @@ function heatmap(parent, step, moving) {
     selection.setAttribute("y", top + (i + .5) * h - 3);
     selection.setAttribute("visibility", "visible");
   }
-  if (step !== 3) {
-    text(inspect, 982, 237, "Point to a cell", muted, 18);
-    text(inspect, 982, 262, "to inspect it.", muted, 18);
-  }
+  text(inspect, 982, 237, "Point to a cell", muted, 18);
+  text(inspect, 982, 262, "to inspect it.", muted, 18);
   const overlay = rect(scene, left, top, 10*w, 100*h, "transparent");
   overlay.style.cursor = "crosshair";
   if (moving && (step === 1 || step === 2)) {
@@ -543,11 +509,6 @@ function heatmap(parent, step, moving) {
   };
   overlay.addEventListener("pointermove", locate);
   overlay.addEventListener("pointerdown", locate);
-  if (meansPanel) overlay.addEventListener("pointerleave", () => {
-    meansPanel.removeAttribute("visibility");
-    inspect.replaceChildren();
-    selection.setAttribute("visibility", "hidden");
-  });
 }
 
 
@@ -719,12 +680,10 @@ export function drawAnalysis(host, entry, animate) {
   } else if (route === "two-way") {
     panels.classList.add("analysis-wide");
     heatmap(panels, step, moving);
-    const groupTwo = groups(5)[1].members;
-    const labels = ["Read the colour scale", "Cluster the rows", "Cluster the columns", "Compare the same measurements across groups"];
+    const labels = ["Read the colour scale", "Cluster the rows", "Cluster the columns"];
     const equations = ["Z\\in\\mathbb{R}^{100\\times 10}",
       "d(i,j)=\\sqrt{\\sum_{v=1}^{10}(z_{iv}-z_{jv})^2}",
-      "d(u,v)=\\sqrt{\\sum_{i=1}^{100}(z_{iu}-z_{iv})^2}",
-      "\\mathrm{G2}\\qquad \\mathrm{pH}\\;" + fmt(meanReading(groupTwo, 5)) + "\\qquad \\mathrm{O}_2\\;" + fmt(meanReading(groupTwo, 9)) + "\\,\\mathrm{mg/L}"];
+      "d(u,v)=\\sqrt{\\sum_{i=1}^{100}(z_{iu}-z_{iv})^2}"];
     explain(host, entry, labels[step], equations[step]);
   }
 }
