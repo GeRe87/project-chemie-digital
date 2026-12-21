@@ -31,6 +31,8 @@ export function closestPair(samples) {
 export function hierarchy(samples, method) {
   const distance = (left, right) => {
     const distances = left.members.flatMap(a => right.members.map(b => euclidean(a.values, b.values)));
+    // UPGMA gives each original cross-cluster sample pair equal weight.
+    if (method === "average") return distances.reduce((sum, d) => sum + d, 0) / distances.length;
     return method === "single" ? Math.min(...distances) : Math.max(...distances);
   };
   let groups = samples.map(sample => ({ label: sample.label, members: [sample], height: 0 }));

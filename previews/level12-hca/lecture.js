@@ -280,28 +280,14 @@ export default {
       "position": 14
     },
     {
-      "title": "Scaling can change the order of distances",
-      "body": "Use just nitrate and chloride for this plot. Which sample is closer to A, B or C?\nSwitch only nitrate to µg/L. Then autoscale both axes and compare the distances again.",
-      "source": "",
-      "takeaway": "",
-      "stepKey": "",
-      "section": "Distances",
-      "visual": "scaling",
-      "notes": "46–48 min. With these two variables C is closer to A in mg/L. Expressing nitrate alone in µg/L gives B the smaller raw distance. After autoscaling, C is closer again. The plot rescales each axis, so use the bars to compare distances.",
-      "category": "cd:ExplorationSlide",
-      "categoryLabel": "Exploration",
-      "route": "8",
-      "position": 15
-    },
-    {
       "title": "One distance for every pair of samples",
-      "body": "Place the same samples along the rows and columns. A cell gives the distance between its row sample and its column sample.\nRead B–D and D–B. They agree because distance is symmetric. Each sample has zero distance to itself.",
+      "body": "Use nitrate and chloride in mg/L for water samples A to D. Each cell gives the Euclidean distance between two samples.\nRead B–D and D–B. They agree because distance is symmetric. Each sample has zero distance to itself.",
       "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
       "takeaway": "",
       "stepKey": "",
       "section": "Distances",
       "visual": "distance-matrix",
-      "notes": "48–50 min. Use four of the ten water samples to show the distance matrix. Select a pair and connect its two mirrored positions. Then distinguish this pair-by-pair table from the original measurements.",
+      "notes": "46–49 min. Use four of the ten water samples to show the distance matrix. Select a pair and connect its two mirrored positions. Then distinguish this pair-by-pair table from the original measurements.",
       "illustration": {
         "file": "sample-distance.svg",
         "alt": "A double-headed arrow connects two bottles. Either order describes the same sample pair."
@@ -309,151 +295,184 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "distance-matrix",
+      "position": 15
+    },
+    {
+      "title": "HCA starts with the distance matrix",
+      "body": "Read nitrate and chloride for the same four water samples. Each sample has zero distance to itself, so we can fill the diagonal first.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+      "takeaway": "",
+      "stepKey": "diagonal",
+      "section": "Agglomerative HCA",
+      "visual": "walkthrough",
+      "notes": "49–72 min. Rebuild the same matrix from water samples A to D. Ask students to predict each result before advancing. After the first bridge calculate the two new distances together. Average linkage gives equal weight to each original cross-pair. Keep full precision until display. Trace the second bridge and the last average, then ask why the algorithm stops at a single zero.",
+      "steps": [
+        {
+          "title": "Calculate the distance between A and B",
+          "body": "Subtract the readings column by column. Square both gaps, add them and take the square root. Enter the result in both mirrored cells.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "pair-AB"
+        },
+        {
+          "title": "Calculate the distance between A and C",
+          "body": "A and C differ by 2 mg/L in nitrate and 9 mg/L in chloride. Reversing the order gives the same distance.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "pair-AC"
+        },
+        {
+          "title": "Calculate the distance between A and D",
+          "body": "Row A is now complete. We also know every value in column A because the matrix is symmetric.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "pair-AD"
+        },
+        {
+          "title": "Calculate the distance between B and C",
+          "body": "Compare B and C. Their nitrate levels are close, but their chloride concentrations differ by 15 mg/L.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "pair-BC"
+        },
+        {
+          "title": "Calculate the distance between B and D",
+          "body": "Compare B and D. The nitrate gap is 7 mg/L and the chloride gap is just 2 mg/L. Fill both cells.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "pair-BD"
+        },
+        {
+          "title": "Calculate the distance between C and D",
+          "body": "One last pair completes the matrix. Six calculations fill twelve cells. The four zeros lie on the diagonal.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "pair-CD"
+        },
+        {
+          "title": "Which two samples should we merge first?",
+          "body": "Start with four separate clusters. Search above the diagonal for the smallest distance. Ignore the diagonal because a sample cannot merge with itself.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "move"
+        },
+        {
+          "title": "The smallest distance joins B and D",
+          "body": "The two highlighted entries describe the same pair. Read the value once. It sets the height of the first bridge.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "find-1"
+        },
+        {
+          "title": "Draw the first bridge at the merge distance",
+          "body": "Place B and D side by side. Draw both stems up to the distance on the vertical axis and connect them. The horizontal spacing carries no distance information.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "bridge-1"
+        },
+        {
+          "title": "How far is A from the new cluster BD?",
+          "body": "Average linkage uses every pair across the two groups. For A and BD, average the distances from A to B and from A to D.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "mean-1-A"
+        },
+        {
+          "title": "How far is C from BD?",
+          "body": "Repeat the calculation for C. We now have both distances for the new row and column. The distance between A and C stays the same.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "mean-1-C"
+        },
+        {
+          "title": "Replace B and D with one cluster",
+          "body": "Remove rows and columns B and D. Insert one row and one column for BD using the two averages. Three clusters remain.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "reduce-1"
+        },
+        {
+          "title": "Find the minimum in the smaller matrix",
+          "body": "Check only the three distances above the diagonal. A and C are closer to each other than either is to BD.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "find-2"
+        },
+        {
+          "title": "Draw the second bridge",
+          "body": "Move C next to A. The existing BD branch moves as a unit and keeps its height. Join A and C at their own distance.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "bridge-2"
+        },
+        {
+          "title": "How far apart are AC and BD?",
+          "body": "There are four cross-pairs. Average A–B, A–D, C–B and C–D. Each highlighted value already averages two pairs, so both count equally here.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "mean-2-BD"
+        },
+        {
+          "title": "Replace A and C with AC",
+          "body": "The two remaining clusters are AC and BD. Their average distance appears twice in the matrix, once in each direction.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "reduce-2"
+        },
+        {
+          "title": "Which height will join the last two clusters?",
+          "body": "Only one distinct pair remains. Its distance sets the final height. Read it on the same vertical scale as before.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "find-3"
+        },
+        {
+          "title": "Connect the two existing branches",
+          "body": "Start at the top of each earlier bridge. Extend both stems to the final height and join them. All four samples now share one branch.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "bridge-3"
+        },
+        {
+          "title": "One cluster remains",
+          "body": "Replace AC and BD with ABCD. Only the distance from the cluster to itself remains. With no other cluster to compare, the algorithm stops.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "reduce-3"
+        }
+      ],
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
+      "route": "hca",
       "position": 16
     },
     {
-      "title": "Data matrix. Samples by variables",
-      "body": "Put the original measurements in a data matrix. Each row describes one sample. Each column holds one measured variable.\nRead across a row to get its feature vector. In a distance matrix, both axes list samples instead.",
-      "source": "",
-      "takeaway": "",
-      "stepKey": "",
-      "section": "Organising data",
-      "visual": "sample-table",
-      "notes": "50–52 min. Locate sample B in the original matrix and contrast that row with B in the distance matrix.",
-      "category": "cd:WorkedCalculationSlide",
-      "categoryLabel": "Worked calculation",
-      "route": "sample-table",
-      "position": 17
-    },
-    {
-      "title": "Data cube. Add a measurement round",
-      "body": "Repeat the same panel on the same samples. Each round gives a new sample-by-variable matrix.\nKeep the matrices as layers. Each value is indexed by sample, variable and round.",
-      "source": "",
-      "takeaway": "",
-      "stepKey": "",
-      "section": "Organising data",
-      "visual": "data-cube",
-      "notes": "52–53 min. Find the first nitrate reading for B in the second row of the first layer. Point to the three labelled layers and count 10 × 7 × 3. Only the first layer represents the measurements seen so far.",
-      "illustration": {
-        "file": "measurement-cube.svg",
-        "alt": "Three sample-by-variable matrices stack into a data cube with 10 samples, 7 variables and 3 measurement rounds."
-      },
-      "category": "cd:UseCaseSlide",
-      "categoryLabel": "Use-case introduction",
-      "route": "data-cube",
-      "position": 18
-    },
-    {
-      "title": "Data tensor. Keep the axes that describe the object",
-      "body": "One RGB image is also a data cube. Three axes locate a value: row, column and colour channel.\nStack images of the same size and add an image axis. Now there are four axes. Tensor is the general term for arrays like these.",
-      "source": "",
-      "takeaway": "",
-      "stepKey": "",
-      "section": "Organising data",
-      "visual": "image-tensor",
-      "notes": "53–54 min. Connect the image cube to the measurement cube. Select a pixel and follow it across channels. Explain that cube describes the three axes even when their lengths differ. Then return to data with one row per sample for the first clustering example.",
-      "category": "cd:UseCaseSlide",
-      "categoryLabel": "Use-case introduction",
-      "route": "image-tensor",
-      "position": 19
-    },
-    {
-      "title": "Start HCA with five samples",
-      "body": "HCA starts from pairwise distances. Here we use five numbers from a separate example so we can check each step by hand. Each sample starts in its own cluster.\nFind the smallest off-diagonal distance. Which pair should we merge first?",
-      "source": "",
-      "takeaway": "",
-      "stepKey": "",
-      "section": "Agglomerative HCA",
-      "visual": "start",
-      "notes": "54–57 min. Use the number line to check distances before picking the first pair. The HCA display omits self-distances from the merge search.",
-      "category": "cd:WorkedCalculationSlide",
-      "categoryLabel": "Worked calculation",
-      "route": "9",
-      "position": 20
-    },
-    {
-      "title": "The first merge introduces a new question",
-      "body": "A and B merge at distance 1.\nNow AB has two members. How far is the new cluster AB from C?",
-      "source": "https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
-      "takeaway": "",
-      "stepKey": "",
-      "section": "Agglomerative HCA",
-      "visual": "first",
-      "notes": "57–59 min. Point to the joined labels, the highlighted candidate distances and the branch at height 1. Let pairs of students propose a rule before introducing the names.",
-      "category": "cd:WorkedCalculationSlide",
-      "categoryLabel": "Worked calculation",
-      "route": "10",
-      "position": 21
-    },
-    {
-      "title": "Linkage defines the distance between two clusters",
-      "body": "From AB to C, the sample distances are 4 and 3.\nSingle linkage uses the nearest pair and gives 3. Complete linkage uses the farthest pair and gives 4.\nApply the chosen rule to every pair of active clusters.",
-      "source": "https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
-      "takeaway": "",
-      "stepKey": "",
-      "section": "Agglomerative HCA",
-      "visual": "linkage",
-      "notes": "59–62 min. Ask how the rule generalises when both clusters contain multiple samples. Use the selected row to compare both linkage distances.",
-      "category": "cd:DerivationSlide",
-      "categoryLabel": "Derivation",
-      "route": "11",
-      "position": 22
-    },
-    {
-      "title": "Build the dendrogram one merge at a time",
-      "body": "Predict the next merge from the highlighted minimum. Then advance one step.\nWatch the new row and column in the matrix and the branch at the same distance in the tree.",
-      "source": "https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
-      "takeaway": "",
-      "stepKey": "",
-      "section": "Agglomerative HCA",
-      "visual": "build",
-      "notes": "62–69 min. Let the class call the next pair and its height for each step. Finish complete linkage, then reset and replay single linkage to compare the heights. Discuss why the vertical coordinate carries the merge information.",
-      "category": "cd:ExplorationSlide",
-      "categoryLabel": "Exploration",
-      "route": "12",
-      "position": 23
-    },
-    {
-      "title": "Predict the last complete-linkage height",
-      "body": "The two clusters are ABC and DE.\nWhich pair of samples determines their complete-linkage distance? Commit to a height before revealing the merge.",
-      "source": "",
-      "takeaway": "",
-      "stepKey": "",
-      "section": "Agglomerative HCA",
-      "visual": "last",
-      "notes": "69–72 min. Give two minutes for a prediction. A and E are the farthest pair across the clusters, so the final height is 10. Ask why taking the closest endpoints would give 4 instead.",
-      "category": "cd:WorkedCalculationSlide",
-      "categoryLabel": "Worked calculation",
-      "route": "13",
-      "position": 24
-    },
-    {
       "title": "A horizontal cut defines a partition",
-      "body": "Cut at height 3. Trace each branch below the cut to its leaves.\nHow many groups are there? Which samples belong to each group?",
+      "body": "Cut the same tree at height 8. Trace each branch below the cut to its leaves.\nHow many groups are there? Which samples belong to each group?",
       "source": "",
       "takeaway": "",
       "stepKey": "",
       "section": "Read the dendrogram",
-      "visual": "cut3",
-      "notes": "72–76 min. Before revealing the groups, use the tree to collect answers. The three groups are AB, C and DE. The cut is between merge heights 2 and 4.",
+      "visual": "cut8",
+      "notes": "72–76 min. At 8, the groups are A, C and BD. The cut is between 7.28 and 9.22.",
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "14",
-      "position": 25
+      "position": 17
     },
     {
       "title": "A higher cut keeps more merges",
-      "body": "Move the cut from 3 to 5. Which groups join?\nCompare the two cuts and look for the interval over which the grouping stays the same.",
+      "body": "Move the cut from 8 to 12. Which groups join?\nCompare the two cuts and look for the interval over which the grouping stays the same.",
       "source": "",
       "takeaway": "",
       "stepKey": "",
       "section": "Read the dendrogram",
-      "visual": "cut5",
-      "notes": "76–80 min. At height 5, the groups are ABC and DE. Move above and below the merge at 4. Dendrogram heights describe distances under the chosen linkage. They do not measure statistical significance.",
+      "visual": "cut12",
+      "notes": "76–80 min. At 12, the groups are AC and BD. Vary the cut around 9.22 and 21.07. Merge heights describe distances under the chosen linkage.",
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "15",
-      "position": 26
+      "position": 18
     },
     {
       "title": "Read the tree by its branches",
@@ -467,11 +486,11 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "16",
-      "position": 27
+      "position": 19
     },
     {
-      "title": "With two features, each sample is a point",
-      "body": "Return to the nitrate–chloride plot. The first merge uses the distance between two points in this feature space.\nAdvance the analysis and compare a two-group cut with the clusters in the scatterplot.",
+      "title": "From four water samples to ten",
+      "body": "Extend the same average-linkage procedure to all ten water samples. Keep nitrate and chloride as the two variables.\nAdvance the analysis and compare a two-group cut with the clusters in the scatterplot.",
       "source": "",
       "takeaway": "",
       "stepKey": "",
@@ -481,11 +500,11 @@ export default {
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "17",
-      "position": 28
+      "position": 20
     },
     {
       "title": "What choices shaped the clustering?",
-      "body": "Name one choice that changes the sample distances.\nName one choice that changes the merge order.\nName the choice that turns the tree into groups.",
+      "body": "How does the choice of variables affect the distances?\nHow does average linkage use the original pairs?\nWhat determines how many groups we read from the tree?",
       "source": "",
       "takeaway": "",
       "stepKey": "",
@@ -499,7 +518,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "18",
-      "position": 29
+      "position": 21
     }
   ],
   "signals": [
@@ -658,38 +677,6 @@ export default {
         3.0
       ],
       "site": "Downstream"
-    }
-  ],
-  "line": [
-    {
-      "label": "A",
-      "values": [
-        0.0
-      ]
-    },
-    {
-      "label": "B",
-      "values": [
-        1.0
-      ]
-    },
-    {
-      "label": "C",
-      "values": [
-        4.0
-      ]
-    },
-    {
-      "label": "D",
-      "values": [
-        8.0
-      ]
-    },
-    {
-      "label": "E",
-      "values": [
-        10.0
-      ]
     }
   ],
   "nitrateAnovaP": 3.910132091158217e-07,

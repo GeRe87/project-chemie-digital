@@ -377,6 +377,136 @@ canvas { display: block; width: 100%; height: auto; }
   .navigation { gap: .2rem; }
   .overworld { font-size: .82rem; padding-inline: .35rem; }
 }
+.walk-host {
+  --walk-gap: clamp(10px, 1.25vw, 24px);
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--walk-gap);
+  min-width: 0;
+}
+.walk-panels {
+  display: grid;
+  position: relative;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--walk-gap);
+  flex: 1;
+  min-height: clamp(255px, 42vh, 500px);
+}
+.walk-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--pcd-border);
+  border-radius: 9px;
+  background: var(--pcd-surface-strong);
+}
+.walk-card .walk-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: .38em .7em;
+  margin: 0;
+  color: var(--pcd-accent-foreground);
+  background: var(--pcd-accent);
+  font-size: clamp(17px, min(1.7vw, 3.2vh), 32px);
+  line-height: 1.2;
+}
+.walk-heading span { font-size: .79em; font-weight: 500; }
+.walk-frame { flex: 1; position: relative; }
+.walk-frame svg { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
+.walk-frame text { font-variant-numeric: tabular-nums; }
+.walk-frame .height-text { paint-order: stroke; stroke: var(--pcd-surface-strong); stroke-width: 5px; }
+.walk-ghost {
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: calc((100% - var(--walk-gap)) / 2);
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+.walk-ghost .walk-card { height: 100%; }
+.walk-flight {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  pointer-events: none;
+  padding: .18em .55em;
+  border-radius: 6px;
+  color: var(--pcd-accent-foreground);
+  background: var(--lecture-teal);
+  font-size: clamp(16px, 1.65vw, 30px);
+  font-weight: 750;
+}
+.walk-explanation {
+  display: grid;
+  grid-template-columns: minmax(0, 54fr) minmax(0, 46fr);
+  align-items: center;
+  padding: .6em .9em;
+  border: 1px solid var(--pcd-border);
+  border-left: 4px solid var(--lecture-teal);
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--lecture-teal) 7%, var(--pcd-surface-strong));
+  font-size: clamp(16px, min(1.48vw, 2.65vh), 28px);
+  line-height: 1.26;
+}
+.walk-copy { padding-right: 1em; }
+.walk-phase { color: var(--lecture-teal); }
+.walk-copy p { margin: .2em 0 0; min-height: 3.78em; }
+.walk-equation {
+  container-type: inline-size;
+  display: grid;
+  align-items: center;
+  align-self: stretch;
+  border-left: 1px solid var(--pcd-border);
+}
+.walk-equation .katex-display { margin: 0; font-size: min(4.6cqi, 1.35em); }
+.slide.walkthrough .scene-references {
+  display: flex;
+  justify-content: space-between;
+  align-self: stretch;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .6rem;
+}
+.walk-tools { display: flex; align-items: center; gap: .65rem; }
+.walk-position { font-weight: 700; font-variant-numeric: tabular-nums; }
+.walk-seek { width: clamp(110px, 18vw, 355px); accent-color: var(--pcd-accent); cursor: pointer; }
+.walk-tools .walk-control:last-child { min-width: 5em; }
+.cut-panel { align-self: stretch; display: flex; flex-direction: column; }
+.cut-diagram { position: relative; flex: 1; min-height: 280px; }
+.cut-diagram .walk-card { position: absolute; inset: 0; }
+@media (max-width: 850px) {
+  .cut-diagram { min-height: 0; flex: none; aspect-ratio: 560/410; }
+  .walk-tools { flex: 1 1 100%; order: -1; }
+  .walk-seek { flex: 1; min-width: 30px; width: 0; }
+  .walk-explanation { grid-template-columns: minmax(0, 1fr); gap: .6em; }
+  .walk-copy { padding: 0; }
+  .walk-copy p { min-height: 0; }
+  .walk-equation { min-height: 3.4em; border-left: 0; border-top: 1px solid var(--pcd-border); }
+}
+@media (max-width: 700px) {
+  .slide.walkthrough { padding: .65rem; }
+  .walkthrough h1 { font-size: clamp(20px, 5vw, 27px); margin-bottom: .65rem; }
+  .walkthrough .walk-heading { font-size: 15px; }
+  .walkthrough .walk-frame { max-height: max(172px, 21dvh); }
+  .walk-explanation { font-size: 15px; padding: .42em .6em; gap: .35em; }
+  .walk-explanation .walk-equation { min-height: 2.8em; }
+  .slide.walkthrough .scene-references { margin-top: .5rem; }
+  .walk-panels { grid-template-columns: 1fr; flex: none; min-height: 0; }
+  .walk-frame { flex: none; aspect-ratio: 560/354; }
+  .walk-ghost { width: 100%; height: calc((100% - var(--walk-gap)) / 2); }
+  .walk-tools { gap: .3rem; font-size: .88rem; }
+  .walk-tools .walk-control { font-size: inherit; padding: .4em .5em; }
+  .cut-diagram { min-height: 235px; }
+}
+@media print {
+  .walk-tools { display: none; }
+  .walk-frame { flex: none; aspect-ratio: 560/354; }
+}
+
 @media (prefers-reduced-motion: reduce) { .progress { transition: none; } }
 @media print {
   .course-background, .tools, .navigation, .progress, .controls, details { display: none; }

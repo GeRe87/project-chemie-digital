@@ -1,8 +1,8 @@
 import katex from "./katex/katex.mjs";
 import lecture from "./lecture.js";
 import { createTeachingCategory } from "./teaching-category.mjs";
-import { cutTree, euclidean, hierarchy, standardise } from "./hca.js";
-import { convertWaterUnits } from "./distances.js";
+import { euclidean, hierarchy, standardise } from "./hca.js";
+import { walkthrough, cutFigure, stopWalk } from "./hca-walkthrough.js";
 import { distanceFigure, svgElement } from "./distance-figures.js";
 
 const deck = document.querySelector("#deck");
@@ -44,8 +44,6 @@ setTheme(new URLSearchParams(location.search).get("theme") === "light" ? "light"
 const water = lecture.water.map(sample => ({ ...sample, values: sample.values.slice(0, 2) }));
 const waterZ = standardise(water);
 const comparisonSamples = water.slice(0, 4);
-const reference = comparisonSamples.find(sample => sample.label === "B");
-const gapsFromB = sample => sample.values.map((value, i) => Math.abs(value - reference.values[i]));
 function node(tag, value, css) {
   const element = document.createElement(tag);
   if (value !== undefined) element.textContent = value;
@@ -207,78 +205,9 @@ function comparisonBars(notes, title, rows) {
   return chart;
 }
 
-function distanceTriangle(notes) {
-  const sample = comparisonSamples.find(row => row.label === "D");
-  const [dx, dy] = gapsFromB(sample);
-  const length = format(euclidean(reference.values, sample.values));
-  const chart = supportChart(notes, `B to D. A nitrate gap of ${dx} and a chloride gap of ${dy} give a distance of ${length} mg/L.`);
-  svgElement(chart, "text", {x: 18, y: 30, "font-weight": 700}, "Distance from B to D");
-  const rise = 210 * dy / dx;
-  const top = 128 - rise;
-  svgElement(chart, "path", {d: `M36 128H246V${top}Z`, stroke: "var(--pcd-chart-axis)",
-    fill: "var(--lecture-teal)", "fill-opacity": .13, "stroke-width": 2, "stroke-dasharray": "5 3"});
-  svgElement(chart, "path", {d: "M234 128v-12h12", stroke: "var(--pcd-chart-axis)", fill: "none", "stroke-width": 2});
-  svgElement(chart, "path", {d: `M36 128L246 ${top}`, stroke: "var(--lecture-teal)", "stroke-width": 4});
-  for (const [x, y, label] of [[36, 128, "B"], [246, top, "D"]]) {
-    svgElement(chart, "circle", {cx: x, cy: y, r: 6, fill: "var(--lecture-teal)"});
-    svgElement(chart, "text", {x, y: y - 16, "text-anchor": "middle", "font-weight": 700}, label);
-  }
-  svgElement(chart, "text", {x: 141, y: 166, "text-anchor": "middle"}, `Nitrate  ${dx} mg/L`);
-  svgElement(chart, "text", {x: 260, y: 98}, "Chloride");
-  svgElement(chart, "text", {x: 260, y: 120}, `${dy} mg/L`);
-  svgElement(chart, "text", {x: 141, y: 78, "text-anchor": "middle", "font-weight": 700,
-    transform: `rotate(${-Math.atan2(dy, dx) * 180 / Math.PI} 141 98)`}, `${length} mg/L`);
-}
-
-function waterFigure(container, scaling, notes) {
-  const controls = node("div", undefined, "controls");
-  const figure = node("div", undefined, "figure");
-  const status = node("p", undefined, "announce");
-  if (scaling) {
-    choice(controls, "Distance input", [["raw", "mg/L for both"], ["micro", "Nitrate in µg/L"],
-      ["standard", "Both features standardised"]], "raw", update);
-    container.append(controls);
-  }
-  container.append(figure);
-  const plot = columnPlot(figure, "Nitrate and chloride concentrations in ten water samples", 650, 440);
-  if (scaling) container.append(status);
-  else measurementTables(notes);
-  let currentMode = "raw";
-  let bars;
-  function update(mode = currentMode) {
-    currentMode = mode;
-    const points = mode === "standard" ? waterZ : mode === "micro" ? water.map(sample => ({
-      ...sample, values: convertWaterUnits(sample.values, mode),
-    })) : water;
-    const values = new Map(points.map(sample => [sample.label, sample.values]));
-    const ab = euclidean(values.get("A"), values.get("B"));
-    const ac = euclidean(values.get("A"), values.get("C"));
-    const nearer = ab < ac ? "B" : "C";
-    const groupColors = scaling ? new Map([["A", colors[0]], [nearer, colors[1]]]) : new Map(water.map(sample => [
-      sample.label, sample === reference ? colors[1] : comparisonSamples.includes(sample) ? colors[0] : muted,
-    ]));
-    scatter(plot, points, {...waterOptions(mode), groupColors, focus: scaling ? undefined : reference,
-      offsets: {B: [-14, 6], D: [-10, 6], F: [9, 12], G: [-10, 7], H: [-8, -8], I: [9, 13], J: [9, -5]}});
-    if (!scaling) return;
-    bars?.remove();
-    bars = comparisonBars(notes, "Euclidean distances from A", [["A–B", ab, ab < ac ? 1 : 0], ["A–C", ac, ac < ab ? 1 : 0]]);
-    const reason = mode === "micro" ? "The x-axis rescales with nitrate. The bars use nitrate gaps of 1,000 for B and 2,000 for C." :
-      mode === "standard" ? "Autoscaling cancels the unit conversion in each column." :
-        "The chloride gap is 24 mg/L to B and 9 mg/L to C.";
-    status.textContent = nearer + " is closer to A. " + reason;
-  }
-  update();
-  return update;
-}
-
 const waterFeatures = [
   "Nitrate (mg/L)", "Chloride (mg/L)", "Sulfate (mg/L)", "Phosphate (mg/L)",
   "Conductivity (µS/cm)", "pH", "Turbidity (NTU)",
-];
-const examplePixels = [
-  [[224, 242, 239], [90, 177, 224], [224, 242, 239], [224, 242, 239]],
-  [[90, 177, 224], [40, 121, 186], [90, 177, 224], [224, 242, 239]],
-  [[224, 242, 239], [36, 98, 167], [224, 242, 239], [224, 242, 239]],
 ];
 
 function teachingTable(caption, headers) {
@@ -295,21 +224,11 @@ function teachingTable(caption, headers) {
 }
 
 function sampleTableFigure(container, view, secondStage) {
-  const controls = node("div", undefined, "controls");
-  const showAll = view === "sample-table" || secondStage;
+  const showAll = secondStage;
   const caption = view !== "seven-features" ? "Illustrative water samples"
     : showAll ? "2/2   Seven variables per sample" : "1/2   Nitrate only";
   const table = teachingTable(caption, ["Sample", ...(showAll ? waterFeatures : waterFeatures.slice(0, 1))]);
   const body = table.tBodies[0];
-  const status = node("p", undefined, "announce");
-  status.setAttribute("aria-live", "polite");
-  let sample = "B";
-  if (view === "sample-table") {
-    choice(controls, "Read sample", lecture.water.map(row => [row.label, row.label]), sample, value => {
-      sample = value;
-      update();
-    });
-  }
   for (const {label, values} of lecture.water) {
     const row = body.insertRow();
     const name = node("th", label);
@@ -320,18 +239,7 @@ function sampleTableFigure(container, view, secondStage) {
   const viewport = node("div", undefined, "water-table-wrap");
   if (view === "seven-features") viewport.classList.add("staged-table");
   viewport.append(table);
-  if (view === "sample-table") container.append(controls);
   container.append(viewport);
-  if (view !== "sample-table") return;
-  container.append(status);
-
-  function update() {
-    for (const [index, row] of [...body.rows].entries()) {
-      row.classList.toggle("selected-sample", lecture.water[index].label === sample);
-    }
-    status.textContent = `Read sample ${sample} from left to right. Its feature vector has seven values. The data matrix has ten rows and seven measurement columns.`;
-  }
-  update();
 }
 
 function nitrateAnovaFigure(container) {
@@ -406,7 +314,7 @@ function nitrateTukeyFigure(container, notes) {
 }
 
 function waterDistanceMatrixFigure(container) {
-  const samples = water.slice(0, 4);
+  const samples = comparisonSamples;
   const labels = samples.map(sample => sample.label);
   const table = teachingTable("Euclidean distances from nitrate and chloride (mg/L)", ["Sample", ...labels]);
   const controls = node("div", undefined, "controls");
@@ -438,143 +346,13 @@ function waterDistanceMatrixFigure(container) {
   update("BD");
 }
 
-function imageTensorFigure(container) {
-  const controls = node("div", undefined, "controls");
-  const figure = node("div", undefined, "figure pixel-figure");
-  const pixels = node("div", undefined, "pixel-grid");
-  const shape = node("p", "3 rows × 4 columns × 3 channels", "array-shape");
-  const status = node("p", undefined, "announce");
-  status.setAttribute("aria-live", "polite");
-  const channels = ["Red", "Green", "Blue"];
-  let channel = -1;
-  let selected = 5;
-  choice(controls, "Image view", [["-1", "RGB image"], ...channels.map((name, index) => [String(index), name + " channel"])],
-    "-1", value => { channel = Number(value); update(); });
-  const cells = examplePixels.flat().map((rgb, index) => {
-    const row = Math.floor(index / 4) + 1;
-    const column = index % 4 + 1;
-    const cell = button("", () => { selected = index; update(); });
-    cell.className = "pixel";
-    pixels.append(cell);
-    return { cell, row, column, rgb };
-  });
-  figure.append(pixels, shape);
-  container.append(controls, figure, status);
-
-  function update() {
-    cells.forEach(({ cell, row, column, rgb }, index) => {
-      const shown = channel < 0 ? rgb : rgb.map((value, i) => i === channel ? value : 0);
-      cell.style.backgroundColor = `rgb(${shown.join(",")})`;
-      cell.textContent = channel < 0 ? "" : rgb[channel];
-      cell.setAttribute("aria-pressed", String(selected === index));
-      cell.setAttribute("aria-label", `Row ${row}, column ${column}, ${channel < 0 ? "RGB " + rgb.join(", ") : channels[channel] + " " + rgb[channel]}`);
-    });
-    const {row, column, rgb} = cells[selected];
-    const location = `Row ${row}, column ${column}`;
-    status.textContent = channel < 0
-      ? `${location} · Red ${rgb[0]}, green ${rgb[1]}, blue ${rgb[2]}. Each channel ranges from 0 to 255.`
-      : `${location}, ${channels[channel].toLowerCase()} channel · ${rgb[channel]}.`;
-  }
-  update();
-}
-
-function firstMeasurementRound(notes) {
-  const sample = lecture.water.find(row => row.label === reference.label);
-  const value = sample.values[0] + " mg/L";
-  const chart = supportChart(notes, `Round 1. Sample B, nitrate in the first column, ${value}.`, 218);
-  svgElement(chart, "text", {x: 18, y: 30, "font-weight": 700}, "Round 1");
-  lecture.water.forEach((row, i) => {
-    const y = 44 + 16 * i;
-    row.values.forEach((_, j) => {
-      const selected = row === sample && j === 0;
-      svgElement(chart, "rect", {x: 18 + j * 23, y, width: 21, height: 14, rx: 1,
-        fill: selected ? "var(--lecture-teal)" : "var(--lecture-divider)", opacity: selected ? 1 : .45});
-    });
-    if (row === sample) {
-      svgElement(chart, "path", {d: `M29 ${y + 7}H196`, stroke: "var(--lecture-teal)", "stroke-width": 2});
-      for (const [k, label] of ["Sample B", "Nitrate", value].entries()) {
-        svgElement(chart, "text", {x: 206, y: y + 13 + 26 * k, "font-weight": k === 1 ? 400 : 700}, label);
-      }
-    }
-  });
-}
-
-function measurementTables(notes) {
-  const tables = node("div", undefined, "measurement-tables");
-  for (const [index, title] of waterFeatures.slice(0, 2).entries()) {
-    const table = teachingTable(title, ["Sample", ...comparisonSamples.map(sample => sample.label)]);
-    for (const [label, read] of [["Level", sample => sample.values[index]], ["Gap to B", sample => gapsFromB(sample)[index]]]) {
-      const row = table.tBodies[0].insertRow();
-      const name = node("th", label);
-      name.scope = "row";
-      row.append(name);
-      for (const sample of comparisonSamples) {
-        const cell = row.insertCell();
-        cell.textContent = read(sample);
-        if (sample === reference) cell.classList.add("reference-value");
-      }
-    }
-    tables.append(table);
-  }
-  notes.append(tables);
-}
-
-function similarityFigure(container) {
-  const stack = node("div", undefined, "distance-tables");
-  const pairs = comparisonSamples.filter(sample => sample !== reference).map(sample => ({
-    label: "B–" + sample.label,
-    gaps: gapsFromB(sample),
-    distance: euclidean(reference.values, sample.values),
-  }));
-  for (const both of [false, true]) {
-    const caption = both ? "Nitrate and chloride (mg/L)" : "Nitrate only (mg/L)";
-    const table = teachingTable(caption, ["Pair", "Nitrate gap", "Chloride gap", "Distance"]);
-    const nearest = Math.min(...pairs.map(pair => both ? pair.distance : pair.gaps[0]));
-    for (const {label, gaps, distance} of pairs) {
-      const row = table.tBodies[0].insertRow();
-      const name = node("th", label);
-      name.scope = "row";
-      row.append(name);
-      row.insertCell().textContent = format(gaps[0]);
-      const chloride = row.insertCell();
-      chloride.textContent = both ? format(gaps[1]) : "—";
-      if (!both) chloride.setAttribute("aria-label", "Chloride excluded");
-      const value = both ? distance : gaps[0];
-      const result = row.insertCell();
-      result.textContent = format(value);
-      if (value === nearest) {
-        result.classList.add("minimum");
-        result.append(node("span", " (nearest)", "sr-only"));
-      }
-    }
-    stack.append(table);
-  }
-  container.append(stack);
-}
-
 function palette(groups) {
   const result = new Map();
   groups.forEach((group, i) => group.members.forEach(sample => result.set(sample.label, colors[i % colors.length])));
   return result;
 }
 
-function numberLine(plot, groups) {
-  const {context: c, width: w, height: h} = plot;
-  const x = value => 30 + value * (w - 60) / 10;
-  const y = h / 2;
-  const map = palette(groups);
-  c.clearRect(0, 0, w, h);
-  segment(c, [[28, y], [w - 28, y]], muted, 2);
-  for (const sample of lecture.line) {
-    const value = sample.values[0];
-    const color = map.get(sample.label);
-    dot(c, x(value), y, color);
-    text(c, sample.label, x(value), y - 10, {color, align: "center", size: 14});
-    text(c, value, x(value), y + 22, {color: muted, align: "center", size: 14});
-  }
-}
-
-function matrixTable(target, stage, maskMinimum = false) {
+function matrixTable(target, stage) {
   const table = node("table", undefined, "matrix");
   const size = stage.groups.length;
   table.append(node("caption", `${size} × ${size} distance matrix`));
@@ -597,9 +375,9 @@ function matrixTable(target, stage, maskMinimum = false) {
     values.forEach((value, j) => {
       const minimum = stage.next && ((i === stage.next.i && j === stage.next.j) || (j === stage.next.i && i === stage.next.j));
       const updated = stage.created && i !== j && [stage.groups[i], stage.groups[j]].includes(stage.created);
-      const displayed = value === null ? "—" : minimum && maskMinimum ? "?" : format(value);
+      const displayed = value === null ? "0" : format(value);
       const cell = node("td", displayed, minimum ? "minimum" : updated ? "updated" : "");
-      if (minimum && !maskMinimum) cell.setAttribute("aria-label", `Smallest active distance: ${format(value)}`);
+      if (minimum) cell.setAttribute("aria-label", `Smallest active distance: ${format(value)}`);
       row.append(cell);
     });
     body.append(row);
@@ -608,19 +386,19 @@ function matrixTable(target, stage, maskMinimum = false) {
   target.replaceChildren(table);
 }
 
-function tree(plot, stage, root, limit, cut, revealed, reversed) {
+function tree(plot, stage, root, limit) {
   const {context: c, width: w, height: h} = plot;
   const left = 43;
   const base = h - 40;
-  const max = Math.max(root.height, cut ?? 0, 1);
+  const max = Math.max(root.height, 1);
   const y = height => base - height / max * (base - 20);
   const slots = new Map();
   const leaves = [];
   function visit(branch) {
     if (!branch.left) leaves.push(branch.label);
     else {
-      visit(reversed ? branch.right : branch.left);
-      visit(reversed ? branch.left : branch.right);
+      visit(branch.left);
+      visit(branch.right);
     }
   }
   visit(root);
@@ -632,8 +410,7 @@ function tree(plot, stage, root, limit, cut, revealed, reversed) {
     segment(c, [[left - 4, y(value)], [w - 10, y(value)]], grid, 1);
     text(c, format(value), left - 7, y(value) + 4, {align: "right", size: 12});
   }
-  const groups = cut !== undefined && revealed ? cutTree(root, cut) : stage.groups;
-  const map = palette(groups);
+  const map = palette(stage.groups);
   function branch(node) {
     if (!node.left) return slots.get(node.label);
     const a = branch(node.left);
@@ -643,118 +420,54 @@ function tree(plot, stage, root, limit, cut, revealed, reversed) {
   }
   stage.groups.forEach(branch);
   for (const label of leaves) {
-    text(c, label, slots.get(label), base + 23, {align: "center", color: cut !== undefined && !revealed ? ink : map.get(label), size: 14});
+    text(c, label, slots.get(label), base + 23, {align: "center", color: map.get(label), size: 14});
   }
-  if (cut !== undefined) segment(c, [[left, y(cut)], [w - 10, y(cut)]], colors[2], 2, [7, 5]);
-  plot.drawing.setAttribute("aria-label", cut === undefined
-    ? `Dendrogram at ${stage.groups.length} active clusters`
-    : `Dendrogram with a cut at height ${format(cut)}`);
+  plot.drawing.setAttribute("aria-label", `Dendrogram at ${stage.groups.length} active clusters`);
 }
 
-function hcaFigure(container, type) {
-  const transfer = type === "transfer";
-  const isCut = ["cut3", "cut5", "rotation"].includes(type);
-  const initial = {start: 0, first: 1, linkage: 1, build: 0, last: 3};
-  let step = initial[type] ?? (transfer ? 0 : 4);
-  let method = "complete";
+function transferFigure(container) {
+  let step = 0;
   let transformed = false;
-  let revealed = false;
-  let reversed = false;
-  let cut = type === "cut5" ? 5 : 3;
   const controls = node("div", undefined, "controls");
   const status = node("p", undefined, "announce");
   status.setAttribute("aria-live", "polite");
-  const top = node("div", undefined, "figure number-line");
-  const overview = canvas(top, transfer ? "Water samples in two dimensions" : "Five samples on a number line",
-    transfer ? 440 : 640, transfer ? 285 : 65);
-  const gridBox = node("div", undefined, "diagram-grid");
-  const table = node("div", undefined, "table-wrap");
+  const gridBox = node("div", undefined, "diagram-grid transfer-grid");
+  const pointsFrame = node("div", undefined, "figure");
+  const overview = canvas(pointsFrame, "Water samples in two dimensions", 440, 285);
   const treeFrame = node("div", undefined, "figure");
   const dendrogram = canvas(treeFrame, "Dendrogram", 390, 285);
-  if (transfer) {
-    const matrixDetails = node("details");
-    matrixDetails.append(node("summary", "Show distance matrix"), table);
-    gridBox.classList.add("transfer-grid");
-    gridBox.append(top, treeFrame);
-    container.append(controls, gridBox, status, matrixDetails);
-  } else {
-    gridBox.append(table, treeFrame);
-    container.append(controls, top, gridBox, status);
-  }
-  let back;
-  let forward;
-  let reveal;
-  if (["linkage", "build"].includes(type)) {
-    choice(controls, "Linkage", [["complete", "Complete"], ["single", "Single"]], method, value => {
-      method = value;
-      step = initial[type];
-      update();
-    });
-  }
-  if (transfer) {
-    choice(controls, "Features", [["raw", "Raw concentrations"], ["standard", "Standardised"]], "raw", value => {
-      transformed = value === "standard";
-      step = 0;
-      update();
-    });
-  }
-  if (["build", "last", "transfer"].includes(type)) {
-    back = button("Previous merge", () => { step -= 1; update(); });
-    forward = button("Next merge", () => { step += 1; update(); });
-    controls.append(back, forward);
-    if (transfer) controls.append(button("Show two groups", () => { step = water.length - 2; update(); }));
-  }
-  if (isCut) {
-    const label = node("label", "Cut height ");
-    const range = node("input");
-    range.type = "range";
-    range.min = 0;
-    range.max = 10.5;
-    range.step = 0.1;
-    range.value = cut;
-    range.addEventListener("input", () => { cut = Number(range.value); update(); });
-    label.append(range);
-    reveal = button("Show groups", () => { revealed = !revealed; update(); });
-    controls.append(label, reveal);
-    if (type === "rotation") controls.append(button("Rotate branches", () => { reversed = !reversed; update(); }));
-    table.hidden = true;
-    gridBox.classList.add("cut-grid");
-  }
+  const table = node("div", undefined, "table-wrap");
+  const matrixDetails = node("details");
+  matrixDetails.append(node("summary", "Show distance matrix"), table);
+  gridBox.append(pointsFrame, treeFrame);
+  container.append(controls, gridBox, status, matrixDetails);
+  choice(controls, "Features", [["raw", "Raw concentrations"], ["standard", "Standardised"]], "raw", value => {
+    transformed = value === "standard";
+    step = 0;
+    update();
+  });
+  const back = button("Previous merge", () => { step--; update(); });
+  const forward = button("Next merge", () => { step++; update(); });
+  controls.append(back, forward, button("Show two groups", () => { step = water.length - 2; update(); }));
   function update() {
-    const points = transfer ? (transformed ? waterZ : water) : lecture.line;
-    const stages = hierarchy(points, method);
+    const points = transformed ? waterZ : water;
+    const stages = hierarchy(points, "average");
     const stage = stages[step];
     const root = stages.at(-1).created;
-    const active = isCut && revealed ? cutTree(root, cut) : stage.groups;
-    if (transfer) {
-      scatter(overview, points, { ...waterOptions(transformed ? "standard" : "raw"), groupColors: palette(active) });
-    } else {
-      numberLine(overview, isCut && !revealed ? stages[0].groups : active);
-    }
-    if (!isCut) matrixTable(table, stage, type === "last" && step === 3);
-    const heights = transfer ? [root.height / 2, root.height] : [2, 4, 6, 8, 10];
-    tree(dendrogram, stage, root, heights, isCut ? cut : undefined, revealed, reversed);
-    if (back) back.disabled = step === 0;
-    if (forward) forward.disabled = step === stages.length - 1;
-    if (reveal) reveal.textContent = revealed ? "Hide groups" : "Show groups";
-    if (isCut) {
-      status.textContent = `Cut at ${format(cut)}${revealed ? ` · ${active.length} groups: ${active.map(group => group.label).join(" / ")}.` : " · Trace the branches before revealing."}`;
-    } else if (type === "first" || type === "linkage") {
-      status.textContent = type === "first" ? "A–C = 4 and B–C = 3. Which value should go into the new matrix?"
-        : `AB–C = ${method === "complete" ? 4 : 3} under ${method} linkage. Updated distances have a violet background.`;
-    } else if (type === "last" && step === 3) {
-      status.textContent = "Two groups remain. Use the farthest cross-cluster pair to verify the matrix entry.";
-    } else {
-      status.textContent = stage.created
-        ? `Merged ${stage.created.left.label} and ${stage.created.right.label} at height ${format(stage.created.height)}. ${stage.groups.length} active groups.`
-        : `${stage.groups.length} active groups. The highlighted entries mark the next pair.`;
-    }
+    scatter(overview, points, { ...waterOptions(transformed ? "standard" : "raw"), groupColors: palette(stage.groups) });
+    matrixTable(table, stage);
+    tree(dendrogram, stage, root, [root.height / 2, root.height]);
+    back.disabled = step === 0;
+    forward.disabled = step === stages.length - 1;
+    status.textContent = stage.created
+      ? `Average linkage joined ${stage.created.left.label} and ${stage.created.right.label} at ${format(stage.created.height)}. Active groups: ${stage.groups.length}.`
+      : "Ten samples start as ten separate clusters. Find the smallest off-diagonal distance.";
   }
   update();
   return update;
 }
 
-const hcaVisuals = new Set(["start", "first", "linkage", "build", "last", "cut3", "cut5", "rotation", "transfer"]);
+const cutVisuals = new Set(["cut8", "cut12", "rotation"]);
 const metricVisuals = new Set(["metrics", "manhattan", "euclidean", "minkowski", "preprocessing",
   "profiles", "distance-comparison"]);
 
@@ -771,8 +484,13 @@ function render(index, step) {
   slide.append(createTeachingCategory(document, entry.category, entry.categoryLabel));
 
   redraw = undefined;
-  if (entry.visual !== "cover") {
-    const content = node("div", undefined, hcaVisuals.has(entry.visual) ? "content hca" : "content");
+  if (entry.visual !== "walkthrough") stopWalk();
+  if (entry.visual === "walkthrough") {
+    const footer = node("div", undefined, "scene-references");
+    walkthrough(slide, footer, entry, comparisonSamples, deck.querySelector(".walk-host")?.dataset.step);
+    slide.append(footer);
+  } else if (entry.visual !== "cover") {
+    const content = node("div", undefined, (cutVisuals.has(entry.visual) || entry.visual === "transfer") ? "content hca" : "content");
     const prose = node("div", undefined, "lead prose");
     const points = node("ul", undefined, "teaching-points");
     for (const line of entry.body.split("\n")) {
@@ -803,7 +521,7 @@ function render(index, step) {
       const illustration = node("img", undefined, "slide-illustration");
       illustration.src = "./illustrations/" + entry.illustration.file;
       illustration.alt = entry.illustration.alt;
-      if (type === "recap" || type === "data-cube") {
+      if (type === "recap") {
         const figure = node("figure", undefined, "figure");
         figure.append(illustration);
         visual.append(figure);
@@ -815,18 +533,12 @@ function render(index, step) {
       slide.classList.add("distance-lesson");
       distanceFigure(entry, visual, notes, lecture, teachingTable, appendMathText);
     }
-    else if (["nitrate", "seven-features", "sample-table"].includes(type)) sampleTableFigure(visual, type, step === 1);
+    else if (["nitrate", "seven-features"].includes(type)) sampleTableFigure(visual, type, step === 1);
     else if (type === "anova") nitrateAnovaFigure(visual);
     else if (type === "tukey") redraw = nitrateTukeyFigure(visual, notes);
     else if (type === "distance-matrix") waterDistanceMatrixFigure(visual);
-    else if (type === "data-cube") firstMeasurementRound(notes);
-    else if (type === "image-tensor") imageTensorFigure(visual);
-    else if (type === "similarity") {
-      distanceTriangle(notes);
-      similarityFigure(visual);
-    }
-    else if (type === "water" || type === "scaling") redraw = waterFigure(visual, type === "scaling", notes);
-    else if (hcaVisuals.has(type)) redraw = hcaFigure(visual, type);
+    else if (cutVisuals.has(type)) cutFigure(visual, type, comparisonSamples);
+    else if (type === "transfer") redraw = transferFigure(visual);
 
     if (visual.classList.contains("worked-panel")) {
       content.dataset.compositionProfile = "worked-tables";
@@ -837,16 +549,16 @@ function render(index, step) {
     }
     content.append(notes.childElementCount > 1 ? notes : prose, visual);
     slide.append(content);
-    if (entry.source) {
-      const label = /\/(handbook|pmc)\//.test(new URL(entry.source).pathname) ? "NIST/SEMATECH Handbook" : "NIST Dataplot";
-      const source = node("a", label + " ↗", "reference-link");
-      source.href = entry.source;
-      source.target = "_blank";
-      source.rel = "noopener noreferrer";
-      const references = node("div", undefined, "scene-references");
-      references.append(source);
-      slide.append(references);
-    }
+  }
+  if (entry.source) {
+    const label = /\/(handbook|pmc)\//.test(new URL(entry.source).pathname) ? "NIST/SEMATECH Handbook" : "NIST Dataplot";
+    const source = node("a", label + " ↗", "reference-link");
+    source.href = entry.source;
+    source.target = "_blank";
+    source.rel = "noopener noreferrer";
+    const references = slide.querySelector(".scene-references") || node("div", undefined, "scene-references");
+    references.prepend(source);
+    slide.append(references);
   }
   deck.replaceChildren(slide);
   previous.disabled = index === 0 && step === 0;
@@ -870,6 +582,7 @@ function readHash() {
   render(current, currentStep);
 }
 function go(index) {
+  stopWalk();
   const back = index < current;
   const candidate = currentStep + (back ? -1 : 1);
   const within = candidate >= 0 && candidate <= lastStep(current);
@@ -882,7 +595,7 @@ previous.addEventListener("click", () => go(current - 1));
 next.addEventListener("click", () => go(current + 1));
 window.addEventListener("hashchange", readHash);
 document.addEventListener("keydown", event => {
-  if (event.ctrlKey || event.altKey || event.metaKey || event.target.closest("input, select, button:not(#back, #forward, .distance-switches button), summary, a")) return;
+  if (event.ctrlKey || event.altKey || event.metaKey || event.target.closest("input, select, button:not(#back, #forward, .distance-switches button, .walk-control), summary, a")) return;
   if (event.key === " " && event.target.closest("button")) return;
   if (["ArrowRight", "PageDown", " "].includes(event.key)) { event.preventDefault(); go(current + 1); }
   if (["ArrowLeft", "PageUp"].includes(event.key)) { event.preventDefault(); go(current - 1); }
