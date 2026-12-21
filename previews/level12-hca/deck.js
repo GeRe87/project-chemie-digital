@@ -307,12 +307,32 @@ const cutVisuals = new Set(["cut8", "cut12", "rotation"]);
 const metricVisuals = new Set(["metrics", "manhattan", "euclidean", "minkowski", "preprocessing",
   "profiles", "distance-comparison"]);
 
+function addNotation(slide, footer, entry) {
+  const dialog = node("dialog", undefined, "walk-notation");
+  const heading = node("h2", "Symbols and conventions");
+  heading.id = "notation-title";
+  dialog.setAttribute("aria-labelledby", heading.id);
+  const close = node("button", "Close");
+  close.addEventListener("click", () => dialog.close());
+  dialog.append(heading, appendMathText(node("p"), entry.notation), close);
+  const open = node("button", "Symbols ▸", "notation-button");
+  open.setAttribute("aria-haspopup", "dialog");
+  open.addEventListener("click", () => {
+    stopWalk();
+    footer.querySelector(".walk-control:last-child").textContent = "Play";
+    dialog.showModal();
+  });
+  footer.prepend(open);
+  slide.append(dialog);
+}
+
 function render(index, step) {
   plotObserver?.disconnect();
   plotObserver = undefined;
   const slideData = lecture.slides[index];
   const stepCount = lastStep(index) + 1;
   const entry = {...slideData, ...slideData.steps?.[step - 1], step, stepCount};
+  document.querySelector("#reader").href = "./script.html" + (index ? "#slide-" + entry.route : "");
   const slide = node("article", undefined, `slide ${entry.visual}`);
   const title = node("h1", entry.title);
   title.tabIndex = -1;
@@ -333,6 +353,7 @@ function render(index, step) {
         draw(host, entry, animate && !matchMedia("(prefers-reduced-motion: reduce)").matches);
       } else drawAnalysis(host, entry, animate);
     });
+    addNotation(slide, footer, entry);
     slide.append(footer);
   } else if (entry.visual === "chapter") {
     slide.insertBefore(node("p", entry.section, "chapter-section"), title);
@@ -407,7 +428,8 @@ function render(index, step) {
     const path = new URL(entry.source).pathname;
     const label = /\/(handbook|pmc)\//.test(path) ? "NIST/SEMATECH Handbook" :
       path.includes("publication/") ? "NIST publication" :
-      path.endsWith(".pdf") ? "T. Degen · NIST workshop" : "NIST Dataplot";
+      path.endsWith("NIST.IR.8415.pdf") ? "NIST IR 8415" :
+      path.endsWith(".pdf") ? "König & Degen · NIST workshop" : "NIST Dataplot";
     const source = node("a", label + " ↗", "reference-link");
     source.href = entry.source;
     source.target = "_blank";

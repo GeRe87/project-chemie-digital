@@ -310,7 +310,7 @@ function equation(state, samples, stages) {
     return (stage.groups.length + 1) + "-2+1=" + stage.groups.length + (stage.next ? "" : "\\quad D=[0]");
   }
   const value = fmt(next.height);
-  return mode === "find" ? "d(" + a + "," + b + ")\\approx " + value : "h_{" + round + "}\\approx " + value + "\\;\\mathrm{mg/L}";
+  return mode === "find" ? "d(" + a + "," + b + ")\\approx " + value : "h\\approx " + value + "\\;\\mathrm{mg/L}";
 }
 
 // Carry the selected distance to the height it sets in the dendrogram.

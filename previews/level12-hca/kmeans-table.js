@@ -14,6 +14,7 @@ const name = j => "C" + (j + 1);
 const score = z => fmt(z).replace("-0.00", "0.00");
 const fillZ = z => blend(z < 0 ? teal : brick, Math.min(100, 50 * Math.abs(z)));
 const headers = variables.map(v => v.startsWith("Turbidity") ? "Turb." : v.split(" ")[0]);
+const headerSize = value => value.length > 3 ? 15 : 17;
 const top = 40, rowHeight = 2.4, left = 72, width = 460;
 const y = index => top + (index + .5) * rowHeight;
 const x = (j, columns = 10) => left + (j + .5) * width / columns;
@@ -23,7 +24,7 @@ function grouped(fit) {
 }
 
 function axes(scene, columns, order, groups) {
-  columns.forEach((value, j) => text(scene, x(j, columns.length), 20, value, ink, 17));
+  columns.forEach((value, j) => text(scene, x(j, columns.length), 20, value, ink, headerSize(value)));
   if (groups) {
     let count = 0;
     groups.counts.forEach((size, j) => {
@@ -47,7 +48,7 @@ function dataView(panels, step, order, groups, before, moving) {
   const caption = groups ? (step === "stable" ? "Final groups" : "Grouped by pass " + (rounds.indexOf(groups)+1)) : "100 shuffled rows";
   const scene = chart(panels, "Water samples", caption, 550, 375,
     "The ten standardised measurements of each water sample. Teal is below average and red is above.");
-  if (seeding) headers.forEach((v, j) => text(scene, x(j), 20, v, ink, 17));
+  if (seeding) headers.forEach((v, j) => text(scene, x(j), 20, v, ink, headerSize(v)));
   else axes(scene, headers, order, groups);
   const table = svg(scene, "g", {"data-matrix":"samples", "shape-rendering":"crispEdges"});
   order.forEach((i, pos) => {
@@ -192,7 +193,7 @@ function centreView(panels, updating, moving) {
     updating ? "Every centre is a row of ten column means, computed within its own cluster." :
       seeds.map((i, j) => name(j) + " starts at " + label(i)).join(". "));
   text(scene, 42, 20, updating ? "n" : "ID", muted, 17);
-  headers.forEach((v, j) => text(scene, x(j), 20, v, ink, 17));
+  headers.forEach((v, j) => text(scene, x(j), 20, v, ink, headerSize(v)));
   values.forEach((row, cluster) => {
     const group = svg(scene, "g", {"data-centre":name(cluster)});
     const cy = 62 + cluster * 44;

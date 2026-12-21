@@ -1,0 +1,672 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}
+\usepackage{amsmath,amssymb}
+\usepackage{unicode-math}
+\setmathfont{Latin Modern Math}
+\usepackage{longtable,array,fvextra,adjustbox,needspace}
+\usepackage{pgfplots}
+\usepackage{pdflscape}
+\pgfplotsset{compat=1.18}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,unicode=true]{hyperref}
+\usepackage{xurl}
+\newcounter{listing}
+\newcounter{scripttable}
+\newcounter{source}
+\definecolor{pcd1}{HTML}{005A78}
+\definecolor{pcd2}{HTML}{6B2CB1}
+\definecolor{pcd3}{HTML}{447766}
+\definecolor{pcd4}{HTML}{9A3E20}
+\definecolor{pcd5}{HTML}{756000}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.65em}
+\setlength{\emergencystretch}{3em}
+\begin{document}
+\hypersetup{pdftitle={Hierarchical clustering and K-means},pdfsubject={Authored thematic script},pdfcreator={Project Chemie Digital LaTeX exporter}}
+\title{Hierarchical clustering and K-means}
+\author{}
+\date{}
+\maketitle
+\tableofcontents
+\clearpage
+\section{Can we recover groups from measurements?}
+Ten bottles arrive from a river survey. Cover the site labels and read the nitrate measurements in \hyperref[material-e2fd8d5527f2bca13fb10cff48220bf64bc1a8535e770ddbf34fb0131b730c19]{Table~\ref*{material-e2fd8d5527f2bca13fb10cff48220bf64bc1a8535e770ddbf34fb0131b730c19}}. Two gaps stand out, from 6 to 12 and from 14 to 22 mg/L. That suggests three bands. Would the same bottles still belong together if we also measured other properties?
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-e2fd8d5527f2bca13fb10cff48220bf64bc1a8535e770ddbf34fb0131b730c19}
+\noindent\textbf{Table~\ref*{material-e2fd8d5527f2bca13fb10cff48220bf64bc1a8535e770ddbf34fb0131b730c19}.} Nitrate concentrations at three sampling sites\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Site & Bottles & Nitrate (mg/L) \\ \hline
+\endhead
+Upstream & A, B, C & 4, 5, 6 \\ \hline
+Midstream & D, E, F & 12, 13, 14 \\ \hline
+Downstream & G, H, I, J & 22, 23, 24, 25 \\ \hline
+\end{longtable}
+\medskip
+
+Now uncover the sites. In this illustrative survey they were recorded before analysis. The upstream, midstream and downstream means are 5, 13 and 23.5 mg/L. A two-sample t-test compares two means. A one-way ANOVA asks whether all three population means could be equal. It assumes independent errors with a common variance and normal errors for the exact F-test.
+
+
+The variation between sites is large compared with the residual variation. In \hyperref[material-8faa6ef099cf50f9a5335c5b96fb455c4b3a8e8960558001ba3adcee3729c27e]{Table~\ref*{material-8faa6ef099cf50f9a5335c5b96fb455c4b3a8e8960558001ba3adcee3729c27e}}, use the unrounded mean squares to obtain \(F(2,7)=300.3/(9/7)\approx233.57\), with \(p\approx3.91\times10^{-7}\). This tells us that at least one site mean differs. We still need the pairwise comparisons.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-8faa6ef099cf50f9a5335c5b96fb455c4b3a8e8960558001ba3adcee3729c27e}
+\noindent\textbf{Table~\ref*{material-8faa6ef099cf50f9a5335c5b96fb455c4b3a8e8960558001ba3adcee3729c27e}.} One-way ANOVA for nitrate\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}@{}}
+Source & DF & Sum of squares & Mean square \\ \hline
+\endhead
+Site & 2 & 600.6 & 300.3 \\ \hline
+Residual & 7 & 9.0 & 1.286 \\ \hline
+Total & 9 & 609.6 & – \\ \hline
+\end{longtable}
+\medskip
+
+As \hyperref[material-a37791edc72b0758a66a303073bdf6ae32da34f13adb34ae93bd59dda369458b]{Table~\ref*{material-a37791edc72b0758a66a303073bdf6ae32da34f13adb34ae93bd59dda369458b}} shows, even the smallest lower confidence limit is positive. All three site means differ at the familywise 5\% level. The Tukey–Kramer intervals account for unequal group sizes. Up, Mid and Down denote the three sites. Choosing groups after seeing the nitrate gaps would invalidate this ordinary test of preassigned sites.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-a37791edc72b0758a66a303073bdf6ae32da34f13adb34ae93bd59dda369458b}
+\noindent\textbf{Table~\ref*{material-a37791edc72b0758a66a303073bdf6ae32da34f13adb34ae93bd59dda369458b}.} Differences in mean nitrate and simultaneous 95\% intervals in mg/L\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}@{}}
+Difference & Estimate & Lower & Upper \\ \hline
+\endhead
+Mid \ensuremath{-} Up & 8 & 5.27 & 10.73 \\ \hline
+Down \ensuremath{-} Up & 18.5 & 15.95 & 21.05 \\ \hline
+Down \ensuremath{-} Mid & 10.5 & 7.95 & 13.05 \\ \hline
+\end{longtable}
+\medskip
+
+Now add chloride, sulfate, phosphate, conductivity, pH and turbidity. Seven separate tests ask seven questions about known sites. For clustering we set the labels aside and ask which rows have similar measurement profiles. The first decision is how to quantify a difference between two rows.
+
+
+\section{How can the nearest neighbour change?}
+Consider a separate instrument example with three channels. The signals in arbitrary units are \(P=(1,1,4)\), \(Q=(5,5,4)\) and \(R=(7,1,4)\). From P to Q we change two readings by 4 each. From P to R a single reading changes by 6. The third channel stays at 4 in all three spectra.
+
+
+Imagine walking east and north on a street grid. As \hyperref[material-1ab6e8fa1ffa7f714dcdf206135acdc8be6c54484ca762a07adec27cd4246e16]{Fig.~\ref*{material-1ab6e8fa1ffa7f714dcdf206135acdc8be6c54484ca762a07adec27cd4246e16}} shows, every shortest route to Q covers eight blocks, regardless of the order of the turns. A straight path cuts across the blocks and has length \(\sqrt{4^2+4^2}\). Both rules belong to \hyperref[material-58b8c760438019218b4ddfa581b96a27e1d9640d7b3f772987727d3c2c79d018]{Eq.~\ref*{material-58b8c760438019218b4ddfa581b96a27e1d9640d7b3f772987727d3c2c79d018}}. Setting \(p=1\) adds the absolute differences. Setting \(p=2\) applies Pythagoras. Raising \(p\) places relatively more emphasis on the largest difference.
+
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-58b8c760438019218b4ddfa581b96a27e1d9640d7b3f772987727d3c2c79d018}
+\noindent\textbf{Eq.~\ref*{material-58b8c760438019218b4ddfa581b96a27e1d9640d7b3f772987727d3c2c79d018}.} Minkowski distance\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle d_p(x,y)=\left(\sum_{j=1}^m |x_j-y_j|^p\right)^{1/p},\qquad p\ge1$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{Notation} \(x_j\) and \(y_j\) are the readings of two samples on channel \(j\). \(m\) counts channels and \(p\) sets the exponent.
+
+\end{minipage}\par
+\medskip
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-1ab6e8fa1ffa7f714dcdf206135acdc8be6c54484ca762a07adec27cd4246e16}
+\noindent\textbf{Fig.~\ref*{material-1ab6e8fa1ffa7f714dcdf206135acdc8be6c54484ca762a07adec27cd4246e16}.} Manhattan distances from P to Q and R\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-df2f15e208c54d3993453897fbdcb0d4fe41f8679a9fb992575f9c821525b95c.pdf}\end{center}
+
+\medskip
+
+In \hyperref[material-1dcda084f4613b86702f9cdf5d9bf6f7bd522ef0472b488b8e15f717e8017440]{Table~\ref*{material-1dcda084f4613b86702f9cdf5d9bf6f7bd522ef0472b488b8e15f717e8017440}}, the first two rows reverse the nearest neighbour. The two Minkowski distances are \(4\times2^{1/p}\) and 6. They coincide at \(p=\ln(2)/\ln(1.5)\approx1.71\). The crossover reflects the choice of distance alone.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-1dcda084f4613b86702f9cdf5d9bf6f7bd522ef0472b488b8e15f717e8017440}
+\noindent\textbf{Table~\ref*{material-1dcda084f4613b86702f9cdf5d9bf6f7bd522ef0472b488b8e15f717e8017440}.} Four comparisons of the same three spectra\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}@{}}
+Rule & P to Q & P to R & Closer to P \\ \hline
+\endhead
+Manhattan & 8 & 6 & R \\ \hline
+Euclidean & 5.66 & 6 & Q \\ \hline
+Minkowski, \(p=3\) & 5.04 & 6 & Q \\ \hline
+Pearson, \(1-r\) & 2 & 1 & R \\ \hline
+\end{longtable}
+\medskip
+
+For a shape comparison, subtract each spectrum’s own mean across channels. P becomes \((-1,-1,2)\) and Q points in the opposite direction. R becomes \((3,-3,0)\) and has zero dot product with centred P. In \hyperref[material-2b1e6398b3e5f737fc7e734a15fcde1ca6b211a64d19aab65e7377b316d00022]{Eq.~\ref*{material-2b1e6398b3e5f737fc7e734a15fcde1ca6b211a64d19aab65e7377b316d00022}}, these give \(r=-1\) and \(r=0\), so R is closer by shape.
+
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-2b1e6398b3e5f737fc7e734a15fcde1ca6b211a64d19aab65e7377b316d00022}
+\noindent\textbf{Eq.~\ref*{material-2b1e6398b3e5f737fc7e734a15fcde1ca6b211a64d19aab65e7377b316d00022}.} Pearson profile dissimilarity\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle d=1-r,\quad r=\frac{\sum_j(x_j-\bar x)(y_j-\bar y)}{\sqrt{\sum_j(x_j-\bar x)^2}\sqrt{\sum_j(y_j-\bar y)^2}}$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{Notation} \(r\) is the correlation across channels \(j\). Each bar denotes the mean of one profile, \(x\) or \(y\). \(d\) ranges from 0 to 2 for nonconstant profiles.
+
+\end{minipage}\par
+\medskip
+
+A constant profile has no variation and its correlation is undefined. We use \(1-r\) as a dissimilarity. It is twice the NIST Dataplot convention, so both versions rank neighbours identically. Check that channel positions have comparable meaning before comparing shapes.
+
+
+\section{What weight does each measurement receive?}
+Return to the river. We now use three concentrations measured in mg/L. The values in \hyperref[material-71043ecb095fc473771285dcca48fa89b64f2e0e5cf83a8eb295360d5bced75e]{Table~\ref*{material-71043ecb095fc473771285dcca48fa89b64f2e0e5cf83a8eb295360d5bced75e}} show why A is closer to C than to B in raw Euclidean distance. The chloride differences are 9 and 24 mg/L, respectively. Sulfate is a new measurement, unrelated to the constant third channel in the spectrum example.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-71043ecb095fc473771285dcca48fa89b64f2e0e5cf83a8eb295360d5bced75e}
+\noindent\textbf{Table~\ref*{material-71043ecb095fc473771285dcca48fa89b64f2e0e5cf83a8eb295360d5bced75e}.} Three concentrations from the ten river samples, in mg/L\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}@{}}
+Sample & Nitrate & Chloride & Sulfate \\ \hline
+\endhead
+A & 4 & 20 & 16 \\ \hline
+B & 5 & 44 & 18 \\ \hline
+C & 6 & 29 & 17 \\ \hline
+D & 12 & 46 & 26 \\ \hline
+E & 13 & 52 & 30 \\ \hline
+F & 14 & 48 & 28 \\ \hline
+G & 22 & 68 & 34 \\ \hline
+H & 23 & 74 & 37 \\ \hline
+I & 24 & 72 & 35 \\ \hline
+J & 25 & 78 & 39 \\ \hline
+\end{longtable}
+\medskip
+
+Express all three columns in micrograms per litre and every Euclidean distance grows by a factor of 1,000. Convert nitrate alone and its squared differences gain a factor of one million. The A–B gap in nitrate is 1,000 and A–C is 2,000 in the new units. B now looks closer, although the water has not changed.
+
+
+To give each variable unit sample variance, compute \hyperref[material-2c35407c292102cf6262c931a0e31ed3c29016f04be21ec95ca285155a362fd4]{Eq.~\ref*{material-2c35407c292102cf6262c931a0e31ed3c29016f04be21ec95ca285155a362fd4}} down each column, using all ten samples. Nitrate has mean 14.8 and sample standard deviation 8.23 mg/L. Sample A has \(z=(4-14.8)/8.23\approx-1.31\) and J has \(z=(25-14.8)/8.23\approx1.24\). A negative value means below the column mean.
+
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-2c35407c292102cf6262c931a0e31ed3c29016f04be21ec95ca285155a362fd4}
+\noindent\textbf{Eq.~\ref*{material-2c35407c292102cf6262c931a0e31ed3c29016f04be21ec95ca285155a362fd4}.} Autoscaling across samples\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle z_{ij}=\frac{x_{ij}-\bar x_j}{s_j},\qquad s_j=\sqrt{\frac{\sum_{i=1}^{n}(x_{ij}-\bar x_j)^2}{n-1}}$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{Notation} \(x_{ij}\) is the reading for sample \(i\) and variable \(j\). \(\bar x_j\) and \(s_j\) are its column mean and sample standard deviation across \(n\) samples. \(z_{ij}\) is unitless.
+
+\end{minipage}\par
+\medskip
+
+Centring alone leaves Euclidean distances unchanged because the shared mean cancels. Dividing by the standard deviation changes the weights. In \hyperref[material-b9d5440a205bc951afe9af84655d7a61d61f97b6cefd7e6587d13aa64acfd77f]{Table~\ref*{material-b9d5440a205bc951afe9af84655d7a61d61f97b6cefd7e6587d13aa64acfd77f}} the B–C chloride gap contributes less after scaling and C becomes B’s closer neighbour. A column with zero variance cannot be scaled this way. A noisy column can receive just as much weight as a useful one.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-b9d5440a205bc951afe9af84655d7a61d61f97b6cefd7e6587d13aa64acfd77f}
+\noindent\textbf{Table~\ref*{material-b9d5440a205bc951afe9af84655d7a61d61f97b6cefd7e6587d13aa64acfd77f}.} Euclidean distances from B using the same three concentrations\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}p{\dimexpr0.333333\linewidth-2\tabcolsep\relax}@{}}
+Pair & Raw (mg/L) & Autoscaled \\ \hline
+\endhead
+B–C & 15.07 & 0.782 \\ \hline
+B–D & 10.82 & 1.267 \\ \hline
+\end{longtable}
+\medskip
+
+\section{Build the tree one merge at a time}
+Agglomerative hierarchical cluster analysis (HCA) starts with one cluster per sample. We merge the closest clusters until one remains. A dendrogram records each merge as a bridge at the height of that merge.
+
+
+For a hand calculation take only A to D and only their raw nitrate and chloride concentrations in mg/L. Each row is a point in two dimensions. For B and D the differences are 7 and 2, giving \(\sqrt{7^2+2^2}\approx7.28\) mg/L. Put that value in both BD and DB.
+
+
+In \hyperref[material-f34668b8abf0699c5874e64b4e64154b80467198e477cfe1d274a98db922c847]{Table~\ref*{material-f34668b8abf0699c5874e64b4e64154b80467198e477cfe1d274a98db922c847}}, the diagonal contains self-comparisons. Ignoring these zeros leaves six distinct distances. The smallest is 7.28, so join B and D with a horizontal bridge at that height. One bridge means that two rows now represent one cluster.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-f34668b8abf0699c5874e64b4e64154b80467198e477cfe1d274a98db922c847}
+\noindent\textbf{Table~\ref*{material-f34668b8abf0699c5874e64b4e64154b80467198e477cfe1d274a98db922c847}.} Symmetric Euclidean distance matrix in mg/L\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}@{}}
+Sample & A & B & C & D \\ \hline
+\endhead
+A & 0 & 24.02 & 9.22 & 27.20 \\ \hline
+B & 24.02 & 0 & 15.03 & 7.28 \\ \hline
+C & 9.22 & 15.03 & 0 & 18.03 \\ \hline
+D & 27.20 & 7.28 & 18.03 & 0 \\ \hline
+\end{longtable}
+\medskip
+
+How far is the new cluster from A? \hyperref[material-704a2c6b0c42cb4bb0490f9b7b3de7b10e7e155eb4c3ad7e60dfa63203e8604c]{Eq.~\ref*{material-704a2c6b0c42cb4bb0490f9b7b3de7b10e7e155eb4c3ad7e60dfa63203e8604c}} gives every cross-pair the same weight. From A to BD we obtain \((24.02+27.20)/2=25.61\). From C to BD we obtain \((15.03+18.03)/2=16.53\). Always keep unrounded distances for the next step.
+
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-704a2c6b0c42cb4bb0490f9b7b3de7b10e7e155eb4c3ad7e60dfa63203e8604c}
+\noindent\textbf{Eq.~\ref*{material-704a2c6b0c42cb4bb0490f9b7b3de7b10e7e155eb4c3ad7e60dfa63203e8604c}.} Average linkage\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle D(U,V)=\frac{1}{n_U n_V}\sum_{i\in U}\sum_{j\in V}d(i,j)$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{Notation} \(U\) and \(V\) are clusters of \(n_U\) and \(n_V\) samples. \(d(i,j)\) compares individual samples. \(D\) averages the \(n_U n_V\) cross-pairs.
+
+\end{minipage}\par
+\medskip
+
+Remove B and D and add BD. The distance between A and C stays at 9.22, so they merge next. In \hyperref[material-65492614beff651f687479217762b08dffee1d69be2e0ebc05b07618fe28f634]{Fig.~\ref*{material-65492614beff651f687479217762b08dffee1d69be2e0ebc05b07618fe28f634}}, the two remaining objects are AC and BD. Their distance is the mean of AB, AD, CB and CD, about 21.07. That is the height of the last bridge. The final matrix contains only \([0]\).
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-65492614beff651f687479217762b08dffee1d69be2e0ebc05b07618fe28f634}
+\noindent\textbf{Fig.~\ref*{material-65492614beff651f687479217762b08dffee1d69be2e0ebc05b07618fe28f634}.} The reduced matrix and the first two bridges\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-4d65d631d9e11edb084aeb55bc31a29ce774f6f7fbd8cd3c1b8254bca7d36682.pdf}\end{center}
+
+\medskip
+
+With unequal cluster sizes, weight previous cluster distances by the number of samples they represent. Averaging the two previous distances equally would give a single sample as much influence as a whole group.
+
+
+\section{Which branches belong together?}
+Draw an imaginary horizontal line across a dendrogram. Count the branches that cross it and follow each down to its leaves. A cut at 8 passes above the BD bridge but below the AC bridge. It gives the three groups A, C and BD. At 12 we have two groups, AC and BD. Rotating a branch changes the order of the labels without changing these memberships.
+
+
+We now simulate 100 new water samples with ten measurements each. The simulation includes five profiles with equal group sizes and similar scatter. Its labels let us check our interpretation afterwards. They never enter a distance calculation. Conductivity and iron share the same expected values across all five groups, but vary greatly within each group.
+
+
+In \hyperref[material-3e3bd1db4bb00a2f85f27d332f9e48510f50253c23e26fd2bb874b50ba59258b]{Fig.~\ref*{material-3e3bd1db4bb00a2f85f27d332f9e48510f50253c23e26fd2bb874b50ba59258b}}, colours indicating the simulated profiles mix throughout the tree. In the chosen units conductivity and iron account for about 98\% of the total squared variation. A visually complicated tree can result from the unit scales alone.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-3e3bd1db4bb00a2f85f27d332f9e48510f50253c23e26fd2bb874b50ba59258b}
+\noindent\textbf{Fig.~\ref*{material-3e3bd1db4bb00a2f85f27d332f9e48510f50253c23e26fd2bb874b50ba59258b}.} Average linkage on the raw measurements\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-32cc5474ad37e7b64e5ec62af451cf94987bec871a9f0c2283ffe2ca010f5098.pdf}\end{center}
+
+\medskip
+
+Compare \hyperref[material-ac4ae5323b9b3da45885b21c1e9ad776840a645067c5ab1381b9d4343341a8cc]{Fig.~\ref*{material-ac4ae5323b9b3da45885b21c1e9ad776840a645067c5ab1381b9d4343341a8cc}} with \hyperref[material-3e3bd1db4bb00a2f85f27d332f9e48510f50253c23e26fd2bb874b50ba59258b]{Fig.~\ref*{material-3e3bd1db4bb00a2f85f27d332f9e48510f50253c23e26fd2bb874b50ba59258b}}. We kept the rows, Euclidean rule and average linkage fixed. After autoscaling, the five colours occupy distinct branches. RMS is the root mean squared distance to each group’s own centre. Similar values indicate comparable scatter. A high cut retains two families of 40 and 60 samples. A lower one splits these into two and three groups respectively, each with 20 samples.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-ac4ae5323b9b3da45885b21c1e9ad776840a645067c5ab1381b9d4343341a8cc}
+\noindent\textbf{Fig.~\ref*{material-ac4ae5323b9b3da45885b21c1e9ad776840a645067c5ab1381b9d4343341a8cc}.} The same 100 rows after autoscaling each column\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-a48307a32c53a0cbe3ca7997771ce13683ff93fdceed653d3743bd83b155687f.pdf}\end{center}
+
+\medskip
+
+A survey of broad water types might stop at two. A study of local chemical differences could need all five. How much does that conclusion depend on exactly where we place the cut?
+
+
+\section{How many groups does the tree support?}
+A cluster centre is a row of means. Once we have standardised the ten columns across all samples, we hold those z-scores fixed. For two groups calculate two mean profiles. For three groups calculate three. Only the group that splits needs new means. In \hyperref[material-0f585dea8ce80bc3235288fad4d71999cef417dbf29b874913b587412ade46a9]{Eq.~\ref*{material-0f585dea8ce80bc3235288fad4d71999cef417dbf29b874913b587412ade46a9}}, a sample far from its own centre has a large squared residual.
+
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-0f585dea8ce80bc3235288fad4d71999cef417dbf29b874913b587412ade46a9}
+\noindent\textbf{Eq.~\ref*{material-0f585dea8ce80bc3235288fad4d71999cef417dbf29b874913b587412ade46a9}.} Within-cluster sum of squares\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle W_k=\sum_{g=1}^k\sum_{i\in G_g}\|\mathbf z_i-\bar{\mathbf z}_g\|^2,\quad \bar{\mathbf z}_g=\frac{1}{n_g}\sum_{i\in G_g}\mathbf z_i$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{Notation} \(G_g\) holds \(n_g\) samples in group \(g\). \(\mathbf z_i\) is sample \(i\)’s profile and \(\bar{\mathbf z}_g\) its group mean profile. \(W_k\) sums squared Euclidean distances across \(k\) groups.
+
+\end{minipage}\par
+\medskip
+
+At one group each standardised column contributes \(100-1=99\), so WSS starts at 990. The first split reduces this to 500.9. As \hyperref[material-c3841dcedc2ba5d6c094a7e0d43de1bc8fd960acbf68e12b9ec4440e243b6c81]{Fig.~\ref*{material-c3841dcedc2ba5d6c094a7e0d43de1bc8fd960acbf68e12b9ec4440e243b6c81}} shows, moving from four to five groups saves another 96.9, while the sixth saves only 22.7. This bend is the elbow. We use WSS here to assess cuts of an existing average-linkage tree.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-c3841dcedc2ba5d6c094a7e0d43de1bc8fd960acbf68e12b9ec4440e243b6c81}
+\noindent\textbf{Fig.~\ref*{material-c3841dcedc2ba5d6c094a7e0d43de1bc8fd960acbf68e12b9ec4440e243b6c81}.} Within-group variation along the cuts of the tree\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-c8da46a923484468cbfa821480733032ba677e9681f9d50bb9a8c11ab7783074.pdf}\end{center}
+
+\medskip
+
+A second question concerns the cut height. Read the bridges downwards from the root, so \(h_1\) is the final merge and \(h_2\) the next one below it. A cut between \(h_{k-1}\) and \(h_k\) retains \(k\) groups. We rank the absolute widths \(h_{k-1}-h_k\). This is a practical rule. A relative jump criterion could rank them differently.
+
+
+In \hyperref[material-04396363b1c57040f652bb1fd247ac389c0fa62fb2052737cf0b90cd7d66cd9d]{Fig.~\ref*{material-04396363b1c57040f652bb1fd247ac389c0fa62fb2052737cf0b90cd7d66cd9d}} the widest band spans 3.796 to 5.472. Its midpoint 4.634 gives two families. The next widest spans 2.491 to 3.664 and gives five groups near 3.078. The intervals for three and four groups are only 0.120 and 0.012 wide. Width measures tolerance to moving the cut on this tree. It tells us little about sampling uncertainty.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-04396363b1c57040f652bb1fd247ac389c0fa62fb2052737cf0b90cd7d66cd9d}
+\noindent\textbf{Fig.~\ref*{material-04396363b1c57040f652bb1fd247ac389c0fa62fb2052737cf0b90cd7d66cd9d}.} Two cuts through the same tree\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-ca65af784a94760386801514ab68389276b64a92cf6f116e8464b62198a33d79.pdf}\end{center}
+
+\medskip
+
+\section{How should two clusters be compared?}
+Return to a small two-dimensional example. Seven points have already formed ABC, DE and FG. Keep these memberships fixed. There are three possible merges, and the next one depends on the linkage rule.
+
+
+In \hyperref[material-a9a2c0079160be7a3aac9f43f74a45a385dd0df4d9b7138785dbe464aacc950c]{Fig.~\ref*{material-a9a2c0079160be7a3aac9f43f74a45a385dd0df4d9b7138785dbe464aacc950c}}, average linkage compares all six cross-pairs between ABC and DE. Their mean, 7.58, beats the two other candidate means. Single linkage instead finds a short connection from C to F. A chain of such links can join groups whose extremes are far apart.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-a9a2c0079160be7a3aac9f43f74a45a385dd0df4d9b7138785dbe464aacc950c}
+\noindent\textbf{Fig.~\ref*{material-a9a2c0079160be7a3aac9f43f74a45a385dd0df4d9b7138785dbe464aacc950c}.} Average linkage between three candidate groups\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-143045b71d6af33d7adf6e83f13c2e33bc42372d6592d25af39ea7f2a1200ec5.pdf}\end{center}
+
+\medskip
+
+Read the last two rows of \hyperref[material-7e25c9434f00d7aa30ce17062f731ddfb8af5f583e106b7888bf0c581a3a9248]{Table~\ref*{material-7e25c9434f00d7aa30ce17062f731ddfb8af5f583e106b7888bf0c581a3a9248}} carefully. Complete linkage chooses the smallest worst-case cross-distance. Ward chooses the smallest increase in squared error. Both choose DE with FG here for different reasons. The number 61.25 is on a different scale from the distances above it.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-7e25c9434f00d7aa30ce17062f731ddfb8af5f583e106b7888bf0c581a3a9248}
+\noindent\textbf{Table~\ref*{material-7e25c9434f00d7aa30ce17062f731ddfb8af5f583e106b7888bf0c581a3a9248}.} Next merge from the same three groups\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}@{}}
+Rule & Comparison & Next merge & Value \\ \hline
+\endhead
+Average & Mean & ABC with DE & 7.58 \\ \hline
+Single & Minimum & ABC with FG & 4.47 \\ \hline
+Complete & Maximum & DE with FG & 9.22 \\ \hline
+Ward & WSS increase & DE with FG & 61.25 \\ \hline
+\end{longtable}
+\medskip
+
+For Euclidean data, \hyperref[material-6da797520ee8b82001beecb7e5fd62b76ea304d6731790878303853497dcb3f5]{Eq.~\ref*{material-6da797520ee8b82001beecb7e5fd62b76ea304d6731790878303853497dcb3f5}} follows by moving the two old centres to their pooled mean. The cross terms vanish because deviations around each old mean sum to zero. DE and FG each contain two points, so the prefactor is one. Their centres are \((7.5,8)\) and \((11,1)\). The increase is \(3.5^2+7^2=61.25\).
+
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-6da797520ee8b82001beecb7e5fd62b76ea304d6731790878303853497dcb3f5}
+\noindent\textbf{Eq.~\ref*{material-6da797520ee8b82001beecb7e5fd62b76ea304d6731790878303853497dcb3f5}.} Ward’s increase in within-cluster sum of squares\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle \Delta W=\frac{n_U n_V}{n_U+n_V}\|\bar{\mathbf x}_U-\bar{\mathbf x}_V\|^2$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{Notation} \(n_U\) and \(n_V\) count members of the two groups. \(\bar{\mathbf x}_U\) and \(\bar{\mathbf x}_V\) are the centres. \(\Delta W\) measures the extra squared error after merging.
+
+\end{minipage}\par
+\medskip
+
+Here the Ward tree plots that increase directly. Software can rescale Ward heights. Check the convention before comparing axes. A previous merge is permanent in agglomerative HCA, so a change of linkage can alter every later branch.
+
+
+\section{Which measurements help separate samples?}
+A heatmap keeps both axes of the data matrix visible. In \hyperref[material-625b206911bb596b5b651c9a731429a9afdb68af36b3653fbf649e4e3cc18d13]{Fig.~\ref*{material-625b206911bb596b5b651c9a731429a9afdb68af36b3653fbf649e4e3cc18d13}}, read across one row to follow a water sample. Teal cells fall below their column mean, red cells above it. The sample tree compares ten values per row. The variable tree compares 100 values per column. Follow nitrate and phosphate down the rows. Their colours often change together, and the column tree joins them early. Reordering the axes leaves every measured value attached to its sample and variable.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-625b206911bb596b5b651c9a731429a9afdb68af36b3653fbf649e4e3cc18d13}
+\noindent\textbf{Fig.~\ref*{material-625b206911bb596b5b651c9a731429a9afdb68af36b3653fbf649e4e3cc18d13}.} Rows and columns clustered separately\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-c3d9f2a4c59f191641aea04e63740fda468c6640a78572a4974a95da137235d3.pdf}\end{center}
+
+\medskip
+
+Now ask what happens when most columns vary without carrying group information. In a separate simulation we replace conductivity and iron with sodium and calcium. All ten columns now carry group information. We add 90 independent noise columns. Each receives unit sample variance after scaling. Their small random differences accumulate across many coordinates.
+
+
+As \hyperref[material-662134c931e39294958f41304e51a74301c2c7da928e262286207abc4123ad4e]{Fig.~\ref*{material-662134c931e39294958f41304e51a74301c2c7da928e262286207abc4123ad4e}} shows, distances within and between groups now overlap. The ranges are 10.55 to 15.54 within groups and 11.49 to 17.23 between groups. A distance of 13 could belong to either.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-662134c931e39294958f41304e51a74301c2c7da928e262286207abc4123ad4e}
+\noindent\textbf{Fig.~\ref*{material-662134c931e39294958f41304e51a74301c2c7da928e262286207abc4123ad4e}.} What happens after adding 90 noise variables\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-b262a058c6ef6613cb83187df4167dd399446e1288c843ddfa58c907ee9a2da1.pdf}\end{center}
+
+\medskip
+
+Inspecting individual rows reveals a consequence. The nearest neighbour of sample 001 changes from 041 in its group to 090 in a different group. Across the 100 samples the number whose nearest neighbour comes from the same group falls from 100 to 80.
+
+
+Two-way HCA can suggest blocks of measurements that move together. Chance patterns and redundant sensors can also create blocks. Without labels we cannot use the neighbour check above to certify the ten useful columns. Use independent chemical knowledge, replicate precision and new samples to check a proposed selection.
+
+
+\textbf{Before reporting a tree}, record the variables, units, preprocessing, distance and linkage. Check whether a plausible alternative changes the main branches. A strength of HCA is the ability to explore several scales in one tree. Its early merges cannot be undone. K-means gives each point a chance to change groups.
+
+
+\section{Let each sample choose its nearest centre}
+Return to the 100 water profiles with ten autoscaled readings each. K-means needs a proposed number of groups \(k\). It remains unsupervised because we provide no target labels. For this demonstration set \(k=5\). Shuffling entire rows preserves the measurements and identity of each sample.
+
+
+\textbf{Initialise.} Choose five distinct rows at random. This run starts at samples 027, 077, 046, 051 and 091. Each row supplies a complete centre with ten coordinates. The initial centre of a group is one actual sample.
+
+
+\textbf{Assign.} Compute five Euclidean distances for each row, including the five rows used to initialise the centres. Read across \hyperref[material-8eb5e6b141bdf30318b2694641ec53b6af710ed8501ba093440a7663885bd150]{Table~\ref*{material-8eb5e6b141bdf30318b2694641ec53b6af710ed8501ba093440a7663885bd150}}. For sample 005 the smallest entry is 4.93, so its first assignment is C4. A starting sample has distance zero to itself. Squaring the distances leaves the winner unchanged.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-8eb5e6b141bdf30318b2694641ec53b6af710ed8501ba093440a7663885bd150}
+\noindent\textbf{Table~\ref*{material-8eb5e6b141bdf30318b2694641ec53b6af710ed8501ba093440a7663885bd150}.} Five distances for sample 005 at the first assignment\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}@{}}
+C1 & C2 & C3 & C4 & C5 \\ \hline
+\endhead
+6.23 & 5.92 & 5.10 & 4.93 & 5.34 \\ \hline
+\end{longtable}
+\medskip
+
+\textbf{Update.} Average each of the ten columns separately inside each group. Those means minimise the sum of squared deviations for the current membership. They need no longer coincide with a measured sample. Compare all samples with these updated centres and repeat.
+
+
+In \hyperref[material-93f61d06a38b847519883ea90c10d28b7013f825c576312885b5495663b6a0cb]{Fig.~\ref*{material-93f61d06a38b847519883ea90c10d28b7013f825c576312885b5495663b6a0cb}}, the stripe by each profile shows its previous assignment. The highlighted distance on the right identifies its new group. In pass five sample 005 moves from C5 to C4. Its nearest distance is now 2.45. This is one of 14 changes in this pass.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-93f61d06a38b847519883ea90c10d28b7013f825c576312885b5495663b6a0cb}
+\noindent\textbf{Fig.~\ref*{material-93f61d06a38b847519883ea90c10d28b7013f825c576312885b5495663b6a0cb}.} One assignment step in the 100-row calculation\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-7fb6ada268bf30fb897325599378ca2594ced60e0d1917da9a875f56ab62d58f.pdf}\end{center}
+
+\medskip
+
+\textbf{Stop.} The next three passes change 5, 9 and 2 assignments. A falling squared error can coexist with more changes. Only the ninth pass leaves every assignment unchanged. The resulting means stay fixed. Convergence says that this fit has stopped changing. Other starts can converge to different partitions. We therefore repeat the fit and keep the lowest WSS found.
+
+
+\section{Why can two starts give different answers?}
+Visualise the same algorithm with 54 new points and only two variables. In \hyperref[material-96a61ab9a186319b6fe04a0c20136c05c425eab67cf62596e8a180d73036c75a]{Fig.~\ref*{material-96a61ab9a186319b6fe04a0c20136c05c425eab67cf62596e8a180d73036c75a}}, numbers mark three centres. Each point belongs to the centre nearest to it. The boundary between two neighbouring regions lies on the perpendicular bisector of the line joining their centres. The sample coordinates stay fixed throughout.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-96a61ab9a186319b6fe04a0c20136c05c425eab67cf62596e8a180d73036c75a}
+\noindent\textbf{Fig.~\ref*{material-96a61ab9a186319b6fe04a0c20136c05c425eab67cf62596e8a180d73036c75a}.} Nearest-centre regions in two dimensions\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-e02777560d8c2fbab545a8840c2dfda6ed08e0b57d61debc721796f8221e9d7c.pdf}\end{center}
+
+\medskip
+
+A final partition has a simple check. The mean of every group must be its centre, and each point must be assigned to a nearest centre. Try two, three and five centres in the interactive plot. Increasing the number of centres can move several boundaries at once. The new partition need not refine the old one.
+
+
+Now take a separate one-variable example with five bottles A to E and nitrate readings 1, 3, 5, 7 and 9 mg/L. Replacing all values by 5 leaves squared error \(16+4+0+4+16=40\). In \hyperref[material-4e1c1b83ea8c1c0a56caa4b317da1a014d1348c0a1f0682f89362c64034c6c9b]{Table~\ref*{material-4e1c1b83ea8c1c0a56caa4b317da1a014d1348c0a1f0682f89362c64034c6c9b}}, the two runs with two centres each reduce this to 10.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-4e1c1b83ea8c1c0a56caa4b317da1a014d1348c0a1f0682f89362c64034c6c9b}
+\noindent\textbf{Table~\ref*{material-4e1c1b83ea8c1c0a56caa4b317da1a014d1348c0a1f0682f89362c64034c6c9b}.} One baseline and two converged fits for five nitrate values\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}@{}}
+Start & Groups & Means (mg/L) & WSS \\ \hline
+\endhead
+One centre & ABCDE & 5 & 40 \\ \hline
+B and E & ABC, DE & 3 and 8 & 10 \\ \hline
+A and D & AB, CDE & 2 and 7 & 10 \\ \hline
+\end{longtable}
+\medskip
+
+In the first two-group fit, A and C each differ by 2 from their group mean of 3. D and E differ by 1 from 8. The sum is \(4+0+4+1+1=10\). In the second fit C changes sides, but the squared deviations simply occur in reverse order. Equal WSS can hide different group memberships.
+
+
+\section{How much agreement remains after chance?}
+The two fits have arbitrary group numbers. Swapping the numbers changes no memberships. Instead compare the ten unordered sample pairs. For each pair ask whether the two samples are together. AB receives two yes answers. AD receives two no answers. Both count as agreement.
+
+
+In \hyperref[material-6c0d3703c679bcd3d92403a88e40f1af9624aa8a4e87b190c0e3b7b41a0f1e0c]{Table~\ref*{material-6c0d3703c679bcd3d92403a88e40f1af9624aa8a4e87b190c0e3b7b41a0f1e0c}}, six pairs agree. The four disagreements all involve C. The ordinary Rand index is therefore \(6/10=0.6\). Some agreement would arise even if the second fit were random.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-6c0d3703c679bcd3d92403a88e40f1af9624aa8a4e87b190c0e3b7b41a0f1e0c}
+\noindent\textbf{Table~\ref*{material-6c0d3703c679bcd3d92403a88e40f1af9624aa8a4e87b190c0e3b7b41a0f1e0c}.} Agreement on the ten sample pairs\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}p{\dimexpr0.250000\linewidth-2\tabcolsep\relax}@{}}
+Fit 1 & Fit 2 & Pairs & Count \\ \hline
+\endhead
+Together & Together & AB, DE & 2 \\ \hline
+Apart & Apart & AD, AE, BD, BE & 4 \\ \hline
+Together & Apart & AC, BC & 2 \\ \hline
+Apart & Together & CD, CE & 2 \\ \hline
+\end{longtable}
+\medskip
+
+Keep the first split fixed. Randomly select two of the five samples as the smaller group of the second split. There are ten equally likely choices. In \hyperref[material-8d6189269c465e3b4bc971cafae78a5ffa54354f24ce0f18b35da947786177d7]{Fig.~\ref*{material-8d6189269c465e3b4bc971cafae78a5ffa54354f24ce0f18b35da947786177d7}}, each row is one choice and each column is a sample pair. A tick marks agreement with the first split. There are 52 ticks across ten rows, or 5.2 agreements on average.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-8d6189269c465e3b4bc971cafae78a5ffa54354f24ce0f18b35da947786177d7}
+\noindent\textbf{Fig.~\ref*{material-8d6189269c465e3b4bc971cafae78a5ffa54354f24ce0f18b35da947786177d7}.} All random splits with group sizes two and three\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-1e0150ccc50ddfc4c4b8e2b8c38a40658fa0b922c4f035e2efc636189265fd9f.pdf}\end{center}
+
+\medskip
+
+The same count follows from the margins. Each split has four pairs together and six apart. For any one pair the random split puts it together with probability 0.4. The expected number of agreements is \(4\times0.4+6\times0.6=5.2\).
+
+
+Use \hyperref[material-d744f330c7dce3846221e02377e2fb83ce74e1cd902be26620cd8ce564663b2a]{Eq.~\ref*{material-d744f330c7dce3846221e02377e2fb83ce74e1cd902be26620cd8ce564663b2a}} to compare the observed gain of 0.8 with the maximum possible gain of 4.8. The result is only \(1/6\). A score of 1 means identical memberships up to relabelling. Zero denotes the expectation under this randomisation, and negative values are possible.
+
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-d744f330c7dce3846221e02377e2fb83ce74e1cd902be26620cd8ce564663b2a}
+\noindent\textbf{Eq.~\ref*{material-d744f330c7dce3846221e02377e2fb83ce74e1cd902be26620cd8ce564663b2a}.} Adjusted Rand index from agreement counts\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle \mathrm{ARI}=\frac{a-e}{M-e}=\frac{6-5.2}{10-5.2}=\frac{1}{6}$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{Notation} \(M\) counts sample pairs, \(a\) counts observed agreements and \(e\) is the expected agreement count under random assignments with fixed group sizes.
+
+\end{minipage}\par
+\medskip
+
+\section{What does an extra centre buy?}
+Giving each of the five bottles its own centre would drive WSS to zero. That describes every reading but tells us little about shared profiles. The Calinski–Harabasz score (CH) compares the variation explained by the centres with the variation left within groups.
+
+
+In \hyperref[material-639ed429a3062f191e30dc1031cb13548c7915fb7d63a2bd2b043085f0197af0]{Eq.~\ref*{material-639ed429a3062f191e30dc1031cb13548c7915fb7d63a2bd2b043085f0197af0}}, the numerator measures the reduction in squared error per additional group. The denominator measures residual squared error per remaining degree of freedom. This rewards separation and takes the number of groups into account. In our five-bottle example both two-group fits give \((40-10)/(10/3)=9\). CH still cannot distinguish the two assignments.
+
+
+\par\medskip
+\noindent\begin{minipage}{\linewidth}
+\refstepcounter{equation}\label{material-639ed429a3062f191e30dc1031cb13548c7915fb7d63a2bd2b043085f0197af0}
+\noindent\textbf{Eq.~\ref*{material-639ed429a3062f191e30dc1031cb13548c7915fb7d63a2bd2b043085f0197af0}.} Calinski–Harabasz score for a proposed partition\par\nopagebreak
+\begin{center}\begin{adjustbox}{max width=\linewidth}$\displaystyle \mathrm{CH}(k)=\frac{(W_1-W_k)/(k-1)}{W_k/(n-k)},\qquad 1<k<n,\quad W_k>0$\end{adjustbox}\end{center}
+
+\par\noindent\textbf{Symbols}
+
+\par\noindent\textbf{Notation} \(n\) counts samples. \(W_1\) is the total sum of squares around the overall mean. \(W_k\) is the within-group sum for the proposed \(k\) groups.
+
+\end{minipage}\par
+\medskip
+
+For one response and groups fixed before measuring it, this is the variance ratio in one-way ANOVA. With multiple columns we add squared deviations across coordinates. With K-means we also chose the groups to reduce those same deviations. The usual reference F distribution assumes a comparison specified independently of these outcomes.
+
+
+\textbf{Use CH as a descriptive score.} Two independently fitted values of \(k\) need not yield nested partitions. An ordinary nested F-test would give no valid significance decision here. Use the one-group fit as a baseline for variation and compare CH only from two groups onwards.
+
+
+\section{Two families or five profiles?}
+Start the search afresh with the 100 autoscaled water profiles. For each \(k\) from 1 to 10, run 50 starts. For a fixed \(k\), retain the smallest WSS found. In \hyperref[material-766b2db994457670d759095e0f3790a4af7d9fdec1075b63253af9f5a549cb5e]{Table~\ref*{material-766b2db994457670d759095e0f3790a4af7d9fdec1075b63253af9f5a549cb5e}} the CH score drops at three and rises again at five. Stopping at the first drop would miss the second candidate.
+
+
+\par\medskip
+\Needspace{8\baselineskip}
+\refstepcounter{scripttable}\label{material-766b2db994457670d759095e0f3790a4af7d9fdec1075b63253af9f5a549cb5e}
+\noindent\textbf{Table~\ref*{material-766b2db994457670d759095e0f3790a4af7d9fdec1075b63253af9f5a549cb5e}.} Best result from 50 starts per group count and mean pairwise agreement\par\nopagebreak
+\begin{longtable}{@{}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}p{\dimexpr0.200000\linewidth-2\tabcolsep\relax}@{}}
+\(k\) & Min. WSS & CH & Mean ARI & Repeats \\ \hline
+\endhead
+1 & 990.00 & – & – & 50 \\ \hline
+2 & 500.90 & 95.69 & 0.886 & 47 \\ \hline
+3 & 391.15 & 74.25 & 0.635 & 12 \\ \hline
+4 & 293.29 & 76.02 & 0.615 & 6 \\ \hline
+5 & 196.35 & 96.00 & 0.633 & 16 \\ \hline
+6 & 173.61 & 88.40 & 0.691 & 4 \\ \hline
+7 & 157.14 & 82.15 & 0.680 & 4 \\ \hline
+8 & 140.24 & 79.63 & 0.673 & 1 \\ \hline
+9 & 123.81 & 79.58 & 0.656 & 1 \\ \hline
+10 & 109.42 & 80.48 & 0.632 & 1 \\ \hline
+\end{longtable}
+\medskip
+
+\textbf{How repeatable is a fit at a fixed group count?} Compare all \(50\times49/2=1,225\) pairs of partitions at that \(k\). Each ARI compares the memberships of the same 100 samples. At two groups the mean ARI is 0.886 and the best partition recurs 47 times. At five groups the corresponding numbers are 0.633 and 16. These starts test initialisation sensitivity on one data set.
+
+
+\textbf{How often does each group count win?} In each of 50 rounds draw one random order of starting rows. Use its first \(k\) rows for each candidate from 2 to 10. Award one win to the highest CH in that round. In \hyperref[material-e5e4f957bbe8fad1a037bf05d62c25faabe66dbbf437c61210adadccbfe993e8]{Fig.~\ref*{material-e5e4f957bbe8fad1a037bf05d62c25faabe66dbbf437c61210adadccbfe993e8}}, two groups win 32 times and five groups win 16 times. Four and seven groups win once each.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-e5e4f957bbe8fad1a037bf05d62c25faabe66dbbf437c61210adadccbfe993e8}
+\noindent\textbf{Fig.~\ref*{material-e5e4f957bbe8fad1a037bf05d62c25faabe66dbbf437c61210adadccbfe993e8}.} Fifty searches and the CH scores of the winners\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-54662926f21291a5ae1cc70ea992f3c089d0d46dd50ae18b4d418bfd8d3eae1b.pdf}\end{center}
+
+\medskip
+
+The right panel in \hyperref[material-e5e4f957bbe8fad1a037bf05d62c25faabe66dbbf437c61210adadccbfe993e8]{Fig.~\ref*{material-e5e4f957bbe8fad1a037bf05d62c25faabe66dbbf437c61210adadccbfe993e8}} reports the median CH only among rounds won by that candidate. The two leading medians differ by 0.31. Winning 16 searches and reproducing a fixed five-group fit 16 times are different counts that happen to coincide. Win fractions measure sensitivity to the starting procedure. They cannot establish the probability of a true group count.
+
+
+Compare the best partitions with the tree in \hyperref[material-1a587a937b797acefbad849940a4d053b6aca12af7932b5d666751a6cc44465c]{Fig.~\ref*{material-1a587a937b797acefbad849940a4d053b6aca12af7932b5d666751a6cc44465c}}. The memberships match at both cuts. For a broad description choose two families of 40 and 60 samples. For detailed chemical differences examine the five groups of 20. Both levels are supported here. Agreement between methods using the same measurements still calls for confirmation on new samples.
+
+
+\par\medskip
+\Needspace{10cm}
+\refstepcounter{figure}\label{material-1a587a937b797acefbad849940a4d053b6aca12af7932b5d666751a6cc44465c}
+\noindent\textbf{Fig.~\ref*{material-1a587a937b797acefbad849940a4d053b6aca12af7932b5d666751a6cc44465c}.} Memberships from K-means and average-linkage HCA\par\nopagebreak
+\begin{center}\includegraphics[width=\linewidth,height=.62\textheight,keepaspectratio]{asset-043e01f14efce94ed16cc6fb111b22657b7c7629b4111d872a79af2de93726e0.pdf}\end{center}
+
+\medskip
+
+\textbf{A reporting decision.} If the task is to choose two sampling regions, the more repeatable split answers it directly. For follow-up chemistry within a region, retain the five profiles and describe which measurements separate them. Report both the chosen resolution and the alternative supported by the same data.
+
+
+\section{Sources and conventions}
+The measurements and fits in this chapter are teaching examples. The following references document the methods. For the nitrate analysis, \hyperref[material-1ce1736e9f06121016c0f8d1168ba4ca3767a5b06bab4fb130dafd629bb041ff]{Source~\ref*{material-1ce1736e9f06121016c0f8d1168ba4ca3767a5b06bab4fb130dafd629bb041ff}} gives the degrees of freedom in the F ratio and \hyperref[material-791369f5a427cfe694f1b6400c5d2504b03ae2b649f65bf117a4134b4b6a5787]{Source~\ref*{material-791369f5a427cfe694f1b6400c5d2504b03ae2b649f65bf117a4134b4b6a5787}} explains simultaneous pairwise comparisons.
+
+
+\par\noindent\refstepcounter{source}\label{material-1ce1736e9f06121016c0f8d1168ba4ca3767a5b06bab4fb130dafd629bb041ff}\textbf{Source~\ref*{material-1ce1736e9f06121016c0f8d1168ba4ca3767a5b06bab4fb130dafd629bb041ff}.} \href{https://www.itl.nist.gov/div898/handbook/prc/section4/prc433.htm}{NIST/SEMATECH, one-way ANOVA}\par
+
+\par\noindent\refstepcounter{source}\label{material-791369f5a427cfe694f1b6400c5d2504b03ae2b649f65bf117a4134b4b6a5787}\textbf{Source~\ref*{material-791369f5a427cfe694f1b6400c5d2504b03ae2b649f65bf117a4134b4b6a5787}.} \href{https://itl.nist.gov/div898/handbook/prc/section4/prc471.htm}{NIST/SEMATECH, Tukey’s method}\par
+
+For distances, \hyperref[material-2c968856b29647125666bef6d2bb181b6a62df2350829eeead55042443b791d5]{Source~\ref*{material-2c968856b29647125666bef6d2bb181b6a62df2350829eeead55042443b791d5}} covers the exponent and its special cases. \hyperref[material-74658bd91d52b6e3819ef20e20bb6fc2d1bf12cb8e206c54256fb9643e6afa11]{Source~\ref*{material-74658bd91d52b6e3819ef20e20bb6fc2d1bf12cb8e206c54256fb9643e6afa11}} uses half our dissimilarity. \hyperref[material-23b26e75963d21c658407886ad00f82ad76afad5f77305fb8b826628435ea5b0]{Source~\ref*{material-23b26e75963d21c658407886ad00f82ad76afad5f77305fb8b826628435ea5b0}} discusses column transformations before comparing samples.
+
+
+\par\noindent\refstepcounter{source}\label{material-2c968856b29647125666bef6d2bb181b6a62df2350829eeead55042443b791d5}\textbf{Source~\ref*{material-2c968856b29647125666bef6d2bb181b6a62df2350829eeead55042443b791d5}.} \href{https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/minkdist.htm}{NIST Dataplot, Minkowski distance}\par
+
+\par\noindent\refstepcounter{source}\label{material-74658bd91d52b6e3819ef20e20bb6fc2d1bf12cb8e206c54256fb9643e6afa11}\textbf{Source~\ref*{material-74658bd91d52b6e3819ef20e20bb6fc2d1bf12cb8e206c54256fb9643e6afa11}.} \href{https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/pear\_dis.htm}{NIST Dataplot, Pearson distance}\par
+
+\par\noindent\refstepcounter{source}\label{material-23b26e75963d21c658407886ad00f82ad76afad5f77305fb8b826628435ea5b0}\textbf{Source~\ref*{material-23b26e75963d21c658407886ad00f82ad76afad5f77305fb8b826628435ea5b0}.} \href{https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrscal.htm}{NIST Dataplot, matrix scaling}\par
+
+Follow the merges in \hyperref[material-8d778844fa98e28d8840f3744e3d82e940bd8500c3f5597e92923e054117d1dd]{Source~\ref*{material-8d778844fa98e28d8840f3744e3d82e940bd8500c3f5597e92923e054117d1dd}} and compare the linkage options in \hyperref[material-de4ae66a6203844ec84930c032ec062f19427d0fb9d860dae992a1f78103ab39]{Source~\ref*{material-de4ae66a6203844ec84930c032ec062f19427d0fb9d860dae992a1f78103ab39}}. The Ward calculation here reports the actual increase in squared error.
+
+
+\par\noindent\refstepcounter{source}\label{material-8d778844fa98e28d8840f3744e3d82e940bd8500c3f5597e92923e054117d1dd}\textbf{Source~\ref*{material-8d778844fa98e28d8840f3744e3d82e940bd8500c3f5597e92923e054117d1dd}.} \href{https://tsapps.nist.gov/publication/get\_pdf.cfm?pub\_id=915933\#page=39}{Mueller, Kusne and Ramprasad, Fig. 18 (PDF p. 39)}\par
+
+\par\noindent\refstepcounter{source}\label{material-de4ae66a6203844ec84930c032ec062f19427d0fb9d860dae992a1f78103ab39}\textbf{Source~\ref*{material-de4ae66a6203844ec84930c032ec062f19427d0fb9d860dae992a1f78103ab39}.} \href{https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm}{NIST Dataplot, cluster analysis}\par
+
+The workshop in \hyperref[material-fda3c08d44371a8957c184a4d2657806c41492bfb644185bba046473bc613524]{Source~\ref*{material-fda3c08d44371a8957c184a4d2657806c41492bfb644185bba046473bc613524}} compares relative jumps. Our tree example compares absolute gaps. We apply the elbow idea in \hyperref[material-c2e0de4f6ba252a30684144408703d878f5911d0e3a3108396a215f477307e7c]{Source~\ref*{material-c2e0de4f6ba252a30684144408703d878f5911d0e3a3108396a215f477307e7c}} to groups obtained by cutting a tree. \hyperref[material-9056629c99ab6268b71dc726f1cb70047e67af443cfb419610a79cd0045acf36]{Source~\ref*{material-9056629c99ab6268b71dc726f1cb70047e67af443cfb419610a79cd0045acf36}} illustrates clustering along both axes.
+
+
+\par\noindent\refstepcounter{source}\label{material-fda3c08d44371a8957c184a4d2657806c41492bfb644185bba046473bc613524}\textbf{Source~\ref*{material-fda3c08d44371a8957c184a4d2657806c41492bfb644185bba046473bc613524}.} \href{https://www.nist.gov/system/files/documents/mml/8-3\_TDegen\_APD\_IV.pdf\#page=16}{König and Degen, NIST workshop, slide 16}\par
+
+\par\noindent\refstepcounter{source}\label{material-c2e0de4f6ba252a30684144408703d878f5911d0e3a3108396a215f477307e7c}\textbf{Source~\ref*{material-c2e0de4f6ba252a30684144408703d878f5911d0e3a3108396a215f477307e7c}.} \href{https://tsapps.nist.gov/publication/get\_pdf.cfm?pub\_id=920918\#page=7}{NIST publication 920918, elbow example (PDF p. 7)}\par
+
+\par\noindent\refstepcounter{source}\label{material-9056629c99ab6268b71dc726f1cb70047e67af443cfb419610a79cd0045acf36}\textbf{Source~\ref*{material-9056629c99ab6268b71dc726f1cb70047e67af443cfb419610a79cd0045acf36}.} \href{https://tsapps.nist.gov/publication/get\_pdf.cfm?pub\_id=936389\#page=5}{NIST publication 936389, two-way clustering (PDF p. 5)}\par
+
+For K-means, \hyperref[material-7b4f5d9e179f315fac17b15e35ed6773287fa31782e1a80144090527d3ff97a9]{Source~\ref*{material-7b4f5d9e179f315fac17b15e35ed6773287fa31782e1a80144090527d3ff97a9}} describes alternating assignments and mean updates. \hyperref[material-73e9e1da9c3badd7163e34b666e75424ea470b86f0d1dfe4f5a53ff5d0b6138b]{Source~\ref*{material-73e9e1da9c3badd7163e34b666e75424ea470b86f0d1dfe4f5a53ff5d0b6138b}} gives the agreement indices and \hyperref[material-b226b851fe42fa31f15628625daba798e0d5c8315326396a73522e175823992c]{Source~\ref*{material-b226b851fe42fa31f15628625daba798e0d5c8315326396a73522e175823992c}} gives the CH variance ratio. The fifty-round comparison is a sensitivity check designed for this example.
+
+
+\par\noindent\refstepcounter{source}\label{material-7b4f5d9e179f315fac17b15e35ed6773287fa31782e1a80144090527d3ff97a9}\textbf{Source~\ref*{material-7b4f5d9e179f315fac17b15e35ed6773287fa31782e1a80144090527d3ff97a9}.} \href{https://tsapps.nist.gov/publication/get\_pdf.cfm?pub\_id=915933\#page=36}{Mueller, Kusne and Ramprasad, Eq. 59 (PDF p. 36)}\par
+
+\par\noindent\refstepcounter{source}\label{material-73e9e1da9c3badd7163e34b666e75424ea470b86f0d1dfe4f5a53ff5d0b6138b}\textbf{Source~\ref*{material-73e9e1da9c3badd7163e34b666e75424ea470b86f0d1dfe4f5a53ff5d0b6138b}.} \href{https://nvlpubs.nist.gov/nistpubs/ir/2022/NIST.IR.8415.pdf\#page=144}{NIST IR 8415, Eqs. 5-3 to 5-5 (PDF p. 144)}\par
+
+\par\noindent\refstepcounter{source}\label{material-b226b851fe42fa31f15628625daba798e0d5c8315326396a73522e175823992c}\textbf{Source~\ref*{material-b226b851fe42fa31f15628625daba798e0d5c8315326396a73522e175823992c}.} \href{https://tsapps.nist.gov/publication/get\_pdf.cfm?pub\_id=957908\#page=5}{NIST publication 957908, Eq. 5 (PDF p. 5)}\par
+
+\end{document}

@@ -78,8 +78,8 @@ function explain(host, entry, label, formula) {
   const copy = element(strip, "div", "walk-copy");
   element(copy, "strong", "walk-phase", label);
   const paragraph = element(copy, "p", "");
-  const symbols = {"zᵢ":"\\mathbf{z}_i", "z̄g":"\\bar{\\mathbf{z}}_g"};
-  for (const token of entry.body.split(/(zᵢ|z̄g)/)) {
+  const symbols = {"zᵢ":"\\mathbf{z}_i", "z̄g":"\\bar{\\mathbf{z}}_g", "n_g":"n_g"};
+  for (const token of entry.body.split(/(zᵢ|z̄g|n_g)/)) {
     if (symbols[token]) katex.render(symbols[token], element(paragraph, "span", ""));
     else paragraph.append(token);
   }
@@ -619,8 +619,8 @@ function noiseLesson(parent, panels, entry, moving) {
     neighbours(panels, clean, moving, 0);
     neighbours(panels, noisy, moving, 800);
     explain(parent, entry, "Compare sample 001 with the other 99 samples",
-      "\\begin{aligned}d(001,041)&\\approx " + fmt(clean.nearest[0].distance) +
-      "\\\\d(001,090)&\\approx " + fmt(noisy.nearest[0].distance) + "\\end{aligned}");
+      "\\begin{aligned}d^{(10)}(001,041)&\\approx " + fmt(clean.nearest[0].distance) +
+      "\\\\d^{(100)}(001,090)&\\approx " + fmt(noisy.nearest[0].distance) + "\\end{aligned}");
   } else {
     noiseTree(panels, data, moving);
     pairRanges(panels, data, moving);
@@ -688,7 +688,7 @@ export function drawAnalysis(host, entry, animate) {
       "\\Delta_2=" + fmt(height(1),3) + "-" + fmt(height(2),3) + "\\approx " + fmt(gap(2), 3),
       "\\Delta_3\\approx " + fmt(gap(3),3) + "\\qquad\\Delta_4\\approx " + fmt(gap(4),3),
       "\\Delta_5=" + fmt(height(4),3) + "-" + fmt(height(5),3) + "\\approx " + fmt(gap(5), 3)];
-    explain(host, entry, "Top-down comparison of merge heights", formula[step]);
+    explain(host, entry, "Our heuristic uses absolute height gaps", formula[step]);
   } else if (route === "two-way") {
     panels.classList.add("analysis-wide");
     heatmap(panels, step, moving);
