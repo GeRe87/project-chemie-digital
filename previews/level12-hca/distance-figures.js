@@ -1,5 +1,5 @@
 import {euclidean, minkowski} from "./hca.js";
-import {center, distanceRows, preprocess} from "./distances.js";
+import {center, convertWaterUnits, distanceRows, preprocess} from "./distances.js";
 
 // The same viewBox and graph colours are used for geometry and measured profiles.
 const ink = "var(--pcd-chart-text)";
@@ -207,7 +207,7 @@ function contours(panel) {
 // Map the points at the same scale on both axes. The constant third signal
 // cancels out in the differences, but stays in all vector computations.
 function samplePaths(panel, values, manhattan) {
-  const svg = graphic(panel, "Horizontal and vertical readings of A, B and C. The third reading is 4 for each sample.");
+  const svg = graphic(panel, "Horizontal and vertical readings of P, Q and R. The third reading is 4 for each sample.");
   const pos = ([u, v]) => [119 + 66 * u, 394 - 66 * v];
   for (let i = 0; i <= 7; i++) {
     line(svg, [pos([i, 0]), pos([i, 5.5])], i ? grid : axis);
@@ -232,14 +232,14 @@ function samplePaths(panel, values, manhattan) {
   for (const [x, y, t, color] of [[157, 203, "4", teal], [317, 50, "4", teal], [385, 360, "6", red]]) {
     label(svg, x, y, t, color, 24).setAttribute("class", "outlined");
   }
-  for (const [pt, t, color, offset] of [[a, "A", ink, -29], [b, "B", teal, 28], [c, "C", red, 28]]) {
+  for (const [pt, t, color, offset] of [[a, "P", ink, -29], [b, "Q", teal, 28], [c, "R", red, 28]]) {
     dot(svg, pt, color, 10);
     label(svg, pt[0] + offset, pt[1] - 11, t, color, 26).setAttribute("class", "outlined");
   }
 }
 
 function exponents(panel, [a, b, c]) {
-  const svg = graphic(panel, "Distances from A as the exponent increases. A–B decreases while A–C stays at 6.");
+  const svg = graphic(panel, "Distances from P as the exponent increases. P–Q decreases while P–R stays at 6.");
   const controls = document.createElement("label");
   controls.className = "controls power-control";
   const slider = document.createElement("input");
@@ -258,8 +258,8 @@ function exponents(panel, [a, b, c]) {
     label(svg, x(i), 401, i, axis, 19);
   }
   label(svg, 370, 441, "Exponent p", axis, 20);
-  label(svg, 70, 44, "Distance from A", axis, 21, "start");
-  legend(svg, 426, 37, [["A–B", teal, 138], ["A–C", red, 100, "10 5"]]);
+  label(svg, 70, 44, "Distance from P", axis, 21, "start");
+  legend(svg, 426, 37, [["P–Q", teal, 138], ["P–R", red, 100, "10 5"]]);
   for (const [value, color, dash] of [[ab, teal, ""], [ac, red, "10 5"]]) {
     line(svg, Array.from({length: 201}, (_, i) => [x(1 + i / 50), y(value(1 + i / 50))]), color, 5, dash);
   }
@@ -277,9 +277,9 @@ function exponents(panel, [a, b, c]) {
     const side = p > 4.5 ? -1 : 1;
     label(layer, x(p) + 18 * side, y(ab(p)) + (p < cross ? -15 : 30), num(ab(p)), teal, 23, side > 0 ? "start" : "end").setAttribute("class", "outlined");
     label(layer, x(p) + 18 * side, y(ac(p)) + (p < cross ? 32 : -15), "6", red, 23, side > 0 ? "start" : "end").setAttribute("class", "outlined");
-    const nearer = ab(p) < ac(p) ? "B" : "C";
-    slider.setAttribute("aria-valuetext", p + ". A to B " + num(ab(p)) + ", A to C 6. " + nearer + " is closer.");
-    panel.querySelector(".announce").textContent = "A–B = " + num(ab(p)) + " and A–C = 6. " + nearer + " is closer to A.";
+    const nearer = ab(p) < ac(p) ? "Q" : "R";
+    slider.setAttribute("aria-valuetext", p + ". P to Q " + num(ab(p)) + ", P to R 6. " + nearer + " is closer.");
+    panel.querySelector(".announce").textContent = "P–Q = " + num(ab(p)) + " and P–R = 6. " + nearer + " is closer to P.";
   };
   slider.oninput();
 }
@@ -300,17 +300,17 @@ function traces(panel, values, rule, intro) {
     for (let i = 0; i < n; i++)label(svg, x(i), 416, i + 1, axis, 19);
     label(svg, 366, 448, "Wavelength channel", axis, 20);
     label(svg, 70, 40, centred ? "Signal minus profile mean" : "Signal (a.u.)", ink, 20, "start");
-    legend(svg, rule ? 458 : 405, 34, data.map((_, i) => [rule ? ["x", "y"][i] : "ABC"[i], palette[i], 102, i === 1 ? "10 7" : ""]));
+    legend(svg, rule ? 458 : 405, 34, data.map((_, i) => [rule ? ["x", "y"][i] : "PQR"[i], palette[i], 102, i === 1 ? "10 7" : ""]));
     data.forEach((row, i) => {
       const points = row.map((v, j) => [x(j), y(v)]);
       line(svg, points, palette[i], i === 0 ? 6 : 4, i === 1 ? "10 7" : "");
       for (const pt of points) dot(svg, pt, palette[i], i === 0 ? 11 : i === 1 ? 8 : 6);
     });
     svg.setAttribute("aria-label", (centred ? "Mean-centred" : "Raw") + " signals. " + data.map((v, i) =>
-      (rule ? "xy" : "ABC")[i] + " " + v.map(q => num(q)).join(", ")).join(". "));
+      (rule ? "xy" : "PQR")[i] + " " + v.map(q => num(q)).join(", ")).join(". "));
     if (!intro) panel.querySelector(".announce").textContent = rule ?
       (centred ? "Both traces now coincide. The correlation is +1." : "Every reading of y is 3 units above x.") :
-      (centred ? "A and B point in opposite directions. A and C are uncorrelated." : "Before centring, all three profiles share the same final reading of 4.");
+      (centred ? "P and Q point in opposite directions. P and R are uncorrelated." : "Before centring, all three profiles share the same final reading of 4.");
   }
   if (intro) show(false);
   else switches(panel, "Show profiles", ["Raw signals", "Subtract each mean"], rule ? 0 : 1, show);
@@ -332,11 +332,12 @@ const names = {
 };
 
 function comparison(panel, rows, water, table) {
-  const caption = water ? "2/2   Water samples" : "1/2   Signal profiles";
-  const results = table(caption, ["Distance rule", "A–B", "A–C", "Closer to A"]);
+  const caption = water ? "2/3   Water samples in mg/L" : "1/3   Spectra in arbitrary units";
+  const [reference, first, second] = water ? "ABC" : "PQR";
+  const results = table(caption, ["Distance rule", reference + "–" + first, reference + "–" + second, "Closer to " + reference]);
   results.classList.add("distance-results");
   for (const {key, ab, ac} of rows) {
-    const closer = ab < ac ? "B" : ab > ac ? "C" : "Tie";
+    const closer = ab < ac ? first : ab > ac ? second : "Tie";
     const row = addRow(results, names[key], [num(ab, 3), num(ac, 3), closer]);
     row.dataset.measure = key;
     if (ab !== ac) row.cells[ab < ac ? 1 : 2].classList.add("minimum");
@@ -345,7 +346,7 @@ function comparison(panel, rows, water, table) {
 }
 
 const analytes = ["Sample", "NO₃⁻", "Cl⁻", "SO₄²⁻"];
-const channels = ["Sample", "1", "2", "3"];
+const channels = ["Spectrum", "Ch 1", "Ch 2", "Ch 3"];
 const fmt = values => values.map(value => num(value, 3));
 
 function sourceTable(table, notes, title, labels, samples, values) {
@@ -354,6 +355,28 @@ function sourceTable(table, notes, title, labels, samples, values) {
   values.forEach((v, i) => addRow(source, samples[i].label, fmt(v)));
   notes.append(source);
   return source;
+}
+
+function unitComparison(panel, notes, table, samples, profiles) {
+  const mixed = profiles.map(row => convertWaterUnits(row, "micro"));
+  const units = ["NO₃⁻ (µg/L)", "Cl⁻ (mg/L)", "SO₄²⁻ (mg/L)"];
+  const source = sourceTable(table, notes, "Same water samples, nitrate in µg/L", ["Sample", ...units], samples, mixed);
+  for (const row of source.tBodies[0].rows) row.cells[1].classList.add("minimum");
+  const gaps = table("3/3   Absolute gaps after converting nitrate alone", ["Pair", ...units]);
+  for (const i of [1, 2]) {
+    const delta = mixed[i].map((x, j) => Math.abs(x - mixed[0][j]));
+    addRow(gaps, "A–" + samples[i].label, delta).cells[1].classList.add("minimum");
+  }
+  const results = table("Euclidean distance using the displayed numbers", ["Units", "A–B", "A–C", "Closer to A"]);
+  results.classList.add("unit-results");
+  for (const [mode, title] of [["raw", "All in mg/L"], ["allMicro", "All in µg/L"], ["micro", "Only nitrate in µg/L"]]) {
+    const [a, b, c] = profiles.map(row => convertWaterUnits(row, mode));
+    const ab = euclidean(a, b), ac = euclidean(a, c);
+    const row = addRow(results, title, [num(ab, 3), num(ac, 3), ab < ac ? "B" : "C"]);
+    row.cells[ab < ac ? 1 : 2].classList.add("minimum");
+    row.cells[3].classList.add("minimum");
+  }
+  panel.append(gaps, results);
 }
 
 const prepLabels = {raw: "Raw", centred: "Centred", scaled: "Scaled", auto: "Autoscaled"};
@@ -419,14 +442,15 @@ function preprocessingStages(entry, panel, notes, lecture, table) {
 // always read the same three vectors, including their third channel.
 export function distanceFigure(entry, panel, notes, lecture, table, writeMath) {
   const type = entry.visual;
-  const water = type === "distance-comparison" && entry.step === 1;
+  const water = type === "distance-comparison" && entry.stepKey !== "spectra";
   const samples = water ? lecture.water : lecture.signals;
   const values = samples.map(s => s.values.slice(0, 3));
   const profiles = values.slice(0, 3);
-  if (type === "preprocessing") {
+  if (type === "preprocessing" || entry.stepKey === "units") {
     panel.classList.add("worked-panel");
     panel.dataset.step = entry.stepKey;
-    preprocessingStages(entry, panel, notes, lecture, table);
+    if (entry.stepKey === "units") unitComparison(panel, notes, table, samples, profiles);
+    else preprocessingStages(entry, panel, notes, lecture, table);
     const status = document.createElement("div");
     status.className = "announce";
     writeMath(status, entry.takeaway);
@@ -434,7 +458,7 @@ export function distanceFigure(entry, panel, notes, lecture, table, writeMath) {
     return;
   }
   if (!type.endsWith("-rule")) {
-    sourceTable(table, notes, water ? "Concentrations (mg/L)" : "Signal by channel (a.u.)", water ? analytes : channels, samples, profiles);
+    sourceTable(table, notes, water ? "Water concentrations (mg/L)" : "Spectrometer signals (a.u.)", water ? analytes : channels, samples, profiles);
   }
   if (type === "distance-comparison") {
     comparison(panel, distanceRows(profiles), water, table);

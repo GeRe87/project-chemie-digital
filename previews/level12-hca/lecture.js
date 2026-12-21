@@ -100,12 +100,12 @@ export default {
       "position": 6
     },
     {
-      "title": "Manhattan distance puts C closer to A",
-      "body": "Now compare three spectrometer readings per sample. A and B differ by 4 on two channels. A and C differ by 6 on one.\nThe third signal is 4 for all three samples, so its gap is zero.",
+      "title": "Manhattan distance puts R closer to P",
+      "body": "Consider three example spectra P, Q and R. Each column gives the signal at one wavelength in arbitrary units (a.u.).\nChannel 3 reads 4 in every spectrum, so its gap is zero.",
       "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/mandis.htm",
-      "takeaway": "A–B takes 8 steps. A–C takes 6. C is closer by 2 units.",
+      "takeaway": "P–Q takes 8 steps. P–R takes 6. R is closer by 2 units.",
       "stepKey": "",
-      "formula": "\\begin{aligned}d_1(A,B)&=4+4+0=8\\\\d_1(A,C)&=6+0+0=6\\end{aligned}",
+      "formula": "\\begin{aligned}d_1(P,Q)&=4+4+0=8\\\\d_1(P,R)&=6+0+0=6\\end{aligned}",
       "legend": "Each addend is the absolute difference between the two sample readings at the same channel.",
       "section": "Distances",
       "visual": "manhattan",
@@ -132,13 +132,13 @@ export default {
       "position": 8
     },
     {
-      "title": "Euclidean distance puts B closer to A",
-      "body": "The diagonal from A to B is shorter than the two legs we walked before.\nA and C differ along only one axis. Their distance stays at 6.",
+      "title": "Euclidean distance puts Q closer to P",
+      "body": "The diagonal from P to Q is shorter than the two legs we walked before.\nA and R differ along only one axis. Their distance stays at 6.",
       "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/eucldist.htm",
-      "takeaway": "A–B measures 5.66 units. A–C still measures 6. B is closer by 0.34 units.",
+      "takeaway": "P–Q measures 5.66 units. P–R still measures 6. Q is closer by 0.34 units.",
       "stepKey": "",
-      "formula": "\\begin{aligned}d_2(A,B)&=\\sqrt{4^2+4^2+0^2}\\\\&=\\sqrt{32}\\approx 5.66\\\\d_2(A,C)&=\\sqrt{6^2}=6\\end{aligned}",
-      "legend": "The two nonzero gaps for A and B have equal size. The distance is the positive square root of the sum of all three squared gaps.",
+      "formula": "\\begin{aligned}d_2(P,Q)&=\\sqrt{4^2+4^2+0^2}\\\\&=\\sqrt{32}\\approx 5.66\\\\d_2(P,R)&=\\sqrt{6^2}=6\\end{aligned}",
+      "legend": "The two nonzero gaps for P and Q have equal size. The distance is the positive square root of the sum of all three squared gaps.",
       "section": "Distances",
       "visual": "euclidean",
       "notes": "25–26 min. Ask why the nearest neighbour has changed even though the samples are identical. Show that one nonzero gap gives the same distance under every Minkowski exponent.",
@@ -165,15 +165,15 @@ export default {
     },
     {
       "title": "When does the nearest neighbour change?",
-      "body": "For A–B, two equal gaps contribute. For A–C, the only nonzero gap is 6.\nMove $p$ from 1 to 5. Where do the curves cross?",
+      "body": "For P–Q, two equal gaps contribute. For P–R, the only nonzero gap is 6.\nMove $p$ from 1 to 5. Where do the curves cross?",
       "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/minkdist.htm",
       "takeaway": "",
       "stepKey": "",
-      "formula": "\\begin{aligned}d_p(A,B)&=\\sqrt[p]{2\\cdot 4^p}\\\\d_p(A,C)&=\\sqrt[p]{6^p}=6\\end{aligned}",
-      "legend": "The two gaps for B are both 4. The third gap is zero in both comparisons. The graph shows the distances as functions of $p$.",
+      "formula": "\\begin{aligned}d_p(P,Q)&=\\sqrt[p]{2\\cdot 4^p}\\\\d_p(P,R)&=\\sqrt[p]{6^p}=6\\end{aligned}",
+      "legend": "The two gaps for Q are both 4. The third gap is zero in both comparisons. The graph shows the distances as functions of $p$.",
       "section": "Distances",
       "visual": "minkowski",
-      "notes": "27–28 min. Start with p = 3 and return to 1 and 2. Equality occurs at p = ln(2)/ln(1.5), about 1.71. B is closer above the crossing. All three profiles stay fixed.",
+      "notes": "27–28 min. Start with p = 3 and return to 1 and 2. Equality occurs at p = ln(2)/ln(1.5), about 1.71. Q is closer above the crossing. All three profiles stay fixed.",
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "6",
@@ -196,17 +196,28 @@ export default {
       "position": 12
     },
     {
-      "title": "Which sample is closer to A?",
-      "body": "Compare the two numbers within each row. Each rule has its own scale.\nManhattan favours C. The straight line favours B. Pearson favours C because A and B have opposite profile shapes.",
+      "title": "Which spectrum is closer to P?",
+      "body": "Keep the three spectra fixed. Channel 3 reads 4 for P, Q and R.\nManhattan favours R, while Euclidean distance favours Q. Only the distance rule changes.",
       "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
       "takeaway": "",
-      "stepKey": "",
+      "stepKey": "spectra",
       "section": "Distances",
       "visual": "distance-comparison",
-      "notes": "30–35 min. Compare rankings within rows. Ask why the signal profiles give different neighbours. Return to the water samples and identify which concentration gap dominates the Euclidean distance.",
+      "notes": "30–35 min. First change only the distance rule for P, Q and R. Then switch to a different data set, water samples A, B and C. Finally keep the water data fixed and vary only the units. Mixed-unit raw distances show how the numerical scale weights each variable. Compare within each row.",
       "steps": [
         {
-          "body": "Now compare nitrate, chloride and sulfate in the water samples. All four rules put C closer to A.\nChloride differs by 24 mg/L between A and B, but only 9 mg/L between A and C. How much should that gap count?"
+          "title": "Back to the water samples. Is B or C closer to A?",
+          "body": "We switch from spectra P, Q and R to water samples A, B and C. Sulfate is a new measurement with values of 16, 18 and 17 mg/L.\nChloride differs by 24 mg/L for A–B and 9 mg/L for A–C. All four rules put C closer to A.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
+          "takeaway": "",
+          "stepKey": "water"
+        },
+        {
+          "title": "Can a change of units switch the nearest neighbour?",
+          "body": "Keep the same water samples. Converting all three columns to µg/L multiplies every Euclidean distance by 1,000.\nConvert only nitrate. Its gaps grow from 1 and 2 to 1,000 and 2,000. Squaring gives $1000^2$ times the weight.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
+          "takeaway": "Nitrate now dominates the sum of squares. B appears closer because its nitrate level is closer to A’s. The samples themselves have stayed the same.",
+          "stepKey": "units"
         }
       ],
       "category": "cd:InterpretationSlide",
@@ -270,13 +281,13 @@ export default {
     },
     {
       "title": "Scaling can change the order of distances",
-      "body": "Return to nitrate and chloride only. Which pair is closer, A–C or B–D? Change the chloride unit from mg/L to µg/L and compare the bars.\nNow autoscale both variables. Which pair is closer now?",
+      "body": "Use just nitrate and chloride for this plot. Which sample is closer to A, B or C?\nSwitch only nitrate to µg/L. Then autoscale both axes and compare the distances again.",
       "source": "",
       "takeaway": "",
       "stepKey": "",
       "section": "Distances",
       "visual": "scaling",
-      "notes": "46–48 min. B–D is closer than A–C with the raw values. Standardising both variables reverses that order. H–I remains the closest pair overall. Each axis fits the display independently, so read distances from the bars. Discuss when a feature deserves more weight.",
+      "notes": "46–48 min. With these two variables C is closer to A in mg/L. Expressing nitrate alone in µg/L gives B the smaller raw distance. After autoscaling, C is closer again. The plot rescales each axis, so use the bars to compare distances.",
       "category": "cd:ExplorationSlide",
       "categoryLabel": "Exploration",
       "route": "8",
@@ -493,7 +504,7 @@ export default {
   ],
   "signals": [
     {
-      "label": "A",
+      "label": "P",
       "values": [
         1.0,
         1.0,
@@ -501,7 +512,7 @@ export default {
       ]
     },
     {
-      "label": "B",
+      "label": "Q",
       "values": [
         5.0,
         5.0,
@@ -509,7 +520,7 @@ export default {
       ]
     },
     {
-      "label": "C",
+      "label": "R",
       "values": [
         7.0,
         1.0,

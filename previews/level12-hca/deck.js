@@ -1,7 +1,8 @@
 import katex from "./katex/katex.mjs";
 import lecture from "./lecture.js";
 import { createTeachingCategory } from "./teaching-category.mjs";
-import { closestPair, cutTree, euclidean, hierarchy, standardise } from "./hca.js";
+import { cutTree, euclidean, hierarchy, standardise } from "./hca.js";
+import { convertWaterUnits } from "./distances.js";
 import { distanceFigure, svgElement } from "./distance-figures.js";
 
 const deck = document.querySelector("#deck");
@@ -178,8 +179,9 @@ function waterOptions(mode) {
   if (mode === "standard") {
     return { x: [-2, 2], y: [-2, 2], xLabel: "Nitrate (z-score)", yLabel: "Chloride (z-score)" };
   }
-  return { x: [0, 30], xTicks: [0, 5, 10, 15, 20, 25, 30], y: [0, mode === "micro" ? 80000 : 80], xLabel: "Nitrate (mg/L)",
-    yLabel: mode === "micro" ? "Chloride (µg/L)" : "Chloride (mg/L)" };
+  const factor = mode === "micro" ? 1000 : 1;
+  return { x: [0, 30 * factor], xTicks: [0, 5, 10, 15, 20, 25, 30].map(x => x * factor), y: [0, 80],
+    xLabel: mode === "micro" ? "Nitrate (µg/L)" : "Nitrate (mg/L)", yLabel: "Chloride (mg/L)" };
 }
 
 // Supplemental charts read the same values as the main plot. CSS supplies both palettes.
@@ -233,7 +235,7 @@ function waterFigure(container, scaling, notes) {
   const figure = node("div", undefined, "figure");
   const status = node("p", undefined, "announce");
   if (scaling) {
-    choice(controls, "Distance input", [["raw", "mg/L for both"], ["micro", "Chloride in µg/L"],
+    choice(controls, "Distance input", [["raw", "mg/L for both"], ["micro", "Nitrate in µg/L"],
       ["standard", "Both features standardised"]], "raw", update);
     container.append(controls);
   }
@@ -246,20 +248,24 @@ function waterFigure(container, scaling, notes) {
   function update(mode = currentMode) {
     currentMode = mode;
     const points = mode === "standard" ? waterZ : mode === "micro" ? water.map(sample => ({
-      ...sample, values: [sample.values[0], 1000 * sample.values[1]],
+      ...sample, values: convertWaterUnits(sample.values, mode),
     })) : water;
-    const pair = closestPair(points);
-    const groupColors = scaling ? new Map([...pair.label].map(label => [label, colors[1]])) : new Map(water.map(sample => [
+    const values = new Map(points.map(sample => [sample.label, sample.values]));
+    const ab = euclidean(values.get("A"), values.get("B"));
+    const ac = euclidean(values.get("A"), values.get("C"));
+    const nearer = ab < ac ? "B" : "C";
+    const groupColors = scaling ? new Map([["A", colors[0]], [nearer, colors[1]]]) : new Map(water.map(sample => [
       sample.label, sample === reference ? colors[1] : comparisonSamples.includes(sample) ? colors[0] : muted,
     ]));
     scatter(plot, points, {...waterOptions(mode), groupColors, focus: scaling ? undefined : reference,
       offsets: {B: [-14, 6], D: [-10, 6], F: [9, 12], G: [-10, 7], H: [-8, -8], I: [9, 13], J: [9, -5]}});
     if (!scaling) return;
     bars?.remove();
-    const values = new Map(points.map(sample => [sample.label, sample.values]));
-    bars = comparisonBars(notes, "Distances on the current scale", ["AC", "BD", "HI"].map(([left, right]) =>
-      [left + "–" + right, euclidean(values.get(left), values.get(right)), left + right === pair.label ? 1 : 0]));
-    status.textContent = `Closest pair by Euclidean distance: ${pair.label} (${format(pair.distance)}).`;
+    bars = comparisonBars(notes, "Euclidean distances from A", [["A–B", ab, ab < ac ? 1 : 0], ["A–C", ac, ac < ab ? 1 : 0]]);
+    const reason = mode === "micro" ? "The x-axis rescales with nitrate. The bars use nitrate gaps of 1,000 for B and 2,000 for C." :
+      mode === "standard" ? "Autoscaling cancels the unit conversion in each column." :
+        "The chloride gap is 24 mg/L to B and 9 mg/L to C.";
+    status.textContent = nearer + " is closer to A. " + reason;
   }
   update();
   return update;

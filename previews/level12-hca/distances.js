@@ -91,6 +91,14 @@ export function mahalanobis(x, y, S) {
   return Math.hypot(...z);
 }
 
+// Concentrations arrive in mg/L, with nitrate in the first column.
+export function convertWaterUnits(values, mode) {
+  if (mode === "raw") return values;
+  if (mode === "micro") return values.map((x, i) => i === 0 ? x * 1000 : x);
+  if (mode === "allMicro") return values.map(x => x * 1000);
+  throw new RangeError("Unknown concentration units.");
+}
+
 export function distanceRows([a, b, c]) {
   const measures = [
     ["manhattan", (x, y) => minkowski(x, y, 1)],
