@@ -84,50 +84,8 @@ export default {
       "position": 5
     },
     {
-      "title": "How do we compare two samples on several variables?",
-      "body": "Each point represents one sample. Read nitrate across the plot and chloride up the plot.\nCompare B with A, C and D. Which samples are closest to B on each axis?",
-      "source": "",
-      "takeaway": "",
-      "stepKey": "",
-      "section": "From samples to distances",
-      "visual": "water",
-      "notes": "16–18 min. Project the same ten samples onto two variables. Focus attention on B relative to A, C and D.",
-      "category": "cd:UseCaseSlide",
-      "categoryLabel": "Use-case introduction",
-      "route": "2",
-      "position": 6
-    },
-    {
-      "title": "How can distance describe similarity?",
-      "body": "A smaller distance means greater similarity. On nitrate alone, A and C tie as B’s nearest neighbours.\nInclude chloride and D is closest to B. The straight line combines both gaps into one distance.",
-      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
-      "takeaway": "",
-      "stepKey": "",
-      "section": "From samples to distances",
-      "visual": "similarity",
-      "notes": "18–21 min. Ask why A and C tie on nitrate alone and why D is closest when both features enter the straight-line distance. The rank describes closeness under this choice of variables, units and distance. Introduce distance rules next.",
-      "category": "cd:ExplorationSlide",
-      "categoryLabel": "Exploration",
-      "route": "similarity",
-      "position": 7
-    },
-    {
-      "title": "Three signal profiles. Is B or C closer to A?",
-      "body": "For this example, a spectrometer records three signals per sample. We will compare A with B and C.\nB differs from A by 4 on two channels. C differs by 6 on just one. Which change matters more?",
-      "source": "",
-      "takeaway": "Channel 3 has the same reading in all three samples. Channels 1 and 2 distinguish them.",
-      "stepKey": "",
-      "section": "Distances",
-      "visual": "metrics",
-      "notes": "21–22 min. These illustrative signals use the same units on all three channels. They are a separate example from the water samples. Keep all three channels for every rule. Ask for a prediction first.",
-      "category": "cd:UseCaseSlide",
-      "categoryLabel": "Use-case introduction",
-      "route": "3",
-      "position": 8
-    },
-    {
       "title": "Manhattan distance counts city blocks",
-      "body": "On a street grid, walk four blocks east and three north. You can turn at any intersection.\nEvery shortest route takes seven blocks. A step west or south adds a detour.",
+      "body": "A smaller distance means greater similarity. Imagine walking four blocks east and three north.\nEvery shortest route takes seven blocks. A step west or south adds a detour.",
       "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/mandis.htm",
       "takeaway": "The distance counts the blocks on a shortest route. Try the detour and count the extra steps.",
       "stepKey": "",
@@ -135,15 +93,15 @@ export default {
       "legend": "The two samples $x$ and $y$ each have $n$ measurements. Add the absolute gap on each axis. A negative step contributes its length.",
       "section": "Distances",
       "visual": "manhattan-rule",
-      "notes": "22–23 min. Trace both shortest routes, then reveal the detour. The shortest length stays seven even if someone walks nine. Assume equal blocks and no blocked streets.",
+      "notes": "16–20 min. Ask students to sketch two routes from A to B. Trace both shortest routes, then reveal the detour. The shortest length stays seven even if someone walks nine. Assume equal blocks and no blocked streets.",
       "category": "cd:DerivationSlide",
       "categoryLabel": "Derivation",
       "route": "manhattan",
-      "position": 9
+      "position": 6
     },
     {
       "title": "Manhattan distance puts C closer to A",
-      "body": "From A to B we add two gaps of 4. From A to C we have one gap of 6.\nThe third signal is 4 for all three samples, so its gap is zero.",
+      "body": "Now compare three spectrometer readings per sample. A and B differ by 4 on two channels. A and C differ by 6 on one.\nThe third signal is 4 for all three samples, so its gap is zero.",
       "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/mandis.htm",
       "takeaway": "A–B takes 8 steps. A–C takes 6. C is closer by 2 units.",
       "stepKey": "",
@@ -151,11 +109,11 @@ export default {
       "legend": "Each addend is the absolute difference between the two sample readings at the same channel.",
       "section": "Distances",
       "visual": "manhattan",
-      "notes": "23–24 min. Each grid step changes one signal by one unit. Ask students to trace the same two legs in the other order.",
+      "notes": "20–24 min. These three signal profiles are a separate example from the water samples. Allow time to calculate both distances. Each grid step changes one signal by one unit. Ask students to trace the same two legs in the other order.",
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "4",
-      "position": 10
+      "position": 7
     },
     {
       "title": "Euclidean distance follows the straight line",
@@ -171,7 +129,7 @@ export default {
       "category": "cd:DerivationSlide",
       "categoryLabel": "Derivation",
       "route": "euclidean",
-      "position": 11
+      "position": 8
     },
     {
       "title": "Euclidean distance puts B closer to A",
@@ -187,7 +145,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "5",
-      "position": 12
+      "position": 9
     },
     {
       "title": "Minkowski distance changes with the exponent",
@@ -203,7 +161,7 @@ export default {
       "category": "cd:DerivationSlide",
       "categoryLabel": "Derivation",
       "route": "minkowski",
-      "position": 13
+      "position": 10
     },
     {
       "title": "When does the nearest neighbour change?",
@@ -219,7 +177,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "6",
-      "position": 14
+      "position": 11
     },
     {
       "title": "Pearson correlation compares profile shapes",
@@ -235,7 +193,7 @@ export default {
       "category": "cd:DerivationSlide",
       "categoryLabel": "Derivation",
       "route": "pearson",
-      "position": 15
+      "position": 12
     },
     {
       "title": "After centring, A and B move in opposite directions",
@@ -251,7 +209,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "7",
-      "position": 16
+      "position": 13
     },
     {
       "title": "Mahalanobis distance accounts for joint variation",
@@ -267,7 +225,7 @@ export default {
       "category": "cd:DerivationSlide",
       "categoryLabel": "Derivation",
       "route": "mahalanobis",
-      "position": 17
+      "position": 14
     },
     {
       "title": "Where does the covariance matrix come from?",
@@ -357,7 +315,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "mahalanobis-example",
-      "position": 18
+      "position": 15
     },
     {
       "title": "Which sample is closer to A?",
@@ -376,7 +334,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "distance-comparison",
-      "position": 19
+      "position": 16
     },
     {
       "title": "Preprocessing starts with each measurement column",
@@ -430,7 +388,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "preprocessing",
-      "position": 20
+      "position": 17
     },
     {
       "title": "Scaling can change the order of distances",
@@ -444,7 +402,7 @@ export default {
       "category": "cd:ExplorationSlide",
       "categoryLabel": "Exploration",
       "route": "8",
-      "position": 21
+      "position": 18
     },
     {
       "title": "One distance for every pair of samples",
@@ -462,7 +420,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "distance-matrix",
-      "position": 22
+      "position": 19
     },
     {
       "title": "Data matrix. Samples by variables",
@@ -476,7 +434,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "sample-table",
-      "position": 23
+      "position": 20
     },
     {
       "title": "Data cube. Add a measurement round",
@@ -494,7 +452,7 @@ export default {
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "data-cube",
-      "position": 24
+      "position": 21
     },
     {
       "title": "Data tensor. Keep the axes that describe the object",
@@ -508,7 +466,7 @@ export default {
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "image-tensor",
-      "position": 25
+      "position": 22
     },
     {
       "title": "Start HCA with five samples",
@@ -522,7 +480,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "9",
-      "position": 26
+      "position": 23
     },
     {
       "title": "The first merge introduces a new question",
@@ -536,7 +494,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "10",
-      "position": 27
+      "position": 24
     },
     {
       "title": "Linkage defines the distance between two clusters",
@@ -550,7 +508,7 @@ export default {
       "category": "cd:DerivationSlide",
       "categoryLabel": "Derivation",
       "route": "11",
-      "position": 28
+      "position": 25
     },
     {
       "title": "Build the dendrogram one merge at a time",
@@ -564,7 +522,7 @@ export default {
       "category": "cd:ExplorationSlide",
       "categoryLabel": "Exploration",
       "route": "12",
-      "position": 29
+      "position": 26
     },
     {
       "title": "Predict the last complete-linkage height",
@@ -578,7 +536,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "13",
-      "position": 30
+      "position": 27
     },
     {
       "title": "A horizontal cut defines a partition",
@@ -592,7 +550,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "14",
-      "position": 31
+      "position": 28
     },
     {
       "title": "A higher cut keeps more merges",
@@ -606,7 +564,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "15",
-      "position": 32
+      "position": 29
     },
     {
       "title": "Read the tree by its branches",
@@ -620,7 +578,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "16",
-      "position": 33
+      "position": 30
     },
     {
       "title": "With two features, each sample is a point",
@@ -634,7 +592,7 @@ export default {
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "17",
-      "position": 34
+      "position": 31
     },
     {
       "title": "What choices shaped the clustering?",
@@ -652,7 +610,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "18",
-      "position": 35
+      "position": 32
     }
   ],
   "signals": [
