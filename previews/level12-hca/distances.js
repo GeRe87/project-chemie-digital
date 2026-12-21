@@ -11,12 +11,36 @@ export function dot(x, y) {
   return x.reduce((sum, value, i) => sum + value * y[i], 0);
 }
 
-export function center(x) {
+function centeredStats(x) {
   checkVectors([x], x.length);
   // Shift first so a constant channel or profile centres to exactly zero.
   const offsets = x.map(value => value - x[0]);
   const mean = offsets.reduce((sum, value) => sum + value, 0) / x.length;
-  return offsets.map(value => value - mean);
+  return {mean: x[0] + mean, centered: offsets.map(value => value - mean)};
+}
+
+export function center(x) {
+  return centeredStats(x).centered;
+}
+
+// Preprocessing works down each column, unlike Pearson's within-profile centring.
+export function preprocess(rows, mode) {
+  if (!["raw", "centred", "scaled", "auto"].includes(mode)) {
+    throw new RangeError("Unknown preprocessing mode.");
+  }
+  if (rows.length < 2) throw new RangeError("Sample SD requires at least two rows.");
+  checkVectors(rows, rows[0].length);
+  const columns = rows[0].map((_, j) => centeredStats(rows.map(row => row[j])));
+  const means = columns.map(column => column.mean);
+  const sds = columns.map(({centered}) => Math.sqrt(dot(centered, centered) / (rows.length - 1)));
+  const subtract = mode === "centred" || mode === "auto";
+  const divide = mode === "scaled" || mode === "auto";
+  if (divide && sds.includes(0)) throw new RangeError("Cannot scale a constant column (SD = 0).");
+  const values = rows.map((row, i) => row.map((value, j) => {
+    const reading = subtract ? columns[j].centered[i] : value;
+    return divide ? reading / sds[j] : reading;
+  }));
+  return {values, means, sds};
 }
 
 export function cosineDistance(x, y) {
@@ -72,7 +96,6 @@ export function distanceRows([a, b, c], S) {
     ["manhattan", (x, y) => minkowski(x, y, 1)],
     ["euclidean", euclidean],
     ["minkowski", (x, y) => minkowski(x, y, 3)],
-    ["cosine", cosineDistance],
     ["pearson", pearsonDistance],
     ["mahalanobis", (x, y) => mahalanobis(x, y, S)],
   ];

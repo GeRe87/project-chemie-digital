@@ -749,13 +749,15 @@ function hcaFigure(container, type) {
 }
 
 const hcaVisuals = new Set(["start", "first", "linkage", "build", "last", "cut3", "cut5", "rotation", "transfer"]);
-const metricVisuals = new Set(["metrics", "manhattan", "euclidean", "minkowski", "cosine",
+const metricVisuals = new Set(["metrics", "manhattan", "euclidean", "minkowski", "preprocessing",
   "profiles", "mahalanobis", "distance-comparison"]);
 
-function render(index, secondStage) {
+function render(index, step) {
   plotObserver?.disconnect();
   plotObserver = undefined;
-  const entry = lecture.slides[index];
+  const slideData = lecture.slides[index];
+  const stepCount = lastStep(index) + 1;
+  const entry = {...slideData, ...slideData.steps?.[step - 1], step, stepCount};
   const slide = node("article", undefined, `slide ${entry.visual}`);
   const title = node("h1", entry.title);
   title.tabIndex = -1;
@@ -767,7 +769,7 @@ function render(index, secondStage) {
     const content = node("div", undefined, hcaVisuals.has(entry.visual) ? "content hca" : "content");
     const prose = node("div", undefined, "lead prose");
     const points = node("ul", undefined, "teaching-points");
-    for (const line of (secondStage ? entry.nextBody : entry.body).split("\n")) {
+    for (const line of entry.body.split("\n")) {
       const item = node("li");
       const marker = node("span", undefined, "teaching-point-marker");
       marker.setAttribute("aria-hidden", "true");
@@ -805,9 +807,9 @@ function render(index, secondStage) {
     }
     if (type.endsWith("-rule") || metricVisuals.has(type)) {
       slide.classList.add("distance-lesson");
-      distanceFigure(entry, visual, notes, lecture, secondStage, teachingTable, appendMathText);
+      distanceFigure(entry, visual, notes, lecture, teachingTable, appendMathText);
     }
-    else if (["nitrate", "seven-features", "sample-table"].includes(type)) sampleTableFigure(visual, type, secondStage);
+    else if (["nitrate", "seven-features", "sample-table"].includes(type)) sampleTableFigure(visual, type, step === 1);
     else if (type === "anova") nitrateAnovaFigure(visual);
     else if (type === "tukey") redraw = nitrateTukeyFigure(visual, notes);
     else if (type === "distance-matrix") waterDistanceMatrixFigure(visual);
@@ -820,7 +822,9 @@ function render(index, secondStage) {
     else if (type === "water" || type === "scaling") redraw = waterFigure(visual, type === "scaling", notes);
     else if (hcaVisuals.has(type)) redraw = hcaFigure(visual, type);
 
-    if (visual.querySelector(":scope > .figure:not(.number-line) > :is(canvas, img, .distance-graphic)")) {
+    if (visual.classList.contains("worked-panel")) {
+      content.dataset.compositionProfile = "worked-tables";
+    } else if (visual.querySelector(":scope > .figure:not(.number-line) > :is(canvas, img, .distance-graphic)")) {
       content.dataset.compositionProfile = "info-visual";
     } else if (notes.childElementCount > 1) {
       content.dataset.compositionProfile = "illustrated-table";
@@ -828,7 +832,7 @@ function render(index, secondStage) {
     content.append(notes.childElementCount > 1 ? notes : prose, visual);
     slide.append(content);
     if (entry.source) {
-      const label = new URL(entry.source).pathname.includes("/handbook/") ? "NIST/SEMATECH Handbook" : "NIST Dataplot";
+      const label = /\/(handbook|pmc)\//.test(new URL(entry.source).pathname) ? "NIST/SEMATECH Handbook" : "NIST Dataplot";
       const source = node("a", label + " ↗", "reference-link");
       source.href = entry.source;
       source.target = "_blank";
@@ -839,37 +843,40 @@ function render(index, secondStage) {
     }
   }
   deck.replaceChildren(slide);
-  previous.disabled = index === 0 && !secondStage;
-  next.disabled = index === lecture.slides.length - 1 && (!entry.nextBody || secondStage);
-  const stageLabel = entry.nextBody ? `, step ${secondStage ? 2 : 1} of 2` : "";
+  previous.disabled = index === 0 && step === 0;
+  next.disabled = index === lecture.slides.length - 1 && step === lastStep(index);
+  const stageLabel = stepCount > 1 ? `, step ${step + 1} of ${stepCount}` : "";
   counter.textContent = `Slide ${index + 1} of ${lecture.slides.length}${stageLabel}`;
-  progress.style.setProperty("--progress", `${100 * (index + 1) / lecture.slides.length}%`);
+  progress.style.setProperty("--progress", `${100 * (index + (step + 1) / stepCount) / lecture.slides.length}%`);
   window.scrollTo(0, 0);
 }
 
 let current = 0;
-let secondStage = false;
+let currentStep = 0;
+const lastStep = index => lecture.slides[index].steps?.length ?? 0;
 function readHash() {
-  const [route, step] = location.hash.slice(1).split("/");
-  current = Math.max(0, lecture.slides.findIndex(slide => slide.route === route));
-  secondStage = Boolean(lecture.slides[current].nextBody && step === "2");
-  render(current, secondStage);
+  const [route, rawStep] = location.hash.slice(1).split("/");
+  // Old bookmarks for the retired direction comparison lead to the profile lesson.
+  const key = route === "cosine" || route === "cosine-example" ? "pearson" : route;
+  current = Math.max(0, lecture.slides.findIndex(slide => slide.route === key));
+  const step = Number(rawStep) - 1;
+  currentStep = Number.isInteger(step) && step > 0 && step <= lastStep(current) ? step : 0;
+  render(current, currentStep);
 }
 function go(index) {
   const back = index < current;
-  const entry = lecture.slides[current];
-  if (entry.nextBody && (back ? secondStage : !secondStage)) {
-    location.hash = entry.route + (back ? "" : "/2");
-  } else if (lecture.slides[index]) {
-    const target = lecture.slides[index];
-    location.hash = target.route + (back && target.nextBody ? "/2" : "");
-  }
+  const candidate = currentStep + (back ? -1 : 1);
+  const within = candidate >= 0 && candidate <= lastStep(current);
+  const target = within ? current : index;
+  if (!lecture.slides[target]) return;
+  const step = within ? candidate : back ? lastStep(target) : 0;
+  location.hash = lecture.slides[target].route + (step ? "/" + (step + 1) : "");
 }
 previous.addEventListener("click", () => go(current - 1));
 next.addEventListener("click", () => go(current + 1));
 window.addEventListener("hashchange", readHash);
 document.addEventListener("keydown", event => {
-  if (event.ctrlKey || event.altKey || event.metaKey || event.target.closest("input, select, button:not(#back, #forward, .distance-switches button), summary, a")) return;
+  if (event.ctrlKey || event.altKey || event.metaKey || event.target.closest("input, select, button:not(#back, #forward, .distance-switches button, .cov-cell), summary, a")) return;
   if (event.key === " " && event.target.closest("button")) return;
   if (["ArrowRight", "PageDown", " "].includes(event.key)) { event.preventDefault(); go(current + 1); }
   if (["ArrowLeft", "PageUp"].includes(event.key)) { event.preventDefault(); go(current - 1); }

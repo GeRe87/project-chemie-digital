@@ -1,5 +1,5 @@
-import {minkowski} from "./hca.js";
-import {center, cosineDistance, covariance, distanceRows, mahalanobis} from "./distances.js";
+import {euclidean, minkowski} from "./hca.js";
+import {center, covariance, distanceRows, dot as innerProduct, mahalanobis, preprocess} from "./distances.js";
 
 // The same viewBox and graph colours are used for geometry and measured profiles.
 const ink = "var(--pcd-chart-text)";
@@ -284,56 +284,6 @@ function exponents(panel, [a, b, c]) {
   slider.oninput();
 }
 
-function angleArc(svg, origin, radius, degrees, shade) {
-  const pts = Array.from({length: 61}, (_, i) => offset(origin, radius, degrees * i / 60));
-  svgElement(svg, "polygon", {points: [origin, ...pts].join(" "), fill: shade, "fill-opacity": .11});
-  line(svg, pts, shade, 2.5);
-}
-
-function cosineRule(panel) {
-  const svg = graphic(panel, "The angle of two vectors determines cosine distance.");
-  switches(panel, "Vector angle", ["Same direction", "45° apart", "At right angles"], 1, i => {
-    const angle = i * 45, origin = [170, 366];
-    svg.replaceChildren();
-    const y = offset(origin, 298, angle);
-    if (angle) {
-      angleArc(svg, origin, 98, angle, gold);
-      label(svg, ...offset(origin, 142, angle / 2), angle + "°", gold, 25);
-    }
-    const distance = num(1 - Math.cos(rad(angle)), 3);
-    arrow(svg, origin, offset(origin, 424, 0), red, 5);
-    arrow(svg, origin, y, teal, 5);
-    dot(svg, origin, ink, 7);
-    label(svg, 146, 397, "0", ink, 22);
-    label(svg, 603, 397, "x", red, 28);
-    label(svg, y[0] + (angle ? 12 : 0), y[1] - 16, "y", teal, 28);
-    label(svg, 565, 100, "cos θ = " + num(Math.cos(rad(angle)), 3), ink, 23);
-    label(svg, 565, 143, "d = " + distance, teal, 29);
-    svg.setAttribute("aria-label", angle + " degrees apart. Cosine distance " + distance + ".");
-  });
-}
-
-function cosinePairs(panel, [a, b, c]) {
-  const svg = graphic(panel, "Cosine compares two angles from A. Both pairs are drawn using unit vectors in their own plane.");
-  [b, c].forEach((value, i) => {
-    const ox = 64 + 354 * i, origin = [ox, 313];
-    const distance = cosineDistance(a, value);
-    const angle = Math.acos(1 - distance) * 180 / Math.PI;
-    const name = i ? "C" : "B", color = i ? red : teal;
-    label(svg, ox + 121, 55, "A–" + name, color, 28);
-    angleArc(svg, origin, 76, angle, color);
-    arrow(svg, origin, offset(origin, 244, 0), ink, 4.5);
-    arrow(svg, origin, offset(origin, 244, angle), color, 4.5);
-    dot(svg, origin, ink, 6);
-    label(svg, ox + 245, 344, "A", ink, 24);
-    const tip = offset(origin, 244, angle);
-    label(svg, tip[0] + 16, tip[1] - 9, name, color, 24);
-    label(svg, ...offset(origin, 140, angle / 2), angle.toFixed(1) + "°", color, 22);
-    label(svg, ox + 121, 404, "d = " + num(distance, 3), color, 26);
-  });
-  line(svg, [[370, 32], [370, 424]], grid, 2);
-}
-
 function traces(panel, values, rule, intro) {
   const svg = graphic(panel, "Signal profiles at successive wavelength channels.");
   const base = rule ? [[1, 3, 2, 4], [4, 6, 5, 7]] : values;
@@ -417,7 +367,7 @@ function addRow(table, name, cells) {
 
 const names = {
   manhattan: "Manhattan", euclidean: "Euclidean", minkowski: "Minkowski (p = 3)",
-  cosine: "Cosine (1 − cos θ)", pearson: "Pearson (1 − r)", mahalanobis: "Mahalanobis"
+  pearson: "Pearson (1 − r)", mahalanobis: "Mahalanobis"
 };
 
 function comparison(panel, rows, water, table) {
@@ -433,22 +383,215 @@ function comparison(panel, rows, water, table) {
   panel.append(results);
 }
 
+const analytes = ["Sample", "NO₃⁻", "Cl⁻", "SO₄²⁻"];
+const channels = ["Sample", "1", "2", "3"];
+const fmt = values => values.map(value => num(value, 3));
+const totals = rows => rows[0].map((_, j) => rows.reduce((sum, row) => sum + row[j], 0));
+
+function sourceTable(table, notes, title, labels, samples, values) {
+  const source = table(title, labels);
+  source.classList.add("signal-table");
+  values.forEach((v, i) => addRow(source, samples[i].label, fmt(v)));
+  notes.append(source);
+  return source;
+}
+
+function covarianceTable(table, panel, title, matrix) {
+  const view = table(title, ["Channel", "1", "2", "3"]);
+  matrix.forEach((row, i) => addRow(view, i + 1, fmt(row)));
+  panel.append(view);
+  return view;
+}
+
+// Trace each covariance to the same five deviations used in the previous step.
+function traceCovariance(view, panel, source, deviations, writeMath) {
+  const detail = document.createElement("div");
+  detail.className = "cov-detail";
+  detail.setAttribute("aria-live", "polite");
+  panel.append(detail);
+  const buttons = [];
+  function select(i, j) {
+    for (const cell of buttons) {
+      cell.button.setAttribute("aria-pressed", cell.row === i && cell.col === j);
+    }
+    for (const row of source.tBodies[0].rows) {
+      for (const [k, cell] of [...row.cells].slice(1).entries()) {
+        cell.classList.toggle("minimum", k === i || k === j);
+      }
+    }
+    const products = deviations.map(row => row[i] * row[j]);
+    const sum = products.reduce((a, b) => a + b, 0);
+    const n = deviations.length - 1;
+    const terms = products.map(x => x < 0 ? "(" + x + ")" : x).join("+");
+    const symbol = "s_{" + (i + 1) + (j + 1) + "}";
+    const z = ["u", "v", "w"];
+    const product = i === j ? z[i] + "^2" : z[i] + " \\times " + z[j];
+    detail.replaceChildren();
+    writeMath(detail, "Products $" + product + "$ for R1 to R5\n$" + symbol + "= \\dfrac{" + terms +
+      "}{" + n + "}=\\dfrac{" + sum + "}{" + n + "}=" + num(sum / n) + "$");
+  }
+  for (const [i, row] of [...view.tBodies[0].rows].entries()) {
+    for (const [j, cell] of [...row.cells].slice(1).entries()) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "cov-cell";
+      button.textContent = cell.textContent;
+      button.setAttribute("aria-label", "Row " + (i + 1) + ", column " + (j + 1) + ", value " + cell.textContent);
+      button.addEventListener("click", () => select(i, j));
+      cell.replaceChildren(button);
+      buttons.push({row: i, col: j, button});
+    }
+  }
+  select(0, 1);
+}
+
+function mahalanobisStages(entry, panel, notes, lecture, table, writeMath, S) {
+  const key = entry.stepKey;
+  const title = text => (entry.step + 1) + "/" + entry.stepCount + "   " + text;
+  const refs = lecture.referenceSignals;
+  const {values: deviations, means} = preprocess(refs, "centred");
+  if (["reference", "deviations", "products"].includes(key)) {
+    const raw = key === "reference";
+    const products = key === "products";
+    const rows = raw ? refs : products ? deviations.map(([u, v]) => [u, v, u * u, u * v, v * v]) : deviations;
+    const heading = raw ? "Reference readings by channel (a.u.)" :
+      products ? "Paired products for channels 1 and 2" : "Centred reference readings";
+    const labels = raw ? channels : products ? ["Sample", "u", "v", "u²", "uv", "v²"] : ["Sample", "u", "v", "w"];
+    const view = table(title(heading), labels);
+    rows.forEach((values, i) => {
+      const row = addRow(view, "R" + (i + 1), fmt(values));
+      if (products) row.cells[4].classList.add("minimum");
+      else if (i === 0 && !raw) row.classList.add("selected-sample");
+    });
+    addRow(view, raw ? "Mean" : "Sum", fmt(raw ? means : totals(rows))).classList.add("selected-sample");
+    panel.append(view);
+    return;
+  }
+  if (key === "covariance") {
+    const view = covarianceTable(table, panel, title("Sample covariance S"), S);
+    const source = table("Centred reference readings", ["Sample", "u", "v", "w"]);
+    source.classList.add("signal-table");
+    deviations.forEach((row, i) => addRow(source, "R" + (i + 1), fmt(row)));
+    notes.append(source);
+    traceCovariance(view, panel, source, deviations, writeMath);
+    return;
+  }
+
+  // This example has a 2 × 2 block and an independent third coordinate.
+  // The general distance routine uses a linear solve, without an explicit inverse.
+  const [[a, b], [, c], [off1, off2, v]] = S;
+  const det = a * c - b * b;
+  if (off1 || off2 || !det || !v) throw new Error("The worked inverse requires a nonsingular block diagonal S.");
+  const weights = [[c, -b, 0], [-b, a, 0], [0, 0, det / v]];
+  if (key === "inverse") {
+    covarianceTable(table, panel, title("Sample covariance S"), S);
+    const inverse = covarianceTable(table, panel, "Inverse S⁻¹", weights.map(row => row.map(x => x / det)));
+    weights.forEach((row, i) => row.forEach((value, j) => {
+      const cell = inverse.tBodies[0].rows[i].cells[j + 1];
+      if (i < 2 && j < 2) {
+        cell.textContent = value + "/" + det;
+        if (i !== j) cell.classList.add("minimum");
+      }
+    }));
+    return;
+  }
+  const profiles = lecture.signals.map(s => s.values);
+  const contrast = key === "contrast";
+  const delta = profiles[contrast ? 2 : 1].map((x, i) => x - profiles[0][i]);
+  const products = weights.map(row => innerProduct(row, delta));
+  const q = products.map(x => x / det);
+  const contributions = delta.map((d, i) => d * q[i]);
+  if (key === "weight") {
+    sourceTable(table, notes, "Signal by channel (a.u.)", channels, lecture.signals, profiles);
+    const view = table(title("Weight the gaps from A to B"), ["Row", "Row of S⁻¹ times Δ", "Weight qᵢ"]);
+    weights.forEach((row, i) => {
+      const terms = row.map((x, j) => (x < 0 ? "−" + Math.abs(x) : x) + " × " + delta[j]);
+      const expression = i === 2 ? "0 × " + delta[0] + " + 0 × " + delta[1] + " + " + num(1 / v) + " × " + delta[2] :
+        "(" + terms.join(" + ").replaceAll("+ −", "− ") + ") / " + det;
+      addRow(view, i + 1, [expression, num(q[i], 3)]).cells[2].classList.add("minimum");
+    });
+    panel.append(view);
+    return;
+  }
+  const view = table(title(contrast ? "A to C" : "A to B"),
+    contrast ? ["Channel", "Gap Δᵢ", "qᵢ", "Δᵢ × qᵢ"] : ["Channel", "Gap Δᵢ", "Weight qᵢ", "Δᵢ × qᵢ"]);
+  delta.forEach((x, i) => {
+    const weight = contrast && i < 2 ? products[i] + "/" + det + " = " + num(q[i], 3) : num(q[i], 3);
+    addRow(view, i + 1, [x, weight, num(contributions[i], 3)]);
+  });
+  addRow(view, "Sum", ["", "", num(innerProduct(delta, q), 3)]).classList.add("selected-sample");
+  panel.append(view);
+}
+
+const prepLabels = {raw: "Raw", centred: "Centred", scaled: "Scaled", auto: "Autoscaled"};
+
+function preprocessingStages(entry, panel, notes, lecture, table) {
+  const raw = lecture.water.map(row => row.values.slice(0, 3));
+  const key = entry.stepKey;
+  const heading = (entry.step + 1) + "/" + entry.stepCount + "   ";
+  if (key === "rank") {
+    sourceTable(table, notes, "Concentrations (mg/L)", analytes, lecture.water.slice(1, 4), raw.slice(1, 4));
+    const view = table(heading + "Euclidean distance from B", ["Data", "B–C", "B–D", "Closer to B"]);
+    for (const [mode, label] of Object.entries(prepLabels)) {
+      const [, b, c, d] = preprocess(raw, mode).values;
+      const bc = euclidean(b, c), bd = euclidean(b, d);
+      const row = addRow(view, label, [num(bc, 3), num(bd, 3), bc < bd ? "C" : "D"]);
+      row.cells[bc < bd ? 1 : 2].classList.add("minimum");
+      row.cells[3].classList.add("minimum");
+    }
+    panel.append(view);
+    return;
+  }
+  const {values, means, sds} = preprocess(raw, key);
+  if (key === "raw") {
+    const view = table(heading + "Ten water samples (mg/L)", analytes);
+    raw.forEach((row, i) => addRow(view, lecture.water[i].label, row));
+    view.tBodies[0].rows[0].cells[1].classList.add("minimum");
+    for (const [label, numbers] of [["Mean", means], ["SD", sds]]) {
+      addRow(view, label, numbers.map(x => num(x))).classList.add("selected-sample");
+    }
+    panel.append(view);
+    return;
+  }
+  const sampleTable = sourceTable(table, notes, prepLabels[key] + " readings", analytes, lecture.water, values.slice(0, 3));
+  sampleTable.tBodies[0].rows[0].cells[1].classList.add("minimum");
+  const baseline = distanceRows(raw, covariance(raw));
+  const transformed = distanceRows(values, covariance(values));
+  const label = prepLabels[key];
+  const view = table(heading + "Highlighted distances changed from the raw values", ["Rule", "A–B raw", "A–B " + label.toLowerCase(), "A–C raw", "A–C " + label.toLowerCase()]);
+  view.classList.add("preprocessing-results");
+  transformed.forEach(({key, ab, ac}, i) => {
+    const original = baseline[i];
+    const row = addRow(view, names[key], fmt([original.ab, ab, original.ac, ac]));
+    if (Math.abs(ab - original.ab) > 1e-8) row.cells[2].classList.add("minimum");
+    if (Math.abs(ac - original.ac) > 1e-8) row.cells[4].classList.add("minimum");
+  });
+  panel.append(view);
+}
+
 // The lecture data are authored once in TriG. The chart and the final rows
 // always read the same three vectors, including their third channel.
-export function distanceFigure(entry, panel, notes, lecture, secondStage, table, writeMath) {
+export function distanceFigure(entry, panel, notes, lecture, table, writeMath) {
   const type = entry.visual;
-  const water = type === "distance-comparison" && secondStage;
+  const water = type === "distance-comparison" && entry.step === 1;
   const samples = water ? lecture.water : lecture.signals;
   const values = samples.map(s => s.values.slice(0, 3));
-  const matrix = water ? covariance(values) : lecture.referenceCovariance;
+  const matrix = covariance(water ? values : lecture.referenceSignals);
   const profiles = values.slice(0, 3);
-  const worked = !type.endsWith("-rule");
-  if (worked) {
-    const source = table(water ? "Concentrations (mg/L)" : "Signal by channel (a.u.)",
-      water ? ["Sample", "NO₃⁻", "Cl⁻", "SO₄²⁻"] : ["Sample", "1", "2", "3"]);
-    source.classList.add("signal-table");
-    profiles.forEach((v, i) => addRow(source, samples[i].label, v));
-    notes.append(source);
+  if ((type === "mahalanobis" && entry.stepKey !== "result") || type === "preprocessing") {
+    panel.classList.add("worked-panel");
+    panel.dataset.step = entry.stepKey;
+    if (type === "preprocessing") preprocessingStages(entry, panel, notes, lecture, table);
+    else mahalanobisStages(entry, panel, notes, lecture, table, writeMath, matrix);
+    const status = document.createElement("div");
+    status.className = "announce";
+    writeMath(status, entry.takeaway);
+    panel.append(status);
+    return;
+  }
+  if (!type.endsWith("-rule")) {
+    const title = type === "mahalanobis" ? "9/9   Signal by channel (a.u.)" : "Signal by channel (a.u.)";
+    sourceTable(table, notes, water ? "Concentrations (mg/L)" : title, water ? analytes : channels, samples, profiles);
   }
   if (type === "distance-comparison") {
     comparison(panel, distanceRows(profiles, matrix), water, table);
@@ -466,8 +609,6 @@ export function distanceFigure(entry, panel, notes, lecture, secondStage, table,
     case "manhattan": case "euclidean": samplePaths(panel, profiles, type === "manhattan"); break;
     case "minkowski-rule": contours(panel); break;
     case "minkowski": exponents(panel, profiles); break;
-    case "cosine-rule": cosineRule(panel); break;
-    case "cosine": cosinePairs(panel, profiles); break;
     case "pearson-rule": case "profiles": traces(panel, profiles, type === "pearson-rule", false); break;
     case "mahalanobis-rule": case "mahalanobis": ellipses(panel, profiles, matrix, type === "mahalanobis-rule"); break;
     default: throw new Error("Missing distance graphic for " + type);
