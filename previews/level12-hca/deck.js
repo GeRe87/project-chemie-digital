@@ -1,7 +1,8 @@
 import katex from "./katex/katex.mjs";
 import lecture from "./lecture.js";
 import { createTeachingCategory } from "./teaching-category.mjs";
-import { closestPair, cutTree, euclidean, hierarchy, minkowski, standardise } from "./hca.js";
+import { closestPair, cutTree, euclidean, hierarchy, standardise } from "./hca.js";
+import { distanceFigure, svgElement } from "./distance-figures.js";
 
 const deck = document.querySelector("#deck");
 const previous = document.querySelector("#back");
@@ -44,10 +45,6 @@ const waterZ = standardise(water);
 const comparisonSamples = water.slice(0, 4);
 const reference = comparisonSamples.find(sample => sample.label === "B");
 const gapsFromB = sample => sample.values.map((value, i) => Math.abs(value - reference.values[i]));
-const pairSamples = [
-  {label: "A", values: [0, 0]}, {label: "B", values: [4, 4]}, {label: "C", values: [6, 0]},
-];
-
 function node(tag, value, css) {
   const element = document.createElement(tag);
   if (value !== undefined) element.textContent = value;
@@ -167,11 +164,6 @@ function scatter(plot, points, options) {
   segment(c, [[margin, 25], [margin, h - margin], [w - 24, h - margin]], muted, 1.5);
   text(c, options.xLabel, (w + margin) / 2, h - 9, {align: "center", size: 14});
   text(c, options.yLabel, margin, 17, {size: 14});
-  if (options.route) {
-    const { end, metric } = options.route;
-    const points = metric === "manhattan" ? [[0, 0], [end[0], 0], end] : [[0, 0], end];
-    segment(c, points.map(([a, b]) => [x(a), y(b)]), colors[1], 3, metric === "minkowski" ? [5, 5] : []);
-  }
   for (const sample of points) {
     const [a, b] = sample.values;
     const color = options.groupColors?.get(sample.label) ?? colors[0];
@@ -191,14 +183,6 @@ function waterOptions(mode) {
 }
 
 // Supplemental charts read the same values as the main plot. CSS supplies both palettes.
-function svgElement(parent, tag, attributes, value) {
-  const element = document.createElementNS("http://www.w3.org/2000/svg", tag);
-  for (const [key, val] of Object.entries(attributes)) element.setAttribute(key, val);
-  if (value !== undefined) element.textContent = value;
-  parent.append(element);
-  return element;
-}
-
 function supportChart(notes, description, height = 190) {
   return svgElement(notes, "svg", {
     class: "support-chart", viewBox: `0 0 360 ${height}`, role: "img", "aria-label": description,
@@ -242,80 +226,6 @@ function distanceTriangle(notes) {
   svgElement(chart, "text", {x: 260, y: 120}, `${dy} mg/L`);
   svgElement(chart, "text", {x: 141, y: 78, "text-anchor": "middle", "font-weight": 700,
     transform: `rotate(${-Math.atan2(dy, dx) * 180 / Math.PI} 141 98)`}, `${length} mg/L`);
-}
-
-function metricFigure(container, type, notes) {
-  const controls = node("div", undefined, "controls");
-  const figure = node("div", undefined, "figure");
-  const announcement = node("p", undefined, "announce");
-  announcement.setAttribute("aria-live", "polite");
-  container.append(controls, figure, announcement);
-  const plot = columnPlot(figure, "Coordinate plot with sample points A, B and C", 650, 410);
-  let metric = ["manhattan", "euclidean", "minkowski"].includes(type) ? type : "manhattan";
-  let power = type === "minkowski" ? 3 : 1;
-  let end = 1;
-  if (type === "metrics") {
-    choice(controls, "Route", [["manhattan", "Manhattan"], ["euclidean", "Euclidean"]], metric,
-      value => { metric = value; update(); });
-  }
-  choice(controls, "Pair", [["1", "A and B"], ["2", "A and C"]], "1",
-    value => { end = Number(value); update(); });
-  if (type === "minkowski") {
-    choice(controls, "Exponent p", [["1", "1"], ["2", "2"], ["3", "3"], ["5", "5"]], String(power),
-      value => { power = Number(value); update(); });
-  }
-  let bars;
-  function update() {
-    const p = metric === "manhattan" ? 1 : metric === "euclidean" ? 2 : power;
-    // Keep unit steps equally long on both axes at every aspect ratio.
-    const ratio = (plot.width - 76) / (plot.height - 77);
-    const xSpan = Math.max(7, 5 * ratio);
-    const ySpan = xSpan / ratio;
-    scatter(plot, pairSamples, {
-      x: [3 - xSpan / 2, 3 + xSpan / 2], y: [2 - ySpan / 2, 2 + ySpan / 2],
-      xTicks: [0, 1, 2, 3, 4, 5, 6], yTicks: [0, 1, 2, 3, 4],
-      xLabel: "Feature 1", yLabel: "Feature 2", offsets: {A: [-10, -8]},
-      route: { end: pairSamples[end].values, metric: p === 1 ? "manhattan" : p === 2 ? "euclidean" : "minkowski" },
-    });
-    const values = pairSamples.slice(1).map(sample => minkowski(pairSamples[0].values, sample.values, p));
-    bars?.remove();
-    bars = comparisonBars(notes, "Distance from A", [["A–B", values[0]], ["A–C", values[1]]]);
-    const difference = format(Math.abs(values[0] - values[1]));
-    announcement.textContent = (values[0] === values[1] ? "B and C are equally far from A."
-      : `${values[0] < values[1] ? "B" : "C"} is closer to A by ${difference} units.`)
-      + (p > 2 ? " The dashed line marks the selected pair." : "");
-  }
-  update();
-  return update;
-}
-
-function profileFigure(container, notes) {
-  const figure = node("div", undefined, "figure");
-  container.append(figure);
-  const plot = columnPlot(figure, "Four wavelength channels showing profiles A, B and C", 650, 400);
-  const profiles = [[1, 3, 2, 4], [2, 6, 4, 8], [4, 2, 3, 1]];
-  comparisonBars(notes, "Signal at channel 4", profiles.map((values, i) => ["ABC"[i], values[3]]));
-  function update() {
-    const {context: c, width: w, height: h} = plot;
-    const x = index => 62 + index * (w - 112) / 3;
-    const y = value => h - 58 - value * (h - 106) / 8;
-    c.clearRect(0, 0, w, h);
-    for (let n = 0; n <= 8; n += 2) {
-      segment(c, [[62, y(n)], [w - 26, y(n)]], grid, 1);
-      text(c, n, 49, y(n) + 4, {align: "right", size: 13});
-    }
-    profiles.forEach((values, i) => {
-      const points = values.map((value, j) => [x(j), y(value)]);
-      segment(c, points, colors[i], 3, i === 2 ? [6, 4] : []);
-      points.forEach(([a, b]) => dot(c, a, b, colors[i], 5));
-      text(c, ["A", "B", "C"][i], points[3][0] + 14, points[3][1] + 5, {color: colors[i]});
-    });
-    for (let i = 0; i < 4; i += 1) text(c, i + 1, x(i), h - 38, {align: "center", size: 13});
-    text(c, "Wavelength channel", w / 2, h - 11, {align: "center", size: 15});
-    text(c, "Signal (arbitrary units)", 62, 24, {size: 14});
-  }
-  update();
-  return update;
 }
 
 function waterFigure(container, scaling, notes) {
@@ -839,7 +749,8 @@ function hcaFigure(container, type) {
 }
 
 const hcaVisuals = new Set(["start", "first", "linkage", "build", "last", "cut3", "cut5", "rotation", "transfer"]);
-const metricVisuals = new Set(["metrics", "manhattan", "euclidean", "minkowski"]);
+const metricVisuals = new Set(["metrics", "manhattan", "euclidean", "minkowski", "cosine",
+  "profiles", "mahalanobis", "distance-comparison"]);
 
 function render(index, secondStage) {
   plotObserver?.disconnect();
@@ -892,7 +803,10 @@ function render(index, secondStage) {
         notes.append(illustration);
       }
     }
-    if (metricVisuals.has(type)) redraw = metricFigure(visual, type, notes);
+    if (type.endsWith("-rule") || metricVisuals.has(type)) {
+      slide.classList.add("distance-lesson");
+      distanceFigure(entry, visual, notes, lecture, secondStage, teachingTable, appendMathText);
+    }
     else if (["nitrate", "seven-features", "sample-table"].includes(type)) sampleTableFigure(visual, type, secondStage);
     else if (type === "anova") nitrateAnovaFigure(visual);
     else if (type === "tukey") redraw = nitrateTukeyFigure(visual, notes);
@@ -903,11 +817,10 @@ function render(index, secondStage) {
       distanceTriangle(notes);
       similarityFigure(visual);
     }
-    else if (type === "profiles") redraw = profileFigure(visual, notes);
     else if (type === "water" || type === "scaling") redraw = waterFigure(visual, type === "scaling", notes);
     else if (hcaVisuals.has(type)) redraw = hcaFigure(visual, type);
 
-    if (visual.querySelector(":scope > .figure:not(.number-line) > :is(canvas, img)")) {
+    if (visual.querySelector(":scope > .figure:not(.number-line) > :is(canvas, img, .distance-graphic)")) {
       content.dataset.compositionProfile = "info-visual";
     } else if (notes.childElementCount > 1) {
       content.dataset.compositionProfile = "illustrated-table";
@@ -956,7 +869,7 @@ previous.addEventListener("click", () => go(current - 1));
 next.addEventListener("click", () => go(current + 1));
 window.addEventListener("hashchange", readHash);
 document.addEventListener("keydown", event => {
-  if (event.ctrlKey || event.altKey || event.metaKey || event.target.closest("input, select, button:not(#back, #forward), summary, a")) return;
+  if (event.ctrlKey || event.altKey || event.metaKey || event.target.closest("input, select, button:not(#back, #forward, .distance-switches button), summary, a")) return;
   if (event.key === " " && event.target.closest("button")) return;
   if (["ArrowRight", "PageDown", " "].includes(event.key)) { event.preventDefault(); go(current + 1); }
   if (["ArrowLeft", "PageUp"].includes(event.key)) { event.preventDefault(); go(current - 1); }

@@ -149,6 +149,52 @@ button[aria-pressed="true"] { color: var(--pcd-accent-foreground); background: v
   padding: .5rem;
   min-width: 0;
 }
+.distance-lesson .content { grid-template-columns: minmax(0, 36fr) minmax(0, 64fr); gap: clamp(16px, 2.2vw, 40px); }
+.distance-lesson .prose .math-display { font-size: min(5.1cqi, 1.08em); }
+.distance-lesson:not(:has(.signal-table)) .prose .math-display {
+  font-size: min(6cqi, 1.3em);
+  border-bottom: 1px solid var(--pcd-border);
+  margin-bottom: .75em;
+}
+.distance-lesson.mahalanobis .prose .math-display { font-size: min(4.5cqi, .88em); }
+.distance-lesson .announce {
+  font-size: clamp(16px, min(1.42vw, 2.45vh), 26px);
+  line-height: 1.38;
+  white-space: pre-line;
+}
+.distance-graphic { display: block; width: 100%; font-family: Arial, Helvetica, sans-serif; }
+.distance-graphic .outlined { stroke: var(--pcd-chart-surface); stroke-width: 6px; paint-order: stroke; }
+.distance-lesson .distance-switches, .distance-lesson .power-control { font-size: clamp(16px, 1.26vw, 24px); }
+.distance-lesson .power-control { display: flex; font-weight: 700; }
+.distance-lesson .power-control input { flex: 1; min-width: 5rem; }
+.distance-lesson .power-control output { width: 3ch; }
+.distance-lesson .matrix.signal-table { table-layout: fixed; }
+.distance-lesson .signal-table thead th:first-child { width: 34%; }
+.distance-lesson .matrix.signal-table :is(td, th) { padding: .22em; font-size: clamp(.88rem, 1.42vw, 1.45rem); }
+.distance-lesson .distance-results :is(th,td) { font-size: clamp(1rem, 1.54vw, 1.6rem); }
+.distance-lesson .distance-results :is(th,td):first-child { text-align: left; padding-left: .72em; }
+.distance-lesson .distance-results thead th:last-child { width: 22%; }
+.distance-lesson .distance-results td:last-child { font-weight: 700; }
+@media (min-width: 851px) {
+  .distance-graphic { flex: 1 1 0; height: 0; min-height: 0; }
+  .distance-lesson .signal-table { flex: 1 0 auto; }
+  .distance-lesson .illustrated-notes .lead.prose { font-size: clamp(16px, min(1.52vw, 2.58vh), 28px); }
+  .distance-lesson .illustrated-notes:has(details[open]) > .signal-table { display: none; }
+  .distance-lesson .content:has(.distance-results) { align-content: stretch; grid-template-rows: auto 1fr auto; }
+}
+@media (min-width: 851px) and (max-width: 1000px) and (max-height: 660px) {
+  .water .content, .distance-matrix .content { grid-template-columns: minmax(0, 37fr) minmax(0, 63fr); }
+  .distance-matrix .illustrated-notes > img { max-height: 6rem; }
+  .distance-lesson.mahalanobis .illustrated-notes .lead.prose { font-size: 15px; padding: .5em; }
+  .slide .scene-references { margin-top: .5rem; }
+}
+@media (max-width: 850px) {
+  .distance-lesson .content { grid-template-columns: minmax(0, 1fr); }
+  .distance-lesson .figure { padding: .15rem; }
+  .distance-lesson .distance-results :is(th,td) { font-size: clamp(.8rem, 2.6vw, 1.2rem); padding-inline: .18rem; }
+  .distance-lesson .prose .math-display { font-size: min(5.1cqi, 1em); }
+  .distance-lesson .distance-switches button { font-size: .9rem; }
+}
 canvas { display: block; width: 100%; height: auto; }
 .diagram-grid { display: grid; grid-template-columns: minmax(10rem, 1fr) minmax(0, 1.3fr); gap: .65rem; align-items: start; }
 .transfer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

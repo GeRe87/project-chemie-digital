@@ -7,6 +7,7 @@ export default {
       "body": "Chemometrics and Statistics\n22 December 2026",
       "notes": "0–2 min. Recall the experimental design lecture. There we set the conditions in advance. Here the instrument gives us measurements for samples whose grouping is unknown.",
       "source": "",
+      "takeaway": "",
       "category": "cd:TitleSlide",
       "categoryLabel": "Title slide",
       "route": "1",
@@ -19,6 +20,7 @@ export default {
       "body": "Our task is to use cluster analysis to group ten water samples by similarity.\nStart with nitrate alone. Where do you see gaps between values?",
       "notes": "2–5 min. Show the table without site labels. Ask students to suggest three bands. These are illustrated data. Reveal the independently defined sites on the next slide.",
       "source": "",
+      "takeaway": "",
       "illustration": {
         "file": "river-sample.svg",
         "alt": "A capped bottle beside a river illustrates collecting a water sample for nitrate analysis."
@@ -35,6 +37,7 @@ export default {
       "body": "A t-test can compare two site means. Here we have three sampling sites defined before measuring nitrate.\nA one-way ANOVA tests whether at least one of the three site means differs.",
       "notes": "5–9 min. The sites are known beforehand and each row is an independent sample. Under the usual ANOVA assumptions, the large F and small p reject equal site means. Reveal the site memberships from the table row ranges.",
       "source": "https://www.itl.nist.gov/div898/handbook/ppc/section2/ppc231.htm",
+      "takeaway": "",
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "anova",
@@ -47,6 +50,7 @@ export default {
       "body": "Tukey–Kramer compares all three pairs of sites. Each simultaneous 95% interval stays clear of zero.\nAll three site means differ. Our next task is to find similar samples without supplying site labels.",
       "notes": "9–12 min. Remind students that ANOVA and Tukey test predefined groups. Inspect the zero line. Contrast testing site means with discovering groups.",
       "source": "https://itl.nist.gov/div898/handbook/prc/section4/prc471.htm",
+      "takeaway": "",
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "tukey",
@@ -59,6 +63,7 @@ export default {
       "body": "We measured nitrate in ten water samples. One variable per sample makes this a univariate data set.\nANOVA compared the mean nitrate concentrations at three known sites. Can we group the samples without the site labels?",
       "notes": "12–16 min. Expand the table from one to seven measurements. Show that samples can agree in nitrate but differ in another variable. Explain that jointly testing predefined groups is a different question from discovering groups.",
       "source": "",
+      "takeaway": "",
       "nextBody": "We now have seven measurements for each of the same ten samples. The data are multivariate.\nSeven separate ANOVAs would still need group labels. How can we measure similarity across all seven variables?",
       "illustration": {
         "file": "water-analysis.svg",
@@ -76,6 +81,7 @@ export default {
       "body": "Each point represents one sample. Read nitrate across the plot and chloride up the plot.\nCompare B with A, C and D. Which samples are closest to B on each axis?",
       "notes": "16–18 min. Project the same ten samples onto two variables. Focus attention on B relative to A, C and D.",
       "source": "",
+      "takeaway": "",
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "2",
@@ -88,98 +94,240 @@ export default {
       "body": "A smaller distance means greater similarity. On nitrate alone, A and C tie as B’s nearest neighbours.\nInclude chloride and D is closest to B. The straight line combines both gaps into one distance.",
       "notes": "18–21 min. Ask why A and C tie on nitrate alone and why D is closest when both features enter the straight-line distance. The rank describes closeness under this choice of variables, units and distance. Introduce distance rules next.",
       "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
+      "takeaway": "",
       "category": "cd:ExplorationSlide",
       "categoryLabel": "Exploration",
       "route": "similarity",
       "position": 7
     },
     {
-      "title": "A distance gives us a rule for comparing samples",
+      "title": "Three signal profiles. Is B or C closer to A?",
       "section": "Distances",
       "visual": "metrics",
-      "body": "Start with A and B. Travel along the axes, or take the straight route.\nUse the controls to compare both distances for the same pair.",
-      "notes": "21–23 min. Show both routes. Ask why the straight route is shorter here and when the two distances coincide.",
+      "body": "For this example, a spectrometer records three signals per sample. We will compare A with B and C.\nB differs from A by 4 on two channels. C differs by 6 on just one. Which change matters more?",
+      "notes": "21–22 min. These illustrative signals use the same units on all three channels. They are a separate example from the water samples. Keep all three channels for every rule. Ask for a prediction first.",
       "source": "",
-      "category": "cd:ExplorationSlide",
-      "categoryLabel": "Exploration",
+      "takeaway": "Channel 3 has the same reading in all three samples. Channels 1 and 2 distinguish them.",
+      "category": "cd:UseCaseSlide",
+      "categoryLabel": "Use-case introduction",
       "route": "3",
       "position": 8
     },
     {
-      "title": "Manhattan distance adds the absolute differences",
+      "title": "Manhattan distance counts city blocks",
       "section": "Distances",
-      "visual": "manhattan",
-      "body": "$A=(0,0)$ and $B=(4,4)$.\nWhich is closer to $A$ by this rule, $B$ or $C=(6,0)$?",
-      "notes": "23–25 min. Ask students to compute the distance from A to C before switching the selected pair. It is 6, so Manhattan places C closer.",
-      "source": "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/mandis.htm",
-      "formula": "\\lvert 4-0\\rvert + \\lvert 4-0\\rvert = 8",
-      "legend": "A, B and C denote sample points in a two-feature space. Each ordered pair gives the two feature values. Vertical bars mean absolute value. Coordinates are in illustrative feature units.",
-      "category": "cd:WorkedCalculationSlide",
-      "categoryLabel": "Worked calculation",
-      "route": "4",
+      "visual": "manhattan-rule",
+      "body": "On a street grid, walk four blocks east and three north. You can turn at any intersection.\nEvery shortest route takes seven blocks. A step west or south adds a detour.",
+      "notes": "22–23 min. Trace both shortest routes, then reveal the detour. The shortest length stays seven even if someone walks nine. Assume equal blocks and no blocked streets.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/mandis.htm",
+      "takeaway": "The distance counts the blocks on a shortest route. Try the detour and count the extra steps.",
+      "formula": "d_1(x,y)=\\sum_{i=1}^{n}|x_i-y_i|",
+      "legend": "The two samples $x$ and $y$ each have $n$ measurements. Add the absolute gap on each axis. A negative step contributes its length.",
+      "category": "cd:DerivationSlide",
+      "categoryLabel": "Derivation",
+      "route": "manhattan",
       "position": 9
     },
     {
-      "title": "Euclidean distance measures the straight route",
+      "title": "Manhattan distance puts C closer to A",
       "section": "Distances",
-      "visual": "euclidean",
-      "body": "$A=(0,0)$ and $B=(4,4)$.\nFrom $A$ to $C$ the straight-line distance is $6$. Which sample is closer now?",
-      "notes": "25–27 min. Ask students to predict whether the nearest neighbour changes before showing the distances. Use the same coordinates on both slides.",
-      "source": "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/eucldist.htm",
-      "formula": "\\sqrt{4^2+4^2}=\\sqrt{32}\\approx 5.66",
-      "legend": "A, B and C are sample points. The squared terms are the squared differences in the two feature coordinates. √ is the positive square root. The approximation sign indicates rounding to two decimal places. Coordinates are in illustrative feature units.",
+      "visual": "manhattan",
+      "body": "From A to B we add two gaps of 4. From A to C we have one gap of 6.\nThe third signal is 4 for all three samples, so its gap is zero.",
+      "notes": "23–24 min. Each grid step changes one signal by one unit. Ask students to trace the same two legs in the other order.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/mandis.htm",
+      "takeaway": "A–B takes 8 steps. A–C takes 6. C is closer by 2 units.",
+      "formula": "\\begin{aligned}d_1(A,B)&=4+4+0=8\\\\d_1(A,C)&=6+0+0=6\\end{aligned}",
+      "legend": "Each addend is the absolute difference between the two sample readings at the same channel.",
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
-      "route": "5",
+      "route": "4",
       "position": 10
     },
     {
-      "title": "Minkowski puts both rules on one scale",
+      "title": "Euclidean distance follows the straight line",
       "section": "Distances",
-      "visual": "minkowski",
-      "body": "Set $p=1$ for Manhattan and $p=2$ for Euclidean. Try $p=3$ and compare both neighbours of $A$.",
-      "notes": "27–29 min. Let students calculate or estimate p = 3. Discuss how larger p gives greater weight to the largest coordinate difference.",
-      "source": "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/minkdist.htm",
-      "formula": "d_p(x,y)=\\left(\\sum_i \\lvert x_i-y_i\\rvert^p\\right)^{1/p}",
-      "legend": "x and y are sample vectors. xᵢ and yᵢ are their values for feature i. Σᵢ sums over all features, vertical bars give absolute differences, and p ≥ 1 is the exponent. The outer power 1/p takes the p-th root. dₚ is the resulting distance in the illustrative feature units.",
+      "visual": "euclidean-rule",
+      "body": "The two coordinate gaps form the legs of a right triangle. The straight line between the samples is the hypotenuse.\nPythagoras gives $a^2+b^2=c^2$. For more variables, add one square per gap.",
+      "notes": "24–25 min. Use the same four east and three north as on the street map. The two smaller square areas add to the area of the large square. Take the positive square root to recover the length.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/eucldist.htm",
+      "takeaway": "The two smaller squares cover the same area as the square on the diagonal.",
+      "formula": "d_2(x,y)=\\sqrt{\\sum_{i=1}^{n}(x_i-y_i)^2}",
+      "legend": "Each $x_i-y_i$ is a signed gap for one of the $n$ variables. In two dimensions the absolute gaps are $a$ and $b$, and the distance is $c$.",
       "category": "cd:DerivationSlide",
       "categoryLabel": "Derivation",
-      "route": "6",
+      "route": "euclidean",
       "position": 11
     },
     {
-      "title": "Correlation compares the shape of two profiles",
+      "title": "Euclidean distance puts B closer to A",
+      "section": "Distances",
+      "visual": "euclidean",
+      "body": "The diagonal from A to B is shorter than the two legs we walked before.\nA and C differ along only one axis. Their distance stays at 6.",
+      "notes": "25–26 min. Ask why the nearest neighbour has changed even though the samples are identical. Show that one nonzero gap gives the same distance under every Minkowski exponent.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/eucldist.htm",
+      "takeaway": "A–B measures 5.66 units. A–C still measures 6. B is closer by 0.34 units.",
+      "formula": "\\begin{aligned}d_2(A,B)&=\\sqrt{4^2+4^2+0^2}\\\\&=\\sqrt{32}\\approx 5.66\\\\d_2(A,C)&=\\sqrt{6^2}=6\\end{aligned}",
+      "legend": "The two nonzero gaps for A and B have equal size. The distance is the positive square root of the sum of all three squared gaps.",
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
+      "route": "5",
+      "position": 12
+    },
+    {
+      "title": "Minkowski distance changes with the exponent",
+      "section": "Distances",
+      "visual": "minkowski-rule",
+      "body": "Raise each absolute gap to the power $p$, sum the results and take the $p$th root.\n$p=1$ gives Manhattan distance and $p=2$ gives Euclidean distance. Larger exponents put more weight on the largest gap.",
+      "notes": "26–27 min. Compare the curves on an axis, then along a diagonal. The diamond represents Manhattan, the circle Euclidean. For a finite number of variables the distance tends to the largest gap as p increases.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/minkdist.htm",
+      "takeaway": "Each curve joins points one unit from the centre. All three curves meet on the axes.",
+      "formula": "d_p(x,y)=\\left(\\sum_{i=1}^{n}|x_i-y_i|^p\\right)^{1/p}",
+      "legend": "For $p\\geq 1$ this is a distance metric. Here $n$ is the number of variables, $p$ is the exponent, and $1/p$ gives the root.",
+      "category": "cd:DerivationSlide",
+      "categoryLabel": "Derivation",
+      "route": "minkowski",
+      "position": 13
+    },
+    {
+      "title": "When does the nearest neighbour change?",
+      "section": "Distances",
+      "visual": "minkowski",
+      "body": "For A–B, two equal gaps contribute. For A–C, the only nonzero gap is 6.\nMove $p$ from 1 to 5. Where do the curves cross?",
+      "notes": "27–28 min. Start with p = 3 and return to 1 and 2. Equality occurs at p = ln(2)/ln(1.5), about 1.71. B is closer above the crossing. All three profiles stay fixed.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/minkdist.htm",
+      "takeaway": "",
+      "formula": "\\begin{aligned}d_p(A,B)&=\\sqrt[p]{2\\cdot 4^p}\\\\d_p(A,C)&=\\sqrt[p]{6^p}=6\\end{aligned}",
+      "legend": "The two gaps for B are both 4. The third gap is zero in both comparisons. The graph shows the distances as functions of $p$.",
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
+      "route": "6",
+      "position": 14
+    },
+    {
+      "title": "Cosine distance compares directions",
+      "section": "Distances",
+      "visual": "cosine-rule",
+      "body": "Draw both signal vectors from the origin. A smaller angle means a closer match.\nDoubling every reading makes the arrow longer and leaves the angle unchanged.",
+      "notes": "28–29 min. Select parallel arrows to show that profiles of different sizes can have zero dissimilarity. Use positive signals. Cosine dissimilarity need not satisfy the triangle inequality.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/cosdist.htm",
+      "takeaway": "A zero angle gives zero cosine distance. A right angle gives a distance of 1.",
+      "formula": "\\begin{aligned}d_{\\cos}(x,y)&=1-\\cos\\theta\\\\&=1-\\frac{x^{\\mathsf{T}}y}{\\|x\\|_2\\,\\|y\\|_2}\\end{aligned}",
+      "legend": "Both vectors must have nonzero length. The dot product $x^{\\mathsf{T}}y$ adds the products of corresponding readings. Divide by the two Euclidean lengths to obtain the cosine of the angle $\\theta$.",
+      "category": "cd:DerivationSlide",
+      "categoryLabel": "Derivation",
+      "route": "cosine",
+      "position": 15
+    },
+    {
+      "title": "Which profile makes the smaller angle with A?",
+      "section": "Distances",
+      "visual": "cosine",
+      "body": "B and C have the same length. The dot product with A is 26 for B and 24 for C.\nB makes the smaller angle with A, so its cosine dissimilarity is lower.",
+      "notes": "29–30 min. Use all three channels. The dot products are 1 × 5 + 1 × 5 + 4 × 4 and 1 × 7 + 1 × 1 + 4 × 4. Each drawing uses the plane of its own pair and unit-length arrows.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/cosdist.htm",
+      "takeaway": "Each pair is drawn in its own plane. The arrows have unit length so we can compare their angles.",
+      "formula": "\\begin{aligned}d_{\\cos}(A,B)&=1-\\frac{26}{\\sqrt{18}\\sqrt{66}}\\\\d_{\\cos}(A,C)&=1-\\frac{24}{\\sqrt{18}\\sqrt{66}}\\end{aligned}",
+      "legend": "The squared length of A is $1^2+1^2+4^2=18$. Both B and C have squared length 66. The third channel contributes 16 to each dot product.",
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
+      "route": "cosine-example",
+      "position": 16
+    },
+    {
+      "title": "Pearson correlation compares profile shapes",
+      "section": "Distances",
+      "visual": "pearson-rule",
+      "body": "Subtract each profile’s own mean from its readings. Then compare the directions of the centred profiles.\nTwo profiles can match perfectly even when one has a higher baseline.",
+      "notes": "30–31 min. In the graphic all channels move up by the same amount. After centring the two traces coincide. Positive rescaling also leaves the shape unchanged. A flat trace has no correlation.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/pear_dis.htm",
+      "takeaway": "",
+      "formula": "\\begin{aligned}d_r(x,y)&=1-r(x,y)\\\\r(x,y)&=\\frac{x_c^{\\mathsf{T}}y_c}{\\|x_c\\|_2\\,\\|y_c\\|_2}\\end{aligned}",
+      "legend": "For $x_c$ subtract the mean of $x$ from every channel. Do the same for $y_c$. Both profiles must vary. We use $1-r$ on a 0 to 2 scale. NIST Dataplot divides this by 2, which leaves the ranking unchanged.",
+      "category": "cd:DerivationSlide",
+      "categoryLabel": "Derivation",
+      "route": "pearson",
+      "position": 17
+    },
+    {
+      "title": "After centring, A and B move in opposite directions",
       "section": "Distances",
       "visual": "profiles",
-      "body": "Compare profiles $A$ and $B$ across four wavelength channels. $B$ has twice the signal of $A$ at every channel.\nFor $A$ and $B$, $r=1$ and $d=0$. Compare $A$ and $C$ next.",
-      "notes": "29–32 min. Discuss whether absolute signal or shape is relevant to the chemical question. C reverses A’s profile around a constant, so their correlation is −1 and the dissimilarity is 2. B and A are distinct in signal magnitude.",
-      "source": "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/pear_dis.htm",
-      "formula": "d=1-r",
-      "legend": "$d$ is the Pearson dissimilarity. r is the Pearson correlation across corresponding channels. The maximum possible r is +1, the minimum is −1. 1 − r is unitless and is undefined for a constant profile. NIST Dataplot reports half of the dissimilarity used here. Both conventions rank the pairs in the same order. Signal is shown in arbitrary units.",
+      "body": "At channel 3, A rises above its mean while B falls below its mean. Their centred profiles point in opposite directions.\nC has zero correlation with A. It is the closer of the two by this rule.",
+      "notes": "31–32 min. Compare raw and centred signal traces. A becomes (−1, −1, 2), B becomes (1, 1, −2)/3, and C becomes (3, −3, 0). Centring reverses the ranking from the cosine calculation.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/pear_dis.htm",
+      "takeaway": "",
+      "formula": "\\begin{aligned}d_r(A,B)&=1-(-1)=2\\\\d_r(A,C)&=1-0=1\\end{aligned}",
+      "legend": "The three means are $2$, $14/3$ and $4$. The centred dot product for A and C is zero. We use $1-r$, twice the NIST Dataplot value.",
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
+      "route": "7",
+      "position": 18
+    },
+    {
+      "title": "Mahalanobis distance accounts for joint variation",
+      "section": "Distances",
+      "visual": "mahalanobis-rule",
+      "body": "When two signals usually rise together, a rise in one and a fall in the other is unusual.\nEach ellipse joins points at equal distance from A. A step along the long axis counts less than an equally long step across it.",
+      "notes": "32–33 min. Compare two steps of equal Euclidean length along the principal axes. Explain covariance with the two signals moving together. Using an identity covariance would give Euclidean distance.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
+      "takeaway": "P and Q are equally far from A in a straight line. The change towards Q is twice as large relative to the usual variation.",
+      "formula": "\\begin{aligned}\\Delta&=y-x\\\\d_M(x,y)&=\\sqrt{\\Delta^{\\mathsf{T}}\\Sigma^{-1}\\Delta}\\end{aligned}",
+      "legend": "The covariance matrix $\\Sigma$ describes variation in a reference population. Its inverse weights the differences. We assume a positive definite matrix. The superscript $\\mathsf{T}$ denotes transpose.",
+      "category": "cd:DerivationSlide",
+      "categoryLabel": "Derivation",
+      "route": "mahalanobis",
+      "position": 19
+    },
+    {
+      "title": "How unusual are the changes from A to B and C?",
+      "section": "Distances",
+      "visual": "mahalanobis",
+      "body": "Use the covariance of a separate reference set. The first two signals tend to rise together.\nB follows this trend. C changes only the first signal.",
+      "notes": "33–35 min. Use a given positive definite covariance. The three profiles alone cannot supply an invertible estimate. Channel 3 has zero gap and zero cross-covariance here. Add the two squared contributions before taking the square root.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
+      "takeaway": "For gaps $u,v$ and zero change on channel 3, $d_M^2=(5u^2-6uv+5v^2)/16$.\nA–B $(4,4)$ gives $\\sqrt{64/16}=2$. A–C $(6,0)$ gives $\\sqrt{180/16}\\approx3.354$.",
+      "formula": "\\begin{aligned}\\Sigma&=\\begin{pmatrix}5&3&0\\\\3&5&0\\\\0&0&1\\end{pmatrix}\\\\[3pt]\\Sigma^{-1}&=\\tfrac{1}{16}\\begin{pmatrix}5&-3&0\\\\-3&5&0\\\\0&0&16\\end{pmatrix}\\end{aligned}",
+      "legend": "For gaps $u$ and $v$ on the first two axes, the inverse of the upper block has diagonal $5/16$ and off-diagonal $-3/16$. Thus $d_M^2=(5u^2-6uv+5v^2)/16$ when the third gap is zero.",
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
+      "route": "mahalanobis-example",
+      "position": 20
+    },
+    {
+      "title": "Which sample is closer to A?",
+      "section": "Distances",
+      "visual": "distance-comparison",
+      "body": "Compare the two numbers within each row. Each rule has its own scale.\nManhattan favours C. The straight line favours B. Centring the signals changes the answer from B to C.",
+      "notes": "35–37 min. Compare rankings within rows. On the next step return to the three chemical measurements of water samples A, B and C. Estimate the covariance from all ten water samples using these three variables. C is closer under all six rules in this case.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
+      "takeaway": "",
+      "nextBody": "Now compare the original water samples using nitrate, chloride and sulfate in mg/L. All six rules favour C.\nFor Mahalanobis distance we estimate the covariance from all ten water samples.",
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
-      "route": "7",
-      "position": 12
+      "route": "distance-comparison",
+      "position": 21
     },
     {
       "title": "Scaling can change the order of distances",
       "section": "Distances",
       "visual": "scaling",
       "body": "Which pair is closer, A–C or B–D? Change the chloride unit from mg/L to µg/L and compare the bars.\nNow standardise both variables. Which pair is closer now?",
-      "notes": "32–35 min. B–D is closer than A–C with the raw values. Standardising both variables reverses that order. H–I remains the closest pair overall. Each axis fits the display independently, so read distances from the bars. Discuss when a feature deserves more weight.",
+      "notes": "37–39 min. B–D is closer than A–C with the raw values. Standardising both variables reverses that order. H–I remains the closest pair overall. Each axis fits the display independently, so read distances from the bars. Discuss when a feature deserves more weight.",
       "source": "",
+      "takeaway": "",
       "category": "cd:ExplorationSlide",
       "categoryLabel": "Exploration",
       "route": "8",
-      "position": 13
+      "position": 22
     },
     {
       "title": "One distance for every pair of samples",
       "section": "Distances",
       "visual": "distance-matrix",
       "body": "Place the same samples along the rows and columns. A cell gives the distance between its row sample and its column sample.\nRead B–D and D–B. They agree because distance is symmetric. Each sample has zero distance to itself.",
-      "notes": "35–39 min. Use four of the ten water samples to show the distance matrix. Select a pair and connect its two mirrored positions. Then distinguish this pair-by-pair table from the original measurements.",
+      "notes": "39–41 min. Use four of the ten water samples to show the distance matrix. Select a pair and connect its two mirrored positions. Then distinguish this pair-by-pair table from the original measurements.",
       "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrdist.htm",
+      "takeaway": "",
       "illustration": {
         "file": "sample-distance.svg",
         "alt": "A double-headed arrow connects two bottles. Either order describes the same sample pair."
@@ -187,27 +335,29 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "distance-matrix",
-      "position": 14
+      "position": 23
     },
     {
       "title": "Data matrix. Samples by variables",
       "section": "Organising data",
       "visual": "sample-table",
       "body": "Put the original measurements in a data matrix. Each row describes one sample. Each column holds one measured variable.\nRead across a row to get its feature vector. In a distance matrix, both axes list samples instead.",
-      "notes": "39–42 min. Locate sample B in the original matrix and contrast that row with B in the distance matrix.",
+      "notes": "41–43 min. Locate sample B in the original matrix and contrast that row with B in the distance matrix.",
       "source": "",
+      "takeaway": "",
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "sample-table",
-      "position": 15
+      "position": 24
     },
     {
       "title": "Data cube. Add a measurement round",
       "section": "Organising data",
       "visual": "data-cube",
       "body": "Repeat the same panel on the same samples. Each round gives a new sample-by-variable matrix.\nKeep the matrices as layers. Each value is indexed by sample, variable and round.",
-      "notes": "42–44 min. Find the first nitrate reading for B in the second row of the first layer. Point to the three labelled layers and count 10 × 7 × 3. Only the first layer represents the measurements seen so far.",
+      "notes": "43–45 min. Find the first nitrate reading for B in the second row of the first layer. Point to the three labelled layers and count 10 × 7 × 3. Only the first layer represents the measurements seen so far.",
       "source": "",
+      "takeaway": "",
       "illustration": {
         "file": "measurement-cube.svg",
         "alt": "Three sample-by-variable matrices stack into a data cube with 10 samples, 7 variables and 3 measurement rounds."
@@ -215,31 +365,33 @@ export default {
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "data-cube",
-      "position": 16
+      "position": 25
     },
     {
       "title": "Data tensor. Keep the axes that describe the object",
       "section": "Organising data",
       "visual": "image-tensor",
       "body": "One RGB image is also a data cube. Three axes locate a value: row, column and colour channel.\nStack images of the same size and add an image axis. Now there are four axes. Tensor is the general term for arrays like these.",
-      "notes": "44–46 min. Connect the image cube to the measurement cube. Select a pixel and follow it across channels. Explain that cube describes the three axes even when their lengths differ. Then return to data with one row per sample for the first clustering example.",
+      "notes": "45–47 min. Connect the image cube to the measurement cube. Select a pixel and follow it across channels. Explain that cube describes the three axes even when their lengths differ. Then return to data with one row per sample for the first clustering example.",
       "source": "",
+      "takeaway": "",
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "image-tensor",
-      "position": 17
+      "position": 26
     },
     {
       "title": "Start HCA with five samples",
       "section": "Agglomerative HCA",
       "visual": "start",
       "body": "HCA starts from pairwise distances. Here we use five numbers from a separate example so we can check each step by hand. Each sample starts in its own cluster.\nFind the smallest off-diagonal distance. Which pair should we merge first?",
-      "notes": "46–50 min. Use the number line to check distances before picking the first pair. The HCA display omits self-distances from the merge search.",
+      "notes": "47–50 min. Use the number line to check distances before picking the first pair. The HCA display omits self-distances from the merge search.",
       "source": "",
+      "takeaway": "",
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "9",
-      "position": 18
+      "position": 27
     },
     {
       "title": "The first merge introduces a new question",
@@ -248,10 +400,11 @@ export default {
       "body": "A and B merge at distance 1.\nNow AB has two members. How far is the new cluster AB from C?",
       "notes": "50–53 min. Point to the joined labels, the highlighted candidate distances and the branch at height 1. Let pairs of students propose a rule before introducing the names.",
       "source": "https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+      "takeaway": "",
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "10",
-      "position": 19
+      "position": 28
     },
     {
       "title": "Linkage defines the distance between two clusters",
@@ -260,10 +413,11 @@ export default {
       "body": "From AB to C, the sample distances are 4 and 3.\nSingle linkage uses the nearest pair and gives 3. Complete linkage uses the farthest pair and gives 4.\nApply the chosen rule to every pair of active clusters.",
       "notes": "53–57 min. Ask how the rule generalises when both clusters contain multiple samples. Use the selected row to compare both linkage distances.",
       "source": "https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+      "takeaway": "",
       "category": "cd:DerivationSlide",
       "categoryLabel": "Derivation",
       "route": "11",
-      "position": 20
+      "position": 29
     },
     {
       "title": "Build the dendrogram one merge at a time",
@@ -272,10 +426,11 @@ export default {
       "body": "Predict the next merge from the highlighted minimum. Then advance one step.\nWatch the new row and column in the matrix and the branch at the same distance in the tree.",
       "notes": "57–66 min. Let the class call the next pair and its height for each step. Finish complete linkage, then reset and replay single linkage to compare the heights. Discuss why the vertical coordinate carries the merge information.",
       "source": "https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+      "takeaway": "",
       "category": "cd:ExplorationSlide",
       "categoryLabel": "Exploration",
       "route": "12",
-      "position": 21
+      "position": 30
     },
     {
       "title": "Predict the last complete-linkage height",
@@ -284,10 +439,11 @@ export default {
       "body": "The two clusters are ABC and DE.\nWhich pair of samples determines their complete-linkage distance? Commit to a height before revealing the merge.",
       "notes": "66–71 min. Give two minutes for a prediction. A and E are the farthest pair across the clusters, so the final height is 10. Ask why taking the closest endpoints would give 4 instead.",
       "source": "",
+      "takeaway": "",
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "13",
-      "position": 22
+      "position": 31
     },
     {
       "title": "A horizontal cut defines a partition",
@@ -296,10 +452,11 @@ export default {
       "body": "Cut at height 3. Trace each branch below the cut to its leaves.\nHow many groups are there? Which samples belong to each group?",
       "notes": "71–76 min. Before revealing the groups, use the tree to collect answers. The three groups are AB, C and DE. The cut is between merge heights 2 and 4.",
       "source": "",
+      "takeaway": "",
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "14",
-      "position": 23
+      "position": 32
     },
     {
       "title": "A higher cut keeps more merges",
@@ -308,10 +465,11 @@ export default {
       "body": "Move the cut from 3 to 5. Which groups join?\nCompare the two cuts and look for the interval over which the grouping stays the same.",
       "notes": "76–81 min. At height 5, the groups are ABC and DE. Move above and below the merge at 4. Dendrogram heights describe distances under the chosen linkage. They do not measure statistical significance.",
       "source": "",
+      "takeaway": "",
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "15",
-      "position": 24
+      "position": 33
     },
     {
       "title": "Read the tree by its branches",
@@ -320,10 +478,11 @@ export default {
       "body": "Rotate the tree around its root and compare the groups at the same cut.\nWhich features of the drawing change? Which merge heights and memberships stay the same?",
       "notes": "81–83 min. Rotate the left and right branches. Point to their changed display order and the unchanged hierarchy.",
       "source": "",
+      "takeaway": "",
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "16",
-      "position": 25
+      "position": 34
     },
     {
       "title": "With two features, each sample is a point",
@@ -332,10 +491,11 @@ export default {
       "body": "Return to the nitrate–chloride plot. The first merge uses the distance between two points in this feature space.\nAdvance the analysis and compare a two-group cut with the clusters in the scatterplot.",
       "notes": "83–87 min. Use the toggle to show standardised distances. Ask how a third feature would change the distance calculation and what would remain the same in the agglomeration. A high-dimensional distance matrix still has one row and column per sample.",
       "source": "",
+      "takeaway": "",
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "17",
-      "position": 26
+      "position": 35
     },
     {
       "title": "What choices shaped the clustering?",
@@ -344,6 +504,7 @@ export default {
       "body": "Name one choice that changes the sample distances.\nName one choice that changes the merge order.\nName the choice that turns the tree into groups.",
       "notes": "87–90 min. Collect a scaling or distance example, a linkage example and a cut height. Keep the two-group HCA partition for the k-means comparison after the 15-minute break.",
       "source": "",
+      "takeaway": "",
       "illustration": {
         "file": "clustering-recap.svg",
         "alt": "A measurement table leads to a symmetric pairwise distance matrix, then to a dendrogram with a horizontal cut."
@@ -351,8 +512,51 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "18",
-      "position": 27
+      "position": 36
     }
+  ],
+  "signals": [
+    {
+      "label": "A",
+      "values": [
+        1.0,
+        1.0,
+        4.0
+      ]
+    },
+    {
+      "label": "B",
+      "values": [
+        5.0,
+        5.0,
+        4.0
+      ]
+    },
+    {
+      "label": "C",
+      "values": [
+        7.0,
+        1.0,
+        4.0
+      ]
+    }
+  ],
+  "referenceCovariance": [
+    [
+      5.0,
+      3.0,
+      0.0
+    ],
+    [
+      3.0,
+      5.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
   ],
   "water": [
     {
