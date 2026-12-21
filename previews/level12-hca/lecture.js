@@ -553,14 +553,21 @@ export default {
         },
         {
           "title": "The first split nearly halves the variation",
-          "body": "Lower the cut to two groups. Each group now has its own mean profile. On average, the samples lie closer to their centres.",
+          "body": "Keep every sample’s z-scores fixed. For each of the two groups, average the ten columns separately. Measure each sample’s squared distance to its own new mean profile.",
           "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=920918#page=7",
           "takeaway": "",
           "stepKey": "two"
         },
         {
+          "title": "Three groups need three mean profiles",
+          "body": "After the next split, each group has its own mean for each variable. Average the z-scores of the n samples in that group. The centre of the group that did not split stays the same.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=920918#page=7",
+          "takeaway": "",
+          "stepKey": "three"
+        },
+        {
           "title": "What do we gain by splitting the families?",
-          "body": "Lower the cut through three, four and five groups. Each additional split still removes a substantial amount of variation.",
+          "body": "Lower the cut to four and then five groups. We now have five mean profiles, each with ten coordinates. Sum the squared distances to the corresponding centres again.",
           "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=920918#page=7",
           "takeaway": "",
           "stepKey": "five"
@@ -727,22 +734,269 @@ export default {
       "position": 26
     },
     {
-      "title": "What choices shaped the clustering?",
-      "body": "How does the choice of variables affect the distances?\nWhich linkage rule fits your question?\nWhat determines how many groups we read from the tree?",
-      "source": "",
+      "title": "HCA can reveal structure at several scales",
+      "body": "Can we let individual samples change groups after the first assignment?",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
       "takeaway": "",
       "stepKey": "",
-      "section": "Before the break",
-      "visual": "recap",
-      "notes": "89–90 min. Collect a scaling or distance example, a linkage example and a cut height. Keep the two-group HCA partition for the k-means comparison after the 15-minute break.",
-      "illustration": {
-        "file": "clustering-recap.svg",
-        "alt": "A measurement table leads to a symmetric pairwise distance matrix, then to a dendrogram with a horizontal cut."
-      },
+      "section": "Reading a hierarchy of water samples",
+      "visual": "hca-summary",
+      "notes": "89–90 min. Return to the five water profiles and discuss preprocessing and linkage. Pause for 15 minutes. After the break, ask what would happen if a sample could move to a better group.",
+      "comparison": [
+        [
+          "Tree and cut",
+          "One tree shows both broad families and finer groups.",
+          "Several cuts can look plausible. A tree also forms in noise.",
+          "Compare the cuts at two and five groups with the chemical profiles."
+        ],
+        [
+          "Preprocessing",
+          "Autoscaling puts different units on the same scale.",
+          "Raw units can dominate. Scaling can amplify noise.",
+          "Check units, outliers and signal quality before choosing a scale."
+        ],
+        [
+          "Linkage",
+          "The merge rule can favour connected or compact groups.",
+          "Single linkage can form chains. An early merge cannot be undone.",
+          "Compare average and complete linkage. Use Euclidean geometry for Ward."
+        ],
+        [
+          "Stability",
+          "You can trace each merge back to the samples.",
+          "Small changes in the data can move whole branches.",
+          "Repeat the analysis on subsamples. Which samples stay together?"
+        ]
+      ],
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "18",
       "position": 27
+    },
+    {
+      "title": "K-means clustering",
+      "body": "We choose how many groups to look for. The algorithm learns which samples belong together.",
+      "source": "",
+      "takeaway": "",
+      "stepKey": "",
+      "section": "Multivariate Statistics I   /   Part 2",
+      "visual": "chapter",
+      "notes": "105–106 min. K-means is unsupervised. The chosen number k is a setting. No training labels are supplied.",
+      "category": "cd:ChapterSlide",
+      "categoryLabel": "Chapter slide",
+      "route": "kmeans",
+      "position": 28
+    },
+    {
+      "title": "Can we find five groups in the same 100 samples?",
+      "body": "Return to the ten autoscaled water measurements. Each row is a sample. We choose k = 5. We give the algorithm no group labels, so the task is unsupervised.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+      "takeaway": "",
+      "stepKey": "heatmap",
+      "section": "K-means on the water profiles",
+      "visual": "walkthrough",
+      "notes": "106–114 min. Return to the 100 water samples and the original ten autoscaled variables. Use a fixed random draw for reproducibility. Follow sample 005. The seed profiles come from rows 016, 092, 028, 059 and 090. The first update moves six samples on the next pass. After the third assignment all labels are stable. Repeat the fit with several starts in practice.",
+      "steps": [
+        {
+          "title": "Draw five different rows at random",
+          "body": "Copy each selected row into the centre table. Each starting centre has ten coordinates, one z-score for each measurement.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "seeds"
+        },
+        {
+          "title": "How far is each sample from each centre?",
+          "body": "Use all ten coordinates to calculate five Euclidean distances per row. Each starting sample has distance zero to its own centre. Inspect any row to see its values.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "distances"
+        },
+        {
+          "title": "The smallest distance assigns each sample",
+          "body": "Read across a row and mark its smallest entry. That column gives the sample’s group. Each of the 100 rows belongs to exactly one group.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "assign"
+        },
+        {
+          "title": "Replace each centre with its group mean",
+          "body": "Within a group, average the nitrate z-scores. Do the same for the other nine columns. The resulting profile can lie between the measured samples.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "update"
+        },
+        {
+          "title": "Six samples change groups on the next pass",
+          "body": "Recalculate all 500 distances. Sample 005 is now closer to C5 than to C3. Reassign each row to its nearest centre and update the five means again.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "repeat"
+        },
+        {
+          "title": "The third pass leaves all five centres unchanged",
+          "body": "Every sample keeps its group. The means stay in place, so we stop. Other random starts can give different results. Repeat the fit and compare the final WSS.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "stable"
+        }
+      ],
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
+      "route": "kmeans-table",
+      "position": 29
+    },
+    {
+      "title": "What does K-means do in two dimensions?",
+      "body": "Each of these 54 samples has two measurements. Plot one on each axis. Choose k and watch the same points throughout the calculation.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+      "takeaway": "",
+      "stepKey": "points",
+      "section": "K-means in two dimensions",
+      "visual": "walkthrough",
+      "notes": "114–121 min. This second simulated data set has only two variables on the same scale. The points stay fixed. Only centre coordinates and group assignments change. Compare k = 2, 3 and 5 on the last frame. The animation replays a fixed random start for each k.",
+      "steps": [
+        {
+          "title": "Place one centre on each selected sample",
+          "body": "The numbers identify the starting centres. Each one begins at the coordinates of a randomly chosen sample.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "seeds"
+        },
+        {
+          "title": "Which centre is closest to the marked point?",
+          "body": "Measure the straight-line distance from the marked sample to each centre. Compare the lengths of the lines with the numbers in the table.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "distances"
+        },
+        {
+          "title": "Colour each point by its nearest centre",
+          "body": "Repeat the comparison for every point. The colours show the first assignment. The sample coordinates stay fixed.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "assign"
+        },
+        {
+          "title": "Move the centres to the new means",
+          "body": "Average x and y separately for each colour. Watch the numbered centres move to those coordinates. A point may now be closer to a different centre.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "update"
+        },
+        {
+          "title": "Reassign the points and move the centres again",
+          "body": "Colours change when points switch groups. After each update, track the sum of squared distances to the new centres. It can only stay the same or fall.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "repeat"
+        },
+        {
+          "title": "How does the result depend on k?",
+          "body": "Each shaded region belongs to the nearest centre. Change k from two to three and then to five. Which groups split? Which points stay together?",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "stable"
+        }
+      ],
+      "category": "cd:ExplorationSlide",
+      "categoryLabel": "Exploration",
+      "route": "kmeans-scatter",
+      "position": 30
+    },
+    {
+      "title": "What does one more group cost?",
+      "body": "Recall linear regression with group indicators. For one response y, each fixed group has one fitted mean. A water profile has ten coordinates, so each new centre needs ten means.",
+      "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc433.htm",
+      "takeaway": "",
+      "stepKey": "parameters",
+      "section": "From ANOVA to model comparison",
+      "visual": "walkthrough",
+      "notes": "121–129 min. In a one-way model without an intercept there is one parameter per fixed group for a scalar response. Our ten-dimensional clustering has ten coordinates per centre plus learned memberships. Ordinary F inference on its own input is invalid. The new response is simulated separately. The planned reduced model pools C1 and C2 of the fixed five-cluster solution. Assume independent normal errors with equal variance. Test just this contrast at 5%.",
+      "steps": [
+        {
+          "title": "Does an extra centre just split one group?",
+          "body": "Fit seven and eight centres separately. The new C2 mixes 10 samples from the old C2 with 3 from C3. These partitions cross. A nested F-test requires every new group to stay inside one old group.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "crossing"
+        },
+        {
+          "title": "What can a nested F-test tell us?",
+          "body": "K-means used the ten measurements to form the groups. Testing those same values would reuse the evidence. Freeze the five groups and specify one comparison before measuring a new response.",
+          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc433.htm",
+          "takeaway": "",
+          "stepKey": "plan"
+        },
+        {
+          "title": "Do C1 and C2 have the same mean alkalinity?",
+          "body": "Simulate one extra lab result per sample. Fit a shared mean for C1 and C2 and separate means for C3, C4 and C5. Add the squared vertical residuals to get the error sum of squares, SSE.",
+          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc433.htm",
+          "takeaway": "",
+          "stepKey": "pooled"
+        },
+        {
+          "title": "One extra coefficient gives C2 its own mean",
+          "body": "Release the equality constraint. C1 and C2 now each have a mean. C3 to C5 stay unchanged. Compare the reduction in SSE with the cost of one additional parameter.",
+          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc433.htm",
+          "takeaway": "",
+          "stepKey": "split"
+        },
+        {
+          "title": "Is the reduction large relative to the residual noise?",
+          "body": "Divide the gain per extra parameter by the residual variance of the five-mean model. With independent normal errors of equal variance, compare F with the 5% critical value.",
+          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc433.htm",
+          "takeaway": "",
+          "stepKey": "test"
+        },
+        {
+          "title": "The two groups differ in mean alkalinity",
+          "body": "The test supports separate means for C1 and C2 in this simulation. It answers one planned question about alkalinity. We still need to decide how many groups describe the original profiles.",
+          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc433.htm",
+          "takeaway": "",
+          "stepKey": "result"
+        }
+      ],
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
+      "route": "kmeans-test",
+      "position": 31
+    },
+    {
+      "title": "How many centres do the water profiles need?",
+      "body": "Return to the ten water measurements. For each k, keep the lowest WSS from 20 random starts. Adding a sixth centre buys much less than adding the fifth.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+      "takeaway": "",
+      "stepKey": "wss",
+      "section": "Choosing the number of clusters",
+      "visual": "walkthrough",
+      "notes": "129–135 min. Fit k = 2 to 8 from 20 starting sets for each k. Keep the lowest WSS for each. The silhouette uses distances between samples. Compare the peak with the bend in WSS. Neither is a significance test. Check sensitivity to preprocessing and repeat on new data.",
+      "steps": [
+        {
+          "title": "Does sample 005 fit its own group?",
+          "body": "At k = 5, average the distances to all other samples in its own group to get a. For b, take the smallest average distance to a different group. A high positive silhouette favours the current group.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "silhouette"
+        },
+        {
+          "title": "Which k gives the best average separation?",
+          "body": "Average the silhouettes of all 100 samples for each k. Values near one indicate clear separation. Values near zero suggest a boundary. A negative value favours a different group.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "compare"
+        },
+        {
+          "title": "Five groups describe these water profiles well",
+          "body": "The WSS curve bends near five, and the mean silhouette peaks there. Six is close. Keep five as a working model and check whether the profiles recur in new samples.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "choice"
+        }
+      ],
+      "category": "cd:InterpretationSlide",
+      "categoryLabel": "Interpretation",
+      "route": "kmeans-count",
+      "position": 32
     }
   ],
   "signals": [

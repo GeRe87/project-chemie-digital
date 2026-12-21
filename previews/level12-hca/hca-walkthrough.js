@@ -399,7 +399,7 @@ export function stagedScene(parent, footer, entry, firstKey, previousKey, draw) 
   count.setAttribute("aria-label", "Step " + count.textContent);
   const seek = html(tools, "input", "walk-seek");
   seek.type = "range";
-  seek.setAttribute("aria-label", "Jump to an HCA step");
+  seek.setAttribute("aria-label", "Jump to a step");
   seek.min = 1;
   seek.max = keys.length;
   seek.value = entry.step + 1;
@@ -426,6 +426,12 @@ export function stagedScene(parent, footer, entry, firstKey, previousKey, draw) 
       stopWalk();
       play.textContent = "Play";
     } else run();
+  });
+  host.addEventListener("focusin", event => {
+    if (event.target.matches("select")) {
+      stopWalk();
+      play.textContent = "Play";
+    }
   });
   if (automatic && entry.step < last) run();
   // Backward and arbitrary jumps show the finished frame immediately.

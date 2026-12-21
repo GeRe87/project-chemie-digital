@@ -25,6 +25,10 @@ const error = k => wss(groups(k));
 const fmt = (n, digits = 2) => n.toFixed(digits);
 const array = n => Array.from({length: n}, (_, i) => i);
 
+// Keep both clustering chapters on the same SVG scales, timing and slide layout.
+export {chart, explain, svg, rect, text, line, element, motion, appear, trace,
+  fmt, blend, ink, muted, teal, brick, surface, colours};
+
 function element(parent, tag, css, value) {
   const el = document.createElement(tag);
   el.className = css;
@@ -322,10 +326,27 @@ function elbow(parent, k, previous, moving) {
     }
     const dot = svg(scene, "g", {"data-k":n});
     svg(dot, "circle", {cx:px, cy:py, r:n === k || stroke === brick ? 7 : 5, fill:stroke, stroke:surface, "stroke-width":1.5});
-    if ([1, 2, 5, 10].includes(n)) {
+    if ([1, 2, 5, 10].includes(n) || n === k) {
       text(dot, px + (n === 10 ? -3 : 10), py - 18, fmt(err[n - 1], 1), stroke, 18, n === 10 ? "end" : "start", 750);
     }
     if (moving && n > previous) appear(dot, delay + (n > 1 ? 440 : 0));
+  }
+  if (k <= 5) {
+    const table = svg(scene, "g", {"data-centres": k});
+    rect(table, 218, 9, 315, 67 + k * 24, surface, 6);
+    text(table, 376, 28, "Group means for 2 of 10 variables", ink, 17);
+    const axis = [252, 319, 400, 485];
+    ["Group", "Rows", "z (NO₃⁻)", "z (O₂)"].forEach((label, j) => text(table, axis[j], 57, label, muted, 16));
+    groups(k).forEach(({members}, i) => {
+      const row = svg(table, "g", {"data-centre": i + 1});
+      const mean = j => members.reduce((sum, s) => sum + s.values[j], 0) / members.length;
+      const hue = k === 1 ? muted : k === 2 ? [teal, brick][i] : colours[i];
+      rect(row, 222, 71 + i * 24, 308, 23, blend(hue, 15), 2);
+      rect(row, 222, 71 + i * 24, 5, 23, hue);
+      [i + 1, members.length, ...[0, 9].map(j => fmt(k === 1 ? 0 : mean(j)))].forEach((value, j) =>
+        text(row, axis[j], 82 + i * 24, value, ink, 17));
+      if (moving) appear(row, 330 + 620 * Math.max(0, k - previous - 1) + i * 95);
+    });
   }
   if (k === 10) {
     const tag = svg(scene, "g", {});
@@ -667,7 +688,7 @@ export function drawAnalysis(host, entry, animate) {
       explain(host, entry, "Nitrate in sample 001", example);
       return;
     }
-    const steps = [null, 1, 2, 5, 10];
+    const steps = [null, 1, 2, 3, 5, 10];
     const k = steps[step], previous = steps[step - 1] || 0;
     tree(panels, {k, previous, moving});
     elbow(panels, k, previous, moving);
@@ -675,6 +696,7 @@ export function drawAnalysis(host, entry, animate) {
     const equations = [null,
       "\\mathrm{WSS}(k)=\\sum_{g=1}^k\\sum_{i\\in G_g}\\|\\mathbf{z}_i-\\bar{\\mathbf{z}}_g\\|^2",
       "\\mathrm{WSS}(1)-\\mathrm{WSS}(2)\\approx " + gain(2),
+      "\\bar{\\mathbf z}_g=\\frac{1}{n_g}\\sum_{i\\in G_g}\\mathbf z_i",
       "\\mathrm{WSS}(4)-\\mathrm{WSS}(5)\\approx " + gain(5),
       "4\\to5:\\; -" + gain(5) + "\\qquad 5\\to6:\\; -" + gain(6)
     ];

@@ -4,6 +4,9 @@ import { createTeachingCategory } from "./teaching-category.mjs";
 import { euclidean } from "./hca.js";
 import { stagedScene, drawWalk, cutFigure, stopWalk } from "./hca-walkthrough.js";
 import { drawAnalysis } from "./hca-analysis.js";
+import { drawTable } from "./kmeans-table.js";
+import { drawScatter } from "./kmeans-scatter.js";
+import { drawValidation } from "./cluster-validation.js";
 import { distanceFigure, svgElement } from "./distance-figures.js";
 
 const deck = document.querySelector("#deck");
@@ -323,9 +326,29 @@ function render(index, step) {
     const previousKey = deck.querySelector(".walk-host")?.dataset.step;
     stagedScene(slide, footer, entry, slideData.stepKey, previousKey, (host, animate) => {
       if (entry.route === "hca") drawWalk(host, entry, comparisonSamples, animate);
-      else drawAnalysis(host, entry, animate);
+      else if (entry.route.startsWith("kmeans-")) {
+        host.classList.add("analysis", "analysis-" + entry.route);
+        const draw = entry.route === "kmeans-table" ? drawTable :
+          entry.route === "kmeans-scatter" ? drawScatter : drawValidation;
+        draw(host, entry, animate && !matchMedia("(prefers-reduced-motion: reduce)").matches);
+      } else drawAnalysis(host, entry, animate);
     });
     slide.append(footer);
+  } else if (entry.visual === "chapter") {
+    slide.insertBefore(node("p", entry.section, "chapter-section"), title);
+    slide.append(node("p", entry.body, "chapter-question"));
+  } else if (entry.visual === "hca-summary") {
+    const table = teachingTable(entry.section, ["Choice", "Strength", "Limitation", "What to check"]);
+    for (const [label, ...cells] of entry.comparison) {
+      const row = table.tBodies[0].insertRow();
+      const heading = node("th", label);
+      heading.scope = "row";
+      row.append(heading);
+      cells.forEach(value => { row.insertCell().textContent = value; });
+    }
+    const wrap = node("div", undefined, "summary-table");
+    wrap.append(table);
+    slide.append(wrap, node("p", entry.body, "announce"));
   } else if (entry.visual !== "cover") {
     const content = node("div", undefined, cutVisuals.has(entry.visual) ? "content hca" : "content");
     const prose = node("div", undefined, "lead prose");
@@ -358,13 +381,7 @@ function render(index, step) {
       const illustration = node("img", undefined, "slide-illustration");
       illustration.src = "./illustrations/" + entry.illustration.file;
       illustration.alt = entry.illustration.alt;
-      if (type === "recap") {
-        const figure = node("figure", undefined, "figure");
-        figure.append(illustration);
-        visual.append(figure);
-      } else {
-        notes.append(illustration);
-      }
+      notes.append(illustration);
     }
     if (type.endsWith("-rule") || metricVisuals.has(type)) {
       slide.classList.add("distance-lesson");
