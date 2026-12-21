@@ -103,7 +103,13 @@ function branches(parent, node, pos, colour, weight, moving, delay = 0, sideways
   visit(node);
 }
 
-function tree(parent, {rawData = false, large = false, k, previous, bands = [], choices = false, moving, animateTree = false}) {
+// Compare the fitted partitions in leaf order, without the simulated source labels.
+export function comparisonTree(parent, bands, moving) {
+  tree(parent, {bands, choices:true, comparison:true, moving});
+  return leaves;
+}
+
+function tree(parent, {rawData = false, large = false, k, previous, bands = [], choices = false, comparison = false, moving, animateTree = false}) {
   const top = rawData ? raw.at(-1).created : root;
   const data = rawData ? sorted(top) : leaves;
   const narrow = large && matchMedia("(max-width: 700px)").matches;
@@ -114,9 +120,11 @@ function tree(parent, {rawData = false, large = false, k, previous, bands = [], 
   const y = h => bottom - h / max * (bottom - 26);
   const x = sample => left + (data.indexOf(sample) + .5) * span / data.length;
   const detail = rawData ? "Raw distances" : k ? "k = " + k : "Autoscaled distances";
-  const scene = chart(parent, large ? "100 water samples" : "Average linkage", detail, W, 375,
+  const alt = comparison ? "Average-linkage dendrogram with cuts at " + bands.join(" and ") + " groups." :
     detail + ". " + (k ? groups(k).map(g => g.members.length).join(", ") + " samples per cluster." :
-      "One colour per simulated source group, in tree order."));
+      "One colour per simulated source group, in tree order.");
+  const scene = chart(parent, comparison ? "HCA" : large ? "100 water samples" : "Average linkage",
+    comparison ? "Average linkage" : detail, W, 375, alt);
   scene.dataset.tree = rawData ? "raw" : "scaled";
   const gapMode = parent.closest(".analysis-height-gaps") !== null;
   const bottomBand = svg(scene, "g", {});
@@ -147,7 +155,6 @@ function tree(parent, {rawData = false, large = false, k, previous, bands = [], 
   }
   branches(branchLayer, top, [x, y], palette, g => g.members.length >= 20 ? 3.2 : large && !narrow ? 1.85 : 1.35,
     moving && animateTree, rawData ? 0 : 400);
-  const strip = svg(scene, "g", {"data-strip":"groups"});
   if (choices) {
     bands.forEach((n, i) => {
       const c = i === 0 ? teal : brick;
@@ -155,7 +162,7 @@ function tree(parent, {rawData = false, large = false, k, previous, bands = [], 
       const mark = svg(scene, "g", {"data-threshold":fmt(cut(n))});
       line(mark, left, py, right, py, c, 2.8).setAttribute("stroke-dasharray", "9 5");
       rect(mark, right + 4, py - 15, 94, 30, c, 4);
-      text(mark, right + 51, py, "h = " + fmt(cut(n)), "var(--pcd-accent-foreground)", 16);
+      text(mark, right + 51, py, comparison ? "k = " + n : "h = " + fmt(cut(n)), "var(--pcd-accent-foreground)", comparison ? 19 : 16);
       if (moving) appear(mark, 220 + 700 * i);
     });
   } else if (gapMode && (!k || k === 2)) {
@@ -167,6 +174,11 @@ function tree(parent, {rawData = false, large = false, k, previous, bands = [], 
       if (moving) [label, guide].forEach(el => appear(el, 400 * j));
     }
   }
+  if (comparison) {
+    text(scene, W / 2, 341, "Each leaf represents one water sample.", muted, 18);
+    return;
+  }
+  const strip = svg(scene, "g", {"data-strip":"groups"});
   const oldOrder = large && !rawData && !k ? sorted(raw.at(-1).created).map(s => s.label) : null;
   data.forEach((s, i) => {
     const bar = rect(strip, left + i * span / 100, bottom + 7, span / 100 + .18, large ? 15 : 10, colours[s.group - 1]);

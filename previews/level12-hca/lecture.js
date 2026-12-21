@@ -1062,9 +1062,9 @@ export default {
       "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
       "takeaway": "",
       "stepKey": "fit3",
-      "section": "How many water profiles would we report?",
+      "section": "Two levels of structure in the water samples",
       "visual": "walkthrough",
-      "notes": "130–135 min. Use only the 100 water profiles, without prior group labels. Each of the ten autoscaled variables contributes 99 to W₁. Give every k the same 50 reproducible starts. Each start draws distinct rows, with a matching prefix across k. Average ARI over all 1225 pairs of starts at the same k, omitting the trivial one-group solution. Exact repeats of the best grouping are stricter than high ARI. The single-start searches use corresponding starts across k. Prespecify the full decision rule. Keep one centre unless the maximum CH for k = 2 to 10 rejects a one-cloud reference at 5%. Otherwise take the largest CH, choosing smaller k on an exact tie. For each of 199 reference data sets draw 100 independent observations on ten independent Gaussian variables, standardise and rerun the same search. Count ties in the upper tail. Rejecting this specific model can also reflect correlation or non-normality. The p-value does not test the selected k. See Hennig and Lin (2015), doi 10.1007/s11222-015-9566-5. Check stability under resampling and chemical relevance on new samples.",
+      "notes": "130–135 min. Use the same 100 autoscaled water profiles for both methods. At each k, keep the fit with the lowest WSS from 50 starts. Compare all 1225 pairs of starts for the mean ARI. The repeat count asks how often a start finds exactly the best grouping. Each single-start search compares one run per k. The CH curve has two comparable peaks. Return to the two cuts in the average-linkage dendrogram. At each cut, the best K-means fit groups the same samples together as HCA, even if the labels differ. Show the 40 and 60 samples first, then the split into two and three smaller groups. This agreement describes our example. K-means need not give nested groups in general.",
       "steps": [
         {
           "title": "How much error does each new centre remove?",
@@ -1081,30 +1081,30 @@ export default {
           "stepKey": "stability"
         },
         {
-          "title": "Which k gives the highest CH score?",
-          "body": "Compare each k with a single centre. We’ll take the highest CH if it beats our single-cloud reference. The score drops at three and rises again at five.",
+          "title": "Where does the CH score peak?",
+          "body": "The score drops after two centres, then rises again. Two and five centres give nearly identical scores. Both are worth exploring.",
           "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
           "takeaway": "",
           "stepKey": "scan"
         },
         {
-          "title": "Would a single start change the answer?",
-          "body": "Each tile shows the winning k with one start per candidate. Two wins 32 times. Five wins 16 times. Keeping the best of 50 fits per k changes the ranking.",
+          "title": "How much does one start matter?",
+          "body": "Each tile shows which k scored highest using just one start per k. The result changes with the starting points. For the comparison with HCA we keep the best fit from 50 starts at each k.",
           "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
           "takeaway": "",
           "stepKey": "oneStart"
         },
         {
-          "title": "Could a single cloud produce a score this high?",
-          "body": "Simulate 199 data sets of 100 profiles with ten independent normal variables. Repeat the full search on each. None reaches our best CH. The test only checks this reference model.",
-          "source": "https://www.itl.nist.gov/div898/handbook/prc/section1/prc131.htm",
+          "title": "Do we see the same two families as in HCA?",
+          "body": "The upper cut separates 40 samples from the other 60. With two centres, K-means finds this exact split in 47 of 50 starts.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
           "takeaway": "",
-          "stepKey": "global"
+          "stepKey": "families"
         },
         {
-          "title": "Do we report two groups or five?",
-          "body": "The single-cloud model fails our 5% test. Five groups give the highest CH, just ahead of two. Two broad groups are easier to reproduce across starts.",
-          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
+          "title": "HCA and K-means agree at both levels",
+          "body": "Both candidates score almost equally well. Two families are more stable across starts. Five groups reveal finer differences. At both levels, HCA and the best K-means fit group the same samples together.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
           "takeaway": "",
           "stepKey": "choice"
         }

@@ -1,10 +1,9 @@
-import { chart, explain, svg, rect, text, line, element, motion, appear, trace,
+import { comparisonTree, chart, explain, svg, rect, text, line, element, motion, appear, trace,
   fmt, blend, ink, muted, teal, brick, surface } from "./hca-analysis.js";
 import { zSamples } from "./water100.js";
 import { drawExample } from "./cluster-example.js";
 import { compareCounts, starts } from "./kmeans-model.js";
-import { assessSearch, peak, singleStartWinners } from "./cluster-selection.js";
-import { nullMaxima } from "./cluster-reference.js";
+import { singleStartWinners } from "./cluster-selection.js";
 
 const indices = n => Array.from({length:n}, (_, i) => i);
 const n = zSamples.length;
@@ -101,7 +100,7 @@ function curve(panels, models, metric, limit, moving) {
   const title=within?"Within-cluster sum of squares":"Caliński–Harabasz index";
   const detail=within?"Smallest of "+starts:"Pseudo-F";
   const values=points.map(m=>within?m.fit.final.wss:m[metric]);
-  const top=within?null:peak(points.filter(m=>m.k<=limit),metric);
+  const highlight=k=>!within && (k===2 || k===5);
   const scene=plot(panels,title,detail,points.filter(m=>m.k<=limit).map((m,i)=>m.k+" groups, "+fmt(values[i],3)).join(". "));
   const x=i=>84+411*i/(points.length-1);
   const ticks=within?[0,200,400,600,800,1000]:[60,70,80,90,100];
@@ -112,14 +111,14 @@ function curve(panels, models, metric, limit, moving) {
   }
   const pace=limit===10?275:450;
   points.forEach(({k},i)=>{
-    text(scene,x(i),310,k,k===top?.k?brick:ink,18);
+    text(scene,x(i),310,k,highlight(k)?brick:ink,18);
     if(k>limit||i===0)return;
     const link=line(scene,x(i-1),y(values[i-1]),x(i),y(values[i]),teal,3.8);
     if(moving) trace(link,pace*(i-1),pace);
   });
   points.forEach(({k},i)=>{
     if(k>limit)return;
-    const c=k===top?.k?brick:teal;
+    const c=highlight(k)?brick:teal;
     const g=svg(scene,"g",{"data-fit-k":k,"data-metric":metric});
     svg(g,"circle",{cx:x(i),cy:y(values[i]),r:6,fill:c,stroke:surface,"stroke-width":1.5});
     const low=(!within&&values[i]<values[i-1]&&values[i]<=values[i+1])||(!within&&[4,7,10].includes(k));
@@ -133,7 +132,7 @@ function curve(panels, models, metric, limit, moving) {
 
 function singleStarts(panels,models,moving) {
   const winners=singleStartWinners(models,n);
-  const scene=plot(panels,"One start per k","50 searches","Each tile shows the winning k for one matched series of starting rows.");
+  const scene=plot(panels,"One start per k","50 searches","Each tile shows which k has the highest CH for one series of starts.");
   const choices=[...new Set(winners)].sort((a,b)=>a-b);
   const palette=[teal,"#a66112",brick,"#5853a1"];
   winners.forEach((v,i)=>{
@@ -146,13 +145,11 @@ function singleStarts(panels,models,moving) {
   });
   choices.forEach((k,i)=>text(scene,275+(i-(choices.length-1)/2)*125,304,
     "k = "+k+" ("+winners.filter(v=>v===k).length+")",palette[i%4],18));
-  note(scene,"Counts in brackets show how often each k wins.");
+  note(scene,"Counts show how often each k has the highest CH.");
 }
 
 function scoreTable(panels,models,limit,moving) {
-  const current=models.slice(1,limit);
-  const winner=peak(current,"ch");
-  const scene=plot(panels,"Ranking the fits","Highest CH wins","Use WSS from the best fit at each k.");
+  const scene=plot(panels,"Comparing the fits","Two similar peaks","Use WSS from the best fit at each k.");
   const xs=[44,158,301,454];
   row(scene,["k","Within","Between","CH"],xs,27,muted,18);
   line(scene,15,50,535,50);
@@ -161,107 +158,71 @@ function scoreTable(panels,models,limit,moving) {
     text(scene,44,y,k,k>limit?muted:ink,18);
     if(k>limit)return;
     const g=svg(scene,"g",{"data-score-k":k});
-    if(k===winner.k) rect(g,80,y-14,452,28,blend(brick,15),3);
-    row(g,[fmt(fit.final.wss),fmt(models[0].fit.final.wss-fit.final.wss),fmt(ch)],xs.slice(1),y,k===winner.k?brick:ink,18);
+    const candidate=k===2 || k===5;
+    if(candidate) rect(g,80,y-14,452,28,blend(brick,15),3);
+    row(g,[fmt(fit.final.wss),fmt(models[0].fit.final.wss-fit.final.wss),fmt(ch)],xs.slice(1),y,candidate?brick:ink,18);
     if(moving) appear(g,i*(limit===10?275:450),200);
   });
-  const caption=text(scene,275,348,"Largest so far at k = "+winner.k,brick,18);
+  const caption=text(scene,275,348,"Similar scores for k = 2 and k = 5",brick,18);
   if(moving) appear(caption,limit===10?2510:1050);
 }
 
-function nullPlot(panels,decision,moving) {
-  const observed=decision.best.ch;
-  const scene=plot(panels,"Reference maxima","One dot per search",
-    "Each dot represents the largest CH from a separate simulated data set. Observed maximum "+fmt(observed)+".");
-  const x=v=>56+v*4.52;
-  const ticks=[0,20,40,60,80,100];
-  ticks.forEach(t=>{
-    line(scene,x(t),91,x(t),273);
-    text(scene,x(t),296,t,muted,17);
-  });
-  line(scene,56,273,x(ticks.at(-1)),273,muted,1.4);
-  // Stack dots in narrow score bins. Preserve the full range up to the water maximum.
-  const bins=new Map();
-  nullMaxima.forEach((v,i)=>{
-    const column=Math.round(v);
-    const level=bins.get(column)||0;
-    bins.set(column,level+1);
-    const point=svg(scene,"circle",{"data-reference":i+1,cx:x(column),
-      cy:269-level*2.08,r:1.4,fill:teal});
-    svg(point,"title",{},"Maximum CH "+fmt(v,3));
-    if(moving) appear(point,4*i,130);
-  });
-  text(scene,42,29,"Simulated range",teal,18,"start");
-  text(scene,42,57,fmt(Math.min(...nullMaxima))+" – "+fmt(Math.max(...nullMaxima)),teal,21,"start",730);
-  const g=svg(scene,"g",{"data-observed":fmt(observed)});
-  text(g,505,29,"Water samples",brick,18,"end");
-  text(g,505,57,"max CH = "+fmt(observed),brick,21,"end",730);
-  const bar=line(g,x(observed),273,x(observed),89,brick,3);
-  svg(g,"circle",{cx:x(observed),cy:89,r:6,fill:brick});
-  if(moving){appear(g,920);trace(bar,950,650);}
-  note(scene,"Maximum CH across k = 2 to 10");
-}
-
-function nullResult(panels,decision,moving) {
-  const scene=plot(panels,"Global Monte Carlo test","One comparison","Count reference maxima at least as large as the observed maximum.");
-  const {p,alpha,above}=decision;
-  const lines=[
-    ["Simulated searches",nullMaxima.length],
-    ["At least as high as the water result",above],
-    ["Monte Carlo p",fmt(p,3)],
-    ["Decision threshold",fmt(alpha)]
-  ];
-  lines.forEach(([label,value],i)=>{
-    const g=svg(scene,"g",{});
-    const y=48+i*62;
-    if(i===2)rect(g,16,y-26,518,52,blend(teal,14),4);
-    text(g,29,y,label,ink,19,"start");
-    text(g,514,y,value,teal,21,"end",750);
-    if(moving)appear(g,750+i*300);
-  });
-  const result=text(scene,275,302,p<=alpha?"Reject this reference model":"Retain one group",brick,23,"middle",750);
-  if(moving)appear(result,2050);
-  note(scene,"Correlated variables can also raise the score.");
-}
-
-function decisionTable(panels,models,decision,moving) {
-  const scene=plot(panels,"All candidates","Same 100 samples","The decision uses the maximum CH if the reference model is rejected.");
-  const xs=[30,120,240,350,479];
-  row(scene,["k","WSS","Mean ARI","CH","Best repeats"],xs,25,muted,17);
-  line(scene,12,45,538,45);
-  models.forEach(({k,fit,ari,ch,hits},i)=>{
+// Display the two fitted partitions in dendrogram order. Each column holds
+// five actual observations, so the 40/60 boundary stays fixed between steps.
+function compareWithHCA(panels,models,detail,moving) {
+  const levels=detail?[2,5]:[2];
+  const order=comparisonTree(panels,levels,moving);
+  const scene=plot(panels,"K-means","100 water samples",
+    detail?"The two families of 40 and 60 samples divide into two and three groups of 20.":
+      "The two families contain 40 and 60 samples. Each dot is one sample.");
+  const rows=5, width=480, left=35;
+  const step=width*rows/order.length;
+  const edge=i=>left+width*i/order.length;
+  const indices=order.map(s=>zSamples.indexOf(s));
+  const boundaries=new Set();
+  for (const k of levels) {
+    const {fit,ch}=models.find(m=>m.k===k);
+    const labels=indices.map(i=>fit.final.assignment[i]);
+    const broad=k===2, colour=broad?teal:brick;
     const g=svg(scene,"g",{"data-candidate":k});
-    const y=62+28*i;
-    const winner=k===decision.selected;
-    if(winner||i%2===1)rect(g,12,y-13,526,26,blend(winner?brick:muted,winner?17:5),2);
-    row(g,[k,fmt(fit.final.wss,1),ari===null?"—":fmt(ari,3),ch===null?"—":fmt(ch),
-      hits+" / "+starts],xs,y,winner?brick:ink,18);
-    if(moving)appear(g,115*i);
+    const y=broad?29:309;
+    text(g,left,y,broad?"Two families (k = 2)":"Five groups (k = 5)",colour,22,"start",750);
+    text(g,left+width,y,"CH = "+fmt(ch),colour,22,"end",750);
+    // Consecutive runs in leaf order show where K-means splits the samples.
+    const breaks=labels.flatMap((id,i)=>id!==labels[i-1]?[i]:[]);
+    breaks.forEach((start,j)=>{
+      const end=breaks[j+1]??labels.length;
+      const a=edge(start), b=edge(end);
+      const block=svg(g,"g",{"data-size":end-start});
+      const cy=broad?78:259;
+      rect(block,a+3,cy-21,b-a-6,42,blend(colour,16),5);
+      text(block,(a+b)/2,cy,(end-start)+(broad?" samples":""),colour,21,"middle",750);
+      if(start && !boundaries.has(start)) {
+        boundaries.add(start);
+        const rule=line(block,a,105,a,232,colour,broad?4:1.8);
+        if(moving && k===levels.at(-1))trace(rule,600+j*180,380);
+      }
+    });
+    if(moving && k===levels.at(-1))appear(g,broad?180:890);
+  }
+  const assignment=models.find(m=>m.k===levels.at(-1)).fit.final.assignment;
+  order.forEach((sample,i)=>{
+    const x=left+(Math.floor(i/rows)+.5)*step;
+    const y=122+(i%rows)*23;
+    const dot=svg(scene,"circle",{cx:x,cy:y,r:7.8,fill:detail?brick:teal,
+      "data-sample":sample.label,"data-group":assignment[indices[i]]});
+    svg(dot,"title",{},"Sample "+sample.label);
+    if(moving && detail)motion(dot,[{fill:teal},{fill:brick}],460,850+Math.floor(i/rows)*48);
+    else if(moving)appear(dot,400+i*10,230);
   });
-  note(scene,"Mean ARI compares all pairs of fits.");
-  const choice=plot(panels,"Decision for these data","Fixed search rule","For k = 1 retain one centre, otherwise select the maximum pseudo-F.");
-  choice.dataset.selectedK=decision.selected;
-  const leaders=models.filter(m=>m.ch!==null).sort((a,b)=>b.ch-a.ch);
-  const a=leaders[0], b=leaders[1];
-  text(choice,35,43,"Global test",muted,19,"start");
-  text(choice,515,43,"p = "+fmt(decision.p,3),teal,21,"end");
-  [a,b].forEach(({k,ch},i)=>{
-    const y=102+i*62;
-    text(choice,36,y,"k = "+k,ink,20,"start");
-    grow(rect(choice,113,y-10,3.05*ch,20,i?teal:brick,2),113,moving,750+i*350);
-    text(choice,512,y,fmt(ch),ink,20,"end");
-  });
-  text(choice,275,217,"Difference in CH = "+fmt(a.ch-b.ch),muted,19);
-  const result=text(choice,275,282,"Working model     k = "+decision.selected,brick,29,"middle",750);
-  if(moving)appear(result,1840);
-  note(choice,"Recheck with new samples.");
+  const caption=text(scene,275,detail?352:296,detail?"Two subgroups on the left, three on the right.":"One dot per sample, in HCA leaf order.",muted,18);
+  if(moving)appear(caption,detail?2060:1520);
 }
 
 export function drawValidation(host,entry,moving) {
   const panels=element(host,"div","walk-panels");
   if(entry.route!=="kmeans-count") return drawExample(host,panels,entry,moving);
   const results=estimates();
-  const decision=assessSearch(results,nullMaxima);
   switch(entry.stepKey) {
     case "fit3":
       restartPlot(panels,results[2],moving);
@@ -286,18 +247,17 @@ export function drawValidation(host,entry,moving) {
     case "oneStart":
       singleStarts(panels,results,moving);
       curve(panels,results,"ch",10,false);
-      explain(host,entry,"One start per k versus 50 starts per k","\\mathrm{CH}(5)-\\mathrm{CH}(2)\\approx0.31");
+      explain(host,entry,"One start per k versus 50 starts per k","k=2:\\ 32/50\\qquad k=5:\\ 16/50");
       break;
-    case "global":
-      nullPlot(panels,decision,moving);
-      nullResult(panels,decision,moving);
-      explain(host,entry,"Test the whole search once",
-        "p=\\frac{1+"+decision.above+"}{1+"+nullMaxima.length+"}="+fmt(decision.p,3));
+    case "families":
+      compareWithHCA(panels,results,false,moving);
+      explain(host,entry,"The same two families in both methods",
+        "\\frac{"+results[1].hits+"}{"+starts+"}= "+fmt(100*results[1].hits/starts,0)+"\\%\\ \\text{of starts}");
       break;
     case "choice":
-      decisionTable(panels,results,decision,moving);
-      explain(host,entry,"Check the finer groups on new samples",
-        "\\mathrm{CH}(5)\\approx96.00\\qquad\\mathrm{CH}(2)\\approx95.69");
+      compareWithHCA(panels,results,true,moving);
+      explain(host,entry,"Two levels of detail",
+        "\\mathrm{CH}(5)-\\mathrm{CH}(2)\\approx "+fmt(results[4].ch-results[1].ch));
       break;
   }
 }
