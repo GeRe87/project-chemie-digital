@@ -1064,7 +1064,7 @@ export default {
       "stepKey": "fit3",
       "section": "Two levels of structure in the water samples",
       "visual": "walkthrough",
-      "notes": "130–135 min. Use the same 100 autoscaled water profiles for both methods. At each k, keep the fit with the lowest WSS from 50 starts. Compare all 1225 pairs of starts for the mean ARI. The repeat count asks how often a start finds exactly the best grouping. Each single-start search compares one run per k. The CH curve has two comparable peaks. Return to the two cuts in the average-linkage dendrogram. At each cut, the best K-means fit groups the same samples together as HCA, even if the labels differ. Show the 40 and 60 samples first, then the split into two and three smaller groups. This agreement describes our example. K-means need not give nested groups in general.",
+      "notes": "130–135 min. Use the same 100 autoscaled water profiles for both methods. At each k, keep the fit with the lowest WSS from 50 starts. Compare all 1225 pairs of starts for the mean ARI. The repeat count asks how often a start finds exactly the best grouping. Each of 50 searches compares one start for every k from 2 to 10. Award one win to the highest CH in each search. Each bar uses all 50 searches as the denominator. For the median, keep only the CH scores from searches that k won. Omit k with zero wins. The two leading candidates have similar winning scores. Distinguish winning 32 comparisons from reproducing the same split in 47 starts at a fixed k of 2. Return to the two cuts in the average-linkage dendrogram. At each cut, the best K-means fit groups the same samples together as HCA, even if the labels differ. Show the 40 and 60 samples first, then the split into two and three smaller groups. This agreement describes our example. K-means need not give nested groups in general.",
       "steps": [
         {
           "title": "How much error does each new centre remove?",
@@ -1089,14 +1089,14 @@ export default {
         },
         {
           "title": "How much does one start matter?",
-          "body": "Each tile shows which k scored highest using just one start per k. The result changes with the starting points. For the comparison with HCA we keep the best fit from 50 starts at each k.",
+          "body": "We try one start per k from 2 to 10. The two-cluster fit wins twice as often as the five-cluster fit. Their median winning CH scores differ by just 0.31.",
           "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
           "takeaway": "",
           "stepKey": "oneStart"
         },
         {
           "title": "Do we see the same two families as in HCA?",
-          "body": "The upper cut separates 40 samples from the other 60. With two centres, K-means finds this exact split in 47 of 50 starts.",
+          "body": "Now fix k at 2. In 47 of 50 starts, K-means gives the same split of 40 and 60 samples as the upper cut in the HCA tree.",
           "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
           "takeaway": "",
           "stepKey": "families"

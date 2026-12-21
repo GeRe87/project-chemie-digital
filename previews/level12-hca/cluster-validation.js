@@ -3,7 +3,7 @@ import { comparisonTree, chart, explain, svg, rect, text, line, element, motion,
 import { zSamples } from "./water100.js";
 import { drawExample } from "./cluster-example.js";
 import { compareCounts, starts } from "./kmeans-model.js";
-import { singleStartWinners } from "./cluster-selection.js";
+import { singleStartWinners, summariseWins } from "./cluster-selection.js";
 
 const indices = n => Array.from({length:n}, (_, i) => i);
 const n = zSamples.length;
@@ -130,22 +130,57 @@ function curve(panels, models, metric, limit, moving) {
   note(scene,within?"Number of centres k":"Number of centres k   ·   undefined at k = 1");
 }
 
-function singleStarts(panels,models,moving) {
+function singleStarts(host,panels,entry,models,moving) {
   const winners=singleStartWinners(models,n);
-  const scene=plot(panels,"One start per k","50 searches","Each tile shows which k has the highest CH for one series of starts.");
-  const choices=[...new Set(winners)].sort((a,b)=>a-b);
-  const palette=[teal,"#a66112",brick,"#5853a1"];
-  winners.forEach((v,i)=>{
-    const g=svg(scene,"g",{"data-single-winner":v});
+  const summary=summariseWins(winners);
+  const palette=[teal,"light-dark(#935610, #ffc071)",brick,"light-dark(#5853a1, #b9b3ff)"];
+  const colour=k=>palette[summary.findIndex(s=>s.k===k)%palette.length];
+  const scene=plot(panels,"One start per k",winners.length+" searches",
+    "Each tile shows the k with the highest CH in one search. "+summary.map(s=>"k = "+s.k+" wins "+s.count+" times").join(". "));
+  winners.forEach(({k,ch},i)=>{
+    const g=svg(scene,"g",{"data-single-winner":k});
     const x=58+(i%10)*48, y=54+Math.floor(i/10)*47;
-    const c=palette[choices.indexOf(v)%palette.length];
+    const c=colour(k);
+    svg(g,"title",{},"Search "+(i+1)+" · k = "+k+" · CH = "+fmt(ch));
     rect(g,x-20,y-20,41,40,blend(c,18),4);
-    text(g,x,y,v,c,21,"middle",740);
+    text(g,x,y,k,c,21,"middle",740);
     if(moving) appear(g,32*i,180);
   });
-  choices.forEach((k,i)=>text(scene,275+(i-(choices.length-1)/2)*125,304,
-    "k = "+k+" ("+winners.filter(v=>v===k).length+")",palette[i%4],18));
-  note(scene,"Counts show how often each k has the highest CH.");
+  const totals=svg(scene,"g",{});
+  summary.forEach(({k,count},i)=>text(totals,275+(i-(summary.length-1)/2)*125,304,
+    "k = "+k+" ("+count+")",colour(k),18));
+  if(moving) appear(totals,1560);
+  note(scene,"Each tile shows the k with the highest CH.");
+
+  const chart=plot(panels,"Win frequency","Winning scores only",summary.map(({k,share,median})=>
+    "k = "+k+" won "+fmt(100*share,0)+"% of searches. Median winning CH "+fmt(median)).join(". "));
+  const x=share=>71+share*335;
+  const delay=32*winners.length;
+  row(chart,["k","Share of searches won","Median CH"],[36,230,475],27,muted,18);
+  line(chart,12,49,538,49);
+  for(const tick of [0,.25,.5,.75,1]){
+    line(chart,x(tick),58,x(tick),285);
+    text(chart,x(tick),304,fmt(tick*100,0)+"%",muted,16);
+  }
+  summary.forEach(({k,count,share,median},i)=>{
+    const g=svg(chart,"g",{"data-win-k":k,"data-wins":count,"data-median":fmt(median)});
+    const c=colour(k), y=58+(i+.5)*227/summary.length;
+    text(g,36,y,k,c,22,"middle",750);
+    const bar=rect(g,x(0),y-14,x(share)-x(0),28,c,3);
+    const label=text(g,x(share)+9,y,fmt(100*share,0)+"%",ink,19,"start",700);
+    const score=text(g,475,y,fmt(median),ink,22,"middle",750);
+    if(moving) {
+      const start=delay+200*i;
+      appear(g,start,180);
+      grow(bar,x(0),true,start);
+      appear(label,start+450,200);
+      appear(score,start+650,240);
+    }
+  });
+  note(chart,"Each median includes only the wins for that k.");
+  const rates=summary.slice().sort((a,b)=>b.count-a.count).slice(0,2).map(({count,share})=>
+    "\\frac{"+count+"}{"+winners.length+"}="+fmt(share*100,0)+"\\%");
+  explain(host,entry,"Similar winning scores, different win rates",rates.join("\\qquad "));
 }
 
 function scoreTable(panels,models,limit,moving) {
@@ -245,9 +280,7 @@ export function drawValidation(host,entry,moving) {
       explain(host,entry,"Compare each fit with one centre","\\mathrm{CH}(k)=\\frac{(W_1-W_k)/(k-1)}{W_k/(100-k)}");
       break;
     case "oneStart":
-      singleStarts(panels,results,moving);
-      curve(panels,results,"ch",10,false);
-      explain(host,entry,"One start per k versus 50 starts per k","k=2:\\ 32/50\\qquad k=5:\\ 16/50");
+      singleStarts(host,panels,entry,results,moving);
       break;
     case "families":
       compareWithHCA(panels,results,false,moving);
