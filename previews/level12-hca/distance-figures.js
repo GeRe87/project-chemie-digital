@@ -386,8 +386,21 @@ function preprocessingStages(entry, panel, notes, lecture, table) {
     panel.append(view);
     return;
   }
-  const sampleTable = sourceTable(table, notes, prepLabels[key] + " readings", analytes, lecture.water, values.slice(0, 3));
-  sampleTable.tBodies[0].rows[0].cells[1].classList.add("minimum");
+  const title = key === "auto" ? "Z-scores for all ten samples" : prepLabels[key] + " readings";
+  const sampleTable = sourceTable(table, notes, title, analytes, lecture.water, values);
+  sampleTable.classList.add("transformed-samples");
+  if (key !== "scaled") {
+    values.forEach((row, i) => row.forEach((value, j) => {
+      const cell = sampleTable.tBodies[0].rows[i].cells[j + 1];
+      const rounded = Number(num(value, 3));
+      cell.dataset.sign = rounded < 0 ? "negative" : rounded > 0 ? "positive" : "zero";
+      if (rounded > 0) cell.textContent = "+" + cell.textContent;
+    }));
+  }
+  const {means: newMeans, sds: newSDs} = preprocess(values, "raw");
+  addRow(sampleTable, "Mean", fmt(newMeans)).classList.add("selected-sample");
+  addRow(sampleTable, "SD", fmt(newSDs)).classList.add("selected-sample");
+  sampleTable.tBodies[0].rows[0].cells[1].classList.add("worked-reading");
   const baseline = distanceRows(raw);
   const transformed = distanceRows(values);
   const label = prepLabels[key];

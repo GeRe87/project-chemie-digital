@@ -233,6 +233,26 @@ canvas { display: block; width: 100%; height: auto; }
   gap: clamp(.55rem, 1.5vh, 1.25rem);
 }
 .worked-panel > .matrix { flex: 1 0 auto; }
+.distance-lesson .transformed-samples thead th:first-child { width: 25%; }
+.distance-lesson .matrix.transformed-samples tbody tr td[data-sign="positive"] {
+  background: color-mix(in srgb, var(--lecture-teal) 24%, var(--pcd-surface-strong));
+}
+.distance-lesson .matrix.transformed-samples tbody tr td[data-sign="negative"] {
+  background: color-mix(in srgb, var(--lecture-brick) 19%, var(--pcd-surface-strong));
+}
+.transformed-samples td[data-sign="zero"], .transformed-samples .selected-sample { font-weight: bold; }
+.transformed-samples td.worked-reading { box-shadow: inset 0 0 0 2px var(--pcd-accent); font-weight: bold; }
+@media (min-width: 851px) {
+  .distance-lesson .content[data-composition-profile="worked-tables"] .matrix.transformed-samples :is(td, th) {
+    padding: .043em .12em;
+    font-size: clamp(13px, min(1.34vw, 2.15vh), 24px);
+    line-height: 1.12;
+  }
+  .distance-lesson .illustrated-notes:has(.transformed-samples) .lead.prose { padding-block: .42em; }
+  .illustrated-notes:has(.transformed-samples) .katex-display { margin: .1em 0 .32em; }
+  .illustrated-notes:has(.transformed-samples) details { margin-top: .32em; }
+  .distance-lesson .matrix.transformed-samples caption { padding-block: .31rem; }
+}
 .worked-panel .announce { margin: 0; }
 .worked-panel .matrix :is(td, th) { padding: .3em .22em; font-size: clamp(16px, min(1.7vw, 2.85vh), 28px); }
 .worked-panel[data-step="raw"] .matrix :is(td, th) { padding-block: .13em; font-size: clamp(14px, min(1.48vw, 2.35vh), 26px); }

@@ -221,14 +221,14 @@ export default {
       "takeaway": "Each column describes one analyte. Pearson correlation instead centres each sample profile across its readings.",
       "stepKey": "raw",
       "formula": "x_{A,1}=4\\ \\mathrm{mg/L}",
-      "legend": "The input has ten rows and three columns. $n=10$ and $s_j$ uses $n-1=9$ degrees of freedom. A, B and C are the three samples displayed.",
+      "legend": "The input has ten rows and three columns. $n=10$ and $s_j$ uses $n-1=9$ degrees of freedom. The distance tables compare samples A, B and C.",
       "section": "Distances",
       "visual": "preprocessing",
       "notes": "35–46 min. Compare A–B with A–C under four ways of treating each column. Let students calculate the nitrate z-score for A and predict which distances will change. End by switching to B–C and B–D to see a change in rank. All preprocessing uses the ten water samples.",
       "steps": [
         {
           "title": "Centring moves the origin of each column",
-          "body": "Subtract each column mean from all ten readings in that column. Its new mean is zero, and its spread stays the same.\nAll pairwise gaps stay the same. The shape of a sample profile can still change.",
+          "body": "Subtract the column mean from each reading. The spread stays the same.",
           "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrscal.htm",
           "takeaway": "Pearson changes because we subtract a different mean for each analyte. The other three distances stay the same.",
           "stepKey": "centred",
@@ -237,7 +237,7 @@ export default {
         },
         {
           "title": "Scaling changes how much each variable counts",
-          "body": "Start again with the raw values. Divide each reading by its column’s standard deviation. Each column now has unit standard deviation.\nA gap of one means one standard deviation for that analyte.",
+          "body": "Divide each raw reading by its column’s standard deviation.",
           "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrscal.htm",
           "takeaway": "The chloride gap between A and B is 24 mg/L. Dividing by 19.64 mg/L gives a gap of about 1.22 standard deviations.",
           "stepKey": "scaled",
@@ -246,12 +246,12 @@ export default {
         },
         {
           "title": "Autoscaling combines both operations",
-          "body": "Subtract the column mean, then divide by the column standard deviation. Each column now has mean zero and standard deviation one.\nA negative z-score means the reading is below the average.",
+          "body": "Centre each column, then divide by its standard deviation.",
           "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/matrscal.htm",
-          "takeaway": "The Euclidean gaps match those after scaling alone. Pearson can change again because centring changes the profiles.",
+          "takeaway": "A, B and C fall below all three means. For sulfate, F is exactly at the mean (0) and J is 1.285 standard deviations above it.\nThe Euclidean distances match those after scaling alone.",
           "stepKey": "auto",
           "formula": "\\begin{aligned}z_{ij}&=\\frac{x_{ij}-\\bar x_j}{s_j}\\\\z_{A,1}&=\\frac{4-14.8}{8.23}\\approx-1.312\\end{aligned}",
-          "legend": "Autoscaling here means a z-score for each variable across the ten samples. A z-score of 1 places a reading one standard deviation above its column mean. Calculations use unrounded values."
+          "legend": "Autoscaling here means a z-score for each variable across the ten samples. Negative values lie below the mean and positive values lie above it. Pearson can change again because centring changes the profiles. Calculations use unrounded values."
         },
         {
           "title": "Can preprocessing change the nearest neighbour?",
