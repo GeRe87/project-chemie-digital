@@ -535,18 +535,25 @@ export default {
       "position": 21
     },
     {
-      "title": "How much variation remains within each cluster?",
-      "body": "Cut the tree into k groups. For each sample, square its distance to its group centre. Add these values to get the within-cluster sum of squares (WSS). Start with one group.",
+      "title": "What does z mean for one water sample?",
+      "body": "Each z-score tells us how many standard deviations a reading lies above or below its column mean. The ten scores in one row form the sample profile zᵢ.",
       "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=920918#page=7",
       "takeaway": "",
-      "stepKey": "one",
+      "stepKey": "profile",
       "section": "Choosing a cut",
       "visual": "walkthrough",
-      "notes": "70–74 min. Keep the same average-linkage tree. For each k, take its k clusters, find their centroids and sum squared distances to them. These are nested cuts, not independently fitted k-means solutions. Invite a prediction before the next point. A bend is a visual heuristic, not a significance test.",
+      "notes": "70–74 min. Start with sample 001. Each column has its own mean and sample standard deviation. At k = 1 the centre is the zero vector because the columns are centred. At higher k, take column means within each group. WSS sums the squared distances across all 100 samples. These are cuts of the same average-linkage tree. A bend is a visual heuristic.",
       "steps": [
         {
+          "title": "How much variation remains within each cluster?",
+          "body": "Each group has a mean profile z̄g. The within-cluster sum of squares (WSS) adds the squared distances from every sample profile zᵢ to its own group centre.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=920918#page=7",
+          "takeaway": "",
+          "stepKey": "one"
+        },
+        {
           "title": "The first split nearly halves the variation",
-          "body": "Move the cut down to two groups. On average, samples now lie closer to their own group centre. The large drop in WSS supports the two broad families.",
+          "body": "Lower the cut to two groups. Each group now has its own mean profile. On average, the samples lie closer to their centres.",
           "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=920918#page=7",
           "takeaway": "",
           "stepKey": "two"
@@ -573,34 +580,41 @@ export default {
     },
     {
       "title": "How far can we move a cut without changing k?",
-      "body": "Read the tree from the top down. Call the highest merge h₁, the next h₂, and so on. The gap between two successive heights gives the range of cuts that keep the same groups.",
+      "body": "Read merge heights from the top down, starting at h₁. Rank the gaps between consecutive heights by width. A wider gap means more places to cut while keeping the same groups.",
       "source": "https://www.nist.gov/system/files/documents/mml/8-3_TDegen_APD_IV.pdf#page=16",
       "takeaway": "",
       "stepKey": "start",
       "section": "Choosing a cut",
       "visual": "walkthrough",
-      "notes": "74–77 min. Read the finished tree from the top. Number the merge heights in descending order. The interval between heights k−1 and k gives k groups. This example compares absolute gaps and also reports their relative sizes. The workshop reference discusses the relative version. Gaps are descriptive and depend on the linkage and scale. The displayed heights are rounded after calculation.",
+      "notes": "74–77 min. Compare the absolute gaps between consecutive merge heights for every k from 2 to 99. The widest is the first candidate. The runner-up gives a finer alternative here. The workshop reference discusses a related relative-gap criterion. No universal significance threshold is implied. A midpoint is a convenient choice within a gap, not its width.",
       "steps": [
         {
-          "title": "The first wide gap keeps two clusters",
-          "body": "Between h₁ and h₂ the cut crosses two branches. Move it anywhere in the shaded band and every sample stays in its original family.",
+          "title": "The widest gap gives two clusters",
+          "body": "The largest gap is 1.676. It spans heights 3.796 to 5.472. A cut anywhere inside this band crosses the same two branches.",
           "source": "https://www.nist.gov/system/files/documents/mml/8-3_TDegen_APD_IV.pdf#page=16",
           "takeaway": "",
           "stepKey": "two"
         },
         {
-          "title": "The next two cuts occupy narrow gaps",
-          "body": "The next three merges lie close together. Only a narrow range of heights gives exactly three groups, and the interval for four is narrower still.",
+          "title": "Three and four clusters need precise cuts",
+          "body": "For three groups, the interval is only 0.120 wide. For four it shrinks to 0.012. A small change in cut height can change the number of groups.",
           "source": "https://www.nist.gov/system/files/documents/mml/8-3_TDegen_APD_IV.pdf#page=16",
           "takeaway": "",
           "stepKey": "middle"
         },
         {
-          "title": "A second wide gap keeps five clusters",
-          "body": "A cut between h₄ and h₅ crosses five branches. Both two and five persist over wide intervals. Choose the level that answers the chemical question.",
+          "title": "The second widest gap gives five clusters",
+          "body": "The gap from 2.491 to 3.664 is the second largest. It gives five groups. The third widest gap is only 0.185.",
           "source": "https://www.nist.gov/system/files/documents/mml/8-3_TDegen_APD_IV.pdf#page=16",
           "takeaway": "",
           "stepKey": "five"
+        },
+        {
+          "title": "Which heights should we use for the cuts?",
+          "body": "The widest gap favours two families. The next widest gives five profiles. Cut halfway inside either interval to leave equal room above and below. The question determines which level to report.",
+          "source": "https://www.nist.gov/system/files/documents/mml/8-3_TDegen_APD_IV.pdf#page=16",
+          "takeaway": "",
+          "stepKey": "cuts"
         }
       ],
       "category": "cd:WorkedCalculationSlide",
@@ -609,28 +623,28 @@ export default {
       "position": 23
     },
     {
-      "title": "Single linkage uses the minimum distance",
-      "body": "We now compare seven points on a grid. Three groups remain. C and F are the closest neighbours across groups, so one short link joins ABC to FG.",
+      "title": "Average linkage uses every cross-pair",
+      "body": "Start with the familiar rule. Seven points form three groups. The six distances between ABC and DE have the lowest mean, so these two groups merge next.",
       "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
       "takeaway": "",
-      "stepKey": "single",
+      "stepKey": "average",
       "section": "Linkage rules",
       "visual": "walkthrough",
-      "notes": "77–83 min. All four trees use the same seven points and Euclidean geometry. Compare the next merge after ABC, DE and FG have formed. Minimum and single mean the same thing, as do maximum and complete. Average uses all cross-pairs. The height in the Ward tree is the increase in within-cluster SSE, not the square root convention used in some software.",
+      "notes": "77–82 min. All four trees use the same seven points. Compare the next merge after ABC, DE and FG have formed. Begin with average linkage. Minimum and single mean the same thing, as do maximum and complete. In the Ward tree, height is the increase in WSS.",
       "steps": [
+        {
+          "title": "Single linkage uses the minimum distance",
+          "body": "Keep the same points and groups. C and F are the closest neighbours across groups, so one short link now joins ABC to FG.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "single"
+        },
         {
           "title": "Complete linkage uses the maximum distance",
           "body": "For each candidate merge, find the largest distance across the two groups. Choose the smallest of these maxima. DE now joins FG.",
           "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
           "takeaway": "",
           "stepKey": "complete"
-        },
-        {
-          "title": "Average linkage uses every cross-pair",
-          "body": "For ABC and DE, compare each of the three points with both points in DE. The mean of these six distances is the lowest of the three candidate means.",
-          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
-          "takeaway": "",
-          "stepKey": "average"
         },
         {
           "title": "Ward’s method minimises the increase in WSS",
@@ -653,7 +667,7 @@ export default {
       "stepKey": "matrix",
       "section": "Two-way hierarchical clustering",
       "visual": "walkthrough",
-      "notes": "83–87 min. Use the same 100 by 10 autoscaled matrix. Cluster row profiles and then the ten variable vectors, both with Euclidean distance and average linkage. Reordering preserves every observation. The trees have different distance scales. Hover or tap a cell to inspect a value. End with a chemical interpretation of group 2. A shared pattern does not establish a causal link.",
+      "notes": "82–86 min. Use the same 100 by 10 autoscaled matrix. Cluster row profiles and then the ten variable vectors, both with Euclidean distance and average linkage. Reordering preserves every observation. The trees have different distance scales. Hover or tap a cell to inspect a value. Compare the group means in the original units. The column tree places similar profiles together. It does not rank variables by importance or identify causes.",
       "steps": [
         {
           "title": "First, bring similar samples together",
@@ -670,8 +684,8 @@ export default {
           "stepKey": "columns"
         },
         {
-          "title": "Which measurements distinguish group 2?",
-          "body": "Follow the second band across to pH and dissolved oxygen. Both tend to be high in these 20 samples. The side tree identifies the samples and the top tree links the two measurements.",
+          "title": "Group 2 has the highest mean pH and oxygen level",
+          "body": "The side tree groups 20 samples together. The red block shows what they share. The table compares their pH and dissolved oxygen with the other groups in the original units.",
           "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936389#page=5",
           "takeaway": "",
           "stepKey": "read"
@@ -683,17 +697,33 @@ export default {
       "position": 25
     },
     {
-      "title": "Try the original ten water samples",
-      "body": "Return to the ten water samples from the start. Use average linkage with nitrate and chloride.\nAdvance the analysis and compare a two-group cut with the clusters in the scatterplot.",
-      "source": "",
+      "title": "Ten informative measurements separate the groups",
+      "body": "In a new simulation, all ten measurements vary by group. Every pair from the same group is closer than any pair from different groups. The five colours show the known groups.",
+      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
       "takeaway": "",
-      "stepKey": "",
-      "section": "Transfer to multivariate data",
-      "visual": "transfer",
-      "notes": "87–89 min. Use the toggle to show standardised distances. Ask how a third feature would change the distance calculation and what would remain the same in the agglomeration. A high-dimensional distance matrix still has one row and column per sample.",
+      "stepKey": "signal",
+      "section": "Noise and similarity",
+      "visual": "walkthrough",
+      "notes": "86–89 min. Use the same sample identities and simulated group labels. For this controlled variant replace conductivity and iron with simulated sodium and calcium. Keep all ten informative readings fixed and add 90 independent noise channels. Scale each column to unit variance. The known groups are used only to check the results. The nearest-neighbour count describes this simulation, not an accuracy estimate for future samples. Feature selection requires separate evidence.",
+      "steps": [
+        {
+          "title": "What happens when we add 90 noise variables?",
+          "body": "Keep the ten signals and add 90 random measurements. Autoscaling gives every column equal variance. Noise now contributes to every distance, and the two ranges overlap.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "mixed"
+        },
+        {
+          "title": "Who is closest to sample 001?",
+          "body": "Sample 001 belongs to group 1. Its nearest neighbour changes from 041 in group 1 to 090 in group 5. A heatmap can suggest patterns, but it cannot reliably pick out the ten signals.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "neighbour"
+        }
+      ],
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
-      "route": "17",
+      "route": "noise",
       "position": 26
     },
     {

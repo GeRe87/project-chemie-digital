@@ -1,8 +1,10 @@
 import katex from "./katex/katex.mjs";
 import { svgElement as svg } from "./distance-figures.js";
-import { hierarchy } from "./hca.js";
-import { zSamples, variables, raw, scaled, wss } from "./water100.js";
+import { euclidean, hierarchy } from "./hca.js";
+import { samples, zSamples, variables, raw, scaled, wss } from "./water100.js";
 import { drawLinkage } from "./linkage-demo.js";
+
+import { noiseExample } from "./noise-model.js";
 
 const ink = "var(--pcd-foreground)";
 const muted = "var(--pcd-chart-axis)";
@@ -71,7 +73,12 @@ function explain(host, entry, label, formula) {
   const strip = element(host, "div", "walk-explanation");
   const copy = element(strip, "div", "walk-copy");
   element(copy, "strong", "walk-phase", label);
-  element(copy, "p", "", entry.body);
+  const paragraph = element(copy, "p", "");
+  const symbols = {"zᵢ":"\\mathbf{z}_i", "z̄g":"\\bar{\\mathbf{z}}_g"};
+  for (const token of entry.body.split(/(zᵢ|z̄g)/)) {
+    if (symbols[token]) katex.render(symbols[token], element(paragraph, "span", ""));
+    else paragraph.append(token);
+  }
   const eq = element(strip, "div", "walk-equation");
   katex.render(formula, eq, {displayMode: true});
 }
@@ -92,12 +99,12 @@ function branches(parent, node, pos, colour, weight, moving, delay = 0, sideways
   visit(node);
 }
 
-function tree(parent, {rawData = false, large = false, k, previous, bands = [], moving, animateTree = false}) {
+function tree(parent, {rawData = false, large = false, k, previous, bands = [], choices = false, moving, animateTree = false}) {
   const top = rawData ? raw.at(-1).created : root;
   const data = rawData ? sorted(top) : leaves;
   const narrow = large && matchMedia("(max-width: 700px)").matches;
   const W = large && !narrow ? 1100 : 550;
-  const left = large && !narrow ? 78 : rawData ? 52 : 44, right = W - (large && !narrow ? 30 : 16);
+  const left = large && !narrow ? 78 : rawData ? 52 : 44, right = W - (choices ? 112 : large && !narrow ? 30 : 16);
   const span = right - left, bottom = large ? 292 : 296;
   const max = rawData ? 260 : 6;
   const y = h => bottom - h / max * (bottom - 26);
@@ -137,7 +144,17 @@ function tree(parent, {rawData = false, large = false, k, previous, bands = [], 
   branches(branchLayer, top, [x, y], palette, g => g.members.length >= 20 ? 3.2 : large && !narrow ? 1.85 : 1.35,
     moving && animateTree, rawData ? 0 : 400);
   const strip = svg(scene, "g", {"data-strip":"groups"});
-  if (gapMode && (!k || k === 2)) {
+  if (choices) {
+    bands.forEach((n, i) => {
+      const c = i === 0 ? teal : brick;
+      const py = y(cut(n));
+      const mark = svg(scene, "g", {"data-threshold":fmt(cut(n))});
+      line(mark, left, py, right, py, c, 2.8).setAttribute("stroke-dasharray", "9 5");
+      rect(mark, right + 4, py - 15, 94, 30, c, 4);
+      text(mark, right + 51, py, "h = " + fmt(cut(n)), "var(--pcd-accent-foreground)", 16);
+      if (moving) appear(mark, 220 + 700 * i);
+    });
+  } else if (gapMode && (!k || k === 2)) {
     for (const [j, title] of ["h₁", "h₂"].entries()) {
       const py = y(height(j + 1));
       const label = text(scene, left + 14, py - 4, title, teal, 19, "start", 750);
@@ -205,10 +222,82 @@ function tree(parent, {rawData = false, large = false, k, previous, bands = [], 
     }
   } else {
     text(scene, (left + right) / 2, 344, large ? "Each colour marks one of the five simulated groups." :
-      gapMode && bands.length ? "Shading marks the gaps between merges." : "One leaf per sample", muted, large && !narrow ? 21 : 18);
+      choices ? "Each dashed line marks a midpoint." : gapMode && bands.length ? "Shading marks the gaps between merges." : "One leaf per sample", muted, large && !narrow ? 21 : 18);
   }
 }
 
+
+// Start with an actual water-sample row. The profile on the right is the vector in WSS.
+function profile(panels, moving) {
+  const values = samples[0].values;
+  const z = zSamples[0].values;
+  const stats = values.map((value, j) => {
+    const mean = samples.reduce((s, row) => s + row.values[j], 0) / samples.length;
+    const sd = Math.sqrt(samples.reduce((s, row) => s + (row.values[j] - mean) ** 2, 0) / (samples.length - 1));
+    return [value, mean, sd];
+  });
+  const a = chart(panels, "Sample 001", "Raw values and column statistics", 550, 375,
+    "The first reading is nitrate. Its z-score is " + fmt(z[0]) + " standard deviations from the column mean.");
+  const b = chart(panels, "Profile of sample 001", "Ten z-scores", 550, 375,
+    "Scores for sample 001 in the same order as the readings. " + z.map(v => fmt(v)).join(", "));
+  const cols = [23, 276, 405, 523];
+  const axis = 274;
+  ["Variable", "Reading", "Mean", "Std. dev."].forEach((label, j) =>
+    text(a, cols[j], 24, label, muted, 18, j ? "end" : "start"));
+  text(b, 23, 24, "Variable", muted, 18, "start");
+  text(b, 524, 24, "z", muted, 19, "end");
+  for (const tick of [-2, -1, 0, 1, 2]) {
+    const x = axis + tick * 76;
+    line(b, x, 47, x, 363, tick ? grid : muted, tick ? 1 : 1.8);
+    text(b, x, 24, tick, muted, 18);
+  }
+  for (const view of [a, b]) line(view, 18, 45, 532, 45);
+  variables.forEach((v, j) => {
+    const y = 62 + j * 31.4;
+    const bar = z[j] * 76;
+    const c = z[j] < 0 ? teal : brick;
+    if (j === 0) {
+      for (const view of [a, b]) rect(view, 11, y-15, 528, 30, blend(teal, 14), 3);
+    }
+    const label = v.split(" ")[0];
+    text(a, cols[0], y, v, ink, 17, "start");
+    stats[j].forEach((value, i) => text(a, cols[i+1], y, fmt(value, j === 3 ? 3 : 2), ink, 18, "end"));
+    text(b, 23, y, label === "Turbidity" ? "Turb." : label, ink, 17, "start");
+    const mark = rect(b, axis + Math.min(0, bar), y-9, Math.abs(bar), 18, c, 2);
+    const number = text(b, 524, y, fmt(z[j]), c, 19, "end", 740);
+    if (moving) {
+      mark.style.transformOrigin = axis + "px 0";
+      motion(mark, [{transform:"scaleX(0)"}, {transform:"none"}], 480, j * 120);
+      appear(number, 250 + j * 120);
+    }
+  });
+  const [reading, mean, sd] = stats[0];
+  return "z_{1,1}=\\frac{x_{1,1}-\\bar{x}_1}{s_1}\\approx\\frac{" + fmt(reading) + "-" +
+    fmt(mean) + "}{" + fmt(sd) + "}\\approx " + fmt(z[0]);
+}
+
+function cutChoices(panels, moving) {
+  const ordered = array(scaled.length - 2).map(i => i + 2).sort((a, b) => gap(b) - gap(a));
+  const top = ordered.slice(0, 2);
+  tree(panels, {bands:top, moving, choices:true});
+  const right = chart(panels, "Rank the gaps", "All 98 intervals", 550, 375,
+    "The widest gap gives two families. The next widest gives five groups.");
+  ["Rank", "Groups", "Gap width", "Cut height"].forEach((label, j) =>
+    text(right, [57, 178, 318, 464][j], 34, label, muted, 18));
+  line(right, 15, 61, 535, 61);
+  top.forEach((k, j) => {
+    const colour = j === 0 ? teal : brick;
+    const row = svg(right, "g", {"data-rank":j + 1});
+    const y = 76 + j * 108;
+    rect(row, 13, y, 524, 96, blend(colour, 10), 6);
+    [j + 1, "k = " + k, fmt(gap(k), 3), fmt(cut(k))].forEach((val, i) =>
+      text(row, [57, 178, 318, 464][i], y + 26, val, colour, 22, "middle", 750));
+    text(row, 275, y + 68, fmt(height(k),3) + " < cut height < " + fmt(height(k-1),3), ink, 19);
+    if (moving) appear(row, 220 + j * 700);
+  });
+  text(right, 275, 314, "The next largest gap is " + fmt(gap(ordered[2]), 3) + ".", muted, 18);
+  text(right, 275, 346, "Wide gaps suggest cuts. There is no fixed threshold.", muted, 17);
+}
 
 function elbow(parent, k, previous, moving) {
   const err = array(10).map(i => error(i + 1));
@@ -277,6 +366,29 @@ function deltas(parent, k, previous, moving) {
 }
 
 
+const originals = new Map(samples.map(s => [s.label, s.values]));
+const meanReading = (members, j) => members.reduce((s, sample) => s + originals.get(sample.label)[j], 0) / members.length;
+
+function groupMeans(scene, narrow, moving) {
+  const panel = svg(scene, "g", {"data-panel":"means",
+    transform:narrow ? "translate(625 618) scale(1.3) translate(-982 -260)" : ""});
+  text(panel, 982, 174, "Group means", ink, 19, "middle", 750);
+  const x = [907, 968, 1045];
+  ["Group", "pH", "O₂ (mg/L)"].forEach((v, j) => text(panel, x[j], 207, v, muted, 16));
+  groups(5).forEach(({members}, i) => {
+    const row = svg(panel, "g", {"data-group":i + 1});
+    const y = 239 + i * 33;
+    if (i === 1) rect(row, 880, y - 16, 209, 32, blend(brick, 16), 4);
+    text(row, x[0], y, "G" + (i + 1), ink, 17);
+    [5, 9].forEach((v, j) => {
+      const mean = meanReading(members, v);
+      text(row, x[j + 1], y, fmt(mean), i === 1 ? brick : ink, 18, "middle", i === 1 ? 800 : 540);
+    });
+    if (moving) appear(row, 780 + 130 * i);
+  });
+  return panel;
+}
+
 function heatmap(parent, step, moving) {
   const cols = variables.map((name, j) => ({label: name.split(" ")[0], j,
     values: zSamples.map(sample => sample.values[j])}));
@@ -284,7 +396,7 @@ function heatmap(parent, step, moving) {
   const rows = step >= 1 ? leaves : zSamples;
   const order = step >= 2 ? sorted(colTree) : cols;
   const narrow = matchMedia("(max-width: 700px)").matches;
-  const scene = chart(parent, "100 samples × 10 variables", "Autoscaled values", narrow ? 875 : 1100, narrow ? 657 : 420,
+  const scene = chart(parent, "100 samples × 10 variables", "Autoscaled values", narrow ? 875 : 1100, narrow ? (step === 3 ? 795 : 657) : 420,
     "Teal represents negative z-scores and red represents positive z-scores. " +
     ["Original row and column order.", "Sample tree on the left.", "Sample tree and variable tree.",
       "Group two has high pH and high dissolved oxygen."][step]);
@@ -375,9 +487,11 @@ function heatmap(parent, step, moving) {
   ["−2", "0", "+2"].forEach((v, i) => text(legend, 895 + i * 88, 123, v, muted, 17));
   if (!narrow) line(scene, 886, 153, 1078, 153);
   const selection = svg(scene, "rect", {fill:"none", stroke: ink, "stroke-width":2, width:w - 2, height:6, visibility:"hidden"});
+  const meansPanel = step === 3 ? groupMeans(scene, narrow, moving) : null;
   const inspect = svg(scene, "g", {"aria-live":"polite",
     transform:narrow ? "translate(628 570) scale(1.25) translate(-982 -240)" : ""});
   function show(i, j) {
+    meansPanel?.setAttribute("visibility", "hidden");
     inspect.replaceChildren();
     const s = rows[i], c = order[j];
     text(inspect, 982, 194, "Sample " + s.label, ink, 21);
@@ -391,13 +505,7 @@ function heatmap(parent, step, moving) {
     selection.setAttribute("y", top + (i + .5) * h - 3);
     selection.setAttribute("visibility", "visible");
   }
-  if (step === 3) {
-    const means = groups(5)[1].members;
-    text(inspect, 982, 193, "Group 2 means", ink, 20);
-    [5, 9].forEach((j, i) => text(inspect, 982, 243 + i * 42,
-      cols[j].label + "    z = +" + fmt(means.reduce((sum, s) => sum + s.values[j], 0) / means.length), brick, 20));
-    if (moving) appear(inspect, 1050);
-  } else {
+  if (step !== 3) {
     text(inspect, 982, 237, "Point to a cell", muted, 18);
     text(inspect, 982, 262, "to inspect it.", muted, 18);
   }
@@ -414,8 +522,118 @@ function heatmap(parent, step, moving) {
   };
   overlay.addEventListener("pointermove", locate);
   overlay.addEventListener("pointerdown", locate);
+  if (meansPanel) overlay.addEventListener("pointerleave", () => {
+    meansPanel.removeAttribute("visibility");
+    inspect.replaceChildren();
+    selection.setAttribute("visibility", "hidden");
+  });
 }
 
+
+// Colour identifies the simulated source group only after both trees have been fitted.
+function noiseTree(parent, data, moving) {
+  const {tree: top, samples} = data;
+  const order = sorted(top);
+  const scene = chart(parent, "Average linkage", samples[0].values.length + " variables", 550, 375,
+    "The colour below each leaf shows its simulated group.");
+  const max = Math.ceil(top.height / 2) * 2;
+  const x = s => 48 + (order.indexOf(s) + .5) * 4.84;
+  const y = h => 288 - 260 * h / max;
+  for (let h = 0; h <= max; h += max > 10 ? 4 : 1) {
+    line(scene, 48, y(h), 532, y(h));
+    text(scene, 38, y(h), h, muted, 17, "end");
+  }
+  line(scene, 48, 25, 48, 288, muted);
+  branches(scene, top, [x, y], () => ink, g => g.members.length >= 20 ? 2.8 : 1.4, moving);
+  order.forEach(s => {
+    const stripe = rect(scene, x(s) - 2.42, 295, 4.98, 13, colours[s.group - 1]);
+    svg(stripe, "title", {}, "Sample " + s.label + " · group " + s.group);
+  });
+  text(scene, 284, 340, "Colours show the five simulated groups.", muted, 18);
+}
+
+function pairRanges(parent, data, moving) {
+  const scene = chart(parent, "Pairwise distances", "4,950 sample pairs", 550, 375,
+    "The ranges show the minimum and maximum Euclidean distance among pairs of each kind.");
+  const x = d => 28 + d * 27.1;
+  const start = Math.min(...data.between), end = Math.max(...data.within);
+  for (let n = 0; n <= 18; n += 3) {
+    line(scene, x(n), 71, x(n), 288);
+    text(scene, x(n), 307, n, muted, 18);
+  }
+  line(scene, x(0), 288, x(18), 288, muted, 1.5);
+  if (end > start) {
+    const band = rect(scene, x(start), 72, x(end)-x(start), 214, blend(brick, 16));
+    if (moving) appear(band, 1150);
+  }
+  [data.within, data.between].forEach((distances, i) => {
+    const lo = Math.min(...distances), hi = Math.max(...distances);
+    const y = 110 + 128 * i;
+    const c = i ? brick : teal;
+    text(scene, 28, y - 64, i ? "Different groups" : "Same group", c, 21, "start", 750);
+    const extent = text(scene, 516, y - 64, fmt(lo) + " to " + fmt(hi), ink, 19, "end");
+    const span = rect(scene, x(lo), y - 12, x(hi)-x(lo), 24, c, 3);
+    span.dataset.pairs = distances.length;
+    if (moving) {
+      span.style.transformOrigin = x(lo) + "px 0";
+      motion(span, [{transform:"scaleX(0)"}, {transform:"none"}], 670, i * 410);
+      appear(extent, 370 + i * 410);
+    }
+  });
+  const result = end > start ? "Overlapping ranges" : "Separate ranges";
+  const label = text(scene, 274, 348, result, ink, 20, "middle", 750);
+  if (moving) appear(label, 1210);
+}
+
+function neighbours(parent, data, moving, delay) {
+  const {samples, nearest} = data;
+  const first = samples[0];
+  const winner = nearest[0].sample;
+  const colour = winner.group === first.group ? teal : brick;
+  const scene = chart(parent, first.values.length + " variables", "Distance from 001", 550, 375,
+    "The closest sample to 001 is " + winner.label + " in group " + winner.group + ".");
+  const x = d => 75 + d * 24.7;
+  const y = group => 50 + (group - 1) * 46;
+  for (let j = 1; j <= 5; j++) {
+    text(scene, 54, y(j), "G" + j, ink, 18, "end");
+    line(scene, 75, y(j), 520, y(j));
+  }
+  for (let d = 0; d <= 18; d += 3) {
+    line(scene, x(d), 28, x(d), 258);
+    text(scene, x(d), 280, d, muted, 17);
+  }
+  const dots = svg(scene, "g", {});
+  samples.slice(1).forEach(s => {
+    svg(dots, "circle", {cx:x(euclidean(first.values, s.values)), cy:y(s.group),
+      r:4.7, fill:colours[s.group - 1], opacity:.78});
+  });
+  const ring = svg(scene, "circle", {cx:x(nearest[0].distance), cy:y(winner.group),
+    r:11, fill:"none", stroke:ink, "stroke-width":2.5});
+  const result = text(scene, 275, 329, "Nearest neighbour    " + winner.label + "   ·   G" + winner.group +
+    "   ·   d = " + fmt(nearest[0].distance), colour, 19, "middle", 750);
+  if (moving) {
+    appear(dots, delay);
+    appear(ring, delay + 340);
+    appear(result, delay + 650);
+  }
+}
+
+function noiseLesson(parent, panels, entry, moving) {
+  const {clean, noisy} = noiseExample();
+  const data = entry.stepKey === "signal" ? clean : noisy;
+  if (entry.stepKey === "neighbour") {
+    neighbours(panels, clean, moving, 0);
+    neighbours(panels, noisy, moving, 800);
+    explain(parent, entry, "Compare sample 001 with the other 99 samples",
+      "\\begin{aligned}d(001,041)&\\approx " + fmt(clean.nearest[0].distance) +
+      "\\\\d(001,090)&\\approx " + fmt(noisy.nearest[0].distance) + "\\end{aligned}");
+  } else {
+    noiseTree(panels, data, moving);
+    pairRanges(panels, data, moving);
+    explain(parent, entry, "Simulated water samples · all variables autoscaled",
+      "\\begin{gathered}\\text{Nearest neighbour in the same group}\\\\ " + data.matches + "\\;\\text{of}\\;100\\;\\text{samples}\\end{gathered}");
+  }
+}
 
 export function drawAnalysis(host, entry, animate) {
   const {step, route, stepKey} = entry;
@@ -428,7 +646,9 @@ export function drawAnalysis(host, entry, animate) {
     return;
   }
   const panels = element(host, "div", "walk-panels");
-  if (route === "water-100" || route === "cluster-count") {
+  if (route === "noise") {
+    noiseLesson(host, panels, entry, moving);
+  } else if (route === "water-100" || route === "cluster-count") {
     panels.classList.add("analysis-wide");
     const sizes = route === "cluster-count";
     const k = sizes ? (step ? 5 : 2) : null;
@@ -442,36 +662,47 @@ export function drawAnalysis(host, entry, animate) {
         "z_{ij}=\\frac{x_{ij}-\\bar x_j}{s_j}" : "\\mathrm{EC}\\;(\\mu\\mathrm{S/cm})\\quad\\mathrm{Fe}\\;(\\mu\\mathrm{g/L})");
     }
   } else if (route === "elbow") {
-    const steps = [1, 2, 5, 10];
+    if (stepKey === "profile") {
+      const example = profile(panels, moving);
+      explain(host, entry, "Nitrate in sample 001", example);
+      return;
+    }
+    const steps = [null, 1, 2, 5, 10];
     const k = steps[step], previous = steps[step - 1] || 0;
     tree(panels, {k, previous, moving});
     elbow(panels, k, previous, moving);
     const gain = j => fmt(error(j-1) - error(j), 1);
-    const equations = [
-      "\\mathrm{WSS}(k)=\\sum_{g=1}^k\\sum_{i\\in G_g}\\|z_i-\\bar z_g\\|^2",
+    const equations = [null,
+      "\\mathrm{WSS}(k)=\\sum_{g=1}^k\\sum_{i\\in G_g}\\|\\mathbf{z}_i-\\bar{\\mathbf{z}}_g\\|^2",
       "\\mathrm{WSS}(1)-\\mathrm{WSS}(2)\\approx " + gain(2),
       "\\mathrm{WSS}(4)-\\mathrm{WSS}(5)\\approx " + gain(5),
       "4\\to5:\\; -" + gain(5) + "\\qquad 5\\to6:\\; -" + gain(6)
     ];
     explain(host, entry, "Variation within groups", equations[step]);
   } else if (route === "height-gaps") {
+    if (stepKey === "cuts") {
+      cutChoices(panels, moving);
+      explain(host, entry, "A practical rule for choosing a cut", "h_{\\mathrm{cut}}=\\frac{h_{k-1}+h_k}{2}");
+      return;
+    }
     const steps = [1, 2, 4, 5];
     const k = steps[step], previous = steps[step - 1] || 1;
     tree(panels, {k:step ? k : null, previous, moving, bands:[[], [2], [3, 4], [2, 5]][step]});
     deltas(panels, k, previous, moving);
     const formula = ["\\Delta_k=h_{k-1}-h_k",
-      "\\Delta_2\\approx " + fmt(gap(2), 3) + "\\quad (" + fmt(100*gap(2)/height(1),1) + "\\%\\;\\mathrm{of}\\; h_1)",
+      "\\Delta_2=" + fmt(height(1),3) + "-" + fmt(height(2),3) + "\\approx " + fmt(gap(2), 3),
       "\\Delta_3\\approx " + fmt(gap(3),3) + "\\qquad\\Delta_4\\approx " + fmt(gap(4),3),
-      "\\Delta_5\\approx " + fmt(gap(5), 3) + "\\quad (" + fmt(100*gap(5)/height(4),1) + "\\%\\;\\mathrm{of}\\; h_4)"];
+      "\\Delta_5=" + fmt(height(4),3) + "-" + fmt(height(5),3) + "\\approx " + fmt(gap(5), 3)];
     explain(host, entry, "Top-down comparison of merge heights", formula[step]);
   } else if (route === "two-way") {
     panels.classList.add("analysis-wide");
     heatmap(panels, step, moving);
-    const labels = ["Read the colour scale", "Cluster the rows", "Cluster the columns", "Read a block"];
+    const groupTwo = groups(5)[1].members;
+    const labels = ["Read the colour scale", "Cluster the rows", "Cluster the columns", "Compare the same measurements across groups"];
     const equations = ["Z\\in\\mathbb{R}^{100\\times 10}",
       "d(i,j)=\\sqrt{\\sum_{v=1}^{10}(z_{iv}-z_{jv})^2}",
       "d(u,v)=\\sqrt{\\sum_{i=1}^{100}(z_{iu}-z_{iv})^2}",
-      "20\\;\\mathrm{samples}\\times 2\\;\\mathrm{variables}"];
+      "\\mathrm{G2}\\qquad \\mathrm{pH}\\;" + fmt(meanReading(groupTwo, 5)) + "\\qquad \\mathrm{O}_2\\;" + fmt(meanReading(groupTwo, 9)) + "\\,\\mathrm{mg/L}"];
     explain(host, entry, labels[step], equations[step]);
   }
 }

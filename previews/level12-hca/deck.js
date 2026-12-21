@@ -1,7 +1,7 @@
 import katex from "./katex/katex.mjs";
 import lecture from "./lecture.js";
 import { createTeachingCategory } from "./teaching-category.mjs";
-import { euclidean, hierarchy, standardise } from "./hca.js";
+import { euclidean } from "./hca.js";
 import { stagedScene, drawWalk, cutFigure, stopWalk } from "./hca-walkthrough.js";
 import { drawAnalysis } from "./hca-analysis.js";
 import { distanceFigure, svgElement } from "./distance-figures.js";
@@ -42,9 +42,8 @@ themeButton.addEventListener("click", () => {
   setTheme(theme);
 });
 setTheme(new URLSearchParams(location.search).get("theme") === "light" ? "light" : "dark");
-const water = lecture.water.map(sample => ({ ...sample, values: sample.values.slice(0, 2) }));
-const waterZ = standardise(water);
-const comparisonSamples = water.slice(0, 4);
+const comparisonSamples = lecture.water.slice(0, 4).map(sample => ({ ...sample, values: sample.values.slice(0, 2) }));
+
 function node(tag, value, css) {
   const element = document.createElement(tag);
   if (value !== undefined) element.textContent = value;
@@ -62,13 +61,6 @@ function appendMathText(element, content) {
       element.append(math);
     }
   });
-  return element;
-}
-
-function button(text, handler) {
-  const element = node("button", text);
-  element.type = "button";
-  element.addEventListener("click", handler);
   return element;
 }
 
@@ -100,8 +92,6 @@ function canvas(container, label, width, height) {
   return { drawing, context, width, height };
 }
 
-// Only the primary plot adapts to its column. The composite HCA views use
-// coordinated drawing sizes for the tree, matrix and number line.
 function columnPlot(container, label, width, height) {
   const plot = canvas(container, label, width, height);
   const {drawing, context} = plot;
@@ -144,43 +134,6 @@ function dot(context, x, y, color, radius = 7) {
 
 function format(value) {
   return Number.isInteger(value) ? String(value) : value.toFixed(2);
-}
-
-function scatter(plot, points, options) {
-  const {context: c, width: w, height: h} = plot;
-  const margin = 52;
-  const x = value => margin + (value - options.x[0]) * (w - margin - 24) / (options.x[1] - options.x[0]);
-  const y = value => h - margin - (value - options.y[0]) * (h - margin - 25) / (options.y[1] - options.y[0]);
-  c.clearRect(0, 0, w, h);
-  const ticks = ([a, b]) => Array.from({length: 5}, (_, i) => a + (b - a) * i / 4);
-  for (const xv of options.xTicks ?? ticks(options.x)) {
-    segment(c, [[x(xv), 25], [x(xv), h - margin]], grid, 1);
-    text(c, format(xv), x(xv), h - margin + 18, {align: "center", size: 12, color: muted});
-  }
-  for (const yv of options.yTicks ?? ticks(options.y)) {
-    segment(c, [[margin, y(yv)], [w - 24, y(yv)]], grid, 1);
-    text(c, format(yv), margin - 6, y(yv) + 4, {align: "right", size: 12, color: muted});
-  }
-  segment(c, [[margin, 25], [margin, h - margin], [w - 24, h - margin]], muted, 1.5);
-  text(c, options.xLabel, (w + margin) / 2, h - 9, {align: "center", size: 14});
-  text(c, options.yLabel, margin, 17, {size: 14});
-  for (const sample of points) {
-    const [a, b] = sample.values;
-    const color = options.groupColors?.get(sample.label) ?? colors[0];
-    const selected = sample === options.focus;
-    const [dx, dy] = options.offsets?.[sample.label] ?? [10, -8];
-    dot(c, x(a), y(b), color, selected ? 9 : 5);
-    text(c, sample.label, x(a) + dx, y(b) + dy, {color, align: dx < 0 ? "right" : "left"});
-  }
-}
-
-function waterOptions(mode) {
-  if (mode === "standard") {
-    return { x: [-2, 2], y: [-2, 2], xLabel: "Nitrate (z-score)", yLabel: "Chloride (z-score)" };
-  }
-  const factor = mode === "micro" ? 1000 : 1;
-  return { x: [0, 30 * factor], xTicks: [0, 5, 10, 15, 20, 25, 30].map(x => x * factor), y: [0, 80],
-    xLabel: mode === "micro" ? "Nitrate (µg/L)" : "Nitrate (mg/L)", yLabel: "Chloride (mg/L)" };
 }
 
 // Supplemental charts read the same values as the main plot. CSS supplies both palettes.
@@ -347,127 +300,6 @@ function waterDistanceMatrixFigure(container) {
   update("BD");
 }
 
-function palette(groups) {
-  const result = new Map();
-  groups.forEach((group, i) => group.members.forEach(sample => result.set(sample.label, colors[i % colors.length])));
-  return result;
-}
-
-function matrixTable(target, stage) {
-  const table = node("table", undefined, "matrix");
-  const size = stage.groups.length;
-  table.append(node("caption", `${size} × ${size} distance matrix`));
-  const header = node("tr");
-  header.append(node("th", ""));
-  stage.groups.forEach(group => {
-    const cell = node("th", group.label);
-    cell.scope = "col";
-    header.append(cell);
-  });
-  const head = node("thead");
-  head.append(header);
-  table.append(head);
-  const body = node("tbody");
-  stage.matrix.forEach((values, i) => {
-    const row = node("tr");
-    const label = node("th", stage.groups[i].label);
-    label.scope = "row";
-    row.append(label);
-    values.forEach((value, j) => {
-      const minimum = stage.next && ((i === stage.next.i && j === stage.next.j) || (j === stage.next.i && i === stage.next.j));
-      const updated = stage.created && i !== j && [stage.groups[i], stage.groups[j]].includes(stage.created);
-      const displayed = value === null ? "0" : format(value);
-      const cell = node("td", displayed, minimum ? "minimum" : updated ? "updated" : "");
-      if (minimum) cell.setAttribute("aria-label", `Smallest active distance: ${format(value)}`);
-      row.append(cell);
-    });
-    body.append(row);
-  });
-  table.append(body);
-  target.replaceChildren(table);
-}
-
-function tree(plot, stage, root, limit) {
-  const {context: c, width: w, height: h} = plot;
-  const left = 43;
-  const base = h - 40;
-  const max = Math.max(root.height, 1);
-  const y = height => base - height / max * (base - 20);
-  const slots = new Map();
-  const leaves = [];
-  function visit(branch) {
-    if (!branch.left) leaves.push(branch.label);
-    else {
-      visit(branch.left);
-      visit(branch.right);
-    }
-  }
-  visit(root);
-  leaves.forEach((label, index) => slots.set(label, left + 24 + index * (w - left - 49) / Math.max(1, leaves.length - 1)));
-  c.clearRect(0, 0, w, h);
-  segment(c, [[left, 15], [left, base], [w - 10, base]], muted, 1.5);
-  for (const value of [...new Set([0, ...limit])].sort((a, b) => a - b)) {
-    if (value > max) continue;
-    segment(c, [[left - 4, y(value)], [w - 10, y(value)]], grid, 1);
-    text(c, format(value), left - 7, y(value) + 4, {align: "right", size: 12});
-  }
-  const map = palette(stage.groups);
-  function branch(node) {
-    if (!node.left) return slots.get(node.label);
-    const a = branch(node.left);
-    const b = branch(node.right);
-    segment(c, [[a, y(node.left.height)], [a, y(node.height)], [b, y(node.height)], [b, y(node.right.height)]], ink, 2.4);
-    return (a + b) / 2;
-  }
-  stage.groups.forEach(branch);
-  for (const label of leaves) {
-    text(c, label, slots.get(label), base + 23, {align: "center", color: map.get(label), size: 14});
-  }
-  plot.drawing.setAttribute("aria-label", `Dendrogram at ${stage.groups.length} active clusters`);
-}
-
-function transferFigure(container) {
-  let step = 0;
-  let transformed = false;
-  const controls = node("div", undefined, "controls");
-  const status = node("p", undefined, "announce");
-  status.setAttribute("aria-live", "polite");
-  const gridBox = node("div", undefined, "diagram-grid transfer-grid");
-  const pointsFrame = node("div", undefined, "figure");
-  const overview = canvas(pointsFrame, "Water samples in two dimensions", 440, 285);
-  const treeFrame = node("div", undefined, "figure");
-  const dendrogram = canvas(treeFrame, "Dendrogram", 390, 285);
-  const table = node("div", undefined, "table-wrap");
-  const matrixDetails = node("details");
-  matrixDetails.append(node("summary", "Show distance matrix"), table);
-  gridBox.append(pointsFrame, treeFrame);
-  container.append(controls, gridBox, status, matrixDetails);
-  choice(controls, "Features", [["raw", "Raw concentrations"], ["standard", "Standardised"]], "raw", value => {
-    transformed = value === "standard";
-    step = 0;
-    update();
-  });
-  const back = button("Previous merge", () => { step--; update(); });
-  const forward = button("Next merge", () => { step++; update(); });
-  controls.append(back, forward, button("Show two groups", () => { step = water.length - 2; update(); }));
-  function update() {
-    const points = transformed ? waterZ : water;
-    const stages = hierarchy(points, "average");
-    const stage = stages[step];
-    const root = stages.at(-1).created;
-    scatter(overview, points, { ...waterOptions(transformed ? "standard" : "raw"), groupColors: palette(stage.groups) });
-    matrixTable(table, stage);
-    tree(dendrogram, stage, root, [root.height / 2, root.height]);
-    back.disabled = step === 0;
-    forward.disabled = step === stages.length - 1;
-    status.textContent = stage.created
-      ? `Average linkage joined ${stage.created.left.label} and ${stage.created.right.label} at ${format(stage.created.height)}. Active groups: ${stage.groups.length}.`
-      : "Ten samples start as ten separate clusters. Find the smallest off-diagonal distance.";
-  }
-  update();
-  return update;
-}
-
 const cutVisuals = new Set(["cut8", "cut12", "rotation"]);
 const metricVisuals = new Set(["metrics", "manhattan", "euclidean", "minkowski", "preprocessing",
   "profiles", "distance-comparison"]);
@@ -495,7 +327,7 @@ function render(index, step) {
     });
     slide.append(footer);
   } else if (entry.visual !== "cover") {
-    const content = node("div", undefined, (cutVisuals.has(entry.visual) || entry.visual === "transfer") ? "content hca" : "content");
+    const content = node("div", undefined, cutVisuals.has(entry.visual) ? "content hca" : "content");
     const prose = node("div", undefined, "lead prose");
     const points = node("ul", undefined, "teaching-points");
     for (const line of entry.body.split("\n")) {
@@ -543,7 +375,6 @@ function render(index, step) {
     else if (type === "tukey") redraw = nitrateTukeyFigure(visual, notes);
     else if (type === "distance-matrix") waterDistanceMatrixFigure(visual);
     else if (cutVisuals.has(type)) cutFigure(visual, type, comparisonSamples);
-    else if (type === "transfer") redraw = transferFigure(visual);
 
     if (visual.classList.contains("worked-panel")) {
       content.dataset.compositionProfile = "worked-tables";
@@ -581,6 +412,8 @@ let current = 0;
 let currentStep = 0;
 const lastStep = index => lecture.slides[index].steps?.length ?? 0;
 function readHash() {
+  // Bookmarks to the ten-sample exercise now open its replacement.
+  if (location.hash === "#17") history.replaceState(null, "", "#noise");
   const [route, rawStep] = location.hash.slice(1).split("/");
   // Old bookmarks for the retired direction comparison lead to the profile lesson.
   const key = route === "cosine" || route === "cosine-example" ? "pearson" : route;
