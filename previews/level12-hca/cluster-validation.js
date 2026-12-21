@@ -42,53 +42,6 @@ function profileCosts(panels, moving) {
   }
 }
 
-// Cross-tabulate two independently fitted partitions. Label numbers are local to each fit.
-function crossing(panels, moving) {
-  const [before, after] = estimates().filter(m => m.k === 7 || m.k === 8).map(m => m.fit.final);
-  const scene = plot(panels, "Same 100 rows", "Number of samples", "Columns are the seven old groups. Rows are the eight new groups.");
-  text(scene, 300, 24, "Old groups at k = 7", muted, 18);
-  const xs = indices(7).map(i => 116 + 62 * i);
-  row(scene, xs.map((_,i) => "C" + (i+1)), xs, 55);
-  const counts = after.counts.map(() => before.counts.map(() => 0));
-  before.assignment.forEach((g, i) => counts[after.assignment[i]][g]++);
-  const j = counts.findIndex(vals => vals.filter(Boolean).length > 1);
-  counts.forEach((values, i) => {
-    const g = svg(scene, "g", {"data-new-group":i+1});
-    const y = 89 + i * 32;
-    text(g, 45, y, "C" + (i+1), i === j ? brick : ink, 18);
-    xs.forEach((x, c) => {
-      const value = values[c];
-      rect(g, x-30, y-15, 60, 30, blend(i === j ? brick : teal, value ? 24 : 4), 2);
-      if (value) text(g, x, y, value, i === j ? brick : ink, 19);
-    });
-    if (moving) appear(g, i * 90);
-  });
-  note(scene, "Each row is a new group at k = 8.");
-  const details = plot(panels, "Where did the members come from?", "New C" + (j+1),
-    "Two old groups both supply samples to this new group.");
-  const parts = counts[j].map((n,i)=>({n,i})).filter(d=>d.n);
-  let start = 47;
-  parts.forEach(({n,i}, index) => {
-    const hue = index ? brick : teal;
-    const width = n * 456 / after.counts[j];
-    const x = start + width / 2;
-    const old = 143 + index*264;
-    text(details, old, 60, "Old C" + (i+1), hue, 23);
-    text(details, old, 94, n + " samples", ink, 20);
-    const flow = svg(details, "path", {d:"M"+old+" 122 C"+old+" 180 "+x+" 154 "+x+" 226",
-      fill:"none", stroke:blend(hue,55), "stroke-width":n*6});
-    const block = rect(details, start, 229, width-2, 45, blend(hue,25), 3);
-    const size = text(details, x, 251, n, ink, 22);
-    if (moving) {
-      trace(flow, 750+index*400, 700);
-      [block,size].forEach(el => appear(el,1300+index*400));
-    }
-    start += width;
-  });
-  text(details, 275, 301, "New C" + (j+1) + " has " + after.counts[j] + " members", ink, 22);
-  note(details, "A nested split keeps each child inside one parent.", brick);
-}
-
 function plannedGroups(panels, moving) {
   const scene = plot(panels, "Plan the test first", "100 samples", "Keep alkalinity out of clustering and fix one contrast before seeing the response.");
   [["01","Cluster the ten measurements","Save the five group labels."],
@@ -222,9 +175,6 @@ function testScene(host,panels,entry,moving) {
   if(stage==="parameters") {
     profileCosts(panels,moving);
     explainTest("One mean per group for a single response","y_i=\\mu_{g(i)}+\\varepsilon_i");
-  } else if(stage==="crossing") {
-    crossing(panels,moving);
-    explainTest("Follow the highlighted row","10+3=13\\;\\text{samples}");
   } else if(stage==="plan") {
     plannedGroups(panels,moving);
     explainTest("Fix the labels before testing","H_0:\\;\\mu_1=\\mu_2\\qquad H_1:\\;\\mu_1\\ne\\mu_2");

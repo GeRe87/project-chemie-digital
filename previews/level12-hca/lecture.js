@@ -977,13 +977,6 @@ export default {
       "notes": "121–126 min. In a one-way model without an intercept there is one parameter per fixed group for a scalar response. Our ten-dimensional clustering has ten coordinates per centre plus learned memberships. Ordinary F inference on its own input is invalid. The new response is simulated separately. The planned reduced model pools C1 and C2 of the fixed five-cluster solution. Assume independent normal errors with equal variance. First illustrate this single planned contrast at 5%. Next consider the same data with a family of nine planned contrasts.",
       "steps": [
         {
-          "title": "Does an extra centre just split one group?",
-          "body": "Fit seven and eight centres separately. The new C2 mixes 10 samples from the old C2 with 3 from C3. These partitions cross. A nested F-test requires every new group to stay inside one old group.",
-          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
-          "takeaway": "",
-          "stepKey": "crossing"
-        },
-        {
           "title": "What can a nested F-test tell us?",
           "body": "K-means used the ten measurements to form the groups. Testing those same values would reuse the evidence. Freeze the five groups and specify one comparison before measuring a new response.",
           "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc433.htm",
