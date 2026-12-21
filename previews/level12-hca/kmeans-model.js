@@ -70,6 +70,37 @@ function fitFromRows(samples, seeds) {
   throw new Error("K-means did not converge within 500 rounds.");
 }
 
+// Use the very same Lloyd iterations as the water-profile demo. A single
+// measurement makes every contribution to the within-cluster error visible.
+export function nitrateExample() {
+  const samples = [1, 3, 5, 7, 9].map((x, i) => ({label: "ABCDE"[i], values:[x]}));
+  const [one, first, second] = [[2], [1,4], [0,3]].map(seeds => {
+    const {final} = fitFromRows(samples, seeds);
+    const centres = final.assignment.map(g => final.next[g][0]);
+    const squares = centres.map((c,i) => (samples[i].values[0] - c) ** 2);
+    return {...final, centres, seeds, squares};
+  });
+  const pairs = [];
+  for (let i=0; i<samples.length; i++) {
+    for (let j=i+1; j<samples.length; j++) {
+      const a = first.assignment[i] === first.assignment[j];
+      const b = second.assignment[i] === second.assignment[j];
+      pairs.push({i, j, name:samples[i].label + samples[j].label, a, b, agree:a === b});
+    }
+  }
+  // With sizes 2 and 3, choosing the two members determines the entire split.
+  const shuffles = pairs.map(({i,j,name}) => {
+    const small = t => t === i || t === j;
+    const rest = samples.filter((_,t) => !small(t)).map(s => s.label).join("");
+    const agreement = pairs.map(p => p.a === (small(p.i) === small(p.j)));
+    return {name, rest, agreement, matches:agreement.filter(Boolean).length};
+  });
+  const chance = shuffles.reduce((s,p) => s + p.matches, 0) / shuffles.length;
+  const observed = pairs.filter(p => p.agree).length;
+  return {samples, one, first, second, pairs, shuffles, observed, chance,
+    ari: adjustedRand(first.assignment, second.assignment)};
+}
+
 function simulateScatter() {
   const random = randomSequence(12345);
   const locations = [[2.3, 2.5], [5, 7.5], [7.7, 2.5]];

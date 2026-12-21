@@ -967,98 +967,28 @@ export default {
       "position": 30
     },
     {
-      "title": "How many groups would we find without labels?",
-      "body": "Start with one mean profile for all 100 samples. Each autoscaled variable contributes 99 to the within-cluster sum of squares (WSS). We will fit k = 1 to 10, with 50 starts at each k.",
+      "title": "What does the within-cluster sum of squares measure?",
+      "body": "Replace each nitrate reading by the mean, 5 mg/L. A is 4 mg/L away, so it contributes 16. WSS adds up the squared errors we make by using the mean.",
       "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
       "takeaway": "",
-      "stepKey": "baseline",
-      "section": "How starting centres affect the fit",
+      "stepKey": "one",
+      "section": "How well do the centres represent the samples?",
       "visual": "walkthrough",
-      "notes": "121–126 min. Ask the class to set aside the HCA result. Define the rule before looking at the scores. Compare k = 1 to 10 on all ten autoscaled measurements. For the global check use the maximum CH for k = 2 to 10 under a one-cloud model, with alpha 0.05. Keep k = 1 unless this reference is rejected. Otherwise take the largest CH, choosing smaller k on an exact tie. Give each k the same 50 reproducible starts. Each start draws distinct rows, with a matching prefix across k. Use only the measurements. The demonstrations of starts 1 and 3 allow us to compare memberships without knowing the source groups. For ARI count pairs together in both fits, subtract chance agreement under fixed group sizes, then divide by the maximum above chance. ARI can be negative. Average all 1225 run pairs per k, excluding the trivial one-group solution. Exact repeats of the best grouping are stricter than high ARI. See Kuncheva and Vetrov (2006), doi 10.1109/TPAMI.2006.226.",
+      "notes": "121–123 min. Use a fresh five-sample example. Each dot is a nitrate reading and its horizontal line is the fitted mean. Ask what error we make if we replace every reading by its mean. Squaring prevents positive and negative differences from cancelling. Both initialisations converge to different two-group solutions with equal WSS. Ask the class to follow C.",
       "steps": [
         {
-          "title": "Two starts can swap group numbers",
-          "body": "Fit two centres from two different sets of starting samples. Follow the bands. All 60 samples on one side and all 40 on the other stay together. The group numbers swap.",
-          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957665#page=31",
-          "takeaway": "",
-          "stepKey": "swap"
-        },
-        {
-          "title": "How often do two centres give the same answer?",
-          "body": "Run K-means to convergence from 50 sets of randomly chosen rows. Keep the lowest WSS. Count how often the same samples end up together, even if the group numbers change.",
+          "title": "How much closer are two centres?",
+          "body": "Start at B and E. K-means gives ABC a mean of 3 and DE a mean of 8. The squared error falls from 40 to 10.",
           "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
           "takeaway": "",
-          "stepKey": "fit2"
+          "stepKey": "two"
         },
         {
-          "title": "At three centres the memberships change",
-          "body": "Compare starts 1 and 3 again. This time one group splits and two others merge. The adjusted Rand index (ARI) measures agreement after allowing for chance.",
-          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957665#page=31",
-          "takeaway": "",
-          "stepKey": "change"
-        },
-        {
-          "title": "How much does the start matter at k = 3?",
-          "body": "Follow the lowest WSS as each run finishes. Start 7 improves on the first six. Only 12 of the 50 starts reach the same best grouping.",
+          "title": "Same WSS. Did we find the same groups?",
+          "body": "Start at A and D instead. C now joins D and E. The new means are 2 and 7, yet the total error is still 10.",
           "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
           "takeaway": "",
-          "stepKey": "fit3"
-        },
-        {
-          "title": "Try four centres across the same 50 starts",
-          "body": "Each dot is the final WSS of one run. The lowest line tells us how compact the best fit is. The spread of the dots shows how much the starting samples matter.",
-          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
-          "takeaway": "",
-          "stepKey": "fit4"
-        },
-        {
-          "title": "Do more centres always make the fit less stable?",
-          "body": "Five centres reproduce the best grouping more often than four. Compare the last column. A single run could still give a much higher WSS.",
-          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
-          "takeaway": "",
-          "stepKey": "fit5"
-        },
-        {
-          "title": "What changes with a sixth centre?",
-          "body": "The minimum WSS falls again. Only four starts reach that same best grouping. A smaller WSS and repeatable membership answer different questions.",
-          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
-          "takeaway": "",
-          "stepKey": "fit6"
-        },
-        {
-          "title": "Repeat the search at seven centres",
-          "body": "Let every sample move to its nearest centre at every iteration. Each fit starts from the original measurements, so the seven groups need no labels from the six-group fit.",
-          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
-          "takeaway": "",
-          "stepKey": "fit7"
-        },
-        {
-          "title": "Several fits can have almost the same WSS",
-          "body": "At eight centres the best grouping appears only once. Similar WSS values can hide differences in membership. Which samples still stay together?",
-          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
-          "takeaway": "",
-          "stepKey": "fit8"
-        },
-        {
-          "title": "Nine centres give another drop in WSS",
-          "body": "The table keeps the smallest and largest WSS across starts. A single starting configuration could give a misleading result.",
-          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
-          "takeaway": "",
-          "stepKey": "fit9"
-        },
-        {
-          "title": "Ten centres complete the search",
-          "body": "We now have 500 fits. A centre can move closer to a few samples when we add more centres. The smallest WSS alone gives us little reason to stop.",
-          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
-          "takeaway": "",
-          "stepKey": "fit10"
-        },
-        {
-          "title": "Which memberships survive a change of start?",
-          "body": "Compare all pairs of starts at the same k. Average their ARI. Two centres give the most consistent memberships here. To assess stability on new samples we would need to resample or repeat the study.",
-          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957665#page=31",
-          "takeaway": "",
-          "stepKey": "stability"
+          "stepKey": "shift"
         }
       ],
       "category": "cd:WorkedCalculationSlide",
@@ -1067,90 +997,113 @@ export default {
       "position": 31
     },
     {
-      "title": "How much does each extra centre save?",
-      "body": "Compare the best fit at each k. The fifth centre reduces WSS by about 97. The sixth saves about 23. How can we weigh this gain against the cost of fitting more centres?",
-      "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
+      "title": "Which pairs stay together?",
+      "body": "Ask the same question in each fit. Are A and B together? Both say yes. For AC the answers differ. For AD both say no, which also counts as agreement.",
+      "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957665#page=31",
       "takeaway": "",
-      "stepKey": "wss",
-      "section": "A global comparison of model sizes",
+      "stepKey": "pairs",
+      "section": "Do the same samples stay together?",
       "visual": "walkthrough",
-      "notes": "126–131 min. WSS is the sum of squared Euclidean distances to the fitted means. B = W₁ − Wₖ is the sum of squared distances from centres to the grand mean, weighted by group size. The Caliński–Harabasz variance ratio uses k − 1 and n − k, exactly the terms in the one-way ANOVA analogy. k = 1 has no between-group degrees of freedom. Compare all nine eligible scores, including later rises. Learned memberships invalidate ordinary F critical values. See Caliński and Harabasz (1974), doi 10.1080/03610927408827101, and Chen and Witten (2023), JMLR 24(152). For each single-start search use the corresponding start at every k. Frequency of winning with one start is a diagnostic of the optimisation, not a vote on the number of groups.",
+      "notes": "123–127 min. Compare fits by pairs, so renumbering groups has no effect. Fix ABC and DE and count agreements with the other fit. Each row in the chance table is a possible allocation with the same group sizes, not a fresh K-means run. The two samples in the first column determine the other three. All ten allocations are equally likely under this reference. The adjusted Rand index can be negative for agreement below chance. See Hubert and Arabie (1985), doi 10.1007/BF01908075.",
       "steps": [
         {
-          "title": "How does the ANOVA idea apply here?",
-          "body": "Subtract the remaining WSS from the original total. Divide the between-group and within-group sums by their degrees of freedom. Their ratio is the Caliński–Harabasz index (CH).",
+          "title": "How often do the two fits agree?",
+          "body": "Five samples give ten distinct pairs. Six pairs get the same answer in both fits. The four disagreements all involve C.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957665#page=31",
+          "takeaway": "",
+          "stepKey": "rand"
+        },
+        {
+          "title": "How many matches would we expect by chance?",
+          "body": "Keep fit 1 fixed. Randomly choose two samples for one group and put the rest in the other. Each row is one possible split. Count its matches with fit 1.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957665#page=31",
+          "takeaway": "",
+          "stepKey": "chance"
+        },
+        {
+          "title": "How much better than chance is six out of ten?",
+          "body": "We gained 0.8 matches above chance. Perfect agreement would gain 4.8. The adjusted Rand index (ARI) gives us one sixth of that possible gain.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957665#page=31",
+          "takeaway": "",
+          "stepKey": "adjust"
+        }
+      ],
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
+      "route": "kmeans-ari",
+      "position": 32
+    },
+    {
+      "title": "Why can’t we just minimise WSS?",
+      "body": "Two means remove 30 units of squared error. Five means remove all 40, but then each sample has its own group. How much improvement justifies another mean?",
+      "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
+      "takeaway": "",
+      "stepKey": "cost",
+      "section": "How much is an extra centre worth?",
+      "visual": "walkthrough",
+      "notes": "127–130 min. For one variable and fixed membership, the common-mean model is nested in the model with separate group means. Imposing equal means removes k − 1 parameters. With n samples the group model has n − k residual degrees of freedom. CH is exactly that F ratio for this one variable. For several variables it uses sums of squared Euclidean distances across variables. Compare every k with one centre. Independently fitted partitions for k and k + 1 need not be nested. Optimising memberships on the same measurements invalidates ordinary ANOVA p-values. See Caliński and Harabasz (1974), doi 10.1080/03610927408827101, and Chen and Witten (2023), JMLR 24(152).",
+      "steps": [
+        {
+          "title": "How does the ANOVA F ratio help us compare fits?",
+          "body": "For one variable and fixed groups, CH equals the ANOVA F ratio for one mean versus k means. K-means chooses groups from the data, so a standard F-test p-value would be misleading.",
           "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
           "takeaway": "",
           "stepKey": "ratio"
-        },
-        {
-          "title": "When would we keep just one centre?",
-          "body": "Extra centres must explain more variation to keep the same CH score. At k = 1 the ratio is undefined. We keep one centre unless our highest score exceeds what we would expect from a single Gaussian population.",
-          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
-          "takeaway": "",
-          "stepKey": "rule"
-        },
-        {
-          "title": "Would we stop after the score falls at three?",
-          "body": "A high CH means the centres are far apart relative to the spread inside groups. Two centres beat three. We still have seven candidates to check.",
-          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
-          "takeaway": "",
-          "stepKey": "early"
-        },
-        {
-          "title": "Which k has the highest pseudo-F score?",
-          "body": "The score rises again and peaks at five, just above two. K-means chose these memberships from the same data, so an ordinary F table cannot give us a valid p-value.",
-          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
-          "takeaway": "",
-          "stepKey": "scan"
-        },
-        {
-          "title": "Could one starting set change our choice?",
-          "body": "Take one start at every k and record which k wins. Repeat this 50 times. Now compare with the curve obtained by keeping the lowest WSS across all starts at each k.",
-          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
-          "takeaway": "",
-          "stepKey": "oneStart"
         }
       ],
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "kmeans-splits",
-      "position": 32
+      "position": 33
     },
     {
-      "title": "How large could the best score be in one cloud?",
-      "body": "Simulate 199 data sets with ten independent normal variables. Autoscale each one. Repeat all 50 starts at every k and save the largest CH from each search. This includes the effect of trying several k values.",
-      "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
+      "title": "Back to 100 water samples. What changes with the start?",
+      "body": "For each k from 1 to 10, try 50 starts. WSS now adds up squared gaps across all ten autoscaled measurements. Each dot shows one fit with three centres.",
+      "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
       "takeaway": "",
-      "stepKey": "reference",
-      "section": "Checking the global result",
+      "stepKey": "fit3",
+      "section": "How many water profiles would we report?",
       "visual": "walkthrough",
-      "notes": "131–135 min. The teaching rule uses a Monte Carlo test of the maximum CH against one explicitly specified reference. Assume independent samples with ten independent Gaussian variables and standardise every data set separately. The coordinates come from one population under this null. Repeat the full scan, including the same 50 initialisations, in each of 199 reference data sets. For b simulated maxima at least as large as observed use (1 + b) / 200. This is a demonstration with preselected settings on simulated water profiles. Distinguish testing a reference distribution from estimating k. Rejection can also be caused by correlation or non-normality. A realistic null must represent such structure when it is expected. See Hennig and Lin (2015), doi 10.1007/s11222-015-9566-5, for the general approach. This example uses a fixed independent Gaussian null and a maximum CH statistic. The silhouette is a diagnostic only. Check robustness under resampling and chemical relevance on new samples.",
+      "notes": "130–135 min. Use only the 100 water profiles, without prior group labels. Each of the ten autoscaled variables contributes 99 to W₁. Give every k the same 50 reproducible starts. Each start draws distinct rows, with a matching prefix across k. Average ARI over all 1225 pairs of starts at the same k, omitting the trivial one-group solution. Exact repeats of the best grouping are stricter than high ARI. The single-start searches use corresponding starts across k. Prespecify the full decision rule. Keep one centre unless the maximum CH for k = 2 to 10 rejects a one-cloud reference at 5%. Otherwise take the largest CH, choosing smaller k on an exact tie. For each of 199 reference data sets draw 100 independent observations on ten independent Gaussian variables, standardise and rerun the same search. Count ties in the upper tail. Rejecting this specific model can also reflect correlation or non-normality. The p-value does not test the selected k. See Hennig and Lin (2015), doi 10.1007/s11222-015-9566-5. Check stability under resampling and chemical relevance on new samples.",
       "steps": [
         {
-          "title": "Does the water result exceed the reference scores?",
-          "body": "Count simulated maxima at least as large as ours. Include the observed search once in the rank. The p-value tests the assumed single cloud. It cannot establish how many groups exist.",
+          "title": "How much error does each new centre remove?",
+          "body": "Moving from four to five centres saves about 97. The next centre saves only 23. This bend suggests a candidate, but WSS keeps falling.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=915933#page=36",
+          "takeaway": "",
+          "stepKey": "wss"
+        },
+        {
+          "title": "Which groups survive a change of starting points?",
+          "body": "Mean ARI measures agreement across all starts. The best two-group split recurs 47 times in 50 starts. The best five-group split recurs 16 times.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957665#page=31",
+          "takeaway": "",
+          "stepKey": "stability"
+        },
+        {
+          "title": "Which k gives the highest CH score?",
+          "body": "Compare each k with a single centre. We’ll take the highest CH if it beats our single-cloud reference. The score drops at three and rises again at five.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
+          "takeaway": "",
+          "stepKey": "scan"
+        },
+        {
+          "title": "Would a single start change the answer?",
+          "body": "Each tile shows the winning k with one start per candidate. Two wins 32 times. Five wins 16 times. Keeping the best of 50 fits per k changes the ranking.",
+          "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
+          "takeaway": "",
+          "stepKey": "oneStart"
+        },
+        {
+          "title": "Could a single cloud produce a score this high?",
+          "body": "Simulate 199 data sets of 100 profiles with ten independent normal variables. Repeat the full search on each. None reaches our best CH. The test only checks this reference model.",
           "source": "https://www.itl.nist.gov/div898/handbook/prc/section1/prc131.htm",
           "takeaway": "",
           "stepKey": "global"
         },
         {
-          "title": "Does sample 005 fit its assigned group?",
-          "body": "Take the fit with the highest CH. Find the mean distance a from sample 005 to the other samples in its group. Then find b, the smallest mean distance to any other group.",
-          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
-          "takeaway": "",
-          "stepKey": "silhouette"
-        },
-        {
-          "title": "Do the sample distances support the same choice?",
-          "body": "Average the silhouettes of all 100 samples. Values near one indicate good separation. The mean is higher for two groups than for three and reaches its maximum at five.",
-          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
-          "takeaway": "",
-          "stepKey": "compare"
-        },
-        {
-          "title": "How many water profiles would we report?",
-          "body": "Keep one centre unless the global test rejects the reference at 5%. Otherwise choose the largest CH. Five wins narrowly. Two gives a more repeatable broad grouping, so check both on fresh samples.",
+          "title": "Do we report two groups or five?",
+          "body": "The single-cloud model fails our 5% test. Five groups give the highest CH, just ahead of two. Two broad groups are easier to reproduce across starts.",
           "source": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957908#page=5",
           "takeaway": "",
           "stepKey": "choice"
@@ -1159,7 +1112,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "kmeans-count",
-      "position": 33
+      "position": 34
     }
   ],
   "signals": [
