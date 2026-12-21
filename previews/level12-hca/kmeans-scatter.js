@@ -5,12 +5,12 @@ import {
 } from "./hca-analysis.js";
 
 let k = 3;
-const example = 2;  // Follow the same non-seed row for every k.
+const example = 0;  // The shuffled table starts with sample 16, a non-seed row for every k.
 const sample = samples[example];
 const pair = ([x, y]) => "(" + fmt(x) + ", " + fmt(y) + ")";
 const colour = j => [colours[0], colours[3], colours[2], colours[4], colours[1], "#8471b8"][j];
 const point = ([x, y]) => [120 + x * 31, 325 - y * 31]; // Equal scales preserve Euclidean distance.
-const interval = 1800;
+const moveStart = 1280, moveDuration = 1450;
 
 function centre(parent, x, y, j) {
   const marker = svg(parent, "g", {transform: "translate(" + x + " " + y + ")"});
@@ -65,26 +65,16 @@ function distances(scene, first, moving) {
   });
 }
 
-// In each subsequent round the symbols change colour before the centres move.
-// Both animations end in the same static SVG state used for reduced motion.
-function iterations(node, rounds, state, start, end) {
-  const steps = rounds.length - 1;
-  const frames = [{...state(rounds[0]), offset:0}];
-  for (let i = 0; i < steps; i++) {
-    frames.push({...state(rounds[i]), offset: (i + start) / steps, easing:"ease-in-out"},
-      {...state(rounds[i + 1]), offset: (i + end) / steps});
-  }
-  frames.push({...state(rounds.at(-1)), offset:1});
-  motion(node, frames, steps * interval, 500, "linear");
-}
-
-function scatter(scene, fit, step, moving) {
+// A pass changes assignments first, then moves the centres to the new means.
+// The static SVG is the completed pass for replay, reverse navigation and reduced motion.
+function scatter(scene, fit, step, pass, moving) {
   const {rounds, final} = fit;
   const first = rounds[0];
   const repeat = step === "repeat";
   const stable = step === "stable";
   const grouped = ["assign", "update", "repeat", "stable"].includes(step);
-  const current = repeat || stable ? final : first;
+  const current = stable ? final : rounds[pass-1];
+  const previous = rounds[pass-2];
   if (stable) {
     final.centres.forEach((c, j) => {
       const area = svg(scene, "polygon", {points:region(final.centres, j), fill:blend(colour(j), 17),
@@ -107,22 +97,34 @@ function scatter(scene, fit, step, moving) {
     svg(dot, "title", {}, "Sample " + label + " " + pair(values) + (grouped ? " · Group " + (group + 1) : ""));
     if (moving && step === "points") appear(dot, i * 18);
     if (moving && step === "assign") motion(dot, [{fill:muted}, {fill:colour(group)}], 310, i * 29);
-    if (moving && repeat) {
-      iterations(dot, rounds, r => ({fill:colour(r.assignment[i])}), .03, .22);
+    if (repeat && previous.assignment[i] !== group) {
+      dot.setAttribute("data-changed", label);
+      if (moving) {
+        const ring = svg(scene, "circle", {cx, cy, r:9, stroke:ink, "stroke-width":1.7,
+          fill:"none", opacity:0});
+        motion(ring, [{opacity:0}, {opacity:1, offset:.2}, {opacity:1, offset:.75}, {opacity:0}],
+          1150, 100, "linear");
+        motion(dot, [{fill:colour(previous.assignment[i])}, {fill:colour(group)}], 470, 450);
+      }
     }
   });
-  if (!grouped) svg(scene, "circle", {cx:x, cy:y, r:10, fill:"none", stroke:ink, "stroke-width":3});
+  if (!stable) svg(scene, "circle", {cx:x, cy:y, r:11, fill:"none", stroke:ink, "stroke-width":2.5});
   if (step === "points") return;
 
-  const means = step === "update" ? first.next : current.centres;
+  const updating = step === "update" || (repeat && current.changed > 0);
+  const means = updating ? current.next : current.centres;
   means.forEach((c, j) => {
     const [cx, cy] = point(c);
-    // Keep a faint trace from the original sample to its new group mean.
-    if (step === "update") {
-      const [x0, y0] = point(first.centres[j]);
-      line(scene, x0, y0, cx, cy, colour(j), 3).setAttribute("stroke-dasharray", "5 3");
-      svg(scene, "circle", {cx:x0, cy:y0, r:10, fill:"none", stroke:colour(j), "stroke-width":2});
+    const [x0, y0] = point(current.centres[j]);
+    if (updating && Math.hypot(cx-x0, cy-y0) >= 13) {
+      const trail = svg(scene, "g", {});
+      line(trail, x0, y0, cx, cy, colour(j), 3).setAttribute("stroke-dasharray", "5 3");
+      svg(trail, "circle", {cx:x0, cy:y0, r:9, fill:"none", stroke:colour(j), "stroke-width":2});
+      if (moving && repeat) appear(trail, moveStart, 400);
     }
+  });
+  means.forEach((c, j) => {
+    const [cx, cy] = point(c);
     const marker = svg(scene, "g", {"data-centre": j+1});
     centre(marker, cx, cy, j);
     if (!moving) return;
@@ -131,22 +133,28 @@ function scatter(scene, fit, step, moving) {
       return {transform:"translate(" + (a - cx) + "px," + (b - cy) + "px)"};
     };
     if (step === "seeds") appear(marker, j * 380);
-    if (step === "update") motion(marker, [offset(first.centres[j]), offset(c)], 1350, 300, "ease-in-out");
-    if (repeat) iterations(marker, rounds, r => offset(r.next[j]), .28, .72);
+    if (updating) motion(marker, [offset(current.centres[j]), offset(c)], moveDuration,
+      repeat ? moveStart : 300, "ease-in-out");
   });
 }
 
-function details(parent, fit, step, moving) {
+function details(parent, fit, step, pass, moving) {
   const {rounds, seeds, final} = fit;
   const first = rounds[0];
   const winner = first.assignment[example];
+  const current = rounds[pass-1];
+  const previousGroup = rounds[pass-2]?.assignment[example];
+  const group = current.assignment[example];
+  const tracking = !current.changed ? "No assignments change. The centres stay fixed." :
+    "Sample " + sample.label + (previousGroup === group ? " stays in C" : " moves from C" + (previousGroup + 1) + " to C") +
+    (group + 1) + ".";
   const [title, subtitle, headers, caption] = {
     points:["Two measurements", "First six rows", ["Sample", "x", "y"], "The ring marks sample " + sample.label + "."],
     seeds:["Initial centres", "Random sample rows", ["Centre", "Sample", "Coordinates"], "Each number marks the centre of one group."],
     distances:["Sample " + sample.label, "Euclidean distances", ["Centre", "Distance", "Value"], "Centre " + (winner + 1) + " is closest to sample " + sample.label + "."],
     assign:["Group sizes", "First assignment", ["Group", "Number of samples", "Count"], "Each sample belongs to one group."],
     update:["Moving the centres", "First update", ["Centre", "Starting point", "Group mean"], "Only the centres move."],
-    repeat:["Tracking each round", "After the update", ["Round", "Reassigned", "WSS"], "Stop when no sample changes group."],
+    repeat:["Tracking each pass", "After update " + pass, ["Pass", "Reassigned", "WSS"], tracking],
     stable:["Final groups", "k = " + k, ["Group", "Samples", "Centre"], "Change k to compare the partitions."]
   }[step];
   const summary = {
@@ -155,7 +163,7 @@ function details(parent, fit, step, moving) {
     distances: "Distances in centre order " + first.distances[example].map(d => fmt(d)).join(", "),
     assign: "Samples per group " + first.counts.join(", "),
     update: "New centres " + first.next.map(pair).join(", "),
-    repeat: "Samples reassigned after round one " + rounds.slice(1).map(r => r.changed).join(", "),
+    repeat: "Samples reassigned after pass one " + rounds.slice(1, pass).map(r => r.changed).join(", "),
     stable: "Samples per group " + final.counts.join(", ")
   }[step];
   const scene = chart(parent, title, subtitle, 550, 375, summary + ". " + caption);
@@ -164,10 +172,11 @@ function details(parent, fit, step, moving) {
   if (bars) { x[1] = 285; x[2] = 483; }
   headers.forEach((s, i) => text(scene, x[i], 32, s, muted, 19));
   line(scene, 14, 58, 536, 58);
-  const n = step === "points" ? 6 : step === "repeat" ? rounds.length : k;
+  const n = step === "points" ? 6 : step === "repeat" ? pass : k;
+  const slots = step === "repeat" ? rounds.length : n;
   for (let j = 0; j < n; j++) {
     const row = svg(scene, "g", {"data-row": j+1});
-    const y = 62 + 254 * (j+.5) / n;
+    const y = 62 + 254 * (j+.5) / slots;
     const value = (col, s, weight = 600) => text(row, x[col], y, s, ink, 21, "middle", weight);
     const focus = (step === "points" && j === example) || (step === "distances" && j === winner)
       || (step === "repeat" && j === n - 1);
@@ -180,10 +189,9 @@ function details(parent, fit, step, moving) {
       value(0, j+1);
       value(1, j ? rounds[j].changed : "First assignment");
       const wss = value(2, fmt(rounds[j].wss), 750);
-      if (moving && j) {
-        const delay = 500 + (j-1) * interval;
-        appear(row, delay, 300);
-        appear(wss, delay + interval * .72, 300);
+      if (moving && focus) {
+        appear(row, 520, 360);
+        appear(wss, current.changed ? moveStart + moveDuration - 200 : 900, 380);
       }
     } else {
       centre(row, x[0], y, j);
@@ -217,10 +225,12 @@ function details(parent, fit, step, moving) {
   }
   const note = text(scene, 275, 345, caption, ink, 19);
   if (moving && step === "distances") appear(note, k * 420 + 100);
+  if (moving && step === "repeat") appear(note, 900);
 }
 
 export function drawScatter(host, entry, moving) {
-  const step = entry.stepKey;
+  const pass = entry.stepKey.startsWith("pass") ? Number(entry.stepKey.slice(4)) : 1;
+  const step = pass > 1 ? "repeat" : entry.stepKey;
   const fit = scatterFit(k);
   const first = fit.rounds[0];
   const panels = element(host, "div", "walk-panels");
@@ -238,16 +248,18 @@ export function drawScatter(host, entry, moving) {
     host.replaceChildren();
     drawScatter(host, entry, !matchMedia("(prefers-reduced-motion: reduce)").matches);
   });
-  scatter(scene, fit, step, moving);
-  details(panels, fit, step, moving);
+  scatter(scene, fit, step, pass, moving);
+  details(panels, fit, step, pass, moving);
   const j = first.assignment[example];
-  const [label, equation] = {
+  const [label, equation] = step === "repeat" ? [
+    fit.rounds[pass-1].changed ? "Reassign, then update" : "Convergence",
+    "\\mathrm{WSS}:\\; " + fmt(fit.rounds[pass-2].wss) + "\\to " + fmt(fit.rounds[pass-1].wss)
+  ] : {
     points:["Read one row as a point", "(x,y)\\approx " + pair(sample.values)],
     seeds:["Choose k distinct rows", "k=" + k + "\\qquad C_1\\approx " + pair(first.centres[0])],
     distances:["Measure the straight-line distances", "d(S_{" + sample.label + "}, C_{" + (j + 1) + "})\\approx " + fmt(first.distances[example][j])],
     assign:["Group samples by their nearest centre", "\\sum_{j=1}^{" + k + "} n_j=" + samples.length],
     update:["Average each variable within each group", "C_j\\leftarrow (\\bar x_j,\\bar y_j)"],
-    repeat:["Reassign, then update", "\\mathrm{WSS}:\\; " + fmt(first.wss, 1) + "\\to " + fmt(fit.final.wss, 1)],
     stable:["One region per centre", "k=" + k + "\\qquad\\mathrm{WSS}\\approx " + fmt(fit.final.wss)]
   }[step];
   explain(host, entry, label, equation);

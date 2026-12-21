@@ -3,12 +3,12 @@ import { chart, explain, svg, rect, text, line, element, motion, appear, trace,
 import { zSamples } from "./water100.js";
 import { euclidean } from "./hca.js";
 import { compareCounts, starts, tableFit } from "./kmeans-model.js";
-import { assayComparison } from "./cluster-assay.js";
+import { assayComparison, splitComparisons } from "./cluster-assay.js";
 
 const indices = n => Array.from({length:n}, (_, i) => i);
 const assay = assayComparison();
 let models;
-const estimates = () => models ??= compareCounts(zSamples, [2,3,4,5,6,7,8]);
+const estimates = () => models ??= compareCounts(zSamples, [1,2,3,4,5,6,7,8,9,10]);
 const plot = (panels, title, detail, alt) => chart(panels, title, detail, 550, 375, alt);
 function row(scene, fields, xs, y, colour = ink, size = 20) {
   fields.forEach((value,i) => text(scene, xs[i], y, value, colour, size));
@@ -44,7 +44,7 @@ function profileCosts(panels, moving) {
 
 // Cross-tabulate two independently fitted partitions. Label numbers are local to each fit.
 function crossing(panels, moving) {
-  const [before, after] = estimates().slice(-2).map(m => m.fit.final);
+  const [before, after] = estimates().filter(m => m.k === 7 || m.k === 8).map(m => m.fit.final);
   const scene = plot(panels, "Same 100 rows", "Number of samples", "Columns are the seven old groups. Rows are the eight new groups.");
   text(scene, 300, 24, "Old groups at k = 7", muted, 18);
   const xs = indices(7).map(i => 116 + 62 * i);
@@ -246,20 +246,146 @@ function testScene(host,panels,entry,moving) {
   }
 }
 
+let sequence;
+const probability = p => p < .0001 ? "<0.0001" : fmt(p,4);
+
+function splitPlan(panels, levels, moving) {
+  const scene = plot(panels,"Fixed split order","100 samples","Start with two water families. Refine them into five groups, then split each of those once.");
+  text(scene,37,24,"k",muted,18);
+  text(scene,300,24,"C1 to C5 refer to the five water profiles",muted,17);
+  levels.forEach(({k,nodes,parent},i) => {
+    const g = svg(scene,"g",{"data-partition":k});
+    const y=59+i*29;
+    text(g,37,y,k,ink,18);
+    let left=72;
+    nodes.forEach(node => {
+      const w=node.ids.length*4.62;
+      const split=parent?.ids.includes(node.ids[0]);
+      rect(g,left,y-13,w-2,26,blend(split?brick:teal,split?28:12),2);
+      text(g,left+w/2-1,y,node.label,split?brick:ink,w<45?14:16);
+      left+=w;
+    });
+    if(moving) appear(g,i*240);
+  });
+  note(scene,"Each row adds one split. No sample crosses a boundary.");
+}
+
+function splitRules(panels, family, moving) {
+  const scene=plot(panels,"Nine planned tests","Alkalinity only","All splits use the residual variance within the ten final groups. The Bonferroni threshold is 0.05 divided by nine.");
+  const parts=[
+    ["One extra mean at each step","Gain = previous SSE − new SSE"],
+    ["One common estimate of noise","SSE₁₀ / "+family.df+" = "+fmt(family.mse)],
+    ["Bonferroni correction for nine tests","Reject if p < 0.05 / 9 ≈ "+fmt(family.alpha,5)]
+  ];
+  parts.forEach(([label,value],j)=>{
+    const g=svg(scene,"g",{});
+    const y=48+j*106;
+    text(g,28,y,label,teal,21,"start",740);
+    text(g,28,y+38,value,ink,21,"start");
+    if (j<2) line(g,28,y+70,520,y+70);
+    if (moving) appear(g,j*600);
+  });
+  note(scene,"Independent normal errors with equal variance");
+}
+
+function splitPlot(panels, levels, k, moving) {
+  const current=levels[k-1], previous=levels[k-2];
+  const scene=plot(panels,"Alkalinity means","k = "+k+"   ·   mg/L as CaCO₃",
+    "Samples stay in the same order. Only the two children of the highlighted group get new means.");
+  const y=v=>290-(v-70)*3.58;
+  for(let v=70;v<=140;v+=10) {
+    line(scene,48,y(v),531,y(v));
+    text(scene,38,y(v),v,muted,16,"end");
+  }
+  const order=levels.at(-1).nodes.flatMap(node=>node.ids);
+  const x=i=>50+i*4.8;
+  const centres=svg(scene,"g",{});
+  const dots=svg(scene,"g",{});
+  const means=svg(scene,"g",{});
+  let pos=0;
+  current.nodes.forEach(({label,ids},j)=>{
+    const n=ids.length;
+    const left=x(pos),right=x(pos+n);
+    const fresh=current.parent?.ids.includes(ids[0]);
+    const colour=fresh?brick:teal;
+    const target=y(current.means[j]);
+    rect(centres,left,35,right-left-1,258,blend(colour,fresh?11:3));
+    if(pos) line(centres,left,35,left,293);
+    if(fresh) {
+      const ref=y(previous.means[previous.assignment[ids[0]]]);
+      line(centres,left,ref,right,ref,muted,2.5).setAttribute("stroke-dasharray","5 4");
+    }
+    const mark=line(means,left+1,target,right-1,target,colour,4.5);
+    mark.dataset.mean=fmt(current.means[j]);
+    if(moving && fresh) {
+      const dy=y(previous.means[previous.assignment[ids[0]]])-target;
+      motion(mark,[{transform:"translateY("+dy+"px)"},{transform:"none"}],1300,360);
+    }
+    text(scene,(left+right)/2,311,label,colour,n<9?14:17);
+    pos+=n;
+  });
+  order.forEach((id,i)=>{
+    const dot=svg(dots,"circle",{cx:x(i+.5),cy:y(assay.y[id]),r:3.15,fill:ink,opacity:.64});
+    svg(dot,"title",{},"Sample "+zSamples[id].label+"   "+fmt(assay.y[id]));
+    if (moving && k===1) appear(dot,i*9);
+  });
+  note(scene,k===1?"One mean for all 100 samples":"Dashed line = old mean of "+current.parent.label);
+}
+
+function testList(panels, family, k, moving) {
+  const scene=plot(panels,"Split tests","Reject if p < "+fmt(family.alpha,5),
+    "Each row tests one additional mean with 1 and 90 degrees of freedom. P-values are unadjusted.");
+  const xs=[65,176,278,388,490];
+  row(scene,["Step","Split","F","Raw p","Reject?"],xs,30,muted,18);
+  line(scene,14,54,536,54);
+  family.levels.slice(1).forEach(level=>{
+    const i=level.k, y=74+30*(i-2);
+    const active=i===k;
+    const g=svg(scene,"g",{"data-split":i});
+    if (active || i%2===0) rect(g,13,y-14,524,28,blend(active?brick:muted,active?12:5),3);
+    text(g,xs[0],y,(i-1)+" → "+i,i<=k?ink:muted,18);
+    if (i>k) return;
+    const result=svg(g,"g",{"data-reject":String(level.reject)});
+    row(result,[level.parent.label,fmt(level.f,level.f<.1?3:2),probability(level.p)],xs.slice(1,4),y,ink,18);
+    text(result,xs[4],y,level.reject?"Yes":"No",level.reject?brick:muted,18,"middle",750);
+    if (moving && active) appear(result,1270,460);
+  });
+  note(scene,"H₀ assumes the same mean for the two children.");
+}
+
+function nestedScene(host,panels,entry,moving) {
+  const family=sequence ??= splitComparisons();
+  const {levels,mse}=family;
+  if (entry.stepKey==="plan") {
+    splitPlan(panels,levels,moving);
+    splitRules(panels,family,moving);
+    explain(host,entry,"Fix all nine splits before testing","F_{1,90}=\\frac{\\mathrm{SSE}_{k-1}-\\mathrm{SSE}_k}{\\mathrm{SSE}_{10}/90}");
+    return;
+  }
+  const k=entry.step;
+  const current=levels[k-1];
+  splitPlot(panels,levels,k,moving);
+  testList(panels,family,k,moving);
+  const outcome = k===1 ? "Baseline" : (k-1)+" → "+k+(current.reject ? "   ·   Reject equal means" : "   ·   No clear evidence of a difference");
+  explain(host,entry,outcome, k===1 ? "\\mathrm{SSE}_1="+fmt(current.sse) :
+    "F=\\frac{"+fmt(current.gain,current.gain<1?3:2)+"}{"+fmt(mse)+"}\\approx "+fmt(current.f,current.f<.1?3:2));
+}
+
 function countChart(panels,results,score,moving) {
+  if (score) results=results.filter(m=>m.silhouette!==null);
   const values = results.map(m => score ? m.silhouette : m.fit.final.wss);
   const scene = plot(panels,score?"Mean silhouette":"Within-cluster sum of squares",
     score?"Higher is better":starts+" starts per k", values.map((v,i)=>results[i].k+" groups, "+fmt(v,3)).join(". "));
-  const x = i=>77+69*i;
-  const y = v=>score ? 293 - (v-.36)*1400 : 293 - v*.43;
-  const ticks = score ? [.36,.40,.44,.48,.52] : [0,100,200,300,400,500];
+  const x = i=>81+415*i/(results.length-1);
+  const y = v=>score ? 293 - (v-.34)*1270 : 293 - v*.235;
+  const ticks = score ? [.34,.38,.42,.46,.50,.54] : [0,200,400,600,800,1000];
   ticks.forEach(t=>{
     line(scene,56,y(t),526,y(t));
     text(scene,50,y(t),score?fmt(t):t,muted,16,"end");
   });
   line(scene,56,40,56,293,muted,1.3);
   const best = score ? values.indexOf(Math.max(...values)) : results.findIndex(m=>m.k===5);
-  const shade=rect(scene,x(best)-26,32,52,261,blend(brick,12),2);
+  const shade=rect(scene,x(best)-21,32,42,261,blend(brick,12),2);
   if(moving) appear(shade,1550);
   values.forEach((v,i)=>{
     const colour=i===best ? brick : teal;
@@ -270,10 +396,15 @@ function countChart(panels,results,score,moving) {
     }
     const group = svg(scene,"g",{"data-fit-k":results[i].k});
     svg(group,"circle",{cx:x(i),cy:y(v),r:6,fill:colour,stroke:surface,"stroke-width":1.5});
-    text(group,x(i),y(v)-21,fmt(v,score?3:1),colour,18,"middle",750);
+    const dx = !score && i===1 ? 14 : 0;
+    const dy = score && [3,4,7].includes(results[i].k) ? 21 : -20;
+    const label = text(group,x(i)+dx,y(v)+dy,fmt(v,score?3:1),colour,16,"middle",750);
+    label.setAttribute("paint-order","stroke");
+    label.setAttribute("stroke",surface);
+    label.setAttribute("stroke-width",3);
     if(moving) appear(group,i*220,220);
   });
-  note(scene,"Number of clusters k");
+  note(scene,score?"Number of clusters k   ·   undefined at k = 1":"Number of clusters k");
 }
 
 function gainTable(panels,results,moving) {
@@ -284,8 +415,8 @@ function gainTable(panels,results,moving) {
     const before=results[i].fit.final.wss;
     const gain=before-fit.final.wss;
     const g=svg(scene,"g",{});
-    const y=85+43*i;
-    if(k===5 || k===6) rect(g,16,y-20,518,40,blend(k===5?teal:brick,13),3);
+    const y=73+30*i;
+    if(k===5 || k===6) rect(g,16,y-14,518,28,blend(k===5?teal:brick,13),3);
     row(g,[(k-1)+" → "+k,fmt(gain,1),fmt(gain/before*100,1)+"%"],xs,y);
     if (moving) appear(g,250+220*i);
   });
@@ -336,6 +467,7 @@ function oneSilhouette(panels,moving) {
 export function drawValidation(host,entry,moving) {
   const panels = element(host,"div","walk-panels");
   if (entry.route==="kmeans-test") return testScene(host,panels,entry,moving);
+  if (entry.route==="kmeans-splits") return nestedScene(host,panels,entry,moving);
   const results=estimates();
   const score=k=>fmt(results.find(model=>model.k===k).silhouette,3);
   switch(entry.stepKey) {

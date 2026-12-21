@@ -1,4 +1,4 @@
-import { tableFit } from "./kmeans-model.js";
+import { tableFit, waterOrder } from "./kmeans-model.js";
 import { zSamples, variables } from "./water100.js";
 import {
   chart, explain, svg, rect, text, line, element, motion, appear, fmt, blend,
@@ -6,9 +6,9 @@ import {
 } from "./hca-analysis.js";
 
 const {seeds, rounds, final} = tableFit;
-const first = rounds[0], second = rounds[1];
-const ids = zSamples.map((_, i) => i);
-const example = ids.find(i => first.assignment[i] !== second.assignment[i]);
+const first = rounds[0];
+const ids = waterOrder;
+const example = zSamples.findIndex(s => s.label === "005");
 const label = i => zSamples[i].label;
 const name = j => "C" + (j + 1);
 const score = z => fmt(z).replace("-0.00", "0.00");
@@ -38,13 +38,15 @@ function axes(scene, columns, order, groups) {
   }
 }
 
-function dataView(panels, step, order, groups, moving) {
+function shiftRow(row, dy, moving) {
+  if (moving && dy) motion(row, [{transform:"translateY(" + dy + "px)"}, {transform:"none"}], 920);
+}
+
+function dataView(panels, step, order, groups, before, moving) {
   const seeding = step === "seeds";
-  const caption = groups ? (step === "stable" ? "Final groups" : "Groups after pass 1") : "100 × 10 z-scores";
+  const caption = groups ? (step === "stable" ? "Final groups" : "Grouped by pass " + (rounds.indexOf(groups)+1)) : "100 shuffled rows";
   const scene = chart(panels, "Water samples", caption, 550, 375,
     "The ten standardised measurements of each water sample. Teal is below average and red is above.");
-  const sort = step === "update" || step === "stable";
-  const before = step === "stable" ? grouped(first) : ids;
   if (seeding) headers.forEach((v, j) => text(scene, x(j), 20, v, ink, 17));
   else axes(scene, headers, order, groups);
   const table = svg(scene, "g", {"data-matrix":"samples", "shape-rendering":"crispEdges"});
@@ -53,22 +55,19 @@ function dataView(panels, step, order, groups, moving) {
     zSamples[i].values.forEach((z, j) => rect(row, left + j * 46, top + pos * rowHeight, 45, rowHeight, fillZ(z)));
     if (seeding && !seeds.includes(i)) row.setAttribute("opacity", ".23");
     if (moving && step === "heatmap") appear(row, pos * 9);
-    if (moving && sort) {
-      const dy = y(before.indexOf(i)) - y(pos);
-      motion(row, [{transform:"translateY(" + dy + "px)"}, {transform:"none"}], 1070, pos * 3);
-    }
+    shiftRow(row, y(before.indexOf(i)) - y(pos), moving);
   });
   if (seeding) {
     // Leader lines keep neighbouring seed rows individually legible.
     let last = top - 26;
-    const positions = seeds.map((i, j) => ({i, j})).sort((a,b) => a.i - b.i);
-    positions.forEach(({i, j}, pos) => {
-      const anchor = Math.min(278 - (positions.length - pos - 1) * 26, Math.max(last + 26, y(i)));
+    const positions = seeds.map((i, j) => ({i, j, at:y(order.indexOf(i))})).sort((a,b) => a.at - b.at);
+    positions.forEach(({i, j, at}, pos) => {
+      const anchor = Math.min(278 - (positions.length - pos - 1) * 26, Math.max(last + 26, at));
       last = anchor;
       const mark = svg(scene, "g", {"data-seed":label(i)});
       text(mark, 23, anchor, name(j), ink, 18);
-      line(mark, 42, anchor, left - 2, y(i), colours[j], 3);
-      rect(mark, left - 2, y(i) - 1.8, width + 4, 3.6, "none", 1)
+      line(mark, 42, anchor, left - 2, at, colours[j], 3);
+      rect(mark, left - 2, at - 1.8, width + 4, 3.6, "none", 1)
         .setAttribute("style", "stroke:" + colours[j] + ";stroke-width:1.2");
       if (moving) appear(mark, j * 440);
     });
@@ -208,7 +207,7 @@ function centreView(panels, updating, moving) {
     });
     if (moving) {
       const delay = updating ? 1070 + cluster * 175 : 240 + cluster * 440;
-      const start = updating ? 0 : y(seeds[cluster]) - cy;
+      const start = updating ? 0 : y(ids.indexOf(seeds[cluster])) - cy;
       motion(group, [{opacity:0,transform:"translate(" + (updating ? -28 : -155) + "px," + start + "px)"},
         {opacity:1,transform:"none"}], 630, delay);
     }
@@ -225,27 +224,28 @@ function centreView(panels, updating, moving) {
   if (moving) appear(note, 2180);
 }
 
-function distances(panels, step, order, groups, fit, moving) {
+function distances(panels, step, order, groups, before, fit, moving) {
   const assign = step !== "distances";
-  const repeating = step === "repeat";
   const pass = rounds.indexOf(fit) + 1;
+  const previous = rounds[pass - 2];
   const scene = chart(panels, "Distances to centres", "Pass " + pass + " · 100 × 5", 550, 375,
     "Five Euclidean distances for every row of the data matrix." +
     (assign ? " A coloured cell marks the closest centre in each row." : " Stronger teal indicates smaller distances."));
   axes(scene, seeds.map((_, j) => name(j)), order, groups);
   const matrix = svg(scene, "g", {"data-matrix":"distances", "shape-rendering":"crispEdges"});
-  const max = Math.max(...first.distances.flat(), ...fit.distances.flat());
+  const max = Math.max(...rounds.flatMap(r => r.distances.flat()));
   const shade = d => blend(teal, 5 + 75 * (1 - d / max));
   order.forEach((i, pos) => {
     const row = svg(matrix, "g", {"data-sample":label(i)});
     const cy = top + pos * rowHeight;
     const winner = fit.assignment[i];
-    const delay = pos * 14;
+    const delay = (pass > 2 ? 1100 : 0) + pos * 14;
+    shiftRow(row, y(before.indexOf(i)) - y(pos), moving);
     fit.distances[i].forEach((d, j) => {
       const cell = rect(row, left + j * 92, cy, 91, rowHeight, shade(d));
       cell.dataset.distance = fmt(d);
       if (moving && step === "distances") appear(cell, delay + j * 135, 350);
-      if (moving && repeating) motion(cell, [{fill:shade(first.distances[i][j])}, {fill:shade(d)}], 530, delay);
+      if (moving && previous) motion(cell, [{fill:shade(previous.distances[i][j])}, {fill:shade(d)}], 530, delay);
       if (assign) {
         if (moving && step === "assign") motion(cell, [{opacity:1}, {opacity:.18}], 380, delay);
         cell.setAttribute("opacity", ".18");
@@ -255,10 +255,16 @@ function distances(panels, step, order, groups, fit, moving) {
       const mark = rect(row, left + winner * 92, cy, 91, rowHeight, colours[winner]);
       mark.dataset.nearest = name(winner);
       if (moving && step === "assign") appear(mark, delay, 320);
-      if (moving && repeating && first.assignment[i] !== winner) {
-        const dx = (first.assignment[i] - winner) * 92;
-        motion(mark, [{transform:"translateX(" + dx + "px)",fill:colours[first.assignment[i]]},
-          {transform:"none",fill:colours[winner]}], 850, delay + 450);
+      if (previous && previous.assignment[i] !== winner) {
+        const from = previous.assignment[i];
+        mark.dataset.from = name(from);
+        const cue = rect(row, left - 1, cy, width, rowHeight, blend(brick, 25));
+        row.insertBefore(cue, row.firstChild);
+        if (moving) {
+          appear(cue, delay, 200);
+          motion(mark, [{transform:"translateX(" + ((from - winner) * 92) + "px)",fill:colours[from]},
+            {transform:"none",fill:colours[winner]}], 1150, delay + 450);
+        }
       }
     }
   });
@@ -274,16 +280,16 @@ function distances(panels, step, order, groups, fit, moving) {
       }
       text(detail, x(j, 5), 312, fmt(d), ink, 21, "middle", assign && j === winner ? 800 : 540);
     });
-    const transition = repeating ? name(first.assignment[i]) + "  →  " : "";
+    const transition = previous ? name(previous.assignment[i]) + "  →  " : "";
     const caption = assign ? "Sample " + label(i) + "    ·    " + transition + name(winner) +
       "    ·    Minimum " + fmt(fit.distances[i][winner]) : "Stronger teal means a shorter distance.";
     text(detail, 275, 349, caption, ink, 18);
   };
-  if (moving && step !== "stable") appear(detail, repeating ? 1850 : 810);
+  if (moving) appear(detail, pass > 2 ? 2140 : previous ? 1200 : 810);
   return {scene, show};
 }
 
-function explanation(host, entry) {
+function explanation(host, entry, fit) {
   const j = first.assignment[example];
   const nitrate = first.next[j][0];
   const n = first.counts[j];
@@ -294,33 +300,37 @@ function explanation(host, entry) {
     assign: ["One minimum per row", "100\\times 5=500\\;\\text{distances}"],
     update: ["A separate mean for each variable", "\\mu_{" + (j + 1) + ",1}^{(1)}\\approx\\frac{" +
       fmt(nitrate * n) + "}{" + n + "}\\approx " + fmt(nitrate)],
-    repeat: ["Reassign, then update the means again", second.changed + "\\;\\text{of 100 samples switch groups}"],
     stable: ["Assignments and centres are unchanged", final.counts.join("+") + "=100"],
   };
-  explain(host, entry, ...phase[entry.stepKey]);
+  if (phase[entry.stepKey]) return explain(host, entry, ...phase[entry.stepKey]);
+  const pass = rounds.indexOf(fit) + 1;
+  explain(host, entry, "Pass " + pass + "   ·   " + fit.changed + " samples switch groups",
+    "\\mathrm{WSS}\\quad " + fmt(rounds[pass-2].wss, 1) + "\\to " + fmt(fit.wss, 1));
 }
 
 export function drawTable(host, entry, moving) {
   const step = entry.stepKey;
   const panels = element(host, "div", "walk-panels");
-  // Keep the first grouping in both tables on pass 2 so changes stand out.
-  const groups = step === "stable" ? final : ["update", "repeat"].includes(step) ? first : null;
+  // Both panels first move to the last assignment. Only then change the winners.
+  const pass = step === "stable" ? rounds.length : step.startsWith("pass") ? Number(step.slice(4)) : 1;
+  const fit = rounds[pass-1];
+  const groups = step === "update" ? first : rounds[pass-2];
   const order = groups ? grouped(groups) : ids;
-  const data = dataView(panels, step, order, groups, moving);
+  const before = pass > 2 ? grouped(rounds[pass-3]) : pass === 2 ? order : ids;
+  const data = dataView(panels, step, order, groups, before, moving);
   if (step === "seeds" || step === "update") {
     centreView(panels, step === "update", moving);
     if (step === "update") nitrateMean(data, order, moving);
   } else {
-    const fit = step === "stable" ? final : step === "repeat" ? second : first;
     const views = [dataDetail(data)];
     const refresh = i => views.forEach(show => show(i));
     views.push(focusRow(data, order, refresh));
     if (step === "heatmap") views.push(oneProfile(panels, moving));
     else {
-      const right = distances(panels, step, order, groups, fit, moving);
+      const right = distances(panels, step, order, groups, before, fit, moving);
       views.push(right.show, focusRow(right.scene, order, refresh));
     }
     refresh(example);
   }
-  explanation(host, entry);
+  explanation(host, entry, fit);
 }

@@ -789,13 +789,13 @@ export default {
     },
     {
       "title": "Can we find five groups in the same 100 samples?",
-      "body": "Return to the ten autoscaled water measurements. Each row is a sample. We choose k = 5. We give the algorithm no group labels, so the task is unsupervised.",
+      "body": "We shuffle all 100 rows and keep each sample’s ten z-scores together. We set k = 5. K-means is unsupervised because we supply no group labels.",
       "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
       "takeaway": "",
       "stepKey": "heatmap",
       "section": "K-means on the water profiles",
       "visual": "walkthrough",
-      "notes": "106–114 min. Return to the 100 water samples and the original ten autoscaled variables. Use a fixed random draw for reproducibility. Follow sample 005. The seed profiles come from rows 016, 092, 028, 059 and 090. The first update moves six samples on the next pass. After the third assignment all labels are stable. Repeat the fit with several starts in practice.",
+      "notes": "106–114 min. Return to the 100 water samples. Shuffle the rows once, preserving IDs and all ten z-scores. Replay the same draw of five distinct starting rows, numbered 027, 077, 046, 051 and 091. Follow sample 005 over the nine passes. Only the choice of initial centres changes the fit. Changing the order of the rows makes the sorting visible.",
       "steps": [
         {
           "title": "Draw five different rows at random",
@@ -826,15 +826,57 @@ export default {
           "stepKey": "update"
         },
         {
-          "title": "Six samples change groups on the next pass",
-          "body": "Recalculate all 500 distances. Sample 005 is now closer to C5 than to C3. Reassign each row to its nearest centre and update the five means again.",
+          "title": "Pass 2 moves 35 samples to new groups",
+          "body": "Read each row from left to right. The stripe on the left shows its previous group. The coloured cell on the right shows its new group. Sample 005 moves from C4 to C3.",
           "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
           "takeaway": "",
-          "stepKey": "repeat"
+          "stepKey": "pass2"
         },
         {
-          "title": "The third pass leaves all five centres unchanged",
-          "body": "Every sample keeps its group. The means stay in place, so we stop. Other random starts can give different results. Repeat the fit and compare the final WSS.",
+          "title": "Pass 3 moves another 26 samples",
+          "body": "Regroup the rows and recalculate all 500 distances. Sample 005 stays in C3. Other rows change, so the five centres still need an update.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "pass3"
+        },
+        {
+          "title": "Pass 4 puts sample 005 close to a boundary",
+          "body": "The distances to C3 and C5 are almost equal. C5 wins by a narrow margin. Even a small movement of a centre can change a sample’s assignment.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "pass4"
+        },
+        {
+          "title": "Pass 5 brings sample 005 back to C4",
+          "body": "Recalculate the distances using the latest means. C4 now lies closer to sample 005 than C5 does. Fourteen samples change groups in this round.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "pass5"
+        },
+        {
+          "title": "Pass 6 moves five samples from C5 to C4",
+          "body": "The first three groups keep all their members. Only the means of C4 and C5 change. Have we nearly finished?",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "pass6"
+        },
+        {
+          "title": "Pass 7 moves nine samples",
+          "body": "More samples change groups than in the previous round. The sum of squared distances still falls. Sample 005 returns to C5.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "pass7"
+        },
+        {
+          "title": "Pass 8 moves just two samples",
+          "body": "Two samples move from C5 to C4. All five groups now have 20 members. Equal group sizes tell us nothing about convergence. We must check the distances again.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "pass8"
+        },
+        {
+          "title": "Pass 9 leaves all five centres unchanged",
+          "body": "All 100 assignments stay the same. The means stay in place, so we stop. Other starts can give different results. Compare several starts in practice.",
           "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
           "takeaway": "",
           "stepKey": "stable"
@@ -847,13 +889,13 @@ export default {
     },
     {
       "title": "What does K-means do in two dimensions?",
-      "body": "Each of these 54 samples has two measurements. Plot one on each axis. Choose k and watch the same points throughout the calculation.",
+      "body": "Shuffle the 54 rows. Each point keeps its two measurements and its sample ID. Choose k and watch the same points throughout the calculation.",
       "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
       "takeaway": "",
       "stepKey": "points",
       "section": "K-means in two dimensions",
       "visual": "walkthrough",
-      "notes": "114–121 min. This second simulated data set has only two variables on the same scale. The points stay fixed. Only centre coordinates and group assignments change. Compare k = 2, 3 and 5 on the last frame. The animation replays a fixed random start for each k.",
+      "notes": "114–121 min. This second simulated data set has only two variables on the same scale. The points stay fixed. Only centre coordinates and group assignments change. Compare k = 2, 3 and 5 on the last frame. Use a fixed shuffle. The first k of the same six randomly selected rows initialise the centres. Each fit takes six passes, including the final stability check.",
       "steps": [
         {
           "title": "Place one centre on each selected sample",
@@ -884,11 +926,39 @@ export default {
           "stepKey": "update"
         },
         {
-          "title": "Reassign the points and move the centres again",
-          "body": "Colours change when points switch groups. After each update, track the sum of squared distances to the new centres. It can only stay the same or fall.",
+          "title": "Pass 2 checks every point again",
+          "body": "Rings mark the points that change groups. Watch their colours change first. Then the numbered centres move to the updated means.",
           "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
           "takeaway": "",
-          "stepKey": "repeat"
+          "stepKey": "pass2"
+        },
+        {
+          "title": "Pass 3 uses the latest group means",
+          "body": "Each reassignment can shift the boundary for other samples. Compare the number of points that moved with the drop in WSS.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "pass3"
+        },
+        {
+          "title": "Pass 4 can change the picture",
+          "body": "With three centres, follow sample 16 as it changes groups. Compare the movements with the result for a different k.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "pass4"
+        },
+        {
+          "title": "Pass 5 makes a smaller adjustment",
+          "body": "Even one point can shift a group mean. Watch which centres move and which stay in place.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "pass5"
+        },
+        {
+          "title": "Pass 6 confirms convergence",
+          "body": "Every sample is still closest to its current centre. The assignments and means stay fixed, and the WSS stays the same.",
+          "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
+          "takeaway": "",
+          "stepKey": "pass6"
         },
         {
           "title": "How does the result depend on k?",
@@ -911,7 +981,7 @@ export default {
       "stepKey": "parameters",
       "section": "From ANOVA to model comparison",
       "visual": "walkthrough",
-      "notes": "121–129 min. In a one-way model without an intercept there is one parameter per fixed group for a scalar response. Our ten-dimensional clustering has ten coordinates per centre plus learned memberships. Ordinary F inference on its own input is invalid. The new response is simulated separately. The planned reduced model pools C1 and C2 of the fixed five-cluster solution. Assume independent normal errors with equal variance. Test just this contrast at 5%.",
+      "notes": "121–126 min. In a one-way model without an intercept there is one parameter per fixed group for a scalar response. Our ten-dimensional clustering has ten coordinates per centre plus learned memberships. Ordinary F inference on its own input is invalid. The new response is simulated separately. The planned reduced model pools C1 and C2 of the fixed five-cluster solution. Assume independent normal errors with equal variance. First illustrate this single planned contrast at 5%. Next consider the same data with a family of nine planned contrasts.",
       "steps": [
         {
           "title": "Does an extra centre just split one group?",
@@ -962,14 +1032,100 @@ export default {
       "position": 31
     },
     {
+      "title": "Can we test every split from one to ten groups?",
+      "body": "Fix a nested sequence using only the water profiles. Each split adds one alkalinity mean. Use the ten-group model to estimate noise for all nine tests. Divide 0.05 by nine to control the chance of any false rejection.",
+      "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+      "takeaway": "",
+      "stepKey": "plan",
+      "section": "Testing a sequence of fixed splits",
+      "visual": "walkthrough",
+      "notes": "126–131 min. Revisit the simulation with nine planned contrasts. Use only the original profiles to define the splits. Begin with the two water families. Keep C4 and C5 together at k = 3 and reserve C1 vs C2 for k = 5. Then bisect each original cluster once with two-means in descending order of within-group profile WSS. Each split adds one orthogonal contrast for the separate alkalinity response. Estimate error within the ten finest groups to exclude any remaining between-group differences. This gives a common 90 residual degrees of freedom. Assume independent Gaussian errors with constant variance and a correct full mean model. Compare each raw p-value with 0.05/9. Even a non-significant parent may contain a significant child. Do not select k by the last rejection.",
+      "steps": [
+        {
+          "title": "Start with one mean for all 100 samples",
+          "body": "The dots show the separate alkalinity measurements. The horizontal line gives the fitted mean. Each new split replaces one horizontal line with two.",
+          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+          "takeaway": "",
+          "stepKey": "k1"
+        },
+        {
+          "title": "The first two families have similar mean alkalinity",
+          "body": "Compare C1 and C2 together with C3 to C5 together. The gain is small. Would stopping at this first inconclusive result hide differences within a family?",
+          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+          "takeaway": "",
+          "stepKey": "k2"
+        },
+        {
+          "title": "Three groups reveal a difference inside the second family",
+          "body": "Separate C3 from C4 and C5. Their alkalinity means differ sharply. Combining high and low values in one family had masked that difference.",
+          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+          "takeaway": "",
+          "stepKey": "k3"
+        },
+        {
+          "title": "C4 and C5 also differ in alkalinity",
+          "body": "Give C4 and C5 their own means. The p-value again falls below the threshold for nine comparisons. C1 and C2 still share one mean.",
+          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+          "takeaway": "",
+          "stepKey": "k4"
+        },
+        {
+          "title": "The split between C1 and C2 still matters",
+          "body": "The gain in SSE is the same as in our single test. Here the denominator uses all ten groups, so F changes slightly. The difference survives the stricter threshold.",
+          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+          "takeaway": "",
+          "stepKey": "k5"
+        },
+        {
+          "title": "Does splitting C4 into two groups help?",
+          "body": "C4 has the largest within-group WSS across the ten original measurements. A two-centre fit splits it into C4a and C4b. Their mean alkalinities are almost identical.",
+          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+          "takeaway": "",
+          "stepKey": "k6"
+        },
+        {
+          "title": "Next we split C3",
+          "body": "We continue with the planned comparisons even after an inconclusive result. This split reduces the error a little. The two alkalinity means are still close.",
+          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+          "takeaway": "",
+          "stepKey": "k7"
+        },
+        {
+          "title": "Now we split C2",
+          "body": "The fit gains another free mean. SSE falls again, but the improvement is small compared with the estimated noise in the lab measurement.",
+          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+          "takeaway": "",
+          "stepKey": "k8"
+        },
+        {
+          "title": "Splitting C1 also gives little improvement",
+          "body": "The two child groups have similar mean alkalinity. A large p-value alone cannot prove that their true means are equal.",
+          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+          "takeaway": "",
+          "stepKey": "k9"
+        },
+        {
+          "title": "Which of the nine splits mattered for alkalinity?",
+          "body": "Only the steps to three, four and five means pass the threshold. Stopping after the first test would have missed all three. To choose k for the water profiles, evaluate their distances directly.",
+          "source": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+          "takeaway": "",
+          "stepKey": "k10"
+        }
+      ],
+      "category": "cd:WorkedCalculationSlide",
+      "categoryLabel": "Worked calculation",
+      "route": "kmeans-splits",
+      "position": 32
+    },
+    {
       "title": "How many centres do the water profiles need?",
-      "body": "Return to the ten water measurements. For each k, keep the lowest WSS from 20 random starts. Adding a sixth centre buys much less than adding the fifth.",
+      "body": "Fit K-means freely for each k from 1 to 10 on the original ten variables. Keep the lowest WSS from 20 starts per k. Adding a sixth centre buys much less than adding the fifth.",
       "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
       "takeaway": "",
       "stepKey": "wss",
       "section": "Choosing the number of clusters",
       "visual": "walkthrough",
-      "notes": "129–135 min. Fit k = 2 to 8 from 20 starting sets for each k. Keep the lowest WSS for each. The silhouette uses distances between samples. Compare the peak with the bend in WSS. Neither is a significance test. Check sensitivity to preprocessing and repeat on new data.",
+      "notes": "131–135 min. Fit k = 1 to 10 from 20 starting sets for each k. Keep the lowest WSS for each. Silhouettes require at least two groups. Each silhouette uses distances between samples. Values near one indicate separation. Negative values favour another group. Two groups score higher than three, but stopping there would miss five. Compare the peak with the bend in WSS. Neither is a significance test. Check sensitivity to preprocessing and repeat on new data.",
       "steps": [
         {
           "title": "Does sample 005 fit its own group?",
@@ -980,7 +1136,7 @@ export default {
         },
         {
           "title": "Which k gives the best average separation?",
-          "body": "Average the silhouettes of all 100 samples for each k. Values near one indicate clear separation. Values near zero suggest a boundary. A negative value favours a different group.",
+          "body": "The profiles separate better at k = 2 than at k = 3. Yet the third group revealed a difference in alkalinity. The silhouette measures separation in the original profiles alone.",
           "source": "https://www.itl.nist.gov/div898/software/dataplot/refman1/auxillar/cluster.htm",
           "takeaway": "",
           "stepKey": "compare"
@@ -996,7 +1152,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "kmeans-count",
-      "position": 32
+      "position": 33
     }
   ],
   "signals": [

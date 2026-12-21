@@ -35,7 +35,11 @@ function fillEmptyGroups(assignment, counts, distances) {
 // Keep every table used in a Lloyd iteration. The WSS belongs to the new means.
 export function fitKMeans(samples, k, seed = 12) {
   if (!Number.isInteger(k) || k < 1 || k > samples.length) throw new RangeError("Choose 1 to n centres.");
-  const seeds = drawRows(samples.length, k, seed);
+  return fitFromRows(samples, drawRows(samples.length, k, seed));
+}
+
+function fitFromRows(samples, seeds) {
+  const k = seeds.length;
   const rounds = [];
   let centres = seeds.map(i => [...samples[i].values]);
   let previous = [];
@@ -77,14 +81,24 @@ function simulateScatter() {
   return samples;
 }
 
-export const scatterSamples = simulateScatter();
+// Shuffle complete rows, preserving the IDs and measurements. Replay and back
+// navigation must see the same draws. Only the starting centres affect the fit.
+const points = simulateScatter();
+export const scatterSamples = drawRows(points.length, points.length, 2705).map(i => points[i]);
+export const waterOrder = drawRows(zSamples.length, zSamples.length, 1703);
 
-// Fixed random starts let the lecturer step backwards and replay the same moves.
-const waterSeed = 73151182;
-export const tableFit = fitKMeans(zSamples, 5, waterSeed);
+export function fitWaterDemo(samples) {
+  if (samples.length !== waterOrder.length) throw new RangeError("The water demo needs the full sample set.");
+  // Draw from the shuffled table, then index by original row so the external
+  // assay and the silhouettes stay paired with the right sample. Number the
+  // centres consistently with the later C1 vs C2 comparison.
+  const drawn = drawRows(samples.length, 5, 6048).map(position => waterOrder[position]);
+  return fitFromRows(samples, [2,3,1,4,0].map(j => drawn[j]));
+}
+export const tableFit = fitWaterDemo(zSamples);
 
 export function scatterFit(k) {
-  return fitKMeans(scatterSamples, k, 3182238);
+  return fitKMeans(scatterSamples, k, 390389);
 }
 
 function meanSilhouette(distances, {assignment, counts}) {
@@ -104,6 +118,8 @@ function meanSilhouette(distances, {assignment, counts}) {
 
 export const starts = 20;
 export function compareCounts(samples, ks) {
+  // The multi-start validation is independent of the two teaching examples.
+  const waterSeed = 73151182;
   const distances = samples.map(s => samples.map(t => euclidean(s.values, t.values)));
   const random = randomSequence(waterSeed);
   const seeds = Array.from({length: starts}, (_, i) => i ? random() * 4294967296 : waterSeed);
