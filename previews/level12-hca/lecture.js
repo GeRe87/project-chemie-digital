@@ -189,27 +189,11 @@ export default {
       "legend": "Pearson correlation is the cosine between two mean-centred profiles. For $x_c$ subtract the mean of $x$ from every channel. Do the same for $y_c$. Both profiles must vary. We use $1-r$ on a 0 to 2 scale. NIST Dataplot divides this by 2, which leaves the ranking unchanged.",
       "section": "Distances",
       "visual": "pearson-rule",
-      "notes": "28–29 min. In the graphic all channels move up by the same amount. After centring the two traces coincide. Positive rescaling also leaves the shape unchanged. Correlation is undefined for a constant profile.",
+      "notes": "28–30 min. In the graphic all channels move up by the same amount. After centring the two traces coincide. Positive rescaling also leaves the shape unchanged. Correlation is undefined for a constant profile.",
       "category": "cd:DerivationSlide",
       "categoryLabel": "Derivation",
       "route": "pearson",
       "position": 12
-    },
-    {
-      "title": "After centring, A and B move in opposite directions",
-      "body": "At channel 3, A rises above its mean while B falls below its mean. Their centred profiles point in opposite directions.\nC has zero correlation with A. It is the closer of the two by this rule.",
-      "source": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/pear_dis.htm",
-      "takeaway": "",
-      "stepKey": "",
-      "formula": "\\begin{aligned}d_r(A,B)&=1-(-1)=2\\\\d_r(A,C)&=1-0=1\\end{aligned}",
-      "legend": "The three means are $2$, $14/3$ and $4$. The centred dot product for A and C is zero. We use $1-r$, twice the NIST Dataplot value.",
-      "section": "Distances",
-      "visual": "profiles",
-      "notes": "29–30 min. Compare raw and centred signal traces. A becomes (−1, −1, 2), B becomes (1, 1, −2)/3, and C becomes (3, −3, 0). The correlation is the cosine of the angle after row centring. Comparing the original vectors would retain differences in baseline.",
-      "category": "cd:WorkedCalculationSlide",
-      "categoryLabel": "Worked calculation",
-      "route": "7",
-      "position": 13
     },
     {
       "title": "Mahalanobis distance accounts for joint variation",
@@ -225,7 +209,7 @@ export default {
       "category": "cd:DerivationSlide",
       "categoryLabel": "Derivation",
       "route": "mahalanobis",
-      "position": 14
+      "position": 13
     },
     {
       "title": "Where does the covariance matrix come from?",
@@ -315,7 +299,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "mahalanobis-example",
-      "position": 15
+      "position": 14
     },
     {
       "title": "Which sample is closer to A?",
@@ -334,7 +318,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "distance-comparison",
-      "position": 16
+      "position": 15
     },
     {
       "title": "Preprocessing starts with each measurement column",
@@ -388,7 +372,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "preprocessing",
-      "position": 17
+      "position": 16
     },
     {
       "title": "Scaling can change the order of distances",
@@ -402,7 +386,7 @@ export default {
       "category": "cd:ExplorationSlide",
       "categoryLabel": "Exploration",
       "route": "8",
-      "position": 18
+      "position": 17
     },
     {
       "title": "One distance for every pair of samples",
@@ -420,7 +404,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "distance-matrix",
-      "position": 19
+      "position": 18
     },
     {
       "title": "Data matrix. Samples by variables",
@@ -434,7 +418,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "sample-table",
-      "position": 20
+      "position": 19
     },
     {
       "title": "Data cube. Add a measurement round",
@@ -452,7 +436,7 @@ export default {
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "data-cube",
-      "position": 21
+      "position": 20
     },
     {
       "title": "Data tensor. Keep the axes that describe the object",
@@ -466,7 +450,7 @@ export default {
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "image-tensor",
-      "position": 22
+      "position": 21
     },
     {
       "title": "Start HCA with five samples",
@@ -480,7 +464,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "9",
-      "position": 23
+      "position": 22
     },
     {
       "title": "The first merge introduces a new question",
@@ -494,7 +478,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "10",
-      "position": 24
+      "position": 23
     },
     {
       "title": "Linkage defines the distance between two clusters",
@@ -508,7 +492,7 @@ export default {
       "category": "cd:DerivationSlide",
       "categoryLabel": "Derivation",
       "route": "11",
-      "position": 25
+      "position": 24
     },
     {
       "title": "Build the dendrogram one merge at a time",
@@ -522,7 +506,7 @@ export default {
       "category": "cd:ExplorationSlide",
       "categoryLabel": "Exploration",
       "route": "12",
-      "position": 26
+      "position": 25
     },
     {
       "title": "Predict the last complete-linkage height",
@@ -536,7 +520,7 @@ export default {
       "category": "cd:WorkedCalculationSlide",
       "categoryLabel": "Worked calculation",
       "route": "13",
-      "position": 27
+      "position": 26
     },
     {
       "title": "A horizontal cut defines a partition",
@@ -550,7 +534,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "14",
-      "position": 28
+      "position": 27
     },
     {
       "title": "A higher cut keeps more merges",
@@ -564,7 +548,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "15",
-      "position": 29
+      "position": 28
     },
     {
       "title": "Read the tree by its branches",
@@ -578,7 +562,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "16",
-      "position": 30
+      "position": 29
     },
     {
       "title": "With two features, each sample is a point",
@@ -592,7 +576,7 @@ export default {
       "category": "cd:UseCaseSlide",
       "categoryLabel": "Use-case introduction",
       "route": "17",
-      "position": 31
+      "position": 30
     },
     {
       "title": "What choices shaped the clustering?",
@@ -610,7 +594,7 @@ export default {
       "category": "cd:InterpretationSlide",
       "categoryLabel": "Interpretation",
       "route": "18",
-      "position": 32
+      "position": 31
     }
   ],
   "signals": [
